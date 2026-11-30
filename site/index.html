@@ -28,6 +28,7 @@
 </style>  <script defer src="https://cloud.umami.is/script.js" data-website-id="649aba25-22a0-4c1a-bffc-bd0dc1293fdb"></script>
 </head><body>
 <main>
+<sl-icon-button class="aboutfab" data-about name="question-circle" label="About AtomiLabSlop"></sl-icon-button>
 <div class="hero"><img class="logo" src="assets/logo.png" alt="AtomiLabSlop Stringboard" width="1100" height="378"></div>
 <p class="tag">A spoiler-safe detective board for characters and plot. Tell us where you are, and we only pin up what you've already seen.</p>
 
@@ -68,7 +69,7 @@
   </div>
 </div>
 <p class="continue hidden" id="cont"></p>
-<footer><a href="vote.html">Vote for the next board</a> · Fan-made project by AtomiLabSlop. Not affiliated with or endorsed by any game publisher. <a href="https://github.com/AtomiLabSlop/stringboard">Open source on GitHub</a>. UI built with <a href="https://shoelace.style">Shoelace</a>.</footer>
+<footer><a href="vote.html">Vote for the next board</a> · <a href="#" data-about>About</a> · Fan-made project by AtomiLabSlop. Not affiliated with or endorsed by any game publisher. <a href="https://github.com/AtomiLabSlop/stringboard">Open source on GitHub</a>. UI built with <a href="https://shoelace.style">Shoelace</a>.</footer>
 </main>
 
 <sl-dialog id="spoil" class="warn" label="Spoiler warning">
@@ -77,6 +78,7 @@
   <sl-button slot="footer" id="spYes" variant="primary">Reveal everything</sl-button>
 </sl-dialog>
 
+<script src="js/about.js?v=__V__"></script>
 <script src="js/themes.js?v=__V__"></script>
 <script src="js/story.js?v=__V__"></script>
 <script type="module">

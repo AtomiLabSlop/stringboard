@@ -4,10 +4,11 @@ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAl
 const NS = 'http://www.w3.org/2000/svg';
 const GAME = new URLSearchParams(location.search).get('game') || 'gta6';
 const VW = 1100, VH = 1000;
-const COL = { red: '#9b2423', yellow: '#b98b2e', green: '#4f5d3a', blue: '#2b4562', white: '#e6e0d3', black: '#262522' };
-const COL_NAME = { red: 'Oxblood', yellow: 'Ochre', green: 'Olive', blue: 'Ink blue', white: 'Bone', black: 'Graphite', line: 'Fishing line' };
-const LINE = 'rgba(226,232,236,.55)'; // fishing line: clear nylon, strings only
-const CARD_BG = { white: '#f5f2eb', cream: '#e9dfcb', tan: '#b49873', sage: '#a7ae9a', slate: '#3e4247', black: '#1d1c1a' };
+const COL = { red: '#b91d20', yellow: '#c08f00', green: '#386a20', blue: '#0061a4', white: '#b1aaa9', black: '#1e1b1a' };   // M3 tones
+const COL_NAME = { red: 'Red', yellow: 'Amber', green: 'Green', blue: 'Blue', white: 'Grey', black: 'Black', line: 'Clear line' };
+const LINE = 'rgba(123,118,117,.55)'; // clear line: a faint see-through grey, strings only
+const CARD_BG = { white: '#ffffff', cream: '#efe6e5', tan: '#ffdad6', sage: '#ffdea3', slate: '#d1e4ff', black: '#332f2f' };   // keys kept for saved boards
+const CARD_BG_NAME = { default: 'Default', white: 'White', cream: 'Neutral', tan: 'Red tint', sage: 'Amber tint', slate: 'Blue tint', black: 'Dark' };
 const DEF = { cardSize: 1, imgSize: 1, shape: 'rect', rounded: false, cardRounded: false, style: 'authentic', font: 'sans', fontSize: 1, tilt: 3, bg: 'cork', frame: 'white', strColor: 'red', tension: .25, pinColor: 'red', penColor: 'red', penSize: 'fine', cardBg: null, lamp: false, strW: 'normal', strSee: false, couples: true, kids: true, facts: 'back', grpShow: 'hover' };
 const STR_W = { thin: 1.3, normal: 2, thick: 3.2 };
 
@@ -283,7 +284,7 @@ function renderCards() {
     d.style.left = p.x + 'px'; d.style.top = p.y + 'px'; d.style.zIndex = cardZ(c.id);
     d.style.rotate = (hash(c.id) * s.tilt).toFixed(2) + 'deg';
     const bgKey = cu.bg || (!c.note && s.cardBg), bg = bgKey ? CARD_BG[bgKey] : null;
-    if (bg) { const dark = lum(bg) < .35; d.style.setProperty('--bgc', bg); d.style.setProperty('--fg', dark ? '#f4efe4' : '#231a12'); d.style.setProperty('--fg2', dark ? '#cbbfa9' : '#5a4a3a'); }
+    if (bg) { const dark = lum(bg) < .35; d.style.setProperty('--bgc', bg); d.style.setProperty('--fg', dark ? '#f7efee' : '#1e1b1a'); d.style.setProperty('--fg2', dark ? '#ccc5c4' : '#4a4645'); }
     else ['--bgc', '--fg', '--fg2'].forEach(k => d.style.removeProperty(k));
     d.classList.toggle('dead', !!c.dead && view >= c.dead);
     const facts = c.f.filter(([st0]) => st0 <= view).map(([, x]) => x), fm = factsMode(c.id);
@@ -516,7 +517,7 @@ function openCardPanel(id) {
   $('#cpBg').innerHTML = '';
   Object.entries({ default: null, ...CARD_BG }).forEach(([k, v]) => {
     const b = document.createElement('button'); b.type = 'button';
-    b.style.setProperty('--c', v || (c.note ? '#f2d96a' : '#f6f1e6')); b.title = k === 'default' ? 'Default' : k;
+    b.style.setProperty('--c', v || (c.note ? '#ffdea3' : '#ffffff')); b.title = CARD_BG_NAME[k] || k;
     b.setAttribute('aria-label', 'Card colour ' + b.title); b.setAttribute('aria-pressed', (cu.bg || 'default') === k);
     b.onclick = () => { custom(id).bg = k === 'default' ? undefined : k; save(); renderCards(); openCardPanel(id); };
     $('#cpBg').append(b);
@@ -651,7 +652,7 @@ function syncSettings() {
   const cb = $('#swCardBg'); cb.innerHTML = '';
   Object.entries({ default: null, ...CARD_BG }).forEach(([k, v]) => {
     const b = document.createElement('button'); b.type = 'button';
-    b.style.setProperty('--c', v || '#f6f1e6'); b.title = k === 'default' ? 'Default' : k;
+    b.style.setProperty('--c', v || '#ffffff'); b.title = CARD_BG_NAME[k] || k;
     b.setAttribute('aria-label', 'All cards colour ' + b.title); b.setAttribute('aria-pressed', (s.cardBg || 'default') === k);
     b.onclick = () => {
       st.set.cardBg = k === 'default' ? null : k;
@@ -1140,7 +1141,6 @@ $('#nbDel').addEventListener('click', () => {
   clearTimeout(hist.t); commitHist(); toast(`Deleted the “${gone}” tab.`, 'Undo', undo);
 });
 document.addEventListener('pointerdown', e => { if (!nbPinned && !$('#nb').hidden && !e.target.closest('#nb,#nbTab')) nbOpen(false); }, true);
-$('#aboutBtn').addEventListener('click', () => $('#about').show());
 
 /* ---------- start ---------- */
 $('#undoBtn').addEventListener('click', undo);

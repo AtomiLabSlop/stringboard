@@ -36,7 +36,7 @@
     <sl-icon-button id="infoBtn" name="gear" label="Settings" aria-expanded="false"></sl-icon-button>
     <span class="lampwrap"><sl-icon name="lightbulb" class="bulb" aria-hidden="true"></sl-icon><sl-switch id="lampBtn" size="small" aria-label="Desk lamp"></sl-switch></span>
     <sl-divider vertical></sl-divider>
-    <sl-icon-button id="aboutBtn" name="question-circle" label="About AtomiLabSlop"></sl-icon-button>
+    <sl-icon-button id="aboutBtn" data-about name="question-circle" label="About AtomiLabSlop"></sl-icon-button>
   </div>
 </header>
 
@@ -76,7 +76,7 @@
             <sl-radio-button value="black">Black</sl-radio-button><sl-radio-button value="white">White</sl-radio-button><sl-radio-button value="lightwood">Light wood</sl-radio-button><sl-radio-button value="darkwood">Dark wood</sl-radio-button>
           </sl-radio-group>
           <sl-radio-group id="g-bg" label="Background" size="small">
-            <sl-radio-button value="gloss">Gloss</sl-radio-button><sl-radio-button value="cork">Cork</sl-radio-button><sl-radio-button value="darkcork">Dark cork</sl-radio-button><sl-radio-button value="leather">Leather</sl-radio-button><sl-radio-button value="map">Map</sl-radio-button>
+            <sl-radio-button value="gloss">White</sl-radio-button><sl-radio-button value="cork">Neutral</sl-radio-button><sl-radio-button value="darkcork">Tinted</sl-radio-button><sl-radio-button value="leather">Dark</sl-radio-button><sl-radio-button value="map">Map</sl-radio-button>
           </sl-radio-group>
         </section>
           </sl-tab-panel>
@@ -305,34 +305,9 @@
   <sl-button slot="footer" id="epCancel" variant="default">Not yet</sl-button>
   <sl-button slot="footer" id="epGo" variant="primary">Move on</sl-button>
 </sl-dialog>
-<sl-dialog id="about" label="The Tale of Kaamos" class="about">
-  <p>It was a dark October. Not exactly stormy, but dark, and the real polar night hadn’t even started yet. One designer, one cup of coffee and one AI decided to build something nobody had asked for: a render studio that runs in the browser.</p>
-  <p>The world did not applaud. Spam filters removed the first posts. Some said no machine could ever make anything good. Others suspected the models were being stolen. Many judged, few believed.</p>
-  <p>But Kaamos did not give up. It had Finnish sisu, a bag of salmiakki and a very specific shade of amber (#FAAF57, and absolutely nothing blue). It rose like a proper Finnish rye bread: slowly, dense, and in spite of everyone’s doubts.</p>
-  <p>Now the same stubborn little lab turns out good stuff for every genre and every kind of user, from render studios to detective boards. Free, open source and slightly stubborn. Just as the north intended.</p>
-  <div class="reviews">
-    <div class="stars" aria-label="One star out of five">★☆☆☆☆</div>
-    <ul>
-      <li>“You built it?”</li>
-      <li>“Get that slop out of here.”</li>
-      <li>“you clearly haven't considered your customer acquisition pipeline and market positioning”</li>
-      <li>“Can we please get a rule against vibe coded slop apps”</li>
-      <li>“Why do all AI generated apps have the same look”</li>
-      <li>“atomilab is really shit name”</li>
-      <li>“useless for any power user.”</li>
-      <li>“someone make it stoooop”</li>
-      <li>“the f*cking ai responses dude”</li>
-    </ul>
-  </div>
-  <p class="fine"><a href="https://github.com/AtomiLabSlop/stringboard" target="_blank" rel="noopener">Stringboard on GitHub</a> · <a href="https://atomilab.fi" target="_blank" rel="noopener">atomilab.fi</a></p>
-  <section class="support">
-    <h3>Support me</h3>
-    <p>If you find my open-source projects useful, you can support the time and care that goes into maintaining and improving them by buying me a coffee. It’s entirely optional, but always appreciated :)</p>
-    <a href="https://www.buymeacoffee.com/atomilabslop" target="_blank" rel="noopener"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="200"></a>
-  </section>
-</sl-dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="js/story.js?v=__V__"></script>
+<script src="js/about.js?v=__V__"></script>
 <script src="js/board.js?v=__V__"></script>
 </body></html>

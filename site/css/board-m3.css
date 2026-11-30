@@ -222,3 +222,17 @@ sl-switch[checked]::part(thumb){transform:none}
 .capfloat sl-icon-button{color:var(--md-on-surface-variant)}
 .capfloat sl-icon-button::part(base):hover{background:color-mix(in srgb,transparent,var(--md-on-surface) var(--md-hover))}
 .capfloat.pinned #capPin{color:var(--md-primary)}
+
+/* ===== v3: Material colours only (no cork, wood, leather) ===== */
+.board.bg-gloss{background:#ffffff}
+.board.bg-cork{background:var(--md-surface-container)}
+.board.bg-darkcork{background:#ffedea}
+.board.bg-leather{background:#332f2f}
+.board.bg-gloss,.board.bg-cork,.board.bg-darkcork{--gfill:rgb(30 27 26 / 8%);--gfill-hot:rgb(30 27 26 / 5%)}
+.board.bg-leather{--gfill:rgb(255 255 255 / 12%);--gfill-hot:rgb(255 255 255 / 7%)}
+.sw-line{background:var(--c)!important;border-style:dashed!important}
+.card .pht{background:color-mix(in srgb,var(--bgc),#000 7%)}
+
+/* chips: never shaved at the edge when they wrap (Shoelace pulls grouped buttons 1px left) */
+.panel sl-radio-group::part(button-group){padding:2px;margin:-2px}
+.panel sl-radio-button{margin:0!important}
