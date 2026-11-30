@@ -148,3 +148,5 @@ footer:not(.tray){width:min(600px,100%);font-size:12px;line-height:16px;color:va
 footer:not(.tray) a,.continue a{color:var(--md-primary)}
 .continue{font-size:14px}
 #cat sl-radio-button::part(button){height:40px}
+/* segmented buttons: outline drawn inside so a wrapped or neighbouring button never loses a border */
+sl-radio-button::part(button){border:0;box-shadow:inset 0 0 0 1px var(--md-outline)}

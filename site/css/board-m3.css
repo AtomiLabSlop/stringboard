@@ -184,3 +184,32 @@ body.lamp-on .top,body.lamp-on .tray{filter:none}
 .panel sl-radio-group::part(button-group__base){gap:8px;flex-wrap:wrap}
 .panel sl-radio-button::part(button){border-radius:8px!important;margin:0!important}
 .panel sl-radio-button[checked]::part(button){border-color:transparent}
+
+/* ===== v2: the board fills the screen; header and tray float over it, a little see-through. No frame, no lamp. ===== */
+.app{--gap:12px;--top-h:64px;--tray-h:80px;display:block;height:100dvh;position:relative;padding:0}
+.frameWrap{position:absolute;inset:0;padding:0}
+.frame,.frame.f-black,.frame.f-white,.frame.f-lightwood,.frame.f-darkwood{padding:0;border-radius:0;background:none}
+.fprint{display:none}
+.board{border-radius:0}
+.lampwrap,.lampwrap+sl-divider{display:none}
+.lampbg,.lamp{display:none!important}
+.top.card-surface,.tray.card-surface{position:absolute;left:var(--gap);right:var(--gap);z-index:40;border-radius:16px;
+  background:rgb(255 255 255 / 84%);-webkit-backdrop-filter:blur(14px) saturate(1.1);backdrop-filter:blur(14px) saturate(1.1);outline:1px solid rgb(0 0 0 / 6%);outline-offset:-1px}
+.top.card-surface{top:var(--gap);min-height:var(--top-h);overflow:visible;isolation:isolate}
+.tray.card-surface{bottom:var(--gap);margin:0;min-height:var(--tray-h);z-index:41}
+/* the chosen title's picture, faint, behind the header */
+.top.card-surface::before{content:"";display:block;position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;
+  background:var(--game-bg) center/cover no-repeat;opacity:.2}
+/* everything that sat inside the board's edge now clears the floating bars */
+.zoom{top:calc(var(--top-h) + var(--gap) * 2)}
+.panel{top:calc(var(--top-h) + var(--gap) * 2);bottom:calc(var(--tray-h) + var(--gap) * 2);right:var(--gap)}
+.toast{bottom:calc(var(--tray-h) + var(--gap) * 2)}
+.notebook{bottom:calc(var(--tray-h) + var(--gap) * 2);right:calc(var(--gap) + 12px)}
+@media (max-width:860px){.app{--top-h:104px;--tray-h:72px;--gap:8px}}
+
+/* switch: Shoelace moves the thumb itself; only the size changes when on */
+sl-switch[checked]::part(thumb){transform:none}
+/* chips: outline drawn inside, so wrapping never shaves a border off */
+.panel sl-radio-button::part(button){border:0!important;box-shadow:inset 0 0 0 1px var(--md-outline)}
+.panel sl-radio-button[checked]::part(button){box-shadow:none}
+.zoom{right:var(--gap)}

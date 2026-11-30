@@ -445,11 +445,13 @@ $('#zIn').addEventListener('click', () => zoomTo(zoom * 1.25));
 $('#zOut').addEventListener('click', () => zoomTo(zoom / 1.25));
 $('#zFit').addEventListener('click', () => {
   const b = cardsBox(); if (!b) return;
-  const r = board.getBoundingClientRect(), base = Math.min(r.width / VW, r.height / VH), M = 10;
-  const s = Math.min((r.width - 2 * M) / (b.x1 - b.x0), (r.height - 2 * M) / (b.y1 - b.y0));
+  const r = board.getBoundingClientRect(), base = Math.min(r.width / VW, r.height / VH), M = 16;
+  // the header and the tray float over the board: fit the cards into the space between them
+  const it = Math.max(0, $('.top').getBoundingClientRect().bottom - r.top), ib = Math.max(0, r.bottom - $('.tray').getBoundingClientRect().top), h = r.height - it - ib;
+  const s = Math.min((r.width - 2 * M) / (b.x1 - b.x0), (h - 2 * M) / (b.y1 - b.y0));
   zoom = Math.min(ZMAX, Math.max(ZMIN, s / base)); const s2 = base * zoom;
   pan.x = r.width / 2 - ((b.x0 + b.x1) / 2) * s2 - (r.width - VW * s2) / 2;
-  pan.y = r.height / 2 - ((b.y0 + b.y1) / 2) * s2 - (r.height - VH * s2) / 2;
+  pan.y = it + h / 2 - ((b.y0 + b.y1) / 2) * s2 - (r.height - VH * s2) / 2;
   layout(); if (openCard) placeCardPanel(openCard); hideNoteBar();
 });
 $('#zPct').addEventListener('click', () => { pan.x = pan.y = 0; zoomTo(1); });
