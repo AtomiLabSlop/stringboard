@@ -241,3 +241,5 @@ sl-switch[checked]::part(thumb){transform:none}
 /* inside a group's outline the board shows it can be grabbed */
 .board.ongroup{cursor:grab}
 .board.grouping,.board.grouping *{cursor:grabbing!important}
+/* the card whose settings are open */
+.card.editing{outline:2px solid var(--md-primary);outline-offset:-2px}   /* inside the edge: the corner clip would cut an outer ring */

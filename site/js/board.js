@@ -76,7 +76,7 @@ function buildCards() {
     d.innerHTML = `<div class="phw"><div class="pht">${sil(c)}<img alt="" referrerpolicy="no-referrer" draggable="false"></div>${XSVG}</div><div class="nm"></div><div class="rl"></div><div class="ex"></div><ul class="cf"></ul>` +
       `<div class="back"><div class="bn"></div><ul class="bf"></ul></div><svg class="cink" aria-hidden="true"></svg>` +
       `<svg class="curl" viewBox="0 0 100 100" aria-hidden="true"><path d="M100 0 L0 0 L0 100Z" class="flap"/></svg>` +
-      `<button class="corner" type="button" tabindex="-1" aria-label="Turn card over"></button><button class="cset" type="button" tabindex="-1" aria-label="Card settings"><sl-icon name="gear"></sl-icon></button>`;
+      `<button class="corner" type="button" tabindex="-1" aria-label="Turn card over"></button><button class="cset" type="button" tabindex="-1" aria-label="Card settings"><sl-icon name="edit"></sl-icon></button>`;
     d.querySelector('.cset').addEventListener('click', e => { e.stopPropagation(); openCardPanel(c.id); });
     d.addEventListener('pointerenter', () => hotCard(d));
     d.querySelector('img').addEventListener('error', e => { e.target.dataset.failed = e.target.getAttribute('src') || ''; e.target.parentNode.classList.remove('has'); });
@@ -569,7 +569,7 @@ function dragify(el, get, set, onClick) {
 /* ---------- card panel ---------- */
 function openCardPanel(id) {
   const c = byId(id), cu = st.cards[id] || {};
-  openCard = id; closePanel('info');
+  openCard = id; closePanel('info'); markEditing();
   $('#cpName').textContent = cu.n || c.n;
   const ul = $('#cpFacts'); ul.innerHTML = '';
   c.f.filter(([s]) => s <= view).forEach(([, t]) => { const li = document.createElement('li'); li.textContent = t; ul.append(li); });
@@ -684,7 +684,9 @@ function applyPendingUrl() {
   const v = String($('#cpUrl').value || '').trim(), cur = (st.cards[openCard] || {}).img;
   if (v && v !== cur && !setCardImageFromUrl(openCard, v)) toast('Paste a link that starts with https://');
 }
-function closePanel(id) { if (id === 'cardPanel') applyPendingUrl(); $('#' + id).hidden = true; if (id === 'info') $('#infoBtn').setAttribute('aria-expanded', 'false'); if (id === 'cardPanel') openCard = null; }
+function closePanel(id) { if (id === 'cardPanel') applyPendingUrl(); $('#' + id).hidden = true; if (id === 'info') $('#infoBtn').setAttribute('aria-expanded', 'false'); if (id === 'cardPanel') { openCard = null; markEditing(); } }
+/* the card whose settings are open is outlined */
+function markEditing() { $$('#cards .card.editing').forEach(c => c.classList.remove('editing')); if (openCard && els[openCard]) els[openCard].classList.add('editing'); }
 $$('[data-close]').forEach(b => b.addEventListener('click', () => closePanel(b.dataset.close)));
 document.addEventListener('pointerdown', e => {
   const t = e.target;
