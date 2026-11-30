@@ -91,7 +91,8 @@ body.lamp-on .top,body.lamp-on .tray{filter:none}
 .card .cset:hover{background:color-mix(in srgb,var(--md-secondary-container),#000 6%)}
 
 /* corner fold: a plain triangle cut, a flat flap, no shading */
-.card{clip-path:polygon(0 0,100% 0,100% calc(100% - var(--curl)),calc(100% - var(--curl)) 100%,0 100%)!important;-webkit-mask:none!important;mask:none!important}
+.card{clip-path:polygon(-24px -24px,calc(100% + 24px) -24px,calc(100% + 24px) calc(100% - var(--curl) - 24px),calc(100% - var(--curl) - 24px) calc(100% + 24px),-24px calc(100% + 24px))!important;   /* corner cut, room left around for the raised shadow */
+-webkit-mask:none!important;mask:none!important}
 .card .curl{filter:none}
 .card .curl .flap{fill:color-mix(in srgb,var(--bgc),#000 12%)}
 /* the outline would be cut with the corner: draw the fold edge instead */
@@ -251,3 +252,68 @@ sl-switch[checked]::part(thumb){transform:none}
   font:500 12px/1 var(--sl-font-sans);color:var(--md-on-secondary-container);background:var(--md-secondary-container);border:0;border-radius:8px;padding:6px 10px 6px 8px;cursor:pointer;white-space:nowrap;outline:1px solid rgb(0 0 0 / 8%)}
 .gsuggest:hover{background:color-mix(in srgb,var(--md-secondary-container),#000 6%)}
 .gsuggest sl-icon{font-size:15px}
+
+/* ===================== v4: Refactoring UI pass ===================== */
+/* 1. strings and pins rest in grey (focus mode); the hovered card's own strings light up via inline style */
+.board{--str-dim:#c9c1bf;--pin-dim:#a9a19f}
+.board.bg-leather{--str-dim:#6e6765;--pin-dim:#857d7b}
+.strings.focus path.str{stroke:var(--str-dim);transition:stroke .12s}
+.pins.focus circle{fill:var(--pin-dim)}
+
+/* 2. dead characters step back */
+.card.dead{opacity:.7}
+.card.dead:hover,.card.dead.editing{opacity:1}
+
+/* 3. far away: the role line goes, the name grows to stay readable (box size unchanged) */
+.board.far .card .rl,.board.far .card .facts{display:none}
+.board.far .card .nm{font-size:1.3em;line-height:1.15;white-space:normal;overflow-wrap:anywhere}
+
+/* 4. fewer borders: cards stand out from the board by their colour alone; chips are tonal fills */
+.card{outline:0}
+.card.editing{outline:2px solid var(--md-primary);outline-offset:-2px}
+.panel sl-radio-button::part(button){box-shadow:none;background:var(--md-surface-container-highest)}
+.panel sl-radio-button:hover::part(button){background:color-mix(in srgb,var(--md-surface-container-highest),var(--md-on-surface) var(--md-hover))}
+.panel sl-radio-button[checked]::part(button){background:var(--md-secondary-container);color:var(--md-on-secondary-container)}
+
+/* 5. one strong action in the header: Next is a plain icon that turns primary when it can move you on */
+#tlNext.ep::part(base){background:none;color:var(--md-primary)}
+#tlNext.ep::part(base):hover{background:color-mix(in srgb,transparent,var(--md-primary) var(--md-hover))}
+
+/* main characters: an accent strip on top instead of a red role line */
+.card.main{box-shadow:inset 0 4px 0 var(--md-primary)!important}
+.card.main .rl{color:var(--fg2)}
+
+/* spacing and type: 4/8 px steps, M3 sizes (title 22, section 14/500, labels 12/500, body 14, help 12) */
+.panel{padding:16px 20px 24px}
+.panel h2{font:400 22px/28px var(--sl-font-sans);margin:0}
+.panel h3{font:500 14px/20px var(--sl-font-sans);margin:0}
+.sec{gap:16px}
+.ctl{gap:12px}
+.flabel,.panel sl-radio-group::part(form-control-label),.panel sl-range::part(form-control-label){font:500 12px/16px var(--sl-font-sans);color:var(--md-on-surface-variant);margin:0 0 8px}
+.panel .tip,.panel .fine{font-size:12px;line-height:16px;margin:0}
+.panel sl-switch::part(label){font-size:14px;line-height:20px}
+.panel sl-divider{--spacing:24px}
+#cardPanel .facts li,#cpFacts li{font-size:14px;line-height:20px}
+
+/* floating bars get a hint of lift so they read as above the board */
+.top.card-surface,.tray.card-surface,.capfloat{box-shadow:0 1px 2px rgb(0 0 0 / 6%),0 2px 8px rgb(0 0 0 / 6%)!important}
+
+/* user pictures: a faint inner edge so white photos don't melt into a white card */
+.card .pht.has{position:relative}
+.card .pht.has::after{content:"";display:block!important;position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgb(0 0 0 / 10%);pointer-events:none}
+.card .pht.has img{object-fit:cover}
+
+/* settings that change the look must win over the defaults above */
+.card{border-radius:4px}
+.st-cardround .card{border-radius:14px}
+.card .pht{border-radius:2px}
+.st-rounded .card .pht{border-radius:10px}
+.st-circle .card .pht{border-radius:50%}
+.st-authentic .card:not(.note-card){box-shadow:0 1px 2px rgb(0 0 0 / 10%),0 2px 6px rgb(0 0 0 / 8%)!important}
+.st-authentic .card.main:not(.note-card){box-shadow:inset 0 4px 0 var(--md-primary),0 1px 2px rgb(0 0 0 / 10%),0 2px 6px rgb(0 0 0 / 8%)!important}
+.st-flat .card{box-shadow:none!important}
+.st-flat .card.main{box-shadow:inset 0 4px 0 var(--md-primary)!important}
+
+/* empty board */
+.boardempty{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;text-align:center;color:var(--md-on-surface-variant);font-size:14px;line-height:20px;max-width:340px;pointer-events:none}
+.boardempty b{display:block;font-size:16px;font-weight:500;color:var(--md-on-surface);margin-bottom:4px}

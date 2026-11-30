@@ -98,10 +98,12 @@
         <section class="sec"><h3>Cards</h3>
           <div class="ctl">
             <sl-radio-group id="g-style" label="Card style" size="small">
-              <sl-radio-button value="flat">Flat</sl-radio-button><sl-radio-button value="authentic">Authentic</sl-radio-button>
+              <sl-radio-button value="flat">Flat</sl-radio-button><sl-radio-button value="authentic">Raised</sl-radio-button>
             </sl-radio-group>
             <sl-switch id="sCardRound" size="small">Rounded card corners</sl-switch>
           </div>
+          <sl-switch id="sFocus" size="small">Light up a card's strings on hover</sl-switch>
+          <p class="tip">Strings rest in grey and the card under the pointer shows its own in colour. Turn off to keep every string in full colour.</p>
           <div class="field"><span class="flabel">Card colour</span><div class="sw" id="swCardBg"></div>
             <p class="tip" style="margin-top:8px">Applies to all cards and replaces colours set on individual cards.</p></div>
           <sl-range id="sCard" label="Card size" min="0.7" max="1.4" step="0.05" tooltip="none"></sl-range>
@@ -275,7 +277,7 @@
       <sl-icon-button id="nbPin" name="pin-angle" label="Keep the notebook open"></sl-icon-button>
       <sl-icon-button id="nbClose" name="x-lg" label="Close notebook"></sl-icon-button>
     </div>
-    <textarea id="nbText" spellcheck="false" placeholder="Case notes, theories, names to remember…"></textarea>
+    <textarea id="nbText" spellcheck="false" placeholder="Case notes, theories, names to remember… Your notes stay in this browser."></textarea>
   </div>
   <div class="nbtabs" id="nbTabs" role="tablist" aria-label="Notebook tabs" aria-orientation="vertical"></div>
 </section>

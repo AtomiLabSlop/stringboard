@@ -33,7 +33,13 @@
 <p class="tag">A spoiler-safe detective board for characters and plot. Tell us where you are, and we only pin up what you've already seen.</p>
 
 <div class="form card-surface">
-  <sl-radio-group id="cat" label="What are you following?" value="game" size="medium">
+  <div class="catcards" role="radiogroup" aria-labelledby="catLbl"><span class="catlbl" id="catLbl">What are you following?</span>
+    <button type="button" role="radio" data-v="game"><sl-icon name="sports_esports"></sl-icon><b>Games</b><small data-ex="game"></small></button>
+    <button type="button" role="radio" data-v="series"><sl-icon name="tv"></sl-icon><b>TV series</b><small data-ex="series"></small></button>
+    <button type="button" role="radio" data-v="movie"><sl-icon name="movie"></sl-icon><b>Movies</b><small data-ex="movie"></small></button>
+    <button type="button" role="radio" data-v="book"><sl-icon name="menu_book"></sl-icon><b>Books</b><small data-ex="book"></small></button>
+  </div>
+  <sl-radio-group id="cat" label="What are you following?" value="game" size="medium" hidden>
     <sl-radio-button value="game">Games</sl-radio-button><sl-radio-button value="series">TV series</sl-radio-button><sl-radio-button value="movie">Movies</sl-radio-button><sl-radio-button value="book">Books</sl-radio-button>
   </sl-radio-group>
   <sl-select id="game" label="Title" placeholder="Choose a title…" size="medium"></sl-select>
@@ -64,7 +70,7 @@
   </div>
 
   <div class="row">
-    <sl-button id="reset" size="medium" outline>Reset fields</sl-button>
+    <sl-button id="reset" size="medium" variant="text">Reset fields</sl-button>
     <sl-button id="start" variant="primary" size="medium" disabled>Start</sl-button>
   </div>
 </div>
@@ -131,6 +137,11 @@ customElements.whenDefined('sl-option').then(()=>game.updateComplete).then(()=>{
 }
 document.querySelectorAll('a.voteLink').forEach(a=>a.addEventListener('click',()=>{a.href='vote.html?cat='+$('#cat').value}));
 $('#cat').addEventListener('sl-change',fillTitles);
+// category cards stand in for the radio group: same value, an icon and an example title each
+const syncCats=()=>document.querySelectorAll('.catcards button').forEach(b=>{const on=b.dataset.v===($('#cat').value||'game');b.classList.toggle('on',on);b.setAttribute('aria-checked',on)});
+document.querySelectorAll('.catcards button').forEach(b=>b.addEventListener('click',()=>{$('#cat').value=b.dataset.v;$('#cat').dispatchEvent(new CustomEvent('sl-change'));syncCats()}));
+document.querySelectorAll('.catcards small').forEach(e=>{const t=CAT.titles.find(x=>x.type===e.dataset.ex&&x.status!=='soon');e.textContent=t?t.title.replace(/ \(.*\)$/,''):''});
+$('#cat').addEventListener('sl-change',syncCats);syncCats();
 fillTitles();
 game.addEventListener('sl-change',async()=>{
   S=null;SB.applyBackground(null);$('#soonPick').classList.add('hidden');update();
@@ -157,7 +168,7 @@ game.addEventListener('sl-change',async()=>{
 $('#check').addEventListener('click',async()=>{const b=$('#check');b.loading=true;await runCheck();b.loading=false});
 ch.addEventListener('sl-input',update);part.addEventListener('sl-change',update);last.addEventListener('sl-input',update);all.addEventListener('sl-change',update);
 ch.addEventListener('keydown',e=>{if(e.key==='Enter')start.click()});
-$('#reset').addEventListener('click',()=>{SB.applyBackground(null);$('#cat').value='game';fillTitles();game.value='';ch.value='';last.value='';all.checked=false;S=null;$('#cont').classList.add('hidden');update();game.focus()});
+$('#reset').addEventListener('click',()=>{SB.applyBackground(null);$('#cat').value='game';syncCats();fillTitles();game.value='';ch.value='';last.value='';all.checked=false;S=null;$('#cont').classList.add('hidden');update();game.focus()});
 function go(now,reveal){
   const g=game.value,st=SB.getState(g);
   st.now=now;st.nowCh=S.steps[now]?S.steps[now].ch:null;st.reveal=!!reveal;st.chapter=reveal?SB.maxChapter(S):Math.min(chNum(),SB.maxChapter(S));st.type=SB.typeOf(S);

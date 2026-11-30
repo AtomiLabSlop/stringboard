@@ -9,7 +9,7 @@ const COL_NAME = { red: 'Red', yellow: 'Amber', green: 'Green', blue: 'Blue', wh
 const LINE = 'rgba(123,118,117,.55)'; // clear line: a faint see-through grey, strings only
 const CARD_BG = { white: '#ffffff', cream: '#efe6e5', tan: '#ffdad6', sage: '#ffdea3', slate: '#d1e4ff', black: '#332f2f' };   // keys kept for saved boards
 const CARD_BG_NAME = { default: 'Default', white: 'White', cream: 'Neutral', tan: 'Red tint', sage: 'Amber tint', slate: 'Blue tint', black: 'Dark' };
-const DEF = { cardSize: 1, imgSize: 1, shape: 'rect', rounded: false, cardRounded: false, style: 'authentic', font: 'sans', fontSize: 1, tilt: 3, bg: 'cork', frame: 'white', strColor: 'red', tension: .25, pinColor: 'red', penColor: 'red', penSize: 'fine', cardBg: null, lamp: false, strW: 'normal', strSee: false, couples: true, kids: true, facts: 'back', grpShow: 'hover' };
+const DEF = { cardSize: 1, imgSize: 1, shape: 'rect', rounded: false, cardRounded: false, style: 'authentic', font: 'sans', fontSize: 1, tilt: 3, bg: 'cork', frame: 'white', strColor: 'red', tension: .25, pinColor: 'red', penColor: 'red', penSize: 'fine', cardBg: null, lamp: false, strW: 'normal', strSee: false, couples: true, kids: true, facts: 'back', grpShow: 'hover', strFocus: true };
 const STR_W = { thin: 1.3, normal: 2, thick: 3.2 };
 
 let IMGS = {};
@@ -90,7 +90,7 @@ function buildCards() {
 }
 const byId = id => S.chars.find(c => c.id === id);
 /* red cross for characters who died, a little wider than the photo */
-const XSVG = `<svg class="xx" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#b91d20" stroke-width="6" stroke-linecap="round"><path d="M6 6 L94 94"/><path d="M94 6 L6 94"/></g></svg>`;
+const XSVG = `<svg class="xx" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#625d5c" stroke-width="3.5" stroke-linecap="round"><path d="M6 6 L94 94"/><path d="M94 6 L6 94"/></g></svg>`;
 const flipped = new Set(), expanded = new Set();
 /* turning a card over: the whole corner square counts, including the cut-out hole where the pointer would otherwise hit the board */
 document.addEventListener('pointerdown', e => {
@@ -108,8 +108,8 @@ document.addEventListener('pointerdown', e => {
 let cornerTap = 0;
 /* the lifted corner leaves a hole the pointer falls through; keep the card "hot" while the pointer is anywhere inside its box */
 function hotCard(d) {
-  if (d.classList.contains('hot')) return; d.classList.add('hot');
-  const off = e => { const r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) { d.classList.remove('hot'); document.removeEventListener('pointermove', off); } };
+  if (d.classList.contains('hot')) return; d.classList.add('hot'); lightStrings(d.dataset.id);
+  const off = e => { const r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) { d.classList.remove('hot'); if (litId === d.dataset.id) lightStrings(null); document.removeEventListener('pointermove', off); } };
   document.addEventListener('pointermove', off);
 }          // view-only: which cards are turned over / opened up
 const factsMode = id => (st.cards[id] || {}).facts || st.set.facts;
@@ -281,13 +281,17 @@ function applySettings() {
   if (s.bg === 'map' && !hasMap) s.bg = 'cork';
   board.className = 'board bg-' + s.bg;
   $('#frame').className = 'frame f-' + s.frame;
-  document.body.classList.toggle('lamp-on', s.lamp);
+  s.lamp = false; document.body.classList.toggle('lamp-on', false);
   $('#lampBtn').checked = s.lamp;
   $('#pen').style.setProperty('--pc', COL[s.penColor]);
   renderCards(); renderNotes(); renderInk();
 }
 function renderCards() {
   const s = st.set;
+  // nothing pinned up yet (very start of a story): say so instead of an empty board
+  let empty = $('#boardEmpty'); if (!empty) { empty = document.createElement('div'); empty.id = 'boardEmpty'; empty.className = 'boardempty';
+    empty.innerHTML = '<b>Nothing pinned up yet</b>Move on in the story with the arrow next to the slider, or press Update progress.'; board.append(empty); }
+  empty.hidden = S.chars.some(c => c.a <= view);
   S.chars.forEach(c => {
     const d = els[c.id], cu = st.cards[c.id] || {}, vis = c.a <= view;
     d.hidden = !vis; if (!vis) return;
@@ -347,7 +351,7 @@ function renderStrings() {
     if (pairs.has([a, b].sort().join('|'))) { pins.add(a); pins.add(b); return; } // couples sit together, no string
     const [x1, y1] = pinOf(a), [x2, y2] = pinOf(b), len = Math.hypot(x2 - x1, y2 - y1);
     const sag = s.tension * len * .28, d = `M${x1} ${y1} Q${(x1 + x2) / 2} ${(y1 + y2) / 2 + sag} ${x2} ${y2}`;
-    out += `<path d="${d}" fill="none" stroke="${col}" stroke-width="${base}" stroke-linecap="round" opacity="${line ? 1 : .94}"/>`;
+    out += `<path class="str" data-a="${a}" data-b="${b}" d="${d}" fill="none" stroke="${col}" stroke-width="${base}" stroke-linecap="round" opacity="${line ? 1 : .94}"/>`;
     pins.add(a); pins.add(b);
   });
   // see-through: where a string crosses a card, it fades so the card shows through
@@ -362,8 +366,19 @@ function renderStrings() {
   }
   S.chars.forEach(c => { if (c.a <= view) pins.add(c.id); });
   const pc = COL[s.pinColor]; let pout = '';
-  pins.forEach(id => { const [x, y] = pinOf(id); pout += `<circle cx="${x}" cy="${y}" r="6" fill="${pc}"/>`; });   // flat pin
-  strSvg.innerHTML = out; pinSvg.innerHTML = pout; drawGroups();
+  pins.forEach(id => { const [x, y] = pinOf(id); pout += `<circle data-id="${id}" cx="${x}" cy="${y}" r="6" fill="${pc}"/>`; });   // flat pin
+  strSvg.innerHTML = out; pinSvg.innerHTML = pout;
+  strSvg.classList.toggle('focus', !!s.strFocus); pinSvg.classList.toggle('focus', !!s.strFocus); lightStrings(litId);
+  drawGroups();
+}
+/* focus mode: strings and pins rest in a quiet grey; the card under the pointer lights up its own strings (colour + width) */
+let litId = null;
+function lightStrings(id) {
+  litId = id; const s = st.set; if (!s.strFocus) return;
+  const col = s.strColor === 'line' ? LINE : COL[s.strColor], w = (STR_W[s.strW] || 2) * 1.5, on = new Set(id ? [id] : []);
+  strSvg.querySelectorAll('path.str').forEach(p => { const hit = id && (p.dataset.a === id || p.dataset.b === id);
+    p.classList.toggle('lit', !!hit); p.style.stroke = hit ? col : ''; p.style.strokeWidth = hit ? w : ''; if (hit) { on.add(p.dataset.a); on.add(p.dataset.b); } });
+  pinSvg.querySelectorAll('circle').forEach(c => { c.style.fill = on.has(c.dataset.id) ? COL[s.pinColor] : ''; });
 }
 function renderTimeline() {
   const tl = $('#tl'); tl.max = st.now; tl.value = view;
@@ -489,6 +504,7 @@ function layout() {
   $('#mapStage').style.transform = stage.style.transform; // the map sits under the lamp's shading, so it darkens like the board
   $('#zPct').textContent = Math.round(zoom * 100) + '%';
   board.classList.toggle('zoomed', zoom > 1);
+  board.classList.toggle('far', scale * st.set.cardSize * st.set.fontSize < .68);   // text would be under ~9px: cards show just the name, bigger
 }
 function zoomTo(z, cx, cy) {
   const r = board.getBoundingClientRect();
@@ -724,7 +740,7 @@ function syncSettings() {
   $('#sCardRound').checked = s.cardRounded;
   $('#sRound').checked = s.rounded; $('#sRound').disabled = s.shape === 'circle';
   ['shape', 'style', 'font', 'bg', 'frame', 'strW', 'facts', 'grpShow'].forEach(k => { $('#g-' + k).value = s[k]; });
-  $('#sSee').checked = s.strSee; $('#sCouples').checked = s.couples; $('#sKids').checked = s.kids;
+  $('#sSee').checked = s.strSee; $('#sFocus').checked = !!s.strFocus; $('#sCouples').checked = s.couples; $('#sKids').checked = s.kids;
   const cb = $('#swCardBg'); cb.innerHTML = '';
   Object.entries({ default: null, ...CARD_BG }).forEach(([k, v]) => {
     const b = document.createElement('button'); b.type = 'button';
@@ -751,6 +767,7 @@ $('#g-facts').addEventListener('sl-change', e => {             // board-wide cho
   if (e.target.value !== 'back') toast('Cards grew taller and may overlap. Tidy them up?', 'Tidy up', arrangeAll);
 });
 $('#sSee').addEventListener('sl-change', e => { st.set.strSee = e.target.checked; save(); renderStrings(); });
+$('#sFocus').addEventListener('sl-change', e => { st.set.strFocus = e.target.checked; save(); renderStrings(); });
 $('#sCouples').addEventListener('sl-change', e => { st.set.couples = e.target.checked; save(); renderStrings(); if (e.target.checked) toast('Couples will sit together. Arrange the board now?', 'Auto-arrange', arrangeAll); });
 $('#sKids').addEventListener('sl-change', e => { st.set.kids = e.target.checked; save(); renderStrings(); if (e.target.checked) toast('Children will sit with a parent. Arrange the board now?', 'Auto-arrange', arrangeAll); });
 $('#infoBtn').addEventListener('click', () => {
