@@ -158,6 +158,12 @@ function stackOf(id) {
   for (let k = 0; k < out.length; k++) { const A = cardBox(out[k]); all.forEach(o => { if (!out.includes(o) && boxesTouch(A, cardBox(o))) out.push(o); }); }
   return out;
 }
+/* piles: groups of 2+ visible cards that overlap each other, even a little */
+function piles() {
+  const ids = S.chars.map(c => c.id).filter(shown), done = new Set(), out = [];
+  ids.forEach(id => { if (done.has(id)) return; const s = stackOf(id); s.forEach(x => done.add(x)); if (s.length > 1) out.push(s); });
+  return out;
+}
 const groupIdx = id => (st.groups || []).findIndex(g => g.includes(id));
 /* groups as they show at this point of the story: only cards already on the board, and only if 2+ of them are */
 const visGroups = (v = view) => (st.groups || []).map(g => g.filter(id => byId(id) && byId(id).a <= v)).filter(g => g.length > 1);
@@ -220,6 +226,18 @@ function drawGroups() {
     el.querySelector('.gmod').title = mod ? 'Lock the cards in place again' : 'Move these cards one by one';
     el.querySelector('.gun').hidden = !g.user;
     el.querySelector('.glook').title = 'Showing: ' + GRP_SHOW_NAME[show].toLowerCase() + '. Click to change.';
+  });
+  // semi-automatic grouping: any pile of overlapping cards that isn't one group yet gets a Group button at its top-right corner
+  if (!mode) piles().forEach(ids => {
+    if (sets.some(g => ids.every(id => g.ids.includes(id)))) return;
+    const key = 'p:' + ids.slice().sort().join(','); seen.add(key);
+    let b = grpLayer.querySelector(`[data-key="${key}"]`);
+    if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'gsuggest'; b.dataset.key = key; b.title = 'Make these cards a group';
+      b.innerHTML = '<sl-icon name="group_work"></sl-icon>Group';
+      b.addEventListener('pointerdown', e => e.stopPropagation());
+      b.addEventListener('click', e => { e.stopPropagation(); setGroup(b.dataset.key.slice(2).split(',')[0], true); toast('Cards grouped. They move together now.', 'Undo', undo); });
+      grpLayer.append(b); }
+    const r = groupRect(ids); Object.assign(b.style, { left: (r.x + r.w) + 'px', top: r.y + 'px' });
   });
   [...grpLayer.children, ...grpFill.children].forEach(el => { if (!seen.has(el.dataset.key)) el.remove(); });
 }

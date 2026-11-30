@@ -246,3 +246,8 @@ sl-switch[checked]::part(thumb){transform:none}
 /* buttons show whenever the pointer is at the group; 'bare' = the on-hover look previewed as it is when not hovered */
 .grpbox.tools .gtools{display:flex}
 .grpbox.bare .gline{display:none}
+/* Group suggestion on a pile of overlapping cards: a small tonal chip at the pile's top-right corner */
+.gsuggest{position:absolute;pointer-events:auto;display:flex;align-items:center;gap:5px;transform:translate(-100%,-50%) scale(var(--inv,1));transform-origin:100% 50%;
+  font:500 12px/1 var(--sl-font-sans);color:var(--md-on-secondary-container);background:var(--md-secondary-container);border:0;border-radius:8px;padding:6px 10px 6px 8px;cursor:pointer;white-space:nowrap;outline:1px solid rgb(0 0 0 / 8%)}
+.gsuggest:hover{background:color-mix(in srgb,var(--md-secondary-container),#000 6%)}
+.gsuggest sl-icon{font-size:15px}
