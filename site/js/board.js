@@ -594,22 +594,22 @@ function openCardPanel(id) {
   placeCardPanel(id);
 }
 /* Put the card panel on whichever side of the board has room, so it never covers the card itself. */
+/* card settings always dock on the right, like every other panel; if the card would end up under it,
+   the view glides left just enough to keep the card in sight */
+let panAnim = 0;
 function placeCardPanel(id) {
   const p = $('#cardPanel'), d = els[id];
   if (!d || d.hidden) { closePanel('cardPanel'); return; }
-  const br = board.getBoundingClientRect(), cr = d.getBoundingClientRect(), m = 8, W = Math.min(340, br.width - 2 * m);
-  const sp = { right: br.right - cr.right, left: cr.left - br.left, bottom: br.bottom - cr.bottom, top: cr.top - br.top };
-  Object.assign(p.style, { left: 'auto', right: 'auto', top: 'auto', bottom: 'auto', width: 'auto', height: 'auto' });
-  let side = sp.right >= W + 2 * m ? 'right' : sp.left >= W + 2 * m ? 'left' : null;
-  if (!side) side = Object.entries({ right: sp.right * br.height, left: sp.left * br.height, bottom: sp.bottom * br.width, top: sp.top * br.width }).sort((a, b) => b[1] - a[1])[0][0];
-  if (side === 'right' || side === 'left') {
-    const w = Math.min(W, sp[side] - 2 * m);
-    Object.assign(p.style, { [side]: m + 'px', top: m + 'px', bottom: m + 'px', width: Math.max(w, 160) + 'px' });
-  } else {
-    Object.assign(p.style, { left: m + 'px', right: m + 'px' });
-    if (side === 'bottom') Object.assign(p.style, { top: (cr.bottom - br.top + m) + 'px', bottom: m + 'px' });
-    else Object.assign(p.style, { top: m + 'px', bottom: (br.bottom - cr.top + m) + 'px' });
-  }
+  Object.assign(p.style, { left: '', right: '', top: '', bottom: '', width: '', height: '' });
+  requestAnimationFrame(() => {
+    const pr = p.getBoundingClientRect(), cr = d.getBoundingClientRect(), br = board.getBoundingClientRect(), gap = 24;
+    const over = cr.right - (pr.left - gap); if (over <= 0) return;
+    const shift = Math.min(over, cr.left - br.left - gap); if (shift <= 0) return;   // never push the card off the left edge
+    const x0 = pan.x, t0 = performance.now(), D = 320, run = ++panAnim;
+    const step = now => { if (run !== panAnim) return; const k = Math.min(1, (now - t0) / D), e = 1 - (1 - k) ** 3;
+      pan.x = x0 - shift * e; layout(); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  });
 }
 $$('#cpImg sl-button').forEach(b => b.addEventListener('click', () => {
   const id = openCard, v = b.dataset.v; if (!id) return;
