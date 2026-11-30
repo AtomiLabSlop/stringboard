@@ -239,6 +239,7 @@ board.addEventListener('pointermove', e => {
   rigidSets().forEach(g => { if (hit || g.ids.filter(shown).length < 2) return; const r = groupRect(g.ids);
     if (v.x >= r.x && v.x <= r.x + r.w && v.y >= r.y - top && v.y <= r.y + r.h) hit = g.key; });
   if (hit !== hoverKey) { hoverKey = hit; drawGroups(); }
+  board.classList.toggle('ongroup', !!hit && !e.target.closest('.card,.note'));   // grab cursor inside an outline
 });
 board.addEventListener('pointerleave', () => { hoverKey = null; drawGroups(); });
 board.addEventListener('wheel', () => requestAnimationFrame(drawGroups), { passive: true });
@@ -506,6 +507,25 @@ board.addEventListener('wheel', e => {
   const dy = Math.max(-60, Math.min(60, e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY));
   zoomTo(zoom * Math.exp(-dy * .0035), e.clientX, e.clientY);
 }, { passive: false });
+/* a group or family can be grabbed anywhere inside its outline, not only on a card */
+function groupAt(e) {
+  const v = toVirtual(e);
+  return rigidSets().find(g => { if (g.ids.filter(shown).length < 2) return false; const r = groupRect(g.ids); return v.x >= r.x && v.x <= r.x + r.w && v.y >= r.y && v.y <= r.y + r.h; });
+}
+board.addEventListener('pointerdown', e => {
+  if (mode || e.button > 0 || e.target.closest('.card,.note,.panel,#noteBar,.zoom,.grpbox,.capfloat')) return;
+  const g = groupAt(e); if (!g) return;
+  e.preventDefault(); e.stopImmediatePropagation();
+  const ids = g.ids.filter(shown), start = toVirtual(e), from = {}; let moved = false;
+  ids.forEach(id => { const b = cardBox(id); from[id] = { x: b.x, y: b.y }; });
+  const mv = ev => { const v = toVirtual(ev), dx = Math.round(v.x - start.x), dy = Math.round(v.y - start.y);
+    if (!moved && Math.hypot(dx, dy) * scale < 4) return; moved = true; board.classList.add('grouping');
+    ids.forEach(id => { const n = { x: from[id].x + dx, y: from[id].y + dy }; st.pos[id] = n; els[id].style.left = n.x + 'px'; els[id].style.top = n.y + 'px'; });
+    renderStrings(); };
+  const up = () => { board.removeEventListener('pointermove', mv); board.removeEventListener('pointerup', up); board.removeEventListener('pointercancel', up);
+    board.classList.remove('grouping'); if (moved) { save(); clearTimeout(hist.t); commitHist(); } };
+  board.setPointerCapture(e.pointerId); board.addEventListener('pointermove', mv); board.addEventListener('pointerup', up); board.addEventListener('pointercancel', up);
+});
 /* drag the empty board to pan */
 board.addEventListener('pointerdown', e => {
   if (mode || e.button > 0 || e.target.closest('.card,.note,.panel,#noteBar,.zoom,.grpbox')) return;

@@ -238,3 +238,6 @@ sl-switch[checked]::part(thumb){transform:none}
 .panel sl-radio-button{margin:0!important}
 /* no picture yet: the photo area is plain white */
 .card .pht:not(.has){background:#fff}
+/* inside a group's outline the board shows it can be grabbed */
+.board.ongroup{cursor:grab}
+.board.grouping,.board.grouping *{cursor:grabbing!important}
