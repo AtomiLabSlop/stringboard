@@ -1,0 +1,36 @@
+name: Deploy M3 preview to atomilab.fi/stringboard/m3
+
+on:
+  push:
+    branches: [m3]
+  workflow_dispatch:
+
+concurrency:
+  group: ftp-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get latest code
+        uses: actions/checkout@v6
+
+      - name: Stamp asset versions (cache busting)
+        run: sed -i "s/__V__/${GITHUB_SHA::7}/g" site/*.html
+
+      # the preview shares the live vote API (and its data folder outside the web root)
+      - name: Use the live vote API
+        run: |
+          rm -rf site/api
+          sed -i "s#const API='api/vote.php'#const API='../api/vote.php'#" site/vote.html
+
+      - name: Upload via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          local-dir: ./site/
+          server-dir: ${{ vars.FTP_SERVER_DIR || 'httpdocs/stringboard/' }}m3/

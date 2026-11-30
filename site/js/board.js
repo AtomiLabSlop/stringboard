@@ -8,7 +8,7 @@ const COL = { red: '#9b2423', yellow: '#b98b2e', green: '#4f5d3a', blue: '#2b456
 const COL_NAME = { red: 'Oxblood', yellow: 'Ochre', green: 'Olive', blue: 'Ink blue', white: 'Bone', black: 'Graphite', line: 'Fishing line' };
 const LINE = 'rgba(226,232,236,.55)'; // fishing line: clear nylon, strings only
 const CARD_BG = { white: '#f5f2eb', cream: '#e9dfcb', tan: '#b49873', sage: '#a7ae9a', slate: '#3e4247', black: '#1d1c1a' };
-const DEF = { cardSize: 1, imgSize: 1, shape: 'rect', rounded: false, cardRounded: false, style: 'authentic', font: 'sans', fontSize: 1, tilt: 3, bg: 'cork', frame: 'darkwood', strColor: 'red', tension: .25, pinColor: 'red', penColor: 'red', penSize: 'fine', cardBg: null, lamp: false, strW: 'normal', strSee: false, couples: true, kids: true, facts: 'back', grpShow: 'hover' };
+const DEF = { cardSize: 1, imgSize: 1, shape: 'rect', rounded: false, cardRounded: false, style: 'authentic', font: 'sans', fontSize: 1, tilt: 3, bg: 'cork', frame: 'white', strColor: 'red', tension: .25, pinColor: 'red', penColor: 'red', penSize: 'fine', cardBg: null, lamp: false, strW: 'normal', strSee: false, couples: true, kids: true, facts: 'back', grpShow: 'hover' };
 const STR_W = { thin: 1.3, normal: 2, thick: 3.2 };
 
 let IMGS = {};
@@ -74,9 +74,7 @@ function buildCards() {
     d.dataset.id = c.id; d.tabIndex = 0; d.setAttribute('role', 'button');
     d.innerHTML = `<div class="phw"><div class="pht">${sil(c)}<img alt="" referrerpolicy="no-referrer" draggable="false"></div>${XSVG}</div><div class="nm"></div><div class="rl"></div><div class="ex"></div><ul class="cf"></ul>` +
       `<div class="back"><div class="bn"></div><ul class="bf"></ul></div><svg class="cink" aria-hidden="true"></svg>` +
-      `<svg class="curl" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="cg-${c.id}" x1=".66" y1=".66" x2=".18" y2=".18">` +
-      `<stop offset="0" class="s0"/><stop offset=".12" class="s1"/><stop offset=".42" class="s2"/><stop offset=".78" class="s3"/><stop offset="1" class="s4"/></linearGradient></defs>` +
-      `<path d="M100 0 C82 36 36 66 -16 84 Q-8 95 0 100 Q70 70 100 0Z" fill="url(#cg-${c.id})"/><path d="M100 0 Q70 70 0 100" fill="none" stroke="rgba(0,0,0,.12)" stroke-width="1"/></svg>` +
+      `<svg class="curl" viewBox="0 0 100 100" aria-hidden="true"><path d="M100 0 L0 0 L0 100Z" class="flap"/></svg>` +
       `<button class="corner" type="button" tabindex="-1" aria-label="Turn card over"></button><button class="cset" type="button" tabindex="-1" aria-label="Card settings"><sl-icon name="gear"></sl-icon></button>`;
     d.querySelector('.cset').addEventListener('click', e => { e.stopPropagation(); openCardPanel(c.id); });
     d.addEventListener('pointerenter', () => hotCard(d));
@@ -90,8 +88,8 @@ function buildCards() {
   });
 }
 const byId = id => S.chars.find(c => c.id === id);
-/* hand-drawn red cross for characters who died, a little wider than the photo */
-const XSVG = `<svg class="xx" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g filter="url(#inkRough)" fill="none" stroke="#a8201a" stroke-width="7.5" stroke-linecap="round" opacity=".92"><path d="M4 7 C30 32 62 66 97 94"/><path d="M95 5 C68 34 40 60 6 96"/><path d="M12 14 C34 36 58 60 88 86" stroke-width="3" opacity=".5"/></g></svg>`;
+/* red cross for characters who died, a little wider than the photo */
+const XSVG = `<svg class="xx" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#b91d20" stroke-width="6" stroke-linecap="round"><path d="M6 6 L94 94"/><path d="M94 6 L6 94"/></g></svg>`;
 const flipped = new Set(), expanded = new Set();
 /* turning a card over: the whole corner square counts, including the cut-out hole where the pointer would otherwise hit the board */
 document.addEventListener('pointerdown', e => {
@@ -334,7 +332,6 @@ function renderStrings() {
     const [x1, y1] = pinOf(a), [x2, y2] = pinOf(b), len = Math.hypot(x2 - x1, y2 - y1);
     const sag = s.tension * len * .28, d = `M${x1} ${y1} Q${(x1 + x2) / 2} ${(y1 + y2) / 2 + sag} ${x2} ${y2}`;
     out += `<path d="${d}" fill="none" stroke="${col}" stroke-width="${base}" stroke-linecap="round" opacity="${line ? 1 : .94}"/>`;
-    if (line) out += `<path d="${d}" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="${Math.max(.6, base * .3)}" stroke-linecap="round" transform="translate(-.4 -.5)"/>`;
     pins.add(a); pins.add(b);
   });
   // see-through: where a string crosses a card, it fades so the card shows through
@@ -349,7 +346,7 @@ function renderStrings() {
   }
   S.chars.forEach(c => { if (c.a <= view) pins.add(c.id); });
   const pc = COL[s.pinColor]; let pout = '';
-  pins.forEach(id => { const [x, y] = pinOf(id); pout += `<circle cx="${x + 1.5}" cy="${y + 2.5}" r="6" fill="rgba(0,0,0,.35)"/><circle cx="${x}" cy="${y}" r="6.5" fill="${pc}" stroke="rgba(0,0,0,.45)" stroke-width="1"/><circle cx="${x - 2}" cy="${y - 2}" r="2" fill="rgba(255,255,255,.65)"/>`; });
+  pins.forEach(id => { const [x, y] = pinOf(id); pout += `<circle cx="${x}" cy="${y}" r="6" fill="${pc}"/>`; });   // flat pin
   strSvg.innerHTML = out; pinSvg.innerHTML = pout; drawGroups();
 }
 function renderTimeline() {
@@ -986,11 +983,11 @@ function strokeSvg(s, k, w) {
   const mult = PEN_W[s.w] || 1, sw = w * mult, col = COL[s.c];
   if (mult >= 2) {
     const d = smoothD(s.p, k);
-    return `<g opacity=".88" filter="url(#inkRough)"><path d="${d}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="butt" stroke-linejoin="round"/>` +
+    return `<g opacity=".9"><path d="${d}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="butt" stroke-linejoin="round"/>` +
       `<path d="${d}" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="${sw * .35}" stroke-linecap="butt" stroke-linejoin="round"/></g>`;
   }
   const a = s.p[0], b = s.p[s.p.length - 1];
-  return `<g opacity=".88" filter="url(#inkRough)"><path d="${smoothD(s.p, k)}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"/>` +
+  return `<g opacity=".9"><path d="${smoothD(s.p, k)}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"/>` +
     `<circle cx="${a[0] * k}" cy="${a[1] * k}" r="${sw / 2}" fill="${col}"/><circle cx="${b[0] * k}" cy="${b[1] * k}" r="${sw / 2}" fill="${col}"/></g>`;
 }
 function renderInk() { ink.innerHTML = st.ink.map(s => strokeSvg(s, 1, 4)).join(''); }
