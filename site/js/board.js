@@ -900,7 +900,9 @@ $('#tl').addEventListener('sl-input', e => { view = +e.target.value; renderTimel
 $('#updBtn').addEventListener('click', () => {
   const ty = SB.typeOf(S), U = SB.unitsOf(S), cur = S.steps[st.now].ch; $('#uCh').label = U.label; $('#uCh').placeholder = U.placeholder; $('#uProg').hidden = true;
   $('#uPart').hidden = !SB.isSaga(S);
-  if (SB.isSaga(S)) { const up = $('#uPart'); up.label = U.partLabel; up.innerHTML = ''; S.parts.forEach((p, i) => { const o = document.createElement('sl-option'); o.value = String(i + 1); o.textContent = p.n; up.append(o); }); up.value = String(Math.floor(cur / 1000)); }
+  if (SB.isSaga(S)) { const up = $('#uPart'); up.label = U.partLabel; up.innerHTML = ''; S.parts.forEach((p, i) => { const o = document.createElement('sl-option'); o.value = String(i + 1); o.textContent = p.n; up.append(o); });
+    // the options have to exist before the value can be picked, otherwise the field stays empty
+    customElements.whenDefined('sl-option').then(() => up.updateComplete).then(() => { up.value = String(Math.floor(cur / 1000)); }); }
   $('#uCh').value = SB.isSaga(S) ? String(cur % 1000) : SB.fmtPos(ty, cur); $('#uTxt').value = ''; $('#uMsg').textContent = ''; $('#uMsg').className = 'status'; $('#upd').show(); });
 $('#uCancel').addEventListener('click', () => $('#upd').hide());
 $('#uGo').addEventListener('click', async () => {
