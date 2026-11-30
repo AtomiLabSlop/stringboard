@@ -243,3 +243,6 @@ sl-switch[checked]::part(thumb){transform:none}
 .board.grouping,.board.grouping *{cursor:grabbing!important}
 /* the card whose settings are open */
 .card.editing{outline:2px solid var(--md-primary);outline-offset:-2px}   /* inside the edge: the corner clip would cut an outer ring */
+/* buttons show whenever the pointer is at the group; 'bare' = the on-hover look previewed as it is when not hovered */
+.grpbox.tools .gtools{display:flex}
+.grpbox.bare .gline{display:none}

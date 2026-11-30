@@ -170,7 +170,7 @@ function rigidSets(v = view) {
   return Object.values(sets).filter(ids => ids.length > 1).map(ids => ({ ids, key: ids.slice().sort().join(','),
     user: vg.some(g => g.some(x => ids.includes(x))), fam: bonds.some(({ a }) => ids.includes(a)) }));
 }
-var modifyKey = null, hoverKey = null, grpLayer = null, grpFill = null;   // var: used by renders that can run before this point
+var modifyKey = null, hoverKey = null, grpLayer = null, grpFill = null, lookPreview = null;   // lookPreview: pointer spot after the look button was clicked   // var: used by renders that can run before this point
 function moveGroup(id, np) {
   const set = rigidSets().find(g => g.ids.includes(id)); if (!set || set.key === modifyKey) return;   // in Modify, cards move one by one
   const c = byId(id), old = st.pos[id] || { x: c.x, y: c.y }, dx = np.x - old.x, dy = np.y - old.y; if (!dx && !dy) return;
@@ -205,14 +205,16 @@ function drawGroups() {
       el.querySelector('.gmod').addEventListener('click', e => { e.stopPropagation(); toggleModify(g.key); });
       el.querySelector('.gun').addEventListener('click', e => { e.stopPropagation(); ungroup(el.dataset.key); });
       el.querySelector('.glook').addEventListener('click', e => { e.stopPropagation();
-        st.set.grpShow = GRP_SHOW[(GRP_SHOW.indexOf(st.set.grpShow || 'hover') + 1) % 3]; save(); syncSettings(); drawGroups(); toast(GRP_SHOW_NAME[st.set.grpShow] + '.'); });
+        st.set.grpShow = GRP_SHOW[(GRP_SHOW.indexOf(st.set.grpShow || 'hover') + 1) % 3]; lookPreview = { x: e.clientX, y: e.clientY }; save(); syncSettings(); drawGroups(); toast(GRP_SHOW_NAME[st.set.grpShow] + '.'); });
       grpLayer.append(el);
     }
-    const r = groupRect(g.ids), mod = g.key === modifyKey, hot = g.key === hoverKey || mod;
+    // right after the look button is clicked the hovered group shows the chosen look as it is when not hovered, until the pointer moves
+    const r = groupRect(g.ids), mod = g.key === modifyKey, near = g.key === hoverKey || mod, hot = near && !(lookPreview && !mod);
     let f = grpFill.querySelector(`[data-key="${g.key}"]`); if (!f) { f = document.createElement('div'); f.className = 'grpfill'; f.dataset.key = g.key; grpFill.append(f); }
     Object.assign(el.style, { left: r.x + 'px', top: r.y + 'px', width: r.w + 'px', height: r.h + 'px' }); f.style.cssText = el.style.cssText;
     f.className = 'grpfill' + (mod ? ' mod' : hot ? ' hot' : show === 'fill' ? ' on' : '');
-    el.classList.toggle('on', hot || show !== 'hover'); el.classList.toggle('hot', hot); el.classList.toggle('mod', mod);
+    el.classList.toggle('on', near || show !== 'hover'); el.classList.toggle('hot', hot); el.classList.toggle('mod', mod);
+    el.classList.toggle('tools', near); el.classList.toggle('bare', near && !hot && show === 'hover');
     el.classList.toggle('fill', show === 'fill' && !hot); el.classList.toggle('fam', g.fam && !g.user);
     el.querySelector('.gmod').innerHTML = mod ? '<sl-icon name="check-lg"></sl-icon>Done' : '<sl-icon name="arrows-move"></sl-icon>Modify';
     el.querySelector('.gmod').title = mod ? 'Lock the cards in place again' : 'Move these cards one by one';
@@ -235,6 +237,7 @@ function ungroup(key) {
 }
 board.addEventListener('pointermove', e => {
   if (e.buttons) return;                                               // dragging: renderStrings keeps the outlines in step
+  if (lookPreview && Math.hypot(e.clientX - lookPreview.x, e.clientY - lookPreview.y) > 4) { lookPreview = null; drawGroups(); }
   const v = toVirtual(e), top = 34 / scale; let hit = null;
   rigidSets().forEach(g => { if (hit || g.ids.filter(shown).length < 2) return; const r = groupRect(g.ids);
     if (v.x >= r.x && v.x <= r.x + r.w && v.y >= r.y - top && v.y <= r.y + r.h) hit = g.key; });
