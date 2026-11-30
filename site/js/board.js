@@ -170,7 +170,7 @@ const visGroups = (v = view) => (st.groups || []).map(g => g.filter(id => byId(i
 /* cards that move as one: user groups and families, merged where they share a card */
 function rigidSets(v = view) {
   const root = {}, find = x => root[x] == null || root[x] === x ? x : (root[x] = find(root[x])), join = (a, b) => { root[find(a)] = find(b); };
-  const vg = visGroups(v), bonds = bondsAt(v);
+  const vg = visGroups(v), loose = new Set(st.loose || []), bonds = bondsAt(v).filter(({ a, b }) => !loose.has(a) && !loose.has(b));   // ungrouped families move freely
   vg.forEach(g => g.slice(1).forEach(x => join(g[0], x))); bonds.forEach(({ a, b }) => join(a, b));
   const sets = {}; S.chars.forEach(c => { if (c.a > v) return; const r = find(c.id); (sets[r] = sets[r] || []).push(c.id); });
   return Object.values(sets).filter(ids => ids.length > 1).map(ids => ({ ids, key: ids.slice().sort().join(','),
@@ -224,7 +224,6 @@ function drawGroups() {
     el.classList.toggle('fill', show === 'fill' && !hot); el.classList.toggle('fam', g.fam && !g.user);
     el.querySelector('.gmod').innerHTML = mod ? '<sl-icon name="check-lg"></sl-icon>Done' : '<sl-icon name="arrows-move"></sl-icon>Modify';
     el.querySelector('.gmod').title = mod ? 'Lock the cards in place again' : 'Move these cards one by one';
-    el.querySelector('.gun').hidden = !g.user;
     el.querySelector('.glook').title = 'Showing: ' + GRP_SHOW_NAME[show].toLowerCase() + '. Click to change.';
   });
   // semi-automatic grouping: any pile of overlapping cards that isn't one group yet gets a Group button at its top-right corner
@@ -235,7 +234,8 @@ function drawGroups() {
     if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'gsuggest'; b.dataset.key = key; b.title = 'Make these cards a group';
       b.innerHTML = '<sl-icon name="group_work"></sl-icon>Group';
       b.addEventListener('pointerdown', e => e.stopPropagation());
-      b.addEventListener('click', e => { e.stopPropagation(); setGroup(b.dataset.key.slice(2).split(',')[0], true); toast('Cards grouped. They move together now.', 'Undo', undo); });
+      b.addEventListener('click', e => { e.stopPropagation(); const ids = b.dataset.key.slice(2).split(',');
+        st.loose = (st.loose || []).filter(id => !ids.includes(id)); setGroup(ids[0], true); toast('Cards grouped. They move together now.', 'Undo', undo); });
       grpLayer.append(b); }
     const r = groupRect(ids); Object.assign(b.style, { left: (r.x + r.w) + 'px', top: r.y + 'px' });
   });
@@ -249,9 +249,9 @@ function toggleModify(key) {
 function ungroup(key) {
   const ids = key.split(','); if (modifyKey === key) modifyKey = null;
   st.groups = (st.groups || []).filter(g => !g.some(x => ids.includes(x))); hoverKey = null;
+  st.loose = [...new Set([...(st.loose || []), ...ids.filter(id => partnersOf(id).length)])];   // families too
   save(); renderStrings();
-  if (openCard && ids.includes(openCard)) syncGroupSwitch(openCard);
-  toast('Cards ungrouped.', 'Undo', undo);
+  toast('Cards ungrouped. They move one by one now.', 'Undo', undo);
 }
 board.addEventListener('pointermove', e => {
   if (e.buttons) return;                                               // dragging: renderStrings keeps the outlines in step
@@ -265,13 +265,6 @@ board.addEventListener('pointermove', e => {
 board.addEventListener('pointerleave', () => { hoverKey = null; drawGroups(); });
 board.addEventListener('wheel', () => requestAnimationFrame(drawGroups), { passive: true });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && modifyKey) toggleModify(modifyKey); });
-function syncGroupSwitch(id) {
-  const sw = $('#cpGroup'), inG = groupIdx(id) >= 0;
-  sw.checked = inG; sw.disabled = !inG && stackOf(id).length < 2;
-  $('#cpGroupTip').textContent = sw.disabled ? 'This card doesn’t overlap any other card. Drag it onto another card to group them.'
-    : inG ? 'Grouped cards move together; hover the group and press Modify to move them one by one. Someone tied to several of them gets one string, to the nearest card.'
-    : 'Ties together every card in this overlapping pile (' + stackOf(id).length + ' cards).';
-}
 const custom = id => (st.cards[id] = st.cards[id] || {});
 /* Stacking: cards under strings 10+, strings 500, cards over strings 600+, notes 900, pins 1000. Last moved card is highest in its layer. */
 function cardZ(id) { const i = st.order.indexOf(id); return ((st.cards[id] || {}).over ? 600 : 10) + (i < 0 ? 0 : i + 1); }
@@ -604,7 +597,7 @@ function openCardPanel(id) {
     $('#cpBg').append(b);
   });
   $('#cpLayer').value = cu.over ? 'over' : 'under';
-  $('#cpFactsMode').value = factsMode(id); syncGroupSwitch(id);
+  $('#cpFactsMode').value = factsMode(id);
   $('#cpImgWrap').hidden = !!c.note;
   const def = IMGS[id]; $('#cpCredit').hidden = !(def && def.credit && !cu.img); $('#cpCredit').textContent = def && def.credit ? 'Default image: ' + def.credit : '';
   const kind = cu.img ? (cu.img.startsWith('data:') ? 'file' : 'url') : 'default';
@@ -782,7 +775,6 @@ $('#resetAll').addEventListener('click', () => {
   requestAnimationFrame(() => { Object.assign(st.pos, arrange(visIds(st.now), { spread: 900 })); renderCards(); save(); clearTimeout(hist.t); commitHist();
     toast('Everything is back to a fresh board. Your progress stayed.', 'Undo', undo); });
 });
-$('#cpGroup').addEventListener('sl-change', e => { if (!openCard) return; setGroup(openCard, e.target.checked); syncGroupSwitch(openCard); });
 $('#cpArrange').addEventListener('click', () => { if (openCard) arrangeAround(openCard); });
 $('#clearInk').addEventListener('click', () => { const old = st.ink, oldC = st.cardInk; st.ink = []; st.cardInk = {}; save(); renderInk(); renderCards(); toast('Drawings cleared.', 'Undo', () => { st.ink = old; st.cardInk = oldC; save(); renderInk(); renderCards(); }); });
 
