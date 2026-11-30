@@ -236,3 +236,5 @@ sl-switch[checked]::part(thumb){transform:none}
 /* chips: never shaved at the edge when they wrap (Shoelace pulls grouped buttons 1px left) */
 .panel sl-radio-group::part(button-group){padding:2px;margin:-2px}
 .panel sl-radio-button{margin:0!important}
+/* no picture yet: the photo area is plain white */
+.card .pht:not(.has){background:#fff}

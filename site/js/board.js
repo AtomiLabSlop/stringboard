@@ -4,8 +4,8 @@ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAl
 const NS = 'http://www.w3.org/2000/svg';
 const GAME = new URLSearchParams(location.search).get('game') || 'gta6';
 const VW = 1100, VH = 1000;
-const COL = { red: '#b91d20', yellow: '#c08f00', green: '#386a20', blue: '#0061a4', white: '#b1aaa9', black: '#1e1b1a' };   // M3 tones
-const COL_NAME = { red: 'Red', yellow: 'Amber', green: 'Green', blue: 'Blue', white: 'Grey', black: 'Black', line: 'Clear line' };
+const COL = { red: '#d1786b', yellow: '#b78932', green: '#779a67', blue: '#6c93c4', white: '#998e8c', black: '#59504f' };   // soft M3 tones (tone 60)
+const COL_NAME = { red: 'Red', yellow: 'Amber', green: 'Green', blue: 'Blue', white: 'Grey', black: 'Dark', line: 'Clear line' };
 const LINE = 'rgba(123,118,117,.55)'; // clear line: a faint see-through grey, strings only
 const CARD_BG = { white: '#ffffff', cream: '#efe6e5', tan: '#ffdad6', sage: '#ffdea3', slate: '#d1e4ff', black: '#332f2f' };   // keys kept for saved boards
 const CARD_BG_NAME = { default: 'Default', white: 'White', cream: 'Neutral', tan: 'Red tint', sage: 'Amber tint', slate: 'Blue tint', black: 'Dark' };
@@ -1174,7 +1174,13 @@ document.addEventListener('keydown', e => {
     requestAnimationFrame(() => { const free = visIds(st.now).filter(id => !st.pos[id]);
       if (free.length) Object.assign(st.pos, arrange(free, { spread: 900 }));
       st.lay = 1; renderCards(); hist.last = snap(st); save(); requestAnimationFrame(() => $('#zFit').click()); });
-  } else requestAnimationFrame(() => requestAnimationFrame(() => $('#zFit').click()));   // the board always opens fitted to its cards
+  } else requestAnimationFrame(() => {
+    // opened before, but most cards have no place yet (e.g. new chapters): lay those out too, then fit
+    const vis = visIds(st.now), free = vis.filter(id => !st.pos[id]);
+    if (free.length && free.length >= vis.length / 2) { Object.assign(st.pos, arrange(vis, { spread: 900 })); renderCards(); hist.last = snap(st); save(); }
+    else if (free.length) { placeNew(free, st.now); renderCards(); save(); }
+    requestAnimationFrame(() => $('#zFit').click());   // the board always opens fitted to its cards
+  });
   save();
 })();
 }

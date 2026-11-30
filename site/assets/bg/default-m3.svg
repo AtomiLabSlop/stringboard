@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs><filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="140"/></filter></defs>
+  <rect width="1600" height="1000" fill="#fff8f7"/>
+  <g filter="url(#b)">
+    <circle cx="260" cy="220" r="420" fill="#ffdad6"/>
+    <circle cx="1320" cy="180" r="380" fill="#d1e4ff"/>
+    <circle cx="900" cy="860" r="440" fill="#ffdea3"/>
+    <circle cx="160" cy="900" r="320" fill="#e9ddff"/>
+    <circle cx="1480" cy="860" r="300" fill="#ffd8e4"/>
+  </g>
+</svg>
