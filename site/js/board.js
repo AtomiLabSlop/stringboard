@@ -369,25 +369,29 @@ function nextEpisode() {
 let capT = null, capPinned = false, capOpen = false;
 const capBox = $('#capBox');
 // line the box up with the slider track: same left edge, same width
-function placeCap() { const t = $('#tl').getBoundingClientRect(), p = $('.tl').getBoundingClientRect(); capBox.style.left = (t.left - p.left) + 'px'; capBox.style.width = t.width + 'px'; }
+function placeCap() {   // at the slider's width, just under the header
+  const t = $('#tl').getBoundingClientRect(), p = $('.tl').getBoundingClientRect(), h = $('.top').getBoundingClientRect();
+  capBox.style.left = (t.left - p.left) + 'px'; capBox.style.width = t.width + 'px'; capBox.style.top = (h.bottom - p.top + 6) + 'px';
+}
 addEventListener('resize', placeCap);
 function flashCap() {
   placeCap(); capBox.classList.add('on'); clearTimeout(capT);
   if (!capPinned) capT = setTimeout(() => { if (!capBox.matches(':hover')) capHide(); else flashCap(); }, 4000);
 }
-function capHide() { if (capPinned) return; capBox.classList.remove('on'); setDetails(false); }
-function setDetails(open) {
-  capOpen = open; $('#capD').hidden = !open; $('#capPin').hidden = !open; capBox.classList.toggle('open', open);
-  $('#capMore').name = open ? 'chevron-up' : 'chevron-down'; $('#capMore').label = open ? 'Hide details' : 'Show details'; $('#capMore').setAttribute('aria-expanded', open);
-  if (!open && capPinned) setPin(false);
+function capHide() { if (capPinned) return; capBox.classList.remove("on"); }
+function setDetails() {   // the whole description always shows; only the pin decides whether the box stays
+  capOpen = true; $('#capD').hidden = false; $('#capPin').hidden = false; capBox.classList.add('open');
 }
 function setPin(on) {
   capPinned = on; $('#capPin').name = on ? 'pin-fill' : 'pin-angle'; $('#capPin').label = on ? 'Let it hide again' : 'Keep this visible';
   capBox.classList.toggle('pinned', on); if (on) clearTimeout(capT); else flashCap();
 }
-$('#capMore').addEventListener('click', () => { setDetails(!capOpen); flashCap(); });
+setDetails();
+// hovering the slider shows the box; it goes again shortly after the pointer leaves (unless it's over the box or pinned)
+$('.tlrow').addEventListener('pointerenter', () => flashCap());
+$('.tlrow').addEventListener('pointerleave', () => { if (capPinned) return; clearTimeout(capT); capT = setTimeout(() => { if (!capBox.matches(':hover') && !$('.tlrow').matches(':hover')) capHide(); }, 700); });
 $('#capPin').addEventListener('click', () => setPin(!capPinned));
-capBox.addEventListener('pointerleave', () => { if (!capPinned) flashCap(); });
+capBox.addEventListener('pointerleave', () => { if (capPinned) return; clearTimeout(capT); capT = setTimeout(() => { if (!capBox.matches(':hover') && !$('.tlrow').matches(':hover')) capHide(); }, 700); });
 function stepTo(v) { v = Math.max(0, Math.min(st.now, v)); if (v === view) return; view = v; renderTimeline(); renderCards(); flashCap(); if (openCard) openCardPanel(openCard); }
 $('#tlPrev').addEventListener('click', () => stepTo(view - 1));
 $('#tlNext').addEventListener('click', () => {

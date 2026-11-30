@@ -6,7 +6,7 @@ const MAP = {
   'upload': 'upload', 'question-circle': 'help', 'link-45deg': 'link', 'lightbulb': 'lightbulb', 'house': 'home',
   'folder2-open': 'folder_open', 'flag': 'flag', 'eye': 'visibility', 'download': 'download', 'chevron-right': 'chevron_right',
   'chevron-left': 'chevron_left', 'chevron-down': 'keyboard_arrow_down', 'chevron-up': 'keyboard_arrow_up', 'check-lg': 'check',
-  'arrows-move': 'open_with', 'arrow-counterclockwise': 'undo', 'arrow-clockwise': 'redo', 'diagram-3': 'account_tree', 'sliders2': 'tune'
+  'arrows-move': 'open_with', 'arrow-counterclockwise': 'undo', 'arrow-clockwise': 'redo', 'diagram-3': 'account_tree', 'sliders2': 'tune', 'pin-fill': 'keep-fill'
 };
 const base = new URL('assets/icons/', document.baseURI).href;
 registerIconLibrary('default', { resolver: name => base + (MAP[name] || name) + '.svg', mutator: svg => svg.setAttribute('fill', 'currentColor') });

@@ -213,3 +213,12 @@ sl-switch[checked]::part(thumb){transform:none}
 .panel sl-radio-button::part(button){border:0!important;box-shadow:inset 0 0 0 1px var(--md-outline)}
 .panel sl-radio-button[checked]::part(button){box-shadow:none}
 .zoom{right:var(--gap)}
+
+/* chapter box v3: light, see-through like the bars, right under the header, full description, pin only */
+.capfloat,.capfloat.open{background:rgb(255 255 255 / 84%);-webkit-backdrop-filter:blur(14px) saturate(1.1);backdrop-filter:blur(14px) saturate(1.1);outline:1px solid rgb(0 0 0 / 6%);outline-offset:-1px;
+  color:var(--md-on-surface);border-radius:16px;padding:10px 8px 12px 16px;max-width:none}
+.capfloat .caprow b{color:var(--md-on-surface);white-space:normal}
+.capfloat #capD{color:var(--md-on-surface-variant);opacity:1;margin:4px 40px 0 0}
+.capfloat sl-icon-button{color:var(--md-on-surface-variant)}
+.capfloat sl-icon-button::part(base):hover{background:color-mix(in srgb,transparent,var(--md-on-surface) var(--md-hover))}
+.capfloat.pinned #capPin{color:var(--md-primary)}
