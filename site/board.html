@@ -299,11 +299,13 @@
   <sl-button slot="footer" id="impNo" outline>Cancel</sl-button>
   <sl-button slot="footer" id="impYes" variant="primary">Open anyway</sl-button>
 </sl-dialog>
-<sl-dialog id="epDlg" label="Watched the next episode?" class="epdlg">
-  <p class="eptitle" id="epTitle"></p>
-  <p class="tip">The board will show everything up to the end of this episode. Only move on if you've finished watching it.</p>
-  <sl-button slot="footer" id="epCancel" variant="default">Not yet</sl-button>
-  <sl-button slot="footer" id="epGo" variant="primary">Move on</sl-button>
+<sl-dialog id="nxDlg" label="Moving on?" class="epdlg">
+  <sl-select id="nxPos" label="Chapter" style="margin-bottom:16px"></sl-select>
+  <sl-textarea id="nxTxt" label="What happened last? (optional)" rows="2" resize="auto"></sl-textarea>
+  <p class="tip" id="nxHelp" style="margin:12px 0 0"></p>
+  <p class="status" id="nxMsg" aria-live="polite"></p>
+  <sl-button slot="footer" id="nxCancel" variant="default">Not yet</sl-button>
+  <sl-button slot="footer" id="nxGo" variant="primary">Move on</sl-button>
 </sl-dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 

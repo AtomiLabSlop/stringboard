@@ -356,16 +356,44 @@ function renderTimeline() {
   $('#capT').textContent = (view === st.now ? 'Now · ' : '') + SB.posLabel(S, s.ch) + ' · ' + s.title + '.';
   $('#capD').textContent = s.text;
   $('#tlPrev').disabled = view <= 0;
-  const ne = view >= st.now && nextEpisode();   // TV: at your progress, Next offers the following episode
-  $('#tlNext').disabled = view >= st.now && !ne; $('#tlNext').label = ne ? 'Next episode' : 'Next event';
-  $('#tlNext').classList.toggle('ep', !!ne);
+  const more = view >= st.now && st.now < S.steps.length - 1;   // at your progress, Next asks how far you've got
+  $('#tlNext').disabled = view >= st.now && !more; $('#tlNext').label = more ? 'Move on in the story' : 'Next event';
+  $('#tlNext').classList.toggle('ep', more);
 }
-/* the episode after the one you're at (series only): { ch, i, title } where i is the last step of that episode */
-function nextEpisode() {
-  if (SB.typeOf(S) !== 'series') return null;
-  const cur = S.steps[st.now].ch, s = S.steps.find(x => x.ch > cur); if (!s) return null;
-  return { ch: s.ch, i: SB.chapterEnd(S, s.ch), title: s.title };
+/* Move on: the units that come next (chapters, episodes, books' chapters). Minutes and pages aren't units you can pick,
+   so those titles only get the text field. Labels only, never titles, so nothing ahead is spoiled. */
+function nextUnits(max = 8) {
+  const ty = SB.typeOf(S), discrete = ty === 'game' || ty === 'series' || (SB.isSaga(S) && S.unit === 'Chapter');
+  if (!discrete) return [];
+  const cur = Math.max(S.steps[st.now].ch, st.atCh && SB.chapterEnd(S, st.atCh) === st.now ? st.atCh : 0), out = [];
+  if (SB.isSaga(S) && S.parts.every(p => p.chapters)) {   // books with known chapter counts: every chapter, in order
+    for (let b = Math.floor(cur / 1000), c = cur % 1000 + 1; b <= S.parts.length && out.length < max; c++) {
+      if (c > S.parts[b - 1].chapters) { b++; c = 0; continue; }
+      out.push(b * 1000 + c);
+    }
+    return out;
+  }
+  S.steps.forEach(x => { if (x.ch > cur && !out.includes(x.ch) && out.length < max) out.push(x.ch); });
+  return out;
 }
+const MOVE = {
+  game: { t: 'Moving on?', u: 'Chapter you have started', ph: 'A mission you finished, or someone you met' },
+  series: { t: 'Watched more?', u: 'Last episode watched', ph: 'A scene you saw, or someone who showed up' },
+  movie: { t: 'Watched more?', u: '', ph: 'A scene you saw, or someone who showed up' },
+  book: { t: 'Read more?', u: 'Chapter you have finished', ph: 'Something that happened, or someone you met' }
+};
+async function openMoveOn() {
+  const ty = SB.typeOf(S), M = MOVE[SB.isSaga(S) ? (S.unit === 'Chapter' ? 'book' : 'movie') : ty] || MOVE.game, units = nextUnits(), sel = $('#nxPos');
+  $('#nxDlg').label = M.t; $('#nxTxt').placeholder = M.ph; $('#nxTxt').value = ''; $('#nxMsg').textContent = ''; $('#nxMsg').className = 'status';
+  sel.hidden = !units.length; sel.label = M.u; sel.innerHTML = '';
+  units.forEach(ch => { const o = document.createElement('sl-option'); o.value = String(ch); o.textContent = SB.posLabel(S, ch); sel.append(o); });
+  $('#nxHelp').textContent = units.length ? 'The board will show everything up to there. Add what happened last if you are partway through.'
+    : 'Tell us what happened last or who you met, and we pin up everything up to that point.';
+  $('#nxDlg').show();
+  if (units.length) { await customElements.whenDefined('sl-option'); await sel.updateComplete; sel.value = String(units[0]); }
+  syncMoveBtn();
+}
+function syncMoveBtn() { const v = $('#nxPos').hidden ? '' : $('#nxPos').value; $('#nxGo').textContent = v ? 'Move to ' + SB.posLabel(S, +v) : 'Update board'; }
 /* chapter box: pops up for 5 s when you move through the story; chevron opens the details, pin keeps it up */
 let capT = null, capPinned = false, capOpen = false;
 const capBox = $('#capBox');
@@ -395,15 +423,27 @@ $('#capPin').addEventListener('click', () => setPin(!capPinned));
 capBox.addEventListener('pointerleave', () => { if (capPinned) return; clearTimeout(capT); capT = setTimeout(() => { if (!capBox.matches(':hover') && !$('.tlrow').matches(':hover')) capHide(); }, 700); });
 function stepTo(v) { v = Math.max(0, Math.min(st.now, v)); if (v === view) return; view = v; renderTimeline(); renderCards(); flashCap(); if (openCard) openCardPanel(openCard); }
 $('#tlPrev').addEventListener('click', () => stepTo(view - 1));
-$('#tlNext').addEventListener('click', () => {
-  if (view < st.now) return stepTo(view + 1);
-  const ne = nextEpisode(); if (!ne) return;
-  const lab = SB.posLabel(S, ne.ch);
-  $('#epTitle').textContent = lab + ' · ' + ne.title; $('#epGo').textContent = 'Move to ' + lab; $('#epGo').dataset.i = ne.i;
-  $('#epDlg').show();
+$('#tlNext').addEventListener('click', () => { if (view < st.now) return stepTo(view + 1); openMoveOn(); });
+$('#nxPos').addEventListener('sl-change', syncMoveBtn);
+$('#nxCancel').addEventListener('click', () => $('#nxDlg').hide());
+$('#nxGo').addEventListener('click', async () => {
+  if ($('#nxGo').loading) return;
+  const v = $('#nxPos').hidden ? 0 : +$('#nxPos').value, txt = String($('#nxTxt').value || '').trim(), msg = $('#nxMsg');
+  if (!v && !txt) { msg.textContent = 'Tell us what happened last or who you met.'; msg.className = 'status no'; return; }
+  const base = v ? SB.basePos(S, v) : st.now, lim = v ? SB.chapterEnd(S, v) : S.steps.length - 1;
+  let m = -1;
+  if (txt) {
+    $('#nxGo').loading = true;
+    try { m = (await SB.smartMatch(S, txt, st.now, lim, () => {})).i; } catch (e) { m = SB.match(S, txt, st.now, lim); }
+    $('#nxGo').loading = false;
+  }
+  const next = Math.max(base, m);
+  if (next <= st.now && v && !txt) {   // a chapter with nothing new in it: remember you got there, so Next carries on from it
+    st.atCh = v; save(); $('#nxDlg').hide(); toast('Nothing new to pin up by ' + SB.posLabel(S, v) + '.'); return;
+  }
+  if (next <= st.now) { msg.textContent = "Couldn't recognize that yet. Try a mission or scene name, or someone you just met."; msg.className = 'status no'; return; }
+  $('#nxDlg').hide(); advanceTo(next);
 });
-$('#epCancel').addEventListener('click', () => $('#epDlg').hide());
-$('#epGo').addEventListener('click', () => { $('#epDlg').hide(); advanceTo(+$('#epGo').dataset.i); });
 /* ---------- scaling: board keeps a fixed virtual space so cards stay put relative to the map ---------- */
 /* zoom + pan (not part of the saved board) */
 let zoom = 1; const pan = { x: 0, y: 0 }; const ZMIN = 0.5, ZMAX = 3;
@@ -904,7 +944,9 @@ $('#tl').addEventListener('sl-input', e => { view = +e.target.value; renderTimel
 $('#updBtn').addEventListener('click', () => {
   const ty = SB.typeOf(S), U = SB.unitsOf(S), cur = S.steps[st.now].ch; $('#uCh').label = U.label; $('#uCh').placeholder = U.placeholder; $('#uProg').hidden = true;
   $('#uPart').hidden = !SB.isSaga(S);
-  if (SB.isSaga(S)) { const up = $('#uPart'); up.label = U.partLabel; up.innerHTML = ''; S.parts.forEach((p, i) => { const o = document.createElement('sl-option'); o.value = String(i + 1); o.textContent = p.n; up.append(o); }); up.value = String(Math.floor(cur / 1000)); }
+  if (SB.isSaga(S)) { const up = $('#uPart'); up.label = U.partLabel; up.innerHTML = ''; S.parts.forEach((p, i) => { const o = document.createElement('sl-option'); o.value = String(i + 1); o.textContent = p.n; up.append(o); });
+    // the options have to exist before the value can be picked, otherwise the field stays empty
+    customElements.whenDefined('sl-option').then(() => up.updateComplete).then(() => { up.value = String(Math.floor(cur / 1000)); }); }
   $('#uCh').value = SB.isSaga(S) ? String(cur % 1000) : SB.fmtPos(ty, cur); $('#uTxt').value = ''; $('#uMsg').textContent = ''; $('#uMsg').className = 'status'; $('#upd').show(); });
 $('#uCancel').addEventListener('click', () => $('#upd').hide());
 $('#uGo').addEventListener('click', async () => {
@@ -935,7 +977,7 @@ $('#uGo').addEventListener('click', async () => {
 });
 /* move your progress forward to step `next`: new cards get pinned up (shared by Update progress and Next episode) */
 function advanceTo(next) {
-  undoNow = st.now; const fresh = S.chars.filter(c => c.a > st.now && c.a <= next).map(c => c.id);
+  delete st.atCh; undoNow = st.now; const fresh = S.chars.filter(c => c.a > st.now && c.a <= next).map(c => c.id);
   st.now = next; view = next;
   renderTimeline(); renderCards(); flashCap();
   if (fresh.length) placeNew(fresh, next);
