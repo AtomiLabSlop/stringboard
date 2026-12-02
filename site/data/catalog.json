@@ -24,122 +24,9 @@
       "title": "Grand Theft Auto VI"
     },
     {
-      "id": "rdr2",
-      "type": "game",
-      "title": "Red Dead Redemption 2",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#3b1d1a",
-          "#a2462a",
-          "#e3a35b",
-          "#ffd9a0"
-        ],
-        "motif": "dunes"
-      },
-      "background": "assets/bg/rdr2.webp"
-    },
-    {
-      "id": "cyberpunk2077",
-      "type": "game",
-      "title": "Cyberpunk 2077",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#0b0420",
-          "#3a0f5c",
-          "#0d0a24",
-          "#f5e663"
-        ],
-        "motif": "grid"
-      },
-      "background": "assets/bg/cyberpunk2077.webp"
-    },
-    {
-      "id": "bg3",
-      "type": "game",
-      "title": "Baldur's Gate 3",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#120d1f",
-          "#3b1f4a",
-          "#1d1230",
-          "#c9a2ff"
-        ],
-        "motif": "rings"
-      },
-      "background": "assets/bg/bg3.webp"
-    },
-    {
-      "id": "witcher3",
-      "type": "game",
-      "title": "The Witcher 3: Wild Hunt",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#1a2228",
-          "#4a5a5e",
-          "#232a2c",
-          "#d9d2c0"
-        ],
-        "motif": "mountains"
-      },
-      "background": "assets/bg/witcher3.webp"
-    },
-    {
-      "id": "masseffect",
-      "type": "game",
-      "title": "Mass Effect Trilogy",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#02060f",
-          "#0b2240",
-          "#10294a",
-          "#7fd4ff"
-        ],
-        "motif": "stars"
-      },
-      "background": "assets/bg/masseffect.webp"
-    },
-    {
-      "id": "ff7",
-      "type": "game",
-      "title": "Final Fantasy VII Remake & Rebirth",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#05140f",
-          "#0f3b2c",
-          "#06201a",
-          "#8dffc8"
-        ],
-        "motif": "shards"
-      },
-      "background": "assets/bg/ff7.webp"
-    },
-    {
-      "id": "discoelysium",
-      "type": "game",
-      "title": "Disco Elysium",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#2a2420",
-          "#5d4a3a",
-          "#2d3a3a",
-          "#e3c27a"
-        ],
-        "motif": "strokes"
-      },
-      "background": "assets/bg/discoelysium.webp"
-    },
-    {
       "id": "alanwake2",
       "type": "game",
       "title": "Alan Wake 2",
-      "status": "soon",
       "theme": {
         "colors": [
           "#05070a",
@@ -152,10 +39,196 @@
       "background": "assets/bg/alanwake2.webp"
     },
     {
+      "id": "bg3",
+      "type": "game",
+      "title": "Baldur's Gate 3",
+      "theme": {
+        "colors": [
+          "#120d1f",
+          "#3b1f4a",
+          "#1d1230",
+          "#c9a2ff"
+        ],
+        "motif": "rings"
+      },
+      "background": "assets/bg/bg3.webp"
+    },
+    {
+      "id": "expedition33",
+      "type": "game",
+      "title": "Clair Obscur: Expedition 33",
+      "theme": {
+        "colors": [
+          "#1a1328",
+          "#6b3f5e",
+          "#d8a77a",
+          "#fff1dd"
+        ],
+        "motif": "petals"
+      },
+      "background": "assets/bg/expedition33.webp"
+    },
+    {
+      "id": "control",
+      "type": "game",
+      "title": "Control",
+      "theme": {
+        "colors": [
+          "#20252A",
+          "#A12C34",
+          "#B5B4A7",
+          "#535B62"
+        ],
+        "motif": "shards"
+      }
+    },
+    {
+      "id": "cyberpunk2077",
+      "type": "game",
+      "title": "Cyberpunk 2077",
+      "theme": {
+        "colors": [
+          "#0b0420",
+          "#3a0f5c",
+          "#0d0a24",
+          "#f5e663"
+        ],
+        "motif": "grid"
+      },
+      "background": "assets/bg/cyberpunk2077.webp"
+    },
+    {
+      "id": "deathstranding",
+      "type": "game",
+      "title": "Death Stranding",
+      "theme": {
+        "colors": [
+          "#26343B",
+          "#75818A",
+          "#D9B76A",
+          "#171A1D"
+        ],
+        "motif": "rain"
+      }
+    },
+    {
+      "id": "detroit",
+      "type": "game",
+      "title": "Detroit: Become Human",
+      "theme": {
+        "colors": [
+          "#182630",
+          "#486E82",
+          "#95B9C9",
+          "#C3A06B"
+        ],
+        "motif": "city"
+      }
+    },
+    {
+      "id": "discoelysium",
+      "type": "game",
+      "title": "Disco Elysium",
+      "theme": {
+        "colors": [
+          "#2a2420",
+          "#5d4a3a",
+          "#2d3a3a",
+          "#e3c27a"
+        ],
+        "motif": "strokes"
+      },
+      "background": "assets/bg/discoelysium.webp"
+    },
+    {
+      "id": "dragonage",
+      "type": "game",
+      "title": "Dragon Age: Inquisition",
+      "theme": {
+        "colors": [
+          "#182B25",
+          "#667D45",
+          "#B7A26E",
+          "#563F3C"
+        ],
+        "motif": "mountains"
+      }
+    },
+    {
+      "id": "ff7",
+      "type": "game",
+      "title": "Final Fantasy VII Remake & Rebirth",
+      "theme": {
+        "colors": [
+          "#05140f",
+          "#0f3b2c",
+          "#06201a",
+          "#8dffc8"
+        ],
+        "motif": "shards"
+      },
+      "background": "assets/bg/ff7.webp"
+    },
+    {
+      "id": "ghostoftsushima",
+      "type": "game",
+      "title": "Ghost of Tsushima",
+      "theme": {
+        "colors": [
+          "#253330",
+          "#9E4332",
+          "#B8A277",
+          "#E5DBCB"
+        ],
+        "motif": "petals"
+      }
+    },
+    {
+      "id": "godofwar",
+      "type": "game",
+      "title": "God of War (2018) & God of War Ragnarök",
+      "theme": {
+        "colors": [
+          "#1C2429",
+          "#536F7B",
+          "#943B30",
+          "#C4B499"
+        ],
+        "motif": "snow"
+      }
+    },
+    {
+      "id": "gta5",
+      "type": "game",
+      "title": "Grand Theft Auto V",
+      "theme": {
+        "colors": [
+          "#162C25",
+          "#65835B",
+          "#D5B47B",
+          "#425D79"
+        ],
+        "motif": "city"
+      }
+    },
+    {
+      "id": "horizon",
+      "type": "game",
+      "title": "Horizon Zero Dawn & Horizon Forbidden West",
+      "theme": {
+        "colors": [
+          "#25343D",
+          "#6290A1",
+          "#B4794F",
+          "#D4C79C"
+        ],
+        "motif": "forest"
+      }
+    },
+    {
       "id": "kcd2",
       "type": "game",
       "title": "Kingdom Come: Deliverance II",
-      "status": "soon",
       "theme": {
         "colors": [
           "#1d2414",
@@ -168,20 +241,134 @@
       "background": "assets/bg/kcd2.webp"
     },
     {
-      "id": "expedition33",
+      "id": "tlou",
       "type": "game",
-      "title": "Clair Obscur: Expedition 33",
-      "status": "soon",
+      "title": "The Last of Us Part I & II",
       "theme": {
         "colors": [
-          "#1a1328",
-          "#6b3f5e",
-          "#d8a77a",
-          "#fff1dd"
+          "#1C2420",
+          "#4C5942",
+          "#84765F",
+          "#B5B8AC"
         ],
-        "motif": "petals"
+        "motif": "forest"
+      }
+    },
+    {
+      "id": "masseffect",
+      "type": "game",
+      "title": "Mass Effect Trilogy",
+      "theme": {
+        "colors": [
+          "#02060f",
+          "#0b2240",
+          "#10294a",
+          "#7fd4ff"
+        ],
+        "motif": "stars"
       },
-      "background": "assets/bg/expedition33.webp"
+      "background": "assets/bg/masseffect.webp"
+    },
+    {
+      "id": "mgs",
+      "type": "game",
+      "title": "Metal Gear Solid series",
+      "theme": {
+        "colors": [
+          "#1F2929",
+          "#53634F",
+          "#B2AD91",
+          "#715849"
+        ],
+        "motif": "grid"
+      }
+    },
+    {
+      "id": "persona5",
+      "type": "game",
+      "title": "Persona 5 Royal",
+      "theme": {
+        "colors": [
+          "#201C22",
+          "#BA252E",
+          "#F1EFE5",
+          "#4A4D58"
+        ],
+        "motif": "strokes"
+      }
+    },
+    {
+      "id": "rdr",
+      "type": "game",
+      "title": "Red Dead Redemption",
+      "theme": {
+        "colors": [
+          "#2D2420",
+          "#8C2B27",
+          "#B68A50",
+          "#D7C6A7"
+        ],
+        "motif": "dunes"
+      }
+    },
+    {
+      "id": "rdr2",
+      "type": "game",
+      "title": "Red Dead Redemption 2",
+      "theme": {
+        "colors": [
+          "#3b1d1a",
+          "#a2462a",
+          "#e3a35b",
+          "#ffd9a0"
+        ],
+        "motif": "dunes"
+      },
+      "background": "assets/bg/rdr2.webp"
+    },
+    {
+      "id": "witcher3",
+      "type": "game",
+      "title": "The Witcher 3: Wild Hunt",
+      "theme": {
+        "colors": [
+          "#1a2228",
+          "#4a5a5e",
+          "#232a2c",
+          "#d9d2c0"
+        ],
+        "motif": "mountains"
+      },
+      "background": "assets/bg/witcher3.webp"
+    },
+    {
+      "id": "andor",
+      "type": "series",
+      "title": "Andor",
+      "theme": {
+        "colors": [
+          "#05070a",
+          "#1c2430",
+          "#3a2418",
+          "#ffb27a"
+        ],
+        "motif": "stars"
+      },
+      "background": "assets/bg/andor.webp"
+    },
+    {
+      "id": "bettercallsaul",
+      "type": "series",
+      "title": "Better Call Saul",
+      "theme": {
+        "colors": [
+          "#292C33",
+          "#C7A74B",
+          "#853C33",
+          "#B6A88D"
+        ],
+        "motif": "dunes"
+      }
     },
     {
       "id": "breakingbad",
@@ -202,7 +389,6 @@
       "id": "dark",
       "type": "series",
       "title": "Dark",
-      "status": "soon",
       "theme": {
         "colors": [
           "#0a0b08",
@@ -213,6 +399,193 @@
         "motif": "forest"
       },
       "background": "assets/bg/dark.webp"
+    },
+    {
+      "id": "tloutv",
+      "type": "series",
+      "title": "The Last of Us",
+      "theme": {
+        "colors": [
+          "#1D2822",
+          "#536047",
+          "#A89372",
+          "#B8BDB0"
+        ],
+        "motif": "forest"
+      }
+    },
+    {
+      "id": "mrrobot",
+      "type": "series",
+      "title": "Mr. Robot",
+      "theme": {
+        "colors": [
+          "#17191E",
+          "#A52E39",
+          "#576B70",
+          "#B0B5B2"
+        ],
+        "motif": "grid"
+      }
+    },
+    {
+      "id": "narcos",
+      "type": "series",
+      "title": "Narcos",
+      "theme": {
+        "colors": [
+          "#252C28",
+          "#697955",
+          "#BD9862",
+          "#68413B"
+        ],
+        "motif": "forest"
+      }
+    },
+    {
+      "id": "ozark",
+      "type": "series",
+      "title": "Ozark",
+      "theme": {
+        "colors": [
+          "#142936",
+          "#354D5B",
+          "#68808D",
+          "#B7AA87"
+        ],
+        "motif": "waves"
+      }
+    },
+    {
+      "id": "peakyblinders",
+      "type": "series",
+      "title": "Peaky Blinders",
+      "theme": {
+        "colors": [
+          "#191D20",
+          "#555B57",
+          "#8A6A45",
+          "#B9B0A0"
+        ],
+        "motif": "embers"
+      }
+    },
+    {
+      "id": "severance",
+      "type": "series",
+      "title": "Severance",
+      "theme": {
+        "colors": [
+          "#0b1a22",
+          "#21404b",
+          "#e7efe9",
+          "#9fd6c7"
+        ],
+        "motif": "lines"
+      },
+      "background": "assets/bg/severance.webp"
+    },
+    {
+      "id": "shogun",
+      "type": "series",
+      "title": "Shōgun",
+      "theme": {
+        "colors": [
+          "#120e0c",
+          "#3a2a22",
+          "#0f1a20",
+          "#e8dfcf"
+        ],
+        "motif": "waves"
+      },
+      "background": "assets/bg/shogun.webp"
+    },
+    {
+      "id": "silo",
+      "type": "series",
+      "title": "Silo",
+      "theme": {
+        "colors": [
+          "#1D2526",
+          "#495B55",
+          "#A28A55",
+          "#B5B9B0"
+        ],
+        "motif": "lines"
+      }
+    },
+    {
+      "id": "slowhorses",
+      "type": "series",
+      "title": "Slow Horses",
+      "theme": {
+        "colors": [
+          "#101418",
+          "#2c3640",
+          "#151a1f",
+          "#cfd8df"
+        ],
+        "motif": "rain"
+      },
+      "background": "assets/bg/slowhorses.webp"
+    },
+    {
+      "id": "sopranos",
+      "type": "series",
+      "title": "The Sopranos",
+      "theme": {
+        "colors": [
+          "#24231F",
+          "#653A35",
+          "#9D8F77",
+          "#C6BBA1"
+        ],
+        "motif": "rings"
+      }
+    },
+    {
+      "id": "succession",
+      "type": "series",
+      "title": "Succession",
+      "theme": {
+        "colors": [
+          "#0e0e10",
+          "#2b2b30",
+          "#4a3b22",
+          "#e6c37a"
+        ],
+        "motif": "city"
+      },
+      "background": "assets/bg/succession.webp"
+    },
+    {
+      "id": "twinpeaks",
+      "type": "series",
+      "title": "Twin Peaks",
+      "theme": {
+        "colors": [
+          "#071512",
+          "#173a32",
+          "#0b1d19",
+          "#d6e6d0"
+        ],
+        "motif": "forest"
+      },
+      "background": "assets/bg/twinpeaks.webp"
+    },
+    {
+      "id": "westworld",
+      "type": "series",
+      "title": "Westworld",
+      "theme": {
+        "colors": [
+          "#242021",
+          "#A97650",
+          "#B8AAA1",
+          "#667C85"
+        ],
+        "motif": "dunes"
+      }
     },
     {
       "id": "got",
@@ -231,20 +604,20 @@
       "background": "assets/bg/got.webp"
     },
     {
-      "id": "severance",
+      "id": "lost",
       "type": "series",
-      "title": "Severance",
+      "title": "Lost",
       "status": "soon",
       "theme": {
         "colors": [
-          "#0b1a22",
-          "#21404b",
-          "#e7efe9",
-          "#9fd6c7"
+          "#062a2e",
+          "#0e6a6a",
+          "#c9b27a",
+          "#f6f1d6"
         ],
-        "motif": "lines"
+        "motif": "waves"
       },
-      "background": "assets/bg/severance.webp"
+      "background": "assets/bg/lost.webp"
     },
     {
       "id": "thewire",
@@ -263,102 +636,6 @@
       "background": "assets/bg/thewire.webp"
     },
     {
-      "id": "succession",
-      "type": "series",
-      "title": "Succession",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#0e0e10",
-          "#2b2b30",
-          "#4a3b22",
-          "#e6c37a"
-        ],
-        "motif": "city"
-      },
-      "background": "assets/bg/succession.webp"
-    },
-    {
-      "id": "lost",
-      "type": "series",
-      "title": "Lost",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#062a2e",
-          "#0e6a6a",
-          "#c9b27a",
-          "#f6f1d6"
-        ],
-        "motif": "waves"
-      },
-      "background": "assets/bg/lost.webp"
-    },
-    {
-      "id": "twinpeaks",
-      "type": "series",
-      "title": "Twin Peaks",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#071512",
-          "#173a32",
-          "#0b1d19",
-          "#d6e6d0"
-        ],
-        "motif": "forest"
-      },
-      "background": "assets/bg/twinpeaks.webp"
-    },
-    {
-      "id": "shogun",
-      "type": "series",
-      "title": "Shōgun",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#120e0c",
-          "#3a2a22",
-          "#0f1a20",
-          "#e8dfcf"
-        ],
-        "motif": "waves"
-      },
-      "background": "assets/bg/shogun.webp"
-    },
-    {
-      "id": "slowhorses",
-      "type": "series",
-      "title": "Slow Horses",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#101418",
-          "#2c3640",
-          "#151a1f",
-          "#cfd8df"
-        ],
-        "motif": "rain"
-      },
-      "background": "assets/bg/slowhorses.webp"
-    },
-    {
-      "id": "andor",
-      "type": "series",
-      "title": "Andor",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#05070a",
-          "#1c2430",
-          "#3a2418",
-          "#ffb27a"
-        ],
-        "motif": "stars"
-      },
-      "background": "assets/bg/andor.webp"
-    },
-    {
       "id": "bladerunner",
       "type": "movie",
       "title": "Blade Runner (both films)",
@@ -372,6 +649,54 @@
         "motif": "city"
       },
       "background": "assets/bg/bladerunner.webp"
+    },
+    {
+      "id": "dune",
+      "type": "movie",
+      "title": "Dune",
+      "status": "soon",
+      "theme": {
+        "colors": [
+          "#2a1406",
+          "#b25a1c",
+          "#e8a85a",
+          "#fff0d0"
+        ],
+        "motif": "dunes"
+      },
+      "background": "assets/bg/dune.webp"
+    },
+    {
+      "id": "inception",
+      "type": "movie",
+      "title": "Inception",
+      "status": "soon",
+      "theme": {
+        "colors": [
+          "#0b1118",
+          "#2a3b4c",
+          "#121a22",
+          "#c6d6e6"
+        ],
+        "motif": "rings"
+      },
+      "background": "assets/bg/inception.webp"
+    },
+    {
+      "id": "knivesout",
+      "type": "movie",
+      "title": "Knives Out",
+      "status": "soon",
+      "theme": {
+        "colors": [
+          "#1c120c",
+          "#5a2e1c",
+          "#2a1a10",
+          "#f0c48a"
+        ],
+        "motif": "embers"
+      },
+      "background": "assets/bg/knivesout.webp"
     },
     {
       "id": "memento",
@@ -390,20 +715,20 @@
       "background": "assets/bg/memento.webp"
     },
     {
-      "id": "inception",
+      "id": "oppenheimer",
       "type": "movie",
-      "title": "Inception",
+      "title": "Oppenheimer",
       "status": "soon",
       "theme": {
         "colors": [
-          "#0b1118",
-          "#2a3b4c",
-          "#121a22",
-          "#c6d6e6"
+          "#100804",
+          "#5a2408",
+          "#f08a2a",
+          "#fff0c8"
         ],
-        "motif": "rings"
+        "motif": "embers"
       },
-      "background": "assets/bg/inception.webp"
+      "background": "assets/bg/oppenheimer.webp"
     },
     {
       "id": "tenet",
@@ -438,54 +763,6 @@
       "background": "assets/bg/usualsuspects.webp"
     },
     {
-      "id": "knivesout",
-      "type": "movie",
-      "title": "Knives Out",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#1c120c",
-          "#5a2e1c",
-          "#2a1a10",
-          "#f0c48a"
-        ],
-        "motif": "embers"
-      },
-      "background": "assets/bg/knivesout.webp"
-    },
-    {
-      "id": "oppenheimer",
-      "type": "movie",
-      "title": "Oppenheimer",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#100804",
-          "#5a2408",
-          "#f08a2a",
-          "#fff0c8"
-        ],
-        "motif": "embers"
-      },
-      "background": "assets/bg/oppenheimer.webp"
-    },
-    {
-      "id": "dune",
-      "type": "movie",
-      "title": "Dune",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#2a1406",
-          "#b25a1c",
-          "#e8a85a",
-          "#fff0d0"
-        ],
-        "motif": "dunes"
-      },
-      "background": "assets/bg/dune.webp"
-    },
-    {
       "id": "harrypotter",
       "type": "book",
       "title": "Harry Potter (all seven books)",
@@ -517,36 +794,20 @@
       "background": "assets/bg/asoiaf.webp"
     },
     {
-      "id": "wot",
+      "id": "christie",
       "type": "book",
-      "title": "The Wheel of Time",
+      "title": "Agatha Christie mysteries",
       "status": "soon",
       "theme": {
         "colors": [
-          "#14101e",
-          "#3a2f5a",
-          "#1e1a2e",
-          "#e6d29a"
+          "#101418",
+          "#2e3a36",
+          "#1a1e1c",
+          "#d9c27a"
         ],
-        "motif": "rings"
+        "motif": "lines"
       },
-      "background": "assets/bg/wot.webp"
-    },
-    {
-      "id": "stormlight",
-      "type": "book",
-      "title": "The Stormlight Archive",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#081420",
-          "#1f3e5a",
-          "#0d1a26",
-          "#bfe3ff"
-        ],
-        "motif": "rain"
-      },
-      "background": "assets/bg/stormlight.webp"
+      "background": "assets/bg/christie.webp"
     },
     {
       "id": "malazan",
@@ -563,6 +824,22 @@
         "motif": "mountains"
       },
       "background": "assets/bg/malazan.webp"
+    },
+    {
+      "id": "stormlight",
+      "type": "book",
+      "title": "The Stormlight Archive",
+      "status": "soon",
+      "theme": {
+        "colors": [
+          "#081420",
+          "#1f3e5a",
+          "#0d1a26",
+          "#bfe3ff"
+        ],
+        "motif": "rain"
+      },
+      "background": "assets/bg/stormlight.webp"
     },
     {
       "id": "threebody",
@@ -597,20 +874,20 @@
       "background": "assets/bg/warandpeace.webp"
     },
     {
-      "id": "christie",
+      "id": "wot",
       "type": "book",
-      "title": "Agatha Christie mysteries",
+      "title": "The Wheel of Time",
       "status": "soon",
       "theme": {
         "colors": [
-          "#101418",
-          "#2e3a36",
-          "#1a1e1c",
-          "#d9c27a"
+          "#14101e",
+          "#3a2f5a",
+          "#1e1a2e",
+          "#e6d29a"
         ],
-        "motif": "lines"
+        "motif": "rings"
       },
-      "background": "assets/bg/christie.webp"
+      "background": "assets/bg/wot.webp"
     }
   ]
 }

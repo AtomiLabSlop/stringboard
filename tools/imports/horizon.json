@@ -1,0 +1,1464 @@
+{
+ "id": "horizon",
+ "title": "Horizon Zero Dawn & Horizon Forbidden West",
+ "type": "game",
+ "unit": "Mission",
+ "theme": {
+  "colors": [
+   "#25343D",
+   "#6290A1",
+   "#B4794F",
+   "#D4C79C"
+  ],
+  "motif": "focus"
+ },
+ "notes": {
+  "scope": "22 Zero Dawn and 17 Forbidden West main quests; DLC excluded.",
+  "ordering": "Positions represent completed missions or chapters in one reference play order; optional or parallel events can differ.",
+  "status": "Draft: mission/chapter list checked against listed sources where available; character selection and reveal positions have not been independently verified in full.",
+  "sources": [
+   "https://horizon.fandom.com/wiki/Horizon_Zero_Dawn_quests",
+   "https://www.powerpyx.com/horizon-forbidden-west-walkthrough-all-quests/"
+  ],
+  "game_ranges": [
+   [
+    1,
+    22,
+    "Horizon Zero Dawn"
+   ],
+   [
+    23,
+    39,
+    "Horizon Forbidden West"
+   ]
+  ]
+ },
+ "steps": [
+  [
+   1,
+   "A Gift from the Past",
+   "As a child, Aloy falls into ruins and discovers a Focus. The device lets her examine remnants of the ancient world.",
+   [
+    "Aloy",
+    "Rost",
+    "Focus",
+    "Ruins",
+    "Nora"
+   ]
+  ],
+  [
+   2,
+   "Lessons of the Wild",
+   "Rost teaches Aloy to survive outside the Nora settlements. She uses the Focus to help rescue an injured boy.",
+   [
+    "Aloy",
+    "Rost",
+    "Teb",
+    "Focus",
+    "Training"
+   ]
+  ],
+  [
+   3,
+   "The Point of the Spear",
+   "Years later, Rost prepares Aloy for her coming trial. Their final lesson involves confronting a dangerous machine.",
+   [
+    "Aloy",
+    "Rost",
+    "Sawtooth",
+    "Nora",
+    "Training"
+   ]
+  ],
+  [
+   4,
+   "Mother's Heart",
+   "Aloy enters the Nora settlement before the Proving. She encounters visitors from Meridian and notices that another person wears a Focus.",
+   [
+    "Aloy",
+    "Olin",
+    "Erend",
+    "Teersa",
+    "Proving"
+   ]
+  ],
+  [
+   5,
+   "The Proving",
+   "Aloy competes in the Nora trial but the participants are attacked. Rost dies protecting her during the ambush.",
+   [
+    "Aloy",
+    "Rost",
+    "Helis",
+    "Proving",
+    "Nora"
+   ]
+  ],
+  [
+   6,
+   "The Womb of the Mountain",
+   "Aloy awakens inside the Nora's sacred mountain and discovers a resemblance to an ancient woman. The matriarchs grant her permission to travel beyond the tribe's territory.",
+   [
+    "Aloy",
+    "Teersa",
+    "All-Mother",
+    "Focus",
+    "Seeker"
+   ]
+  ],
+  [
+   7,
+   "A Seeker at the Gates",
+   "Aloy leaves the Sacred Land to pursue the people responsible for the attack. She encounters machines corrupted by an unfamiliar influence.",
+   [
+    "Aloy",
+    "Nora",
+    "Corruption",
+    "Carja",
+    "Seeker"
+   ]
+  ],
+  [
+   8,
+   "The War-Chief's Trail",
+   "Aloy searches for the missing Nora war chief Sona. She helps investigate the activities of the attackers in Nora territory.",
+   [
+    "Aloy",
+    "Sona",
+    "Varl",
+    "Eclipse",
+    "Nora"
+   ]
+  ],
+  [
+   9,
+   "Revenge of the Nora",
+   "Aloy assists Sona and Varl in attacking the cult's local stronghold. The operation reduces the immediate threat to Nora settlements.",
+   [
+    "Aloy",
+    "Sona",
+    "Varl",
+    "Eclipse",
+    "Stronghold"
+   ]
+  ],
+  [
+   10,
+   "The City of the Sun",
+   "Aloy arrives in Meridian and reconnects with Erend. Her investigation locates Olin and establishes his connection to the attack on the Proving.",
+   [
+    "Aloy",
+    "Erend",
+    "Olin",
+    "Meridian",
+    "Eclipse"
+   ]
+  ],
+  [
+   11,
+   "The Field of the Fallen",
+   "Aloy helps Erend investigate the disappearance of his sister Ersa. Evidence indicates that the apparent account of her death is misleading.",
+   [
+    "Aloy",
+    "Erend",
+    "Ersa",
+    "Dervahl",
+    "Investigation"
+   ]
+  ],
+  [
+   12,
+   "Into the Borderlands",
+   "Aloy and Erend follow evidence to a stronghold associated with Dervahl. They find Ersa but are unable to save her.",
+   [
+    "Aloy",
+    "Erend",
+    "Ersa",
+    "Dervahl",
+    "Borderlands"
+   ]
+  ],
+  [
+   13,
+   "The Sun Shall Fall",
+   "Aloy helps thwart Dervahl's plan against Meridian and Sun-King Avad. The conspiracy is stopped and Dervahl is captured.",
+   [
+    "Aloy",
+    "Avad",
+    "Erend",
+    "Dervahl",
+    "Meridian"
+   ]
+  ],
+  [
+   14,
+   "Maker's End",
+   "Aloy explores a former Faro Automated Solutions building. Recordings reveal Elisabet Sobeck's involvement in responding to a global crisis caused by Faro's machines.",
+   [
+    "Aloy",
+    "Elisabet",
+    "Ted Faro",
+    "Sylens",
+    "FAS"
+   ]
+  ],
+  [
+   15,
+   "The Grave-Hoard",
+   "Aloy investigates an ancient military facility containing evidence of humanity's last resistance. The recordings provide more information about the mysterious project Zero Dawn.",
+   [
+    "Aloy",
+    "Sylens",
+    "Enduring Victory",
+    "Zero Dawn",
+    "Facility"
+   ]
+  ],
+  [
+   16,
+   "To Curse the Darkness",
+   "Aloy infiltrates an Eclipse facility with guidance from Sylens. She disrupts the cult's communications and learns about its mysterious commanding intelligence.",
+   [
+    "Aloy",
+    "Sylens",
+    "HADES",
+    "Eclipse",
+    "Focus"
+   ]
+  ],
+  [
+   17,
+   "Deep Secrets of the Earth",
+   "Aloy explores a secret facility and learns that Zero Dawn was intended to restore life after the destruction of the original biosphere. Its design centered on GAIA and specialized subordinate functions.",
+   [
+    "GAIA",
+    "Elisabet",
+    "Zero Dawn",
+    "HADES",
+    "Ted Faro"
+   ]
+  ],
+  [
+   18,
+   "The Terror of the Sun",
+   "Helis captures Aloy and forces her into an arena. Sylens helps her survive and escape.",
+   [
+    "Aloy",
+    "Helis",
+    "Sylens",
+    "Sunfall",
+    "Arena"
+   ]
+  ],
+  [
+   19,
+   "The Heart of the Nora",
+   "Aloy returns to defend the Nora and enters the sacred mountain's ancient facility. A recording from GAIA reveals Aloy's origin as a genetic clone of Elisabet Sobeck.",
+   [
+    "Aloy",
+    "GAIA",
+    "Elisabet",
+    "Nora",
+    "Cradle"
+   ]
+  ],
+  [
+   20,
+   "The Mountain That Fell",
+   "Aloy investigates the ruins of GAIA Prime and retrieves a master override. She learns more about Ted Faro's actions and Sylens's involvement with HADES.",
+   [
+    "Aloy",
+    "GAIA",
+    "Sylens",
+    "HADES",
+    "Master override"
+   ]
+  ],
+  [
+   21,
+   "The Looming Shadow",
+   "Aloy and her allies prepare Meridian for an impending assault. She warns Avad of the danger posed by HADES and the reactivated machines.",
+   [
+    "Aloy",
+    "Avad",
+    "Erend",
+    "Varl",
+    "Meridian"
+   ]
+  ],
+  [
+   22,
+   "The Face of Extinction",
+   "Aloy defends Meridian and defeats HADES using the master override. She later visits Elisabet's resting place while Sylens secretly retains HADES.",
+   [
+    "Aloy",
+    "HADES",
+    "Helis",
+    "Elisabet",
+    "Sylens"
+   ]
+  ],
+  [
+   23,
+   "Reach for the Stars",
+   "Aloy and Varl search an ancient facility for a backup of GAIA. Their investigation fails to secure a usable copy, but reveals clues to other possibilities.",
+   [
+    "Aloy",
+    "Varl",
+    "GAIA",
+    "Far Zenith",
+    "Backup"
+   ]
+  ],
+  [
+   24,
+   "The Point of the Lance",
+   "Aloy returns to Meridian and investigates evidence left by Sylens. She departs toward the Forbidden West to continue her search.",
+   [
+    "Aloy",
+    "Sylens",
+    "Avad",
+    "Meridian",
+    "Forbidden West"
+   ]
+  ],
+  [
+   25,
+   "To the Brink",
+   "Aloy enters the Daunt and investigates obstacles preventing the embassy from taking place. She assists local inhabitants and prepares to cross into Tenakth territory.",
+   [
+    "Aloy",
+    "Erend",
+    "Daunt",
+    "Chainscrape",
+    "Embassy"
+   ]
+  ],
+  [
+   26,
+   "The Embassy",
+   "Aloy attends the meeting between Carja and Tenakth representatives. Regalla's rebels attack the gathering, leaving her to continue westward amid the conflict.",
+   [
+    "Aloy",
+    "Regalla",
+    "Tenakth",
+    "Kotallo",
+    "Embassy"
+   ]
+  ],
+  [
+   27,
+   "Death's Door",
+   "Aloy locates an ancient facility containing a backup of GAIA. She encounters powerful outsiders accompanied by another woman with Elisabet's appearance and escapes with the backup.",
+   [
+    "Aloy",
+    "GAIA",
+    "Sylens",
+    "Far Zenith",
+    "Mysterious woman"
+   ]
+  ],
+  [
+   28,
+   "The Dying Lands",
+   "Aloy and Varl help Zo investigate the machines associated with the Utaru's deteriorating environment. Their journey opens a route toward a facility that can house GAIA.",
+   [
+    "Aloy",
+    "Varl",
+    "Zo",
+    "Utaru",
+    "Repair Bay"
+   ]
+  ],
+  [
+   29,
+   "The Eye of the Earth",
+   "Aloy restores GAIA at a regional control center. GAIA explains the need to recover her missing subordinate functions in order to stabilize the biosphere.",
+   [
+    "Aloy",
+    "GAIA",
+    "MINERVA",
+    "Base",
+    "Subfunctions"
+   ]
+  ],
+  [
+   30,
+   "The Broken Sky",
+   "Aloy meets Chief Hekarro and seeks access to the region containing AETHER. She helps Kotallo challenge the opposition preventing a major Tenakth gathering.",
+   [
+    "Aloy",
+    "Hekarro",
+    "Kotallo",
+    "Tekotteh",
+    "AETHER"
+   ]
+  ],
+  [
+   31,
+   "The Kulrut",
+   "Aloy helps defend the Tenakth gathering against Regalla's forces. She obtains access to AETHER and can bring it back to GAIA.",
+   [
+    "Aloy",
+    "Hekarro",
+    "Regalla",
+    "Kotallo",
+    "AETHER"
+   ]
+  ],
+  [
+   32,
+   "Cradle of Echoes",
+   "Aloy's group investigates a distress signal from an ancient facility. They rescue Beta, another clone of Elisabet, and bring her to their base.",
+   [
+    "Aloy",
+    "Beta",
+    "Varl",
+    "Far Zenith",
+    "Distress signal"
+   ]
+  ],
+  [
+   33,
+   "The Sea of Sands",
+   "Aloy searches the ruins beneath Las Vegas for POSEIDON. She works with Oseram explorers to reach the submerged facility and recover the subordinate function.",
+   [
+    "Aloy",
+    "Morlund",
+    "Las Vegas",
+    "POSEIDON",
+    "Water"
+   ]
+  ],
+  [
+   34,
+   "Seeds of the Past",
+   "Aloy encounters Alva of the Quen while investigating a facility containing DEMETER. Together they uncover evidence of ancient agricultural research and recover the function.",
+   [
+    "Aloy",
+    "Alva",
+    "DEMETER",
+    "Quen",
+    "Greenhouse"
+   ]
+  ],
+  [
+   35,
+   "Faro's Tomb",
+   "Aloy and Alva enter Ted Faro's private bunker with a Quen leader called the Ceo. They discover the disturbing outcome of Faro's efforts to prolong his life and obtain information needed for GAIA's restoration.",
+   [
+    "Aloy",
+    "Alva",
+    "Ceo",
+    "Ted Faro",
+    "Thebes"
+   ]
+  ],
+  [
+   36,
+   "Gemini",
+   "Aloy and Beta attempt to capture HEPHAESTUS. Far Zenith attacks the operation, killing Varl and taking Beta and GAIA.",
+   [
+    "Aloy",
+    "Beta",
+    "Varl",
+    "HEPHAESTUS",
+    "Far Zenith"
+   ]
+  ],
+  [
+   37,
+   "All That Remains",
+   "Tilda rescues Aloy and reveals her history with Elisabet. They discuss a plan to oppose the remaining Zeniths and recover Beta.",
+   [
+    "Aloy",
+    "Tilda",
+    "Elisabet",
+    "Beta",
+    "Far Zenith"
+   ]
+  ],
+  [
+   38,
+   "The Wings of the Ten",
+   "Aloy gains the ability to fly on a machine and intervenes in Regalla's attack on Hekarro. She defeats Regalla and can decide whether to spare her.",
+   [
+    "Aloy",
+    "Regalla",
+    "Hekarro",
+    "Sunwing",
+    "Tenakth"
+   ]
+  ],
+  [
+   39,
+   "Singularity",
+   "Aloy and her allies assault the Zenith base and rescue Beta. The survivors learn that a destructive intelligence called Nemesis is approaching Earth, and Aloy chooses to remain and defend the planet.",
+   [
+    "Aloy",
+    "Beta",
+    "Tilda",
+    "Sylens",
+    "Nemesis",
+    "Far Zenith"
+   ]
+  ]
+ ],
+ "chars": [
+  {
+   "id": "aloy",
+   "name": "Aloy",
+   "role": "Nora outcast",
+   "facts": [
+    [
+     1,
+     "Discovers a Focus in ancient ruins."
+    ],
+    [
+     5,
+     "Loses her guardian Rost."
+    ],
+    [
+     14,
+     "Finds records of Elisabet Sobeck."
+    ],
+    [
+     19,
+     "Learns she is a clone of Elisabet."
+    ],
+    [
+     22,
+     "Defeats HADES at Meridian."
+    ],
+    [
+     27,
+     "Encounters Far Zenith."
+    ],
+    [
+     39,
+     "Chooses to defend Earth against Nemesis."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "rost",
+   "name": "Rost",
+   "role": "Nora outcast guardian",
+   "facts": [
+    [
+     1,
+     "Raises Aloy outside Nora society."
+    ],
+    [
+     2,
+     "Teaches her survival skills."
+    ],
+    [
+     5,
+     "Dies protecting her."
+    ]
+   ],
+   "main": true,
+   "dead": 5,
+   "from": 1
+  },
+  {
+   "id": "teersa",
+   "name": "Teersa",
+   "role": "Nora matriarch",
+   "facts": [
+    [
+     4,
+     "Welcomes Aloy to Mother's Heart."
+    ],
+    [
+     6,
+     "Supports granting Aloy the status of Seeker."
+    ],
+    [
+     19,
+     "Witnesses Aloy's return to the sacred mountain."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 4
+  },
+  {
+   "id": "teb",
+   "name": "Teb",
+   "role": "Nora tribesman",
+   "facts": [
+    [
+     2,
+     "Is rescued by the young Aloy."
+    ],
+    [
+     4,
+     "Reunites with Aloy before the Proving."
+    ],
+    [
+     22,
+     "Can support the defense of Meridian."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 2
+  },
+  {
+   "id": "olin",
+   "name": "Olin",
+   "role": "Oseram excavator",
+   "facts": [
+    [
+     4,
+     "Wears a Focus like Aloy's."
+    ],
+    [
+     10,
+     "Is connected to the attack through coercion."
+    ],
+    [
+     10,
+     "Can be spared by Aloy."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 4
+  },
+  {
+   "id": "erend",
+   "name": "Erend",
+   "role": "Oseram warrior",
+   "facts": [
+    [
+     4,
+     "Meets Aloy at Mother's Heart."
+    ],
+    [
+     11,
+     "Investigates Ersa's disappearance."
+    ],
+    [
+     12,
+     "Loses his sister."
+    ],
+    [
+     39,
+     "Assists the attack on the Zenith base."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 4
+  },
+  {
+   "id": "helis",
+   "name": "Helis",
+   "role": "Eclipse warrior",
+   "facts": [
+    [
+     5,
+     "Leads the attack on the Proving."
+    ],
+    [
+     18,
+     "Captures Aloy in Sunfall."
+    ],
+    [
+     22,
+     "Is defeated during the battle for Meridian."
+    ]
+   ],
+   "main": true,
+   "dead": 22,
+   "from": 5
+  },
+  {
+   "id": "sona",
+   "name": "Sona",
+   "role": "Nora war chief",
+   "facts": [
+    [
+     8,
+     "Leads Nora resistance against the Eclipse."
+    ],
+    [
+     9,
+     "Attacks the cult's stronghold."
+    ],
+    [
+     19,
+     "Helps defend the Nora."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 8
+  },
+  {
+   "id": "varl",
+   "name": "Varl",
+   "role": "Nora warrior",
+   "facts": [
+    [
+     8,
+     "Is Sona's son."
+    ],
+    [
+     9,
+     "Helps Aloy fight the Eclipse."
+    ],
+    [
+     23,
+     "Joins Aloy's search for GAIA."
+    ],
+    [
+     28,
+     "Meets Zo."
+    ],
+    [
+     36,
+     "Is killed by Erik during the Gemini operation."
+    ]
+   ],
+   "main": true,
+   "dead": 36,
+   "from": 8
+  },
+  {
+   "id": "ersa",
+   "name": "Ersa",
+   "role": "Vanguard captain",
+   "facts": [
+    [
+     11,
+     "Is Erend's missing sister."
+    ],
+    [
+     11,
+     "Is believed to have died."
+    ],
+    [
+     12,
+     "Is found alive but dies from her injuries."
+    ]
+   ],
+   "main": false,
+   "dead": 12,
+   "from": 11
+  },
+  {
+   "id": "dervahl",
+   "name": "Dervahl",
+   "role": "Oseram rebel",
+   "facts": [
+    [
+     11,
+     "Is associated with Ersa's disappearance."
+    ],
+    [
+     12,
+     "Has imprisoned Ersa."
+    ],
+    [
+     13,
+     "Is captured after his plot against Meridian fails."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 11
+  },
+  {
+   "id": "avad",
+   "name": "Sun-King Avad",
+   "role": "Carja ruler",
+   "facts": [
+    [
+     13,
+     "Rules Meridian."
+    ],
+    [
+     13,
+     "Is targeted by Dervahl."
+    ],
+    [
+     22,
+     "Coordinates the defense of his city."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 13
+  },
+  {
+   "id": "elisabet",
+   "name": "Elisabet Sobeck",
+   "role": "Ancient scientist",
+   "facts": [
+    [
+     14,
+     "Worked with Ted Faro during the machine crisis."
+    ],
+    [
+     17,
+     "Led Project Zero Dawn."
+    ],
+    [
+     19,
+     "Is Aloy's genetic predecessor."
+    ],
+    [
+     22,
+     "Her remains are found by Aloy."
+    ]
+   ],
+   "main": true,
+   "dead": 22,
+   "from": 14
+  },
+  {
+   "id": "ted",
+   "name": "Ted Faro",
+   "role": "Technology executive",
+   "facts": [
+    [
+     14,
+     "Built the company responsible for the rogue machines."
+    ],
+    [
+     17,
+     "Participated in the Zero Dawn project."
+    ],
+    [
+     20,
+     "Destroyed important knowledge and killed the project leaders."
+    ],
+    [
+     35,
+     "His final condition is uncovered in Thebes."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 14
+  },
+  {
+   "id": "sylens",
+   "name": "Sylens",
+   "role": "Mysterious researcher",
+   "facts": [
+    [
+     14,
+     "Guides Aloy through ancient facilities."
+    ],
+    [
+     20,
+     "Previously helped establish the Eclipse."
+    ],
+    [
+     22,
+     "Secretly captures HADES."
+    ],
+    [
+     39,
+     "Chooses to remain on Earth."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 14
+  },
+  {
+   "id": "gaia",
+   "name": "GAIA",
+   "role": "Terraforming intelligence",
+   "facts": [
+    [
+     17,
+     "Was designed to restore life on Earth."
+    ],
+    [
+     19,
+     "Created Aloy to help stop HADES."
+    ],
+    [
+     29,
+     "Is restored from a backup."
+    ],
+    [
+     39,
+     "Is recovered from Far Zenith."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 17
+  },
+  {
+   "id": "hades",
+   "name": "HADES",
+   "role": "Rogue subordinate function",
+   "facts": [
+    [
+     16,
+     "Commands the Eclipse."
+    ],
+    [
+     20,
+     "Seeks to destroy the restored biosphere."
+    ],
+    [
+     22,
+     "Is defeated by Aloy."
+    ],
+    [
+     27,
+     "Is permanently destroyed after Sylens's interrogation."
+    ]
+   ],
+   "main": true,
+   "dead": 27,
+   "from": 16
+  },
+  {
+   "id": "regalla",
+   "name": "Regalla",
+   "role": "Tenakth rebel leader",
+   "facts": [
+    [
+     26,
+     "Leads the attack on the embassy."
+    ],
+    [
+     31,
+     "Challenges Hekarro's rule."
+    ],
+    [
+     38,
+     "Can be killed or spared by Aloy."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 26
+  },
+  {
+   "id": "kotallo",
+   "name": "Kotallo",
+   "role": "Tenakth marshal",
+   "facts": [
+    [
+     26,
+     "Is injured during the embassy attack."
+    ],
+    [
+     30,
+     "Helps Aloy secure the Kulrut."
+    ],
+    [
+     39,
+     "Participates in the assault on Far Zenith."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 26
+  },
+  {
+   "id": "zo",
+   "name": "Zo",
+   "role": "Utaru gravesinger",
+   "facts": [
+    [
+     28,
+     "Helps Aloy investigate the dying lands."
+    ],
+    [
+     29,
+     "Joins the base's inhabitants."
+    ],
+    [
+     36,
+     "Loses Varl."
+    ],
+    [
+     39,
+     "Helps confront Far Zenith."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 28
+  },
+  {
+   "id": "beta",
+   "name": "Mysterious young woman",
+   "role": "Zenith captive",
+   "facts": [
+    [
+     27,
+     "Resembles Elisabet Sobeck."
+    ],
+    [
+     32,
+     "Is rescued by Aloy's group and identifies herself as Beta."
+    ],
+    [
+     36,
+     "Is captured by Far Zenith."
+    ],
+    [
+     39,
+     "Is rescued from the Zenith base."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 27,
+   "rename": [
+    [
+     32,
+     "Beta"
+    ]
+   ]
+  },
+  {
+   "id": "hekarro",
+   "name": "Hekarro",
+   "role": "Tenakth chief",
+   "facts": [
+    [
+     30,
+     "Seeks to unite the Tenakth clans."
+    ],
+    [
+     31,
+     "Survives Regalla's attack on the Kulrut."
+    ],
+    [
+     38,
+     "Is saved by Aloy's intervention."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 30
+  },
+  {
+   "id": "tekotteh",
+   "name": "Tekotteh",
+   "role": "Sky Clan commander",
+   "facts": [
+    [
+     30,
+     "Opposes Hekarro's authority."
+    ],
+    [
+     30,
+     "Controls access to a mountain stronghold."
+    ],
+    [
+     30,
+     "Is pressured into supporting the Kulrut."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 30
+  },
+  {
+   "id": "morlund",
+   "name": "Morlund",
+   "role": "Oseram explorer",
+   "facts": [
+    [
+     33,
+     "Investigates the ruins of Las Vegas."
+    ],
+    [
+     33,
+     "Helps Aloy reach the flooded facility."
+    ],
+    [
+     33,
+     "Dreams of restoring its lights and attractions."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 33
+  },
+  {
+   "id": "alva",
+   "name": "Alva",
+   "role": "Quen diviner",
+   "facts": [
+    [
+     34,
+     "Uses a Focus to investigate ancient records."
+    ],
+    [
+     34,
+     "Helps Aloy recover DEMETER."
+    ],
+    [
+     35,
+     "Joins the investigation of Thebes."
+    ],
+    [
+     39,
+     "Supports the final assault."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 34
+  },
+  {
+   "id": "ceo",
+   "name": "The Ceo",
+   "role": "Quen expedition leader",
+   "facts": [
+    [
+     35,
+     "Claims a special connection to Ted Faro."
+    ],
+    [
+     35,
+     "Enters Thebes with Aloy and Alva."
+    ],
+    [
+     35,
+     "Dies during the escape from Thebes."
+    ]
+   ],
+   "main": false,
+   "dead": 35,
+   "from": 35
+  },
+  {
+   "id": "tilda",
+   "name": "Tilda van der Meer",
+   "role": "Far Zenith member",
+   "facts": [
+    [
+     37,
+     "Rescues Aloy after Gemini."
+    ],
+    [
+     37,
+     "Previously knew Elisabet personally."
+    ],
+    [
+     39,
+     "Attempts to take Aloy away from Earth."
+    ],
+    [
+     39,
+     "Is killed after confronting Aloy."
+    ]
+   ],
+   "main": true,
+   "dead": 39,
+   "from": 37
+  },
+  {
+   "id": "erik",
+   "name": "Erik Visser",
+   "role": "Far Zenith enforcer",
+   "facts": [
+    [
+     27,
+     "Confronts Aloy in the ancient facility."
+    ],
+    [
+     36,
+     "Kills Varl."
+    ],
+    [
+     39,
+     "Is killed during the assault on Far Zenith."
+    ]
+   ],
+   "main": true,
+   "dead": 39,
+   "from": 27
+  },
+  {
+   "id": "gerard",
+   "name": "Gerard Bieri",
+   "role": "Far Zenith leader",
+   "facts": [
+    [
+     27,
+     "Appears with the powerful outsiders."
+    ],
+    [
+     36,
+     "Commands the capture of GAIA and Beta."
+    ],
+    [
+     39,
+     "Dies during the final assault."
+    ]
+   ],
+   "main": false,
+   "dead": 39,
+   "from": 27
+  },
+  {
+   "id": "nemesis",
+   "name": "Nemesis",
+   "role": "Hostile artificial intelligence",
+   "facts": [
+    [
+     39,
+     "Originated from Far Zenith's experiments."
+    ],
+    [
+     39,
+     "Destroyed the Zenith colony."
+    ],
+    [
+     39,
+     "Is traveling toward Earth."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 39
+  }
+ ],
+ "links": [
+  [
+   "aloy",
+   "rost",
+   1
+  ],
+  [
+   "aloy",
+   "teb",
+   2
+  ],
+  [
+   "aloy",
+   "teersa",
+   4
+  ],
+  [
+   "aloy",
+   "olin",
+   4
+  ],
+  [
+   "aloy",
+   "erend",
+   4
+  ],
+  [
+   "aloy",
+   "helis",
+   5
+  ],
+  [
+   "aloy",
+   "sona",
+   8
+  ],
+  [
+   "aloy",
+   "varl",
+   8
+  ],
+  [
+   "sona",
+   "varl",
+   8
+  ],
+  [
+   "erend",
+   "ersa",
+   11
+  ],
+  [
+   "aloy",
+   "ersa",
+   11
+  ],
+  [
+   "ersa",
+   "dervahl",
+   12
+  ],
+  [
+   "erend",
+   "dervahl",
+   12
+  ],
+  [
+   "aloy",
+   "avad",
+   13
+  ],
+  [
+   "avad",
+   "dervahl",
+   13
+  ],
+  [
+   "aloy",
+   "elisabet",
+   14
+  ],
+  [
+   "elisabet",
+   "ted",
+   14
+  ],
+  [
+   "aloy",
+   "sylens",
+   14
+  ],
+  [
+   "sylens",
+   "hades",
+   20
+  ],
+  [
+   "elisabet",
+   "gaia",
+   17
+  ],
+  [
+   "gaia",
+   "hades",
+   17
+  ],
+  [
+   "aloy",
+   "gaia",
+   19
+  ],
+  [
+   "aloy",
+   "regalla",
+   26
+  ],
+  [
+   "aloy",
+   "kotallo",
+   26
+  ],
+  [
+   "aloy",
+   "beta",
+   27
+  ],
+  [
+   "aloy",
+   "erik",
+   27
+  ],
+  [
+   "gerard",
+   "erik",
+   27
+  ],
+  [
+   "aloy",
+   "zo",
+   28
+  ],
+  [
+   "varl",
+   "zo",
+   28
+  ],
+  [
+   "aloy",
+   "hekarro",
+   30
+  ],
+  [
+   "hekarro",
+   "regalla",
+   30
+  ],
+  [
+   "kotallo",
+   "hekarro",
+   30
+  ],
+  [
+   "hekarro",
+   "tekotteh",
+   30
+  ],
+  [
+   "beta",
+   "gaia",
+   32
+  ],
+  [
+   "aloy",
+   "morlund",
+   33
+  ],
+  [
+   "aloy",
+   "alva",
+   34
+  ],
+  [
+   "alva",
+   "ceo",
+   35
+  ],
+  [
+   "ceo",
+   "ted",
+   35
+  ],
+  [
+   "varl",
+   "erik",
+   36
+  ],
+  [
+   "aloy",
+   "tilda",
+   37
+  ],
+  [
+   "tilda",
+   "elisabet",
+   37
+  ],
+  [
+   "tilda",
+   "nemesis",
+   39
+  ],
+  [
+   "gerard",
+   "nemesis",
+   39
+  ]
+ ],
+ "couples": [],
+ "kids": [
+  [
+   "sona",
+   "varl",
+   8
+  ]
+ ]
+}

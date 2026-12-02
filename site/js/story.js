@@ -120,7 +120,13 @@ window.SB = (() => {
      A position is part * 1000 + minute/chapter, so the whole saga is one timeline. */
   const isSaga = S => !!(S && Array.isArray(S.parts));
   function unitsOf(S) {
-    if (!isSaga(S)) return UNITS[typeOf(S)];
+    if (!isSaga(S)) {
+      // games whose steps are numbered missions you have completed (data.unit = 'Mission' | 'Chapter')
+      if (typeOf(S) === 'game' && S.unit) { const u = S.unit.toLowerCase();
+        return { label: 'Last ' + u + ' completed', placeholder: 'e.g. 3', upTo: true,
+          help: `Enter the last ${u} you completed. The board shows everything up to the end of it.` }; }
+      return UNITS[typeOf(S)];
+    }
     const min = S.unit === 'Minute';
     return { label: min ? 'Minutes watched' : 'Chapter', placeholder: min ? 'e.g. 45' : 'e.g. 12', upTo: true, partLabel: S.partLabel || (min ? 'Film' : 'Book'),
       help: min ? 'Pick the film you are watching and how many minutes in you are. The board shows everything up to that point, including the earlier films.'
@@ -134,11 +140,16 @@ window.SB = (() => {
   /* how a step's position reads in the chapter box: "Chapter 3", "S2E5", "Blade Runner 2049", "Goblet of Fire · Ch. 12" */
   function posLabel(S, ch) {
     if (isSaga(S)) { const p = S.parts[Math.floor(ch / 1000) - 1]; return p ? p.short + (S.unit === 'Chapter' ? ' · Ch. ' + (ch % 1000) : '') : ''; }
-    const ty = typeOf(S); return ty === 'series' ? fmtPos('series', ch) : ty === 'game' ? 'Chapter ' + ch : ty === 'book' ? 'Page ' + ch : 'Minute ' + ch;
+    const ty = typeOf(S); return ty === 'series' ? fmtPos('series', ch) : ty === 'game' ? gameLabel(S, ch) : ty === 'book' ? 'Page ' + ch : 'Minute ' + ch;
+  }
+  /* "Mission 12", or "Mass Effect 2 · Mission 12" when one title covers several games (data.ranges = [[from, to, name]]) */
+  function gameLabel(S, ch) {
+    const r = (S.ranges || []).find(r => ch >= r[0] && ch <= r[1]);
+    return (r ? r[2] + ' · ' : '') + (S.unit || 'Chapter') + ' ' + ch;
   }
   function fmtPos(type, n) { return type === 'series' ? `S${Math.floor(n / 100)}E${n % 100}` : String(n); }
   /* index of the step the board should open at for position n */
-  function basePos(S, n) { return UNITS[typeOf(S)].upTo ? chapterEnd(S, n) : chapterStart(S, n); }
+  function basePos(S, n) { return unitsOf(S).upTo ? chapterEnd(S, n) : chapterStart(S, n); }
   async function catalog() { try { const r = await fetch('data/catalog.json', { cache: 'no-cache' }); return r.ok ? r.json() : null; } catch (e) { return null; } }
   const KEY = g => 'stringboard:' + g + ':v1';
   function getState(g) { try { return JSON.parse(localStorage.getItem(KEY(g))) || {}; } catch (e) { return {}; } }

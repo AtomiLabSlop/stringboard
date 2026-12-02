@@ -1,0 +1,3705 @@
+{
+ "id": "masseffect",
+ "title": "Mass Effect Trilogy",
+ "type": "game",
+ "unit": "Mission",
+ "theme": {
+  "colors": [
+   "#0B1422",
+   "#263F60",
+   "#A9BDCF",
+   "#B43A32"
+  ],
+  "motif": "relay"
+ },
+ "notes": {
+  "scope": "The original three Mass Effect campaigns, including base-game recruitment and loyalty missions. Downloadable story expansions and unrelated optional assignments are excluded.",
+  "game_ranges": [
+   [
+    1,
+    10,
+    "Mass Effect"
+   ],
+   [
+    11,
+    38,
+    "Mass Effect 2"
+   ],
+   [
+    39,
+    58,
+    "Mass Effect 3"
+   ]
+  ],
+  "ordering": "Positions continue across all three games. Related objectives within individual planetary missions are grouped together. Parallel missions follow one valid campaign order.",
+  "spoiler_safety": "Positions represent completed missions. Players completing missions in a different order require individual mission-completion tracking.",
+  "branching": "Conditional deaths, recruitment outcomes and player-selected romances are not treated as universal events. A null death position does not guarantee survival.",
+  "sources": [
+   "https://masseffect.fandom.com/wiki/Missions",
+   "https://www.nightsolo.net/games/masseffect1/plot.html",
+   "https://twinfinite.net/guides/mass-effect-2-all-main-missions/",
+   "https://twinfinite.net/guides/mass-effect-3-all-main-missions/",
+   "https://www.pcgamesn.com/mass-effect-legendary-edition/mission-order-list-best",
+   "https://masseffect.fandom.com/wiki/Mass_Effect_3_Guide"
+  ]
+ },
+ "steps": [
+  [
+   1,
+   "Prologue: On the Normandy",
+   "Commander Shepard serves aboard an experimental Alliance frigate commanded by Captain Anderson. A mission to Eden Prime involves recovering a Prothean artifact under the supervision of a turian Spectre.",
+   [
+    "Shepard",
+    "Normandy",
+    "Anderson",
+    "Nihlus",
+    "Joker",
+    "Eden Prime",
+    "Protheans"
+   ]
+  ],
+  [
+   2,
+   "Prologue: Find the Beacon",
+   "Shepard discovers that Eden Prime is under attack by geth forces and that Saren has betrayed Nihlus. Contact with a Prothean beacon causes Shepard to experience disturbing visions.",
+   [
+    "Eden Prime",
+    "Saren",
+    "Nihlus",
+    "Ashley",
+    "Kaidan",
+    "Geth",
+    "Beacon"
+   ]
+  ],
+  [
+   3,
+   "Citadel: Expose Saren",
+   "Shepard gathers evidence proving Saren's involvement in the Eden Prime attack, assisted by several new allies. The Council revokes Saren's authority and appoints Shepard as humanity's first Spectre.",
+   [
+    "Citadel",
+    "Council",
+    "Tali",
+    "Garrus",
+    "Wrex",
+    "Udina",
+    "Spectres"
+   ]
+  ],
+  [
+   4,
+   "Find Liara T'Soni",
+   "Shepard travels to Therum to recover an asari archaeologist studying Prothean civilization. Liara joins the Normandy and offers expertise concerning Shepard's visions.",
+   [
+    "Therum",
+    "Liara",
+    "Protheans",
+    "Archaeology",
+    "Geth",
+    "Normandy"
+   ]
+  ],
+  [
+   5,
+   "Feros: Geth Attack / The Thorian",
+   "Shepard investigates a colony threatened by geth forces and discovers an ancient organism controlling its inhabitants. After destroying the Thorian, Shepard receives information through an asari named Shiala.",
+   [
+    "Feros",
+    "Zhu's Hope",
+    "Thorian",
+    "Shiala",
+    "Geth",
+    "ExoGeni"
+   ]
+  ],
+  [
+   6,
+   "Noveria: Geth Interest / Matriarch Benezia",
+   "Shepard investigates a corporate research facility where experiments involving rachni have become dangerous. Matriarch Benezia reveals information concerning Saren and the influence exerted upon her before Shepard determines the fate of a captive rachni queen.",
+   [
+    "Noveria",
+    "Benezia",
+    "Rachni Queen",
+    "Peak 15",
+    "Mu Relay",
+    "Indoctrination"
+   ]
+  ],
+  [
+   7,
+   "Virmire: Saren's Plan",
+   "Shepard joins a salarian operation against a facility where Saren is developing a krogan army. Sovereign reveals its true nature as a Reaper, and the destruction of the facility requires leaving either Ashley or Kaidan behind.",
+   [
+    "Virmire",
+    "Sovereign",
+    "Saren",
+    "Kirrahe",
+    "Genophage",
+    "Wrex",
+    "Sacrifice"
+   ]
+  ],
+  [
+   8,
+   "Race Against Time",
+   "The Council refuses to authorize Shepard's pursuit of Saren to Ilos and grounds the Normandy. Anderson helps Shepard regain control of the ship and continue the investigation.",
+   [
+    "Citadel",
+    "Council",
+    "Anderson",
+    "Udina",
+    "Normandy",
+    "Ilos"
+   ]
+  ],
+  [
+   9,
+   "Ilos: Find the Conduit",
+   "Shepard discovers a surviving Prothean virtual intelligence named Vigil on Ilos. Its records reveal the purpose of the Citadel and how the Protheans disrupted the Reapers' recurring extermination cycle.",
+   [
+    "Ilos",
+    "Vigil",
+    "Protheans",
+    "Conduit",
+    "Citadel",
+    "Reapers"
+   ]
+  ],
+  [
+   10,
+   "Race Against Time: Final Battle",
+   "Shepard pursues Saren to the Citadel while Sovereign attacks the station. Saren and Sovereign are defeated, while Shepard's decisions influence humanity's position within galactic government.",
+   [
+    "Citadel",
+    "Saren",
+    "Sovereign",
+    "Anderson",
+    "Hackett",
+    "Alliance",
+    "Council"
+   ]
+  ],
+  [
+   11,
+   "Prologue: Save Joker",
+   "An unidentified vessel attacks and destroys the Normandy while Shepard is investigating geth activity. Shepard helps Joker evacuate but is thrown into space and dies.",
+   [
+    "Normandy SR-1",
+    "Joker",
+    "Shepard",
+    "Evacuation",
+    "Unknown vessel",
+    "Space"
+   ]
+  ],
+  [
+   12,
+   "Prologue: Awakening",
+   "Shepard awakens inside a Cerberus research facility two years after the Normandy's destruction. With assistance from Jacob Taylor and Miranda Lawson, Shepard escapes the compromised Lazarus Project facility.",
+   [
+    "Lazarus Project",
+    "Cerberus",
+    "Miranda",
+    "Jacob",
+    "Wilson",
+    "Illusive Man"
+   ]
+  ],
+  [
+   13,
+   "Freedom's Progress",
+   "The Illusive Man sends Shepard to investigate a human colony whose population has disappeared. An encounter with Tali and a surviving colonist named Veetor provides evidence of Collector involvement.",
+   [
+    "Freedom's Progress",
+    "Collectors",
+    "Veetor",
+    "Tali",
+    "Cerberus",
+    "Human colonies"
+   ]
+  ],
+  [
+   14,
+   "Omega: Aria T'Loak",
+   "Shepard visits Omega and establishes contact with Aria T'Loak, the station's dominant criminal authority. Aria provides information concerning potential recruits operating within her territory.",
+   [
+    "Omega",
+    "Aria",
+    "Afterlife",
+    "Mercenaries",
+    "Archangel",
+    "Mordin"
+   ]
+  ],
+  [
+   15,
+   "Dossier: The Professor",
+   "Shepard enters an isolated district of Omega suffering from a deadly epidemic. Mordin Solus agrees to join the mission against the Collectors after resolving the crisis at his clinic.",
+   [
+    "Mordin",
+    "Omega",
+    "Plague",
+    "Clinic",
+    "Vorcha",
+    "Collectors"
+   ]
+  ],
+  [
+   16,
+   "Dossier: Archangel",
+   "Shepard infiltrates a mercenary operation targeting a vigilante known as Archangel. The vigilante is revealed to be Garrus Vakarian, who survives the confrontation and rejoins Shepard.",
+   [
+    "Garrus",
+    "Archangel",
+    "Omega",
+    "Blue Suns",
+    "Eclipse",
+    "Blood Pack"
+   ]
+  ],
+  [
+   17,
+   "Dossier: The Convict",
+   "Shepard travels to the prison ship Purgatory to recruit a powerful human biotic. After the prison's leadership turns against Shepard, the captive known as Jack escapes and joins the Normandy.",
+   [
+    "Jack",
+    "Purgatory",
+    "Kuril",
+    "Biotics",
+    "Prison",
+    "Cerberus"
+   ]
+  ],
+  [
+   18,
+   "Dossier: The Warlord",
+   "Shepard investigates a krogan breeding operation led by the scientist Okeer. Okeer dies protecting his research, leaving Shepard with a genetically engineered krogan held inside a maturation tank.",
+   [
+    "Okeer",
+    "Grunt",
+    "Korlus",
+    "Krogan",
+    "Maturation tank",
+    "Blue Suns"
+   ]
+  ],
+  [
+   19,
+   "Horizon",
+   "Shepard responds to a Collector attack on another human colony. The surviving Alliance squadmate from Virmire questions Shepard's involvement with Cerberus after the Collectors withdraw.",
+   [
+    "Horizon",
+    "Collectors",
+    "Harbinger",
+    "Alliance",
+    "Ashley",
+    "Kaidan",
+    "Defense towers"
+   ]
+  ],
+  [
+   20,
+   "Dossier: Tali",
+   "Shepard investigates a quarian expedition threatened by geth forces on Haestrom. Tali survives the confrontation and can join the Normandy's mission against the Collectors.",
+   [
+    "Tali",
+    "Haestrom",
+    "Kal'Reegar",
+    "Geth",
+    "Quarians",
+    "Solar radiation"
+   ]
+  ],
+  [
+   21,
+   "Dossier: The Assassin",
+   "Shepard travels to Illium to locate the drell assassin Thane Krios. After completing his assignment against Nassana Dantius, Thane agrees to participate in Shepard's mission.",
+   [
+    "Illium",
+    "Thane",
+    "Nassana Dantius",
+    "Drell",
+    "Assassin",
+    "Dantius Towers"
+   ]
+  ],
+  [
+   22,
+   "Dossier: The Justicar",
+   "Shepard encounters the asari justicar Samara while she investigates a dangerous fugitive on Illium. Recovering information about her quarry allows Samara to pledge her service to Shepard.",
+   [
+    "Samara",
+    "Illium",
+    "Justicar",
+    "Eclipse",
+    "Asari",
+    "Investigation"
+   ]
+  ],
+  [
+   23,
+   "Mordin: Old Blood",
+   "Mordin asks Shepard to investigate experiments concerning the krogan genophage on Tuchanka. They discover his former student Maelon and research that could eventually contribute to a cure.",
+   [
+    "Mordin",
+    "Maelon",
+    "Tuchanka",
+    "Genophage",
+    "Krogan",
+    "Research"
+   ]
+  ],
+  [
+   24,
+   "Grunt: Rite of Passage",
+   "Grunt experiences a biological and psychological crisis associated with krogan maturity. Shepard accompanies him through a traditional trial that can establish his standing within Clan Urdnot.",
+   [
+    "Grunt",
+    "Tuchanka",
+    "Clan Urdnot",
+    "Rite of Passage",
+    "Krogan",
+    "Thresher maw"
+   ]
+  ],
+  [
+   25,
+   "Collector Ship",
+   "Shepard investigates an apparently disabled Collector vessel and discovers that the Collectors originated from the Protheans. The investigation also reveals the danger of approaching the Collector base through the Omega-4 Relay.",
+   [
+    "Collectors",
+    "Protheans",
+    "EDI",
+    "Omega-4 Relay",
+    "Collector Ship",
+    "Illusive Man"
+   ]
+  ],
+  [
+   26,
+   "Miranda: The Prodigal",
+   "Miranda seeks Shepard's assistance protecting her sister Oriana from their controlling father. A betrayal during the relocation operation threatens the family Miranda has attempted to keep safe.",
+   [
+    "Miranda",
+    "Oriana",
+    "Henry Lawson",
+    "Nikhet",
+    "Illium",
+    "Eclipse"
+   ]
+  ],
+  [
+   27,
+   "Jacob: The Gift of Greatness",
+   "Jacob investigates a distress signal connected to his long-missing father. The survivors of a crashed vessel reveal that Ronald Taylor has abused his authority over the stranded crew.",
+   [
+    "Jacob",
+    "Ronald Taylor",
+    "Hugo Gernsback",
+    "Crash site",
+    "Survivors",
+    "Distress signal"
+   ]
+  ],
+  [
+   28,
+   "Jack: Subject Zero",
+   "Jack returns to a Cerberus facility where she was imprisoned and subjected to experiments as a child. The investigation reveals the conditions behind her hostility toward Cerberus.",
+   [
+    "Jack",
+    "Cerberus",
+    "Teltin Facility",
+    "Pragia",
+    "Biotics",
+    "Experiments"
+   ]
+  ],
+  [
+   29,
+   "Garrus: Eye for an Eye",
+   "Garrus tracks Sidonis, a former teammate whose betrayal led to the destruction of his vigilante group. Shepard can influence whether Garrus carries out his revenge.",
+   [
+    "Garrus",
+    "Sidonis",
+    "Citadel",
+    "Omega",
+    "Betrayal",
+    "Revenge"
+   ]
+  ],
+  [
+   30,
+   "Thane: Sins of the Father",
+   "Thane asks Shepard to prevent his estranged son from carrying out an assassination. The investigation offers Thane an opportunity to reconnect with Kolyat.",
+   [
+    "Thane",
+    "Kolyat",
+    "Citadel",
+    "Joram Talid",
+    "Assassination",
+    "Family"
+   ]
+  ],
+  [
+   31,
+   "Samara: The Ardat-Yakshi",
+   "Samara pursues Morinth, her daughter, who possesses a dangerous condition associated with asari reproduction. Shepard becomes involved in the confrontation between the two women and can determine which one survives.",
+   [
+    "Samara",
+    "Morinth",
+    "Omega",
+    "Ardat-Yakshi",
+    "Afterlife",
+    "Justicar"
+   ]
+  ],
+  [
+   32,
+   "Tali: Treason",
+   "Tali faces charges brought by the quarian Admiralty Board over dangerous geth research. Shepard investigates a vessel connected to her father's experiments and determines how to present the evidence.",
+   [
+    "Tali",
+    "Rael'Zorah",
+    "Admiralty Board",
+    "Alarei",
+    "Geth",
+    "Migrant Fleet"
+   ]
+  ],
+  [
+   33,
+   "Reaper IFF",
+   "Shepard boards a derelict Reaper to recover technology required to navigate the Omega-4 Relay. During the investigation, a geth platform assists the squad and can be recovered for examination aboard the Normandy.",
+   [
+    "Derelict Reaper",
+    "IFF",
+    "Legion",
+    "Husks",
+    "Omega-4 Relay",
+    "Indoctrination"
+   ]
+  ],
+  [
+   34,
+   "Legion: A House Divided",
+   "Legion asks Shepard to investigate a group of geth aligned with the Reapers. Shepard learns more about geth society and must decide how to deal with the hostile faction.",
+   [
+    "Legion",
+    "Geth",
+    "Heretics",
+    "Reapers",
+    "Consensus",
+    "Virus"
+   ]
+  ],
+  [
+   35,
+   "Normandy Attacked",
+   "While Shepard's squad is away, the Collectors board the Normandy and abduct most of its crew. Joker removes restrictions on EDI, allowing the artificial intelligence to regain control of the ship.",
+   [
+    "Normandy",
+    "Joker",
+    "EDI",
+    "Collectors",
+    "Kelly Chambers",
+    "Abduction"
+   ]
+  ],
+  [
+   36,
+   "Use Omega-4 Relay",
+   "Shepard takes the Normandy through the Omega-4 Relay into a region containing the remains of numerous destroyed vessels. The ship's preparations influence its ability to reach the Collector base safely.",
+   [
+    "Omega-4 Relay",
+    "Normandy",
+    "Collector Base",
+    "Joker",
+    "EDI",
+    "Ship upgrades"
+   ]
+  ],
+  [
+   37,
+   "Collector Base: Infiltration",
+   "Shepard's team enters the Collector base and attempts to reach the captured Normandy crew. The survival of squad members and prisoners depends on earlier preparations and operational decisions.",
+   [
+    "Collector Base",
+    "Collectors",
+    "Normandy crew",
+    "Loyalty",
+    "Rescue",
+    "Specialists"
+   ]
+  ],
+  [
+   38,
+   "Collector Base: The Long Walk",
+   "Shepard discovers that the Collectors are constructing a Reaper using human biological material. After destroying the developing Reaper, Shepard must decide whether to preserve the base for Cerberus or destroy it.",
+   [
+    "Human-Reaper",
+    "Collector Base",
+    "Harbinger",
+    "Illusive Man",
+    "Cerberus",
+    "Reapers"
+   ]
+  ],
+  [
+   39,
+   "Prologue: Earth",
+   "Shepard is on Earth when the Reapers launch their invasion of the planet. Anderson remains behind to coordinate resistance while Shepard departs aboard the Normandy to seek galactic assistance.",
+   [
+    "Earth",
+    "Vancouver",
+    "Reapers",
+    "Anderson",
+    "James Vega",
+    "Normandy",
+    "Alliance"
+   ]
+  ],
+  [
+   40,
+   "Priority: Mars",
+   "Shepard meets Liara at a Prothean research archive containing plans for a possible weapon against the Reapers. Cerberus attempts to seize the information, and the surviving Virmire squadmate is seriously injured.",
+   [
+    "Mars",
+    "Liara",
+    "Crucible",
+    "Cerberus",
+    "Eva Coré",
+    "Prothean archives"
+   ]
+  ],
+  [
+   41,
+   "Priority: The Citadel I",
+   "Shepard presents the threat to galactic leadership and seeks military support for Earth. The Council's response makes clear that cooperation will require resolving conflicts affecting the other major species.",
+   [
+    "Citadel",
+    "Council",
+    "Udina",
+    "Hackett",
+    "Palaven",
+    "Alliance"
+   ]
+  ],
+  [
+   42,
+   "Priority: Palaven",
+   "Shepard travels to Palaven's moon Menae to locate the turian military leadership. Primarch Victus agrees to support negotiations involving the krogan, while the Normandy gains a means of pursuing the wider alliance.",
+   [
+    "Menae",
+    "Palaven",
+    "Victus",
+    "Garrus",
+    "Turians",
+    "Reapers"
+   ]
+  ],
+  [
+   43,
+   "Priority: Sur'Kesh",
+   "Negotiations between turians, krogan and salarians center on a possible cure for the genophage. Shepard helps evacuate a fertile krogan female from a salarian research facility during a Cerberus attack.",
+   [
+    "Sur'Kesh",
+    "Eve",
+    "Mordin",
+    "Krogan",
+    "Salarians",
+    "Genophage",
+    "Cerberus"
+   ]
+  ],
+  [
+   44,
+   "Tuchanka: Turian Platoon",
+   "Shepard investigates the disappearance of a turian military unit on Tuchanka. The surviving soldiers reveal that their operation concerns a dangerous weapon left behind during an earlier conflict.",
+   [
+    "Tuchanka",
+    "Tarquin Victus",
+    "Turian platoon",
+    "Bomb",
+    "Reapers",
+    "Krogan"
+   ]
+  ],
+  [
+   45,
+   "Tuchanka: Bomb",
+   "Shepard assists the turians in preventing Cerberus from activating a concealed bomb on Tuchanka. Tarquin Victus sacrifices himself to prevent its detonation.",
+   [
+    "Tuchanka",
+    "Tarquin Victus",
+    "Bomb",
+    "Cerberus",
+    "Turians",
+    "Sacrifice"
+   ]
+  ],
+  [
+   46,
+   "Attican Traverse: Krogan Team",
+   "Shepard investigates the disappearance of a krogan scouting party inside a network of rachni tunnels. The operation reveals how the Reapers have exploited rachni biology to produce new creatures.",
+   [
+    "Rachni",
+    "Krogan",
+    "Grunt",
+    "Reapers",
+    "Ravagers",
+    "Queen"
+   ]
+  ],
+  [
+   47,
+   "Priority: Tuchanka",
+   "Shepard participates in an operation to distribute a genophage cure through the Shroud. The outcome determines whether the krogan receive the cure or are deceived through a secret salarian agreement.",
+   [
+    "Tuchanka",
+    "Genophage",
+    "Shroud",
+    "Mordin",
+    "Eve",
+    "Krogan",
+    "Salarians"
+   ]
+  ],
+  [
+   48,
+   "Priority: The Citadel II",
+   "Cerberus launches an attempted takeover of the Citadel with assistance from within the government. Shepard confronts the conspiracy, which involves Udina and a Cerberus operative named Kai Leng.",
+   [
+    "Citadel",
+    "Udina",
+    "Kai Leng",
+    "Cerberus",
+    "Bailey",
+    "Council",
+    "Thane"
+   ]
+  ],
+  [
+   49,
+   "Priority: Perseus Veil",
+   "Shepard meets representatives of the quarian fleet following their decision to attack the geth. The quarians seek assistance against geth forces that have accepted Reaper support.",
+   [
+    "Quarians",
+    "Admiralty Board",
+    "Perseus Veil",
+    "Rannoch",
+    "Geth",
+    "Reapers"
+   ]
+  ],
+  [
+   50,
+   "Priority: Geth Dreadnought",
+   "Shepard boards a geth warship to disable the Reaper signal strengthening its forces. A familiar geth platform or its replacement provides assistance while the quarian leadership makes a dangerous military decision.",
+   [
+    "Geth Dreadnought",
+    "Legion",
+    "Tali",
+    "Gerrel",
+    "Reaper signal",
+    "Quarian fleet"
+   ]
+  ],
+  [
+   51,
+   "Rannoch: Admiral Koris",
+   "Shepard searches Rannoch for survivors of Admiral Koris's crashed vessel. The rescue requires deciding whether to prioritize the admiral or members of his civilian crew.",
+   [
+    "Rannoch",
+    "Koris",
+    "Quarians",
+    "Civilian fleet",
+    "Geth",
+    "Rescue"
+   ]
+  ],
+  [
+   52,
+   "Rannoch: Geth Fighter Squadrons",
+   "Shepard enters the geth consensus through a virtual interface and discovers historical records of the conflict between geth and quarians. The operation disables a threat to the quarian civilian fleet.",
+   [
+    "Rannoch",
+    "Geth consensus",
+    "Morning War",
+    "Quarians",
+    "Legion",
+    "Fighter squadrons"
+   ]
+  ],
+  [
+   53,
+   "Priority: Rannoch",
+   "Shepard confronts a Reaper coordinating geth resistance on Rannoch. The subsequent struggle over Reaper technology can lead to the destruction of either civilization or reconciliation between the geth and quarians.",
+   [
+    "Rannoch",
+    "Reaper",
+    "Legion",
+    "Tali",
+    "Geth",
+    "Quarians",
+    "Peace"
+   ]
+  ],
+  [
+   54,
+   "Priority: The Citadel III",
+   "The asari representative reveals that her government has concealed an important Prothean artifact on Thessia. Shepard is directed toward the asari homeworld to obtain information needed to complete the Crucible.",
+   [
+    "Citadel",
+    "Asari Councilor",
+    "Thessia",
+    "Protheans",
+    "Catalyst",
+    "Crucible"
+   ]
+  ],
+  [
+   55,
+   "Priority: Thessia",
+   "Shepard discovers a Prothean intelligence named Vendetta inside an asari temple. Kai Leng intervenes and steals the intelligence as Thessia falls to the Reapers.",
+   [
+    "Thessia",
+    "Temple of Athame",
+    "Vendetta",
+    "Kai Leng",
+    "Liara",
+    "Catalyst"
+   ]
+  ],
+  [
+   56,
+   "Priority: Horizon",
+   "Shepard investigates Sanctuary, a supposed refugee facility secretly operated by Cerberus. Evidence reveals experiments involving Reaper transformation and connects the operation to Henry Lawson.",
+   [
+    "Horizon",
+    "Sanctuary",
+    "Henry Lawson",
+    "Miranda",
+    "Oriana",
+    "Cerberus",
+    "Indoctrination"
+   ]
+  ],
+  [
+   57,
+   "Priority: Cerberus Headquarters",
+   "Shepard attacks Cerberus's headquarters and defeats Kai Leng. Vendetta reveals that the Citadel is the Crucible's missing component, but the Reapers have already moved the station to Earth.",
+   [
+    "Cronos Station",
+    "Kai Leng",
+    "Vendetta",
+    "Illusive Man",
+    "Citadel",
+    "Catalyst",
+    "Cerberus"
+   ]
+  ],
+  [
+   58,
+   "Priority: Earth",
+   "The assembled galactic forces attempt to reclaim Earth and activate the Crucible. Shepard confronts the Illusive Man aboard the Citadel before encountering the intelligence responsible for the Reapers and determining the galaxy's future.",
+   [
+    "Earth",
+    "London",
+    "Anderson",
+    "Illusive Man",
+    "Catalyst",
+    "Crucible",
+    "Reapers",
+    "Choice"
+   ]
+  ]
+ ],
+ "chars": [
+  {
+   "id": "shepard",
+   "name": "Commander Shepard",
+   "role": "Alliance officer",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Serves aboard the Normandy under Captain Anderson."
+    ],
+    [
+     2,
+     "Receives visions from a Prothean beacon."
+    ],
+    [
+     3,
+     "Becomes humanity's first Spectre."
+    ],
+    [
+     7,
+     "Learns that Sovereign is a Reaper."
+    ],
+    [
+     11,
+     "Dies following the destruction of the original Normandy."
+    ],
+    [
+     12,
+     "Is restored to life by the Lazarus Project."
+    ],
+    [
+     38,
+     "Ends the Collector threat and can reject Cerberus's plans for the base."
+    ],
+    [
+     58,
+     "Reaches the intelligence responsible for the Reapers."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "anderson",
+   "name": "David Anderson",
+   "role": "Alliance commander",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Commands the Normandy during the Eden Prime mission."
+    ],
+    [
+     3,
+     "Supports Shepard's appointment as a Spectre."
+    ],
+    [
+     3,
+     "Relinquishes command of the Normandy to Shepard."
+    ],
+    [
+     8,
+     "Helps Shepard escape the Citadel's restrictions."
+    ],
+    [
+     39,
+     "Remains on Earth to organize resistance against the Reapers."
+    ],
+    [
+     58,
+     "Reaches the Citadel alongside Shepard."
+    ],
+    [
+     58,
+     "Dies following the confrontation with the Illusive Man."
+    ]
+   ],
+   "main": true,
+   "dead": 58
+  },
+  {
+   "id": "joker",
+   "name": "Jeff Moreau",
+   "role": "Normandy pilot",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Pilots the Normandy under the callsign Joker."
+    ],
+    [
+     1,
+     "Has a medical condition affecting the strength of his bones."
+    ],
+    [
+     3,
+     "Continues serving aboard the Normandy under Shepard."
+    ],
+    [
+     11,
+     "Survives the destruction of the original Normandy."
+    ],
+    [
+     13,
+     "Returns as pilot of the Cerberus-built Normandy SR-2."
+    ],
+    [
+     35,
+     "Removes restrictions on EDI during the Collector attack."
+    ],
+    [
+     39,
+     "Continues piloting the Normandy under Alliance command."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "kaidan",
+   "name": "Kaidan Alenko",
+   "role": "Alliance biotic officer",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Serves aboard the Normandy."
+    ],
+    [
+     2,
+     "Accompanies Shepard during the Eden Prime mission."
+    ],
+    [
+     3,
+     "Possesses human biotic abilities enhanced by an L2 implant."
+    ],
+    [
+     7,
+     "Can be left behind during the destruction of Saren's facility."
+    ],
+    [
+     19,
+     "If alive, questions Shepard's cooperation with Cerberus."
+    ],
+    [
+     40,
+     "If alive, sustains serious injuries on Mars."
+    ],
+    [
+     48,
+     "If alive, can resume cooperation with Shepard."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "ashley",
+   "name": "Ashley Williams",
+   "role": "Alliance marine",
+   "from": 2,
+   "facts": [
+    [
+     2,
+     "Survives the geth attack on her unit at Eden Prime."
+    ],
+    [
+     2,
+     "Joins Shepard during the investigation of the colony."
+    ],
+    [
+     3,
+     "Comes from a family with a history of military service."
+    ],
+    [
+     7,
+     "Can be left behind during the destruction of Saren's facility."
+    ],
+    [
+     19,
+     "If alive, questions Shepard's cooperation with Cerberus."
+    ],
+    [
+     40,
+     "If alive, sustains serious injuries on Mars."
+    ],
+    [
+     48,
+     "If alive, can resume cooperation with Shepard."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "nihlus",
+   "name": "Nihlus Kryik",
+   "role": "Turian Spectre",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Has been assigned to evaluate Shepard's suitability for the Spectres."
+    ],
+    [
+     1,
+     "Accompanies the Normandy to Eden Prime."
+    ],
+    [
+     2,
+     "Encounters Saren during the attack on Eden Prime."
+    ],
+    [
+     2,
+     "Is killed by Saren."
+    ]
+   ],
+   "main": false,
+   "dead": 2
+  },
+  {
+   "id": "saren",
+   "name": "Saren Arterius",
+   "role": "Turian Spectre",
+   "from": 2,
+   "facts": [
+    [
+     2,
+     "Is responsible for killing Nihlus on Eden Prime."
+    ],
+    [
+     3,
+     "Is working with geth forces."
+    ],
+    [
+     3,
+     "Is stripped of his Spectre authority."
+    ],
+    [
+     6,
+     "Has subjected Benezia to the influence of Sovereign."
+    ],
+    [
+     7,
+     "Is attempting to establish cooperation with the Reapers."
+    ],
+    [
+     7,
+     "Has developed a facility for breeding krogan soldiers."
+    ],
+    [
+     10,
+     "Attempts to give Sovereign control of the Citadel."
+    ],
+    [
+     10,
+     "Dies during the confrontation with Shepard."
+    ]
+   ],
+   "main": true,
+   "dead": 10
+  },
+  {
+   "id": "udina",
+   "name": "Donnel Udina",
+   "role": "Human ambassador",
+   "from": 3,
+   "facts": [
+    [
+     3,
+     "Represents humanity's interests on the Citadel."
+    ],
+    [
+     3,
+     "Supports efforts to expose Saren."
+    ],
+    [
+     3,
+     "Advocates greater human influence within galactic government."
+    ],
+    [
+     8,
+     "Supports the decision to ground the Normandy."
+    ],
+    [
+     41,
+     "Serves as humanity's representative on the Council."
+    ],
+    [
+     48,
+     "Cooperates with Cerberus during the attempted Citadel takeover."
+    ],
+    [
+     48,
+     "Is killed during the confrontation with Shepard."
+    ]
+   ],
+   "main": true,
+   "dead": 48
+  },
+  {
+   "id": "hackett",
+   "name": "Steven Hackett",
+   "role": "Alliance admiral",
+   "from": 3,
+   "facts": [
+    [
+     3,
+     "Serves as a senior officer in the Systems Alliance."
+    ],
+    [
+     3,
+     "Can provide Shepard with assignments during the investigation of Saren."
+    ],
+    [
+     10,
+     "Commands Alliance forces participating in the battle at the Citadel."
+    ],
+    [
+     40,
+     "Supports construction of the Crucible."
+    ],
+    [
+     57,
+     "Coordinates Alliance operations against Cerberus."
+    ],
+    [
+     58,
+     "Commands the assembled fleets during the battle for Earth."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "garrus",
+   "name": "Garrus Vakarian",
+   "role": "C-Sec investigator",
+   "from": 3,
+   "facts": [
+    [
+     3,
+     "Investigates Saren while working for Citadel Security."
+    ],
+    [
+     3,
+     "Is frustrated by restrictions imposed on his investigation."
+    ],
+    [
+     3,
+     "Can join Shepard's crew."
+    ],
+    [
+     16,
+     "Has become a vigilante on Omega under the name Archangel."
+    ],
+    [
+     16,
+     "Has lost his former team of vigilantes."
+    ],
+    [
+     29,
+     "Discovers the whereabouts of Sidonis."
+    ],
+    [
+     42,
+     "If alive, assists turian military forces defending Palaven."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "rename": [
+    [
+     16,
+     "Archangel"
+    ]
+   ]
+  },
+  {
+   "id": "tali",
+   "name": "Tali'Zorah nar Rayya",
+   "role": "Quarian pilgrim",
+   "from": 3,
+   "facts": [
+    [
+     3,
+     "Is undertaking a traditional quarian pilgrimage."
+    ],
+    [
+     3,
+     "Possesses evidence connecting Saren to the Eden Prime attack."
+    ],
+    [
+     3,
+     "Joins Shepard aboard the Normandy."
+    ],
+    [
+     13,
+     "Has become involved in missions for the Migrant Fleet."
+    ],
+    [
+     20,
+     "Can rejoin Shepard after the events on Haestrom."
+    ],
+    [
+     32,
+     "Faces charges related to geth research conducted by her father."
+    ],
+    [
+     32,
+     "Discovers that her father's experiments caused the disaster aboard the Alarei."
+    ],
+    [
+     53,
+     "If alive, participates in the resolution of the quarian-geth conflict."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "rename": [
+    [
+     13,
+     "Tali'Zorah vas Neema"
+    ],
+    [
+     20,
+     "Tali'Zorah"
+    ]
+   ]
+  },
+  {
+   "id": "wrex",
+   "name": "Urdnot Wrex",
+   "role": "Krogan mercenary",
+   "from": 3,
+   "facts": [
+    [
+     3,
+     "Works as a bounty hunter and mercenary."
+    ],
+    [
+     3,
+     "Can join Shepard's investigation of Saren."
+    ],
+    [
+     3,
+     "Belongs to the krogan species affected by the genophage."
+    ],
+    [
+     7,
+     "Opposes destroying Saren's research without considering its potential benefit to the krogan."
+    ],
+    [
+     7,
+     "Can be persuaded to support Shepard or be killed during the disagreement."
+    ],
+    [
+     23,
+     "If alive, has become a leader on Tuchanka."
+    ],
+    [
+     43,
+     "If alive, seeks a genophage cure in exchange for krogan military support."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "liara",
+   "name": "Liara T'Soni",
+   "role": "Asari archaeologist",
+   "from": 4,
+   "facts": [
+    [
+     4,
+     "Specializes in the study of Prothean civilization."
+    ],
+    [
+     4,
+     "Is the daughter of Matriarch Benezia."
+    ],
+    [
+     4,
+     "Joins Shepard after being rescued on Therum."
+    ],
+    [
+     9,
+     "Helps interpret information concerning the Protheans."
+    ],
+    [
+     21,
+     "Has become an information broker on Illium."
+    ],
+    [
+     40,
+     "Discovers plans for the Crucible in the Martian archives."
+    ],
+    [
+     40,
+     "Has gained control of the Shadow Broker's information network."
+    ],
+    [
+     55,
+     "Discovers evidence of Prothean influence on asari civilization."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "chakwas",
+   "name": "Karin Chakwas",
+   "role": "Alliance physician",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Serves as the Normandy's medical officer."
+    ],
+    [
+     2,
+     "Treats Shepard following exposure to the Prothean beacon."
+    ],
+    [
+     13,
+     "Can resume medical duties aboard the Normandy SR-2."
+    ],
+    [
+     35,
+     "Is among the crew abducted by the Collectors."
+    ],
+    [
+     37,
+     "Can be rescued from the Collector base."
+    ],
+    [
+     41,
+     "If alive, can return to the Normandy under Alliance command."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "benezia",
+   "name": "Matriarch Benezia",
+   "role": "Asari matriarch",
+   "from": 3,
+   "facts": [
+    [
+     3,
+     "Is connected to Saren's activities."
+    ],
+    [
+     4,
+     "Is Liara T'Soni's mother."
+    ],
+    [
+     6,
+     "Participates in research involving the rachni on Noveria."
+    ],
+    [
+     6,
+     "Has been subjected to Sovereign's indoctrination."
+    ],
+    [
+     6,
+     "Provides Shepard with information concerning the Mu Relay."
+    ],
+    [
+     6,
+     "Dies during the confrontation at Peak 15."
+    ]
+   ],
+   "main": true,
+   "dead": 6
+  },
+  {
+   "id": "shiala",
+   "name": "Shiala",
+   "role": "Asari commando",
+   "from": 5,
+   "facts": [
+    [
+     5,
+     "Previously served Matriarch Benezia."
+    ],
+    [
+     5,
+     "Was surrendered to the Thorian by Saren."
+    ],
+    [
+     5,
+     "Has been used by the Thorian to communicate with others."
+    ],
+    [
+     5,
+     "Transfers knowledge acquired through the Thorian to Shepard."
+    ],
+    [
+     5,
+     "Can be spared or killed following the destruction of the organism."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "thorian",
+   "name": "The Thorian",
+   "role": "Ancient sentient organism",
+   "from": 5,
+   "facts": [
+    [
+     5,
+     "Lives beneath the human colony of Zhu's Hope."
+    ],
+    [
+     5,
+     "Can influence the behavior of nearby individuals."
+    ],
+    [
+     5,
+     "Possesses knowledge acquired over an immense lifespan."
+    ],
+    [
+     5,
+     "Previously exchanged information with Saren."
+    ],
+    [
+     5,
+     "Is destroyed by Shepard."
+    ]
+   ],
+   "main": false,
+   "dead": 5
+  },
+  {
+   "id": "rachni-queen",
+   "name": "Rachni Queen",
+   "role": "Rachni reproductive leader",
+   "from": 6,
+   "facts": [
+    [
+     6,
+     "Has been raised in captivity at the Noveria research facility."
+    ],
+    [
+     6,
+     "Can communicate through the bodies of other individuals."
+    ],
+    [
+     6,
+     "Claims that the rachni were influenced by an external presence during their historical wars."
+    ],
+    [
+     6,
+     "Can be released or killed by Shepard."
+    ],
+    [
+     46,
+     "If previously spared, can be found imprisoned by the Reapers."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "kirrahe",
+   "name": "Captain Kirrahe",
+   "role": "Salarian intelligence officer",
+   "from": 7,
+   "facts": [
+    [
+     7,
+     "Commands a salarian Special Tasks Group unit on Virmire."
+    ],
+    [
+     7,
+     "Investigates Saren's krogan breeding operation."
+    ],
+    [
+     7,
+     "Coordinates the assault alongside Shepard."
+    ],
+    [
+     7,
+     "Can survive or die depending on the operation's outcome."
+    ],
+    [
+     43,
+     "If alive, serves at the salarian research facility on Sur'Kesh."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "sovereign",
+   "name": "Sovereign",
+   "role": "Saren's flagship",
+   "from": 3,
+   "facts": [
+    [
+     3,
+     "Is associated with Saren's operations."
+    ],
+    [
+     6,
+     "Can influence the minds of organic individuals."
+    ],
+    [
+     7,
+     "Is revealed to be a sentient machine belonging to the Reapers."
+    ],
+    [
+     7,
+     "Describes a recurring cycle of galactic extermination."
+    ],
+    [
+     9,
+     "Requires access to the Citadel to initiate the Reapers' return."
+    ],
+    [
+     10,
+     "Is destroyed during the battle at the Citadel."
+    ]
+   ],
+   "main": true,
+   "dead": 10
+  },
+  {
+   "id": "vigil",
+   "name": "Vigil",
+   "role": "Prothean virtual intelligence",
+   "from": 9,
+   "facts": [
+    [
+     9,
+     "Preserves records concerning the destruction of Prothean civilization."
+    ],
+    [
+     9,
+     "Operates within the hidden installation on Ilos."
+    ],
+    [
+     9,
+     "Explains the Citadel's connection to the Reapers."
+    ],
+    [
+     9,
+     "Reveals that surviving Protheans disrupted the Reapers' system for initiating the next cycle."
+    ],
+    [
+     9,
+     "Provides Shepard with information needed to oppose Sovereign."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "illusive-man",
+   "name": "The Illusive Man",
+   "role": "Cerberus leader",
+   "from": 12,
+   "facts": [
+    [
+     12,
+     "Leads the human organization Cerberus."
+    ],
+    [
+     12,
+     "Authorized the reconstruction of Shepard through the Lazarus Project."
+    ],
+    [
+     13,
+     "Employs Shepard to investigate the disappearance of human colonies."
+    ],
+    [
+     25,
+     "Has withheld information concerning the danger of the Collector ship investigation."
+    ],
+    [
+     38,
+     "Wants to preserve Collector technology for Cerberus."
+    ],
+    [
+     40,
+     "Opposes Alliance control over research concerning the Reapers."
+    ],
+    [
+     55,
+     "Seeks to control the Reapers rather than destroy them."
+    ],
+    [
+     58,
+     "Is revealed to be indoctrinated and dies during the final confrontation."
+    ]
+   ],
+   "main": true,
+   "dead": 58
+  },
+  {
+   "id": "miranda",
+   "name": "Miranda Lawson",
+   "role": "Cerberus officer",
+   "from": 12,
+   "facts": [
+    [
+     12,
+     "Oversaw the Lazarus Project."
+    ],
+    [
+     12,
+     "Works directly for the Illusive Man."
+    ],
+    [
+     13,
+     "Joins Shepard's investigation of the Collectors."
+    ],
+    [
+     13,
+     "Was genetically engineered by her father."
+    ],
+    [
+     26,
+     "Has a younger sister named Oriana."
+    ],
+    [
+     26,
+     "Has attempted to protect Oriana from their father."
+    ],
+    [
+     41,
+     "If alive, has left Cerberus."
+    ],
+    [
+     56,
+     "Can confront her father during the investigation of Sanctuary."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "jacob",
+   "name": "Jacob Taylor",
+   "role": "Cerberus operative",
+   "from": 12,
+   "facts": [
+    [
+     12,
+     "Helps Shepard escape the Lazarus Project facility."
+    ],
+    [
+     12,
+     "Works for Cerberus after previously serving in the Alliance."
+    ],
+    [
+     13,
+     "Joins the Normandy's investigation of the Collectors."
+    ],
+    [
+     27,
+     "Investigates the disappearance of his father Ronald Taylor."
+    ],
+    [
+     27,
+     "Discovers his father's mistreatment of the stranded crew."
+    ],
+    [
+     38,
+     "Can survive or die during the Collector base operation."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "wilson",
+   "name": "Wilson",
+   "role": "Lazarus Project technician",
+   "from": 12,
+   "facts": [
+    [
+     12,
+     "Works at the facility responsible for reconstructing Shepard."
+    ],
+    [
+     12,
+     "Claims to be escaping the facility's compromised security systems."
+    ],
+    [
+     12,
+     "Is accused by Miranda of betraying the project."
+    ],
+    [
+     12,
+     "Is shot and killed by Miranda."
+    ]
+   ],
+   "main": false,
+   "dead": 12
+  },
+  {
+   "id": "edi",
+   "name": "EDI",
+   "role": "Normandy artificial intelligence",
+   "from": 13,
+   "facts": [
+    [
+     13,
+     "Operates as an artificial intelligence aboard the Normandy SR-2."
+    ],
+    [
+     13,
+     "Has restrictions limiting her independent control over the vessel."
+    ],
+    [
+     25,
+     "Identifies biological connections between Collectors and Protheans."
+    ],
+    [
+     35,
+     "Gains unrestricted access to the Normandy's systems with Joker's assistance."
+    ],
+    [
+     35,
+     "Helps Joker escape the Collector attack."
+    ],
+    [
+     42,
+     "Uses the recovered Eva Coré platform as a mobile body."
+    ],
+    [
+     57,
+     "Learns more about the Cerberus technology underlying her development."
+    ],
+    [
+     58,
+     "Her survival depends on Shepard's decision concerning the Reapers."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "aria",
+   "name": "Aria T'Loak",
+   "role": "Omega crime ruler",
+   "from": 14,
+   "facts": [
+    [
+     14,
+     "Exercises substantial authority over Omega."
+    ],
+    [
+     14,
+     "Operates from the Afterlife nightclub."
+    ],
+    [
+     14,
+     "Provides information concerning Mordin and Archangel."
+    ],
+    [
+     41,
+     "Has been displaced from Omega by Cerberus."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "mordin",
+   "name": "Mordin Solus",
+   "role": "Salarian scientist",
+   "from": 15,
+   "facts": [
+    [
+     15,
+     "Operates a medical clinic on Omega."
+    ],
+    [
+     15,
+     "Previously served in the salarian Special Tasks Group."
+    ],
+    [
+     15,
+     "Joins Shepard as a scientific specialist."
+    ],
+    [
+     23,
+     "Participated in modifying the krogan genophage."
+    ],
+    [
+     23,
+     "Previously supervised the scientist Maelon."
+    ],
+    [
+     43,
+     "If alive, has become involved in research involving a fertile krogan female."
+    ],
+    [
+     47,
+     "If alive, attempts to distribute a cure for the genophage."
+    ],
+    [
+     47,
+     "Can sacrifice himself while releasing the cure."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "jack",
+   "name": "Jack",
+   "role": "Human biotic",
+   "from": 17,
+   "facts": [
+    [
+     17,
+     "Possesses exceptionally powerful biotic abilities."
+    ],
+    [
+     17,
+     "Is imprisoned aboard Purgatory."
+    ],
+    [
+     17,
+     "Distrusts Cerberus."
+    ],
+    [
+     28,
+     "Was raised as a subject of Cerberus experiments at the Teltin facility."
+    ],
+    [
+     28,
+     "Was subjected to extensive abuse during childhood."
+    ],
+    [
+     28,
+     "Returns to the facility with Shepard to confront her past."
+    ],
+    [
+     38,
+     "Can survive or die during the Collector base operation."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "rename": [
+    [
+     28,
+     "Subject Zero"
+    ]
+   ]
+  },
+  {
+   "id": "okeer",
+   "name": "Okeer",
+   "role": "Krogan scientist",
+   "from": 18,
+   "facts": [
+    [
+     18,
+     "Conducts experiments involving krogan genetics."
+    ],
+    [
+     18,
+     "Has developed numerous genetically engineered krogan."
+    ],
+    [
+     18,
+     "Seeks to create a superior krogan warrior."
+    ],
+    [
+     18,
+     "Has produced a specimen named Grunt."
+    ],
+    [
+     18,
+     "Dies after protecting his final creation from poisonous gas."
+    ]
+   ],
+   "main": false,
+   "dead": 18
+  },
+  {
+   "id": "grunt",
+   "name": "Grunt",
+   "role": "Engineered krogan warrior",
+   "from": 18,
+   "facts": [
+    [
+     18,
+     "Was genetically engineered by Okeer."
+    ],
+    [
+     18,
+     "Is recovered inside a maturation tank."
+    ],
+    [
+     18,
+     "Can be released from the tank and recruited by Shepard."
+    ],
+    [
+     24,
+     "Experiences biological changes associated with krogan maturity."
+    ],
+    [
+     24,
+     "Can complete a traditional krogan rite of passage."
+    ],
+    [
+     24,
+     "Can become a member of Clan Urdnot."
+    ],
+    [
+     46,
+     "If alive, commands a krogan scouting unit investigating rachni activity."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "rename": [
+    [
+     24,
+     "Urdnot Grunt"
+    ]
+   ]
+  },
+  {
+   "id": "thane",
+   "name": "Thane Krios",
+   "role": "Drell assassin",
+   "from": 21,
+   "facts": [
+    [
+     21,
+     "Works as a professional assassin."
+    ],
+    [
+     21,
+     "Completes an assignment against Nassana Dantius."
+    ],
+    [
+     21,
+     "Suffers from a progressive illness called Kepral's syndrome."
+    ],
+    [
+     21,
+     "Agrees to join Shepard's mission against the Collectors."
+    ],
+    [
+     30,
+     "Has an estranged son named Kolyat."
+    ],
+    [
+     30,
+     "Attempts to prevent Kolyat from becoming an assassin."
+    ],
+    [
+     41,
+     "If alive, receives treatment at Huerta Memorial Hospital."
+    ],
+    [
+     48,
+     "Can be mortally wounded while preventing a political assassination."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "samara",
+   "name": "Samara",
+   "role": "Asari justicar",
+   "from": 22,
+   "facts": [
+    [
+     22,
+     "Follows the strict religious and legal code of the asari justicars."
+    ],
+    [
+     22,
+     "Is investigating a fugitive on Illium."
+    ],
+    [
+     22,
+     "Pledges her service to Shepard."
+    ],
+    [
+     31,
+     "Has daughters affected by the Ardat-Yakshi condition."
+    ],
+    [
+     31,
+     "Has pursued her daughter Morinth for many years."
+    ],
+    [
+     31,
+     "Can confront Morinth with Shepard's assistance."
+    ],
+    [
+     31,
+     "Can survive the confrontation or be replaced by Morinth."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "morinth",
+   "name": "Morinth",
+   "role": "Asari fugitive",
+   "from": 31,
+   "facts": [
+    [
+     31,
+     "Is Samara's daughter."
+    ],
+    [
+     31,
+     "Has the Ardat-Yakshi condition."
+    ],
+    [
+     31,
+     "Can kill individuals through a mental connection associated with intimacy."
+    ],
+    [
+     31,
+     "Has spent many years evading Samara."
+    ],
+    [
+     31,
+     "Can kill Samara and impersonate her aboard the Normandy."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "maelon",
+   "name": "Maelon",
+   "role": "Salarian geneticist",
+   "from": 23,
+   "facts": [
+    [
+     23,
+     "Previously worked under Mordin Solus."
+    ],
+    [
+     23,
+     "Participated in research concerning the genophage."
+    ],
+    [
+     23,
+     "Has undertaken experiments seeking to cure the genophage."
+    ],
+    [
+     23,
+     "Has subjected krogan subjects to dangerous procedures."
+    ],
+    [
+     23,
+     "His research can be preserved or destroyed."
+    ],
+    [
+     23,
+     "Can be spared or killed during the confrontation with Mordin."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "orianа",
+   "name": "Oriana Lawson",
+   "role": "Miranda's sister",
+   "from": 26,
+   "facts": [
+    [
+     26,
+     "Is Miranda Lawson's younger sister."
+    ],
+    [
+     26,
+     "Was genetically engineered by Henry Lawson."
+    ],
+    [
+     26,
+     "Has been raised away from her biological father."
+    ],
+    [
+     26,
+     "Is the subject of Miranda's efforts to arrange a safe relocation."
+    ],
+    [
+     56,
+     "Is held captive by her father at Sanctuary."
+    ],
+    [
+     56,
+     "Can be rescued during the confrontation at Sanctuary."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "henry-lawson",
+   "name": "Henry Lawson",
+   "role": "Genetic engineering financier",
+   "from": 26,
+   "facts": [
+    [
+     26,
+     "Is the father of Miranda and Oriana."
+    ],
+    [
+     26,
+     "Used genetic engineering to design his daughters."
+    ],
+    [
+     26,
+     "Attempts to regain control over Oriana."
+    ],
+    [
+     56,
+     "Operates Sanctuary in cooperation with Cerberus."
+    ],
+    [
+     56,
+     "Conducts experiments involving Reaper technology and human subjects."
+    ],
+    [
+     56,
+     "Uses Oriana as leverage during the confrontation at Sanctuary."
+    ],
+    [
+     56,
+     "Dies during the confrontation."
+    ]
+   ],
+   "main": false,
+   "dead": 56
+  },
+  {
+   "id": "ronald-taylor",
+   "name": "Ronald Taylor",
+   "role": "Missing ship officer",
+   "from": 27,
+   "facts": [
+    [
+     27,
+     "Is Jacob Taylor's father."
+    ],
+    [
+     27,
+     "Served aboard the Hugo Gernsback."
+    ],
+    [
+     27,
+     "Survived the vessel's crash."
+    ],
+    [
+     27,
+     "Assumed authority over the stranded survivors."
+    ],
+    [
+     27,
+     "Exploited the crew's deteriorating neurological condition."
+    ],
+    [
+     27,
+     "His fate depends on Jacob and Shepard's decisions."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "sidonis",
+   "name": "Lantar Sidonis",
+   "role": "Former vigilante",
+   "from": 29,
+   "facts": [
+    [
+     29,
+     "Previously served in Garrus Vakarian's vigilante team."
+    ],
+    [
+     29,
+     "Provided mercenaries with information that led to the team's destruction."
+    ],
+    [
+     29,
+     "Has relocated to the Citadel."
+    ],
+    [
+     29,
+     "Expresses remorse for his betrayal."
+    ],
+    [
+     29,
+     "Can be killed by Garrus or spared through Shepard's intervention."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "kolyat",
+   "name": "Kolyat Krios",
+   "role": "Thane's son",
+   "from": 30,
+   "facts": [
+    [
+     30,
+     "Is the son of Thane Krios."
+    ],
+    [
+     30,
+     "Has become estranged from his father."
+    ],
+    [
+     30,
+     "Has accepted an assassination assignment on the Citadel."
+    ],
+    [
+     30,
+     "Can be prevented from completing the assassination."
+    ],
+    [
+     30,
+     "Can begin rebuilding his relationship with Thane."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "rael",
+   "name": "Rael'Zorah",
+   "role": "Quarian admiral",
+   "from": 32,
+   "facts": [
+    [
+     32,
+     "Is Tali'Zorah's father."
+    ],
+    [
+     32,
+     "Serves as a member of the quarian Admiralty Board."
+    ],
+    [
+     32,
+     "Conducted research involving active geth aboard the Alarei."
+    ],
+    [
+     32,
+     "Received geth components from Tali without informing her of their intended use."
+    ],
+    [
+     32,
+     "Is discovered dead following the geth uprising aboard the vessel."
+    ]
+   ],
+   "main": false,
+   "dead": 32
+  },
+  {
+   "id": "legion",
+   "name": "Legion",
+   "role": "Geth platform",
+   "from": 33,
+   "facts": [
+    [
+     33,
+     "Assists Shepard aboard the derelict Reaper."
+    ],
+    [
+     33,
+     "Uses a mobile platform inhabited by multiple geth programs."
+    ],
+    [
+     33,
+     "Can be activated aboard the Normandy."
+    ],
+    [
+     33,
+     "Does not belong to the geth faction previously allied with Sovereign."
+    ],
+    [
+     34,
+     "Distinguishes between independent geth and Reaper-aligned heretics."
+    ],
+    [
+     50,
+     "If alive, has been exploited to distribute a Reaper signal to the geth."
+    ],
+    [
+     52,
+     "Can provide access to historical records inside the geth consensus."
+    ],
+    [
+     53,
+     "Can sacrifice its individual existence while distributing upgraded programs to the geth."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "harbinger",
+   "name": "Harbinger",
+   "role": "Collector controlling intelligence",
+   "from": 19,
+   "facts": [
+    [
+     19,
+     "Can assume direct control of individual Collectors."
+    ],
+    [
+     19,
+     "Coordinates Collector operations against human colonies."
+    ],
+    [
+     38,
+     "Is revealed to be a Reaper controlling the Collector leadership."
+    ],
+    [
+     38,
+     "Abandons its control of the Collector General after the base operation fails."
+    ],
+    [
+     58,
+     "Participates in the Reaper defense of the Citadel transportation beam."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "collector-general",
+   "name": "Collector General",
+   "role": "Collector commander",
+   "from": 19,
+   "facts": [
+    [
+     19,
+     "Coordinates Collector activity from the Collector base."
+    ],
+    [
+     38,
+     "Is controlled remotely by Harbinger."
+    ],
+    [
+     38,
+     "Loses its connection to Harbinger after Shepard defeats the developing human-Reaper."
+    ],
+    [
+     38,
+     "Dies during the destruction of the central chamber."
+    ]
+   ],
+   "main": false,
+   "dead": 38
+  },
+  {
+   "id": "kelly",
+   "name": "Kelly Chambers",
+   "role": "Normandy yeoman",
+   "from": 13,
+   "facts": [
+    [
+     13,
+     "Serves aboard the Normandy SR-2."
+    ],
+    [
+     13,
+     "Coordinates communications and administrative duties for Shepard."
+    ],
+    [
+     13,
+     "Has training in psychology."
+    ],
+    [
+     35,
+     "Is abducted by the Collectors."
+    ],
+    [
+     37,
+     "Can survive or die depending on the timing of Shepard's rescue operation."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "james",
+   "name": "James Vega",
+   "role": "Alliance marine",
+   "from": 39,
+   "facts": [
+    [
+     39,
+     "Serves in the Systems Alliance military."
+    ],
+    [
+     39,
+     "Is present on Earth during the Reaper invasion."
+    ],
+    [
+     39,
+     "Joins Shepard aboard the Normandy."
+    ],
+    [
+     40,
+     "Participates in the investigation of the Martian research archives."
+    ],
+    [
+     58,
+     "Can participate in the final operation to reclaim Earth."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "eva-core",
+   "name": "Eva Coré",
+   "role": "Cerberus infiltrator",
+   "from": 40,
+   "facts": [
+    [
+     40,
+     "Operates undercover at the Martian research facility."
+    ],
+    [
+     40,
+     "Attempts to steal Prothean research for Cerberus."
+    ],
+    [
+     40,
+     "Is revealed to be a synthetic infiltration platform."
+    ],
+    [
+     40,
+     "Seriously injures the surviving Virmire squadmate."
+    ],
+    [
+     40,
+     "Is disabled and recovered by Shepard."
+    ],
+    [
+     42,
+     "Her platform is repurposed by EDI."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "victus",
+   "name": "Adrien Victus",
+   "role": "Turian primarch",
+   "from": 42,
+   "facts": [
+    [
+     42,
+     "Commands turian forces resisting the Reapers."
+    ],
+    [
+     42,
+     "Becomes primarch after the deaths of higher-ranking candidates."
+    ],
+    [
+     42,
+     "Supports negotiations with the krogan."
+    ],
+    [
+     43,
+     "Requires krogan military support for the defense of Palaven."
+    ],
+    [
+     44,
+     "Is revealed to be Tarquin Victus's father."
+    ],
+    [
+     45,
+     "Receives news of his son's sacrifice."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "eve",
+   "name": "Eve",
+   "role": "Fertile krogan female",
+   "from": 43,
+   "facts": [
+    [
+     43,
+     "Survived experiments concerning the genophage."
+    ],
+    [
+     43,
+     "Provides biological material necessary for developing a cure."
+    ],
+    [
+     43,
+     "Is evacuated from Sur'Kesh during a Cerberus attack."
+    ],
+    [
+     43,
+     "Is given the name Eve by her salarian physician."
+    ],
+    [
+     47,
+     "Her survival depends partly on whether Maelon's research was preserved."
+    ],
+    [
+     47,
+     "If alive, supports a more cooperative future for the krogan."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "wreav",
+   "name": "Urdnot Wreav",
+   "role": "Krogan clan leader",
+   "from": 23,
+   "facts": [
+    [
+     23,
+     "Belongs to Clan Urdnot."
+    ],
+    [
+     23,
+     "Can become the clan's leader if Wrex died on Virmire."
+    ],
+    [
+     43,
+     "Can represent the krogan during negotiations over the genophage."
+    ],
+    [
+     47,
+     "Advocates a more aggressive future for the krogan when acting as their leader."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "tarquin",
+   "name": "Tarquin Victus",
+   "role": "Turian military officer",
+   "from": 44,
+   "facts": [
+    [
+     44,
+     "Is the son of Primarch Adrien Victus."
+    ],
+    [
+     44,
+     "Commands a turian unit operating on Tuchanka."
+    ],
+    [
+     44,
+     "Has suffered significant losses during a classified operation."
+    ],
+    [
+     44,
+     "Reveals the existence of a concealed turian bomb."
+    ],
+    [
+     45,
+     "Sacrifices himself while preventing the bomb's detonation."
+    ]
+   ],
+   "main": false,
+   "dead": 45
+  },
+  {
+   "id": "bailey",
+   "name": "Armando Bailey",
+   "role": "Citadel security officer",
+   "from": 30,
+   "facts": [
+    [
+     30,
+     "Serves as an officer of Citadel Security."
+    ],
+    [
+     30,
+     "Helps Shepard and Thane investigate Kolyat's activities."
+    ],
+    [
+     41,
+     "Continues serving within Citadel Security."
+    ],
+    [
+     48,
+     "Assists Shepard during the attempted Cerberus takeover."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "kai-leng",
+   "name": "Kai Leng",
+   "role": "Cerberus assassin",
+   "from": 48,
+   "facts": [
+    [
+     48,
+     "Works as an operative for the Illusive Man."
+    ],
+    [
+     48,
+     "Attempts to assassinate a member of the Citadel Council."
+    ],
+    [
+     48,
+     "Participates in the attempted Cerberus takeover of the Citadel."
+    ],
+    [
+     55,
+     "Steals the Prothean intelligence Vendetta from Thessia."
+    ],
+    [
+     56,
+     "Is connected to Cerberus's operations at Sanctuary."
+    ],
+    [
+     57,
+     "Is killed by Shepard at Cerberus headquarters."
+    ]
+   ],
+   "main": true,
+   "dead": 57
+  },
+  {
+   "id": "gerrel",
+   "name": "Han'Gerrel vas Neema",
+   "role": "Quarian admiral",
+   "from": 32,
+   "facts": [
+    [
+     32,
+     "Serves on the quarian Admiralty Board."
+    ],
+    [
+     32,
+     "Supports Tali during her trial."
+    ],
+    [
+     32,
+     "Advocates a military solution to the conflict with the geth."
+    ],
+    [
+     49,
+     "Supports the quarian offensive against the geth."
+    ],
+    [
+     50,
+     "Orders an attack on the geth dreadnought while Shepard is still aboard."
+    ],
+    [
+     53,
+     "Can participate in the resolution of the conflict over Rannoch."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "koris",
+   "name": "Zaal'Koris vas Qwib-Qwib",
+   "role": "Quarian admiral",
+   "from": 32,
+   "facts": [
+    [
+     32,
+     "Serves on the quarian Admiralty Board."
+    ],
+    [
+     32,
+     "Opposes pursuing war with the geth."
+    ],
+    [
+     32,
+     "Questions the implications of Rael'Zorah's research."
+    ],
+    [
+     49,
+     "Is involved in the conflict over Rannoch."
+    ],
+    [
+     51,
+     "Survives the initial crash of his vessel."
+    ],
+    [
+     51,
+     "Can be rescued through Shepard's intervention."
+    ],
+    [
+     53,
+     "If alive, can support peaceful negotiations with the geth."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "xen",
+   "name": "Daro'Xen vas Moreh",
+   "role": "Quarian admiral",
+   "from": 32,
+   "facts": [
+    [
+     32,
+     "Serves on the quarian Admiralty Board."
+    ],
+    [
+     32,
+     "Has a scientific interest in geth technology."
+    ],
+    [
+     32,
+     "Participates in the proceedings against Tali."
+    ],
+    [
+     49,
+     "Supports the quarian military operation against the geth."
+    ],
+    [
+     50,
+     "Provides technical assistance during the investigation of the geth dreadnought."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "shala",
+   "name": "Shala'Raan vas Tonbay",
+   "role": "Quarian admiral",
+   "from": 32,
+   "facts": [
+    [
+     32,
+     "Serves on the quarian Admiralty Board."
+    ],
+    [
+     32,
+     "Has a longstanding personal connection to Tali's family."
+    ],
+    [
+     32,
+     "Presides over proceedings concerning Tali's alleged treason."
+    ],
+    [
+     49,
+     "Participates in negotiations with Shepard during the war against the geth."
+    ],
+    [
+     53,
+     "Is involved in the final confrontation over Rannoch."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "vendetta",
+   "name": "Vendetta",
+   "role": "Prothean virtual intelligence",
+   "from": 55,
+   "facts": [
+    [
+     55,
+     "Preserves Prothean knowledge inside the Temple of Athame."
+    ],
+    [
+     55,
+     "Possesses information concerning the Crucible's missing component."
+    ],
+    [
+     55,
+     "Is captured by Kai Leng before completing its explanation."
+    ],
+    [
+     57,
+     "Is recovered from Cerberus headquarters."
+    ],
+    [
+     57,
+     "Reveals that the Citadel is the Catalyst required to activate the Crucible."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "catalyst",
+   "name": "The Catalyst",
+   "role": "Ancient artificial intelligence",
+   "from": 58,
+   "facts": [
+    [
+     58,
+     "Manifests before Shepard aboard the Citadel."
+    ],
+    [
+     58,
+     "Controls the Reapers."
+    ],
+    [
+     58,
+     "Was created to address conflict between organic and synthetic civilizations."
+    ],
+    [
+     58,
+     "Uses the Reapers to maintain a recurring cycle of destruction and preservation."
+    ],
+    [
+     58,
+     "Explains possible methods of changing or ending the Reaper cycle."
+    ],
+    [
+     58,
+     "Can be affected by Shepard's final decision."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  }
+ ],
+ "links": [
+  [
+   "shepard",
+   "anderson",
+   1
+  ],
+  [
+   "shepard",
+   "joker",
+   1
+  ],
+  [
+   "shepard",
+   "kaidan",
+   1
+  ],
+  [
+   "shepard",
+   "nihlus",
+   1
+  ],
+  [
+   "shepard",
+   "chakwas",
+   1
+  ],
+  [
+   "anderson",
+   "nihlus",
+   1
+  ],
+  [
+   "anderson",
+   "joker",
+   1
+  ],
+  [
+   "shepard",
+   "ashley",
+   2
+  ],
+  [
+   "shepard",
+   "saren",
+   2
+  ],
+  [
+   "nihlus",
+   "saren",
+   2
+  ],
+  [
+   "ashley",
+   "kaidan",
+   2
+  ],
+  [
+   "shepard",
+   "udina",
+   3
+  ],
+  [
+   "shepard",
+   "hackett",
+   3
+  ],
+  [
+   "shepard",
+   "garrus",
+   3
+  ],
+  [
+   "shepard",
+   "tali",
+   3
+  ],
+  [
+   "shepard",
+   "wrex",
+   3
+  ],
+  [
+   "shepard",
+   "sovereign",
+   3
+  ],
+  [
+   "garrus",
+   "saren",
+   3
+  ],
+  [
+   "tali",
+   "saren",
+   3
+  ],
+  [
+   "wrex",
+   "garrus",
+   3
+  ],
+  [
+   "anderson",
+   "udina",
+   3
+  ],
+  [
+   "anderson",
+   "saren",
+   3
+  ],
+  [
+   "saren",
+   "benezia",
+   3
+  ],
+  [
+   "saren",
+   "sovereign",
+   3
+  ],
+  [
+   "shepard",
+   "liara",
+   4
+  ],
+  [
+   "liara",
+   "benezia",
+   4
+  ],
+  [
+   "shepard",
+   "shiala",
+   5
+  ],
+  [
+   "shepard",
+   "thorian",
+   5
+  ],
+  [
+   "shiala",
+   "thorian",
+   5
+  ],
+  [
+   "shiala",
+   "saren",
+   5
+  ],
+  [
+   "shiala",
+   "benezia",
+   5
+  ],
+  [
+   "saren",
+   "thorian",
+   5
+  ],
+  [
+   "shepard",
+   "benezia",
+   6
+  ],
+  [
+   "shepard",
+   "rachni-queen",
+   6
+  ],
+  [
+   "benezia",
+   "rachni-queen",
+   6
+  ],
+  [
+   "benezia",
+   "sovereign",
+   6
+  ],
+  [
+   "shepard",
+   "kirrahe",
+   7
+  ],
+  [
+   "kirrahe",
+   "saren",
+   7
+  ],
+  [
+   "kirrahe",
+   "kaidan",
+   7
+  ],
+  [
+   "kirrahe",
+   "ashley",
+   7
+  ],
+  [
+   "wrex",
+   "saren",
+   7
+  ],
+  [
+   "shepard",
+   "vigil",
+   9
+  ],
+  [
+   "liara",
+   "vigil",
+   9
+  ],
+  [
+   "vigil",
+   "sovereign",
+   9
+  ],
+  [
+   "shepard",
+   "illusive-man",
+   12
+  ],
+  [
+   "shepard",
+   "miranda",
+   12
+  ],
+  [
+   "shepard",
+   "jacob",
+   12
+  ],
+  [
+   "shepard",
+   "wilson",
+   12
+  ],
+  [
+   "miranda",
+   "illusive-man",
+   12
+  ],
+  [
+   "jacob",
+   "illusive-man",
+   12
+  ],
+  [
+   "miranda",
+   "jacob",
+   12
+  ],
+  [
+   "miranda",
+   "wilson",
+   12
+  ],
+  [
+   "jacob",
+   "wilson",
+   12
+  ],
+  [
+   "shepard",
+   "edi",
+   13
+  ],
+  [
+   "shepard",
+   "kelly",
+   13
+  ],
+  [
+   "joker",
+   "edi",
+   13
+  ],
+  [
+   "miranda",
+   "edi",
+   13
+  ],
+  [
+   "illusive-man",
+   "edi",
+   13
+  ],
+  [
+   "shepard",
+   "aria",
+   14
+  ],
+  [
+   "shepard",
+   "mordin",
+   15
+  ],
+  [
+   "aria",
+   "mordin",
+   15
+  ],
+  [
+   "aria",
+   "garrus",
+   16
+  ],
+  [
+   "shepard",
+   "jack",
+   17
+  ],
+  [
+   "jack",
+   "miranda",
+   17
+  ],
+  [
+   "shepard",
+   "okeer",
+   18
+  ],
+  [
+   "shepard",
+   "grunt",
+   18
+  ],
+  [
+   "okeer",
+   "grunt",
+   18
+  ],
+  [
+   "shepard",
+   "harbinger",
+   19
+  ],
+  [
+   "harbinger",
+   "collector-general",
+   19
+  ],
+  [
+   "shepard",
+   "thane",
+   21
+  ],
+  [
+   "shepard",
+   "samara",
+   22
+  ],
+  [
+   "shepard",
+   "maelon",
+   23
+  ],
+  [
+   "mordin",
+   "maelon",
+   23
+  ],
+  [
+   "wrex",
+   "mordin",
+   23
+  ],
+  [
+   "shepard",
+   "wreav",
+   23
+  ],
+  [
+   "grunt",
+   "wrex",
+   24
+  ],
+  [
+   "grunt",
+   "wreav",
+   24
+  ],
+  [
+   "shepard",
+   "orianа",
+   26
+  ],
+  [
+   "miranda",
+   "orianа",
+   26
+  ],
+  [
+   "miranda",
+   "henry-lawson",
+   26
+  ],
+  [
+   "orianа",
+   "henry-lawson",
+   26
+  ],
+  [
+   "shepard",
+   "ronald-taylor",
+   27
+  ],
+  [
+   "jacob",
+   "ronald-taylor",
+   27
+  ],
+  [
+   "jack",
+   "illusive-man",
+   28
+  ],
+  [
+   "shepard",
+   "sidonis",
+   29
+  ],
+  [
+   "garrus",
+   "sidonis",
+   29
+  ],
+  [
+   "shepard",
+   "kolyat",
+   30
+  ],
+  [
+   "shepard",
+   "bailey",
+   30
+  ],
+  [
+   "thane",
+   "kolyat",
+   30
+  ],
+  [
+   "thane",
+   "bailey",
+   30
+  ],
+  [
+   "bailey",
+   "kolyat",
+   30
+  ],
+  [
+   "shepard",
+   "morinth",
+   31
+  ],
+  [
+   "samara",
+   "morinth",
+   31
+  ],
+  [
+   "aria",
+   "morinth",
+   31
+  ],
+  [
+   "shepard",
+   "rael",
+   32
+  ],
+  [
+   "shepard",
+   "gerrel",
+   32
+  ],
+  [
+   "shepard",
+   "koris",
+   32
+  ],
+  [
+   "shepard",
+   "xen",
+   32
+  ],
+  [
+   "shepard",
+   "shala",
+   32
+  ],
+  [
+   "tali",
+   "rael",
+   32
+  ],
+  [
+   "tali",
+   "gerrel",
+   32
+  ],
+  [
+   "tali",
+   "koris",
+   32
+  ],
+  [
+   "tali",
+   "xen",
+   32
+  ],
+  [
+   "tali",
+   "shala",
+   32
+  ],
+  [
+   "rael",
+   "gerrel",
+   32
+  ],
+  [
+   "rael",
+   "koris",
+   32
+  ],
+  [
+   "rael",
+   "xen",
+   32
+  ],
+  [
+   "rael",
+   "shala",
+   32
+  ],
+  [
+   "gerrel",
+   "koris",
+   32
+  ],
+  [
+   "gerrel",
+   "xen",
+   32
+  ],
+  [
+   "gerrel",
+   "shala",
+   32
+  ],
+  [
+   "koris",
+   "xen",
+   32
+  ],
+  [
+   "koris",
+   "shala",
+   32
+  ],
+  [
+   "xen",
+   "shala",
+   32
+  ],
+  [
+   "shepard",
+   "legion",
+   33
+  ],
+  [
+   "legion",
+   "edi",
+   33
+  ],
+  [
+   "legion",
+   "tali",
+   34
+  ],
+  [
+   "shepard",
+   "collector-general",
+   38
+  ],
+  [
+   "shepard",
+   "james",
+   39
+  ],
+  [
+   "anderson",
+   "james",
+   39
+  ],
+  [
+   "anderson",
+   "hackett",
+   39
+  ],
+  [
+   "shepard",
+   "eva-core",
+   40
+  ],
+  [
+   "liara",
+   "eva-core",
+   40
+  ],
+  [
+   "eva-core",
+   "illusive-man",
+   40
+  ],
+  [
+   "liara",
+   "hackett",
+   40
+  ],
+  [
+   "shepard",
+   "victus",
+   42
+  ],
+  [
+   "garrus",
+   "victus",
+   42
+  ],
+  [
+   "edi",
+   "eva-core",
+   42
+  ],
+  [
+   "shepard",
+   "eve",
+   43
+  ],
+  [
+   "wrex",
+   "eve",
+   43
+  ],
+  [
+   "wreav",
+   "eve",
+   43
+  ],
+  [
+   "mordin",
+   "eve",
+   43
+  ],
+  [
+   "wrex",
+   "victus",
+   43
+  ],
+  [
+   "wreav",
+   "victus",
+   43
+  ],
+  [
+   "mordin",
+   "kirrahe",
+   43
+  ],
+  [
+   "shepard",
+   "tarquin",
+   44
+  ],
+  [
+   "victus",
+   "tarquin",
+   44
+  ],
+  [
+   "grunt",
+   "rachni-queen",
+   46
+  ],
+  [
+   "shepard",
+   "kai-leng",
+   48
+  ],
+  [
+   "kai-leng",
+   "illusive-man",
+   48
+  ],
+  [
+   "kai-leng",
+   "udina",
+   48
+  ],
+  [
+   "udina",
+   "illusive-man",
+   48
+  ],
+  [
+   "bailey",
+   "udina",
+   48
+  ],
+  [
+   "bailey",
+   "kai-leng",
+   48
+  ],
+  [
+   "legion",
+   "gerrel",
+   50
+  ],
+  [
+   "legion",
+   "koris",
+   50
+  ],
+  [
+   "shepard",
+   "vendetta",
+   55
+  ],
+  [
+   "liara",
+   "vendetta",
+   55
+  ],
+  [
+   "kai-leng",
+   "vendetta",
+   55
+  ],
+  [
+   "shepard",
+   "henry-lawson",
+   56
+  ],
+  [
+   "henry-lawson",
+   "illusive-man",
+   56
+  ],
+  [
+   "henry-lawson",
+   "kai-leng",
+   56
+  ],
+  [
+   "miranda",
+   "kai-leng",
+   56
+  ],
+  [
+   "illusive-man",
+   "vendetta",
+   57
+  ],
+  [
+   "shepard",
+   "catalyst",
+   58
+  ],
+  [
+   "catalyst",
+   "harbinger",
+   58
+  ],
+  [
+   "catalyst",
+   "sovereign",
+   58
+  ],
+  [
+   "anderson",
+   "illusive-man",
+   58
+  ],
+  [
+   "illusive-man",
+   "catalyst",
+   58
+  ]
+ ],
+ "couples": [],
+ "kids": [
+  [
+   "benezia",
+   "liara",
+   4
+  ],
+  [
+   "henry-lawson",
+   "miranda",
+   26
+  ],
+  [
+   "henry-lawson",
+   "orianа",
+   26
+  ],
+  [
+   "ronald-taylor",
+   "jacob",
+   27
+  ],
+  [
+   "thane",
+   "kolyat",
+   30
+  ],
+  [
+   "samara",
+   "morinth",
+   31
+  ],
+  [
+   "rael",
+   "tali",
+   32
+  ],
+  [
+   "victus",
+   "tarquin",
+   44
+  ]
+ ]
+}

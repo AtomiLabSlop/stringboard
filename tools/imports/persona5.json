@@ -1,0 +1,837 @@
+{
+ "id": "persona5",
+ "title": "Persona 5 Royal",
+ "type": "game",
+ "unit": "Chapter",
+ "theme": {
+  "colors": [
+   "#201C22",
+   "#BA252E",
+   "#F1EFE5",
+   "#4A4D58"
+  ],
+  "motif": "mask"
+ },
+ "notes": {
+  "scope": "Palace-based story arcs, not individual calendar days or confidant scenes; third semester conditional.",
+  "ordering": "Positions represent completed missions or chapters in one reference play order; optional or parallel events can differ.",
+  "status": "Draft: mission/chapter list checked against listed sources where available; character selection and reveal positions have not been independently verified in full.",
+  "sources": [
+   "https://ntgame.com/en/persona5royal/story/",
+   "https://slashkeys.com/guides/persona-5-royal/walkthrough"
+  ],
+  "granularity": "Coarse story arcs rather than official numbered chapters."
+ },
+ "steps": [
+  [
+   1,
+   "Prologue and Kamoshida's Palace",
+   "The protagonist is sent to Tokyo on probation and discovers a supernatural world with Ryuji and Morgana. Joined by Ann, the group confronts abusive teacher Suguru Kamoshida and forces him to confess.",
+   [
+    "Joker",
+    "Ryuji",
+    "Ann",
+    "Morgana",
+    "Kamoshida",
+    "Shujin"
+   ]
+  ],
+  [
+   2,
+   "Madarame's Palace",
+   "The group investigates celebrated painter Ichiryusai Madarame after meeting his student Yusuke. Yusuke discovers the truth about his mentor's exploitation and joins the Phantom Thieves.",
+   [
+    "Yusuke",
+    "Madarame",
+    "Art",
+    "Palace",
+    "Phantom Thieves"
+   ]
+  ],
+  [
+   3,
+   "Kaneshiro's Palace",
+   "Student council president Makoto Niijima investigates the Phantom Thieves and becomes entangled with criminal Junya Kaneshiro. She awakens her Persona and helps the group confront him.",
+   [
+    "Makoto",
+    "Kaneshiro",
+    "Sae",
+    "Shujin",
+    "Palace"
+   ]
+  ],
+  [
+   4,
+   "Futaba's Palace",
+   "A mysterious hacker requests the Phantom Thieves' assistance against her own distorted beliefs. Futaba confronts memories concerning her mother's death and joins the group.",
+   [
+    "Futaba",
+    "Wakaba",
+    "Sojiro",
+    "Medjed",
+    "Palace"
+   ]
+  ],
+  [
+   5,
+   "Okumura's Palace",
+   "Haru Okumura joins the group in opposing her father's exploitation of workers and control of her future. Kunikazu Okumura dies during his public confession, creating a crisis for the Phantom Thieves.",
+   [
+    "Haru",
+    "Okumura",
+    "Morgana",
+    "Corporation",
+    "Public opinion"
+   ]
+  ],
+  [
+   6,
+   "Sae's Palace",
+   "Goro Akechi joins the Phantom Thieves for an operation involving prosecutor Sae Niijima. After the protagonist is arrested, the interrogation and a coordinated deception expose Akechi's betrayal.",
+   [
+    "Sae",
+    "Akechi",
+    "Joker",
+    "Casino",
+    "Interrogation"
+   ]
+  ],
+  [
+   7,
+   "Shido's Palace",
+   "The group identifies politician Masayoshi Shido as the leader behind the conspiracy affecting their lives. They confront Akechi and defeat Shido, whose public confession does not immediately resolve the threat.",
+   [
+    "Shido",
+    "Akechi",
+    "Conspiracy",
+    "Palace",
+    "Phantom Thieves"
+   ]
+  ],
+  [
+   8,
+   "Mementos and the Depths",
+   "The Phantom Thieves descend into Mementos and discover the intelligence manipulating collective cognition. They challenge Yaldabaoth and restore the possibility of independent choice.",
+   [
+    "Mementos",
+    "Yaldabaoth",
+    "Igor",
+    "Lavenza",
+    "Phantom Thieves"
+   ]
+  ],
+  [
+   9,
+   "Third Semester: Maruki's Palace",
+   "If the Royal-exclusive semester is unlocked, the protagonist discovers a reality rewritten by Takuto Maruki. The group confronts Maruki's imposed ideal world and must decide whether to accept or reject it.",
+   [
+    "Maruki",
+    "Sumire",
+    "Akechi",
+    "Reality",
+    "Palace"
+   ]
+  ],
+  [
+   10,
+   "Epilogue",
+   "The protagonist's friends work to resolve the legal consequences of his earlier actions. The story concludes with his departure from Tokyo, with different scenes depending on the path completed.",
+   [
+    "Joker",
+    "Sojiro",
+    "Phantom Thieves",
+    "Tokyo",
+    "Departure"
+   ]
+  ]
+ ],
+ "chars": [
+  {
+   "id": "joker",
+   "name": "The Protagonist",
+   "role": "Transfer student",
+   "facts": [
+    [
+     1,
+     "Is living in Tokyo on probation."
+    ],
+    [
+     1,
+     "Discovers the Metaverse."
+    ],
+    [
+     6,
+     "Survives the conspiracy against him."
+    ],
+    [
+     8,
+     "Helps defeat Yaldabaoth."
+    ],
+    [
+     9,
+     "Can reject Maruki's altered reality."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "ryuji",
+   "name": "Ryuji Sakamoto",
+   "role": "Shujin student",
+   "facts": [
+    [
+     1,
+     "Was a member of the track team."
+    ],
+    [
+     1,
+     "Helps discover Kamoshida's Palace."
+    ],
+    [
+     8,
+     "Participates in the confrontation with Yaldabaoth."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "ann",
+   "name": "Ann Takamaki",
+   "role": "Shujin student",
+   "facts": [
+    [
+     1,
+     "Is Shiho's friend."
+    ],
+    [
+     1,
+     "Awakens her Persona while opposing Kamoshida."
+    ],
+    [
+     8,
+     "Remains a member of the Phantom Thieves."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "morgana",
+   "name": "Morgana",
+   "role": "Mysterious companion",
+   "facts": [
+    [
+     1,
+     "Helps Joker and Ryuji navigate the Metaverse."
+    ],
+    [
+     5,
+     "Temporarily leaves the group following disagreements."
+    ],
+    [
+     8,
+     "Learns more about his origin and purpose."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "kamoshida",
+   "name": "Suguru Kamoshida",
+   "role": "Volleyball coach",
+   "facts": [
+    [
+     1,
+     "Abuses his position at Shujin Academy."
+    ],
+    [
+     1,
+     "Maintains a distorted Palace."
+    ],
+    [
+     1,
+     "Confesses after the theft of his Treasure."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "shiho",
+   "name": "Shiho Suzui",
+   "role": "Shujin student",
+   "facts": [
+    [
+     1,
+     "Is Ann's close friend."
+    ],
+    [
+     1,
+     "Suffers abuse associated with Kamoshida."
+    ],
+    [
+     1,
+     "Survives a suicide attempt."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "sojiro",
+   "name": "Sojiro Sakura",
+   "role": "Café owner",
+   "facts": [
+    [
+     1,
+     "Provides lodging for the protagonist."
+    ],
+    [
+     4,
+     "Is Futaba's guardian."
+    ],
+    [
+     10,
+     "Supports the protagonist's departure."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "yusuke",
+   "name": "Yusuke Kitagawa",
+   "role": "Art student",
+   "facts": [
+    [
+     2,
+     "Is Madarame's pupil."
+    ],
+    [
+     2,
+     "Discovers his mentor's exploitation."
+    ],
+    [
+     2,
+     "Joins the Phantom Thieves."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 2
+  },
+  {
+   "id": "madarame",
+   "name": "Ichiryusai Madarame",
+   "role": "Painter",
+   "facts": [
+    [
+     2,
+     "Has exploited his students' artistic work."
+    ],
+    [
+     2,
+     "Is Yusuke's guardian and mentor."
+    ],
+    [
+     2,
+     "Confesses after his Palace is defeated."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 2
+  },
+  {
+   "id": "makoto",
+   "name": "Makoto Niijima",
+   "role": "Student council president",
+   "facts": [
+    [
+     3,
+     "Investigates the Phantom Thieves."
+    ],
+    [
+     3,
+     "Is Sae's younger sister."
+    ],
+    [
+     3,
+     "Joins the group against Kaneshiro."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 3
+  },
+  {
+   "id": "kaneshiro",
+   "name": "Junya Kaneshiro",
+   "role": "Criminal businessman",
+   "facts": [
+    [
+     3,
+     "Exploits and threatens students."
+    ],
+    [
+     3,
+     "Becomes the target of the Phantom Thieves."
+    ],
+    [
+     3,
+     "Confesses after his Palace collapses."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 3
+  },
+  {
+   "id": "sae",
+   "name": "Sae Niijima",
+   "role": "Prosecutor",
+   "facts": [
+    [
+     3,
+     "Is Makoto's older sister."
+    ],
+    [
+     6,
+     "Investigates the Phantom Thieves."
+    ],
+    [
+     6,
+     "Interrogates the protagonist and assists his escape from the conspiracy."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 3
+  },
+  {
+   "id": "futaba",
+   "name": "Futaba Sakura",
+   "role": "Reclusive hacker",
+   "facts": [
+    [
+     4,
+     "Is Sojiro's ward."
+    ],
+    [
+     4,
+     "Struggles with guilt surrounding Wakaba's death."
+    ],
+    [
+     4,
+     "Joins the Phantom Thieves as their navigator."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 4
+  },
+  {
+   "id": "wakaba",
+   "name": "Wakaba Isshiki",
+   "role": "Cognitive researcher",
+   "facts": [
+    [
+     4,
+     "Was Futaba's mother."
+    ],
+    [
+     4,
+     "Studied cognitive science."
+    ],
+    [
+     4,
+     "Died before the group's investigation."
+    ]
+   ],
+   "main": false,
+   "dead": 4,
+   "from": 4
+  },
+  {
+   "id": "haru",
+   "name": "Haru Okumura",
+   "role": "Shujin student",
+   "facts": [
+    [
+     5,
+     "Is the daughter of Kunikazu Okumura."
+    ],
+    [
+     5,
+     "Opposes her father's control of her future."
+    ],
+    [
+     5,
+     "Joins the Phantom Thieves."
+    ],
+    [
+     5,
+     "Loses her father during his public confession."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 5
+  },
+  {
+   "id": "okumura",
+   "name": "Kunikazu Okumura",
+   "role": "Corporate president",
+   "facts": [
+    [
+     5,
+     "Controls a large corporation."
+    ],
+    [
+     5,
+     "Pressures Haru into a marriage arrangement."
+    ],
+    [
+     5,
+     "Dies during his confession."
+    ]
+   ],
+   "main": false,
+   "dead": 5,
+   "from": 5
+  },
+  {
+   "id": "akechi",
+   "name": "Goro Akechi",
+   "role": "Detective",
+   "facts": [
+    [
+     6,
+     "Joins the Phantom Thieves temporarily."
+    ],
+    [
+     6,
+     "Betrays the protagonist."
+    ],
+    [
+     7,
+     "Is revealed to be Shido's son."
+    ],
+    [
+     9,
+     "Can return during the third semester under unusual circumstances."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 6
+  },
+  {
+   "id": "shido",
+   "name": "Masayoshi Shido",
+   "role": "Politician",
+   "facts": [
+    [
+     7,
+     "Leads the conspiracy."
+    ],
+    [
+     7,
+     "Is Akechi's father."
+    ],
+    [
+     7,
+     "Is defeated and confesses publicly."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 7
+  },
+  {
+   "id": "igor",
+   "name": "Igor",
+   "role": "Velvet Room host",
+   "facts": [
+    [
+     1,
+     "Offers the protagonist guidance."
+    ],
+    [
+     8,
+     "The figure posing as Igor is revealed to be an impostor."
+    ],
+    [
+     8,
+     "The real Igor resumes his role."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "lavenza",
+   "name": "Lavenza",
+   "role": "Velvet Room attendant",
+   "facts": [
+    [
+     8,
+     "Is restored from the twin attendants."
+    ],
+    [
+     8,
+     "Helps the protagonist understand his captivity."
+    ],
+    [
+     8,
+     "Supports the confrontation with Yaldabaoth."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 8
+  },
+  {
+   "id": "yaldabaoth",
+   "name": "Yaldabaoth",
+   "role": "Manipulative intelligence",
+   "facts": [
+    [
+     8,
+     "Controls the false Velvet Room."
+    ],
+    [
+     8,
+     "Manipulates collective cognition."
+    ],
+    [
+     8,
+     "Is defeated by the Phantom Thieves."
+    ]
+   ],
+   "main": true,
+   "dead": 8,
+   "from": 8
+  },
+  {
+   "id": "maruki",
+   "name": "Takuto Maruki",
+   "role": "School counselor",
+   "facts": [
+    [
+     1,
+     "Provides counseling at Shujin."
+    ],
+    [
+     9,
+     "Can create a reality based on his ideal of happiness."
+    ],
+    [
+     9,
+     "Can be persuaded to abandon that reality."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "sumire",
+   "name": "Kasumi Yoshizawa",
+   "role": "Gymnast",
+   "facts": [
+    [
+     1,
+     "Is a student associated with Shujin."
+    ],
+    [
+     9,
+     "Is revealed to be Sumire Yoshizawa."
+    ],
+    [
+     9,
+     "Has been living under the identity of her deceased sister."
+    ],
+    [
+     9,
+     "Can join the final confrontation."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1,
+   "rename": [
+    [
+     9,
+     "Sumire Yoshizawa"
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "joker",
+   "ryuji",
+   1
+  ],
+  [
+   "joker",
+   "ann",
+   1
+  ],
+  [
+   "joker",
+   "morgana",
+   1
+  ],
+  [
+   "joker",
+   "sojiro",
+   1
+  ],
+  [
+   "joker",
+   "igor",
+   1
+  ],
+  [
+   "ann",
+   "shiho",
+   1
+  ],
+  [
+   "ryuji",
+   "kamoshida",
+   1
+  ],
+  [
+   "ann",
+   "kamoshida",
+   1
+  ],
+  [
+   "joker",
+   "maruki",
+   1
+  ],
+  [
+   "joker",
+   "sumire",
+   1
+  ],
+  [
+   "joker",
+   "yusuke",
+   2
+  ],
+  [
+   "yusuke",
+   "madarame",
+   2
+  ],
+  [
+   "joker",
+   "makoto",
+   3
+  ],
+  [
+   "makoto",
+   "sae",
+   3
+  ],
+  [
+   "makoto",
+   "kaneshiro",
+   3
+  ],
+  [
+   "joker",
+   "futaba",
+   4
+  ],
+  [
+   "futaba",
+   "wakaba",
+   4
+  ],
+  [
+   "futaba",
+   "sojiro",
+   4
+  ],
+  [
+   "joker",
+   "haru",
+   5
+  ],
+  [
+   "haru",
+   "okumura",
+   5
+  ],
+  [
+   "joker",
+   "akechi",
+   6
+  ],
+  [
+   "akechi",
+   "sae",
+   6
+  ],
+  [
+   "akechi",
+   "shido",
+   7
+  ],
+  [
+   "joker",
+   "shido",
+   7
+  ],
+  [
+   "igor",
+   "lavenza",
+   8
+  ],
+  [
+   "igor",
+   "yaldabaoth",
+   8
+  ],
+  [
+   "maruki",
+   "sumire",
+   9
+  ]
+ ],
+ "couples": [],
+ "kids": [
+  [
+   "wakaba",
+   "futaba",
+   4
+  ],
+  [
+   "okumura",
+   "haru",
+   5
+  ],
+  [
+   "shido",
+   "akechi",
+   7
+  ]
+ ]
+}

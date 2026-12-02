@@ -101,7 +101,7 @@ const lastText=()=>String(last.value||'').trim();
 function showResult(m){
   const n=chNum();status.className='status';
   if(m>=0){status.textContent='✓ Found it. Your latest progress will be on the board.';status.classList.add('ok')}
-  else{status.textContent='Not found. The board will start from '+(SB.typeOf(S)==='game'&&!SB.isSaga(S)?'the beginning of Chapter '+n:'the point you entered')+'. Try a scene, a mission name or a character you just met.';status.classList.add('no')}
+  else{status.textContent='Not found. The board will start from '+(SB.typeOf(S)==='game'&&!SB.isSaga(S)&&!S.unit?'the beginning of Chapter '+n:SB.typeOf(S)==='game'&&!SB.isSaga(S)?'the end of '+SB.posLabel(S,n):'the point you entered')+'. Try a scene, a mission name or a character you just met.';status.classList.add('no')}
 }
 async function runCheck(){
   const txt=lastText();if(!S||!chNum()||!txt)return -1;

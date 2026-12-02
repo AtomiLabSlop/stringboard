@@ -1,0 +1,2571 @@
+{
+ "id": "godofwar",
+ "title": "God of War (2018) & God of War Ragnarök",
+ "type": "game",
+ "unit": "Chapter",
+ "ranges": [
+  [
+   1,
+   17,
+   "God of War (2018)"
+  ],
+  [
+   18,
+   35,
+   "God of War Ragnarök"
+  ]
+ ],
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "The Marked Trees",
+   "text": "Kratos and his son Atreus prepare a funeral for Atreus' mother, Faye. After a mysterious stranger attacks their home, Kratos decides that they must begin their journey to scatter her ashes.",
+   "kw": [
+    "Kratos",
+    "Atreus",
+    "Faye",
+    "Funeral",
+    "Leviathan Axe",
+    "Stranger"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "Path to the Mountain",
+   "text": "Father and son travel through Midgard, encountering the dwarven blacksmith Brok and a mysterious witch. After meeting an enormous serpent at the Lake of Nine, they discover that supernatural darkness obstructs their route up the mountain.",
+   "kw": [
+    "Brok",
+    "Witch of the Woods",
+    "Jörmungandr",
+    "Lake of Nine",
+    "Black Breath",
+    "Midgard"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "A Realm Beyond",
+   "text": "The witch introduces Kratos and Atreus to the realm travel system associated with Týr's temple. She explains that light from Alfheim can remove the supernatural obstruction blocking their journey.",
+   "kw": [
+    "Týr's Temple",
+    "Bifröst",
+    "Alfheim",
+    "Realm travel",
+    "Witch",
+    "Black Breath"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "The Light of Alfheim",
+   "text": "Kratos and Atreus enter Alfheim during a conflict between its elven inhabitants. They recover the magical light needed to continue toward the mountain.",
+   "kw": [
+    "Alfheim",
+    "Light of Alfheim",
+    "Dark Elves",
+    "Light Elves",
+    "Svartáljǫfurr",
+    "Bifröst"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "Inside the Mountain",
+   "text": "The pair enters the mountain after dispelling the Black Breath. Their ascent brings them into contact with the dwarven smith Sindri and a dragon threatening their route.",
+   "kw": [
+    "Mountain",
+    "Sindri",
+    "Hræzlyr",
+    "Dragon",
+    "Kratos",
+    "Atreus"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "A New Destination",
+   "text": "At the summit, Kratos and Atreus encounter Mimir, a prisoner of Odin who explains that their intended destination is actually in Jötunheim. The witch restores Mimir's severed head to life and is revealed to be the goddess Freya.",
+   "kw": [
+    "Mimir",
+    "Freya",
+    "Baldur",
+    "Odin",
+    "Magni",
+    "Modi",
+    "Jötunheim"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "The Magic Chisel",
+   "text": "Mimir guides the pair toward the remains of the giant Thamur to obtain a magical chisel. Thor's sons Magni and Modi confront them, resulting in Magni's death and Modi's retreat.",
+   "kw": [
+    "Thamur",
+    "Magic chisel",
+    "Magni",
+    "Modi",
+    "Thor",
+    "Mimir"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "Behind the Lock",
+   "text": "Kratos and Atreus use their newly acquired chisel to investigate the secrets of Týr's temple. When Modi attacks them again, Atreus attempts to unleash an unfamiliar power and becomes dangerously ill.",
+   "kw": [
+    "Týr's Temple",
+    "Modi",
+    "Atreus",
+    "Divine power",
+    "Black Rune",
+    "Illness"
+   ]
+  },
+  {
+   "ch": 9,
+   "title": "The Sickness",
+   "text": "Freya determines that Atreus' illness requires a substance found in Helheim. Kratos retrieves his old Blades of Chaos, enters the realm of the dead and obtains the heart needed to save his son.",
+   "kw": [
+    "Freya",
+    "Helheim",
+    "Blades of Chaos",
+    "Máttugr Helson",
+    "Zeus",
+    "Atreus"
+   ]
+  },
+  {
+   "ch": 10,
+   "title": "The Black Rune",
+   "text": "After Atreus recovers, Kratos reveals that both of them possess divine heritage. Together they overcome the defenses of Týr's vault and recover the rune needed to reach Jötunheim.",
+   "kw": [
+    "Godhood",
+    "Týr's Vault",
+    "Black Rune",
+    "Grendel",
+    "Kratos",
+    "Atreus"
+   ]
+  },
+  {
+   "ch": 11,
+   "title": "Return to the Summit",
+   "text": "Atreus becomes increasingly arrogant after learning of his godhood and kills the weakened Modi despite Kratos' objections. Baldur attacks as the group attempts to open a passage to Jötunheim, forcing them into Helheim instead.",
+   "kw": [
+    "Modi",
+    "Baldur",
+    "Mountain summit",
+    "Jötunheim",
+    "Helheim",
+    "Atreus"
+   ]
+  },
+  {
+   "ch": 12,
+   "title": "Escape from Helheim",
+   "text": "Visions within Helheim reveal painful events from the past, including Freya's relationship with Baldur and the enchantment that deprived him of physical sensation. Kratos and Atreus escape after confronting the consequences of their recent behavior.",
+   "kw": [
+    "Helheim",
+    "Baldur",
+    "Freya",
+    "Zeus",
+    "Visions",
+    "Escape"
+   ]
+  },
+  {
+   "ch": 13,
+   "title": "A Path to Jötunheim",
+   "text": "Mimir proposes another method of reaching the Giants' realm using information hidden within Týr's temple. Kratos and Atreus overcome its concealed mechanisms and obtain the means to access a route outside conventional realm travel.",
+   "kw": [
+    "Týr",
+    "Hidden chamber",
+    "Unity Stone",
+    "Jötunheim",
+    "Temple",
+    "Mimir"
+   ]
+  },
+  {
+   "ch": 14,
+   "title": "Between the Realms",
+   "text": "Kratos and Atreus use the Unity Stone to travel through the space separating the realms. They recover the missing Jötunheim tower, restoring an essential component of the realm travel system.",
+   "kw": [
+    "Unity Stone",
+    "Realm between Realms",
+    "Jötunheim Tower",
+    "Realm travel",
+    "Mimir"
+   ]
+  },
+  {
+   "ch": 15,
+   "title": "Jötunheim in Reach",
+   "text": "After recovering Mimir's missing eye, the group confronts Baldur again. Atreus' mistletoe breaks Baldur's enchantment, and Kratos ultimately kills him to prevent him from murdering Freya.",
+   "kw": [
+    "Baldur",
+    "Freya",
+    "Mistletoe",
+    "Jörmungandr",
+    "Mimir's eye",
+    "Jötunheim"
+   ]
+  },
+  {
+   "ch": 16,
+   "title": "Mother's Ashes",
+   "text": "Kratos and Atreus finally reach Jötunheim, where murals reveal that the Giants anticipated their journey. They discover Faye's Giant heritage and her intended name for Atreus before scattering her ashes.",
+   "kw": [
+    "Jötunheim",
+    "Faye",
+    "Laufey",
+    "Loki",
+    "Giant prophecy",
+    "Ashes"
+   ]
+  },
+  {
+   "ch": 17,
+   "title": "The Journey Home",
+   "text": "The pair returns to Midgard and discovers that Fimbulwinter has begun earlier than expected. An optional scene at their home presents a vision of Thor arriving after several years of winter.",
+   "kw": [
+    "Midgard",
+    "Fimbulwinter",
+    "Thor",
+    "Ragnarök",
+    "Home",
+    "Prophecy"
+   ]
+  },
+  {
+   "ch": 18,
+   "title": "Surviving Fimbulwinter",
+   "text": "Kratos and Atreus endure the prolonged winter and the hostility of a grieving Freya. Thor and Odin visit their home, and after Kratos rejects Odin's proposal, a confrontation with Thor forces the family to reconsider its safety.",
+   "kw": [
+    "Fimbulwinter",
+    "Fenrir",
+    "Freya",
+    "Thor",
+    "Odin",
+    "Sindri",
+    "Atreus"
+   ]
+  },
+  {
+   "ch": 19,
+   "title": "The Quest for Tyr",
+   "text": "Kratos and Atreus travel to Svartalfheim following evidence that the imprisoned god Týr may still be alive. With assistance from Durlin, they locate a seemingly traumatized prisoner who agrees to leave the mines with them.",
+   "kw": [
+    "Svartalfheim",
+    "Durlin",
+    "Týr",
+    "Applecore",
+    "Nidavellir",
+    "Sindri"
+   ]
+  },
+  {
+   "ch": 20,
+   "title": "Old Friends",
+   "text": "Atreus secretly travels through Midgard with Sindri to seek information from Jörmungandr and Freya. His attempt to establish cooperation with Freya fails, leaving him increasingly determined to investigate the Giants' prophecies.",
+   "kw": [
+    "Atreus",
+    "Sindri",
+    "Jörmungandr",
+    "Ironwood",
+    "Freya",
+    "Prophecy"
+   ]
+  },
+  {
+   "ch": 21,
+   "title": "Groa's Secret",
+   "text": "Kratos, Atreus and their rescued companion investigate a prophetic shrine in Alfheim. Its hidden contents reveal that Odin was misled about Ragnarök and that Asgard, rather than every realm, is destined for destruction.",
+   "kw": [
+    "Gróa",
+    "Alfheim",
+    "Týr",
+    "Ragnarök",
+    "Asgard",
+    "Prophecy"
+   ]
+  },
+  {
+   "ch": 22,
+   "title": "The Lost Sanctuary",
+   "text": "Atreus awakens in Ironwood and meets Angrboda, who introduces him to the surviving souls of the Giants. Together they confront Grýla, while Atreus struggles with a prophecy depicting his father's apparent death.",
+   "kw": [
+    "Ironwood",
+    "Angrboda",
+    "Grýla",
+    "Soul marbles",
+    "Giants",
+    "Loki",
+    "Prophecy"
+   ]
+  },
+  {
+   "ch": 23,
+   "title": "The Reckoning",
+   "text": "Kratos helps Freya travel to Vanaheim and remove the enchantment restricting her movements. After meeting her brother Freyr and confronting Níðhöggr, Freya chooses cooperation with Kratos rather than continuing her pursuit of revenge.",
+   "kw": [
+    "Freya",
+    "Freyr",
+    "Vanaheim",
+    "Níðhöggr",
+    "Odin",
+    "Vanir"
+   ]
+  },
+  {
+   "ch": 24,
+   "title": "The Runaway",
+   "text": "Following an argument with Kratos, Atreus leaves the group's sanctuary and eventually reaches Asgard. He encounters Heimdall and accepts Odin's invitation to stay while investigating the All-Father's intentions.",
+   "kw": [
+    "Atreus",
+    "Asgard",
+    "Heimdall",
+    "Odin",
+    "Hrimthur's Wall",
+    "Ravens"
+   ]
+  },
+  {
+   "ch": 25,
+   "title": "Into the Fire",
+   "text": "Odin introduces Atreus to a mysterious mask connected to a rift that fascinates him. Atreus accompanies Thor to Muspelheim, where they recover another fragment of the artifact.",
+   "kw": [
+    "Odin",
+    "Thor",
+    "Atreus",
+    "Muspelheim",
+    "Mask",
+    "Rift"
+   ]
+  },
+  {
+   "ch": 26,
+   "title": "The Word of Fate",
+   "text": "Kratos, Freya and Mimir seek the Norns in Midgard to understand the threat facing Atreus. They learn that Heimdall is expected to kill Atreus and that prophecies can arise from predictable choices rather than predetermined destiny.",
+   "kw": [
+    "Norns",
+    "Midgard",
+    "Heimdall",
+    "Kratos",
+    "Freya",
+    "Fate"
+   ]
+  },
+  {
+   "ch": 27,
+   "title": "Forging Destiny",
+   "text": "Kratos travels with Brok to obtain a weapon capable of overcoming Heimdall's abilities. The Lady of the Forge transforms the Draupnir ring into a spear, and Brok discovers that part of his soul is missing.",
+   "kw": [
+    "Draupnir",
+    "Brok",
+    "Lady of the Forge",
+    "Svartalfheim",
+    "Sindri",
+    "Soul"
+   ]
+  },
+  {
+   "ch": 28,
+   "title": "Unleashing Hel",
+   "text": "Atreus and Thrúd travel to Helheim while searching for another part of Odin's mask. They inadvertently release the enormous wolf Garm, whose freedom threatens the boundaries between realms.",
+   "kw": [
+    "Thrúd",
+    "Atreus",
+    "Garm",
+    "Helheim",
+    "Mask",
+    "Realm tears"
+   ]
+  },
+  {
+   "ch": 29,
+   "title": "Reunion",
+   "text": "Atreus returns to Kratos and joins him in attempting to contain Garm. By transferring Fenrir's soul into the enormous wolf, Atreus resolves the threat without permanently destroying the creature.",
+   "kw": [
+    "Kratos",
+    "Atreus",
+    "Garm",
+    "Fenrir",
+    "Soul magic",
+    "Helheim"
+   ]
+  },
+  {
+   "ch": 30,
+   "title": "Creatures of Prophecy",
+   "text": "Kratos and Atreus return to Vanaheim to assist Freyr's resistance. Kratos confronts and kills Heimdall, obtaining Gjallarhorn, while the group helps Freyr escape Asgardian forces.",
+   "kw": [
+    "Vanaheim",
+    "Freyr",
+    "Heimdall",
+    "Gjallarhorn",
+    "Draupnir Spear",
+    "Resistance"
+   ]
+  },
+  {
+   "ch": 31,
+   "title": "Unlocking the Mask",
+   "text": "Atreus returns to Asgard and recovers the mask's final fragment with Thor's assistance. Back at the group's sanctuary, Brok exposes the apparent Týr as an impostor, prompting Odin to reveal himself and kill Brok.",
+   "kw": [
+    "Mask",
+    "Odin",
+    "Thor",
+    "Brok",
+    "Sindri",
+    "Týr",
+    "Betrayal"
+   ]
+  },
+  {
+   "ch": 32,
+   "title": "Hunting for Solace",
+   "text": "Kratos and Atreus return to their former home while struggling with Brok's death and their responsibility for recent events. They resolve to stop Odin while attempting to avoid repeating the destructive patterns of Kratos' past.",
+   "kw": [
+    "Brok",
+    "Grief",
+    "Sindri",
+    "Kratos",
+    "Atreus",
+    "Home"
+   ]
+  },
+  {
+   "ch": 33,
+   "title": "The Summoning",
+   "text": "Kratos and Atreus travel to Muspelheim to seek Surtr's assistance in destroying Asgard. Surtr agrees to undergo a transformation using the primordial fire contained within Kratos' blades, becoming the entity associated with Ragnarök.",
+   "kw": [
+    "Surtr",
+    "Sinmara",
+    "Muspelheim",
+    "Blades of Chaos",
+    "Ragnarök",
+    "Asgard"
+   ]
+  },
+  {
+   "ch": 34,
+   "title": "The Realms at War",
+   "text": "The allied realms launch their assault on Asgard, where Kratos persuades Thor to stop fighting before Odin kills his own son. Kratos, Atreus and Freya defeat Odin, Sindri destroys his imprisoned soul, and Freyr sacrifices himself during Asgard's destruction. Afterward, Atreus leaves to search for surviving Giants while Kratos discovers a prophecy suggesting a hopeful future.",
+   "kw": [
+    "Asgard",
+    "Odin",
+    "Thor",
+    "Freyr",
+    "Sindri",
+    "Ragnarök",
+    "Angrboda",
+    "Giants"
+   ]
+  },
+  {
+   "ch": 35,
+   "title": "Beyond Ragnarök",
+   "text": "Kratos and Freya explore the surviving realms and address the consequences of the war. Optional discoveries include the real Týr's imprisonment, Brok's funeral and Thrúd's acquisition of her father's hammer.",
+   "kw": [
+    "Týr",
+    "Brok",
+    "Thrúd",
+    "Mjölnir",
+    "Gná",
+    "Sindri",
+    "Nine Realms"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "kratos",
+   "n": "Kratos",
+   "r": "Warrior and father",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Is Atreus' father and Faye's widower."
+    ],
+    [
+     0,
+     "Wields the Leviathan Axe and possesses extraordinary physical strength."
+    ],
+    [
+     8,
+     "Previously served the Greek gods and wielded the Blades of Chaos."
+    ],
+    [
+     9,
+     "Reveals to Atreus that they possess divine heritage."
+    ],
+    [
+     14,
+     "Kills Baldur while protecting Freya."
+    ],
+    [
+     25,
+     "Learns of Heimdall's predicted role in Atreus' death."
+    ],
+    [
+     33,
+     "Chooses to spare Thor rather than continue their conflict."
+    ],
+    [
+     33,
+     "Discovers a prophecy depicting himself as a respected figure rather than a feared destroyer."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "atreus",
+   "n": "Atreus",
+   "r": "Young archer",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Is the son of Kratos and Faye."
+    ],
+    [
+     1,
+     "Possesses knowledge of languages and wildlife taught by his mother."
+    ],
+    [
+     9,
+     "Learns that he possesses divine heritage."
+    ],
+    [
+     10,
+     "Kills Modi despite his father's instructions."
+    ],
+    [
+     15,
+     "Learns that his mother was a Giant and intended to name him Loki."
+    ],
+    [
+     21,
+     "Discovers surviving Giant souls and learns more about his supernatural abilities."
+    ],
+    [
+     28,
+     "Transfers Fenrir's soul into Garm."
+    ],
+    [
+     33,
+     "Leaves Kratos to search for surviving Giants."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     15,
+     "Loki"
+    ]
+   ]
+  },
+  {
+   "id": "faye",
+   "n": "Faye",
+   "r": "Atreus' late mother",
+   "a": 0,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     0,
+     "Was Kratos' wife and Atreus' mother."
+    ],
+    [
+     0,
+     "Died before the beginning of their journey."
+    ],
+    [
+     0,
+     "Requested that her ashes be scattered from the highest peak in the realms."
+    ],
+    [
+     4,
+     "Previously knew the dwarven smiths who forged the Leviathan Axe."
+    ],
+    [
+     15,
+     "Is revealed to have been a Giant named Laufey."
+    ],
+    [
+     15,
+     "Left preparations connected to her family's anticipated journey."
+    ],
+    [
+     33,
+     "Helped conceal her family's future so that Kratos and Atreus could make their own choices."
+    ]
+   ],
+   "main": true,
+   "dead": 0,
+   "rs": [
+    [
+     15,
+     "Laufey the Just"
+    ]
+   ]
+  },
+  {
+   "id": "baldur",
+   "n": "The Stranger",
+   "r": "Mysterious warrior",
+   "a": 0,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     0,
+     "Visits Kratos' home seeking information about its inhabitants."
+    ],
+    [
+     0,
+     "Possesses extraordinary resistance to physical injury."
+    ],
+    [
+     5,
+     "Is identified as Baldur, an Aesir god serving Odin."
+    ],
+    [
+     11,
+     "Is revealed to be Freya's son."
+    ],
+    [
+     11,
+     "Cannot experience physical sensation because of Freya's protective enchantment."
+    ],
+    [
+     14,
+     "Loses his supernatural protection after coming into contact with mistletoe."
+    ],
+    [
+     14,
+     "Attempts to kill Freya despite her willingness to forgive him."
+    ],
+    [
+     14,
+     "Is killed by Kratos."
+    ]
+   ],
+   "main": true,
+   "dead": 14,
+   "rs": [
+    [
+     5,
+     "Baldur"
+    ]
+   ]
+  },
+  {
+   "id": "freya",
+   "n": "Witch of the Woods",
+   "r": "Forest healer",
+   "a": 1,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     1,
+     "Helps Atreus heal an injured magical boar."
+    ],
+    [
+     2,
+     "Possesses knowledge of travel between the realms."
+    ],
+    [
+     5,
+     "Is revealed to be the goddess Freya."
+    ],
+    [
+     8,
+     "Helps Kratos obtain a treatment for Atreus' illness."
+    ],
+    [
+     11,
+     "Is Baldur's mother and placed a protective enchantment upon him."
+    ],
+    [
+     14,
+     "Swears vengeance against Kratos following Baldur's death."
+    ],
+    [
+     22,
+     "Regains freedom of movement and chooses to cooperate with Kratos."
+    ],
+    [
+     33,
+     "Helps defeat Odin and begins rebuilding relations between the surviving realms."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     5,
+     "Freya"
+    ]
+   ]
+  },
+  {
+   "id": "brok",
+   "n": "Brok",
+   "r": "Dwarven blacksmith",
+   "a": 1,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     1,
+     "Provides equipment and smithing services to Kratos."
+    ],
+    [
+     1,
+     "Previously helped forge the Leviathan Axe."
+    ],
+    [
+     4,
+     "Is Sindri's estranged brother."
+    ],
+    [
+     12,
+     "Has resumed cooperation with Sindri."
+    ],
+    [
+     21,
+     "Was previously resurrected by Sindri without every part of his soul."
+    ],
+    [
+     26,
+     "Helps create the Draupnir Spear and discovers his incomplete soul."
+    ],
+    [
+     30,
+     "Recognizes inconsistencies in the behavior of the apparent Týr."
+    ],
+    [
+     30,
+     "Is killed when the impostor reveals himself as Odin."
+    ]
+   ],
+   "main": true,
+   "dead": 30
+  },
+  {
+   "id": "sindri",
+   "n": "Sindri",
+   "r": "Dwarven blacksmith",
+   "a": 4,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     4,
+     "Is Brok's brother and helped create the Leviathan Axe."
+    ],
+    [
+     4,
+     "Is particularly concerned about cleanliness and contamination."
+    ],
+    [
+     12,
+     "Reconciles with Brok and resumes working alongside him."
+    ],
+    [
+     17,
+     "Provides shelter for Kratos, Atreus and their companions."
+    ],
+    [
+     21,
+     "Reveals that he previously restored Brok to life without recovering his complete soul."
+    ],
+    [
+     30,
+     "Is devastated by Brok's death."
+    ],
+    [
+     33,
+     "Destroys the marble containing Odin's soul."
+    ],
+    [
+     34,
+     "Attends Brok's funeral but remains estranged from his former companions."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "mimir",
+   "n": "Mimir",
+   "r": "Imprisoned former adviser",
+   "a": 5,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     5,
+     "Previously served as an adviser to Odin."
+    ],
+    [
+     5,
+     "Was imprisoned inside a tree by Odin."
+    ],
+    [
+     5,
+     "Persuades Kratos to remove his head so Freya can revive him."
+    ],
+    [
+     5,
+     "Knows that the highest peak in the realms is in Jötunheim."
+    ],
+    [
+     14,
+     "Recovers the missing eye required for realm travel."
+    ],
+    [
+     17,
+     "Continues living and traveling with Kratos and Atreus."
+    ],
+    [
+     25,
+     "Accompanies Kratos and Freya during their search for the Norns."
+    ],
+    [
+     33,
+     "Supports Kratos during the war against Asgard."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jormungandr",
+   "n": "Jörmungandr",
+   "r": "World Serpent",
+   "a": 1,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     1,
+     "Is an enormous serpent inhabiting the Lake of Nine."
+    ],
+    [
+     5,
+     "Can communicate with Mimir using an ancient language."
+    ],
+    [
+     5,
+     "Possesses a strong hostility toward Thor."
+    ],
+    [
+     14,
+     "Assists Kratos and Atreus during their confrontation with Baldur."
+    ],
+    [
+     19,
+     "Provides Atreus with information directing him toward Ironwood."
+    ],
+    [
+     33,
+     "A younger version of the serpent battles Thor during Ragnarök and disappears through an apparent displacement in time."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "magni",
+   "n": "Magni",
+   "r": "Aesir warrior",
+   "a": 5,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     5,
+     "Accompanies Baldur while searching for information from Mimir."
+    ],
+    [
+     6,
+     "Is a son of Thor and brother of Modi."
+    ],
+    [
+     6,
+     "Possesses considerable strength and lightning-related powers."
+    ],
+    [
+     6,
+     "Attempts to capture Kratos and Atreus alongside Modi."
+    ],
+    [
+     6,
+     "Is killed by Kratos."
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "modi",
+   "n": "Modi",
+   "r": "Aesir warrior",
+   "a": 5,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     5,
+     "Accompanies Baldur and Magni during their search for Mimir."
+    ],
+    [
+     6,
+     "Is Thor's son and Magni's brother."
+    ],
+    [
+     6,
+     "Escapes after Kratos kills Magni."
+    ],
+    [
+     7,
+     "Attacks Kratos and Atreus again near Týr's temple."
+    ],
+    [
+     10,
+     "Has been severely beaten by Thor following Magni's death."
+    ],
+    [
+     10,
+     "Is killed by Atreus."
+    ]
+   ],
+   "dead": 10
+  },
+  {
+   "id": "thor",
+   "n": "Thor",
+   "r": "Aesir thunder god",
+   "a": 6,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     6,
+     "Is the father of Magni and Modi."
+    ],
+    [
+     10,
+     "Punishes Modi following his failure to protect Magni."
+    ],
+    [
+     16,
+     "Appears outside Kratos' home in Atreus' vision of the future."
+    ],
+    [
+     17,
+     "Visits Kratos alongside Odin and confronts him over his sons' deaths."
+    ],
+    [
+     24,
+     "Assists Atreus in searching for fragments of Odin's mask."
+    ],
+    [
+     27,
+     "Is married to Sif and is Thrúd's father."
+    ],
+    [
+     33,
+     "Chooses to stop fighting after Kratos offers him another path."
+    ],
+    [
+     33,
+     "Is killed by Odin for refusing to continue the battle."
+    ]
+   ],
+   "main": true,
+   "dead": 33
+  },
+  {
+   "id": "odin",
+   "n": "Odin",
+   "r": "Aesir ruler",
+   "a": 5,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     5,
+     "Rules the Aesir and imprisoned his former adviser Mimir."
+    ],
+    [
+     11,
+     "Was previously married to Freya."
+    ],
+    [
+     17,
+     "Visits Kratos and proposes an arrangement intended to prevent further conflict."
+    ],
+    [
+     23,
+     "Invites Atreus to remain in Asgard."
+    ],
+    [
+     24,
+     "Seeks knowledge associated with a mysterious rift and ancient mask."
+    ],
+    [
+     30,
+     "Is revealed to have impersonated Týr within the group's sanctuary."
+    ],
+    [
+     30,
+     "Kills Brok after his disguise is exposed."
+    ],
+    [
+     33,
+     "Is defeated and has his imprisoned soul destroyed by Sindri."
+    ]
+   ],
+   "main": true,
+   "dead": 33
+  },
+  {
+   "id": "tyr",
+   "n": "Týr",
+   "r": "Missing Norse god",
+   "a": 2,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     2,
+     "Is associated with the temple used for travel between the realms."
+    ],
+    [
+     5,
+     "Previously maintained connections with the Giants."
+    ],
+    [
+     12,
+     "Left mechanisms and artifacts capable of providing access to concealed paths."
+    ],
+    [
+     18,
+     "Is believed to have survived imprisonment by Odin."
+    ],
+    [
+     30,
+     "The individual rescued from Svartalfheim is revealed not to have been the real Týr."
+    ],
+    [
+     34,
+     "Can be discovered alive inside a damaged prison in Niflheim."
+    ],
+    [
+     34,
+     "Can subsequently be encountered exploring the surviving realms."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "rescued-tyr",
+   "n": "Rescued Týr",
+   "r": "Former prisoner",
+   "a": 18,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     18,
+     "Is found imprisoned inside the mines of Svartalfheim."
+    ],
+    [
+     18,
+     "Claims to have abandoned violence during his imprisonment."
+    ],
+    [
+     20,
+     "Accompanies the group during its investigation of Gróa's prophecy."
+    ],
+    [
+     21,
+     "Resides at Sindri's house with the group's other allies."
+    ],
+    [
+     30,
+     "Claims to possess information about a route into Asgard."
+    ],
+    [
+     30,
+     "Is exposed by Brok as Odin using a disguise."
+    ],
+    [
+     30,
+     "Kills Brok before escaping the sanctuary."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     30,
+     "Odin's Impersonation"
+    ]
+   ]
+  },
+  {
+   "id": "th-amur",
+   "n": "Thamur",
+   "r": "Deceased Giant stonemason",
+   "a": 6,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     6,
+     "Was a Giant renowned for his stoneworking abilities."
+    ],
+    [
+     6,
+     "Was killed by Thor before Kratos and Atreus began their journey."
+    ],
+    [
+     6,
+     "His enormous frozen remains contain the magical chisel."
+    ],
+    [
+     14,
+     "His body is temporarily animated by Freya during the confrontation with Baldur."
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "zeus",
+   "n": "Zeus",
+   "r": "Greek divine ruler",
+   "a": 8,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     8,
+     "Appears in a disturbing vision experienced by Kratos in Helheim."
+    ],
+    [
+     8,
+     "Is associated with Kratos' violent history in Greece."
+    ],
+    [
+     11,
+     "Is revealed to have been Kratos' father."
+    ],
+    [
+     11,
+     "Was killed by Kratos during their conflict in Greece."
+    ]
+   ],
+   "dead": 11
+  },
+  {
+   "id": "athena",
+   "n": "Athena",
+   "r": "Greek goddess",
+   "a": 8,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     8,
+     "Appears to Kratos as a manifestation connected to his past."
+    ],
+    [
+     8,
+     "Previously maintained a close association with Kratos in Greece."
+    ],
+    [
+     8,
+     "Confronts Kratos with memories of his former identity as a destructive warrior."
+    ],
+    [
+     8,
+     "Her appearance accompanies Kratos' recovery of the Blades of Chaos."
+    ]
+   ]
+  },
+  {
+   "id": "fenrir",
+   "n": "Fenrir",
+   "r": "Atreus' companion wolf",
+   "a": 17,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     17,
+     "Is one of the wolves cared for by Atreus."
+    ],
+    [
+     17,
+     "Dies while Atreus attempts to comfort him."
+    ],
+    [
+     28,
+     "His soul is revealed to have been preserved within Atreus' knife."
+    ],
+    [
+     28,
+     "Is transferred into Garm's body by Atreus."
+    ],
+    [
+     33,
+     "Helps evacuate survivors during the destruction of Asgard."
+    ]
+   ],
+   "main": true,
+   "dead": 17
+  },
+  {
+   "id": "durlin",
+   "n": "Durlin",
+   "r": "Dwarven official",
+   "a": 18,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     18,
+     "Works within the dwarven settlement of Nidavellir."
+    ],
+    [
+     18,
+     "Previously participated in opposition to Odin's control of Svartalfheim."
+    ],
+    [
+     18,
+     "Was acquainted with Faye."
+    ],
+    [
+     18,
+     "Provides directions that help Kratos and Atreus investigate the mines."
+    ],
+    [
+     33,
+     "Supports the resistance against Odin's authority."
+    ]
+   ]
+  },
+  {
+   "id": "groa",
+   "n": "Gróa",
+   "r": "Giant prophet",
+   "a": 20,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     20,
+     "Was a Giant renowned for prophetic knowledge."
+    ],
+    [
+     20,
+     "Investigated the events expected to occur during Ragnarök."
+    ],
+    [
+     20,
+     "Concealed the true contents of her prophecy from Odin."
+    ],
+    [
+     20,
+     "Predicted Asgard's destruction rather than the destruction of every realm."
+    ],
+    [
+     20,
+     "Was killed by Odin before the events of the current journey."
+    ]
+   ],
+   "dead": 20
+  },
+  {
+   "id": "angrboda",
+   "n": "Angrboda",
+   "r": "Young Giant",
+   "a": 21,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     21,
+     "Lives within the concealed region of Ironwood."
+    ],
+    [
+     21,
+     "Preserves marbles containing the souls of Giants."
+    ],
+    [
+     21,
+     "Possesses knowledge of prophecies involving Atreus."
+    ],
+    [
+     21,
+     "Is Grýla's granddaughter."
+    ],
+    [
+     21,
+     "Helps Atreus transfer a Giant's soul into a snake."
+    ],
+    [
+     28,
+     "Has helped Atreus understand techniques involving the transfer of souls."
+    ],
+    [
+     33,
+     "Assists survivors escaping Asgard's destruction."
+    ],
+    [
+     33,
+     "Shows Kratos and Atreus further information concerning Faye's actions."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "gryla",
+   "n": "Grýla",
+   "r": "Reclusive Giant",
+   "a": 21,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     21,
+     "Is Angrboda's grandmother."
+    ],
+    [
+     21,
+     "Lives in isolation within Ironwood."
+    ],
+    [
+     21,
+     "Extracts souls from animals through magical practices."
+    ],
+    [
+     21,
+     "Possesses a cauldron used during her supernatural activities."
+    ],
+    [
+     21,
+     "Is confronted by Atreus and Angrboda, who destroy her cauldron."
+    ]
+   ]
+  },
+  {
+   "id": "freyr",
+   "n": "Freyr",
+   "r": "Vanir resistance leader",
+   "a": 22,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     22,
+     "Is Freya's brother."
+    ],
+    [
+     22,
+     "Leads resistance against Odin's forces in Vanaheim."
+    ],
+    [
+     22,
+     "Has a strained relationship with Freya because of her previous marriage to Odin."
+    ],
+    [
+     29,
+     "Is captured and subsequently rescued by his allies."
+    ],
+    [
+     33,
+     "Participates in the assault on Asgard."
+    ],
+    [
+     33,
+     "Remains behind to protect his companions during Asgard's destruction."
+    ]
+   ],
+   "main": true,
+   "dead": 33
+  },
+  {
+   "id": "hildisvini",
+   "n": "Hildisvíni",
+   "r": "Vanir adviser",
+   "a": 1,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     1,
+     "Appears as the magical boar accidentally injured by Atreus."
+    ],
+    [
+     1,
+     "Receives treatment from the Witch of the Woods."
+    ],
+    [
+     22,
+     "Is revealed to possess a humanoid form."
+    ],
+    [
+     22,
+     "Serves alongside Freyr's resistance in Vanaheim."
+    ],
+    [
+     29,
+     "Helps coordinate operations against Asgardian forces."
+    ],
+    [
+     33,
+     "Assists in establishing cooperation between the realms opposing Odin."
+    ]
+   ]
+  },
+  {
+   "id": "birgir",
+   "n": "Birgir",
+   "r": "Resistance warrior",
+   "a": 22,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     22,
+     "Serves with Freyr's resistance group in Vanaheim."
+    ],
+    [
+     22,
+     "Possesses considerable experience as a warrior."
+    ],
+    [
+     29,
+     "Remains behind during Freyr's escape to protect the fleeing group."
+    ],
+    [
+     29,
+     "Can be discovered alive through an optional rescue mission."
+    ]
+   ]
+  },
+  {
+   "id": "lunda",
+   "n": "Lunda",
+   "r": "Dwarven blacksmith",
+   "a": 22,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     22,
+     "Provides smithing services to Freyr's resistance."
+    ],
+    [
+     22,
+     "Is acquainted with Brok and Sindri."
+    ],
+    [
+     22,
+     "Helps equip Kratos during his activities in Vanaheim."
+    ],
+    [
+     30,
+     "Continues providing equipment after Brok's death."
+    ],
+    [
+     34,
+     "Participates in arrangements for Brok's funeral."
+    ]
+   ]
+  },
+  {
+   "id": "nidhoggr",
+   "n": "Níðhöggr",
+   "r": "Guardian of world roots",
+   "a": 22,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     22,
+     "Protects the roots associated with the World Tree."
+    ],
+    [
+     22,
+     "Interferes with Freya's attempt to remove Odin's enchantment."
+    ],
+    [
+     22,
+     "Can move through openings connecting different locations."
+    ],
+    [
+     22,
+     "Is killed during the confrontation with Kratos and Freya."
+    ]
+   ],
+   "dead": 22
+  },
+  {
+   "id": "heimdall",
+   "n": "Heimdall",
+   "r": "Asgardian guardian",
+   "a": 23,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     23,
+     "Guards access to Asgard and serves Odin."
+    ],
+    [
+     23,
+     "Possesses supernatural abilities allowing him to anticipate intentions."
+    ],
+    [
+     23,
+     "Distrusts Atreus and opposes his presence in Asgard."
+    ],
+    [
+     25,
+     "Is predicted by the Norns to kill Atreus."
+    ],
+    [
+     29,
+     "Carries Gjallarhorn, an artifact connected to Ragnarök."
+    ],
+    [
+     29,
+     "Is confronted by Kratos using the Draupnir Spear."
+    ],
+    [
+     29,
+     "Is killed by Kratos after refusing to abandon the confrontation."
+    ]
+   ],
+   "main": true,
+   "dead": 29
+  },
+  {
+   "id": "thrud",
+   "n": "Thrúd",
+   "r": "Young Asgardian warrior",
+   "a": 23,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     23,
+     "Lives in Asgard and becomes acquainted with Atreus."
+    ],
+    [
+     23,
+     "Is Thor and Sif's daughter."
+    ],
+    [
+     27,
+     "Wishes to become a Valkyrie."
+    ],
+    [
+     27,
+     "Accompanies Atreus during his investigation of Helheim."
+    ],
+    [
+     27,
+     "Witnesses the consequences of Garm's release."
+    ],
+    [
+     33,
+     "Learns that Odin was responsible for Thor's death."
+    ],
+    [
+     34,
+     "Can be seen acquiring Mjölnir and choosing her own future."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sif",
+   "n": "Sif",
+   "r": "Asgardian goddess",
+   "a": 23,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     23,
+     "Is Thor's wife and Thrúd's mother."
+    ],
+    [
+     23,
+     "Distrusts Atreus because of his family's involvement in her sons' deaths."
+    ],
+    [
+     27,
+     "Opposes Thrúd's exposure to the dangers of Odin's plans."
+    ],
+    [
+     30,
+     "Expresses increasing opposition to Odin's treatment of Thor."
+    ],
+    [
+     33,
+     "Helps protect Asgardian civilians during the final conflict."
+    ],
+    [
+     34,
+     "Supports efforts to establish a future for surviving Asgardians."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "skjoldr",
+   "n": "Skjöldr",
+   "r": "Midgardian refugee",
+   "a": 23,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     23,
+     "Lives among human refugees outside Asgard's principal settlement."
+    ],
+    [
+     23,
+     "Helps Atreus understand his new surroundings."
+    ],
+    [
+     23,
+     "Forms a friendship with Atreus."
+    ],
+    [
+     33,
+     "Survives the destruction of Asgard."
+    ],
+    [
+     34,
+     "Can be encountered in Midgard after the war."
+    ]
+   ]
+  },
+  {
+   "id": "norns",
+   "n": "The Norns",
+   "r": "Seers of fate",
+   "a": 25,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     25,
+     "Are encountered by Kratos, Freya and Mimir in Midgard."
+    ],
+    [
+     25,
+     "Possess extensive knowledge of individuals and their likely decisions."
+    ],
+    [
+     25,
+     "Explain that repeated patterns of behavior create predictable futures."
+    ],
+    [
+     25,
+     "Predict a confrontation involving Heimdall and Atreus."
+    ],
+    [
+     25,
+     "Challenge Kratos' belief that his future is controlled by supernatural destiny."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "lady-forge",
+   "n": "Lady of the Forge",
+   "r": "Magical artisan",
+   "a": 26,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     26,
+     "Resides within a hidden underwater location in Svartalfheim."
+    ],
+    [
+     26,
+     "Possesses supernatural abilities associated with creating weapons."
+    ],
+    [
+     26,
+     "Transforms the Draupnir ring into a spear for Kratos."
+    ],
+    [
+     26,
+     "Cannot acknowledge Brok in the expected manner because part of his soul is missing."
+    ]
+   ]
+  },
+  {
+   "id": "garm",
+   "n": "Garm",
+   "r": "Imprisoned giant wolf",
+   "a": 27,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     27,
+     "Is an enormous wolf imprisoned in Helheim."
+    ],
+    [
+     27,
+     "Is released during Atreus and Thrúd's search for the mask."
+    ],
+    [
+     27,
+     "Can create openings between the realms."
+    ],
+    [
+     28,
+     "Lacks a soul despite possessing a living physical form."
+    ],
+    [
+     28,
+     "Receives Fenrir's soul through Atreus' magic."
+    ],
+    [
+     28,
+     "Becomes a friendly creature after the transfer is completed."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     28,
+     "Fenrir's New Body"
+    ]
+   ]
+  },
+  {
+   "id": "surtr",
+   "n": "Surtr",
+   "r": "Primordial fire Giant",
+   "a": 32,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     32,
+     "Resides in Muspelheim."
+    ],
+    [
+     32,
+     "Is romantically connected to the Giant Sinmara."
+    ],
+    [
+     32,
+     "Is expected to combine with Sinmara to create the being that destroys Asgard."
+    ],
+    [
+     32,
+     "Chooses an alternative transformation involving the primordial fire within Kratos' blades."
+    ],
+    [
+     32,
+     "Becomes the destructive entity known as Ragnarök."
+    ],
+    [
+     33,
+     "Destroys Asgard during the final conflict."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     32,
+     "Ragnarök"
+    ]
+   ]
+  },
+  {
+   "id": "sinmara",
+   "n": "Sinmara",
+   "r": "Primordial ice Giant",
+   "a": 32,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     32,
+     "Is Surtr's beloved partner."
+    ],
+    [
+     32,
+     "Has exchanged hearts with Surtr."
+    ],
+    [
+     32,
+     "Is associated with the anticipated creation of Ragnarök."
+    ],
+    [
+     32,
+     "Is spared from participating directly in Surtr's transformation."
+    ]
+   ]
+  },
+  {
+   "id": "h-rist",
+   "n": "Hrist",
+   "r": "Asgardian Valkyrie",
+   "a": 32,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     32,
+     "Serves Odin alongside the Valkyrie Mist."
+    ],
+    [
+     32,
+     "Attempts to prevent Kratos and Atreus from completing their activities in Muspelheim."
+    ],
+    [
+     32,
+     "Is killed during their confrontation."
+    ]
+   ],
+   "dead": 32
+  },
+  {
+   "id": "mist",
+   "n": "Mist",
+   "r": "Asgardian Valkyrie",
+   "a": 32,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     32,
+     "Serves Odin alongside Hrist."
+    ],
+    [
+     32,
+     "Intervenes during Surtr's transformation into Ragnarök."
+    ],
+    [
+     32,
+     "Is defeated and killed by Kratos and Atreus."
+    ]
+   ],
+   "dead": 32
+  },
+  {
+   "id": "gna",
+   "n": "Gná",
+   "r": "Valkyrie queen",
+   "a": 34,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     34,
+     "Was appointed Valkyrie queen under Odin's authority."
+    ],
+    [
+     34,
+     "Remains loyal to Asgard's former ruler after his defeat."
+    ],
+    [
+     34,
+     "Holds a longstanding resentment toward Freya."
+    ],
+    [
+     34,
+     "Can be confronted in Muspelheim after the main campaign."
+    ],
+    [
+     34,
+     "Can be defeated by Kratos and Freya during an optional confrontation."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "kratos",
+   "atreus",
+   0
+  ],
+  [
+   "kratos",
+   "faye",
+   0
+  ],
+  [
+   "atreus",
+   "faye",
+   0
+  ],
+  [
+   "kratos",
+   "baldur",
+   0
+  ],
+  [
+   "kratos",
+   "brok",
+   1
+  ],
+  [
+   "brok",
+   "faye",
+   1
+  ],
+  [
+   "kratos",
+   "freya",
+   1
+  ],
+  [
+   "atreus",
+   "freya",
+   1
+  ],
+  [
+   "freya",
+   "hildisvini",
+   1
+  ],
+  [
+   "atreus",
+   "hildisvini",
+   1
+  ],
+  [
+   "kratos",
+   "jormungandr",
+   1
+  ],
+  [
+   "atreus",
+   "jormungandr",
+   1
+  ],
+  [
+   "freya",
+   "tyr",
+   2
+  ],
+  [
+   "kratos",
+   "sindri",
+   4
+  ],
+  [
+   "atreus",
+   "sindri",
+   4
+  ],
+  [
+   "brok",
+   "sindri",
+   4
+  ],
+  [
+   "sindri",
+   "faye",
+   4
+  ],
+  [
+   "kratos",
+   "mimir",
+   5
+  ],
+  [
+   "atreus",
+   "mimir",
+   5
+  ],
+  [
+   "mimir",
+   "odin",
+   5
+  ],
+  [
+   "mimir",
+   "freya",
+   5
+  ],
+  [
+   "mimir",
+   "baldur",
+   5
+  ],
+  [
+   "mimir",
+   "jormungandr",
+   5
+  ],
+  [
+   "mimir",
+   "tyr",
+   5
+  ],
+  [
+   "baldur",
+   "odin",
+   5
+  ],
+  [
+   "baldur",
+   "magni",
+   5
+  ],
+  [
+   "baldur",
+   "modi",
+   5
+  ],
+  [
+   "magni",
+   "modi",
+   5
+  ],
+  [
+   "kratos",
+   "magni",
+   6
+  ],
+  [
+   "kratos",
+   "modi",
+   6
+  ],
+  [
+   "atreus",
+   "magni",
+   6
+  ],
+  [
+   "atreus",
+   "modi",
+   6
+  ],
+  [
+   "thor",
+   "magni",
+   6
+  ],
+  [
+   "thor",
+   "modi",
+   6
+  ],
+  [
+   "thor",
+   "th-amur",
+   6
+  ],
+  [
+   "thor",
+   "jormungandr",
+   6
+  ],
+  [
+   "kratos",
+   "zeus",
+   8
+  ],
+  [
+   "kratos",
+   "athena",
+   8
+  ],
+  [
+   "freya",
+   "baldur",
+   11
+  ],
+  [
+   "freya",
+   "odin",
+   11
+  ],
+  [
+   "odin",
+   "thor",
+   11
+  ],
+  [
+   "jormungandr",
+   "baldur",
+   14
+  ],
+  [
+   "freya",
+   "th-amur",
+   14
+  ],
+  [
+   "kratos",
+   "thor",
+   16
+  ],
+  [
+   "atreus",
+   "fenrir",
+   17
+  ],
+  [
+   "kratos",
+   "fenrir",
+   17
+  ],
+  [
+   "kratos",
+   "odin",
+   17
+  ],
+  [
+   "atreus",
+   "odin",
+   17
+  ],
+  [
+   "atreus",
+   "thor",
+   17
+  ],
+  [
+   "sindri",
+   "mimir",
+   17
+  ],
+  [
+   "kratos",
+   "durlin",
+   18
+  ],
+  [
+   "atreus",
+   "durlin",
+   18
+  ],
+  [
+   "durlin",
+   "faye",
+   18
+  ],
+  [
+   "kratos",
+   "rescued-tyr",
+   18
+  ],
+  [
+   "atreus",
+   "rescued-tyr",
+   18
+  ],
+  [
+   "sindri",
+   "rescued-tyr",
+   18
+  ],
+  [
+   "odin",
+   "groa",
+   20
+  ],
+  [
+   "atreus",
+   "angrboda",
+   21
+  ],
+  [
+   "angrboda",
+   "gryla",
+   21
+  ],
+  [
+   "atreus",
+   "gryla",
+   21
+  ],
+  [
+   "freya",
+   "freyr",
+   22
+  ],
+  [
+   "kratos",
+   "freyr",
+   22
+  ],
+  [
+   "freyr",
+   "hildisvini",
+   22
+  ],
+  [
+   "freyr",
+   "birgir",
+   22
+  ],
+  [
+   "freyr",
+   "lunda",
+   22
+  ],
+  [
+   "hildisvini",
+   "birgir",
+   22
+  ],
+  [
+   "lunda",
+   "brok",
+   22
+  ],
+  [
+   "lunda",
+   "sindri",
+   22
+  ],
+  [
+   "freya",
+   "nidhoggr",
+   22
+  ],
+  [
+   "kratos",
+   "nidhoggr",
+   22
+  ],
+  [
+   "atreus",
+   "heimdall",
+   23
+  ],
+  [
+   "heimdall",
+   "odin",
+   23
+  ],
+  [
+   "atreus",
+   "thrud",
+   23
+  ],
+  [
+   "atreus",
+   "sif",
+   23
+  ],
+  [
+   "atreus",
+   "skjoldr",
+   23
+  ],
+  [
+   "thor",
+   "sif",
+   23
+  ],
+  [
+   "thor",
+   "thrud",
+   23
+  ],
+  [
+   "sif",
+   "thrud",
+   23
+  ],
+  [
+   "odin",
+   "sif",
+   23
+  ],
+  [
+   "odin",
+   "thrud",
+   23
+  ],
+  [
+   "kratos",
+   "norns",
+   25
+  ],
+  [
+   "freya",
+   "norns",
+   25
+  ],
+  [
+   "mimir",
+   "norns",
+   25
+  ],
+  [
+   "norns",
+   "heimdall",
+   25
+  ],
+  [
+   "norns",
+   "atreus",
+   25
+  ],
+  [
+   "brok",
+   "lady-forge",
+   26
+  ],
+  [
+   "kratos",
+   "lady-forge",
+   26
+  ],
+  [
+   "atreus",
+   "garm",
+   27
+  ],
+  [
+   "thrud",
+   "garm",
+   27
+  ],
+  [
+   "kratos",
+   "garm",
+   28
+  ],
+  [
+   "fenrir",
+   "garm",
+   28
+  ],
+  [
+   "kratos",
+   "heimdall",
+   29
+  ],
+  [
+   "atreus",
+   "freyr",
+   29
+  ],
+  [
+   "brok",
+   "rescued-tyr",
+   30
+  ],
+  [
+   "odin",
+   "rescued-tyr",
+   30
+  ],
+  [
+   "odin",
+   "brok",
+   30
+  ],
+  [
+   "odin",
+   "sindri",
+   30
+  ],
+  [
+   "kratos",
+   "surtr",
+   32
+  ],
+  [
+   "atreus",
+   "surtr",
+   32
+  ],
+  [
+   "surtr",
+   "sinmara",
+   32
+  ],
+  [
+   "h-rist",
+   "mist",
+   32
+  ],
+  [
+   "h-rist",
+   "odin",
+   32
+  ],
+  [
+   "mist",
+   "odin",
+   32
+  ],
+  [
+   "kratos",
+   "h-rist",
+   32
+  ],
+  [
+   "kratos",
+   "mist",
+   32
+  ],
+  [
+   "freyr",
+   "surtr",
+   33
+  ],
+  [
+   "kratos",
+   "angrboda",
+   33
+  ],
+  [
+   "angrboda",
+   "faye",
+   33
+  ],
+  [
+   "angrboda",
+   "fenrir",
+   33
+  ],
+  [
+   "freya",
+   "thrud",
+   33
+  ],
+  [
+   "sif",
+   "freya",
+   33
+  ],
+  [
+   "sindri",
+   "freya",
+   33
+  ],
+  [
+   "freya",
+   "gna",
+   34
+  ],
+  [
+   "odin",
+   "gna",
+   34
+  ],
+  [
+   "kratos",
+   "tyr",
+   34
+  ]
+ ],
+ "couples": [
+  [
+   "kratos",
+   "faye",
+   0,
+   0
+  ],
+  [
+   "odin",
+   "freya",
+   11,
+   11
+  ],
+  [
+   "thor",
+   "sif",
+   23,
+   33
+  ],
+  [
+   "surtr",
+   "sinmara",
+   32
+  ]
+ ],
+ "kids": [
+  [
+   "kratos",
+   "atreus",
+   0
+  ],
+  [
+   "faye",
+   "atreus",
+   0
+  ],
+  [
+   "thor",
+   "magni",
+   6
+  ],
+  [
+   "thor",
+   "modi",
+   6
+  ],
+  [
+   "freya",
+   "baldur",
+   11
+  ],
+  [
+   "odin",
+   "baldur",
+   11
+  ],
+  [
+   "odin",
+   "thor",
+   11
+  ],
+  [
+   "zeus",
+   "kratos",
+   11
+  ],
+  [
+   "thor",
+   "thrud",
+   23
+  ],
+  [
+   "sif",
+   "thrud",
+   23
+  ],
+  [
+   "sif",
+   "modi",
+   23
+  ]
+ ]
+}

@@ -1,0 +1,1084 @@
+{
+ "id": "detroit",
+ "title": "Detroit: Become Human",
+ "type": "game",
+ "unit": "Chapter",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "The Hostage",
+   "text": "Connor investigates an android holding a child hostage. His actions determine whether the child and android survive the encounter.",
+   "kw": [
+    "Connor",
+    "Daniel",
+    "Emma",
+    "CyberLife",
+    "Hostage"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "Opening",
+   "text": "Todd Williams collects a repaired household android from a store. The android returns to an assignment she does not fully remember.",
+   "kw": [
+    "Kara",
+    "Todd",
+    "Android",
+    "Store",
+    "Detroit"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "Shades of Color",
+   "text": "Markus travels through Detroit on errands for his owner. The streets reveal mounting hostility toward android labor.",
+   "kw": [
+    "Markus",
+    "Detroit",
+    "Androids",
+    "Protest",
+    "Paint"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "A New Home",
+   "text": "Kara begins household duties for Todd and meets Alice. Her interactions reveal the troubled atmosphere in their home.",
+   "kw": [
+    "Kara",
+    "Todd",
+    "Alice",
+    "Household",
+    "Family"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "The Painter",
+   "text": "Markus helps the elderly artist Carl Manfred. Carl encourages him to express himself rather than merely obey instructions.",
+   "kw": [
+    "Markus",
+    "Carl",
+    "Leo",
+    "Painting",
+    "Creativity"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "Partners",
+   "text": "Connor meets Lieutenant Hank Anderson and investigates a murder. Evidence points to an android who has ceased obeying its owner.",
+   "kw": [
+    "Connor",
+    "Hank",
+    "Murder",
+    "Deviant",
+    "Investigation"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "Stormy Night",
+   "text": "Todd's violent behavior threatens Alice. Kara can break her programming and attempt to escape with the child.",
+   "kw": [
+    "Kara",
+    "Alice",
+    "Todd",
+    "Deviancy",
+    "Escape"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "Broken",
+   "text": "Leo confronts Carl and Markus during a dispute over money. Markus's response leads to a confrontation with police and his apparent destruction.",
+   "kw": [
+    "Markus",
+    "Carl",
+    "Leo",
+    "Police",
+    "Deviancy"
+   ]
+  },
+  {
+   "ch": 9,
+   "title": "The Interrogation",
+   "text": "If the suspect was found earlier, Connor questions the android at the police station. The outcome depends on his approach to the interrogation.",
+   "kw": [
+    "Connor",
+    "Hank",
+    "Deviant",
+    "Police",
+    "Confession"
+   ]
+  },
+  {
+   "ch": 10,
+   "title": "Fugitives",
+   "text": "Kara and Alice seek shelter after escaping their home. Their options expose the difficulties facing androids without legal protection.",
+   "kw": [
+    "Kara",
+    "Alice",
+    "Shelter",
+    "Detroit",
+    "Fugitives"
+   ]
+  },
+  {
+   "ch": 11,
+   "title": "From the Dead",
+   "text": "Markus awakens in a scrapyard and replaces damaged components. He escapes and begins pursuing an independent life.",
+   "kw": [
+    "Markus",
+    "Scrapyard",
+    "Androids",
+    "Components",
+    "Survival"
+   ]
+  },
+  {
+   "ch": 12,
+   "title": "Waiting for Hank…",
+   "text": "Connor waits at the police station and investigates Hank's background. Their relationship develops as they prepare to investigate more deviant cases.",
+   "kw": [
+    "Connor",
+    "Hank",
+    "Police",
+    "Case files",
+    "Relationship"
+   ]
+  },
+  {
+   "ch": 13,
+   "title": "On the Run",
+   "text": "Police search for Kara and Alice after their escape. Their paths can intersect with Connor and Hank during a pursuit.",
+   "kw": [
+    "Kara",
+    "Alice",
+    "Connor",
+    "Hank",
+    "Pursuit"
+   ]
+  },
+  {
+   "ch": 14,
+   "title": "Jericho",
+   "text": "Markus follows clues to a concealed refuge for deviant androids. He meets its inhabitants and learns about their precarious existence.",
+   "kw": [
+    "Markus",
+    "Jericho",
+    "North",
+    "Josh",
+    "Simon"
+   ]
+  },
+  {
+   "ch": 15,
+   "title": "The Nest",
+   "text": "Connor and Hank investigate an apartment connected to a deviant named Rupert. Connor can prioritize capturing the suspect or protecting his partner.",
+   "kw": [
+    "Connor",
+    "Hank",
+    "Rupert",
+    "Deviant",
+    "Pursuit"
+   ]
+  },
+  {
+   "ch": 16,
+   "title": "Time to Decide",
+   "text": "Markus witnesses the shortage of essential resources in Jericho. He proposes taking action to obtain what the androids need.",
+   "kw": [
+    "Markus",
+    "Jericho",
+    "Lucy",
+    "Resources",
+    "Freedom"
+   ]
+  },
+  {
+   "ch": 17,
+   "title": "Zlatko",
+   "text": "Kara and Alice seek assistance from a man who claims to help androids. His real intentions threaten their freedom, but escape with another android is possible.",
+   "kw": [
+    "Kara",
+    "Alice",
+    "Zlatko",
+    "Luther",
+    "Escape"
+   ]
+  },
+  {
+   "ch": 18,
+   "title": "Russian Roulette",
+   "text": "Connor visits Hank at home and discovers more about his partner's personal struggles. They receive another investigative assignment.",
+   "kw": [
+    "Connor",
+    "Hank",
+    "Sumo",
+    "Home",
+    "Investigation"
+   ]
+  },
+  {
+   "ch": 19,
+   "title": "Spare Parts",
+   "text": "Markus leads a group into a CyberLife storage facility to obtain supplies. The success of the operation affects Jericho's resources and confidence.",
+   "kw": [
+    "Markus",
+    "North",
+    "Josh",
+    "Simon",
+    "CyberLife"
+   ]
+  },
+  {
+   "ch": 20,
+   "title": "The Eden Club",
+   "text": "Connor and Hank investigate a death at an establishment employing androids. Their pursuit reveals a connection between two androids trying to escape.",
+   "kw": [
+    "Connor",
+    "Hank",
+    "Tracis",
+    "Eden Club",
+    "Deviants"
+   ]
+  },
+  {
+   "ch": 21,
+   "title": "The Pirates' Cove",
+   "text": "Kara and her companions find shelter in an abandoned amusement park. They encounter a group of androids who offer Alice a moment of happiness.",
+   "kw": [
+    "Kara",
+    "Alice",
+    "Luther",
+    "Amusement park",
+    "Jerrys"
+   ]
+  },
+  {
+   "ch": 22,
+   "title": "The Bridge",
+   "text": "Hank questions Connor about his understanding of life and his behavior during the investigation. The conversation can deepen or damage their relationship.",
+   "kw": [
+    "Connor",
+    "Hank",
+    "Bridge",
+    "Trust",
+    "Deviancy"
+   ]
+  },
+  {
+   "ch": 23,
+   "title": "The Stratford Tower",
+   "text": "Markus and his companions take control of a television broadcast to communicate their demands. The operation brings the android movement into public view.",
+   "kw": [
+    "Markus",
+    "North",
+    "Simon",
+    "Josh",
+    "Broadcast"
+   ]
+  },
+  {
+   "ch": 24,
+   "title": "Public Enemy",
+   "text": "Connor investigates the Stratford Tower incident. Evidence and surviving witnesses may help him identify members of the android movement.",
+   "kw": [
+    "Connor",
+    "Hank",
+    "Stratford Tower",
+    "Simon",
+    "Evidence"
+   ]
+  },
+  {
+   "ch": 25,
+   "title": "Midnight Train",
+   "text": "Kara's group meets Rose Chapman, a woman who assists fugitives. A police visit threatens the safety of the people she shelters.",
+   "kw": [
+    "Kara",
+    "Alice",
+    "Luther",
+    "Rose",
+    "Adam"
+   ]
+  },
+  {
+   "ch": 26,
+   "title": "Capitol Park",
+   "text": "Markus leads an operation to free androids from a commercial district. His choices influence public perception of the movement.",
+   "kw": [
+    "Markus",
+    "North",
+    "Androids",
+    "Capitol Park",
+    "Protest"
+   ]
+  },
+  {
+   "ch": 27,
+   "title": "Meet Kamski",
+   "text": "Connor and Hank visit CyberLife's founder, Elijah Kamski. Kamski offers Connor a difficult test that may provide information about deviancy.",
+   "kw": [
+    "Connor",
+    "Hank",
+    "Kamski",
+    "Chloe",
+    "Test"
+   ]
+  },
+  {
+   "ch": 28,
+   "title": "Freedom March",
+   "text": "Markus leads androids in a public demonstration. The response from police forces him to decide how far he is willing to go.",
+   "kw": [
+    "Markus",
+    "North",
+    "Josh",
+    "Simon",
+    "Demonstration"
+   ]
+  },
+  {
+   "ch": 29,
+   "title": "Last Chance, Connor",
+   "text": "Connor attempts to locate Jericho using evidence collected during previous investigations. Failure can end his assignment before he reaches the refuge.",
+   "kw": [
+    "Connor",
+    "Hank",
+    "Jericho",
+    "Evidence",
+    "CyberLife"
+   ]
+  },
+  {
+   "ch": 30,
+   "title": "Crossroads",
+   "text": "The protagonists' stories converge at Jericho as government forces attack. Kara learns Alice is an android, while Connor may choose to abandon his original programming.",
+   "kw": [
+    "Connor",
+    "Kara",
+    "Markus",
+    "Alice",
+    "Jericho",
+    "Deviancy"
+   ]
+  },
+  {
+   "ch": 31,
+   "title": "Night of the Soul",
+   "text": "Survivors regroup and consider the direction of their struggle. Markus can choose peaceful demonstration or armed revolution, while Connor's allegiance shapes his actions.",
+   "kw": [
+    "Markus",
+    "Connor",
+    "North",
+    "Jericho",
+    "Choice"
+   ]
+  },
+  {
+   "ch": 32,
+   "title": "Battle for Detroit",
+   "text": "The android uprising reaches its decisive confrontation as Kara seeks safety for her family. The outcome of each protagonist's story depends on earlier decisions and the final choices.",
+   "kw": [
+    "Connor",
+    "Kara",
+    "Markus",
+    "Alice",
+    "Hank",
+    "Revolution"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "connor",
+   "n": "Connor",
+   "r": "CyberLife investigator",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Is assigned to resolve an android hostage crisis."
+    ],
+    [
+     5,
+     "Partners with Hank Anderson."
+    ],
+    [
+     28,
+     "Investigates Jericho."
+    ],
+    [
+     29,
+     "May become deviant."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "kara",
+   "n": "Kara",
+   "r": "Household android",
+   "a": 1,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     1,
+     "Returns to Todd after repairs."
+    ],
+    [
+     3,
+     "Cares for Alice."
+    ],
+    [
+     6,
+     "May escape Todd's home."
+    ],
+    [
+     29,
+     "Learns the truth about Alice."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "markus",
+   "n": "Markus",
+   "r": "Caretaker android",
+   "a": 2,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     2,
+     "Works for Carl."
+    ],
+    [
+     7,
+     "Can break his programming."
+    ],
+    [
+     13,
+     "Finds Jericho."
+    ],
+    [
+     27,
+     "Leads an android demonstration."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "alice",
+   "n": "Alice",
+   "r": "Todd's daughter",
+   "a": 3,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     3,
+     "Lives with Todd."
+    ],
+    [
+     6,
+     "Can escape with Kara."
+    ],
+    [
+     29,
+     "Is revealed to be an android."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "hank",
+   "n": "Hank Anderson",
+   "r": "Police lieutenant",
+   "a": 5,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     5,
+     "Partners with Connor."
+    ],
+    [
+     17,
+     "His difficult personal life becomes evident."
+    ],
+    [
+     26,
+     "Accompanies Connor to Kamski."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "todd",
+   "n": "Todd Williams",
+   "r": "Kara's owner",
+   "a": 1,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     1,
+     "Collects Kara from a store."
+    ],
+    [
+     3,
+     "Is Alice's guardian."
+    ],
+    [
+     6,
+     "His violent behavior threatens Alice."
+    ]
+   ]
+  },
+  {
+   "id": "carl",
+   "n": "Carl Manfred",
+   "r": "Artist",
+   "a": 4,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     4,
+     "Encourages Markus to think independently."
+    ],
+    [
+     4,
+     "Is Leo's father."
+    ],
+    [
+     7,
+     "His fate depends on Markus's choices."
+    ]
+   ]
+  },
+  {
+   "id": "leo",
+   "n": "Leo Manfred",
+   "r": "Carl's son",
+   "a": 4,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     4,
+     "Asks Carl for money."
+    ],
+    [
+     7,
+     "Confronts Markus and Carl."
+    ],
+    [
+     7,
+     "Can be injured during their argument."
+    ]
+   ]
+  },
+  {
+   "id": "daniel",
+   "n": "Daniel",
+   "r": "Deviant android",
+   "a": 0,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     0,
+     "Was employed by Emma's family."
+    ],
+    [
+     0,
+     "Takes Emma hostage."
+    ],
+    [
+     0,
+     "His fate depends on Connor's decisions."
+    ]
+   ]
+  },
+  {
+   "id": "emma",
+   "n": "Emma Phillips",
+   "r": "Hostage",
+   "a": 0,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     0,
+     "Is held hostage by Daniel."
+    ],
+    [
+     0,
+     "Previously lived with Daniel as a household android."
+    ],
+    [
+     0,
+     "Can be rescued by Connor."
+    ]
+   ]
+  },
+  {
+   "id": "north",
+   "n": "North",
+   "r": "Jericho resident",
+   "a": 13,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     13,
+     "Lives at Jericho."
+    ],
+    [
+     18,
+     "Participates in the supply operation."
+    ],
+    [
+     25,
+     "Supports decisive action for android freedom."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "josh",
+   "n": "Josh",
+   "r": "Jericho resident",
+   "a": 13,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     13,
+     "Lives in the refuge."
+    ],
+    [
+     18,
+     "Assists Markus."
+    ],
+    [
+     27,
+     "Favors a peaceful approach to the movement."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "simon",
+   "n": "Simon",
+   "r": "Jericho resident",
+   "a": 13,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     13,
+     "Is an early member of Jericho."
+    ],
+    [
+     18,
+     "Assists the supply operation."
+    ],
+    [
+     22,
+     "Can be injured during the broadcast mission."
+    ]
+   ]
+  },
+  {
+   "id": "lucy",
+   "n": "Lucy",
+   "r": "Jericho healer",
+   "a": 15,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     15,
+     "Provides help to damaged androids."
+    ],
+    [
+     15,
+     "Speaks with Markus about Jericho's condition."
+    ],
+    [
+     29,
+     "Faces danger when the refuge is attacked."
+    ]
+   ]
+  },
+  {
+   "id": "rupert",
+   "n": "Rupert",
+   "r": "Deviant fugitive",
+   "a": 14,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     14,
+     "Lives in an apartment containing birds."
+    ],
+    [
+     14,
+     "Is pursued by Connor and Hank."
+    ],
+    [
+     14,
+     "His fate depends on the pursuit."
+    ]
+   ]
+  },
+  {
+   "id": "zlatko",
+   "n": "Zlatko Andronikov",
+   "r": "Android experimenter",
+   "a": 16,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     16,
+     "Claims to help fugitives."
+    ],
+    [
+     16,
+     "Experiments on androids."
+    ],
+    [
+     16,
+     "Attempts to detain Kara and Alice."
+    ]
+   ]
+  },
+  {
+   "id": "luther",
+   "n": "Luther",
+   "r": "Android companion",
+   "a": 16,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     16,
+     "Initially serves Zlatko."
+    ],
+    [
+     16,
+     "Can help Kara escape."
+    ],
+    [
+     20,
+     "Can travel with Kara and Alice."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "rose",
+   "n": "Rose Chapman",
+   "r": "Underground helper",
+   "a": 24,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     24,
+     "Helps fugitive androids."
+    ],
+    [
+     24,
+     "Is Adam's mother."
+    ],
+    [
+     24,
+     "Offers Kara a route toward safety."
+    ]
+   ]
+  },
+  {
+   "id": "adam",
+   "n": "Adam Chapman",
+   "r": "Rose's son",
+   "a": 24,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     24,
+     "Lives with Rose."
+    ],
+    [
+     24,
+     "Is uneasy about her assistance to androids."
+    ],
+    [
+     24,
+     "Can assist during the police visit."
+    ]
+   ]
+  },
+  {
+   "id": "kamski",
+   "n": "Elijah Kamski",
+   "r": "CyberLife founder",
+   "a": 26,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     26,
+     "Founded CyberLife."
+    ],
+    [
+     26,
+     "Receives Connor and Hank at his home."
+    ],
+    [
+     26,
+     "Offers Connor a test of empathy."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "chloe",
+   "n": "Chloe",
+   "r": "Kamski's android",
+   "a": 26,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     26,
+     "Serves Kamski."
+    ],
+    [
+     26,
+     "Participates in his test of Connor."
+    ],
+    [
+     26,
+     "May be spared or killed."
+    ]
+   ]
+  },
+  {
+   "id": "amanda",
+   "n": "Amanda",
+   "r": "Connor's supervisor",
+   "a": 11,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     11,
+     "Monitors Connor's performance."
+    ],
+    [
+     28,
+     "Expects Connor to locate Jericho."
+    ],
+    [
+     31,
+     "Can attempt to regain control over Connor."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tracis",
+   "n": "The Tracis",
+   "r": "Fugitive androids",
+   "a": 19,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     19,
+     "Work at the Eden Club."
+    ],
+    [
+     19,
+     "Share a romantic attachment."
+    ],
+    [
+     19,
+     "Their fate depends on Connor's choice."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "connor",
+   "daniel",
+   0
+  ],
+  [
+   "daniel",
+   "emma",
+   0
+  ],
+  [
+   "connor",
+   "emma",
+   0
+  ],
+  [
+   "kara",
+   "todd",
+   1
+  ],
+  [
+   "kara",
+   "alice",
+   3
+  ],
+  [
+   "todd",
+   "alice",
+   3
+  ],
+  [
+   "markus",
+   "carl",
+   4
+  ],
+  [
+   "carl",
+   "leo",
+   4
+  ],
+  [
+   "markus",
+   "leo",
+   4
+  ],
+  [
+   "connor",
+   "hank",
+   5
+  ],
+  [
+   "connor",
+   "amanda",
+   11
+  ],
+  [
+   "connor",
+   "kara",
+   12
+  ],
+  [
+   "markus",
+   "north",
+   13
+  ],
+  [
+   "markus",
+   "josh",
+   13
+  ],
+  [
+   "markus",
+   "simon",
+   13
+  ],
+  [
+   "connor",
+   "rupert",
+   14
+  ],
+  [
+   "markus",
+   "lucy",
+   15
+  ],
+  [
+   "kara",
+   "zlatko",
+   16
+  ],
+  [
+   "kara",
+   "luther",
+   16
+  ],
+  [
+   "alice",
+   "luther",
+   16
+  ],
+  [
+   "zlatko",
+   "luther",
+   16
+  ],
+  [
+   "connor",
+   "tracis",
+   19
+  ],
+  [
+   "kara",
+   "rose",
+   24
+  ],
+  [
+   "rose",
+   "adam",
+   24
+  ],
+  [
+   "connor",
+   "kamski",
+   26
+  ],
+  [
+   "kamski",
+   "chloe",
+   26
+  ],
+  [
+   "connor",
+   "chloe",
+   26
+  ],
+  [
+   "connor",
+   "markus",
+   29
+  ]
+ ],
+ "couples": [],
+ "kids": [
+  [
+   "carl",
+   "leo",
+   4
+  ],
+  [
+   "rose",
+   "adam",
+   24
+  ]
+ ]
+}

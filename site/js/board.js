@@ -423,8 +423,9 @@ const MOVE = {
 };
 async function openMoveOn() {
   const ty = SB.typeOf(S), M = MOVE[SB.isSaga(S) ? (S.unit === 'Chapter' ? 'book' : 'movie') : ty] || MOVE.game, units = nextUnits(), sel = $('#nxPos');
+  const uLbl = ty === 'game' && S.unit && !SB.isSaga(S) ? SB.unitsOf(S).label : M.u;
   $('#nxDlg').label = M.t; $('#nxTxt').placeholder = M.ph; $('#nxTxt').value = ''; $('#nxMsg').textContent = ''; $('#nxMsg').className = 'status';
-  sel.hidden = !units.length; sel.label = M.u; sel.innerHTML = '';
+  sel.hidden = !units.length; sel.label = uLbl; sel.innerHTML = '';
   units.forEach(ch => { const o = document.createElement('sl-option'); o.value = String(ch); o.textContent = SB.posLabel(S, ch); sel.append(o); });
   $('#nxHelp').textContent = units.length ? 'The board will show everything up to there. Add what happened last if you are partway through.'
     : 'Tell us what happened last or who you met, and we pin up everything up to that point.';
