@@ -1,0 +1,575 @@
+{
+ "id": "control",
+ "title": "Control",
+ "type": "game",
+ "unit": "Mission",
+ "theme": {
+  "colors": [
+   "#20252A",
+   "#A12C34",
+   "#B5B4A7",
+   "#535B62"
+  ],
+  "motif": "pyramid"
+ },
+ "notes": {
+  "scope": "Base-game main story; optional quests and expansions excluded.",
+  "ordering": "Positions represent completed missions or chapters in one reference play order; optional or parallel events can differ.",
+  "status": "Draft: mission/chapter list checked against listed sources where available; character selection and reveal positions have not been independently verified in full.",
+  "sources": [
+   "https://www.simplegamer.co.uk/control-mission-list-all-main-side-dlc-quests/"
+  ]
+ },
+ "steps": [
+  [
+   1,
+   "Welcome to the Oldest House",
+   "Jesse Faden enters the headquarters of a secret federal agency while searching for her brother. She finds the Director dead and acquires the Service Weapon, which establishes her new position.",
+   [
+    "Jesse",
+    "Trench",
+    "Service Weapon",
+    "Oldest House",
+    "Ahti"
+   ]
+  ],
+  [
+   2,
+   "Unknown Caller",
+   "Jesse explores the communications department and confronts a corrupted agent. The Hotline offers contact with the former Director and the mysterious Board.",
+   [
+    "Hotline",
+    "Board",
+    "Tommasi",
+    "Communications",
+    "Hiss"
+   ]
+  ],
+  [
+   3,
+   "Directorial Override",
+   "Jesse descends into Maintenance and works with Ahti to stabilize the building's infrastructure. Restoring the systems lets her override the lockdown.",
+   [
+    "Ahti",
+    "Maintenance",
+    "NSC",
+    "Lockdown",
+    "Jesse"
+   ]
+  ],
+  [
+   4,
+   "Old Boys' Club",
+   "Jesse searches Research for information about the missing scientist Casper Darling. She encounters the Bureau's experiments and reaches a chamber containing a useful altered object.",
+   [
+    "Darling",
+    "Research",
+    "Marshall",
+    "HRA",
+    "Astral Plane"
+   ]
+  ],
+  [
+   5,
+   "Threshold",
+   "Marshall directs Jesse toward Black Rock Processing to obtain material for protective devices. The investigation reveals unusual environments within the building and the dangers of its shifting architecture.",
+   [
+    "Marshall",
+    "Black Rock",
+    "Quarry",
+    "HRA",
+    "Threshold"
+   ]
+  ],
+  [
+   6,
+   "My Brother's Keeper",
+   "Jesse reaches the containment area where her brother Dylan was held. She discovers that he escaped and surrendered himself to Bureau personnel elsewhere.",
+   [
+    "Dylan",
+    "Containment",
+    "Panopticon",
+    "Langston",
+    "Jesse"
+   ]
+  ],
+  [
+   7,
+   "The Face of the Enemy",
+   "Jesse speaks with Dylan and explores records concerning their childhood in Ordinary. Evidence from the incident clarifies the Bureau's interest in the siblings and the origins of their unusual abilities.",
+   [
+    "Ordinary",
+    "Dylan",
+    "Jesse",
+    "Slide Projector",
+    "Polaris"
+   ]
+  ],
+  [
+   8,
+   "Finnish Tango",
+   "Jesse follows Ahti's trail and obtains his cassette player. The device lets her traverse the Ashtray Maze and reach Dimensional Research.",
+   [
+    "Ahti",
+    "Cassette",
+    "Ashtray Maze",
+    "Dimensional Research",
+    "Jesse"
+   ]
+  ],
+  [
+   9,
+   "Polaris",
+   "Jesse discovers Hedron, the source associated with the protective resonance used by the Bureau. When the Hiss attacks it, Jesse must confront her own connection to Polaris.",
+   [
+    "Hedron",
+    "Polaris",
+    "Hiss",
+    "Darling",
+    "Resonance"
+   ]
+  ],
+  [
+   10,
+   "Take Control",
+   "Jesse breaks free of a false reality imposed by the Hiss. She prevents Dylan from spreading the invasion and accepts her responsibilities as Director.",
+   [
+    "Jesse",
+    "Dylan",
+    "Hiss",
+    "Director",
+    "Polaris",
+    "Board"
+   ]
+  ]
+ ],
+ "chars": [
+  {
+   "id": "jesse",
+   "name": "Jesse Faden",
+   "role": "New FBC Director",
+   "facts": [
+    [
+     1,
+     "Enters the Oldest House looking for her brother."
+    ],
+    [
+     1,
+     "Acquires the Service Weapon."
+    ],
+    [
+     7,
+     "Investigates the Ordinary incident."
+    ],
+    [
+     10,
+     "Accepts responsibility for the Bureau."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "ahti",
+   "name": "Ahti",
+   "role": "Janitor",
+   "facts": [
+    [
+     1,
+     "Greets Jesse inside the Oldest House."
+    ],
+    [
+     3,
+     "Directs Jesse to Maintenance tasks."
+    ],
+    [
+     8,
+     "Lends Jesse the cassette player that enables passage through the maze."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "trench",
+   "name": "Zachariah Trench",
+   "role": "Former FBC Director",
+   "facts": [
+    [
+     1,
+     "Is discovered dead in the Director's office."
+    ],
+    [
+     2,
+     "Communicates through the Hotline."
+    ],
+    [
+     10,
+     "Was influenced by the Hiss before its invasion."
+    ]
+   ],
+   "main": true,
+   "dead": 1,
+   "from": 1
+  },
+  {
+   "id": "board",
+   "name": "The Board",
+   "role": "Astral authority",
+   "facts": [
+    [
+     1,
+     "Recognizes Jesse as Director."
+    ],
+    [
+     2,
+     "Communicates through the Hotline."
+    ],
+    [
+     10,
+     "Supports Jesse against the Hiss."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "emily",
+   "name": "Emily Pope",
+   "role": "Research scientist",
+   "facts": [
+    [
+     1,
+     "Is among the surviving Bureau personnel."
+    ],
+    [
+     1,
+     "Explains the threat affecting the building."
+    ],
+    [
+     7,
+     "Helps Jesse investigate Dylan."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "dylan",
+   "name": "Dylan Faden",
+   "role": "Missing brother",
+   "facts": [
+    [
+     1,
+     "Is the person Jesse came to find."
+    ],
+    [
+     6,
+     "Was held within the Panopticon."
+    ],
+    [
+     7,
+     "Has embraced the Hiss."
+    ],
+    [
+     10,
+     "Remains in a coma after Jesse stops the invasion."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "darling",
+   "name": "Casper Darling",
+   "role": "Head of Research",
+   "facts": [
+    [
+     2,
+     "Appears in Bureau recordings."
+    ],
+    [
+     4,
+     "Developed protective resonance equipment."
+    ],
+    [
+     9,
+     "Studied Hedron and its resonance."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 2
+  },
+  {
+   "id": "marshall",
+   "name": "Helen Marshall",
+   "role": "Head of Operations",
+   "facts": [
+    [
+     4,
+     "Meets Jesse during the search in Research."
+    ],
+    [
+     5,
+     "Directs her toward Black Rock."
+    ],
+    [
+     5,
+     "Helps maintain the Bureau's response to the invasion."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 4
+  },
+  {
+   "id": "langston",
+   "name": "Frederick Langston",
+   "role": "Panopticon supervisor",
+   "facts": [
+    [
+     6,
+     "Oversees the containment facility."
+    ],
+    [
+     6,
+     "Helps Jesse investigate Dylan's whereabouts."
+    ],
+    [
+     6,
+     "Manages dangerous altered objects."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 6
+  },
+  {
+   "id": "arish",
+   "name": "Simon Arish",
+   "role": "Security officer",
+   "facts": [
+    [
+     3,
+     "Works in Maintenance."
+    ],
+    [
+     3,
+     "Helps Jesse understand the facility's problems."
+    ],
+    [
+     5,
+     "Assists surviving Bureau staff."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 3
+  },
+  {
+   "id": "tommasi",
+   "name": "Alberto Tommasi",
+   "role": "Bureau communications chief",
+   "facts": [
+    [
+     2,
+     "Is corrupted by the Hiss."
+    ],
+    [
+     2,
+     "Confronts Jesse in Communications."
+    ],
+    [
+     2,
+     "Survives the encounter."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 2
+  },
+  {
+   "id": "hiss",
+   "name": "The Hiss",
+   "role": "Hostile resonance",
+   "facts": [
+    [
+     1,
+     "Corrupts Bureau personnel."
+    ],
+    [
+     4,
+     "Can be resisted through protective resonance."
+    ],
+    [
+     10,
+     "Attempts to spread beyond the Oldest House."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "polaris",
+   "name": "Polaris",
+   "role": "Mysterious guiding presence",
+   "facts": [
+    [
+     1,
+     "Communicates with Jesse."
+    ],
+    [
+     7,
+     "Is associated with the Ordinary incident."
+    ],
+    [
+     9,
+     "Jesse discovers her connection to it is not dependent on Hedron alone."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  },
+  {
+   "id": "hedron",
+   "name": "Hedron",
+   "role": "Resonance source",
+   "facts": [
+    [
+     9,
+     "Is studied in Dimensional Research."
+    ],
+    [
+     9,
+     "Provides protective resonance."
+    ],
+    [
+     9,
+     "Is destroyed during the Hiss assault."
+    ]
+   ],
+   "main": true,
+   "dead": 9,
+   "from": 9
+  },
+  {
+   "id": "fbc",
+   "name": "Federal Bureau of Control",
+   "role": "Secret federal agency",
+   "facts": [
+    [
+     1,
+     "Investigates paranormal phenomena."
+    ],
+    [
+     1,
+     "Is headquartered in the Oldest House."
+    ],
+    [
+     7,
+     "Investigated the Ordinary incident."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 1
+  }
+ ],
+ "links": [
+  [
+   "jesse",
+   "ahti",
+   1
+  ],
+  [
+   "jesse",
+   "trench",
+   1
+  ],
+  [
+   "jesse",
+   "board",
+   1
+  ],
+  [
+   "jesse",
+   "emily",
+   1
+  ],
+  [
+   "jesse",
+   "dylan",
+   1
+  ],
+  [
+   "jesse",
+   "polaris",
+   1
+  ],
+  [
+   "fbc",
+   "trench",
+   1
+  ],
+  [
+   "fbc",
+   "hiss",
+   1
+  ],
+  [
+   "jesse",
+   "tommasi",
+   2
+  ],
+  [
+   "jesse",
+   "arish",
+   3
+  ],
+  [
+   "jesse",
+   "marshall",
+   4
+  ],
+  [
+   "emily",
+   "darling",
+   4
+  ],
+  [
+   "jesse",
+   "langston",
+   6
+  ],
+  [
+   "dylan",
+   "hiss",
+   7
+  ],
+  [
+   "darling",
+   "hedron",
+   9
+  ],
+  [
+   "polaris",
+   "hedron",
+   9
+  ],
+  [
+   "trench",
+   "hiss",
+   10
+  ]
+ ],
+ "couples": [],
+ "kids": []
+}

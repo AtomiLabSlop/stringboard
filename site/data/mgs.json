@@ -1,0 +1,940 @@
+{
+ "id": "mgs",
+ "title": "Metal Gear Solid series",
+ "type": "game",
+ "unit": "Chapter",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "Metal Gear Solid: Shadow Moses infiltration",
+   "text": "Solid Snake infiltrates Shadow Moses after a renegade FOXHOUND unit seizes a nuclear weapons facility. He encounters hostages and learns that the terrorists possess a new Metal Gear.",
+   "kw": [
+    "Snake",
+    "Campbell",
+    "FOXHOUND",
+    "Shadow Moses",
+    "Metal Gear"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "Metal Gear Solid: Shadow Moses confrontation",
+   "text": "Snake fights the members of FOXHOUND and learns that Liquid Snake is his genetic brother. Metal Gear REX is stopped and the operation reveals hidden agendas involving FOXDIE and the government.",
+   "kw": [
+    "Solid Snake",
+    "Liquid",
+    "Otacon",
+    "Meryl",
+    "REX",
+    "FOXDIE"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "Metal Gear Solid 2: Tanker",
+   "text": "Snake investigates a tanker carrying Metal Gear RAY alongside Otacon. Revolver Ocelot seizes the machine, and the tanker sinks.",
+   "kw": [
+    "Snake",
+    "Otacon",
+    "Ocelot",
+    "RAY",
+    "Tanker"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "Metal Gear Solid 2: Plant",
+   "text": "Raiden infiltrates the Big Shell to rescue the president from a group claiming to be led by Solid Snake. The operation reveals a system of manipulation involving Arsenal Gear, the Patriots and artificial intelligence.",
+   "kw": [
+    "Raiden",
+    "Solidus",
+    "Rose",
+    "Emma",
+    "Patriots",
+    "Arsenal Gear"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "Metal Gear Solid 3: Virtuous Mission",
+   "text": "Naked Snake enters Soviet territory during the Cold War to recover scientist Nikolai Sokolov. His mentor, the Boss, defects and the mission fails.",
+   "kw": [
+    "Naked Snake",
+    "The Boss",
+    "Sokolov",
+    "Volgin",
+    "Cold War"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "Metal Gear Solid 3: Operation Snake Eater",
+   "text": "Snake returns to stop Volgin and confront the Boss. Her sacrifice is revealed as part of a secret operation, and Snake receives the title Big Boss.",
+   "kw": [
+    "Big Boss",
+    "The Boss",
+    "EVA",
+    "Ocelot",
+    "Volgin",
+    "Shagohod"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "Metal Gear Solid 4: Liquid Sun",
+   "text": "An aging Solid Snake enters a conflict involving private military forces and Liquid Ocelot. He investigates the system linking soldiers to battlefield control technology.",
+   "kw": [
+    "Old Snake",
+    "Otacon",
+    "Liquid Ocelot",
+    "Meryl",
+    "SOP"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "Metal Gear Solid 4: Solid Sun",
+   "text": "Snake travels to South America in search of Naomi Hunter. He learns more about his accelerated aging and the technology controlling modern warfare.",
+   "kw": [
+    "Snake",
+    "Naomi",
+    "Otacon",
+    "Raiden",
+    "South America"
+   ]
+  },
+  {
+   "ch": 9,
+   "title": "Metal Gear Solid 4: Third Sun",
+   "text": "Snake accompanies resistance contacts in Eastern Europe and encounters Big Mama. Ocelot continues his effort to take control of the Patriots' system.",
+   "kw": [
+    "Snake",
+    "Big Mama",
+    "Patriots",
+    "Ocelot",
+    "Eastern Europe"
+   ]
+  },
+  {
+   "ch": 10,
+   "title": "Metal Gear Solid 4: Twin Suns",
+   "text": "Snake returns to Shadow Moses to retrieve technology needed for the final confrontation. The ruins connect the current crisis to the operation that began his conflict with Liquid.",
+   "kw": [
+    "Snake",
+    "Otacon",
+    "Shadow Moses",
+    "REX",
+    "RAY"
+   ]
+  },
+  {
+   "ch": 11,
+   "title": "Metal Gear Solid 4: Old Sun",
+   "text": "Snake and his allies infiltrate Outer Haven and disable the Patriots' network. A subsequent meeting with Big Boss brings further revelations about the origins of the conflict and Snake's future.",
+   "kw": [
+    "Snake",
+    "Big Boss",
+    "Zero",
+    "Ocelot",
+    "Patriots",
+    "Outer Haven"
+   ]
+  },
+  {
+   "ch": 12,
+   "title": "Metal Gear Solid: Peace Walker",
+   "text": "Big Boss and Kazuhira Miller establish a mercenary force and investigate a nuclear weapons project in Costa Rica. The operation confronts Big Boss with an artificial intelligence modeled after the Boss and exposes Paz's concealed agenda.",
+   "kw": [
+    "Big Boss",
+    "Miller",
+    "Paz",
+    "Chico",
+    "Peace Walker",
+    "MSF"
+   ]
+  },
+  {
+   "ch": 13,
+   "title": "Metal Gear Solid V: Ground Zeroes",
+   "text": "Big Boss infiltrates a detention facility to rescue Chico and Paz. The rescue leads to a catastrophe involving Mother Base and leaves Big Boss severely injured.",
+   "kw": [
+    "Big Boss",
+    "Chico",
+    "Paz",
+    "Skull Face",
+    "Mother Base"
+   ]
+  },
+  {
+   "ch": 14,
+   "title": "Metal Gear Solid V: The Phantom Pain — Chapter 1: Revenge",
+   "text": "A man believed to be Big Boss awakens after a long coma and rebuilds a mercenary organization with Miller and Ocelot. Their campaign uncovers Skull Face's plan involving vocal cord parasites and a new Metal Gear.",
+   "kw": [
+    "Mercenary commander",
+    "Miller",
+    "Ocelot",
+    "Quiet",
+    "Skull Face",
+    "Diamond Dogs"
+   ]
+  },
+  {
+   "ch": 15,
+   "title": "Metal Gear Solid V: The Phantom Pain — Chapter 2: Race",
+   "text": "The mercenary organization faces further betrayals and a parasite outbreak. A final revelation identifies the protagonist as a former medic transformed into Big Boss's double.",
+   "kw": [
+    "Venom Snake",
+    "Big Boss",
+    "Medic",
+    "Quiet",
+    "Eli",
+    "Diamond Dogs"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "solid",
+   "n": "Solid Snake",
+   "r": "FOXHOUND veteran",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Infiltrates Shadow Moses."
+    ],
+    [
+     1,
+     "Is a genetic brother of Liquid Snake."
+    ],
+    [
+     2,
+     "Investigates Metal Gear RAY."
+    ],
+    [
+     6,
+     "Suffers from accelerated aging."
+    ],
+    [
+     10,
+     "Helps end the Patriots' control."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "liquid",
+   "n": "Liquid Snake",
+   "r": "FOXHOUND commander",
+   "a": 0,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     0,
+     "Leads the takeover at Shadow Moses."
+    ],
+    [
+     1,
+     "Is revealed to be Solid Snake's genetic brother."
+    ],
+    [
+     1,
+     "Dies during the confrontation with Snake."
+    ]
+   ],
+   "main": true,
+   "dead": 1
+  },
+  {
+   "id": "otacon",
+   "n": "Hal Emmerich",
+   "r": "Weapons engineer",
+   "a": 0,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     0,
+     "Worked on Metal Gear REX."
+    ],
+    [
+     1,
+     "Helps Snake during the Shadow Moses operation."
+    ],
+    [
+     2,
+     "Works with Snake to investigate new Metal Gear technology."
+    ],
+    [
+     10,
+     "Assists the operation against the Patriots."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "campbell",
+   "n": "Roy Campbell",
+   "r": "Mission commander",
+   "a": 0,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     0,
+     "Directs Snake's mission at Shadow Moses."
+    ],
+    [
+     1,
+     "Has concealed important information concerning the operation."
+    ],
+    [
+     6,
+     "Contacts Snake concerning Liquid Ocelot."
+    ]
+   ]
+  },
+  {
+   "id": "meryl",
+   "n": "Meryl Silverburgh",
+   "r": "Soldier",
+   "a": 0,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     0,
+     "Helps Snake during the Shadow Moses incident."
+    ],
+    [
+     1,
+     "Her fate depends on Snake's choices in the original game."
+    ],
+    [
+     6,
+     "Leads a military unit in the later story."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "ocelot",
+   "n": "Revolver Ocelot",
+   "r": "FOXHOUND operative",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Serves with the renegade FOXHOUND unit."
+    ],
+    [
+     2,
+     "Seizes Metal Gear RAY."
+    ],
+    [
+     5,
+     "Appears as a younger operative during the Cold War."
+    ],
+    [
+     10,
+     "His role in the struggle against the Patriots is exposed."
+    ]
+   ],
+   "main": true,
+   "dead": 10
+  },
+  {
+   "id": "naomi",
+   "n": "Naomi Hunter",
+   "r": "Medical specialist",
+   "a": 0,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     0,
+     "Provides medical support for Snake."
+    ],
+    [
+     1,
+     "Is connected to the FOXDIE virus."
+    ],
+    [
+     7,
+     "Helps investigate Snake's condition."
+    ]
+   ],
+   "main": true,
+   "dead": 9
+  },
+  {
+   "id": "raiden",
+   "n": "Raiden",
+   "r": "Special operations agent",
+   "a": 3,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     3,
+     "Infiltrates the Big Shell."
+    ],
+    [
+     3,
+     "Is manipulated by the Patriots' system."
+    ],
+    [
+     7,
+     "Assists Snake as a cyborg warrior."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "rose",
+   "n": "Rosemary",
+   "r": "Mission analyst",
+   "a": 3,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     3,
+     "Is involved in Raiden's mission support."
+    ],
+    [
+     3,
+     "Has a personal relationship with Raiden."
+    ],
+    [
+     10,
+     "Reunites with him after the conflict."
+    ]
+   ]
+  },
+  {
+   "id": "solidus",
+   "n": "Solidus Snake",
+   "r": "Rebel leader",
+   "a": 3,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     3,
+     "Commands the takeover of the Big Shell."
+    ],
+    [
+     3,
+     "Is another clone of Big Boss."
+    ],
+    [
+     3,
+     "Is defeated by Raiden."
+    ]
+   ],
+   "main": true,
+   "dead": 3
+  },
+  {
+   "id": "big-boss",
+   "n": "Naked Snake",
+   "r": "Special operations soldier",
+   "a": 4,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     4,
+     "Serves on a Cold War mission to recover Sokolov."
+    ],
+    [
+     5,
+     "Defeats his mentor and receives the title Big Boss."
+    ],
+    [
+     10,
+     "Meets Solid Snake before dying."
+    ],
+    [
+     11,
+     "Establishes a mercenary force in the earlier Peace Walker storyline."
+    ]
+   ],
+   "main": true,
+   "dead": 10,
+   "rs": [
+    [
+     5,
+     "Big Boss"
+    ]
+   ]
+  },
+  {
+   "id": "boss",
+   "n": "The Boss",
+   "r": "Legendary soldier",
+   "a": 4,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     4,
+     "Is Naked Snake's mentor."
+    ],
+    [
+     4,
+     "Appears to defect during the Virtuous Mission."
+    ],
+    [
+     5,
+     "Dies after carrying out a covert mission."
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "sokolov",
+   "n": "Nikolai Sokolov",
+   "r": "Soviet scientist",
+   "a": 4,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     4,
+     "Works on a weapons project."
+    ],
+    [
+     4,
+     "Is the subject of Naked Snake's rescue mission."
+    ],
+    [
+     5,
+     "Is held by Volgin's forces."
+    ]
+   ]
+  },
+  {
+   "id": "volgin",
+   "n": "Yevgeny Volgin",
+   "r": "Soviet colonel",
+   "a": 4,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     4,
+     "Controls the Shagohod project."
+    ],
+    [
+     5,
+     "Is defeated by Naked Snake."
+    ],
+    [
+     13,
+     "A supernatural figure associated with Volgin appears during the Phantom Pain campaign."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "eva",
+   "n": "EVA",
+   "r": "Intelligence operative",
+   "a": 5,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     5,
+     "Assists Naked Snake during Operation Snake Eater."
+    ],
+    [
+     5,
+     "Has a concealed intelligence assignment."
+    ],
+    [
+     8,
+     "Is revealed as Big Mama and dies during the later conflict."
+    ]
+   ],
+   "main": true,
+   "dead": 8
+  },
+  {
+   "id": "zero",
+   "n": "Major Zero",
+   "r": "Operation commander",
+   "a": 4,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     4,
+     "Commands Naked Snake's mission."
+    ],
+    [
+     5,
+     "Supports Operation Snake Eater."
+    ],
+    [
+     10,
+     "Is revealed to have played a central role in establishing the Patriots."
+    ]
+   ],
+   "main": true,
+   "dead": 10
+  },
+  {
+   "id": "patriots",
+   "n": "The Patriots",
+   "r": "Secret governing network",
+   "a": 3,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     3,
+     "Manipulate the Big Shell operation."
+    ],
+    [
+     8,
+     "Control much of modern warfare through a network."
+    ],
+    [
+     10,
+     "Their system is disabled."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "kaz",
+   "n": "Kazuhira Miller",
+   "r": "Mercenary commander",
+   "a": 11,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     11,
+     "Helps Big Boss establish a mercenary organization."
+    ],
+    [
+     12,
+     "Survives the destruction of Mother Base."
+    ],
+    [
+     13,
+     "Helps rebuild the organization as Diamond Dogs."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "paz",
+   "n": "Paz Ortega Andrade",
+   "r": "Student and informant",
+   "a": 11,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     11,
+     "Approaches Big Boss while concealing her agenda."
+    ],
+    [
+     11,
+     "Is revealed to work for Cipher."
+    ],
+    [
+     12,
+     "Dies during the rescue operation."
+    ]
+   ],
+   "main": true,
+   "dead": 12
+  },
+  {
+   "id": "chico",
+   "n": "Chico",
+   "r": "Young guerrilla",
+   "a": 11,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     11,
+     "Is involved in the Costa Rican resistance."
+    ],
+    [
+     12,
+     "Is held captive at a detention facility."
+    ],
+    [
+     12,
+     "Is rescued by Big Boss."
+    ]
+   ]
+  },
+  {
+   "id": "skull-face",
+   "n": "Skull Face",
+   "r": "XOF commander",
+   "a": 12,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     12,
+     "Oversees the detention facility."
+    ],
+    [
+     13,
+     "Develops a plan involving vocal cord parasites."
+    ],
+    [
+     13,
+     "Is defeated during the Diamond Dogs campaign."
+    ]
+   ],
+   "main": true,
+   "dead": 13
+  },
+  {
+   "id": "venom",
+   "n": "The Awakening Man",
+   "r": "Mercenary commander",
+   "a": 13,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     13,
+     "Awakens from a long coma."
+    ],
+    [
+     13,
+     "Rebuilds Mother Base as Diamond Dogs."
+    ],
+    [
+     14,
+     "Is revealed to have been a medic made into Big Boss's double."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     14,
+     "Venom Snake"
+    ]
+   ]
+  },
+  {
+   "id": "quiet",
+   "n": "Quiet",
+   "r": "Mysterious sniper",
+   "a": 13,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     13,
+     "Can join Diamond Dogs after confronting the protagonist."
+    ],
+    [
+     13,
+     "Possesses unusual abilities."
+    ],
+    [
+     14,
+     "Can leave the organization following her final mission."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "eli",
+   "n": "Eli",
+   "r": "Child commander",
+   "a": 13,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     13,
+     "Leads a group of child soldiers."
+    ],
+    [
+     13,
+     "Is brought to Mother Base."
+    ],
+    [
+     14,
+     "Leaves the organization with stolen technology."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "solid",
+   "liquid",
+   0
+  ],
+  [
+   "solid",
+   "otacon",
+   0
+  ],
+  [
+   "solid",
+   "campbell",
+   0
+  ],
+  [
+   "solid",
+   "meryl",
+   0
+  ],
+  [
+   "solid",
+   "ocelot",
+   0
+  ],
+  [
+   "solid",
+   "naomi",
+   0
+  ],
+  [
+   "solid",
+   "raiden",
+   3
+  ],
+  [
+   "raiden",
+   "rose",
+   3
+  ],
+  [
+   "raiden",
+   "solidus",
+   3
+  ],
+  [
+   "raiden",
+   "patriots",
+   3
+  ],
+  [
+   "big-boss",
+   "boss",
+   4
+  ],
+  [
+   "big-boss",
+   "sokolov",
+   4
+  ],
+  [
+   "big-boss",
+   "volgin",
+   4
+  ],
+  [
+   "big-boss",
+   "zero",
+   4
+  ],
+  [
+   "big-boss",
+   "eva",
+   5
+  ],
+  [
+   "big-boss",
+   "ocelot",
+   5
+  ],
+  [
+   "boss",
+   "volgin",
+   5
+  ],
+  [
+   "ocelot",
+   "patriots",
+   8
+  ],
+  [
+   "solid",
+   "big-boss",
+   10
+  ],
+  [
+   "big-boss",
+   "kaz",
+   11
+  ],
+  [
+   "big-boss",
+   "paz",
+   11
+  ],
+  [
+   "big-boss",
+   "chico",
+   11
+  ],
+  [
+   "big-boss",
+   "skull-face",
+   12
+  ],
+  [
+   "venom",
+   "kaz",
+   13
+  ],
+  [
+   "venom",
+   "ocelot",
+   13
+  ],
+  [
+   "venom",
+   "quiet",
+   13
+  ],
+  [
+   "venom",
+   "eli",
+   13
+  ],
+  [
+   "venom",
+   "skull-face",
+   13
+  ],
+  [
+   "venom",
+   "big-boss",
+   14
+  ]
+ ],
+ "couples": [],
+ "kids": []
+}

@@ -1,0 +1,944 @@
+{
+ "id": "shogun",
+ "title": "Shōgun",
+ "type": "series",
+ "background": "assets/bg/shogun.webp",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 101,
+   "title": "Anjin",
+   "text": "An English navigator arrives in Japan aboard a damaged Dutch ship and is drawn into a political struggle among the country's regents. Lord Toranaga recognizes that the foreigner may help him survive his opponents' campaign.",
+   "kw": [
+    "Blackthorne",
+    "Toranaga",
+    "Yabushige",
+    "Osaka",
+    "regents",
+    "Erasmus"
+   ]
+  },
+  {
+   "ch": 102,
+   "title": "Servants of Two Masters",
+   "text": "Toranaga uses Blackthorne's knowledge of European rivalries to unsettle his political opponents. The navigator's life becomes a point of contention between the Christian regents and their allies.",
+   "kw": [
+    "Toranaga",
+    "Blackthorne",
+    "Mariko",
+    "Alvito",
+    "Ishido",
+    "Portugal"
+   ]
+  },
+  {
+   "ch": 103,
+   "title": "Tomorrow Is Tomorrow",
+   "text": "Toranaga escapes the increasingly hostile situation in Osaka with assistance from Blackthorne and his retainers. His resignation from the council prevents the other regents from immediately impeaching him.",
+   "kw": [
+    "Osaka",
+    "Kiri",
+    "Buntaro",
+    "Blackthorne",
+    "Toranaga",
+    "Black Ship"
+   ]
+  },
+  {
+   "ch": 104,
+   "title": "The Eightfold Fence",
+   "text": "Blackthorne receives a household and begins training Toranaga's men in Ajiro. Nagakado attacks an envoy from Ishido, placing the entire group in greater danger.",
+   "kw": [
+    "Ajiro",
+    "Fuji",
+    "Mariko",
+    "Nagakado",
+    "Jozen",
+    "Omi"
+   ]
+  },
+  {
+   "ch": 105,
+   "title": "Broken to the Fist",
+   "text": "Buntaro returns and creates tension in Blackthorne's household, while Mariko reveals her family's painful history. An earthquake threatens Toranaga and changes the relationship between him and Blackthorne.",
+   "kw": [
+    "Buntaro",
+    "Mariko",
+    "Akechi",
+    "Toranaga",
+    "Blackthorne",
+    "earthquake"
+   ]
+  },
+  {
+   "ch": 106,
+   "title": "Ladies of the Willow World",
+   "text": "Ochiba strengthens Ishido's position in Osaka as Toranaga considers a desperate military plan. Mariko accompanies Blackthorne to a courtesan's establishment while questions of loyalty and ambition intensify.",
+   "kw": [
+    "Ochiba",
+    "Ishido",
+    "Mariko",
+    "Kiku",
+    "Crimson Sky",
+    "Sugiyama"
+   ]
+  },
+  {
+   "ch": 107,
+   "title": "A Stick of Time",
+   "text": "Toranaga seeks an alliance with his half-brother Saeki but receives an ultimatum instead. Nagakado attempts to intervene and dies in the ensuing confrontation.",
+   "kw": [
+    "Saeki",
+    "Toranaga",
+    "Nagakado",
+    "Yabushige",
+    "Ajiro",
+    "surrender"
+   ]
+  },
+  {
+   "ch": 108,
+   "title": "The Abyss of Life",
+   "text": "Toranaga appears prepared to surrender, and Hiromatsu makes a devastating sacrifice to convince his enemies. Mariko receives a new assignment that takes her toward Osaka.",
+   "kw": [
+    "Hiromatsu",
+    "Mariko",
+    "Toranaga",
+    "Edo",
+    "Buntaro",
+    "Osaka"
+   ]
+  },
+  {
+   "ch": 109,
+   "title": "Crimson Sky",
+   "text": "Mariko challenges Ishido's restrictions on the families held in Osaka and forces a political concession. During a subsequent attack enabled by Yabushige, she dies while protecting the others.",
+   "kw": [
+    "Mariko",
+    "Ishido",
+    "Yabushige",
+    "Ochiba",
+    "Blackthorne",
+    "Osaka"
+   ]
+  },
+  {
+   "ch": 110,
+   "title": "A Dream of a Dream",
+   "text": "In the aftermath of Mariko's death, Blackthorne learns that his ship has been destroyed and Yabushige faces punishment for his betrayal. Toranaga reveals how recent sacrifices have improved his chances in the coming war.",
+   "kw": [
+    "Toranaga",
+    "Blackthorne",
+    "Yabushige",
+    "Fuji",
+    "Erasmus",
+    "Sekigahara"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "blackthorne",
+   "n": "John Blackthorne",
+   "r": "English navigator",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Arrives in Japan aboard the Erasmus."
+    ],
+    [
+     2,
+     "Is made a hatamoto by Toranaga."
+    ],
+    [
+     3,
+     "Receives a household and trains Toranaga's troops."
+    ],
+    [
+     4,
+     "Learns about Mariko's family."
+    ],
+    [
+     8,
+     "Professes his love for Mariko."
+    ],
+    [
+     9,
+     "Begins rebuilding a ship in Japan."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "toranaga",
+   "n": "Yoshii Toranaga",
+   "r": "Feudal lord",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Is a member of the Council of Regents."
+    ],
+    [
+     2,
+     "Escapes Osaka and resigns from the council."
+    ],
+    [
+     4,
+     "Is saved by Blackthorne after an earthquake."
+    ],
+    [
+     7,
+     "Uses the appearance of surrender to deceive his rivals."
+    ],
+    [
+     9,
+     "Reveals that he ordered the destruction of Blackthorne's ship."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "mariko",
+   "n": "Toda Mariko",
+   "r": "Interpreter and noblewoman",
+   "a": 1,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     1,
+     "Interprets for Blackthorne and Toranaga."
+    ],
+    [
+     2,
+     "Is married to Buntaro."
+    ],
+    [
+     3,
+     "Becomes intimate with Blackthorne."
+    ],
+    [
+     4,
+     "Reveals her father's disgraced history."
+    ],
+    [
+     7,
+     "Is entrusted with a mission to Osaka."
+    ],
+    [
+     8,
+     "Dies while defying Ishido's authority."
+    ]
+   ],
+   "main": true,
+   "dead": 8
+  },
+  {
+   "id": "yabushige",
+   "n": "Kashigi Yabushige",
+   "r": "Feudal lord",
+   "a": 0,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     0,
+     "Controls the area where Blackthorne lands."
+    ],
+    [
+     1,
+     "Attempts to preserve his position between competing regents."
+    ],
+    [
+     6,
+     "Learns he cannot rely on his contacts in Osaka."
+    ],
+    [
+     8,
+     "Allows attackers into the castle in exchange for his safety."
+    ],
+    [
+     9,
+     "Confesses his betrayal and is ordered to die."
+    ]
+   ],
+   "main": true,
+   "dead": 9
+  },
+  {
+   "id": "ishido",
+   "n": "Ishido Kazunari",
+   "r": "Council regent",
+   "a": 0,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     0,
+     "Leads opposition to Toranaga on the council."
+    ],
+    [
+     5,
+     "Cooperates with Ochiba to control the remaining regents."
+    ],
+    [
+     8,
+     "Grants Mariko permission to leave after her challenge."
+    ],
+    [
+     9,
+     "Faces the prospect of war without Ochiba's backing."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "hiromatsu",
+   "n": "Toda Hiromatsu",
+   "r": "Toranaga's trusted general",
+   "a": 0,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     0,
+     "Is a trusted retainer of Toranaga."
+    ],
+    [
+     2,
+     "Announces Toranaga's resignation from the council."
+    ],
+    [
+     3,
+     "Is Fuji's grandfather."
+    ],
+    [
+     7,
+     "Dies in a sacrifice intended to make Toranaga's surrender convincing."
+    ]
+   ],
+   "main": true,
+   "dead": 7
+  },
+  {
+   "id": "buntaro",
+   "n": "Toda Buntaro",
+   "r": "Samurai",
+   "a": 2,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     2,
+     "Is Mariko's husband and stays behind during the escape from Osaka."
+    ],
+    [
+     4,
+     "Returns alive and confronts Mariko and Blackthorne."
+    ],
+    [
+     7,
+     "Proposes dying with Mariko, who refuses."
+    ],
+    [
+     9,
+     "Helps Blackthorne recover his ship."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "fuji",
+   "n": "Usami Fuji",
+   "r": "Samurai household consort",
+   "a": 0,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     0,
+     "Loses her husband and infant after a dispute involving Toranaga's opponents."
+    ],
+    [
+     3,
+     "Is assigned to manage Blackthorne's household."
+    ],
+    [
+     3,
+     "Exchanges gifts with Blackthorne."
+    ],
+    [
+     9,
+     "Plans to enter religious life."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "nagakado",
+   "n": "Yoshii Nagakado",
+   "r": "Toranaga's son",
+   "a": 0,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     0,
+     "Is a son of Toranaga."
+    ],
+    [
+     3,
+     "Attacks Jozen and his party."
+    ],
+    [
+     4,
+     "Loses command of the regiment."
+    ],
+    [
+     6,
+     "Dies during his attempt to kill Saeki."
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "omi",
+   "n": "Kashigi Omi",
+   "r": "Local samurai lord",
+   "a": 0,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     0,
+     "Is Yabushige's nephew."
+    ],
+    [
+     3,
+     "Suggests using Blackthorne's weapons for political leverage."
+    ],
+    [
+     4,
+     "Receives command of the cannon regiment."
+    ]
+   ]
+  },
+  {
+   "id": "alvito",
+   "n": "Martin Alvito",
+   "r": "Jesuit priest",
+   "a": 1,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     1,
+     "Interprets during Blackthorne's meeting with Toranaga."
+    ],
+    [
+     7,
+     "Proposes a political alliance with Ochiba."
+    ],
+    [
+     9,
+     "Explains how Mariko negotiated for Blackthorne's safety."
+    ]
+   ]
+  },
+  {
+   "id": "rodrigues",
+   "n": "Vasco Rodrigues",
+   "r": "Portuguese navigator",
+   "a": 0,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     0,
+     "Helps Blackthorne after his arrival in Japan."
+    ],
+    [
+     1,
+     "Delivers Blackthorne's journals to the Jesuits."
+    ],
+    [
+     2,
+     "Encounters Blackthorne during the departure from Osaka."
+    ]
+   ]
+  },
+  {
+   "id": "ferreira",
+   "n": "Captain Ferreira",
+   "r": "Portuguese captain",
+   "a": 2,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     2,
+     "Commands the Black Ship."
+    ],
+    [
+     2,
+     "Negotiates with Toranaga over passage from Osaka."
+    ],
+    [
+     2,
+     "Demands that Blackthorne not travel aboard his ship."
+    ]
+   ]
+  },
+  {
+   "id": "kiyama",
+   "n": "Kiyama Ukon Sadanaga",
+   "r": "Christian regent",
+   "a": 1,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     1,
+     "Opposes Blackthorne's presence in Japan."
+    ],
+    [
+     2,
+     "His men obstruct Toranaga's departure."
+    ],
+    [
+     5,
+     "Faces political pressure from Ishido and Ochiba."
+    ]
+   ]
+  },
+  {
+   "id": "ochiba",
+   "n": "Ochiba no Kata",
+   "r": "Heir's mother",
+   "a": 5,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     5,
+     "Returns to Osaka and strengthens Ishido's position."
+    ],
+    [
+     5,
+     "Suspects Toranaga's role in her father's death."
+    ],
+    [
+     8,
+     "Reveals a shared childhood with Mariko."
+    ],
+    [
+     9,
+     "Withdraws her support from Ishido in the coming conflict."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "yaechiyo",
+   "n": "Yaechiyo",
+   "r": "Young heir",
+   "a": 1,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     1,
+     "Is the heir of the deceased Taiko."
+    ],
+    [
+     5,
+     "Is protected by Ochiba and the council."
+    ],
+    [
+     9,
+     "His political position influences Ochiba's decision about the war."
+    ]
+   ]
+  },
+  {
+   "id": "taiko",
+   "n": "The Taikō",
+   "r": "Deceased ruler",
+   "a": 1,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     1,
+     "Established the council intended to govern until his heir matures."
+    ],
+    [
+     1,
+     "Warned Toranaga about possible conflict among the regents."
+    ],
+    [
+     5,
+     "His legacy remains central to the struggle over succession."
+    ]
+   ],
+   "dead": 1
+  },
+  {
+   "id": "kiri",
+   "n": "Kiri no Kata",
+   "r": "Toranaga's wife",
+   "a": 2,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     2,
+     "Travels with Toranaga's household."
+    ],
+    [
+     2,
+     "Helps facilitate Toranaga's escape from Osaka."
+    ],
+    [
+     8,
+     "Is among the women whose departure is sought by Mariko."
+    ]
+   ]
+  },
+  {
+   "id": "kiku",
+   "n": "Kiku",
+   "r": "Courtesan",
+   "a": 5,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     5,
+     "Meets Blackthorne and Mariko at her establishment."
+    ],
+    [
+     5,
+     "Uses her professional role to help guests navigate expectations."
+    ],
+    [
+     6,
+     "Becomes involved in Nagakado's plot against Saeki."
+    ]
+   ]
+  },
+  {
+   "id": "saeki",
+   "n": "Saeki Nobutatsu",
+   "r": "Toranaga's half-brother",
+   "a": 6,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     6,
+     "Meets Toranaga to discuss a possible military alliance."
+    ],
+    [
+     6,
+     "Has instead accepted an offer to join the council."
+    ],
+    [
+     6,
+     "Survives Nagakado's attempt to kill him."
+    ]
+   ]
+  },
+  {
+   "id": "jozen",
+   "n": "Nebara Jozen",
+   "r": "Ishido's envoy",
+   "a": 3,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     3,
+     "Arrives with orders for Yabushige to return to Osaka."
+    ],
+    [
+     3,
+     "Accepts an invitation to observe a military demonstration."
+    ],
+    [
+     3,
+     "Is killed by Nagakado's men."
+    ]
+   ],
+   "dead": 3
+  },
+  {
+   "id": "sugiyama",
+   "n": "Sugiyama",
+   "r": "Council regent",
+   "a": 5,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     5,
+     "Opposes Ishido's attempt to appoint another regent."
+    ],
+    [
+     5,
+     "Attempts to leave Osaka with his family."
+    ],
+    [
+     5,
+     "Is killed before escaping."
+    ]
+   ],
+   "dead": 5
+  },
+  {
+   "id": "daiyoin",
+   "n": "Daiyoin",
+   "r": "Taikō's widow",
+   "a": 7,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     7,
+     "Is the widow of the former ruler."
+    ],
+    [
+     7,
+     "Urges Ochiba to end the detention of the families."
+    ],
+    [
+     7,
+     "Dies after suffering a stroke."
+    ]
+   ],
+   "dead": 7
+  }
+ ],
+ "links": [
+  [
+   "blackthorne",
+   "yabushige",
+   0
+  ],
+  [
+   "blackthorne",
+   "toranaga",
+   0
+  ],
+  [
+   "blackthorne",
+   "rodrigues",
+   0
+  ],
+  [
+   "toranaga",
+   "ishido",
+   0
+  ],
+  [
+   "toranaga",
+   "hiromatsu",
+   0
+  ],
+  [
+   "toranaga",
+   "nagakado",
+   0
+  ],
+  [
+   "yabushige",
+   "omi",
+   0
+  ],
+  [
+   "blackthorne",
+   "mariko",
+   1
+  ],
+  [
+   "mariko",
+   "toranaga",
+   1
+  ],
+  [
+   "blackthorne",
+   "alvito",
+   1
+  ],
+  [
+   "ishido",
+   "kiyama",
+   1
+  ],
+  [
+   "toranaga",
+   "taiko",
+   1
+  ],
+  [
+   "taiko",
+   "yaechiyo",
+   1
+  ],
+  [
+   "alvito",
+   "rodrigues",
+   1
+  ],
+  [
+   "mariko",
+   "buntaro",
+   2
+  ],
+  [
+   "toranaga",
+   "kiri",
+   2
+  ],
+  [
+   "blackthorne",
+   "ferreira",
+   2
+  ],
+  [
+   "toranaga",
+   "ferreira",
+   2
+  ],
+  [
+   "blackthorne",
+   "fuji",
+   3
+  ],
+  [
+   "hiromatsu",
+   "fuji",
+   3
+  ],
+  [
+   "nagakado",
+   "jozen",
+   3
+  ],
+  [
+   "ishido",
+   "jozen",
+   3
+  ],
+  [
+   "blackthorne",
+   "buntaro",
+   4
+  ],
+  [
+   "ishido",
+   "ochiba",
+   5
+  ],
+  [
+   "ochiba",
+   "yaechiyo",
+   5
+  ],
+  [
+   "mariko",
+   "kiku",
+   5
+  ],
+  [
+   "blackthorne",
+   "kiku",
+   5
+  ],
+  [
+   "ishido",
+   "sugiyama",
+   5
+  ],
+  [
+   "toranaga",
+   "saeki",
+   6
+  ],
+  [
+   "nagakado",
+   "saeki",
+   6
+  ],
+  [
+   "kiku",
+   "nagakado",
+   6
+  ],
+  [
+   "ochiba",
+   "daiyoin",
+   7
+  ],
+  [
+   "daiyoin",
+   "taiko",
+   7
+  ],
+  [
+   "mariko",
+   "ochiba",
+   8
+  ],
+  [
+   "yabushige",
+   "ishido",
+   8
+  ]
+ ],
+ "couples": [
+  [
+   "mariko",
+   "buntaro",
+   2
+  ],
+  [
+   "toranaga",
+   "kiri",
+   2
+  ],
+  [
+   "blackthorne",
+   "mariko",
+   8,
+   8
+  ]
+ ],
+ "kids": [
+  [
+   "toranaga",
+   "nagakado",
+   0
+  ],
+  [
+   "taiko",
+   "yaechiyo",
+   1
+  ],
+  [
+   "ochiba",
+   "yaechiyo",
+   5
+  ]
+ ]
+}

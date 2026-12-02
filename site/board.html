@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html lang="en" class="sl-theme-dark"><head><meta charset="utf-8"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<html lang="en" class="sl-theme-light"><head><meta charset="utf-8"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Stringboard – board</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=Inter:wght@400;500;600;700&family=Special+Elite&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/dark.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css">
+<script type="module" src="js/m3.js?v=__V__"></script>
 <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
 <link rel="stylesheet" href="css/common.css?v=__V__">
+<link rel="stylesheet" href="css/m3.css?v=__V__">
 <link rel="stylesheet" href="css/board.css?v=__V__">
+<link rel="stylesheet" href="css/board-m3.css?v=__V__">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="649aba25-22a0-4c1a-bffc-bd0dc1293fdb"></script>
 </head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -15,26 +18,28 @@
 </defs></svg>
 <div class="app" id="app">
 <header class="top card-surface">
+  <sl-icon-button id="menuBtn" class="m-only" name="menu" label="Menu"></sl-icon-button>
+  <span class="mpos m-only" id="mPos" aria-hidden="true"></span>
   <a class="home" href="index.html"><sl-icon name="house" aria-hidden="true"></sl-icon><span>Home</span></a>
   <div class="tl">
     <div class="tlrow"><span>Start</span><sl-range id="tl" min="0" step="1" tooltip="none" label="Story timeline"></sl-range><span>Now</span>
       <span class="tlstep"><sl-icon-button id="tlPrev" name="chevron-left" label="Previous event"></sl-icon-button><sl-icon-button id="tlNext" name="chevron-right" label="Next event"></sl-icon-button></span></div>
     <div class="capfloat" id="capBox" role="status" aria-live="polite">
       <div class="caprow"><b id="capT"></b>
-        <sl-icon-button id="capMore" name="chevron-down" label="Show details" aria-expanded="false"></sl-icon-button>
-        <sl-icon-button id="capPin" name="pin-angle" label="Keep this visible" hidden></sl-icon-button></div>
-      <p id="capD" hidden></p>
+        <sl-icon-button id="capPin" name="pin-angle" label="Keep this visible"></sl-icon-button></div>
+      <p id="capD"></p>
     </div>
   </div>
   <div class="hw">
     <sl-button id="updBtn" outline><sl-icon slot="prefix" name="flag"></sl-icon>Update progress</sl-button>
+    <sl-icon-button id="updIcon" class="m-only" name="flag" label="Update progress"></sl-icon-button>
     <sl-icon-button id="undoBtn" name="arrow-counterclockwise" label="Undo" disabled></sl-icon-button>
     <sl-icon-button id="redoBtn" name="arrow-clockwise" label="Redo" disabled></sl-icon-button>
     <sl-divider vertical></sl-divider>
     <sl-icon-button id="infoBtn" name="gear" label="Settings" aria-expanded="false"></sl-icon-button>
     <span class="lampwrap"><sl-icon name="lightbulb" class="bulb" aria-hidden="true"></sl-icon><sl-switch id="lampBtn" size="small" aria-label="Desk lamp"></sl-switch></span>
     <sl-divider vertical></sl-divider>
-    <sl-icon-button id="aboutBtn" name="question-circle" label="About AtomiLabSlop"></sl-icon-button>
+    <sl-icon-button id="aboutBtn" data-about name="question-circle" label="About AtomiLabSlop"></sl-icon-button>
   </div>
 </header>
 
@@ -70,11 +75,11 @@
 
           <sl-tab-panel name="t-board">
         <section class="sec">
-          <sl-radio-group id="g-frame" label="Frame" size="small">
+          <sl-radio-group id="g-frame" label="Frame" size="small" hidden>
             <sl-radio-button value="black">Black</sl-radio-button><sl-radio-button value="white">White</sl-radio-button><sl-radio-button value="lightwood">Light wood</sl-radio-button><sl-radio-button value="darkwood">Dark wood</sl-radio-button>
           </sl-radio-group>
           <sl-radio-group id="g-bg" label="Background" size="small">
-            <sl-radio-button value="gloss">Gloss</sl-radio-button><sl-radio-button value="cork">Cork</sl-radio-button><sl-radio-button value="darkcork">Dark cork</sl-radio-button><sl-radio-button value="leather">Leather</sl-radio-button><sl-radio-button value="map">Map</sl-radio-button>
+            <sl-radio-button value="gloss">White</sl-radio-button><sl-radio-button value="cork">Neutral</sl-radio-button><sl-radio-button value="darkcork">Tinted</sl-radio-button><sl-radio-button value="leather">Dark</sl-radio-button><sl-radio-button value="map">Map</sl-radio-button>
           </sl-radio-group>
         </section>
           </sl-tab-panel>
@@ -96,10 +101,12 @@
         <section class="sec"><h3>Cards</h3>
           <div class="ctl">
             <sl-radio-group id="g-style" label="Card style" size="small">
-              <sl-radio-button value="flat">Flat</sl-radio-button><sl-radio-button value="authentic">Authentic</sl-radio-button>
+              <sl-radio-button value="flat">Flat</sl-radio-button><sl-radio-button value="authentic">Raised</sl-radio-button>
             </sl-radio-group>
             <sl-switch id="sCardRound" size="small">Rounded card corners</sl-switch>
           </div>
+          <sl-switch id="sFocus" size="small">Light up a card's strings on hover</sl-switch>
+          <p class="tip">Strings rest in grey and the card under the pointer shows its own in colour. Turn off to keep every string in full colour.</p>
           <div class="field"><span class="flabel">Card colour</span><div class="sw" id="swCardBg"></div>
             <p class="tip" style="margin-top:8px">Applies to all cards and replaces colours set on individual cards.</p></div>
           <sl-range id="sCard" label="Card size" min="0.7" max="1.4" step="0.05" tooltip="none"></sl-range>
@@ -188,9 +195,7 @@
         <section class="sec"><h3>Position</h3>
           <sl-button id="cpArrange" size="small" outline><sl-icon slot="prefix" name="diagram-3"></sl-icon>Auto-arrange around this card</sl-button>
           <p class="tip">Moves only this card and the cards it's connected to, as little as needed to shorten their strings. Every other card stays put. You can undo it.</p>
-          <sl-switch id="cpGroup" size="small">Group overlapping cards</sl-switch>
-          <p class="tip" id="cpGroupTip"></p>
-        </section>
+                </section>
 
         <sl-divider></sl-divider>
         <section class="sec"><h3>Look</h3>
@@ -252,39 +257,15 @@
         <sl-button size="small" data-v="wide"><span class="ln" style="--w:8px"></span>Wide</sl-button>
       </sl-button-group>
     </div>
-    <button class="marker" id="pen" type="button" aria-label="Marker" aria-pressed="false">
-      <svg viewBox="0 0 176 36" aria-hidden="true">
-        <defs>
-          <linearGradient id="gBarrel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#f1efea"/><stop offset=".75" stop-color="#cfcac1"/><stop offset="1" stop-color="#a8a297"/></linearGradient>
-          <linearGradient id="gShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".3" stop-color="#fff" stop-opacity=".08"/><stop offset=".7" stop-color="#000" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>
-          <linearGradient id="gNeck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e6df"/><stop offset="1" stop-color="#9d978c"/></linearGradient>
-        </defs>
-        <g class="nib"><path d="M8 13.5 L20 11 L20 25 L8 22.5 Z" fill="currentColor"/><path d="M8 13.5 L20 11 L20 25 L8 22.5 Z" fill="url(#gShade)"/><path d="M20 10 L34 6 L34 30 L20 26 Z" fill="url(#gNeck)"/></g>
-        <rect x="32" y="4" width="128" height="28" rx="6" fill="url(#gBarrel)"/>
-        <rect x="84" y="4" width="44" height="28" fill="currentColor" opacity=".92"/><rect x="84" y="4" width="44" height="28" fill="url(#gShade)"/>
-        <rect x="88" y="15" width="36" height="2" rx="1" fill="#fff" opacity=".55"/><rect x="88" y="20" width="24" height="2" rx="1" fill="#fff" opacity=".4"/>
-        <rect x="154" y="6" width="16" height="24" rx="5" fill="currentColor"/><rect x="154" y="6" width="16" height="24" rx="5" fill="url(#gShade)"/>
-        <g class="capg"><rect x="2" y="2" width="44" height="32" rx="8" fill="currentColor"/><rect x="2" y="2" width="44" height="32" rx="8" fill="url(#gShade)"/>
-          <path d="M14 6v24M19 6v24M24 6v24" stroke="#000" stroke-opacity=".18" stroke-width="1.4"/><rect x="40" y="2" width="6" height="32" rx="2" fill="#000" opacity=".12"/></g>
-      </svg>
-    </button>
+    <button class="marker" id="pen" type="button" aria-label="Marker" aria-pressed="false"><sl-icon name="edit"></sl-icon><i class="pdot" aria-hidden="true"></i></button>
     <div class="sw pens" id="swPen"></div>
-    <button class="eraser" id="eraser" type="button" aria-label="Eraser" aria-pressed="false">
-      <svg viewBox="0 0 84 40" aria-hidden="true">
-        <defs><linearGradient id="gEr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f7fd0"/><stop offset=".55" stop-color="#2d5aa8"/><stop offset="1" stop-color="#1d3f7c"/></linearGradient>
-        <pattern id="pFelt" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#5d5a55"/><circle cx="1" cy="1" r=".7" fill="#76726b"/><circle cx="3" cy="3" r=".6" fill="#4a4743"/></pattern></defs>
-        <rect x="3" y="28" width="78" height="9" rx="2" fill="url(#pFelt)"/>
-        <path d="M4 29 Q4 8 16 6 L68 6 Q80 8 80 29 Z" fill="url(#gEr)"/>
-        <path d="M22 13 Q42 9 62 13" stroke="#fff" stroke-opacity=".35" stroke-width="2" fill="none" stroke-linecap="round"/>
-        <rect x="4" y="27" width="76" height="3" fill="#13294f" opacity=".6"/>
-      </svg>
-    </button>
+    <button class="eraser" id="eraser" type="button" aria-label="Eraser" aria-pressed="false"><sl-icon name="ink_eraser"></sl-icon></button>
   </div>
   <div class="traymid"><sl-button id="arrangeTray" size="small" outline><sl-icon slot="prefix" name="diagram-3"></sl-icon>Auto-arrange</sl-button></div>
   <div class="trayr">
     <div class="pads">
-      <div class="pad" data-color="yellow" title="Drag a note onto the board"><i class="top"></i></div>
-      <div class="pad blue" data-color="blue" title="Drag a note onto the board"><i class="top"></i></div>
+      <div class="pad" data-color="yellow" title="Drag a note onto the board"><sl-icon name="sticky_note_2"></sl-icon></div>
+      <div class="pad blue" data-color="blue" title="Drag a note onto the board"><sl-icon name="sticky_note_2"></sl-icon></div>
     </div>
     <div class="nbslot"><button class="nbthumb" id="nbTab" type="button" aria-label="Open notebook" aria-expanded="false" title="Notebook">
       <span class="nbmini" aria-hidden="true"><span class="mpage"><span class="mhead"><b id="nbMiniName"></b></span><span class="mtext" id="nbMiniText"></span></span><span class="mtabs" id="nbMiniTabs"></span></span>
@@ -299,7 +280,7 @@
       <sl-icon-button id="nbPin" name="pin-angle" label="Keep the notebook open"></sl-icon-button>
       <sl-icon-button id="nbClose" name="x-lg" label="Close notebook"></sl-icon-button>
     </div>
-    <textarea id="nbText" spellcheck="false" placeholder="Case notes, theories, names to remember…"></textarea>
+    <textarea id="nbText" spellcheck="false" placeholder="Case notes, theories, names to remember… Your notes stay in this browser."></textarea>
   </div>
   <div class="nbtabs" id="nbTabs" role="tablist" aria-label="Notebook tabs" aria-orientation="vertical"></div>
 </section>
@@ -321,40 +302,29 @@
   <sl-button slot="footer" id="impNo" outline>Cancel</sl-button>
   <sl-button slot="footer" id="impYes" variant="primary">Open anyway</sl-button>
 </sl-dialog>
-<sl-dialog id="epDlg" label="Watched the next episode?" class="epdlg">
-  <p class="eptitle" id="epTitle"></p>
-  <p class="tip">The board will show everything up to the end of this episode. Only move on if you've finished watching it.</p>
-  <sl-button slot="footer" id="epCancel" variant="default">Not yet</sl-button>
-  <sl-button slot="footer" id="epGo" variant="primary">Move on</sl-button>
-</sl-dialog>
-<sl-dialog id="about" label="The Tale of Kaamos" class="about">
-  <p>It was a dark October. Not exactly stormy, but dark, and the real polar night hadn’t even started yet. One designer, one cup of coffee and one AI decided to build something nobody had asked for: a render studio that runs in the browser.</p>
-  <p>The world did not applaud. Spam filters removed the first posts. Some said no machine could ever make anything good. Others suspected the models were being stolen. Many judged, few believed.</p>
-  <p>But Kaamos did not give up. It had Finnish sisu, a bag of salmiakki and a very specific shade of amber (#FAAF57, and absolutely nothing blue). It rose like a proper Finnish rye bread: slowly, dense, and in spite of everyone’s doubts.</p>
-  <p>Now the same stubborn little lab turns out good stuff for every genre and every kind of user, from render studios to detective boards. Free, open source and slightly stubborn. Just as the north intended.</p>
-  <div class="reviews">
-    <div class="stars" aria-label="One star out of five">★☆☆☆☆</div>
-    <ul>
-      <li>“You built it?”</li>
-      <li>“Get that slop out of here.”</li>
-      <li>“you clearly haven't considered your customer acquisition pipeline and market positioning”</li>
-      <li>“Can we please get a rule against vibe coded slop apps”</li>
-      <li>“Why do all AI generated apps have the same look”</li>
-      <li>“atomilab is really shit name”</li>
-      <li>“useless for any power user.”</li>
-      <li>“someone make it stoooop”</li>
-      <li>“the f*cking ai responses dude”</li>
-    </ul>
-  </div>
-  <p class="fine"><a href="https://github.com/AtomiLabSlop/stringboard" target="_blank" rel="noopener">Stringboard on GitHub</a> · <a href="https://atomilab.fi" target="_blank" rel="noopener">atomilab.fi</a></p>
-  <section class="support">
-    <h3>Support me</h3>
-    <p>If you find my open-source projects useful, you can support the time and care that goes into maintaining and improving them by buying me a coffee. It’s entirely optional, but always appreciated :)</p>
-    <a href="https://www.buymeacoffee.com/atomilabslop" target="_blank" rel="noopener"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="200"></a>
-  </section>
+<div id="trash" class="trash" hidden aria-hidden="true"><sl-icon name="trash3"></sl-icon><span>Drop to delete</span></div>
+<sl-drawer id="menuDrawer" class="mdrawer" placement="start" label="Stringboard">
+  <nav class="mnav">
+    <a href="index.html"><sl-icon name="house"></sl-icon>Home</a>
+    <button type="button" data-act="settings"><sl-icon name="gear"></sl-icon>Board settings</button>
+    <button type="button" data-act="arrange"><sl-icon name="diagram-3"></sl-icon>Auto-arrange</button>
+    <button type="button" data-act="fit"><sl-icon name="fit_screen"></sl-icon>Fit to screen</button>
+    <button type="button" data-act="notebook"><sl-icon name="menu_book"></sl-icon>Notebook</button>
+    <hr>
+    <button type="button" data-act="about"><sl-icon name="question-circle"></sl-icon>About</button>
+  </nav>
+</sl-drawer>
+<sl-dialog id="nxDlg" label="Moving on?" class="epdlg">
+  <sl-select id="nxPos" label="Chapter" style="margin-bottom:16px"></sl-select>
+  <sl-textarea id="nxTxt" label="What happened last? (optional)" rows="2" resize="auto"></sl-textarea>
+  <p class="tip" id="nxHelp" style="margin:12px 0 0"></p>
+  <p class="status" id="nxMsg" aria-live="polite"></p>
+  <sl-button slot="footer" id="nxCancel" variant="default">Not yet</sl-button>
+  <sl-button slot="footer" id="nxGo" variant="primary">Move on</sl-button>
 </sl-dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="js/story.js?v=__V__"></script>
+<script src="js/about.js?v=__V__"></script>
 <script src="js/board.js?v=__V__"></script>
 </body></html>

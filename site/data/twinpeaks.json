@@ -1,0 +1,2950 @@
+{
+ "id": "twinpeaks",
+ "title": "Twin Peaks",
+ "type": "series",
+ "background": "assets/bg/twinpeaks.webp",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 101,
+   "title": "Pilot",
+   "text": "Laura Palmer's body is found near a riverside community. FBI agent Dale Cooper joins Sheriff Truman to investigate her death and an apparently related attack.",
+   "kw": [
+    "Laura",
+    "Cooper",
+    "Truman",
+    "Ronette",
+    "James",
+    "Donna"
+   ]
+  },
+  {
+   "ch": 102,
+   "title": "Traces to Nowhere",
+   "text": "The investigation exposes concealed aspects of Laura's life. Cooper meets Audrey Horne while Shelly discovers disturbing evidence involving Leo.",
+   "kw": [
+    "Cooper",
+    "Audrey",
+    "Leo",
+    "Shelly",
+    "James",
+    "Laura"
+   ]
+  },
+  {
+   "ch": 103,
+   "title": "Zen, or the Skill to Catch a Killer",
+   "text": "Cooper introduces an unconventional investigative technique. A strange dream supplies imagery and figures that will recur throughout the investigation.",
+   "kw": [
+    "Cooper",
+    "Dream",
+    "Red Room",
+    "BOB",
+    "MIKE",
+    "Laura"
+   ]
+  },
+  {
+   "ch": 104,
+   "title": "Rest in Pain",
+   "text": "Laura's funeral brings grief and disputes into public view. Truman introduces Cooper to a group that has long tried to protect the town from local threats.",
+   "kw": [
+    "Laura",
+    "Leland",
+    "Cooper",
+    "Truman",
+    "Bookhouse Boys",
+    "Funeral"
+   ]
+  },
+  {
+   "ch": 105,
+   "title": "The One-Armed Man",
+   "text": "Cooper follows a lead involving a man with one arm and interviews Laura's psychiatrist. Evidence connected to a bird and veterinarian directs attention toward Jacques Renault.",
+   "kw": [
+    "Gerard",
+    "Jacoby",
+    "Cooper",
+    "Jacques",
+    "Waldo",
+    "Leo"
+   ]
+  },
+  {
+   "ch": 106,
+   "title": "Cooper's Dreams",
+   "text": "The Log Lady offers an unusual account of events in the woods. The investigators search a cabin where clues suggest Laura spent part of her final night.",
+   "kw": [
+    "Log Lady",
+    "Cabin",
+    "Cooper",
+    "Jacques",
+    "Leo",
+    "Waldo"
+   ]
+  },
+  {
+   "ch": 107,
+   "title": "Realization Time",
+   "text": "Audrey investigates the connection between her father's department store and a secretive establishment across the border. Donna, James and Maddy devise a plan to learn what Jacoby knows.",
+   "kw": [
+    "Audrey",
+    "One Eyed Jacks",
+    "Maddy",
+    "James",
+    "Donna",
+    "Jacoby"
+   ]
+  },
+  {
+   "ch": 108,
+   "title": "The Last Evening",
+   "text": "Cooper obtains information from Jacques before events throughout town take a dangerous turn. Jacques is killed, the mill burns and an unidentified visitor shoots Cooper.",
+   "kw": [
+    "Jacques",
+    "Cooper",
+    "Leland",
+    "Mill",
+    "Audrey",
+    "Leo"
+   ]
+  },
+  {
+   "ch": 201,
+   "title": "May the Giant Be with You",
+   "text": "A wounded Cooper receives cryptic advice from an enormous visitor. The authorities assess the aftermath of the fire while Albert returns to continue the forensic investigation.",
+   "kw": [
+    "Cooper",
+    "Giant",
+    "Albert",
+    "Mill",
+    "Clues",
+    "Shelly"
+   ]
+  },
+  {
+   "ch": 202,
+   "title": "Coma",
+   "text": "Ronette reacts to the image of a man connected to Cooper's dream. Major Briggs shares an unusual message and Maddy experiences another disturbing vision.",
+   "kw": [
+    "Ronette",
+    "BOB",
+    "Briggs",
+    "Maddy",
+    "Cooper",
+    "Message"
+   ]
+  },
+  {
+   "ch": 203,
+   "title": "The Man Behind Glass",
+   "text": "Donna visits Harold Smith and discovers his connection to Laura's private writings. Jean Renault becomes involved in the captivity of Audrey, creating another threat to Cooper.",
+   "kw": [
+    "Donna",
+    "Harold",
+    "Diary",
+    "Jean",
+    "Audrey",
+    "Cooper"
+   ]
+  },
+  {
+   "ch": 204,
+   "title": "Laura's Secret Diary",
+   "text": "Donna attempts to gain access to Laura's other diary, while Leland admits responsibility for Jacques' death. Ben Horne receives demands concerning Audrey's release.",
+   "kw": [
+    "Donna",
+    "Harold",
+    "Leland",
+    "Jacques",
+    "Ben",
+    "Audrey"
+   ]
+  },
+  {
+   "ch": 205,
+   "title": "The Orchid's Curse",
+   "text": "Donna and Maddy's attempt to obtain the diary upsets Harold. Cooper and Truman intervene at One Eyed Jacks to rescue Audrey.",
+   "kw": [
+    "Harold",
+    "Diary",
+    "Donna",
+    "Maddy",
+    "Audrey",
+    "Jean"
+   ]
+  },
+  {
+   "ch": 206,
+   "title": "Demons",
+   "text": "Philip Gerard reveals a different identity and describes his relationship to BOB. Gordon Cole arrives as the investigation moves toward the Great Northern Hotel.",
+   "kw": [
+    "Gerard",
+    "MIKE",
+    "BOB",
+    "Gordon",
+    "Cooper",
+    "Hotel"
+   ]
+  },
+  {
+   "ch": 207,
+   "title": "Lonely Souls",
+   "text": "A search at the hotel leads Cooper toward Ben Horne, while Harold is found dead. Away from the investigation, Leland is shown killing Maddy in an encounter associated with BOB.",
+   "kw": [
+    "Leland",
+    "BOB",
+    "Maddy",
+    "Harold",
+    "Ben",
+    "Giant"
+   ]
+  },
+  {
+   "ch": 208,
+   "title": "Drive with a Dead Girl",
+   "text": "Leland attempts to conceal Maddy's death while the investigators remain uncertain about Ben's involvement. Her body is discovered in circumstances reminiscent of Laura's murder.",
+   "kw": [
+    "Leland",
+    "Maddy",
+    "Ben",
+    "Cooper",
+    "Truman",
+    "Albert"
+   ]
+  },
+  {
+   "ch": 209,
+   "title": "Arbitrary Law",
+   "text": "Cooper finally connects his dream to the identity of Laura's killer. Leland is apprehended, confesses and dies, leaving the investigators uncertain about the force associated with him.",
+   "kw": [
+    "Cooper",
+    "Leland",
+    "Laura",
+    "BOB",
+    "Giant",
+    "Ring"
+   ]
+  },
+  {
+   "ch": 210,
+   "title": "Dispute Between Brothers",
+   "text": "The town attempts to recover from the revelation concerning Leland. Cooper faces professional difficulties and Major Briggs disappears in the woods.",
+   "kw": [
+    "Leland",
+    "Cooper",
+    "Briggs",
+    "White Lodge",
+    "Forest",
+    "FBI"
+   ]
+  },
+  {
+   "ch": 211,
+   "title": "Masked Ball",
+   "text": "Hawk explains local beliefs concerning the Lodges, while Cooper recognizes a dangerous game with his former partner. Denise Bryson arrives and Andrew Packard's survival becomes known.",
+   "kw": [
+    "Hawk",
+    "Cooper",
+    "Earle",
+    "Denise",
+    "Andrew",
+    "Josie"
+   ]
+  },
+  {
+   "ch": 212,
+   "title": "The Black Widow",
+   "text": "The sudden death of a newly married local man provokes suspicion toward his widow. Cooper's investigation continues as Major Briggs unexpectedly returns.",
+   "kw": [
+    "Milford",
+    "Lana",
+    "Cooper",
+    "Briggs",
+    "Drugs",
+    "Twin Peaks"
+   ]
+  },
+  {
+   "ch": 213,
+   "title": "Checkmate",
+   "text": "Briggs describes aspects of his missing time and military work. Cooper returns to investigative duties as Earle escalates the chess game and Leo begins recovering.",
+   "kw": [
+    "Briggs",
+    "Cooper",
+    "Earle",
+    "Chess",
+    "Leo",
+    "Truman"
+   ]
+  },
+  {
+   "ch": 214,
+   "title": "Double Play",
+   "text": "Leo threatens Shelly after recovering and later encounters Windom Earle. Cooper explains the tragedy involving his former partner and Caroline.",
+   "kw": [
+    "Leo",
+    "Shelly",
+    "Earle",
+    "Cooper",
+    "Caroline",
+    "Chess"
+   ]
+  },
+  {
+   "ch": 215,
+   "title": "Slaves and Masters",
+   "text": "Earle continues sending clues to Cooper while using Leo to assist his activities. Josie's conflict with Thomas Eckhardt intensifies, and Ben's family attempts to end his historical fantasy.",
+   "kw": [
+    "Earle",
+    "Leo",
+    "Cooper",
+    "Josie",
+    "Eckhardt",
+    "Ben"
+   ]
+  },
+  {
+   "ch": 216,
+   "title": "The Condemned Woman",
+   "text": "Evidence connects Josie to the attack on Cooper and other crimes. Her confrontation with Eckhardt ends with his death and her own mysterious demise.",
+   "kw": [
+    "Josie",
+    "Eckhardt",
+    "Truman",
+    "Cooper",
+    "Albert",
+    "BOB"
+   ]
+  },
+  {
+   "ch": 217,
+   "title": "Wounds and Scars",
+   "text": "Truman struggles with Josie's death as the investigation into the Lodges progresses. Annie Blackburn arrives and Audrey grows closer to John Justice Wheeler.",
+   "kw": [
+    "Truman",
+    "Josie",
+    "Annie",
+    "Audrey",
+    "Wheeler",
+    "Briggs"
+   ]
+  },
+  {
+   "ch": 218,
+   "title": "On the Wings of Love",
+   "text": "Cooper regains his FBI position and investigates the connections between Earle and a secret military project. A search of Owl Cave reveals symbols associated with the surrounding mysteries.",
+   "kw": [
+    "Cooper",
+    "Earle",
+    "Gordon",
+    "Briggs",
+    "Owl Cave",
+    "Annie"
+   ]
+  },
+  {
+   "ch": 219,
+   "title": "Variations on Relations",
+   "text": "Earle stages another deadly incident as Cooper and Annie become closer. The town prepares for a beauty pageant while Donna investigates her family's relationship with Ben Horne.",
+   "kw": [
+    "Earle",
+    "Cooper",
+    "Annie",
+    "Donna",
+    "Ben",
+    "Pageant"
+   ]
+  },
+  {
+   "ch": 220,
+   "title": "The Path to the Black Lodge",
+   "text": "Cooper warns several women that Earle may target them. Earle captures Briggs while investigators review his earlier interest in the supernatural location.",
+   "kw": [
+    "Earle",
+    "Briggs",
+    "Cooper",
+    "Audrey",
+    "Donna",
+    "Black Lodge"
+   ]
+  },
+  {
+   "ch": 221,
+   "title": "Miss Twin Peaks",
+   "text": "Annie wins the local beauty contest before Earle abducts her. Leo assists Briggs in escaping and Cooper works out how to reach the place Earle seeks.",
+   "kw": [
+    "Annie",
+    "Earle",
+    "Cooper",
+    "Leo",
+    "Briggs",
+    "Pageant"
+   ]
+  },
+  {
+   "ch": 222,
+   "title": "Beyond Life and Death",
+   "text": "Cooper enters the Black Lodge in pursuit of Annie and encounters a series of disturbing figures. An apparently returned Cooper exhibits alarming behavior, while other residents are caught in a bank explosion.",
+   "kw": [
+    "Cooper",
+    "Annie",
+    "Earle",
+    "BOB",
+    "Black Lodge",
+    "Andrew"
+   ]
+  },
+  {
+   "ch": 301,
+   "title": "Part 1",
+   "text": "Decades later, Hawk receives a message concerning a missing piece of evidence. A strange installation in New York and a murder investigation in South Dakota introduce new mysteries.",
+   "kw": [
+    "Hawk",
+    "Cooper",
+    "Fireman",
+    "Glass Box",
+    "Hastings",
+    "Log Lady"
+   ]
+  },
+  {
+   "ch": 302,
+   "title": "Part 2",
+   "text": "A man resembling Cooper travels through a criminal network while the Cooper in the Red Room learns about the conditions of his escape. The New York installation becomes the scene of a violent event.",
+   "kw": [
+    "Mr. C",
+    "Cooper",
+    "Laura",
+    "Darya",
+    "Glass Box",
+    "Red Room"
+   ]
+  },
+  {
+   "ch": 303,
+   "title": "Part 3",
+   "text": "Cooper passes through unfamiliar spaces before returning to the physical world. A man named Dougie Jones disappears from his ordinary surroundings and is replaced by a profoundly disoriented Cooper.",
+   "kw": [
+    "Cooper",
+    "Dougie",
+    "Naido",
+    "Red Room",
+    "Electricity",
+    "Las Vegas"
+   ]
+  },
+  {
+   "ch": 304,
+   "title": "Part 4",
+   "text": "Cooper is taken to Dougie's family home and struggles with the routines expected of him. Gordon and Albert encounter the other man resembling Cooper in prison, while Bobby returns to the sheriff's department.",
+   "kw": [
+    "Cooper",
+    "Dougie",
+    "Janey-E",
+    "Gordon",
+    "Albert",
+    "Bobby"
+   ]
+  },
+  {
+   "ch": 305,
+   "title": "Part 5",
+   "text": "Cooper begins encountering people from Dougie's working life. A suspicious prison call and criminal dealings elsewhere suggest that the man resembling Cooper has plans beyond his detention.",
+   "kw": [
+    "Cooper",
+    "Mr. C",
+    "Bushnell",
+    "Insurance",
+    "Jacoby",
+    "Richard"
+   ]
+  },
+  {
+   "ch": 306,
+   "title": "Part 6",
+   "text": "Cooper's strange handling of insurance documents exposes information his colleagues have missed. Richard Horne causes a fatal accident and Hawk discovers concealed pages connected to Laura.",
+   "kw": [
+    "Cooper",
+    "Richard",
+    "Hawk",
+    "Diary",
+    "Janey-E",
+    "Insurance"
+   ]
+  },
+  {
+   "ch": 307,
+   "title": "Part 7",
+   "text": "The discovered diary pages support the possibility that the wrong Cooper returned from the Lodge. Diane meets the imprisoned lookalike and recognizes a troubling difference in his behavior.",
+   "kw": [
+    "Diane",
+    "Mr. C",
+    "Cooper",
+    "Hawk",
+    "Diary",
+    "Gordon"
+   ]
+  },
+  {
+   "ch": 308,
+   "title": "Part 8",
+   "text": "Following a confrontation involving Mr. C, the narrative shifts to a nuclear test and supernatural events. Figures associated with BOB and Laura appear within imagery suggesting a much older conflict.",
+   "kw": [
+    "Mr. C",
+    "Ray",
+    "BOB",
+    "Fireman",
+    "Laura",
+    "Trinity"
+   ]
+  },
+  {
+   "ch": 309,
+   "title": "Part 9",
+   "text": "The FBI investigates the identity of a headless body and its unusual relationship to Major Briggs. Betty provides the local investigators with information her husband left behind.",
+   "kw": [
+    "Briggs",
+    "Betty",
+    "Hastings",
+    "Gordon",
+    "Hawk",
+    "Coordinates"
+   ]
+  },
+  {
+   "ch": 310,
+   "title": "Part 10",
+   "text": "Richard attempts to conceal his involvement in the accident, while violence reaches members of his family. Information about Dougie's insurance work attracts the attention of the Mitchum brothers.",
+   "kw": [
+    "Richard",
+    "Miriam",
+    "Sylvia",
+    "Mitchums",
+    "Cooper",
+    "Gordon"
+   ]
+  },
+  {
+   "ch": 311,
+   "title": "Part 11",
+   "text": "The FBI visits a location associated with the South Dakota investigation and encounters a disturbing phenomenon. Cooper meets the Mitchum brothers, whose intentions change after an unexpected coincidence.",
+   "kw": [
+    "Gordon",
+    "Hastings",
+    "Mitchums",
+    "Cooper",
+    "Cherry Pie",
+    "Hawk"
+   ]
+  },
+  {
+   "ch": 312,
+   "title": "Part 12",
+   "text": "Albert describes the origins of a specialized FBI investigation and recruits Tammy. Audrey reappears in an unfamiliar domestic situation while Sarah Palmer behaves increasingly strangely.",
+   "kw": [
+    "Albert",
+    "Tammy",
+    "Diane",
+    "Blue Rose",
+    "Audrey",
+    "Sarah"
+   ]
+  },
+  {
+   "ch": 313,
+   "title": "Part 13",
+   "text": "Cooper's new relationship with the Mitchum brothers improves his circumstances. Mr. C obtains information from Ray while Audrey struggles with her husband over an unresolved situation.",
+   "kw": [
+    "Mitchums",
+    "Cooper",
+    "Ray",
+    "Mr. C",
+    "Audrey",
+    "Charlie"
+   ]
+  },
+  {
+   "ch": 314,
+   "title": "Part 14",
+   "text": "Andy receives a series of visions after the sheriff's deputies encounter Naido. Sarah reveals a disturbing aspect of herself during a confrontation in a bar.",
+   "kw": [
+    "Andy",
+    "Naido",
+    "Fireman",
+    "Sarah",
+    "Gordon",
+    "Blue Rose"
+   ]
+  },
+  {
+   "ch": 315,
+   "title": "Part 15",
+   "text": "Nadine releases Ed from their unhappy relationship, giving him an opportunity to reunite with Norma. Mr. C visits a manifestation of Phillip Jeffries while Cooper's condition changes after an electrical incident.",
+   "kw": [
+    "Nadine",
+    "Ed",
+    "Norma",
+    "Mr. C",
+    "Jeffries",
+    "Cooper"
+   ]
+  },
+  {
+   "ch": 316,
+   "title": "Part 16",
+   "text": "Mr. C uses Richard to test a dangerous location, and Diane confronts the truth about her own identity. Cooper regains his former awareness and prepares to return to Twin Peaks.",
+   "kw": [
+    "Mr. C",
+    "Richard",
+    "Diane",
+    "Cooper",
+    "Coordinates",
+    "Janey-E"
+   ]
+  },
+  {
+   "ch": 317,
+   "title": "Part 17",
+   "text": "Multiple investigations converge at the sheriff's station, where the threat associated with Mr. C and BOB is confronted. Cooper subsequently attempts to change the events surrounding Laura's death.",
+   "kw": [
+    "Cooper",
+    "Mr. C",
+    "BOB",
+    "Freddie",
+    "Laura",
+    "Sheriff's Station"
+   ]
+  },
+  {
+   "ch": 318,
+   "title": "Part 18",
+   "text": "Cooper and Diane travel to another location where their familiar identities become uncertain. Cooper finds a woman named Carrie Page and takes her to the Palmer house, where the story ends with unanswered questions.",
+   "kw": [
+    "Cooper",
+    "Diane",
+    "Carrie",
+    "Laura",
+    "Palmer House",
+    "Odessa"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "cooper",
+   "n": "Dale Cooper",
+   "r": "FBI special agent",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Investigates Laura Palmer's death with the local sheriff."
+    ],
+    [
+     2,
+     "Experiences a dream involving an unusual red room."
+    ],
+    [
+     16,
+     "Identifies Laura's killer and witnesses Leland's death."
+    ],
+    [
+     21,
+     "Describes his history with Windom Earle and Caroline."
+    ],
+    [
+     29,
+     "Enters the Black Lodge to rescue Annie."
+    ],
+    [
+     32,
+     "Replaces Dougie Jones in the physical world."
+    ],
+    [
+     45,
+     "Regains his ordinary awareness."
+    ],
+    [
+     47,
+     "Visits the Palmer house with Carrie Page in an uncertain reality."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "laura",
+   "n": "Laura Palmer",
+   "r": "Murder victim",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Is discovered dead near the river."
+    ],
+    [
+     0,
+     "Was dating Bobby and secretly involved with James."
+    ],
+    [
+     4,
+     "Had received treatment from Dr. Jacoby."
+    ],
+    [
+     10,
+     "Left another diary with Harold Smith."
+    ],
+    [
+     16,
+     "Her father is identified as her killer."
+    ],
+    [
+     29,
+     "Appears within the Lodge."
+    ],
+    [
+     37,
+     "Appears in supernatural imagery associated with the Fireman."
+    ],
+    [
+     46,
+     "Cooper attempts to intervene on the night of her death."
+    ]
+   ],
+   "main": true,
+   "dead": 0
+  },
+  {
+   "id": "leland",
+   "n": "Leland Palmer",
+   "r": "Grieving father",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Is Laura's father and Sarah's husband."
+    ],
+    [
+     7,
+     "Kills Jacques Renault in the hospital."
+    ],
+    [
+     14,
+     "Is shown killing Maddy while associated with BOB."
+    ],
+    [
+     16,
+     "Confesses to Laura's murder and dies in custody."
+    ],
+    [
+     31,
+     "Appears within the Red Room."
+    ]
+   ],
+   "main": true,
+   "dead": 16
+  },
+  {
+   "id": "sarah",
+   "n": "Sarah Palmer",
+   "r": "Grieving mother",
+   "a": 0,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     0,
+     "Is Laura's mother and Leland's wife."
+    ],
+    [
+     4,
+     "Experiences visions of a frightening man."
+    ],
+    [
+     16,
+     "Has lost both Laura and Leland."
+    ],
+    [
+     41,
+     "Displays increasingly disturbing behavior decades later."
+    ],
+    [
+     43,
+     "Reveals an inexplicable presence beneath her ordinary appearance."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "truman",
+   "n": "Harry S. Truman",
+   "r": "Town sheriff",
+   "a": 0,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     0,
+     "Leads the local investigation with Cooper."
+    ],
+    [
+     3,
+     "Is connected to the Bookhouse Boys."
+    ],
+    [
+     4,
+     "Has a romantic relationship with Josie Packard."
+    ],
+    [
+     23,
+     "Witnesses Josie's mysterious death."
+    ],
+    [
+     24,
+     "Struggles with grief following the incident."
+    ],
+    [
+     30,
+     "His brother Frank has taken over the sheriff's duties."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "hawk",
+   "n": "Tommy Hawk Hill",
+   "r": "Sheriff's deputy",
+   "a": 0,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     0,
+     "Investigates Laura's death."
+    ],
+    [
+     5,
+     "Joins the search of the cabin in the woods."
+    ],
+    [
+     18,
+     "Explains local beliefs about the Black Lodge."
+    ],
+    [
+     30,
+     "Receives a new message from the Log Lady."
+    ],
+    [
+     35,
+     "Discovers concealed diary pages."
+    ],
+    [
+     43,
+     "Joins the expedition that finds Naido."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "andy",
+   "n": "Andy Brennan",
+   "r": "Sheriff's deputy",
+   "a": 0,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     0,
+     "Helps investigate Laura's death."
+    ],
+    [
+     7,
+     "Apprehends Jacques during a dangerous confrontation."
+    ],
+    [
+     28,
+     "Is chosen by Lucy as the father figure for her baby."
+    ],
+    [
+     33,
+     "Still works at the sheriff's department decades later."
+    ],
+    [
+     43,
+     "Receives visions from the Fireman."
+    ]
+   ]
+  },
+  {
+   "id": "lucy",
+   "n": "Lucy Moran",
+   "r": "Sheriff's receptionist",
+   "a": 0,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     0,
+     "Works at the sheriff's department."
+    ],
+    [
+     8,
+     "Is pregnant and uncertain about her relationship with Andy."
+    ],
+    [
+     28,
+     "Chooses to raise her child with Andy."
+    ],
+    [
+     33,
+     "Continues working at the department."
+    ],
+    [
+     46,
+     "Shoots the dangerous man resembling Cooper."
+    ]
+   ]
+  },
+  {
+   "id": "donna",
+   "n": "Donna Hayward",
+   "r": "Laura's best friend",
+   "a": 0,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     0,
+     "Was Laura's close friend."
+    ],
+    [
+     1,
+     "Has feelings for James Hurley."
+    ],
+    [
+     6,
+     "Investigates Jacoby alongside James and Maddy."
+    ],
+    [
+     10,
+     "Discovers Harold Smith possesses Laura's private diary."
+    ],
+    [
+     26,
+     "Investigates the connection between her parents and Ben Horne."
+    ],
+    [
+     29,
+     "Confronts her family about Ben's possible paternity."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "james",
+   "n": "James Hurley",
+   "r": "Laura's secret boyfriend",
+   "a": 0,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     0,
+     "Had a secret relationship with Laura."
+    ],
+    [
+     1,
+     "Develops a relationship with Donna."
+    ],
+    [
+     6,
+     "Works with Donna and Maddy to investigate Jacoby."
+    ],
+    [
+     17,
+     "Leaves town amid the aftermath of the murder investigation."
+    ],
+    [
+     31,
+     "Returns to the story at the Roadhouse decades later."
+    ],
+    [
+     46,
+     "Helps bring Freddie to the sheriff's station."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bobby",
+   "n": "Bobby Briggs",
+   "r": "Laura's boyfriend",
+   "a": 0,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     0,
+     "Was publicly dating Laura."
+    ],
+    [
+     1,
+     "Is involved with Shelly Johnson and owes money to Leo."
+    ],
+    [
+     12,
+     "Attempts to profit from Leo's condition alongside Shelly."
+    ],
+    [
+     27,
+     "Reaffirms his relationship with Shelly."
+    ],
+    [
+     33,
+     "Now works at the sheriff's department."
+    ],
+    [
+     38,
+     "Investigates information left behind by his father."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "shelly",
+   "n": "Shelly Johnson",
+   "r": "Diner waitress",
+   "a": 0,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     0,
+     "Works at the Double R Diner."
+    ],
+    [
+     1,
+     "Is married to Leo and romantically involved with Bobby."
+    ],
+    [
+     7,
+     "Is endangered by the mill fire."
+    ],
+    [
+     21,
+     "Is threatened by Leo after his recovery."
+    ],
+    [
+     34,
+     "Is shown to be the mother of Becky."
+    ],
+    [
+     39,
+     "Attempts to help her daughter through personal difficulties."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "leo",
+   "n": "Leo Johnson",
+   "r": "Truck driver",
+   "a": 1,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     1,
+     "Is Shelly's abusive husband."
+    ],
+    [
+     4,
+     "Is suspected of involvement in Laura's death."
+    ],
+    [
+     7,
+     "Is severely injured."
+    ],
+    [
+     21,
+     "Regains consciousness and encounters Windom Earle."
+    ],
+    [
+     28,
+     "Helps Briggs escape from Earle."
+    ]
+   ]
+  },
+  {
+   "id": "ronette",
+   "n": "Ronette Pulaski",
+   "r": "Surviving assault victim",
+   "a": 0,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     0,
+     "Is found badly injured after Laura's death."
+    ],
+    [
+     9,
+     "Recognizes the image of BOB and reacts with terror."
+    ],
+    [
+     16,
+     "Her experience helps connect the attacks to Laura's killer."
+    ]
+   ]
+  },
+  {
+   "id": "maddy",
+   "n": "Maddy Ferguson",
+   "r": "Laura's cousin",
+   "a": 3,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     3,
+     "Arrives to stay with the Palmer family."
+    ],
+    [
+     6,
+     "Uses her resemblance to Laura to assist Donna and James."
+    ],
+    [
+     9,
+     "Experiences a frightening vision of BOB."
+    ],
+    [
+     14,
+     "Is killed by Leland."
+    ]
+   ],
+   "dead": 14
+  },
+  {
+   "id": "ben",
+   "n": "Benjamin Horne",
+   "r": "Hotel owner",
+   "a": 1,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     1,
+     "Owns the Great Northern Hotel and is Audrey's father."
+    ],
+    [
+     2,
+     "Has business interests involving One Eyed Jacks."
+    ],
+    [
+     14,
+     "Is arrested on suspicion of Laura's murder."
+    ],
+    [
+     16,
+     "Is cleared as the actual killer is identified."
+    ],
+    [
+     22,
+     "Acts out a historical fantasy during a personal crisis."
+    ],
+    [
+     29,
+     "Is confronted by the Hayward family over Donna's paternity."
+    ],
+    [
+     39,
+     "Faces further problems involving his grandson Richard."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "audrey",
+   "n": "Audrey Horne",
+   "r": "Hotel owner's daughter",
+   "a": 1,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     1,
+     "Develops an interest in Cooper's investigation."
+    ],
+    [
+     6,
+     "Infiltrates One Eyed Jacks."
+    ],
+    [
+     12,
+     "Is rescued by Cooper and Truman."
+    ],
+    [
+     24,
+     "Develops feelings for John Justice Wheeler."
+    ],
+    [
+     29,
+     "Is present during the bank explosion."
+    ],
+    [
+     41,
+     "Appears in a puzzling situation involving her husband Charlie."
+    ],
+    [
+     45,
+     "Experiences an unexplained transition after dancing at the Roadhouse."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jerry",
+   "n": "Jerry Horne",
+   "r": "Ben's brother",
+   "a": 2,
+   "x": 264,
+   "y": -453,
+   "f": [
+    [
+     2,
+     "Returns to Twin Peaks to visit Ben."
+    ],
+    [
+     2,
+     "Shares Ben's interests in One Eyed Jacks."
+    ],
+    [
+     34,
+     "Has developed a business associated with cannabis."
+    ],
+    [
+     45,
+     "Witnesses a strange event involving Richard."
+    ]
+   ]
+  },
+  {
+   "id": "josie",
+   "n": "Josie Packard",
+   "r": "Sawmill owner",
+   "a": 0,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     0,
+     "Has inherited an interest in the Packard sawmill."
+    ],
+    [
+     4,
+     "Maintains a personal relationship with Truman."
+    ],
+    [
+     18,
+     "Is confronted with Andrew Packard's survival."
+    ],
+    [
+     22,
+     "Is drawn back into Eckhardt's influence."
+    ],
+    [
+     23,
+     "Is identified as Cooper's shooter."
+    ],
+    [
+     23,
+     "Dies following her confrontation with Eckhardt."
+    ]
+   ],
+   "main": true,
+   "dead": 23
+  },
+  {
+   "id": "pete",
+   "n": "Pete Martell",
+   "r": "Sawmill worker",
+   "a": 0,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     0,
+     "Discovers Laura's body near the water."
+    ],
+    [
+     0,
+     "Is married to Catherine."
+    ],
+    [
+     7,
+     "Attempts to rescue Catherine during the mill fire."
+    ],
+    [
+     29,
+     "Accompanies Andrew to the bank where a bomb explodes."
+    ]
+   ]
+  },
+  {
+   "id": "catherine",
+   "n": "Catherine Martell",
+   "r": "Sawmill executive",
+   "a": 0,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     0,
+     "Is involved in the Packard mill business and married to Pete."
+    ],
+    [
+     4,
+     "Conspires with Ben Horne over the mill."
+    ],
+    [
+     13,
+     "Returns disguised as a businessman after the fire."
+    ],
+    [
+     18,
+     "Knows Andrew Packard has survived."
+    ],
+    [
+     29,
+     "Becomes involved in the mystery surrounding Eckhardt's puzzle box."
+    ]
+   ]
+  },
+  {
+   "id": "log-lady",
+   "n": "Log Lady",
+   "r": "Local resident",
+   "a": 1,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     1,
+     "Carries a log and offers unusual observations."
+    ],
+    [
+     5,
+     "Describes what her log perceived near the crime scene."
+    ],
+    [
+     24,
+     "Compares her mysterious markings with those of Major Briggs."
+    ],
+    [
+     30,
+     "Contacts Hawk with instructions for a new investigation."
+    ],
+    [
+     44,
+     "Speaks to Hawk for the final time before dying."
+    ]
+   ],
+   "main": true,
+   "dead": 44,
+   "rs": [
+    [
+     5,
+     "Margaret Lanterman"
+    ]
+   ]
+  },
+  {
+   "id": "bob",
+   "n": "BOB",
+   "r": "Mysterious dream figure",
+   "a": 2,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     2,
+     "Appears in Cooper's dream."
+    ],
+    [
+     9,
+     "Is recognized by Ronette and appears to Maddy."
+    ],
+    [
+     13,
+     "Is described by MIKE as a former associate."
+    ],
+    [
+     14,
+     "Appears in connection with Leland during Maddy's murder."
+    ],
+    [
+     16,
+     "Is associated with the force Leland describes as possessing him."
+    ],
+    [
+     37,
+     "Appears within a mysterious orb in a supernatural sequence."
+    ],
+    [
+     46,
+     "The orb associated with him is destroyed by Freddie."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "gerard",
+   "n": "Philip Gerard",
+   "r": "Traveling shoe salesman",
+   "a": 4,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     4,
+     "Is identified as the one-armed man Cooper seeks."
+    ],
+    [
+     13,
+     "Reveals the presence of another identity known as MIKE."
+    ],
+    [
+     13,
+     "Explains his former connection to BOB."
+    ],
+    [
+     16,
+     "Provides assistance during the effort to identify Laura's killer."
+    ],
+    [
+     32,
+     "Appears within the Red Room during Dougie's disappearance."
+    ]
+   ],
+   "rs": [
+    [
+     13,
+     "Philip Gerard / MIKE"
+    ]
+   ]
+  },
+  {
+   "id": "arm",
+   "n": "The Man from Another Place",
+   "r": "Mysterious dream inhabitant",
+   "a": 2,
+   "x": 1350,
+   "y": 942,
+   "f": [
+    [
+     2,
+     "Appears in Cooper's red-room dream."
+    ],
+    [
+     29,
+     "Appears again during Cooper's visit to the Lodge."
+    ],
+    [
+     31,
+     "A strange tree-like figure identifies itself as an evolved form of the Arm."
+    ]
+   ],
+   "rs": [
+    [
+     31,
+     "The Arm"
+    ]
+   ]
+  },
+  {
+   "id": "albert",
+   "n": "Albert Rosenfield",
+   "r": "FBI forensic specialist",
+   "a": 2,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     2,
+     "Arrives to assist the investigation with forensic work."
+    ],
+    [
+     9,
+     "Helps narrow the list of suspects in Laura's murder."
+    ],
+    [
+     16,
+     "Witnesses the investigation's resolution."
+    ],
+    [
+     33,
+     "Investigates the man resembling Cooper with Gordon."
+    ],
+    [
+     41,
+     "Explains the Blue Rose investigations to Tammy."
+    ]
+   ]
+  },
+  {
+   "id": "gordon",
+   "n": "Gordon Cole",
+   "r": "FBI supervisor",
+   "a": 4,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     4,
+     "Communicates with Cooper about the investigation."
+    ],
+    [
+     13,
+     "Arrives in Twin Peaks."
+    ],
+    [
+     25,
+     "Helps reinstate Cooper in the FBI."
+    ],
+    [
+     33,
+     "Investigates the imprisoned Cooper lookalike."
+    ],
+    [
+     46,
+     "Explains the importance of an entity known as Judy."
+    ]
+   ]
+  },
+  {
+   "id": "jacoby",
+   "n": "Dr. Lawrence Jacoby",
+   "r": "Psychiatrist",
+   "a": 0,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     0,
+     "Was Laura Palmer's psychiatrist."
+    ],
+    [
+     4,
+     "Discusses Laura's circumstances with Cooper."
+    ],
+    [
+     6,
+     "Is targeted by Donna, James and Maddy's deception."
+    ],
+    [
+     34,
+     "Has begun hosting an unconventional program under the name Dr. Amp."
+    ]
+   ],
+   "rs": [
+    [
+     34,
+     "Dr. Amp"
+    ]
+   ]
+  },
+  {
+   "id": "jacques",
+   "n": "Jacques Renault",
+   "r": "Criminal associate",
+   "a": 4,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     4,
+     "Is connected to the cabin under investigation."
+    ],
+    [
+     5,
+     "Is associated with events on Laura's final night."
+    ],
+    [
+     7,
+     "Is apprehended by the sheriff's department."
+    ],
+    [
+     7,
+     "Is killed by Leland in the hospital."
+    ]
+   ],
+   "dead": 7
+  },
+  {
+   "id": "jean",
+   "n": "Jean Renault",
+   "r": "Criminal operator",
+   "a": 10,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     10,
+     "Is Jacques Renault's brother and becomes involved in Audrey's captivity."
+    ],
+    [
+     12,
+     "Seeks revenge against Cooper in connection with his brothers' deaths."
+    ],
+    [
+     20,
+     "Is killed during a confrontation involving Cooper."
+    ]
+   ],
+   "dead": 20
+  },
+  {
+   "id": "harold",
+   "n": "Harold Smith",
+   "r": "Laura's confidant",
+   "a": 10,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     10,
+     "Has preserved a private diary belonging to Laura."
+    ],
+    [
+     11,
+     "Refuses to surrender it to Donna."
+    ],
+    [
+     12,
+     "Is distressed by Donna and Maddy's attempt to steal it."
+    ],
+    [
+     14,
+     "Is discovered dead."
+    ]
+   ],
+   "dead": 14
+  },
+  {
+   "id": "briggs",
+   "n": "Garland Briggs",
+   "r": "Air Force major",
+   "a": 0,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     0,
+     "Is Bobby's father."
+    ],
+    [
+     9,
+     "Shares information containing a strange message for Cooper."
+    ],
+    [
+     17,
+     "Disappears during a trip into the woods."
+    ],
+    [
+     20,
+     "Discusses Project Blue Book after his return."
+    ],
+    [
+     28,
+     "Is helped to escape Earle's captivity by Leo."
+    ],
+    [
+     38,
+     "The body in the South Dakota investigation is identified as his."
+    ],
+    [
+     38,
+     "Left information for Betty to provide to investigators."
+    ]
+   ],
+   "main": true,
+   "dead": 38
+  },
+  {
+   "id": "earle",
+   "n": "Windom Earle",
+   "r": "Cooper's former partner",
+   "a": 18,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     18,
+     "Begins a chess game connected to threats against Cooper."
+    ],
+    [
+     21,
+     "Is revealed to have been Cooper's former FBI partner and Caroline's husband."
+    ],
+    [
+     25,
+     "Previously investigated phenomena connected to Project Blue Book."
+    ],
+    [
+     27,
+     "Captures Major Briggs."
+    ],
+    [
+     28,
+     "Abducts Annie."
+    ],
+    [
+     29,
+     "Is confronted by BOB in the Lodge and his soul is taken."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "caroline",
+   "n": "Caroline Earle",
+   "r": "Cooper's former love",
+   "a": 21,
+   "x": -390,
+   "y": 802,
+   "f": [
+    [
+     21,
+     "Was married to Windom Earle."
+    ],
+    [
+     21,
+     "Developed a romantic relationship with Cooper while under his protection."
+    ],
+    [
+     21,
+     "Was killed during an earlier case involving Cooper."
+    ],
+    [
+     29,
+     "Appears to Cooper in the Black Lodge."
+    ]
+   ],
+   "dead": 21
+  },
+  {
+   "id": "annie",
+   "n": "Annie Blackburn",
+   "r": "Norma's sister",
+   "a": 24,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     24,
+     "Arrives in Twin Peaks and joins her sister at the diner."
+    ],
+    [
+     26,
+     "Develops a romantic relationship with Cooper."
+    ],
+    [
+     28,
+     "Wins the Miss Twin Peaks contest and is abducted by Earle."
+    ],
+    [
+     29,
+     "Is brought out of the Lodge after Cooper pursues her."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "norma",
+   "n": "Norma Jennings",
+   "r": "Diner owner",
+   "a": 0,
+   "x": 831,
+   "y": -373,
+   "f": [
+    [
+     0,
+     "Runs the Double R Diner."
+    ],
+    [
+     1,
+     "Has an unresolved romantic relationship with Ed."
+    ],
+    [
+     24,
+     "Is reunited with her sister Annie."
+    ],
+    [
+     44,
+     "Reunites with Ed after Nadine releases him from their marriage."
+    ]
+   ]
+  },
+  {
+   "id": "ed",
+   "n": "Ed Hurley",
+   "r": "Gas station owner",
+   "a": 1,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     1,
+     "Is James' uncle and helps protect him."
+    ],
+    [
+     3,
+     "Is connected to the Bookhouse Boys."
+    ],
+    [
+     24,
+     "Remains torn between his marriage to Nadine and his feelings for Norma."
+    ],
+    [
+     44,
+     "Reunites with Norma after Nadine encourages him to leave."
+    ]
+   ]
+  },
+  {
+   "id": "nadine",
+   "n": "Nadine Hurley",
+   "r": "Ed's wife",
+   "a": 1,
+   "x": -578,
+   "y": 533,
+   "f": [
+    [
+     1,
+     "Is married to Ed."
+    ],
+    [
+     12,
+     "Believes she is a teenager after suffering a medical crisis."
+    ],
+    [
+     29,
+     "Recovers her former memories."
+    ],
+    [
+     44,
+     "Encourages Ed to pursue a life with Norma."
+    ]
+   ]
+  },
+  {
+   "id": "fireman",
+   "n": "The Giant",
+   "r": "Mysterious visitor",
+   "a": 8,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     8,
+     "Appears to wounded Cooper and offers clues."
+    ],
+    [
+     14,
+     "Warns Cooper that another tragedy is occurring."
+    ],
+    [
+     16,
+     "Returns Cooper's ring."
+    ],
+    [
+     30,
+     "Provides Cooper with further cryptic instructions."
+    ],
+    [
+     37,
+     "Responds to a supernatural event involving BOB."
+    ],
+    [
+     43,
+     "Provides Andy with a sequence of visions."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     37,
+     "The Fireman"
+    ]
+   ]
+  },
+  {
+   "id": "andrew",
+   "n": "Andrew Packard",
+   "r": "Former mill owner",
+   "a": 18,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     18,
+     "Is revealed to have survived his presumed death."
+    ],
+    [
+     22,
+     "Is connected to the conflict with Eckhardt."
+    ],
+    [
+     29,
+     "Visits the bank with Pete and is caught in an explosion."
+    ]
+   ]
+  },
+  {
+   "id": "eckhardt",
+   "n": "Thomas Eckhardt",
+   "r": "Businessman",
+   "a": 22,
+   "x": 1186,
+   "y": -280,
+   "f": [
+    [
+     22,
+     "Exercises influence over Josie."
+    ],
+    [
+     23,
+     "Confronts Josie at the Great Northern Hotel."
+    ],
+    [
+     23,
+     "Is shot and killed by Josie."
+    ],
+    [
+     29,
+     "A puzzle box he left behind leads to a bank explosion."
+    ]
+   ],
+   "dead": 23
+  },
+  {
+   "id": "mr-c",
+   "n": "Cooper's Doppelgänger",
+   "r": "Mysterious double",
+   "a": 29,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     29,
+     "An apparent double of Cooper emerges from the Lodge and exhibits disturbing behavior."
+    ],
+    [
+     31,
+     "Operates within a criminal network."
+    ],
+    [
+     33,
+     "Is encountered in prison by Gordon and Albert."
+    ],
+    [
+     37,
+     "Survives an attack through unexplained intervention."
+    ],
+    [
+     45,
+     "Uses Richard to test a set of coordinates."
+    ],
+    [
+     46,
+     "Is shot by Lucy and returns to the Red Room."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     31,
+     "Mr. C"
+    ]
+   ]
+  },
+  {
+   "id": "dougie",
+   "n": "Dougie Jones",
+   "r": "Insurance employee",
+   "a": 32,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     32,
+     "Is removed from his ordinary life and taken to the Red Room."
+    ],
+    [
+     32,
+     "Is shown to be an artificial creation."
+    ],
+    [
+     33,
+     "Has a wife and child who initially accept Cooper as him."
+    ],
+    [
+     46,
+     "Cooper arranges for another Dougie to be created for the family."
+    ]
+   ]
+  },
+  {
+   "id": "janey",
+   "n": "Janey-E Jones",
+   "r": "Dougie's wife",
+   "a": 33,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     33,
+     "Is married to Dougie and raises their son Sonny Jim."
+    ],
+    [
+     35,
+     "Deals with people seeking repayment of Dougie's debts."
+    ],
+    [
+     42,
+     "Benefits from Cooper's changed circumstances."
+    ],
+    [
+     45,
+     "Says goodbye to Cooper after he regains awareness."
+    ],
+    [
+     47,
+     "Is reunited with a newly created Dougie."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sonny",
+   "n": "Sonny Jim Jones",
+   "r": "Dougie's son",
+   "a": 33,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     33,
+     "Is the child of Dougie and Janey-E."
+    ],
+    [
+     34,
+     "Responds warmly to the man he believes is his father."
+    ],
+    [
+     42,
+     "Receives gifts after the family's fortunes improve."
+    ],
+    [
+     47,
+     "Is reunited with a new version of Dougie."
+    ]
+   ]
+  },
+  {
+   "id": "frank",
+   "n": "Frank Truman",
+   "r": "Town sheriff",
+   "a": 30,
+   "x": 865,
+   "y": 1212,
+   "f": [
+    [
+     30,
+     "Has taken over the sheriff's duties from his brother Harry."
+    ],
+    [
+     36,
+     "Examines the discovered diary pages with Hawk."
+    ],
+    [
+     38,
+     "Helps investigate Major Briggs' instructions."
+    ],
+    [
+     46,
+     "Is present during the final confrontation at the sheriff's station."
+    ]
+   ]
+  },
+  {
+   "id": "diane",
+   "n": "Diane Evans",
+   "r": "Former FBI assistant",
+   "a": 0,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     0,
+     "Is the recipient of Cooper's recorded messages."
+    ],
+    [
+     36,
+     "Meets the imprisoned man resembling Cooper."
+    ],
+    [
+     41,
+     "Accompanies the Blue Rose investigation."
+    ],
+    [
+     45,
+     "The woman traveling with the FBI is revealed to be a manufactured double."
+    ],
+    [
+     46,
+     "The real Diane is revealed after Naido's transformation."
+    ],
+    [
+     47,
+     "Travels with Cooper before leaving him a note using different names."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "naido",
+   "n": "Naido",
+   "r": "Mysterious woman",
+   "a": 32,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     32,
+     "Assists Cooper within an unfamiliar realm."
+    ],
+    [
+     43,
+     "Is discovered by the sheriff's deputies near the woods."
+    ],
+    [
+     46,
+     "Transforms into Diane in the sheriff's station."
+    ]
+   ]
+  },
+  {
+   "id": "tammy",
+   "n": "Tammy Preston",
+   "r": "FBI agent",
+   "a": 33,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     33,
+     "Works alongside Gordon and Albert."
+    ],
+    [
+     38,
+     "Participates in the South Dakota investigation."
+    ],
+    [
+     41,
+     "Joins the Blue Rose task force."
+    ],
+    [
+     46,
+     "Witnesses the convergence of the investigation at the sheriff's station."
+    ]
+   ]
+  },
+  {
+   "id": "richard",
+   "n": "Richard Horne",
+   "r": "Violent local criminal",
+   "a": 34,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     34,
+     "Is introduced through his activities at the Roadhouse."
+    ],
+    [
+     35,
+     "Causes a fatal traffic accident and flees."
+    ],
+    [
+     39,
+     "Threatens members of his own family."
+    ],
+    [
+     45,
+     "Is revealed as Mr. C's son and dies while testing coordinates."
+    ]
+   ],
+   "dead": 45
+  },
+  {
+   "id": "ray",
+   "n": "Ray Monroe",
+   "r": "Criminal associate",
+   "a": 31,
+   "x": 525,
+   "y": 1348,
+   "f": [
+    [
+     31,
+     "Works within the network associated with Mr. C."
+    ],
+    [
+     37,
+     "Attempts to kill Mr. C."
+    ],
+    [
+     42,
+     "Provides information about coordinates before being killed by Mr. C."
+    ]
+   ],
+   "dead": 42
+  },
+  {
+   "id": "freddie",
+   "n": "Freddie Sykes",
+   "r": "British security worker",
+   "a": 43,
+   "x": -434,
+   "y": 50,
+   "f": [
+    [
+     43,
+     "Tells James about an instruction that led him to a distinctive glove."
+    ],
+    [
+     43,
+     "Works alongside James at the Great Northern."
+    ],
+    [
+     46,
+     "Uses the glove to destroy the orb associated with BOB."
+    ]
+   ]
+  },
+  {
+   "id": "becky",
+   "n": "Becky Burnett",
+   "r": "Shelly's daughter",
+   "a": 34,
+   "x": 1468,
+   "y": 162,
+   "f": [
+    [
+     34,
+     "Is the daughter of Shelly and Bobby."
+    ],
+    [
+     34,
+     "Is married to Steven Burnett."
+    ],
+    [
+     39,
+     "Experiences difficulties associated with her troubled marriage."
+    ]
+   ]
+  },
+  {
+   "id": "carrie",
+   "n": "Carrie Page",
+   "r": "Odessa resident",
+   "a": 47,
+   "x": -40,
+   "y": 1182,
+   "f": [
+    [
+     47,
+     "Resembles Laura Palmer but introduces herself by another name."
+    ],
+    [
+     47,
+     "Agrees to travel with Cooper to Twin Peaks."
+    ],
+    [
+     47,
+     "Reacts with a scream outside the Palmer house, leaving her identity unresolved."
+    ]
+   ],
+   "main": true
+  }
+ ],
+ "links": [
+  [
+   "cooper",
+   "laura",
+   0
+  ],
+  [
+   "cooper",
+   "truman",
+   0
+  ],
+  [
+   "truman",
+   "hawk",
+   0
+  ],
+  [
+   "truman",
+   "andy",
+   0
+  ],
+  [
+   "truman",
+   "lucy",
+   0
+  ],
+  [
+   "laura",
+   "leland",
+   0
+  ],
+  [
+   "laura",
+   "sarah",
+   0
+  ],
+  [
+   "leland",
+   "sarah",
+   0
+  ],
+  [
+   "laura",
+   "donna",
+   0
+  ],
+  [
+   "laura",
+   "james",
+   0
+  ],
+  [
+   "laura",
+   "bobby",
+   0
+  ],
+  [
+   "laura",
+   "ronette",
+   0
+  ],
+  [
+   "laura",
+   "jacoby",
+   0
+  ],
+  [
+   "pete",
+   "laura",
+   0
+  ],
+  [
+   "pete",
+   "catherine",
+   0
+  ],
+  [
+   "pete",
+   "josie",
+   0
+  ],
+  [
+   "cooper",
+   "diane",
+   0
+  ],
+  [
+   "cooper",
+   "audrey",
+   1
+  ],
+  [
+   "ben",
+   "audrey",
+   1
+  ],
+  [
+   "james",
+   "donna",
+   1
+  ],
+  [
+   "james",
+   "ed",
+   1
+  ],
+  [
+   "bobby",
+   "shelly",
+   1
+  ],
+  [
+   "shelly",
+   "leo",
+   1
+  ],
+  [
+   "ed",
+   "norma",
+   1
+  ],
+  [
+   "ed",
+   "nadine",
+   1
+  ],
+  [
+   "cooper",
+   "log-lady",
+   1
+  ],
+  [
+   "ben",
+   "jerry",
+   2
+  ],
+  [
+   "cooper",
+   "bob",
+   2
+  ],
+  [
+   "cooper",
+   "arm",
+   2
+  ],
+  [
+   "cooper",
+   "albert",
+   2
+  ],
+  [
+   "maddy",
+   "laura",
+   3
+  ],
+  [
+   "maddy",
+   "leland",
+   3
+  ],
+  [
+   "maddy",
+   "sarah",
+   3
+  ],
+  [
+   "cooper",
+   "gerard",
+   4
+  ],
+  [
+   "cooper",
+   "jacoby",
+   4
+  ],
+  [
+   "cooper",
+   "gordon",
+   4
+  ],
+  [
+   "truman",
+   "josie",
+   4
+  ],
+  [
+   "laura",
+   "jacques",
+   4
+  ],
+  [
+   "leo",
+   "jacques",
+   5
+  ],
+  [
+   "cooper",
+   "jacques",
+   5
+  ],
+  [
+   "maddy",
+   "donna",
+   6
+  ],
+  [
+   "maddy",
+   "james",
+   6
+  ],
+  [
+   "leland",
+   "jacques",
+   7
+  ],
+  [
+   "cooper",
+   "fireman",
+   8
+  ],
+  [
+   "andy",
+   "lucy",
+   8
+  ],
+  [
+   "ronette",
+   "bob",
+   9
+  ],
+  [
+   "cooper",
+   "briggs",
+   9
+  ],
+  [
+   "briggs",
+   "bobby",
+   9
+  ],
+  [
+   "maddy",
+   "bob",
+   9
+  ],
+  [
+   "donna",
+   "harold",
+   10
+  ],
+  [
+   "laura",
+   "harold",
+   10
+  ],
+  [
+   "jean",
+   "jacques",
+   10
+  ],
+  [
+   "jean",
+   "audrey",
+   10
+  ],
+  [
+   "jean",
+   "ben",
+   11
+  ],
+  [
+   "cooper",
+   "jean",
+   12
+  ],
+  [
+   "gerard",
+   "bob",
+   13
+  ],
+  [
+   "cooper",
+   "ben",
+   14
+  ],
+  [
+   "leland",
+   "bob",
+   14
+  ],
+  [
+   "cooper",
+   "leland",
+   16
+  ],
+  [
+   "cooper",
+   "earle",
+   18
+  ],
+  [
+   "josie",
+   "andrew",
+   18
+  ],
+  [
+   "catherine",
+   "andrew",
+   18
+  ],
+  [
+   "earle",
+   "leo",
+   21
+  ],
+  [
+   "cooper",
+   "caroline",
+   21
+  ],
+  [
+   "earle",
+   "caroline",
+   21
+  ],
+  [
+   "josie",
+   "eckhardt",
+   22
+  ],
+  [
+   "cooper",
+   "annie",
+   24
+  ],
+  [
+   "norma",
+   "annie",
+   24
+  ],
+  [
+   "briggs",
+   "log-lady",
+   24
+  ],
+  [
+   "briggs",
+   "earle",
+   25
+  ],
+  [
+   "ben",
+   "donna",
+   26
+  ],
+  [
+   "earle",
+   "annie",
+   28
+  ],
+  [
+   "cooper",
+   "mr-c",
+   29
+  ],
+  [
+   "mr-c",
+   "bob",
+   29
+  ],
+  [
+   "pete",
+   "andrew",
+   29
+  ],
+  [
+   "frank",
+   "hawk",
+   30
+  ],
+  [
+   "frank",
+   "truman",
+   30
+  ],
+  [
+   "hawk",
+   "log-lady",
+   30
+  ],
+  [
+   "cooper",
+   "dougie",
+   32
+  ],
+  [
+   "cooper",
+   "naido",
+   32
+  ],
+  [
+   "gerard",
+   "dougie",
+   32
+  ],
+  [
+   "cooper",
+   "janey",
+   33
+  ],
+  [
+   "dougie",
+   "janey",
+   33
+  ],
+  [
+   "janey",
+   "sonny",
+   33
+  ],
+  [
+   "dougie",
+   "sonny",
+   33
+  ],
+  [
+   "cooper",
+   "sonny",
+   33
+  ],
+  [
+   "gordon",
+   "tammy",
+   33
+  ],
+  [
+   "albert",
+   "tammy",
+   33
+  ],
+  [
+   "gordon",
+   "mr-c",
+   33
+  ],
+  [
+   "albert",
+   "mr-c",
+   33
+  ],
+  [
+   "bobby",
+   "becky",
+   34
+  ],
+  [
+   "shelly",
+   "becky",
+   34
+  ],
+  [
+   "mr-c",
+   "ray",
+   37
+  ],
+  [
+   "fireman",
+   "laura",
+   37
+  ],
+  [
+   "ben",
+   "richard",
+   39
+  ],
+  [
+   "audrey",
+   "richard",
+   45
+  ],
+  [
+   "diane",
+   "tammy",
+   41
+  ],
+  [
+   "albert",
+   "diane",
+   41
+  ],
+  [
+   "andy",
+   "fireman",
+   43
+  ],
+  [
+   "andy",
+   "naido",
+   43
+  ],
+  [
+   "james",
+   "freddie",
+   43
+  ],
+  [
+   "mr-c",
+   "richard",
+   45
+  ],
+  [
+   "diane",
+   "naido",
+   46
+  ],
+  [
+   "freddie",
+   "bob",
+   46
+  ],
+  [
+   "cooper",
+   "carrie",
+   47
+  ],
+  [
+   "carrie",
+   "laura",
+   47
+  ]
+ ],
+ "couples": [
+  [
+   "leland",
+   "sarah",
+   0,
+   16
+  ],
+  [
+   "laura",
+   "bobby",
+   0,
+   0
+  ],
+  [
+   "laura",
+   "james",
+   0,
+   0
+  ],
+  [
+   "shelly",
+   "leo",
+   1
+  ],
+  [
+   "bobby",
+   "shelly",
+   1
+  ],
+  [
+   "james",
+   "donna",
+   1
+  ],
+  [
+   "pete",
+   "catherine",
+   0
+  ],
+  [
+   "truman",
+   "josie",
+   4,
+   23
+  ],
+  [
+   "ed",
+   "nadine",
+   1,
+   44
+  ],
+  [
+   "earle",
+   "caroline",
+   21,
+   21
+  ],
+  [
+   "cooper",
+   "caroline",
+   21,
+   21
+  ],
+  [
+   "cooper",
+   "annie",
+   26,
+   29
+  ],
+  [
+   "dougie",
+   "janey",
+   33
+  ],
+  [
+   "ed",
+   "norma",
+   44
+  ]
+ ],
+ "kids": [
+  [
+   "leland",
+   "laura",
+   0
+  ],
+  [
+   "sarah",
+   "laura",
+   0
+  ],
+  [
+   "ben",
+   "audrey",
+   1
+  ],
+  [
+   "briggs",
+   "bobby",
+   9
+  ],
+  [
+   "bobby",
+   "becky",
+   34
+  ],
+  [
+   "shelly",
+   "becky",
+   34
+  ],
+  [
+   "dougie",
+   "sonny",
+   33
+  ],
+  [
+   "janey",
+   "sonny",
+   33
+  ],
+  [
+   "mr-c",
+   "richard",
+   45
+  ]
+ ]
+}

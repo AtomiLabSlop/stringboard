@@ -1,0 +1,3929 @@
+{
+ "id": "got",
+ "title": "Game of Thrones",
+ "type": "series",
+ "background": "assets/bg/got.webp",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 101,
+   "title": "Winter Is Coming",
+   "text": "Ned Stark welcomes King Robert to Winterfell and is asked to become his Hand. Bran witnesses a secret involving the queen and her brother, while Daenerys is married to Khal Drogo across the sea.",
+   "kw": [
+    "Winterfell",
+    "Robert",
+    "Ned",
+    "Bran",
+    "Daenerys",
+    "Drogo",
+    "Jaime"
+   ]
+  },
+  {
+   "ch": 102,
+   "title": "The Kingsroad",
+   "text": "The royal party leaves Winterfell, and a dispute involving Joffrey has tragic consequences for the Stark children and their wolves. Catelyn begins investigating the attempt on Bran's life.",
+   "kw": [
+    "Kingsroad",
+    "Arya",
+    "Sansa",
+    "Joffrey",
+    "Catelyn",
+    "Bran",
+    "direwolves"
+   ]
+  },
+  {
+   "ch": 103,
+   "title": "Lord Snow",
+   "text": "Ned arrives at court and discovers the Crown's financial difficulties. Jon struggles to adjust to the Night's Watch, while Arya starts sword lessons with Syrio Forel.",
+   "kw": [
+    "King's Landing",
+    "Ned",
+    "Jon",
+    "Wall",
+    "Arya",
+    "Syrio",
+    "council"
+   ]
+  },
+  {
+   "ch": 104,
+   "title": "Cripples, Bastards, and Broken Things",
+   "text": "Ned follows clues about Jon Arryn's death, including a visit to a young blacksmith. Catelyn encounters Tyrion at an inn and takes him prisoner.",
+   "kw": [
+    "Ned",
+    "Gendry",
+    "Jon Arryn",
+    "Catelyn",
+    "Tyrion",
+    "Samwell"
+   ]
+  },
+  {
+   "ch": 105,
+   "title": "The Wolf and the Lion",
+   "text": "Ned opposes Robert's plan to kill Daenerys and resigns as Hand. Catelyn reaches the Vale with Tyrion, and Jaime confronts Ned over Tyrion's capture.",
+   "kw": [
+    "Ned",
+    "Robert",
+    "Jaime",
+    "Tyrion",
+    "Lysa",
+    "Vale",
+    "Daenerys"
+   ]
+  },
+  {
+   "ch": 106,
+   "title": "A Golden Crown",
+   "text": "Tyrion wins freedom through a trial by combat, while Ned issues judgment against Gregor Clegane. Viserys threatens Daenerys and is killed by Drogo.",
+   "kw": [
+    "Tyrion",
+    "Bronn",
+    "Viserys",
+    "Drogo",
+    "Daenerys",
+    "Gregor"
+   ]
+  },
+  {
+   "ch": 107,
+   "title": "You Win or You Die",
+   "text": "Ned confronts Cersei with his discovery about her children's parentage. Robert dies after a hunting injury, and Ned's attempt to enforce the succession fails when Littlefinger betrays him.",
+   "kw": [
+    "Robert",
+    "Ned",
+    "Cersei",
+    "Joffrey",
+    "Littlefinger",
+    "succession"
+   ]
+  },
+  {
+   "ch": 108,
+   "title": "The Pointy End",
+   "text": "Arya escapes the royal household as the Lannisters consolidate power. Robb calls his bannermen, and Jon confronts an undead threat at Castle Black.",
+   "kw": [
+    "Arya",
+    "Robb",
+    "Sansa",
+    "Jon",
+    "Castle Black",
+    "Lannisters"
+   ]
+  },
+  {
+   "ch": 109,
+   "title": "Baelor",
+   "text": "Robb gains the support of House Frey and captures Jaime in battle. Ned agrees to confess treason in hopes of protecting his family, but Joffrey orders his execution.",
+   "kw": [
+    "Robb",
+    "Jaime",
+    "Walder Frey",
+    "Ned",
+    "Joffrey",
+    "Arya",
+    "Baelor"
+   ]
+  },
+  {
+   "ch": 110,
+   "title": "Fire and Blood",
+   "text": "The North proclaims Robb its king as the surviving Starks face an uncertain future. Daenerys loses Drogo and enters his funeral pyre, emerging with three living dragons.",
+   "kw": [
+    "Robb",
+    "Daenerys",
+    "Drogo",
+    "dragons",
+    "Arya",
+    "Tyrion",
+    "North"
+   ]
+  },
+  {
+   "ch": 201,
+   "title": "The North Remembers",
+   "text": "Tyrion arrives to act as Hand while Joffrey's rule grows increasingly cruel. Stannis advances his claim with Melisandre's support, and the Night's Watch reaches Craster's Keep.",
+   "kw": [
+    "Tyrion",
+    "Stannis",
+    "Melisandre",
+    "Joffrey",
+    "Craster",
+    "Dragonstone"
+   ]
+  },
+  {
+   "ch": 202,
+   "title": "The Night Lands",
+   "text": "Theon returns to the Iron Islands and finds his father unimpressed by his allegiance to Robb. Arya travels north in disguise while Jon becomes suspicious of Craster.",
+   "kw": [
+    "Theon",
+    "Balon",
+    "Yara",
+    "Arya",
+    "Gendry",
+    "Craster"
+   ]
+  },
+  {
+   "ch": 203,
+   "title": "What Is Dead May Never Die",
+   "text": "Tyrion tests the loyalty of the small council, and Theon chooses his birth family over the Starks. Catelyn meets Renly and Brienne, while Arya's traveling party is attacked.",
+   "kw": [
+    "Tyrion",
+    "Theon",
+    "Renly",
+    "Brienne",
+    "Catelyn",
+    "Arya"
+   ]
+  },
+  {
+   "ch": 204,
+   "title": "Garden of Bones",
+   "text": "Arya reaches Harrenhal and encounters Tywin Lannister. Daenerys seeks entry to Qarth, and Davos witnesses a disturbing manifestation of Melisandre's power.",
+   "kw": [
+    "Arya",
+    "Tywin",
+    "Harrenhal",
+    "Qarth",
+    "Melisandre",
+    "Davos"
+   ]
+  },
+  {
+   "ch": 205,
+   "title": "The Ghost of Harrenhal",
+   "text": "Renly dies during his meeting with Catelyn and Brienne, forcing both women to flee. Arya gains an unusual ally in Jaqen H'ghar, and Tyrion prepares the capital's defenses.",
+   "kw": [
+    "Renly",
+    "Brienne",
+    "Catelyn",
+    "Jaqen",
+    "Tyrion",
+    "wildfire"
+   ]
+  },
+  {
+   "ch": 206,
+   "title": "The Old Gods and the New",
+   "text": "Theon takes Winterfell, and Bran is forced to surrender. Jon encounters Ygritte beyond the Wall, while Daenerys discovers her dragons have been stolen.",
+   "kw": [
+    "Theon",
+    "Winterfell",
+    "Bran",
+    "Jon",
+    "Ygritte",
+    "Daenerys"
+   ]
+  },
+  {
+   "ch": 207,
+   "title": "A Man Without Honor",
+   "text": "Theon attempts to conceal the escape of Bran and Rickon. Jaime engineers an escape attempt, and Daenerys learns who is responsible for taking her dragons.",
+   "kw": [
+    "Theon",
+    "Bran",
+    "Rickon",
+    "Jaime",
+    "Daenerys",
+    "Qarth"
+   ]
+  },
+  {
+   "ch": 208,
+   "title": "The Prince of Winterfell",
+   "text": "Yara challenges Theon's decision to hold Winterfell. Catelyn releases Jaime into Brienne's custody, and Tyrion continues preparing for Stannis's arrival.",
+   "kw": [
+    "Yara",
+    "Theon",
+    "Catelyn",
+    "Jaime",
+    "Brienne",
+    "Tyrion"
+   ]
+  },
+  {
+   "ch": 209,
+   "title": "Blackwater",
+   "text": "Stannis attacks King's Landing, where Tyrion leads its defense with an unconventional plan. Lannister and Tyrell reinforcements ultimately save the capital.",
+   "kw": [
+    "Stannis",
+    "Tyrion",
+    "Davos",
+    "Cersei",
+    "Tywin",
+    "Blackwater"
+   ]
+  },
+  {
+   "ch": 210,
+   "title": "Valar Morghulis",
+   "text": "Daenerys retrieves her dragons and leaves Qarth's conspirators behind. Arya escapes Harrenhal, while Jon is taken toward the wildling leadership and Sam encounters a terrifying army.",
+   "kw": [
+    "Daenerys",
+    "Arya",
+    "Jaqen",
+    "Jon",
+    "Sam",
+    "dragons"
+   ]
+  },
+  {
+   "ch": 301,
+   "title": "Valar Dohaeris",
+   "text": "Jon meets Mance Rayder and seeks acceptance among the wildlings. Daenerys considers purchasing the Unsullied in Astapor, while Tyrion finds his position at court diminished.",
+   "kw": [
+    "Jon",
+    "Mance",
+    "Daenerys",
+    "Astapor",
+    "Unsullied",
+    "Tyrion"
+   ]
+  },
+  {
+   "ch": 302,
+   "title": "Dark Wings, Dark Words",
+   "text": "Bran meets Jojen and Meera Reed, who help explain his unusual dreams. Arya encounters the Brotherhood Without Banners, and Brienne's journey with Jaime becomes increasingly dangerous.",
+   "kw": [
+    "Bran",
+    "Jojen",
+    "Meera",
+    "Arya",
+    "Brotherhood",
+    "Jaime"
+   ]
+  },
+  {
+   "ch": 303,
+   "title": "Walk of Punishment",
+   "text": "Robb attends his grandfather's funeral and deals with disagreements among his supporters. Jaime intervenes to protect Brienne but suffers a devastating injury at the hands of his captors.",
+   "kw": [
+    "Robb",
+    "Edmure",
+    "Jaime",
+    "Brienne",
+    "Locke",
+    "Riverrun"
+   ]
+  },
+  {
+   "ch": 304,
+   "title": "And Now His Watch Is Ended",
+   "text": "Daenerys turns a transaction for the Unsullied into the liberation of Astapor's enslaved soldiers. A revolt at Craster's Keep leaves the Night's Watch divided and Sam fleeing with Gilly.",
+   "kw": [
+    "Daenerys",
+    "Unsullied",
+    "Grey Worm",
+    "Astapor",
+    "Sam",
+    "Gilly"
+   ]
+  },
+  {
+   "ch": 305,
+   "title": "Kissed by Fire",
+   "text": "Jaime tells Brienne the circumstances behind his killing of the Mad King. Jon and Ygritte grow closer, while the Lannisters arrange political marriages for Tyrion and Cersei.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Aerys",
+    "Jon",
+    "Ygritte",
+    "Tyrion"
+   ]
+  },
+  {
+   "ch": 306,
+   "title": "The Climb",
+   "text": "Jon and the wildlings undertake a perilous ascent of the Wall. Tywin's marriage plans and Littlefinger's maneuvering further reshape the balance of power at court.",
+   "kw": [
+    "Jon",
+    "Ygritte",
+    "Wall",
+    "Tywin",
+    "Littlefinger",
+    "Varys"
+   ]
+  },
+  {
+   "ch": 307,
+   "title": "The Bear and the Maiden Fair",
+   "text": "Jaime returns to Harrenhal to rescue Brienne from her captors. Daenerys approaches Yunkai, and Jon faces growing tensions between his loyalties and his relationship with Ygritte.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Harrenhal",
+    "Daenerys",
+    "Yunkai",
+    "Jon"
+   ]
+  },
+  {
+   "ch": 308,
+   "title": "Second Sons",
+   "text": "Tyrion and Sansa are married against their wishes. Daenerys gains the support of Daario Naharis, and Sam discovers an effective defense against a White Walker.",
+   "kw": [
+    "Tyrion",
+    "Sansa",
+    "Daario",
+    "Daenerys",
+    "Sam",
+    "dragonglass"
+   ]
+  },
+  {
+   "ch": 309,
+   "title": "The Rains of Castamere",
+   "text": "Robb and Catelyn attend Edmure's wedding at the Twins, where their hosts turn against them. The betrayal ends Robb's campaign as Jon abandons the wildling raiding party.",
+   "kw": [
+    "Robb",
+    "Catelyn",
+    "Talisa",
+    "Walder Frey",
+    "Roose Bolton",
+    "Jon"
+   ]
+  },
+  {
+   "ch": 310,
+   "title": "Mhysa",
+   "text": "The surviving Starks learn of the consequences of the wedding betrayal, and Arya continues traveling with Sandor. Daenerys is welcomed by the freed people of Yunkai.",
+   "kw": [
+    "Arya",
+    "Sandor",
+    "Sansa",
+    "Daenerys",
+    "Yunkai",
+    "Jon"
+   ]
+  },
+  {
+   "ch": 401,
+   "title": "Two Swords",
+   "text": "Tywin gives Jaime a new sword forged from Stark steel, and Oberyn Martell arrives in King's Landing. Arya and Sandor continue traveling through the Riverlands.",
+   "kw": [
+    "Tywin",
+    "Jaime",
+    "Oberyn",
+    "Arya",
+    "Sandor",
+    "Ice"
+   ]
+  },
+  {
+   "ch": 402,
+   "title": "The Lion and the Rose",
+   "text": "Joffrey marries Margaery Tyrell at an elaborate wedding. He dies suddenly during the celebration, and Cersei accuses Tyrion of murder.",
+   "kw": [
+    "Joffrey",
+    "Margaery",
+    "Tyrion",
+    "Cersei",
+    "wedding",
+    "poison"
+   ]
+  },
+  {
+   "ch": 403,
+   "title": "Breaker of Chains",
+   "text": "Sansa escapes King's Landing with Littlefinger's assistance. Daenerys arrives at Meereen, and the Night's Watch prepares to confront the rebels at Craster's Keep.",
+   "kw": [
+    "Sansa",
+    "Littlefinger",
+    "Daenerys",
+    "Meereen",
+    "Jon",
+    "Tyrion"
+   ]
+  },
+  {
+   "ch": 404,
+   "title": "Oathkeeper",
+   "text": "Jaime sends Brienne to find Sansa and gives her a Valyrian steel sword. Daenerys takes control of Meereen, while Jon prepares to deal with the mutineers.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Oathkeeper",
+    "Meereen",
+    "Jon",
+    "Sansa"
+   ]
+  },
+  {
+   "ch": 405,
+   "title": "First of His Name",
+   "text": "Tommen is crowned king as Cersei assesses the kingdom's alliances. Sansa reaches the Vale, and Jon leads an expedition against the mutineers at Craster's Keep.",
+   "kw": [
+    "Tommen",
+    "Cersei",
+    "Sansa",
+    "Lysa",
+    "Jon",
+    "Craster's Keep"
+   ]
+  },
+  {
+   "ch": 406,
+   "title": "The Laws of Gods and Men",
+   "text": "Tyrion faces trial for Joffrey's death and is devastated by Shae's testimony. Stannis and Davos seek financial support from the Iron Bank.",
+   "kw": [
+    "Tyrion",
+    "Shae",
+    "Tywin",
+    "Stannis",
+    "Davos",
+    "Iron Bank"
+   ]
+  },
+  {
+   "ch": 407,
+   "title": "Mockingbird",
+   "text": "Oberyn offers to defend Tyrion in a trial by combat. In the Vale, Littlefinger reveals the nature of his ambitions and kills Lysa after she threatens Sansa.",
+   "kw": [
+    "Oberyn",
+    "Tyrion",
+    "Sansa",
+    "Lysa",
+    "Littlefinger",
+    "Vale"
+   ]
+  },
+  {
+   "ch": 408,
+   "title": "The Mountain and the Viper",
+   "text": "Oberyn fights Gregor Clegane in Tyrion's trial, but his pursuit of a confession costs him victory and his life. Daenerys learns of Jorah's past espionage and banishes him.",
+   "kw": [
+    "Oberyn",
+    "Gregor",
+    "Tyrion",
+    "Jorah",
+    "Daenerys",
+    "trial"
+   ]
+  },
+  {
+   "ch": 409,
+   "title": "The Watchers on the Wall",
+   "text": "The Night's Watch defends Castle Black against Mance's forces and a wildling attack. Jon loses Ygritte during the fighting and decides to seek out Mance.",
+   "kw": [
+    "Jon",
+    "Ygritte",
+    "Sam",
+    "Castle Black",
+    "wildlings",
+    "Mance"
+   ]
+  },
+  {
+   "ch": 410,
+   "title": "The Children",
+   "text": "Stannis intervenes beyond the Wall, and Bran reaches the Three-Eyed Raven's sanctuary. Tyrion escapes with Jaime and Varys's help after killing Shae and Tywin, while Arya departs for Braavos.",
+   "kw": [
+    "Tyrion",
+    "Tywin",
+    "Shae",
+    "Bran",
+    "Arya",
+    "Stannis",
+    "Varys"
+   ]
+  },
+  {
+   "ch": 501,
+   "title": "The Wars to Come",
+   "text": "Cersei confronts a future without Tywin, while Tyrion and Varys discuss supporting Daenerys. Jon witnesses Stannis's judgment of Mance Rayder.",
+   "kw": [
+    "Cersei",
+    "Tyrion",
+    "Varys",
+    "Daenerys",
+    "Jon",
+    "Mance"
+   ]
+  },
+  {
+   "ch": 502,
+   "title": "The House of Black and White",
+   "text": "Arya reaches Braavos and seeks admission to a mysterious institution. Jon is elected Lord Commander, and Jaime prepares to travel to Dorne.",
+   "kw": [
+    "Arya",
+    "Braavos",
+    "Jaqen",
+    "Jon",
+    "Jaime",
+    "Dorne"
+   ]
+  },
+  {
+   "ch": 503,
+   "title": "High Sparrow",
+   "text": "Cersei approaches the leader of a religious movement while Margaery marries Tommen. Littlefinger brings Sansa to Winterfell as part of a proposed alliance with the Boltons.",
+   "kw": [
+    "Cersei",
+    "High Sparrow",
+    "Margaery",
+    "Tommen",
+    "Sansa",
+    "Ramsay"
+   ]
+  },
+  {
+   "ch": 504,
+   "title": "Sons of the Harpy",
+   "text": "The Faith gains authority in King's Landing, and Jaime and Bronn encounter opposition in Dorne. Barristan and Grey Worm are attacked by Meereen's insurgents.",
+   "kw": [
+    "Faith",
+    "Jaime",
+    "Bronn",
+    "Barristan",
+    "Grey Worm",
+    "Meereen"
+   ]
+  },
+  {
+   "ch": 505,
+   "title": "Kill the Boy",
+   "text": "Jon seeks an alliance with the wildlings despite opposition within the Watch. Daenerys reevaluates her rule in Meereen, while Sansa learns more about her position at Winterfell.",
+   "kw": [
+    "Jon",
+    "Tormund",
+    "Daenerys",
+    "Meereen",
+    "Sansa",
+    "Ramsay"
+   ]
+  },
+  {
+   "ch": 506,
+   "title": "Unbowed, Unbent, Unbroken",
+   "text": "Arya continues her training in Braavos, while the Faith imprisons Margaery. Sansa is married to Ramsay and experiences his cruelty at Winterfell.",
+   "kw": [
+    "Arya",
+    "Faith",
+    "Margaery",
+    "Sansa",
+    "Ramsay",
+    "Theon"
+   ]
+  },
+  {
+   "ch": 507,
+   "title": "The Gift",
+   "text": "Cersei's alliance with the Faith turns against her when she is arrested. Jorah brings Tyrion before Daenerys, and Jon leaves Castle Black to rescue wildlings.",
+   "kw": [
+    "Cersei",
+    "Faith",
+    "Jorah",
+    "Tyrion",
+    "Daenerys",
+    "Jon"
+   ]
+  },
+  {
+   "ch": 508,
+   "title": "Hardhome",
+   "text": "Jon and Tormund attempt to evacuate wildlings from Hardhome before an undead assault overwhelms the settlement. Tyrion offers advice to Daenerys, and Theon reveals a secret to Sansa.",
+   "kw": [
+    "Jon",
+    "Tormund",
+    "Hardhome",
+    "Night King",
+    "Tyrion",
+    "Sansa"
+   ]
+  },
+  {
+   "ch": 509,
+   "title": "The Dance of Dragons",
+   "text": "Stannis sacrifices Shireen in an attempt to reverse his army's fortunes. An attack at Meereen's fighting pits forces Daenerys to escape aboard Drogon.",
+   "kw": [
+    "Stannis",
+    "Shireen",
+    "Melisandre",
+    "Daenerys",
+    "Drogon",
+    "arena"
+   ]
+  },
+  {
+   "ch": 510,
+   "title": "Mother's Mercy",
+   "text": "Stannis's campaign collapses, Sansa and Theon escape Winterfell, and Cersei is subjected to public humiliation. Jon is betrayed by members of the Night's Watch, while Arya faces punishment for her actions in Braavos.",
+   "kw": [
+    "Stannis",
+    "Sansa",
+    "Theon",
+    "Cersei",
+    "Jon",
+    "Arya"
+   ]
+  },
+  {
+   "ch": 601,
+   "title": "The Red Woman",
+   "text": "Davos and a small group of loyal men protect Jon's body at Castle Black. Brienne finds Sansa and Theon, while Daenerys is brought before a Dothraki khal.",
+   "kw": [
+    "Davos",
+    "Jon",
+    "Brienne",
+    "Sansa",
+    "Theon",
+    "Daenerys",
+    "Melisandre"
+   ]
+  },
+  {
+   "ch": 602,
+   "title": "Home",
+   "text": "Bran observes the past under the guidance of the Three-Eyed Raven, and Ramsay seizes control of his family. Melisandre performs a ritual that restores Jon to life.",
+   "kw": [
+    "Bran",
+    "Three-Eyed Raven",
+    "Ramsay",
+    "Roose",
+    "Melisandre",
+    "Jon"
+   ]
+  },
+  {
+   "ch": 603,
+   "title": "Oathbreaker",
+   "text": "Jon punishes the conspirators responsible for his death and leaves his post. Bran witnesses a confrontation at the Tower of Joy, while Rickon is delivered to Ramsay.",
+   "kw": [
+    "Jon",
+    "Castle Black",
+    "Bran",
+    "Tower of Joy",
+    "Rickon",
+    "Ramsay"
+   ]
+  },
+  {
+   "ch": 604,
+   "title": "Book of the Stranger",
+   "text": "Sansa reunites with Jon and urges him to reclaim Winterfell. Daenerys turns her captivity in Vaes Dothrak into an opportunity to command the Dothraki.",
+   "kw": [
+    "Sansa",
+    "Jon",
+    "Daenerys",
+    "Vaes Dothrak",
+    "Dothraki",
+    "Ramsay"
+   ]
+  },
+  {
+   "ch": 605,
+   "title": "The Door",
+   "text": "Bran discovers the origin of the White Walkers and accidentally exposes the sanctuary to danger. Hodor sacrifices himself to protect Bran and Meera, revealing the source of his unusual speech.",
+   "kw": [
+    "Bran",
+    "Hodor",
+    "Meera",
+    "Three-Eyed Raven",
+    "Night King",
+    "Children"
+   ]
+  },
+  {
+   "ch": 606,
+   "title": "Blood of My Blood",
+   "text": "Bran and Meera receive unexpected help from Benjen Stark. Sam visits his family at Horn Hill, and Arya defies the expectations of her training.",
+   "kw": [
+    "Bran",
+    "Benjen",
+    "Meera",
+    "Sam",
+    "Gilly",
+    "Arya"
+   ]
+  },
+  {
+   "ch": 607,
+   "title": "The Broken Man",
+   "text": "Sandor is revealed to have survived and lives among a peaceful community. Jon and Sansa seek northern support, while Jaime attempts to resolve the siege of Riverrun.",
+   "kw": [
+    "Sandor",
+    "Ray",
+    "Jon",
+    "Sansa",
+    "Jaime",
+    "Riverrun"
+   ]
+  },
+  {
+   "ch": 608,
+   "title": "No One",
+   "text": "Jaime secures Riverrun, and Sandor encounters members of the Brotherhood. Arya survives the Waif's pursuit and declares her intention to return to Westeros.",
+   "kw": [
+    "Jaime",
+    "Edmure",
+    "Sandor",
+    "Brotherhood",
+    "Arya",
+    "Waif"
+   ]
+  },
+  {
+   "ch": 609,
+   "title": "Battle of the Bastards",
+   "text": "Jon and Sansa confront Ramsay for control of Winterfell and prevail with assistance from the Vale. Daenerys defeats the forces attacking Meereen and negotiates with Yara and Theon.",
+   "kw": [
+    "Jon",
+    "Sansa",
+    "Ramsay",
+    "Winterfell",
+    "Daenerys",
+    "Yara"
+   ]
+  },
+  {
+   "ch": 610,
+   "title": "The Winds of Winter",
+   "text": "Cersei destroys her enemies at the Great Sept and claims the throne after Tommen's death. Bran discovers the circumstances of Jon's birth, and Daenerys departs for Westeros.",
+   "kw": [
+    "Cersei",
+    "Tommen",
+    "Margaery",
+    "Bran",
+    "Lyanna",
+    "Jon",
+    "Daenerys"
+   ]
+  },
+  {
+   "ch": 701,
+   "title": "Dragonstone",
+   "text": "Arya takes revenge on House Frey and continues toward King's Landing. Jon organizes the North's defenses, while Daenerys arrives at Dragonstone.",
+   "kw": [
+    "Arya",
+    "Freys",
+    "Jon",
+    "Sansa",
+    "Daenerys",
+    "Dragonstone"
+   ]
+  },
+  {
+   "ch": 702,
+   "title": "Stormborn",
+   "text": "Daenerys consults her allies and summons Jon to Dragonstone. Euron strikes Yara's fleet, and Arya changes course after learning that her family has regained Winterfell.",
+   "kw": [
+    "Daenerys",
+    "Jon",
+    "Euron",
+    "Yara",
+    "Theon",
+    "Arya"
+   ]
+  },
+  {
+   "ch": 703,
+   "title": "The Queen's Justice",
+   "text": "Jon meets Daenerys and requests help against the undead. Cersei gains an advantage in the war, while Olenna reveals her role in Joffrey's death to Jaime.",
+   "kw": [
+    "Jon",
+    "Daenerys",
+    "Cersei",
+    "Jaime",
+    "Olenna",
+    "Highgarden"
+   ]
+  },
+  {
+   "ch": 704,
+   "title": "The Spoils of War",
+   "text": "Arya returns to Winterfell and reunites with her siblings. Daenerys attacks a Lannister army, demonstrating the destructive power of her dragons in Westeros.",
+   "kw": [
+    "Arya",
+    "Sansa",
+    "Bran",
+    "Daenerys",
+    "Jaime",
+    "Drogon"
+   ]
+  },
+  {
+   "ch": 705,
+   "title": "Eastwatch",
+   "text": "Jon organizes an expedition beyond the Wall to prove the undead threat to the southern rulers. Gendry returns, while tension grows between Sansa and Arya at Winterfell.",
+   "kw": [
+    "Jon",
+    "Gendry",
+    "Eastwatch",
+    "Daenerys",
+    "Sansa",
+    "Arya"
+   ]
+  },
+  {
+   "ch": 706,
+   "title": "Beyond the Wall",
+   "text": "Jon's expedition becomes trapped by the undead, requiring Daenerys to intervene. The Night King kills Viserion and raises the dragon as an undead creature.",
+   "kw": [
+    "Jon",
+    "Daenerys",
+    "Viserion",
+    "Night King",
+    "Tormund",
+    "Jorah"
+   ]
+  },
+  {
+   "ch": 707,
+   "title": "The Dragon and the Wolf",
+   "text": "The rival rulers meet to discuss the undead threat, while Sansa and Arya expose Littlefinger's crimes. Bran and Sam clarify Jon's parentage and the Night King breaches the Wall.",
+   "kw": [
+    "Jon",
+    "Daenerys",
+    "Cersei",
+    "Littlefinger",
+    "Bran",
+    "Sam",
+    "Wall"
+   ]
+  },
+  {
+   "ch": 801,
+   "title": "Winterfell",
+   "text": "Daenerys arrives at Winterfell with her allies, where the northern leaders prepare for the approaching dead. Sam tells Jon the truth about his parentage.",
+   "kw": [
+    "Daenerys",
+    "Jon",
+    "Sam",
+    "Winterfell",
+    "Sansa",
+    "Bran"
+   ]
+  },
+  {
+   "ch": 802,
+   "title": "A Knight of the Seven Kingdoms",
+   "text": "The defenders spend their final hours preparing for battle and reconciling old disagreements. Jaime knights Brienne, and Jon reveals his parentage to Daenerys.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Jon",
+    "Daenerys",
+    "Winterfell",
+    "Arya"
+   ]
+  },
+  {
+   "ch": 803,
+   "title": "The Long Night",
+   "text": "The living defend Winterfell against the Night King's army and suffer severe losses. Arya kills the Night King, ending the immediate supernatural threat.",
+   "kw": [
+    "Winterfell",
+    "Arya",
+    "Night King",
+    "Theon",
+    "Jorah",
+    "Melisandre"
+   ]
+  },
+  {
+   "ch": 804,
+   "title": "The Last of the Starks",
+   "text": "The survivors mourn their dead before returning to the struggle for the throne. Daenerys loses Rhaegal and Missandei as the confrontation with Cersei intensifies.",
+   "kw": [
+    "Daenerys",
+    "Jon",
+    "Missandei",
+    "Rhaegal",
+    "Cersei",
+    "Euron"
+   ]
+  },
+  {
+   "ch": 805,
+   "title": "The Bells",
+   "text": "Daenerys attacks King's Landing and continues destroying the city after its surrender. Cersei and Jaime die together beneath the Red Keep, while Arya witnesses the devastation.",
+   "kw": [
+    "Daenerys",
+    "King's Landing",
+    "Cersei",
+    "Jaime",
+    "Arya",
+    "Sandor"
+   ]
+  },
+  {
+   "ch": 806,
+   "title": "The Iron Throne",
+   "text": "Jon kills Daenerys after confronting the consequences of her conquest. The assembled nobles choose Bran as king, Sansa leads an independent North, and Jon and Arya begin separate journeys.",
+   "kw": [
+    "Jon",
+    "Daenerys",
+    "Bran",
+    "Sansa",
+    "Arya",
+    "Tyrion",
+    "council"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "ned",
+   "n": "Eddard Stark",
+   "r": "Lord of Winterfell",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Rules Winterfell and is married to Catelyn."
+    ],
+    [
+     0,
+     "Is asked to serve as Robert's Hand."
+    ],
+    [
+     6,
+     "Discovers that Cersei's children are Jaime's."
+    ],
+    [
+     6,
+     "Is betrayed by Littlefinger."
+    ],
+    [
+     8,
+     "Is executed on Joffrey's orders."
+    ],
+    [
+     59,
+     "Was entrusted with Lyanna's newborn son."
+    ]
+   ],
+   "main": true,
+   "dead": 8
+  },
+  {
+   "id": "cat",
+   "n": "Catelyn Stark",
+   "r": "Lady of Winterfell",
+   "a": 0,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     0,
+     "Is Ned's wife and mother of five Stark children."
+    ],
+    [
+     1,
+     "Investigates an attempt on Bran's life."
+    ],
+    [
+     3,
+     "Captures Tyrion."
+    ],
+    [
+     17,
+     "Releases Jaime in hopes of recovering her daughters."
+    ],
+    [
+     28,
+     "Is killed at the Twins alongside Robb."
+    ]
+   ],
+   "main": true,
+   "dead": 28
+  },
+  {
+   "id": "robb",
+   "n": "Robb Stark",
+   "r": "Stark heir",
+   "a": 0,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     0,
+     "Is Ned and Catelyn's eldest son."
+    ],
+    [
+     7,
+     "Calls the northern bannermen."
+    ],
+    [
+     9,
+     "Is proclaimed King in the North."
+    ],
+    [
+     17,
+     "Falls in love with Talisa."
+    ],
+    [
+     19,
+     "Marries Talisa."
+    ],
+    [
+     28,
+     "Is betrayed and killed at the Twins."
+    ]
+   ],
+   "main": true,
+   "dead": 28
+  },
+  {
+   "id": "sansa",
+   "n": "Sansa Stark",
+   "r": "Stark daughter",
+   "a": 0,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     0,
+     "Is Ned and Catelyn's eldest daughter."
+    ],
+    [
+     8,
+     "Witnesses Ned's execution."
+    ],
+    [
+     27,
+     "Is forced to marry Tyrion."
+    ],
+    [
+     32,
+     "Escapes King's Landing with Littlefinger."
+    ],
+    [
+     45,
+     "Is forced to marry Ramsay."
+    ],
+    [
+     50,
+     "Escapes with Theon and receives Brienne's protection."
+    ],
+    [
+     66,
+     "Participates in Littlefinger's trial."
+    ],
+    [
+     72,
+     "Becomes Queen in the North."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "arya",
+   "n": "Arya Stark",
+   "r": "Stark daughter",
+   "a": 0,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     0,
+     "Is Ned and Catelyn's younger daughter."
+    ],
+    [
+     2,
+     "Begins studying swordsmanship with Syrio."
+    ],
+    [
+     8,
+     "Escapes King's Landing disguised as a boy."
+    ],
+    [
+     14,
+     "Receives Jaqen's assistance at Harrenhal."
+    ],
+    [
+     41,
+     "Seeks training in Braavos."
+    ],
+    [
+     57,
+     "Rejects the identity demanded by her training."
+    ],
+    [
+     69,
+     "Kills the Night King."
+    ],
+    [
+     72,
+     "Leaves to explore west of Westeros."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bran",
+   "n": "Bran Stark",
+   "r": "Stark son",
+   "a": 0,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     0,
+     "Is pushed from a tower after seeing Jaime and Cersei together."
+    ],
+    [
+     1,
+     "Survives but loses the use of his legs."
+    ],
+    [
+     21,
+     "Meets Jojen and Meera."
+    ],
+    [
+     39,
+     "Reaches the Three-Eyed Raven."
+    ],
+    [
+     54,
+     "Learns the origin of Hodor's condition."
+    ],
+    [
+     66,
+     "Confirms Jon's parentage with Sam's help."
+    ],
+    [
+     72,
+     "Is chosen as king."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "rickon",
+   "n": "Rickon Stark",
+   "r": "Stark son",
+   "a": 0,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     0,
+     "Is Ned and Catelyn's youngest son."
+    ],
+    [
+     15,
+     "Escapes Theon's control of Winterfell."
+    ],
+    [
+     28,
+     "Separates from Bran under Osha's protection."
+    ],
+    [
+     52,
+     "Is delivered to Ramsay."
+    ],
+    [
+     58,
+     "Is killed before the battle for Winterfell."
+    ]
+   ],
+   "dead": 58
+  },
+  {
+   "id": "jon",
+   "n": "Jon Snow",
+   "r": "Stark household member",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Is raised at Winterfell as Ned's illegitimate son."
+    ],
+    [
+     2,
+     "Joins the Night's Watch."
+    ],
+    [
+     24,
+     "Becomes romantically involved with Ygritte."
+    ],
+    [
+     41,
+     "Is elected Lord Commander."
+    ],
+    [
+     49,
+     "Is killed by mutineers."
+    ],
+    [
+     51,
+     "Is restored to life by Melisandre."
+    ],
+    [
+     67,
+     "Learns his parents were Rhaegar and Lyanna."
+    ],
+    [
+     72,
+     "Kills Daenerys and returns north."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     67,
+     "Jon Snow (Aegon Targaryen)"
+    ]
+   ]
+  },
+  {
+   "id": "robert",
+   "n": "Robert Baratheon",
+   "r": "King of Westeros",
+   "a": 0,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     0,
+     "Is king and Ned's old friend."
+    ],
+    [
+     0,
+     "Is married to Cersei."
+    ],
+    [
+     4,
+     "Demands action against Daenerys."
+    ],
+    [
+     6,
+     "Dies after a hunting injury."
+    ]
+   ],
+   "main": true,
+   "dead": 6
+  },
+  {
+   "id": "cersei",
+   "n": "Cersei Lannister",
+   "r": "Queen of Westeros",
+   "a": 0,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     0,
+     "Is Robert's wife and Jaime's twin."
+    ],
+    [
+     0,
+     "Is secretly intimate with Jaime."
+    ],
+    [
+     6,
+     "Confirms Jaime fathered her children."
+    ],
+    [
+     31,
+     "Accuses Tyrion of murdering Joffrey."
+    ],
+    [
+     49,
+     "Is forced to perform a public penance."
+    ],
+    [
+     59,
+     "Destroys the Great Sept and takes the throne."
+    ],
+    [
+     71,
+     "Dies with Jaime beneath the Red Keep."
+    ]
+   ],
+   "main": true,
+   "dead": 71
+  },
+  {
+   "id": "jaime",
+   "n": "Jaime Lannister",
+   "r": "Kingsguard knight",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Is Cersei's twin and lover."
+    ],
+    [
+     0,
+     "Pushes Bran from a tower."
+    ],
+    [
+     8,
+     "Is captured by Robb's forces."
+    ],
+    [
+     22,
+     "Loses his sword hand."
+    ],
+    [
+     24,
+     "Explains his killing of Aerys to Brienne."
+    ],
+    [
+     33,
+     "Sends Brienne to find Sansa."
+    ],
+    [
+     68,
+     "Knights Brienne."
+    ],
+    [
+     71,
+     "Returns to Cersei and dies alongside her."
+    ]
+   ],
+   "main": true,
+   "dead": 71
+  },
+  {
+   "id": "tyrion",
+   "n": "Tyrion Lannister",
+   "r": "Lannister nobleman",
+   "a": 0,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     0,
+     "Is the younger brother of Jaime and Cersei."
+    ],
+    [
+     3,
+     "Is captured by Catelyn."
+    ],
+    [
+     10,
+     "Becomes acting Hand of the King."
+    ],
+    [
+     27,
+     "Is married to Sansa against their wishes."
+    ],
+    [
+     35,
+     "Is tried for Joffrey's death."
+    ],
+    [
+     39,
+     "Kills Shae and Tywin before escaping."
+    ],
+    [
+     46,
+     "Meets Daenerys."
+    ],
+    [
+     72,
+     "Becomes Bran's Hand."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "joffrey",
+   "n": "Joffrey Baratheon",
+   "r": "Royal prince",
+   "a": 0,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     0,
+     "Is publicly recognized as Robert and Cersei's eldest son."
+    ],
+    [
+     6,
+     "Is revealed to be Jaime's biological son."
+    ],
+    [
+     8,
+     "Orders Ned's execution."
+    ],
+    [
+     31,
+     "Marries Margaery and dies at their wedding."
+    ]
+   ],
+   "main": true,
+   "dead": 31
+  },
+  {
+   "id": "myrcella",
+   "n": "Myrcella Baratheon",
+   "r": "Royal princess",
+   "a": 0,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     0,
+     "Is publicly recognized as Robert and Cersei's daughter."
+    ],
+    [
+     6,
+     "Is revealed to be Jaime's biological daughter."
+    ],
+    [
+     15,
+     "Is sent to Dorne."
+    ],
+    [
+     49,
+     "Acknowledges Jaime as her father before dying from poison."
+    ]
+   ],
+   "dead": 49
+  },
+  {
+   "id": "tommen",
+   "n": "Tommen Baratheon",
+   "r": "Royal prince",
+   "a": 0,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     0,
+     "Is publicly recognized as Robert and Cersei's youngest son."
+    ],
+    [
+     6,
+     "Is revealed to be Jaime's biological son."
+    ],
+    [
+     34,
+     "Is crowned king."
+    ],
+    [
+     42,
+     "Marries Margaery."
+    ],
+    [
+     59,
+     "Dies after the destruction of the Great Sept."
+    ]
+   ],
+   "dead": 59
+  },
+  {
+   "id": "tywin",
+   "n": "Tywin Lannister",
+   "r": "Lannister patriarch",
+   "a": 6,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     6,
+     "Is the father of Cersei, Jaime and Tyrion."
+    ],
+    [
+     9,
+     "Appoints Tyrion acting Hand."
+    ],
+    [
+     13,
+     "Employs Arya as a cupbearer at Harrenhal."
+    ],
+    [
+     28,
+     "Benefits from the betrayal of Robb Stark."
+    ],
+    [
+     35,
+     "Presides over Tyrion's trial."
+    ],
+    [
+     39,
+     "Is killed by Tyrion."
+    ]
+   ],
+   "main": true,
+   "dead": 39
+  },
+  {
+   "id": "petyr",
+   "n": "Petyr Baelish",
+   "r": "Master of coin",
+   "a": 2,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     2,
+     "Serves on Robert's small council."
+    ],
+    [
+     2,
+     "Has longstanding feelings for Catelyn."
+    ],
+    [
+     6,
+     "Betrays Ned's attempt to enforce the succession."
+    ],
+    [
+     32,
+     "Helps Sansa escape the capital."
+    ],
+    [
+     34,
+     "Lysa reveals his role in Jon Arryn's death."
+    ],
+    [
+     36,
+     "Kills Lysa."
+    ],
+    [
+     66,
+     "Is convicted and executed at Winterfell."
+    ]
+   ],
+   "main": true,
+   "dead": 66
+  },
+  {
+   "id": "varys",
+   "n": "Varys",
+   "r": "Master of whisperers",
+   "a": 2,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     2,
+     "Serves on the small council."
+    ],
+    [
+     4,
+     "Meets secretly with Illyrio Mopatis."
+    ],
+    [
+     39,
+     "Helps Tyrion escape the capital."
+    ],
+    [
+     40,
+     "Plans to support Daenerys."
+    ],
+    [
+     59,
+     "Helps secure allies for Daenerys in Westeros."
+    ],
+    [
+     71,
+     "Is executed on Daenerys's orders."
+    ]
+   ],
+   "main": true,
+   "dead": 71
+  },
+  {
+   "id": "theon",
+   "n": "Theon Greyjoy",
+   "r": "Stark ward",
+   "a": 0,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     0,
+     "Is Balon Greyjoy's son and lives under Ned's guardianship."
+    ],
+    [
+     11,
+     "Returns to the Iron Islands."
+    ],
+    [
+     15,
+     "Seizes Winterfell."
+    ],
+    [
+     16,
+     "Conceals Bran and Rickon's escape."
+    ],
+    [
+     29,
+     "Is controlled by Ramsay."
+    ],
+    [
+     49,
+     "Escapes Winterfell with Sansa."
+    ],
+    [
+     58,
+     "Supports Yara's alliance with Daenerys."
+    ],
+    [
+     69,
+     "Dies protecting Bran."
+    ]
+   ],
+   "main": true,
+   "dead": 69
+  },
+  {
+   "id": "hound",
+   "n": "Sandor Clegane",
+   "r": "Royal bodyguard",
+   "a": 0,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     0,
+     "Serves as Joffrey's protector."
+    ],
+    [
+     1,
+     "Has a fearsome reputation."
+    ],
+    [
+     18,
+     "Abandons the defense of King's Landing."
+    ],
+    [
+     29,
+     "Travels with Arya."
+    ],
+    [
+     39,
+     "Is left severely injured by Arya."
+    ],
+    [
+     56,
+     "Is revealed to have survived."
+    ],
+    [
+     71,
+     "Dies in his confrontation with Gregor."
+    ]
+   ],
+   "main": true,
+   "dead": 71
+  },
+  {
+   "id": "gregor",
+   "n": "Gregor Clegane",
+   "r": "Lannister knight",
+   "a": 4,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     4,
+     "Is a feared knight known as the Mountain."
+    ],
+    [
+     5,
+     "Is condemned by Ned Stark."
+    ],
+    [
+     37,
+     "Kills Oberyn during Tyrion's trial."
+    ],
+    [
+     49,
+     "Is presented in altered form among Cersei's guards."
+    ],
+    [
+     71,
+     "Dies in his confrontation with Sandor."
+    ]
+   ],
+   "dead": 71
+  },
+  {
+   "id": "daenerys",
+   "n": "Daenerys Targaryen",
+   "r": "Exiled princess",
+   "a": 0,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     0,
+     "Is Viserys's sister and marries Khal Drogo."
+    ],
+    [
+     5,
+     "Survives Viserys's death."
+    ],
+    [
+     9,
+     "Hatches three dragons."
+    ],
+    [
+     23,
+     "Liberates Astapor's enslaved soldiers."
+    ],
+    [
+     33,
+     "Takes Meereen."
+    ],
+    [
+     59,
+     "Sails for Westeros."
+    ],
+    [
+     71,
+     "Destroys much of King's Landing after surrender."
+    ],
+    [
+     72,
+     "Is killed by Jon."
+    ]
+   ],
+   "main": true,
+   "dead": 72
+  },
+  {
+   "id": "viserys",
+   "n": "Viserys Targaryen",
+   "r": "Exiled prince",
+   "a": 0,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     0,
+     "Is Daenerys's elder brother."
+    ],
+    [
+     0,
+     "Arranges her marriage to Drogo."
+    ],
+    [
+     2,
+     "Believes the Dothraki will restore his claim."
+    ],
+    [
+     5,
+     "Is killed by Drogo."
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "drogo",
+   "n": "Khal Drogo",
+   "r": "Dothraki leader",
+   "a": 0,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     0,
+     "Marries Daenerys."
+    ],
+    [
+     5,
+     "Kills Viserys after he threatens Daenerys."
+    ],
+    [
+     7,
+     "Receives a wound that becomes infected."
+    ],
+    [
+     9,
+     "Is killed by Daenerys after being left unresponsive."
+    ]
+   ],
+   "main": true,
+   "dead": 9
+  },
+  {
+   "id": "jorah",
+   "n": "Jorah Mormont",
+   "r": "Exiled Westerosi knight",
+   "a": 0,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     0,
+     "Offers his service to Daenerys."
+    ],
+    [
+     6,
+     "Helps prevent an attempt to poison her."
+    ],
+    [
+     37,
+     "Is banished when his earlier espionage is exposed."
+    ],
+    [
+     46,
+     "Brings Tyrion before Daenerys."
+    ],
+    [
+     62,
+     "Recovers from greyscale with Sam's help."
+    ],
+    [
+     69,
+     "Dies defending Daenerys."
+    ]
+   ],
+   "main": true,
+   "dead": 69
+  },
+  {
+   "id": "barristan",
+   "n": "Barristan Selmy",
+   "r": "Kingsguard commander",
+   "a": 2,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     2,
+     "Serves Robert as Lord Commander of the Kingsguard."
+    ],
+    [
+     7,
+     "Is dismissed from the Kingsguard."
+    ],
+    [
+     20,
+     "Joins Daenerys in Essos."
+    ],
+    [
+     43,
+     "Is killed fighting Meereenese insurgents."
+    ]
+   ],
+   "dead": 43
+  },
+  {
+   "id": "sam",
+   "n": "Samwell Tarly",
+   "r": "Night's Watch recruit",
+   "a": 3,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     3,
+     "Arrives at Castle Black and befriends Jon."
+    ],
+    [
+     10,
+     "Meets Gilly at Craster's Keep."
+    ],
+    [
+     23,
+     "Escapes with Gilly and her baby."
+    ],
+    [
+     27,
+     "Kills a White Walker with dragonglass."
+    ],
+    [
+     62,
+     "Treats Jorah's greyscale."
+    ],
+    [
+     66,
+     "Helps establish Jon's legitimate parentage."
+    ],
+    [
+     72,
+     "Serves as Grand Maester."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "gilly",
+   "n": "Gilly",
+   "r": "Craster's daughter",
+   "a": 10,
+   "x": 1350,
+   "y": 942,
+   "f": [
+    [
+     10,
+     "Lives at Craster's Keep and is one of his daughters."
+    ],
+    [
+     23,
+     "Escapes with Sam and her newborn son."
+    ],
+    [
+     25,
+     "Travels south with Sam."
+    ],
+    [
+     55,
+     "Visits Sam's family at Horn Hill."
+    ],
+    [
+     66,
+     "Reads a record of a royal annulment and remarriage."
+    ]
+   ]
+  },
+  {
+   "id": "renly",
+   "n": "Renly Baratheon",
+   "r": "Royal councillor",
+   "a": 2,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     2,
+     "Is Robert's younger brother and sits on the council."
+    ],
+    [
+     4,
+     "Has a romantic relationship with Loras."
+    ],
+    [
+     12,
+     "Claims the throne and is married to Margaery."
+    ],
+    [
+     14,
+     "Is killed by a supernatural manifestation."
+    ]
+   ],
+   "dead": 14
+  },
+  {
+   "id": "stannis",
+   "n": "Stannis Baratheon",
+   "r": "Claimant to throne",
+   "a": 10,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     10,
+     "Claims the throne following Robert's death."
+    ],
+    [
+     10,
+     "Relies on Melisandre and Davos."
+    ],
+    [
+     18,
+     "Is defeated at Blackwater."
+    ],
+    [
+     39,
+     "Intervenes against Mance's forces."
+    ],
+    [
+     48,
+     "Authorizes Shireen's sacrifice."
+    ],
+    [
+     49,
+     "Is defeated and killed by Brienne."
+    ]
+   ],
+   "main": true,
+   "dead": 49
+  },
+  {
+   "id": "mel",
+   "n": "Melisandre",
+   "r": "Red priestess",
+   "a": 10,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     10,
+     "Advises Stannis and follows the Lord of Light."
+    ],
+    [
+     13,
+     "Produces a supernatural manifestation."
+    ],
+    [
+     48,
+     "Persuades Stannis to sacrifice Shireen."
+    ],
+    [
+     50,
+     "Reveals an aged appearance when removing her necklace."
+    ],
+    [
+     51,
+     "Restores Jon to life."
+    ],
+    [
+     69,
+     "Helps defend Winterfell and dies after the battle."
+    ]
+   ],
+   "main": true,
+   "dead": 69
+  },
+  {
+   "id": "davos",
+   "n": "Davos Seaworth",
+   "r": "Stannis's adviser",
+   "a": 10,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     10,
+     "Is a former smuggler serving Stannis."
+    ],
+    [
+     13,
+     "Witnesses Melisandre's supernatural power."
+    ],
+    [
+     18,
+     "Loses his son during Blackwater."
+    ],
+    [
+     42,
+     "Supports Stannis's plans in the North."
+    ],
+    [
+     51,
+     "Encourages Melisandre to restore Jon."
+    ],
+    [
+     59,
+     "Confronts Melisandre over Shireen's death."
+    ],
+    [
+     72,
+     "Serves on Bran's council."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "shireen",
+   "n": "Shireen Baratheon",
+   "r": "Stannis's daughter",
+   "a": 24,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     24,
+     "Is the daughter of Stannis and Selyse."
+    ],
+    [
+     24,
+     "Has survived greyscale."
+    ],
+    [
+     24,
+     "Befriends Davos while he is imprisoned."
+    ],
+    [
+     48,
+     "Is sacrificed with her father's approval."
+    ]
+   ],
+   "dead": 48
+  },
+  {
+   "id": "brienne",
+   "n": "Brienne of Tarth",
+   "r": "Renly's sworn protector",
+   "a": 12,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     12,
+     "Joins Renly's guard after defeating Loras."
+    ],
+    [
+     14,
+     "Swears service to Catelyn after Renly dies."
+    ],
+    [
+     17,
+     "Escorts Jaime toward King's Landing."
+    ],
+    [
+     24,
+     "Learns why Jaime killed the Mad King."
+    ],
+    [
+     33,
+     "Receives Oathkeeper from Jaime."
+    ],
+    [
+     50,
+     "Swears service to Sansa."
+    ],
+    [
+     68,
+     "Is knighted by Jaime."
+    ],
+    [
+     72,
+     "Leads the Kingsguard."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "margaery",
+   "n": "Margaery Tyrell",
+   "r": "Tyrell noblewoman",
+   "a": 12,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     12,
+     "Is married to Renly and seeks royal influence."
+    ],
+    [
+     19,
+     "Is chosen as Joffrey's future wife."
+    ],
+    [
+     31,
+     "Marries Joffrey before his death."
+    ],
+    [
+     42,
+     "Marries Tommen."
+    ],
+    [
+     45,
+     "Is imprisoned by the Faith."
+    ],
+    [
+     59,
+     "Dies in the Great Sept."
+    ]
+   ],
+   "main": true,
+   "dead": 59
+  },
+  {
+   "id": "loras",
+   "n": "Loras Tyrell",
+   "r": "Tyrell knight",
+   "a": 4,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     4,
+     "Is a skilled knight and Renly's lover."
+    ],
+    [
+     12,
+     "Supports Renly's claim."
+    ],
+    [
+     19,
+     "His family allies with the Lannisters."
+    ],
+    [
+     44,
+     "Is arrested by the Faith."
+    ],
+    [
+     59,
+     "Dies in the Great Sept."
+    ]
+   ],
+   "dead": 59
+  },
+  {
+   "id": "olenna",
+   "n": "Olenna Tyrell",
+   "r": "Tyrell matriarch",
+   "a": 21,
+   "x": -578,
+   "y": 533,
+   "f": [
+    [
+     21,
+     "Is Margaery's grandmother and advises her."
+    ],
+    [
+     33,
+     "Implies involvement in Joffrey's death."
+    ],
+    [
+     59,
+     "Loses her grandchildren in the Great Sept."
+    ],
+    [
+     62,
+     "Confesses her role in Joffrey's poisoning before dying."
+    ]
+   ],
+   "main": true,
+   "dead": 62
+  },
+  {
+   "id": "shae",
+   "n": "Shae",
+   "r": "Tyrion's companion",
+   "a": 8,
+   "x": 1186,
+   "y": -280,
+   "f": [
+    [
+     8,
+     "Meets Tyrion before a battle."
+    ],
+    [
+     10,
+     "Travels to King's Landing with Tyrion."
+    ],
+    [
+     27,
+     "Is hurt by his marriage to Sansa."
+    ],
+    [
+     35,
+     "Testifies against Tyrion."
+    ],
+    [
+     39,
+     "Is killed by Tyrion after he finds her in Tywin's bed."
+    ]
+   ],
+   "dead": 39
+  },
+  {
+   "id": "bronn",
+   "n": "Bronn",
+   "r": "Mercenary",
+   "a": 3,
+   "x": -390,
+   "y": 802,
+   "f": [
+    [
+     3,
+     "Meets Catelyn and Tyrion at an inn."
+    ],
+    [
+     5,
+     "Wins Tyrion's trial by combat."
+    ],
+    [
+     18,
+     "Assists in the defense of the capital."
+    ],
+    [
+     43,
+     "Accompanies Jaime to Dorne."
+    ],
+    [
+     72,
+     "Receives Highgarden and joins the royal council."
+    ]
+   ]
+  },
+  {
+   "id": "gendry",
+   "n": "Gendry",
+   "r": "Blacksmith apprentice",
+   "a": 3,
+   "x": 831,
+   "y": -373,
+   "f": [
+    [
+     3,
+     "Works as a blacksmith's apprentice in King's Landing."
+    ],
+    [
+     6,
+     "Is connected to Ned's investigation of Robert's children."
+    ],
+    [
+     12,
+     "Travels north alongside Arya."
+    ],
+    [
+     27,
+     "Is taken to Dragonstone."
+    ],
+    [
+     64,
+     "Rejoins Davos and accompanies Jon."
+    ],
+    [
+     70,
+     "Is legitimized by Daenerys."
+    ]
+   ]
+  },
+  {
+   "id": "walder",
+   "n": "Walder Frey",
+   "r": "Lord of the Crossing",
+   "a": 8,
+   "x": 865,
+   "y": 1212,
+   "f": [
+    [
+     8,
+     "Controls the crossing at the Twins."
+    ],
+    [
+     8,
+     "Agrees to support Robb in exchange for marriage promises."
+    ],
+    [
+     28,
+     "Hosts the wedding where Robb and Catelyn are killed."
+    ],
+    [
+     59,
+     "Is killed by Arya."
+    ]
+   ],
+   "dead": 59
+  },
+  {
+   "id": "roose",
+   "n": "Roose Bolton",
+   "r": "Northern lord",
+   "a": 10,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     10,
+     "Is one of Robb's bannermen."
+    ],
+    [
+     28,
+     "Betrays Robb at the Twins."
+    ],
+    [
+     29,
+     "Receives authority in the North from the Lannisters."
+    ],
+    [
+     51,
+     "Is killed by Ramsay."
+    ]
+   ],
+   "dead": 51
+  },
+  {
+   "id": "ramsay",
+   "n": "Unknown captor",
+   "r": "Mysterious captor",
+   "a": 22,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     22,
+     "Is shown holding Theon captive while concealing his identity."
+    ],
+    [
+     29,
+     "Is revealed as Roose Bolton's illegitimate son."
+    ],
+    [
+     37,
+     "Is legitimized by Roose."
+    ],
+    [
+     45,
+     "Marries Sansa."
+    ],
+    [
+     51,
+     "Kills Roose and seizes his position."
+    ],
+    [
+     58,
+     "Is defeated and killed by his own hounds on Sansa's orders."
+    ]
+   ],
+   "main": true,
+   "dead": 58,
+   "rs": [
+    [
+     29,
+     "Ramsay Snow"
+    ],
+    [
+     37,
+     "Ramsay Bolton"
+    ]
+   ]
+  },
+  {
+   "id": "ygritte",
+   "n": "Ygritte",
+   "r": "Free Folk warrior",
+   "a": 15,
+   "x": 525,
+   "y": 1348,
+   "f": [
+    [
+     15,
+     "Is captured by Jon beyond the Wall."
+    ],
+    [
+     16,
+     "Escapes and helps bring Jon to the wildlings."
+    ],
+    [
+     24,
+     "Becomes Jon's lover."
+    ],
+    [
+     28,
+     "Is abandoned by Jon when he returns to the Watch."
+    ],
+    [
+     38,
+     "Dies during the attack on Castle Black."
+    ]
+   ],
+   "main": true,
+   "dead": 38
+  },
+  {
+   "id": "tormund",
+   "n": "Tormund Giantsbane",
+   "r": "Free Folk leader",
+   "a": 20,
+   "x": -289,
+   "y": -247,
+   "f": [
+    [
+     20,
+     "Is a prominent member of Mance's forces."
+    ],
+    [
+     25,
+     "Participates in the climb of the Wall."
+    ],
+    [
+     38,
+     "Fights at Castle Black."
+    ],
+    [
+     47,
+     "Helps Jon rescue wildlings at Hardhome."
+    ],
+    [
+     58,
+     "Fights alongside Jon at Winterfell."
+    ],
+    [
+     72,
+     "Returns beyond the Wall."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "mance",
+   "n": "Mance Rayder",
+   "r": "Free Folk king",
+   "a": 20,
+   "x": 1596,
+   "y": 468,
+   "f": [
+    [
+     20,
+     "Leads an alliance of Free Folk beyond the Wall."
+    ],
+    [
+     20,
+     "Accepts Jon into his camp."
+    ],
+    [
+     38,
+     "Directs the campaign against the Night's Watch."
+    ],
+    [
+     39,
+     "Is captured by Stannis."
+    ],
+    [
+     40,
+     "Is killed during his execution."
+    ]
+   ],
+   "dead": 40
+  },
+  {
+   "id": "jaqen",
+   "n": "Jaqen H'ghar",
+   "r": "Mysterious prisoner",
+   "a": 11,
+   "x": -380,
+   "y": 1028,
+   "f": [
+    [
+     11,
+     "Travels north as a prisoner."
+    ],
+    [
+     12,
+     "Is rescued by Arya during an attack."
+    ],
+    [
+     14,
+     "Offers Arya three deaths in return."
+    ],
+    [
+     19,
+     "Gives Arya a coin linked to Braavos."
+    ],
+    [
+     41,
+     "Appears as a member of the House of Black and White."
+    ]
+   ]
+  },
+  {
+   "id": "hodor",
+   "n": "Hodor",
+   "r": "Winterfell servant",
+   "a": 2,
+   "x": 641,
+   "y": -533,
+   "f": [
+    [
+     2,
+     "Helps Bran move around Winterfell."
+    ],
+    [
+     15,
+     "Escapes with Bran and Rickon."
+    ],
+    [
+     39,
+     "Reaches the Three-Eyed Raven's sanctuary."
+    ],
+    [
+     51,
+     "Is seen as a young boy in Bran's vision."
+    ],
+    [
+     54,
+     "Dies protecting Bran and Meera."
+    ]
+   ],
+   "dead": 54
+  },
+  {
+   "id": "meera",
+   "n": "Meera Reed",
+   "r": "Bran's traveling companion",
+   "a": 21,
+   "x": 1133,
+   "y": 1220,
+   "f": [
+    [
+     21,
+     "Travels with her brother Jojen and meets Bran."
+    ],
+    [
+     39,
+     "Survives the attack at the Three-Eyed Raven's sanctuary."
+    ],
+    [
+     54,
+     "Escapes with Bran as Hodor holds the door."
+    ],
+    [
+     63,
+     "Leaves Winterfell to return home."
+    ]
+   ]
+  },
+  {
+   "id": "oberyn",
+   "n": "Oberyn Martell",
+   "r": "Dornish prince",
+   "a": 30,
+   "x": -434,
+   "y": 50,
+   "f": [
+    [
+     30,
+     "Arrives in King's Landing representing Dorne."
+    ],
+    [
+     30,
+     "Seeks justice for his sister Elia."
+    ],
+    [
+     36,
+     "Volunteers to defend Tyrion in combat."
+    ],
+    [
+     37,
+     "Is killed by Gregor Clegane."
+    ]
+   ],
+   "main": true,
+   "dead": 37
+  },
+  {
+   "id": "greyworm",
+   "n": "Grey Worm",
+   "r": "Unsullied commander",
+   "a": 24,
+   "x": 1468,
+   "y": 162,
+   "f": [
+    [
+     24,
+     "Is chosen to lead Daenerys's Unsullied."
+    ],
+    [
+     33,
+     "Helps secure Meereen."
+    ],
+    [
+     43,
+     "Is injured during an insurgent attack."
+    ],
+    [
+     61,
+     "Becomes romantically involved with Missandei."
+    ],
+    [
+     70,
+     "Loses Missandei."
+    ],
+    [
+     72,
+     "Departs Westeros with the Unsullied."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "missandei",
+   "n": "Missandei",
+   "r": "Astapor interpreter",
+   "a": 20,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     20,
+     "Works as an interpreter in Astapor."
+    ],
+    [
+     23,
+     "Joins Daenerys after the liberation of the Unsullied."
+    ],
+    [
+     33,
+     "Assists Daenerys in Meereen."
+    ],
+    [
+     61,
+     "Becomes romantically involved with Grey Worm."
+    ],
+    [
+     70,
+     "Is captured and executed by Cersei's forces."
+    ]
+   ],
+   "main": true,
+   "dead": 70
+  },
+  {
+   "id": "daario",
+   "n": "Daario Naharis",
+   "r": "Mercenary captain",
+   "a": 27,
+   "x": -638,
+   "y": 201,
+   "f": [
+    [
+     27,
+     "Offers his service to Daenerys after killing rival captains."
+    ],
+    [
+     29,
+     "Helps her take Yunkai."
+    ],
+    [
+     33,
+     "Serves in her campaign against Meereen."
+    ],
+    [
+     59,
+     "Remains in Meereen when Daenerys leaves for Westeros."
+    ]
+   ]
+  },
+  {
+   "id": "nightking",
+   "n": "Night King",
+   "r": "Mysterious White Walker",
+   "a": 33,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     33,
+     "Transforms a human infant through supernatural means."
+    ],
+    [
+     47,
+     "Raises the dead at Hardhome."
+    ],
+    [
+     54,
+     "Is connected to the origin of the White Walkers in Bran's vision."
+    ],
+    [
+     65,
+     "Kills and raises Viserion."
+    ],
+    [
+     66,
+     "Breaches the Wall."
+    ],
+    [
+     69,
+     "Is killed by Arya."
+    ]
+   ],
+   "main": true,
+   "dead": 69
+  },
+  {
+   "id": "threeeye",
+   "n": "Three-Eyed Raven",
+   "r": "Mysterious seer",
+   "a": 2,
+   "x": 1496,
+   "y": -67,
+   "f": [
+    [
+     2,
+     "Appears in Bran's dreams as a raven."
+    ],
+    [
+     39,
+     "Is encountered in physical form beneath a weirwood."
+    ],
+    [
+     51,
+     "Guides Bran through visions of the past."
+    ],
+    [
+     54,
+     "Is killed during the attack on the sanctuary."
+    ]
+   ],
+   "main": true,
+   "dead": 54
+  },
+  {
+   "id": "lyanna",
+   "n": "Lyanna Stark",
+   "r": "Ned's late sister",
+   "a": 0,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     0,
+     "Is remembered by Robert at her tomb."
+    ],
+    [
+     54,
+     "Appears in Bran's vision of Winterfell."
+    ],
+    [
+     59,
+     "Is revealed as Jon's mother and dies following childbirth."
+    ],
+    [
+     66,
+     "Is revealed to have married Rhaegar in secret."
+    ]
+   ],
+   "dead": 0
+  },
+  {
+   "id": "rhaegar",
+   "n": "Rhaegar Targaryen",
+   "r": "Deceased Targaryen prince",
+   "a": 4,
+   "x": -40,
+   "y": 1182,
+   "f": [
+    [
+     4,
+     "Is remembered as a figure from Robert's rebellion."
+    ],
+    [
+     37,
+     "Is discussed in connection with Elia Martell's fate."
+    ],
+    [
+     66,
+     "Is revealed to have married Lyanna and fathered Jon."
+    ]
+   ],
+   "dead": 4
+  },
+  {
+   "id": "yara",
+   "n": "Yara Greyjoy",
+   "r": "Ironborn commander",
+   "a": 11,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     11,
+     "Is revealed to be Theon's sister."
+    ],
+    [
+     17,
+     "Attempts to convince Theon to leave Winterfell."
+    ],
+    [
+     35,
+     "Attempts to rescue Theon from Ramsay."
+    ],
+    [
+     58,
+     "Allies with Daenerys."
+    ],
+    [
+     61,
+     "Is captured by Euron."
+    ],
+    [
+     67,
+     "Is rescued by Theon."
+    ]
+   ]
+  },
+  {
+   "id": "euron",
+   "n": "Euron Greyjoy",
+   "r": "Ironborn lord",
+   "a": 51,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     51,
+     "Returns to the Iron Islands and kills Balon."
+    ],
+    [
+     54,
+     "Wins the kingsmoot."
+    ],
+    [
+     60,
+     "Offers Cersei an alliance."
+    ],
+    [
+     61,
+     "Captures Yara."
+    ],
+    [
+     71,
+     "Is killed by Jaime."
+    ]
+   ],
+   "dead": 71
+  },
+  {
+   "id": "highsparrow",
+   "n": "High Sparrow",
+   "r": "Religious leader",
+   "a": 42,
+   "x": 264,
+   "y": -453,
+   "f": [
+    [
+     42,
+     "Meets Cersei in King's Landing."
+    ],
+    [
+     44,
+     "His followers arrest Loras."
+    ],
+    [
+     46,
+     "Has Cersei imprisoned."
+    ],
+    [
+     59,
+     "Dies when the Great Sept is destroyed."
+    ]
+   ],
+   "dead": 59
+  },
+  {
+   "id": "benjen",
+   "n": "Benjen Stark",
+   "r": "Night's Watch ranger",
+   "a": 0,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     0,
+     "Is Ned's younger brother."
+    ],
+    [
+     2,
+     "Leaves Castle Black on a ranging mission."
+    ],
+    [
+     55,
+     "Rescues Bran and Meera and explains his condition."
+    ],
+    [
+     65,
+     "Dies helping Jon escape the undead."
+    ]
+   ],
+   "dead": 65
+  },
+  {
+   "id": "talisa",
+   "n": "Talisa Maegyr",
+   "r": "Battlefield healer",
+   "a": 13,
+   "x": 124,
+   "y": 1367,
+   "f": [
+    [
+     13,
+     "Works as a healer among the wounded."
+    ],
+    [
+     17,
+     "Develops a relationship with Robb."
+    ],
+    [
+     19,
+     "Marries Robb."
+    ],
+    [
+     28,
+     "Is killed during the wedding betrayal at the Twins."
+    ]
+   ],
+   "dead": 28
+  }
+ ],
+ "links": [
+  [
+   "ned",
+   "cat",
+   0
+  ],
+  [
+   "ned",
+   "robb",
+   0
+  ],
+  [
+   "ned",
+   "sansa",
+   0
+  ],
+  [
+   "ned",
+   "arya",
+   0
+  ],
+  [
+   "ned",
+   "bran",
+   0
+  ],
+  [
+   "ned",
+   "rickon",
+   0
+  ],
+  [
+   "ned",
+   "jon",
+   0
+  ],
+  [
+   "cat",
+   "robb",
+   0
+  ],
+  [
+   "cat",
+   "sansa",
+   0
+  ],
+  [
+   "cat",
+   "arya",
+   0
+  ],
+  [
+   "cat",
+   "bran",
+   0
+  ],
+  [
+   "cat",
+   "rickon",
+   0
+  ],
+  [
+   "cat",
+   "jon",
+   0
+  ],
+  [
+   "robb",
+   "sansa",
+   0
+  ],
+  [
+   "robb",
+   "arya",
+   0
+  ],
+  [
+   "robb",
+   "bran",
+   0
+  ],
+  [
+   "robb",
+   "jon",
+   0
+  ],
+  [
+   "bran",
+   "rickon",
+   0
+  ],
+  [
+   "sansa",
+   "arya",
+   0
+  ],
+  [
+   "ned",
+   "robert",
+   0
+  ],
+  [
+   "ned",
+   "jaime",
+   0
+  ],
+  [
+   "bran",
+   "jaime",
+   0
+  ],
+  [
+   "cersei",
+   "jaime",
+   0
+  ],
+  [
+   "cersei",
+   "robert",
+   0
+  ],
+  [
+   "cersei",
+   "tyrion",
+   0
+  ],
+  [
+   "jaime",
+   "tyrion",
+   0
+  ],
+  [
+   "cersei",
+   "joffrey",
+   0
+  ],
+  [
+   "robert",
+   "joffrey",
+   0
+  ],
+  [
+   "cersei",
+   "myrcella",
+   0
+  ],
+  [
+   "cersei",
+   "tommen",
+   0
+  ],
+  [
+   "robert",
+   "myrcella",
+   0
+  ],
+  [
+   "robert",
+   "tommen",
+   0
+  ],
+  [
+   "ned",
+   "theon",
+   0
+  ],
+  [
+   "robb",
+   "theon",
+   0
+  ],
+  [
+   "daenerys",
+   "viserys",
+   0
+  ],
+  [
+   "daenerys",
+   "drogo",
+   0
+  ],
+  [
+   "daenerys",
+   "jorah",
+   0
+  ],
+  [
+   "viserys",
+   "drogo",
+   0
+  ],
+  [
+   "jon",
+   "benjen",
+   0
+  ],
+  [
+   "ned",
+   "benjen",
+   0
+  ],
+  [
+   "ned",
+   "lyanna",
+   0
+  ],
+  [
+   "robert",
+   "lyanna",
+   0
+  ],
+  [
+   "joffrey",
+   "hound",
+   0
+  ],
+  [
+   "sansa",
+   "joffrey",
+   0
+  ],
+  [
+   "arya",
+   "joffrey",
+   1
+  ],
+  [
+   "ned",
+   "petyr",
+   2
+  ],
+  [
+   "ned",
+   "varys",
+   2
+  ],
+  [
+   "ned",
+   "renly",
+   2
+  ],
+  [
+   "robert",
+   "barristan",
+   2
+  ],
+  [
+   "cat",
+   "petyr",
+   2
+  ],
+  [
+   "jon",
+   "sam",
+   3
+  ],
+  [
+   "cat",
+   "tyrion",
+   3
+  ],
+  [
+   "tyrion",
+   "bronn",
+   3
+  ],
+  [
+   "ned",
+   "gendry",
+   3
+  ],
+  [
+   "hound",
+   "gregor",
+   4
+  ],
+  [
+   "renly",
+   "loras",
+   4
+  ],
+  [
+   "robert",
+   "daenerys",
+   4
+  ],
+  [
+   "ned",
+   "gregor",
+   5
+  ],
+  [
+   "tyrion",
+   "tywin",
+   6
+  ],
+  [
+   "jaime",
+   "tywin",
+   6
+  ],
+  [
+   "cersei",
+   "tywin",
+   6
+  ],
+  [
+   "jaime",
+   "joffrey",
+   6
+  ],
+  [
+   "jaime",
+   "myrcella",
+   6
+  ],
+  [
+   "jaime",
+   "tommen",
+   6
+  ],
+  [
+   "robb",
+   "walder",
+   8
+  ],
+  [
+   "tyrion",
+   "shae",
+   8
+  ],
+  [
+   "stannis",
+   "mel",
+   10
+  ],
+  [
+   "stannis",
+   "davos",
+   10
+  ],
+  [
+   "sam",
+   "gilly",
+   10
+  ],
+  [
+   "robb",
+   "roose",
+   10
+  ],
+  [
+   "theon",
+   "yara",
+   11
+  ],
+  [
+   "arya",
+   "gendry",
+   11
+  ],
+  [
+   "arya",
+   "jaqen",
+   12
+  ],
+  [
+   "renly",
+   "margaery",
+   12
+  ],
+  [
+   "renly",
+   "brienne",
+   12
+  ],
+  [
+   "margaery",
+   "loras",
+   12
+  ],
+  [
+   "arya",
+   "tywin",
+   13
+  ],
+  [
+   "mel",
+   "davos",
+   13
+  ],
+  [
+   "cat",
+   "brienne",
+   14
+  ],
+  [
+   "jon",
+   "ygritte",
+   15
+  ],
+  [
+   "bran",
+   "theon",
+   15
+  ],
+  [
+   "bran",
+   "hodor",
+   15
+  ],
+  [
+   "jaime",
+   "brienne",
+   17
+  ],
+  [
+   "robb",
+   "talisa",
+   17
+  ],
+  [
+   "stannis",
+   "tyrion",
+   18
+  ],
+  [
+   "joffrey",
+   "margaery",
+   19
+  ],
+  [
+   "jon",
+   "mance",
+   20
+  ],
+  [
+   "jon",
+   "tormund",
+   20
+  ],
+  [
+   "daenerys",
+   "barristan",
+   20
+  ],
+  [
+   "daenerys",
+   "missandei",
+   20
+  ],
+  [
+   "bran",
+   "meera",
+   21
+  ],
+  [
+   "margaery",
+   "olenna",
+   21
+  ],
+  [
+   "theon",
+   "ramsay",
+   22
+  ],
+  [
+   "daenerys",
+   "greyworm",
+   24
+  ],
+  [
+   "davos",
+   "shireen",
+   24
+  ],
+  [
+   "stannis",
+   "shireen",
+   24
+  ],
+  [
+   "roose",
+   "jaime",
+   26
+  ],
+  [
+   "daenerys",
+   "daario",
+   27
+  ],
+  [
+   "tyrion",
+   "sansa",
+   27
+  ],
+  [
+   "walder",
+   "roose",
+   28
+  ],
+  [
+   "roose",
+   "ramsay",
+   29
+  ],
+  [
+   "arya",
+   "hound",
+   29
+  ],
+  [
+   "sansa",
+   "petyr",
+   32
+  ],
+  [
+   "oberyn",
+   "tyrion",
+   36
+  ],
+  [
+   "oberyn",
+   "gregor",
+   37
+  ],
+  [
+   "bran",
+   "threeeye",
+   39
+  ],
+  [
+   "cersei",
+   "highsparrow",
+   42
+  ],
+  [
+   "tommen",
+   "margaery",
+   42
+  ],
+  [
+   "sansa",
+   "ramsay",
+   42
+  ],
+  [
+   "jaime",
+   "bronn",
+   43
+  ],
+  [
+   "loras",
+   "highsparrow",
+   44
+  ],
+  [
+   "jorah",
+   "tyrion",
+   46
+  ],
+  [
+   "daenerys",
+   "tyrion",
+   46
+  ],
+  [
+   "jon",
+   "nightking",
+   47
+  ],
+  [
+   "mel",
+   "shireen",
+   48
+  ],
+  [
+   "jon",
+   "sansa",
+   53
+  ],
+  [
+   "bran",
+   "nightking",
+   54
+  ],
+  [
+   "yara",
+   "euron",
+   54
+  ],
+  [
+   "bran",
+   "benjen",
+   55
+  ],
+  [
+   "daenerys",
+   "yara",
+   58
+  ],
+  [
+   "daenerys",
+   "theon",
+   58
+  ],
+  [
+   "jon",
+   "lyanna",
+   59
+  ],
+  [
+   "daenerys",
+   "varys",
+   59
+  ],
+  [
+   "cersei",
+   "euron",
+   60
+  ],
+  [
+   "greyworm",
+   "missandei",
+   61
+  ],
+  [
+   "jon",
+   "daenerys",
+   62
+  ],
+  [
+   "sam",
+   "jorah",
+   62
+  ],
+  [
+   "jon",
+   "rhaegar",
+   66
+  ],
+  [
+   "lyanna",
+   "rhaegar",
+   66
+  ],
+  [
+   "jon",
+   "tyrion",
+   67
+  ],
+  [
+   "arya",
+   "nightking",
+   69
+  ],
+  [
+   "cersei",
+   "missandei",
+   70
+  ],
+  [
+   "jaime",
+   "euron",
+   71
+  ]
+ ],
+ "couples": [
+  [
+   "ned",
+   "cat",
+   0,
+   8
+  ],
+  [
+   "robert",
+   "cersei",
+   0,
+   6
+  ],
+  [
+   "daenerys",
+   "drogo",
+   0,
+   9
+  ],
+  [
+   "cersei",
+   "jaime",
+   0,
+   71
+  ],
+  [
+   "robb",
+   "talisa",
+   19,
+   28
+  ],
+  [
+   "renly",
+   "margaery",
+   12,
+   14
+  ],
+  [
+   "renly",
+   "loras",
+   4,
+   14
+  ],
+  [
+   "joffrey",
+   "margaery",
+   31,
+   31
+  ],
+  [
+   "tyrion",
+   "shae",
+   8,
+   35
+  ],
+  [
+   "tyrion",
+   "sansa",
+   27,
+   32
+  ],
+  [
+   "jon",
+   "ygritte",
+   24,
+   38
+  ],
+  [
+   "tommen",
+   "margaery",
+   42,
+   59
+  ],
+  [
+   "sansa",
+   "ramsay",
+   45,
+   58
+  ],
+  [
+   "greyworm",
+   "missandei",
+   61,
+   70
+  ],
+  [
+   "jon",
+   "daenerys",
+   66,
+   72
+  ]
+ ],
+ "kids": [
+  [
+   "ned",
+   "robb",
+   0
+  ],
+  [
+   "cat",
+   "robb",
+   0
+  ],
+  [
+   "ned",
+   "sansa",
+   0
+  ],
+  [
+   "cat",
+   "sansa",
+   0
+  ],
+  [
+   "ned",
+   "arya",
+   0
+  ],
+  [
+   "cat",
+   "arya",
+   0
+  ],
+  [
+   "ned",
+   "bran",
+   0
+  ],
+  [
+   "cat",
+   "bran",
+   0
+  ],
+  [
+   "ned",
+   "rickon",
+   0
+  ],
+  [
+   "cat",
+   "rickon",
+   0
+  ],
+  [
+   "cersei",
+   "joffrey",
+   0
+  ],
+  [
+   "cersei",
+   "myrcella",
+   0
+  ],
+  [
+   "cersei",
+   "tommen",
+   0
+  ],
+  [
+   "jaime",
+   "joffrey",
+   6
+  ],
+  [
+   "jaime",
+   "myrcella",
+   6
+  ],
+  [
+   "jaime",
+   "tommen",
+   6
+  ],
+  [
+   "tywin",
+   "cersei",
+   6
+  ],
+  [
+   "tywin",
+   "jaime",
+   6
+  ],
+  [
+   "tywin",
+   "tyrion",
+   6
+  ],
+  [
+   "robert",
+   "gendry",
+   6
+  ],
+  [
+   "stannis",
+   "shireen",
+   24
+  ],
+  [
+   "roose",
+   "ramsay",
+   29
+  ],
+  [
+   "lyanna",
+   "jon",
+   59
+  ],
+  [
+   "rhaegar",
+   "jon",
+   66
+  ]
+ ]
+}

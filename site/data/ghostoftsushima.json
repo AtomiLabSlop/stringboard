@@ -1,0 +1,871 @@
+{
+ "id": "ghostoftsushima",
+ "title": "Ghost of Tsushima",
+ "type": "game",
+ "unit": "Mission",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "Prologue",
+   "text": "Jin Sakai survives the Mongol invasion of Tsushima after a thief named Yuna rescues him. He tries to free his captured uncle but finds that his traditional training is insufficient against the invaders.",
+   "kw": [
+    "Jin",
+    "Yuna",
+    "Shimura",
+    "Khotun Khan",
+    "Komoda"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "The Warrior's Code",
+   "text": "Jin helps Yuna search for her captured brother Taka. Their investigation forces Jin to consider methods that conflict with his upbringing.",
+   "kw": [
+    "Jin",
+    "Yuna",
+    "Taka",
+    "Mongols",
+    "Prisoners"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "The Tale of Sensei Ishikawa",
+   "text": "Jin seeks a renowned archer to help rescue Lord Shimura. Ishikawa reveals that his former student Tomoe is helping the Mongols.",
+   "kw": [
+    "Jin",
+    "Ishikawa",
+    "Tomoe",
+    "Archery",
+    "Hiyoshi"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "Blood on the Grass",
+   "text": "Jin reunites with his former friend Ryuzo, now the leader of the Straw Hat ronin. He seeks their assistance in rescuing his uncle.",
+   "kw": [
+    "Jin",
+    "Ryuzo",
+    "Straw Hats",
+    "Shimura",
+    "Ronin"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "The Tale of Ryuzo",
+   "text": "Jin helps Ryuzo investigate Mongol supplies to feed his starving men. The two remain allies despite the difficulty of obtaining food.",
+   "kw": [
+    "Jin",
+    "Ryuzo",
+    "Straw Hats",
+    "Food",
+    "Supplies"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "The Broken Blacksmith",
+   "text": "Jin and Yuna search for Taka in a settlement under Mongol control. They succeed in freeing him with assistance from Kenji.",
+   "kw": [
+    "Jin",
+    "Yuna",
+    "Taka",
+    "Kenji",
+    "Azamo Bay"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "Hammer and Forge",
+   "text": "Taka prepares to help Jin at a forge in Komatsu. Jin and his allies defend the settlement while the blacksmith develops equipment for the rescue.",
+   "kw": [
+    "Taka",
+    "Jin",
+    "Yuna",
+    "Komatsu Forge",
+    "Tools"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "The Tale of Lady Masako",
+   "text": "Jin encounters Lady Masako, whose family has been murdered. He offers help investigating the betrayal in exchange for her assistance against the Mongols.",
+   "kw": [
+    "Jin",
+    "Masako",
+    "Adachi clan",
+    "Family",
+    "Betrayal"
+   ]
+  },
+  {
+   "ch": 9,
+   "title": "The Iron Hook",
+   "text": "Taka produces equipment allowing Jin to reach otherwise inaccessible fortifications. Jin helps the Straw Hats recover captured companions.",
+   "kw": [
+    "Jin",
+    "Taka",
+    "Ryuzo",
+    "Straw Hats",
+    "Grappling hook"
+   ]
+  },
+  {
+   "ch": 10,
+   "title": "Shadow of the Samurai",
+   "text": "Jin and his allies attack Castle Kaneda to rescue Shimura. Ryuzo betrays Jin, but Jin succeeds in freeing his uncle.",
+   "kw": [
+    "Jin",
+    "Shimura",
+    "Ryuzo",
+    "Castle Kaneda",
+    "Yuna"
+   ]
+  },
+  {
+   "ch": 11,
+   "title": "A New Horizon",
+   "text": "Shimura and Jin begin expanding their campaign into central Tsushima. The two seek allies and prepare to challenge the Mongols' control of the island.",
+   "kw": [
+    "Jin",
+    "Shimura",
+    "Yuna",
+    "Toyotama",
+    "Mongols"
+   ]
+  },
+  {
+   "ch": 12,
+   "title": "A Message in Fire",
+   "text": "Jin and Shimura obtain assistance from a local smuggler named Goro. Their effort allows Shimura to request reinforcements from the mainland.",
+   "kw": [
+    "Jin",
+    "Shimura",
+    "Goro",
+    "Message",
+    "Shogun"
+   ]
+  },
+  {
+   "ch": 13,
+   "title": "The Walls of Yarikawa",
+   "text": "Jin and Yuna visit Yarikawa to seek military support. The residents remember their historical conflict with the Shimura clan and initially resist helping Jin.",
+   "kw": [
+    "Jin",
+    "Yuna",
+    "Taka",
+    "Yarikawa",
+    "Ujimasa"
+   ]
+  },
+  {
+   "ch": 14,
+   "title": "The Coward of Yarikawa",
+   "text": "Jin searches for Yarikawa's missing archers. He persuades them to return and help protect their community.",
+   "kw": [
+    "Jin",
+    "Yarikawa",
+    "Archers",
+    "Defenders",
+    "Mongols"
+   ]
+  },
+  {
+   "ch": 15,
+   "title": "The Ghost of Yarikawa",
+   "text": "Jin defends Yarikawa from the Mongol siege and defeats General Temuge. His growing reputation inspires the city's residents to support him.",
+   "kw": [
+    "Jin",
+    "Temuge",
+    "Yarikawa",
+    "Ghost",
+    "Resistance"
+   ]
+  },
+  {
+   "ch": 16,
+   "title": "Ghosts from the Past",
+   "text": "Jin returns to his childhood home and meets his former caretaker Yuriko. He recovers his family's armor and learns about substances that can be used against enemies.",
+   "kw": [
+    "Jin",
+    "Yuriko",
+    "Kazumasa",
+    "Sakai estate",
+    "Armor"
+   ]
+  },
+  {
+   "ch": 17,
+   "title": "A Reckoning in Blood",
+   "text": "Jin investigates a Mongol stronghold while searching for Ryuzo. He is captured alongside Taka, who is killed by Khotun Khan after refusing to turn against Jin.",
+   "kw": [
+    "Jin",
+    "Taka",
+    "Khotun Khan",
+    "Ryuzo",
+    "Yuna"
+   ]
+  },
+  {
+   "ch": 18,
+   "title": "The Fate of Tsushima",
+   "text": "Shimura assembles his forces for an attack on Castle Shimura. The heavy losses suffered by his army intensify the disagreement between him and Jin.",
+   "kw": [
+    "Jin",
+    "Shimura",
+    "Castle Shimura",
+    "Samurai",
+    "Reinforcements"
+   ]
+  },
+  {
+   "ch": 19,
+   "title": "From the Darkness",
+   "text": "Jin infiltrates Castle Shimura and defeats Ryuzo after poisoning the Mongol defenders. Shimura condemns Jin's methods and orders his arrest.",
+   "kw": [
+    "Jin",
+    "Ryuzo",
+    "Shimura",
+    "Poison",
+    "Castle Shimura"
+   ]
+  },
+  {
+   "ch": 20,
+   "title": "Honor and Ash",
+   "text": "Jin escapes captivity but loses his horse while fleeing. He reunites with Yuna in northern Tsushima and begins rebuilding his resistance.",
+   "kw": [
+    "Jin",
+    "Yuna",
+    "Kamiagata",
+    "Escape",
+    "Ghost"
+   ]
+  },
+  {
+   "ch": 21,
+   "title": "Wolves at the Gates",
+   "text": "Jin seeks assistance from hunters and other allies to establish access through the northern defenses. Their cooperation strengthens the resistance against the remaining invasion forces.",
+   "kw": [
+    "Jin",
+    "Hunters",
+    "Jogaku",
+    "Fortifications",
+    "Allies"
+   ]
+  },
+  {
+   "ch": 22,
+   "title": "A Gathering Storm",
+   "text": "Jin investigates the Mongols' northern position and discovers the danger posed by their adoption of his own methods. He prepares to confront the Khan before the invasion can spread.",
+   "kw": [
+    "Jin",
+    "Khotun Khan",
+    "Poison",
+    "Port Izumi",
+    "Scouting"
+   ]
+  },
+  {
+   "ch": 23,
+   "title": "Heart of the Jito",
+   "text": "Jin returns to Castle Shimura to deliver a message requesting cooperation in the final campaign. He must reach his uncle despite remaining an outlaw in the eyes of the samurai.",
+   "kw": [
+    "Jin",
+    "Shimura",
+    "Castle Shimura",
+    "Message",
+    "Shogun"
+   ]
+  },
+  {
+   "ch": 24,
+   "title": "Eternal Blue Sky",
+   "text": "Jin and his allies attack Port Izumi and confront Khotun Khan. The Khan is killed, ending the immediate threat of his invasion force.",
+   "kw": [
+    "Jin",
+    "Khotun Khan",
+    "Yuna",
+    "Port Izumi",
+    "Resistance"
+   ]
+  },
+  {
+   "ch": 25,
+   "title": "The Tale of Lord Shimura",
+   "text": "Shimura explains the consequences of Jin's rejection of samurai authority and challenges him to a duel. The player decides whether Jin grants his uncle's request for death or spares him.",
+   "kw": [
+    "Jin",
+    "Shimura",
+    "Duel",
+    "Honor",
+    "Ghost"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "jin",
+   "n": "Jin Sakai",
+   "r": "Samurai",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Survives the battle at Komoda Beach."
+    ],
+    [
+     0,
+     "Is Lord Shimura's nephew."
+    ],
+    [
+     9,
+     "Rescues his uncle."
+    ],
+    [
+     16,
+     "Witnesses Taka's death."
+    ],
+    [
+     18,
+     "Rejects his uncle's approach to warfare."
+    ],
+    [
+     23,
+     "Defeats Khotun Khan."
+    ],
+    [
+     24,
+     "Can spare or kill Shimura."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "yuna",
+   "n": "Yuna",
+   "r": "Thief",
+   "a": 0,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     0,
+     "Rescues Jin after the invasion."
+    ],
+    [
+     1,
+     "Seeks her brother Taka."
+    ],
+    [
+     5,
+     "Reunites with Taka."
+    ],
+    [
+     16,
+     "Loses her brother."
+    ],
+    [
+     23,
+     "Helps Jin defeat the invasion."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "shimura",
+   "n": "Lord Shimura",
+   "r": "Jito of Tsushima",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Is Jin's uncle and guardian."
+    ],
+    [
+     0,
+     "Is captured by Khotun Khan."
+    ],
+    [
+     9,
+     "Is rescued by Jin."
+    ],
+    [
+     18,
+     "Orders Jin's arrest."
+    ],
+    [
+     24,
+     "Challenges Jin to a duel."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "khan",
+   "n": "Khotun Khan",
+   "r": "Mongol commander",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Commands the invasion of Tsushima."
+    ],
+    [
+     0,
+     "Captures Lord Shimura."
+    ],
+    [
+     16,
+     "Kills Taka."
+    ],
+    [
+     21,
+     "Uses poison against his opponents."
+    ],
+    [
+     23,
+     "Is defeated by Jin."
+    ]
+   ],
+   "main": true,
+   "dead": 23
+  },
+  {
+   "id": "taka",
+   "n": "Taka",
+   "r": "Captured blacksmith",
+   "a": 1,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     1,
+     "Is Yuna's brother."
+    ],
+    [
+     5,
+     "Is rescued from Mongol captivity."
+    ],
+    [
+     8,
+     "Creates a grappling hook for Jin."
+    ],
+    [
+     16,
+     "Is killed by Khotun Khan."
+    ]
+   ],
+   "main": true,
+   "dead": 16
+  },
+  {
+   "id": "ishikawa",
+   "n": "Sadanobu Ishikawa",
+   "r": "Master archer",
+   "a": 2,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     2,
+     "Agrees to help Jin."
+    ],
+    [
+     2,
+     "Previously trained Tomoe."
+    ],
+    [
+     2,
+     "Seeks to stop his former student's cooperation with the invaders."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tomoe",
+   "n": "Tomoe",
+   "r": "Former archery student",
+   "a": 2,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     2,
+     "Previously studied under Ishikawa."
+    ],
+    [
+     2,
+     "Is helping the Mongol forces."
+    ],
+    [
+     2,
+     "Is sought by Jin and Ishikawa."
+    ]
+   ]
+  },
+  {
+   "id": "ryuzo",
+   "n": "Ryuzo",
+   "r": "Straw Hat leader",
+   "a": 3,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     3,
+     "Was Jin's childhood friend."
+    ],
+    [
+     4,
+     "Struggles to feed his men."
+    ],
+    [
+     9,
+     "Betrays Jin."
+    ],
+    [
+     18,
+     "Is killed by Jin."
+    ]
+   ],
+   "main": true,
+   "dead": 18
+  },
+  {
+   "id": "kenji",
+   "n": "Kenji",
+   "r": "Sake merchant",
+   "a": 5,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     5,
+     "Helps Jin and Yuna locate Taka."
+    ],
+    [
+     5,
+     "Uses his trade to move through occupied territory."
+    ],
+    [
+     5,
+     "Supports Taka's escape."
+    ]
+   ]
+  },
+  {
+   "id": "masako",
+   "n": "Lady Masako Adachi",
+   "r": "Samurai widow",
+   "a": 7,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     7,
+     "Survived the murder of her family."
+    ],
+    [
+     7,
+     "Seeks the people responsible."
+    ],
+    [
+     7,
+     "Agrees to assist Jin."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "goro",
+   "n": "Goro",
+   "r": "Smuggler",
+   "a": 11,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     11,
+     "Has a history with Shimura."
+    ],
+    [
+     11,
+     "Helps send a message to the mainland."
+    ],
+    [
+     11,
+     "Provides transport despite the blockade."
+    ]
+   ]
+  },
+  {
+   "id": "ujimasa",
+   "n": "Ujimasa Yarikawa",
+   "r": "Local lord",
+   "a": 12,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     12,
+     "Leads the people of Yarikawa."
+    ],
+    [
+     12,
+     "Distrusts the Shimura clan."
+    ],
+    [
+     14,
+     "His settlement receives Jin's help during the siege."
+    ]
+   ]
+  },
+  {
+   "id": "temuge",
+   "n": "General Temuge",
+   "r": "Mongol commander",
+   "a": 14,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     14,
+     "Commands the siege of Yarikawa."
+    ],
+    [
+     14,
+     "Confronts Jin during the defense."
+    ],
+    [
+     14,
+     "Is defeated by Jin."
+    ]
+   ],
+   "dead": 14
+  },
+  {
+   "id": "yuriko",
+   "n": "Yuriko",
+   "r": "Sakai family caretaker",
+   "a": 15,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     15,
+     "Helped raise Jin."
+    ],
+    [
+     15,
+     "Remembers his father Kazumasa."
+    ],
+    [
+     15,
+     "Teaches Jin about local plants."
+    ]
+   ]
+  },
+  {
+   "id": "kazumasa",
+   "n": "Kazumasa Sakai",
+   "r": "Jin's late father",
+   "a": 15,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     15,
+     "Was Jin's father."
+    ],
+    [
+     15,
+     "Is remembered through Jin's childhood experiences."
+    ],
+    [
+     15,
+     "His armor is recovered by Jin."
+    ]
+   ],
+   "dead": 15
+  },
+  {
+   "id": "ronin",
+   "n": "Straw Hat Ronin",
+   "r": "Mercenary group",
+   "a": 3,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     3,
+     "Follow Ryuzo."
+    ],
+    [
+     4,
+     "Face a shortage of food."
+    ],
+    [
+     9,
+     "Their leader sides against Jin."
+    ]
+   ]
+  },
+  {
+   "id": "mongols",
+   "n": "Mongol invasion force",
+   "r": "Invading army",
+   "a": 0,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     0,
+     "Invades Tsushima."
+    ],
+    [
+     9,
+     "Loses control of Castle Kaneda."
+    ],
+    [
+     23,
+     "Loses Khotun Khan."
+    ]
+   ],
+   "main": true
+  }
+ ],
+ "links": [
+  [
+   "jin",
+   "yuna",
+   0
+  ],
+  [
+   "jin",
+   "shimura",
+   0
+  ],
+  [
+   "jin",
+   "khan",
+   0
+  ],
+  [
+   "shimura",
+   "khan",
+   0
+  ],
+  [
+   "jin",
+   "taka",
+   1
+  ],
+  [
+   "yuna",
+   "taka",
+   1
+  ],
+  [
+   "jin",
+   "ishikawa",
+   2
+  ],
+  [
+   "ishikawa",
+   "tomoe",
+   2
+  ],
+  [
+   "jin",
+   "ryuzo",
+   3
+  ],
+  [
+   "ryuzo",
+   "ronin",
+   3
+  ],
+  [
+   "jin",
+   "kenji",
+   5
+  ],
+  [
+   "kenji",
+   "taka",
+   5
+  ],
+  [
+   "jin",
+   "masako",
+   7
+  ],
+  [
+   "ryuzo",
+   "khan",
+   9
+  ],
+  [
+   "shimura",
+   "goro",
+   11
+  ],
+  [
+   "jin",
+   "ujimasa",
+   12
+  ],
+  [
+   "jin",
+   "temuge",
+   14
+  ],
+  [
+   "jin",
+   "yuriko",
+   15
+  ],
+  [
+   "jin",
+   "kazumasa",
+   15
+  ],
+  [
+   "yuriko",
+   "kazumasa",
+   15
+  ],
+  [
+   "taka",
+   "khan",
+   16
+  ],
+  [
+   "jin",
+   "mongols",
+   0
+  ]
+ ],
+ "couples": [],
+ "kids": [
+  [
+   "kazumasa",
+   "jin",
+   15
+  ]
+ ]
+}

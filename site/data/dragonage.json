@@ -1,0 +1,768 @@
+{
+ "id": "dragonage",
+ "title": "Dragon Age: Inquisition",
+ "type": "game",
+ "unit": "Mission",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "The Wrath of Heaven",
+   "text": "A survivor of the Conclave explosion awakens with a magical mark capable of closing rifts. Cassandra and her allies investigate whether the survivor can help stop the enormous Breach.",
+   "kw": [
+    "Inquisitor",
+    "Cassandra",
+    "Solas",
+    "Varric",
+    "Breach"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "The Threat Remains",
+   "text": "The emerging Inquisition seeks support from allies and investigates disturbances in the Hinterlands. Conflict between mages and templars complicates efforts to assemble a united response.",
+   "kw": [
+    "Haven",
+    "Leliana",
+    "Josephine",
+    "Cullen",
+    "Hinterlands"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "Champions of the Just",
+   "text": "If the templar route is selected, the Inquisition investigates the order at Therinfal Redoubt. The protagonist confronts a demonic deception and can bring surviving templars into the Inquisition.",
+   "kw": [
+    "Templars",
+    "Therinfal",
+    "Envy",
+    "Cole",
+    "Inquisitor"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "In Hushed Whispers",
+   "text": "If the mage route is selected, the Inquisition investigates the alliance between the rebel mages and Tevinter. A confrontation with Alexius reveals a catastrophic possible future before the protagonist returns to the present.",
+   "kw": [
+    "Redcliffe",
+    "Dorian",
+    "Alexius",
+    "Fiona",
+    "Mages"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "In Your Heart Shall Burn",
+   "text": "The Inquisition closes the Breach but faces an attack on Haven led by Corypheus. The survivors escape into the mountains after the protagonist delays the invaders.",
+   "kw": [
+    "Haven",
+    "Corypheus",
+    "Red lyrium",
+    "Dragon",
+    "Inquisitor"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "From Ashes",
+   "text": "The refugees reach Skyhold, a fortress identified by Solas. The protagonist becomes the Inquisitor and begins organizing resistance against Corypheus.",
+   "kw": [
+    "Skyhold",
+    "Solas",
+    "Inquisitor",
+    "Inquisition",
+    "Corypheus"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "Here Lies the Abyss",
+   "text": "The Inquisition investigates the Grey Wardens' unusual behavior and confronts their involvement with forbidden magic. After escaping the Fade, the Inquisitor determines the Wardens' future role.",
+   "kw": [
+    "Hawke",
+    "Grey Wardens",
+    "Clarel",
+    "Fade",
+    "Nightmare"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "Wicked Eyes and Wicked Hearts",
+   "text": "The Inquisitor attends a political gathering at the Winter Palace to prevent an assassination. The outcome of the investigation shapes the balance of power within Orlais.",
+   "kw": [
+    "Celene",
+    "Gaspard",
+    "Briala",
+    "Winter Palace",
+    "Orlais"
+   ]
+  },
+  {
+   "ch": 9,
+   "title": "What Pride Had Wrought",
+   "text": "The Inquisition races Corypheus's forces to the Temple of Mythal. Its investigation reveals ancient elven knowledge and a magical well whose power can be claimed by the Inquisitor or Morrigan.",
+   "kw": [
+    "Morrigan",
+    "Abelas",
+    "Well of Sorrows",
+    "Mythal",
+    "Temple"
+   ]
+  },
+  {
+   "ch": 10,
+   "title": "The Final Piece",
+   "text": "The consequences of drinking from the Well of Sorrows lead to an encounter with Flemeth. The Inquisition gains a means of confronting Corypheus's dragon.",
+   "kw": [
+    "Flemeth",
+    "Mythal",
+    "Morrigan",
+    "Dragon",
+    "Inquisitor"
+   ]
+  },
+  {
+   "ch": 11,
+   "title": "Doom Upon All the World",
+   "text": "Corypheus attempts to reopen the Breach, forcing the Inquisitor into a final confrontation. After his defeat, a private encounter between Solas and Flemeth reveals a previously concealed aspect of Solas's identity.",
+   "kw": [
+    "Corypheus",
+    "Inquisitor",
+    "Breach",
+    "Solas",
+    "Flemeth"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "inquisitor",
+   "n": "The Inquisitor",
+   "r": "Conclave survivor",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Survives the Conclave explosion."
+    ],
+    [
+     0,
+     "Has a mark capable of closing rifts."
+    ],
+    [
+     4,
+     "Confronts Corypheus at Haven."
+    ],
+    [
+     5,
+     "Becomes leader of the Inquisition."
+    ],
+    [
+     10,
+     "Defeats Corypheus."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "cassandra",
+   "n": "Cassandra Pentaghast",
+   "r": "Seeker",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Questions the survivor of the Conclave."
+    ],
+    [
+     0,
+     "Helps investigate the Breach."
+    ],
+    [
+     1,
+     "Supports the formation of the Inquisition."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "solas",
+   "n": "Solas",
+   "r": "Elven apostate",
+   "a": 0,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     0,
+     "Helps explain the mark and rifts."
+    ],
+    [
+     5,
+     "Guides the Inquisition to Skyhold."
+    ],
+    [
+     10,
+     "Is revealed to be connected to the ancient elven figure Fen'Harel."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "varric",
+   "n": "Varric Tethras",
+   "r": "Dwarven storyteller",
+   "a": 0,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     0,
+     "Helps Cassandra investigate the Breach."
+    ],
+    [
+     1,
+     "Supports the Inquisition."
+    ],
+    [
+     6,
+     "Introduces the Inquisitor to Hawke."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "leliana",
+   "n": "Leliana",
+   "r": "Spymaster",
+   "a": 0,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     0,
+     "Works alongside Cassandra."
+    ],
+    [
+     1,
+     "Coordinates intelligence for the Inquisition."
+    ],
+    [
+     7,
+     "Assists the investigation in Orlais."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "cullen",
+   "n": "Cullen Rutherford",
+   "r": "Military commander",
+   "a": 1,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     1,
+     "Commands Inquisition forces."
+    ],
+    [
+     4,
+     "Organizes defense and evacuation at Haven."
+    ],
+    [
+     5,
+     "Continues commanding troops from Skyhold."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "josephine",
+   "n": "Josephine Montilyet",
+   "r": "Diplomatic adviser",
+   "a": 1,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     1,
+     "Coordinates diplomatic support."
+    ],
+    [
+     5,
+     "Helps expand the Inquisition's influence."
+    ],
+    [
+     7,
+     "Assists its involvement in Orlesian politics."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "cole",
+   "n": "Cole",
+   "r": "Mysterious young man",
+   "a": 2,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     2,
+     "Can assist against Envy on the templar route."
+    ],
+    [
+     4,
+     "Can join the Inquisition regardless of recruitment route."
+    ],
+    [
+     5,
+     "His unusual nature can be explored through dialogue."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "dorian",
+   "n": "Dorian Pavus",
+   "r": "Tevinter mage",
+   "a": 3,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     3,
+     "Can help oppose Alexius on the mage route."
+    ],
+    [
+     4,
+     "Can join the Inquisition regardless of recruitment route."
+    ],
+    [
+     5,
+     "Offers knowledge of Tevinter magic."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "alexius",
+   "n": "Gereon Alexius",
+   "r": "Tevinter magister",
+   "a": 3,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     3,
+     "Seeks control over the rebel mages."
+    ],
+    [
+     3,
+     "Uses time-altering magic."
+    ],
+    [
+     3,
+     "Can be defeated and captured on the mage route."
+    ]
+   ]
+  },
+  {
+   "id": "fiona",
+   "n": "Grand Enchanter Fiona",
+   "r": "Rebel mage leader",
+   "a": 3,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     3,
+     "Leads the rebel mages."
+    ],
+    [
+     3,
+     "Has agreed to an arrangement with Tevinter."
+    ],
+    [
+     3,
+     "Can join the Inquisition on the mage route."
+    ]
+   ]
+  },
+  {
+   "id": "corypheus",
+   "n": "Corypheus",
+   "r": "Ancient darkspawn",
+   "a": 4,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     4,
+     "Attacks Haven."
+    ],
+    [
+     4,
+     "Seeks the protagonist's mark."
+    ],
+    [
+     8,
+     "Attempts to obtain the Well's power."
+    ],
+    [
+     10,
+     "Is defeated by the Inquisitor."
+    ]
+   ],
+   "main": true,
+   "dead": 10
+  },
+  {
+   "id": "hawke",
+   "n": "Hawke",
+   "r": "Champion of Kirkwall",
+   "a": 6,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     6,
+     "Provides information about Corypheus."
+    ],
+    [
+     6,
+     "Assists the investigation of the Grey Wardens."
+    ],
+    [
+     6,
+     "Can survive or remain behind in the Fade."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "clarel",
+   "n": "Clarel de Chanson",
+   "r": "Warden commander",
+   "a": 6,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     6,
+     "Commands the Orlesian Grey Wardens."
+    ],
+    [
+     6,
+     "Is manipulated into using dangerous magic."
+    ],
+    [
+     6,
+     "Dies during the confrontation at Adamant."
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "celene",
+   "n": "Empress Celene",
+   "r": "Orlesian ruler",
+   "a": 7,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     7,
+     "Is threatened by an assassination conspiracy."
+    ],
+    [
+     7,
+     "Faces a challenge to her authority from Gaspard."
+    ],
+    [
+     7,
+     "Her fate depends on the Inquisitor's choices."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "gaspard",
+   "n": "Grand Duke Gaspard",
+   "r": "Orlesian claimant",
+   "a": 7,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     7,
+     "Challenges Celene for the throne."
+    ],
+    [
+     7,
+     "Attends the Winter Palace gathering."
+    ],
+    [
+     7,
+     "Can gain or lose political power."
+    ]
+   ]
+  },
+  {
+   "id": "briala",
+   "n": "Briala",
+   "r": "Elven political agent",
+   "a": 7,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     7,
+     "Maintains an extensive network of contacts."
+    ],
+    [
+     7,
+     "Previously had a relationship with Celene."
+    ],
+    [
+     7,
+     "Can influence the political settlement."
+    ]
+   ]
+  },
+  {
+   "id": "morrigan",
+   "n": "Morrigan",
+   "r": "Arcane adviser",
+   "a": 7,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     7,
+     "Works at the Orlesian court."
+    ],
+    [
+     8,
+     "Accompanies the Inquisitor to the Temple of Mythal."
+    ],
+    [
+     9,
+     "Reunites with Flemeth."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "abelas",
+   "n": "Abelas",
+   "r": "Temple guardian",
+   "a": 8,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     8,
+     "Guards the Temple of Mythal."
+    ],
+    [
+     8,
+     "Possesses ancient elven knowledge."
+    ],
+    [
+     8,
+     "His response to the Inquisitor depends on their choices."
+    ]
+   ]
+  },
+  {
+   "id": "flemeth",
+   "n": "Flemeth",
+   "r": "Mysterious witch",
+   "a": 9,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     9,
+     "Is Morrigan's mother."
+    ],
+    [
+     9,
+     "Is associated with Mythal."
+    ],
+    [
+     10,
+     "Meets Solas in the post-story scene."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "mythal",
+   "n": "Mythal",
+   "r": "Ancient elven figure",
+   "a": 8,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     8,
+     "Is associated with the temple and magical well."
+    ],
+    [
+     9,
+     "Her power is connected to Flemeth."
+    ],
+    [
+     10,
+     "Is involved in the encounter with Solas."
+    ]
+   ],
+   "main": true
+  }
+ ],
+ "links": [
+  [
+   "inquisitor",
+   "cassandra",
+   0
+  ],
+  [
+   "inquisitor",
+   "solas",
+   0
+  ],
+  [
+   "inquisitor",
+   "varric",
+   0
+  ],
+  [
+   "cassandra",
+   "leliana",
+   0
+  ],
+  [
+   "inquisitor",
+   "leliana",
+   0
+  ],
+  [
+   "inquisitor",
+   "cullen",
+   1
+  ],
+  [
+   "inquisitor",
+   "josephine",
+   1
+  ],
+  [
+   "inquisitor",
+   "cole",
+   2
+  ],
+  [
+   "inquisitor",
+   "dorian",
+   3
+  ],
+  [
+   "dorian",
+   "alexius",
+   3
+  ],
+  [
+   "alexius",
+   "fiona",
+   3
+  ],
+  [
+   "inquisitor",
+   "corypheus",
+   4
+  ],
+  [
+   "varric",
+   "hawke",
+   6
+  ],
+  [
+   "inquisitor",
+   "hawke",
+   6
+  ],
+  [
+   "inquisitor",
+   "clarel",
+   6
+  ],
+  [
+   "celene",
+   "gaspard",
+   7
+  ],
+  [
+   "celene",
+   "briala",
+   7
+  ],
+  [
+   "inquisitor",
+   "celene",
+   7
+  ],
+  [
+   "inquisitor",
+   "morrigan",
+   7
+  ],
+  [
+   "inquisitor",
+   "abelas",
+   8
+  ],
+  [
+   "abelas",
+   "mythal",
+   8
+  ],
+  [
+   "morrigan",
+   "flemeth",
+   9
+  ],
+  [
+   "flemeth",
+   "mythal",
+   9
+  ],
+  [
+   "solas",
+   "flemeth",
+   10
+  ]
+ ],
+ "couples": [],
+ "kids": [
+  [
+   "flemeth",
+   "morrigan",
+   9
+  ]
+ ]
+}

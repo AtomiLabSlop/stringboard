@@ -1,0 +1,3007 @@
+{
+ "id": "thewire",
+ "title": "The Wire",
+ "type": "series",
+ "background": "assets/bg/thewire.webp",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 101,
+   "title": "The Target",
+   "text": "McNulty complains to a judge after D'Angelo escapes a murder conviction. The police face pressure to examine the Barksdale operation, while D'Angelo is reassigned to the low-rise projects.",
+   "kw": [
+    "McNulty",
+    "D'Angelo",
+    "Avon",
+    "Stringer",
+    "Phelan",
+    "Bubbles"
+   ]
+  },
+  {
+   "ch": 102,
+   "title": "The Detail",
+   "text": "The death of a witness strengthens the argument for investigating Barksdale. Daniels assembles a special detail, but a reckless visit to the towers exposes serious disciplinary problems.",
+   "kw": [
+    "Daniels",
+    "Greggs",
+    "Rawls",
+    "Herc",
+    "Carver",
+    "Prez"
+   ]
+  },
+  {
+   "ch": 103,
+   "title": "The Buys",
+   "text": "The officers struggle to identify the people running the drug organization. Omar's crew steals a shipment from the low-rise dealers, while the police conduct a raid that yields little lasting progress.",
+   "kw": [
+    "Omar",
+    "Bodie",
+    "D'Angelo",
+    "Freamon",
+    "Avon",
+    "Daniels"
+   ]
+  },
+  {
+   "ch": 104,
+   "title": "Old Cases",
+   "text": "Bunk and McNulty revisit a killing potentially connected to the Barksdales. Bodie escapes juvenile detention and Avon directs his people to retaliate against Omar.",
+   "kw": [
+    "Bunk",
+    "McNulty",
+    "Bodie",
+    "Omar",
+    "Avon",
+    "Deirdre"
+   ]
+  },
+  {
+   "ch": 105,
+   "title": "The Pager",
+   "text": "The detail gains access to pager traffic and attempts to interpret the coded numbers. The Barksdale crew identifies a member of Omar's circle, putting the young people in the pit in a dangerous position.",
+   "kw": [
+    "Pager",
+    "Prez",
+    "Wallace",
+    "Poot",
+    "Brandon",
+    "Stringer"
+   ]
+  },
+  {
+   "ch": 106,
+   "title": "The Wire",
+   "text": "Brandon's body is discovered, leaving Wallace deeply disturbed by his role in locating him. Investigators begin monitoring calls while Daniels resists demands for premature arrests.",
+   "kw": [
+    "Brandon",
+    "Wallace",
+    "Omar",
+    "Daniels",
+    "Rawls",
+    "Wiretap"
+   ]
+  },
+  {
+   "ch": 107,
+   "title": "One Arrest",
+   "text": "The investigation produces a limited drug seizure, prompting the organization to change its communications. The detectives must protect their broader case against pressure from homicide supervisors.",
+   "kw": [
+    "Greggs",
+    "Daniels",
+    "Rawls",
+    "Stringer",
+    "Payphones",
+    "Sydnor"
+   ]
+  },
+  {
+   "ch": 108,
+   "title": "Lessons",
+   "text": "A large cash seizure leads the detail toward a politically connected driver, but orders from above prevent further action. Omar retaliates against the Barksdale organization.",
+   "kw": [
+    "Clay Davis",
+    "Daniels",
+    "Marla",
+    "Omar",
+    "Stinkum",
+    "Money"
+   ]
+  },
+  {
+   "ch": 109,
+   "title": "Game Day",
+   "text": "A basketball game brings together Avon and his East Baltimore counterpart Proposition Joe. The detectives finally see Avon in public, while Omar's campaign against him escalates.",
+   "kw": [
+    "Avon",
+    "Proposition Joe",
+    "Omar",
+    "Basketball",
+    "Freamon",
+    "Money"
+   ]
+  },
+  {
+   "ch": 110,
+   "title": "The Cost",
+   "text": "Bubbles considers changing his life as the detail prepares an undercover operation. Greggs is critically wounded when the meeting with a drug supplier goes wrong.",
+   "kw": [
+    "Greggs",
+    "Orlando",
+    "Bubbles",
+    "Daniels",
+    "Avon",
+    "Undercover"
+   ]
+  },
+  {
+   "ch": 111,
+   "title": "The Hunt",
+   "text": "The department mobilizes in response to Greggs's shooting. Investigators face demands for immediate results even though mass arrests threaten their longer investigation.",
+   "kw": [
+    "Greggs",
+    "Rawls",
+    "Daniels",
+    "McNulty",
+    "Bubbles",
+    "Raids"
+   ]
+  },
+  {
+   "ch": 112,
+   "title": "Cleaning Up",
+   "text": "The detail finds another way to observe the organization's leadership. Wallace returns to the pit, where Bodie and Poot kill him under orders from above.",
+   "kw": [
+    "Wallace",
+    "Bodie",
+    "Poot",
+    "Stringer",
+    "Avon",
+    "D'Angelo"
+   ]
+  },
+  {
+   "ch": 113,
+   "title": "Sentencing",
+   "text": "The investigation ends with prison sentences for Avon and several associates, but Stringer remains free. D'Angelo abandons cooperation after his mother appeals to family loyalty.",
+   "kw": [
+    "Avon",
+    "D'Angelo",
+    "Brianna",
+    "Stringer",
+    "Levy",
+    "Daniels"
+   ]
+  },
+  {
+   "ch": 201,
+   "title": "Ebb Tide",
+   "text": "A dispute between Valchek and union leader Frank Sobotka unfolds at the docks. McNulty finds a body in the water, and port officer Beadie Russell discovers numerous dead women inside a shipping container.",
+   "kw": [
+    "Frank",
+    "Valchek",
+    "Beadie",
+    "McNulty",
+    "Nick",
+    "Container"
+   ]
+  },
+  {
+   "ch": 202,
+   "title": "Collateral Damage",
+   "text": "Police jurisdictions argue over responsibility for the deaths at the port. Frank demands answers from his smuggling associates, while Avon and D'Angelo struggle with their relationship in prison.",
+   "kw": [
+    "Beadie",
+    "Valchek",
+    "Frank",
+    "The Greek",
+    "Avon",
+    "D'Angelo"
+   ]
+  },
+  {
+   "ch": 203,
+   "title": "Hot Shots",
+   "text": "Nick and Ziggy attempt to profit from stolen cargo as Frank seeks political support for the docks. A prison scheme organized by Avon further alienates D'Angelo.",
+   "kw": [
+    "Nick",
+    "Ziggy",
+    "Frank",
+    "Avon",
+    "D'Angelo",
+    "Wee-Bey"
+   ]
+  },
+  {
+   "ch": 204,
+   "title": "Hard Cases",
+   "text": "Daniels negotiates the formation of a new investigative team. Frank objects to his relatives' independent criminal dealings, while Avon uses information about a corrupt guard to improve his own position.",
+   "kw": [
+    "Daniels",
+    "Burrell",
+    "Frank",
+    "Nick",
+    "Ziggy",
+    "Avon"
+   ]
+  },
+  {
+   "ch": 205,
+   "title": "Undertow",
+   "text": "Ziggy's attempt to sell drugs brings him into conflict with established dealers. Beadie identifies a promising source of information about movements of freight through the port.",
+   "kw": [
+    "Ziggy",
+    "Nick",
+    "Beadie",
+    "Frank",
+    "Vondas",
+    "Containers"
+   ]
+  },
+  {
+   "ch": 206,
+   "title": "All Prologue",
+   "text": "Stringer arranges D'Angelo's death without Avon's knowledge, staging it as suicide. Omar appears as a witness in Bird's trial as the investigators develop their understanding of the docks.",
+   "kw": [
+    "D'Angelo",
+    "Stringer",
+    "Omar",
+    "Bird",
+    "Nick",
+    "Frank"
+   ]
+  },
+  {
+   "ch": 207,
+   "title": "Backwash",
+   "text": "The port investigation reveals a link between the smugglers and Proposition Joe. D'Angelo's funeral brings his relatives and associates together as Stringer explores a new supply arrangement.",
+   "kw": [
+    "D'Angelo",
+    "Avon",
+    "Stringer",
+    "Proposition Joe",
+    "Sergei",
+    "Beadie"
+   ]
+  },
+  {
+   "ch": 208,
+   "title": "Duck and Cover",
+   "text": "Frank begins to suspect that law enforcement is monitoring his organization. The detail pursues a lead involving Sergei while the Barksdale dealers seek new territory.",
+   "kw": [
+    "Frank",
+    "Sergei",
+    "McNulty",
+    "Nick",
+    "The Greek",
+    "Bodie"
+   ]
+  },
+  {
+   "ch": 209,
+   "title": "Stray Rounds",
+   "text": "Stringer negotiates with Proposition Joe despite Avon's opposition. A child's death during a street conflict highlights the consequences of territorial competition, and Avon brings in Brother Mouzone.",
+   "kw": [
+    "Stringer",
+    "Avon",
+    "Proposition Joe",
+    "Mouzone",
+    "Colvin",
+    "Nick"
+   ]
+  },
+  {
+   "ch": 210,
+   "title": "Storm Warnings",
+   "text": "Ziggy reacts violently after being cheated in a stolen-car transaction and is arrested. Valchek's dispute with Daniels draws the FBI into the port investigation.",
+   "kw": [
+    "Ziggy",
+    "Glekas",
+    "Nick",
+    "Frank",
+    "Valchek",
+    "Mouzone"
+   ]
+  },
+  {
+   "ch": 211,
+   "title": "Bad Dreams",
+   "text": "Arrests threaten the smuggling network and Frank considers cooperating with investigators. Stringer's deception sends Omar after Brother Mouzone, but Omar realizes that he has been misled.",
+   "kw": [
+    "Frank",
+    "Nick",
+    "The Greek",
+    "Vondas",
+    "Omar",
+    "Mouzone"
+   ]
+  },
+  {
+   "ch": 212,
+   "title": "Port in a Storm",
+   "text": "Frank's body is recovered and the surviving smugglers leave the area. The union's refusal to replace its leadership puts its future in jeopardy, while Stringer completes his agreement with Proposition Joe.",
+   "kw": [
+    "Frank",
+    "Nick",
+    "The Greek",
+    "Vondas",
+    "Union",
+    "Stringer"
+   ]
+  },
+  {
+   "ch": 301,
+   "title": "Time After Time",
+   "text": "The demolition of the housing towers forces the Barksdale organization to reconsider its territory. Police and political leaders struggle with crime targets as investigators seek evidence against Stringer.",
+   "kw": [
+    "Towers",
+    "Stringer",
+    "Daniels",
+    "McNulty",
+    "Marlo",
+    "Colvin"
+   ]
+  },
+  {
+   "ch": 302,
+   "title": "All Due Respect",
+   "text": "McNulty revisits D'Angelo's apparent suicide while Omar continues challenging the Barksdale dealers. Recently released prisoner Dennis Wise struggles to adjust to civilian life.",
+   "kw": [
+    "McNulty",
+    "D'Angelo",
+    "Omar",
+    "Cutty",
+    "Colvin",
+    "Rawls"
+   ]
+  },
+  {
+   "ch": 303,
+   "title": "Dead Soldiers",
+   "text": "A robbery leaves Omar's group mourning a loss. The police face escalating demands to reduce crime, and Daniels redirects his investigators after their existing leads fail.",
+   "kw": [
+    "Omar",
+    "Tosha",
+    "Daniels",
+    "Proposition Joe",
+    "Colvin",
+    "Rawls"
+   ]
+  },
+  {
+   "ch": 304,
+   "title": "Hamsterdam",
+   "text": "Colvin begins an unauthorized experiment that concentrates drug dealing in selected areas. Cutty considers returning to his old associates as the police anticipate Avon's release.",
+   "kw": [
+    "Colvin",
+    "Hamsterdam",
+    "Cutty",
+    "Avon",
+    "Bubbles",
+    "Donette"
+   ]
+  },
+  {
+   "ch": 305,
+   "title": "Straight and True",
+   "text": "Avon returns from prison to a changed criminal organization. Colvin's experiment begins to take shape, while Stringer's business ambitions increasingly diverge from Avon's priorities.",
+   "kw": [
+    "Avon",
+    "Stringer",
+    "Colvin",
+    "Hamsterdam",
+    "Cutty",
+    "McNulty"
+   ]
+  },
+  {
+   "ch": 306,
+   "title": "Homecoming",
+   "text": "Avon moves toward open conflict with Marlo over territory. Cutty discovers that he no longer wants to participate in violence, while police seek to renew their Barksdale investigation.",
+   "kw": [
+    "Avon",
+    "Marlo",
+    "Cutty",
+    "Stringer",
+    "Daniels",
+    "McNulty"
+   ]
+  },
+  {
+   "ch": 307,
+   "title": "Back Burners",
+   "text": "A communications lead helps the detail rebuild its investigation. Marlo escalates the rivalry with Avon as Stringer worries that Brianna may learn more about D'Angelo's death.",
+   "kw": [
+    "Marlo",
+    "Avon",
+    "Stringer",
+    "Brianna",
+    "Freamon",
+    "Donette"
+   ]
+  },
+  {
+   "ch": 308,
+   "title": "Moral Midgetry",
+   "text": "The investigators pursue the source of the gang's phones, and the rivalry over territory intensifies. Stringer admits his involvement in D'Angelo's death to Avon, deepening their disagreement.",
+   "kw": [
+    "Stringer",
+    "Avon",
+    "D'Angelo",
+    "Marlo",
+    "Prez",
+    "Colvin"
+   ]
+  },
+  {
+   "ch": 309,
+   "title": "Slapstick",
+   "text": "Prez accidentally kills another police officer, ending his prospects as a detective. Cutty seeks support for a boxing gym, while the detail learns more about Colvin's experiment.",
+   "kw": [
+    "Prez",
+    "McNulty",
+    "Cutty",
+    "Hamsterdam",
+    "Bubbles",
+    "Colvin"
+   ]
+  },
+  {
+   "ch": 310,
+   "title": "Reformation",
+   "text": "Brother Mouzone returns to Baltimore and searches for Omar. As Hamsterdam attracts outside attention, Stringer and Avon become increasingly divided over their future.",
+   "kw": [
+    "Mouzone",
+    "Omar",
+    "Stringer",
+    "Avon",
+    "Colvin",
+    "Pearlman"
+   ]
+  },
+  {
+   "ch": 311,
+   "title": "Middle Ground",
+   "text": "Avon and Stringer each act against the other's interests. Omar and Brother Mouzone kill Stringer, while the investigators approach the leadership of the organization.",
+   "kw": [
+    "Stringer",
+    "Avon",
+    "Omar",
+    "Mouzone",
+    "McNulty",
+    "Colvin"
+   ]
+  },
+  {
+   "ch": 312,
+   "title": "Mission Accomplished",
+   "text": "Police arrest Avon and end the Hamsterdam experiment after its existence becomes public. McNulty chooses a different role in the department as Marlo benefits from his rival's removal.",
+   "kw": [
+    "Avon",
+    "Marlo",
+    "Colvin",
+    "Carcetti",
+    "McNulty",
+    "Hamsterdam"
+   ]
+  },
+  {
+   "ch": 401,
+   "title": "Boys of Summer",
+   "text": "Four school friends spend their summer navigating the neighborhood's street economy. Marlo's enforcers maintain his control while Prez prepares to teach in a public school.",
+   "kw": [
+    "Michael",
+    "Randy",
+    "Namond",
+    "Dukie",
+    "Marlo",
+    "Prez"
+   ]
+  },
+  {
+   "ch": 402,
+   "title": "Soft Eyes",
+   "text": "Prez confronts the realities of classroom preparation. Herc encounters a compromising situation involving the mayor, and the major crimes detail pursues politically sensitive financial evidence.",
+   "kw": [
+    "Prez",
+    "Herc",
+    "Royce",
+    "Daniels",
+    "Freamon",
+    "Pearlman"
+   ]
+  },
+  {
+   "ch": 403,
+   "title": "Home Rooms",
+   "text": "The children begin a new school year as Michael attracts attention on Bodie's corner. The mayoral campaign intensifies and investigators face pressure over their political inquiries.",
+   "kw": [
+    "Michael",
+    "Bodie",
+    "Marlo",
+    "Prez",
+    "Carcetti",
+    "Royce"
+   ]
+  },
+  {
+   "ch": 404,
+   "title": "Refugees",
+   "text": "Changes in leadership weaken the major crimes detail. Cutty tries to connect with Michael, while school staff seek ways to address the needs of disruptive students.",
+   "kw": [
+    "Cutty",
+    "Michael",
+    "Herc",
+    "Marimow",
+    "Prez",
+    "Colvin"
+   ]
+  },
+  {
+   "ch": 405,
+   "title": "Alliances",
+   "text": "Colvin helps develop a classroom experiment aimed at students shaped by street life. Chris approaches Michael, and Randy worries about his connection to a missing neighborhood boy.",
+   "kw": [
+    "Colvin",
+    "Namond",
+    "Chris",
+    "Michael",
+    "Randy",
+    "Prez"
+   ]
+  },
+  {
+   "ch": 406,
+   "title": "Margin of Error",
+   "text": "Carcetti defeats Royce in the Democratic mayoral primary. Omar faces a murder accusation, while detectives discover that their investigation of a politically important killing has taken a misleading course.",
+   "kw": [
+    "Carcetti",
+    "Royce",
+    "Omar",
+    "Greggs",
+    "Election",
+    "Braddock"
+   ]
+  },
+  {
+   "ch": 407,
+   "title": "Unto Others",
+   "text": "Omar appeals to Bunk for help with the murder charge. The school experiments with alternative methods of teaching, and the outgoing and incoming political leaders discuss the transition.",
+   "kw": [
+    "Omar",
+    "Bunk",
+    "Prez",
+    "Colvin",
+    "Royce",
+    "Carcetti"
+   ]
+  },
+  {
+   "ch": 408,
+   "title": "Corner Boys",
+   "text": "Colvin draws on the students' experience of street commerce to teach them. Michael's home life is disrupted by the return of his younger brother's father, and Carcetti examines police practices.",
+   "kw": [
+    "Colvin",
+    "Namond",
+    "Michael",
+    "Bug",
+    "Carcetti",
+    "Chris"
+   ]
+  },
+  {
+   "ch": 409,
+   "title": "Know Your Place",
+   "text": "Carcetti attempts to change police leadership while discovering political limits on his authority. Michael seeks help from Marlo's organization with a serious problem at home.",
+   "kw": [
+    "Carcetti",
+    "Daniels",
+    "Burrell",
+    "Michael",
+    "Chris",
+    "Poot"
+   ]
+  },
+  {
+   "ch": 410,
+   "title": "Misgivings",
+   "text": "Police commanders demand more arrests as part of their struggle for political survival. Chris kills the man Michael fears, and the treatment of Randy's information creates growing danger for him.",
+   "kw": [
+    "Chris",
+    "Michael",
+    "Randy",
+    "Herc",
+    "Burrell",
+    "Carver"
+   ]
+  },
+  {
+   "ch": 411,
+   "title": "A New Day",
+   "text": "Freamon recognizes that abandoned buildings may explain a series of disappearances. Randy's isolation increases, and Omar turns his attention toward Proposition Joe's supply network.",
+   "kw": [
+    "Freamon",
+    "Snoop",
+    "Chris",
+    "Randy",
+    "Omar",
+    "Proposition Joe"
+   ]
+  },
+  {
+   "ch": 412,
+   "title": "That's Got His Own",
+   "text": "Carcetti confronts the scale of the school system's financial crisis. Randy's foster home is attacked, while Omar's crew intercepts a major shipment and Michael begins a new life within Marlo's organization.",
+   "kw": [
+    "Carcetti",
+    "Randy",
+    "Carver",
+    "Omar",
+    "Michael",
+    "School deficit"
+   ]
+  },
+  {
+   "ch": 413,
+   "title": "Final Grades",
+   "text": "The police uncover numerous bodies and Bodie is killed after talking with McNulty. Bubbles loses Sherrod through an unintended poisoning, while the four school friends face sharply different futures.",
+   "kw": [
+    "Bodie",
+    "Bubbles",
+    "Sherrod",
+    "Namond",
+    "Randy",
+    "Dukie",
+    "Michael"
+   ]
+  },
+  {
+   "ch": 501,
+   "title": "More with Less",
+   "text": "Budget cuts undermine the investigation of Marlo and leave officers without adequate resources. At the Baltimore Sun, journalists struggle with a shrinking newsroom and pressure to produce compelling stories.",
+   "kw": [
+    "McNulty",
+    "Marlo",
+    "Carver",
+    "Gus",
+    "Templeton",
+    "Budget"
+   ]
+  },
+  {
+   "ch": 502,
+   "title": "Unconfirmed Reports",
+   "text": "McNulty begins manufacturing evidence of a supposed serial murderer to attract resources. Marlo seeks a more direct route to his suppliers as the police continue investigating Clay Davis.",
+   "kw": [
+    "McNulty",
+    "Freamon",
+    "Marlo",
+    "Avon",
+    "Clay Davis",
+    "Gus"
+   ]
+  },
+  {
+   "ch": 503,
+   "title": "Not for Attribution",
+   "text": "The press obtains damaging information about city plans for policing. Marlo pursues greater independence from Proposition Joe, while Butchie's killing draws Omar back toward Baltimore.",
+   "kw": [
+    "Marlo",
+    "Butchie",
+    "Omar",
+    "Proposition Joe",
+    "Gus",
+    "Templeton"
+   ]
+  },
+  {
+   "ch": 504,
+   "title": "Transitions",
+   "text": "Marlo eliminates Proposition Joe and takes control of his supply arrangement. Changes at police headquarters and a prominent grand jury proceeding compete for attention in the newsroom.",
+   "kw": [
+    "Marlo",
+    "Proposition Joe",
+    "Cheese",
+    "Daniels",
+    "Clay Davis",
+    "Newsroom"
+   ]
+  },
+  {
+   "ch": 505,
+   "title": "React Quotes",
+   "text": "Freamon uses the attention created by McNulty's false case to pursue Marlo outside normal legal channels. Templeton's reporting adds momentum to the invented threat.",
+   "kw": [
+    "Freamon",
+    "McNulty",
+    "Templeton",
+    "Marlo",
+    "Gus",
+    "Wiretap"
+   ]
+  },
+  {
+   "ch": 506,
+   "title": "The Dickensian Aspect",
+   "text": "The growing publicity around homelessness creates a political opportunity for Carcetti. Omar survives an attack by Marlo's crew and continues his campaign despite his injuries.",
+   "kw": [
+    "Omar",
+    "Marlo",
+    "Chris",
+    "Carcetti",
+    "Templeton",
+    "Homelessness"
+   ]
+  },
+  {
+   "ch": 507,
+   "title": "Took",
+   "text": "The false investigation draws additional attention and resources after a reported call to the newspaper. Bunk continues pressing for progress on the actual killings connected to the vacant houses.",
+   "kw": [
+    "McNulty",
+    "Templeton",
+    "Bunk",
+    "Freamon",
+    "Chris",
+    "Newsroom"
+   ]
+  },
+  {
+   "ch": 508,
+   "title": "Clarifications",
+   "text": "The city's response to the supposed serial murderer expands. Omar is unexpectedly killed by a neighborhood child, while Bunk's investigation advances independently of the fabricated case.",
+   "kw": [
+    "Omar",
+    "Kenard",
+    "McNulty",
+    "Bunk",
+    "Carver",
+    "Carcetti"
+   ]
+  },
+  {
+   "ch": 509,
+   "title": "Late Editions",
+   "text": "Freamon's investigation leads to a major case against Marlo's organization. Michael recognizes the danger posed by Snoop and kills her, while Greggs brings the false investigation to the attention of her superiors.",
+   "kw": [
+    "Freamon",
+    "Marlo",
+    "Michael",
+    "Snoop",
+    "Greggs",
+    "Daniels"
+   ]
+  },
+  {
+   "ch": 510,
+   "title": "-30-",
+   "text": "Political and legal compromises contain the fallout from the fabricated case. The final montage shows the city's institutions continuing to reproduce familiar patterns despite changes in the lives of individual characters.",
+   "kw": [
+    "McNulty",
+    "Daniels",
+    "Marlo",
+    "Michael",
+    "Dukie",
+    "Bubbles",
+    "Templeton",
+    "Carcetti"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "mcnulty",
+   "n": "Jimmy McNulty",
+   "r": "Homicide detective",
+   "a": 0,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     0,
+     "Questions the Barksdale acquittal with Judge Phelan."
+    ],
+    [
+     12,
+     "Is transferred to marine duty after the investigation."
+    ],
+    [
+     13,
+     "Finds a body in the harbor."
+    ],
+    [
+     32,
+     "Continues investigating the Barksdale leadership."
+    ],
+    [
+     36,
+     "Leaves the detail for patrol work."
+    ],
+    [
+     51,
+     "Fabricates evidence of a serial murderer."
+    ],
+    [
+     59,
+     "Leaves police work after the deception is exposed."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bunk",
+   "n": "William Bunk Moreland",
+   "r": "Homicide detective",
+   "a": 0,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     0,
+     "Works alongside McNulty."
+    ],
+    [
+     3,
+     "Reexamines a killing with McNulty."
+    ],
+    [
+     43,
+     "Investigates the case against Omar."
+    ],
+    [
+     56,
+     "Resists pressure to abandon the vacant-house murders."
+    ],
+    [
+     59,
+     "Continues working in homicide."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "daniels",
+   "n": "Cedric Daniels",
+   "r": "Police lieutenant",
+   "a": 1,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     1,
+     "Commands the Barksdale detail."
+    ],
+    [
+     12,
+     "Resists pressure to close the case prematurely."
+    ],
+    [
+     16,
+     "Secures a new detail to investigate the docks."
+    ],
+    [
+     36,
+     "His unit arrests Avon again."
+    ],
+    [
+     45,
+     "Is promoted by the incoming administration."
+    ],
+    [
+     59,
+     "Leaves the police and becomes a lawyer."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "greggs",
+   "n": "Shakima Kima Greggs",
+   "r": "Narcotics detective",
+   "a": 1,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     1,
+     "Works with Daniels and uses Bubbles as an informant."
+    ],
+    [
+     9,
+     "Is seriously wounded during an undercover operation."
+    ],
+    [
+     12,
+     "Survives her injuries."
+    ],
+    [
+     40,
+     "Moves to homicide."
+    ],
+    [
+     58,
+     "Reports the fabricated serial murder case."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "freamon",
+   "n": "Lester Freamon",
+   "r": "Police detective",
+   "a": 2,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     2,
+     "Locates an old photograph of Avon."
+    ],
+    [
+     5,
+     "Helps establish the electronic investigation."
+    ],
+    [
+     8,
+     "Investigates the organization's finances."
+    ],
+    [
+     19,
+     "Traces suspicious containers."
+    ],
+    [
+     47,
+     "Identifies the vacant buildings as burial sites."
+    ],
+    [
+     54,
+     "Uses the fabricated case to finance surveillance."
+    ],
+    [
+     59,
+     "Retires from police work."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "prez",
+   "n": "Roland Pryzbylewski",
+   "r": "Police officer",
+   "a": 1,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     1,
+     "Participates in a disastrous visit to the towers."
+    ],
+    [
+     4,
+     "Helps decipher the pager code."
+    ],
+    [
+     33,
+     "Accidentally kills another officer."
+    ],
+    [
+     37,
+     "Begins work as a schoolteacher."
+    ],
+    [
+     49,
+     "Tries to help Dukie adjust to high school."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "herc",
+   "n": "Thomas Hauk",
+   "r": "Police officer",
+   "a": 1,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     1,
+     "Works in the detail with Carver."
+    ],
+    [
+     38,
+     "Obtains leverage after discovering the mayor in a compromising situation."
+    ],
+    [
+     46,
+     "Mishandles information supplied by Randy."
+    ],
+    [
+     50,
+     "Works for attorney Maurice Levy."
+    ],
+    [
+     59,
+     "Remains employed by Levy."
+    ]
+   ]
+  },
+  {
+   "id": "carver",
+   "n": "Ellis Carver",
+   "r": "Police officer",
+   "a": 1,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     1,
+     "Works with Herc in the Barksdale detail."
+    ],
+    [
+     29,
+     "Serves in the Western District."
+    ],
+    [
+     48,
+     "Attempts to protect Randy after an attack on his foster home."
+    ],
+    [
+     50,
+     "Works as a police sergeant."
+    ],
+    [
+     59,
+     "Continues his police career."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "rawls",
+   "n": "William Rawls",
+   "r": "Homicide supervisor",
+   "a": 0,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     0,
+     "Is frustrated by McNulty's conduct."
+    ],
+    [
+     10,
+     "Manages the response to Greggs's shooting."
+    ],
+    [
+     28,
+     "Pressures district commanders over crime numbers."
+    ],
+    [
+     40,
+     "Has influence over the reorganization of major crimes."
+    ],
+    [
+     59,
+     "Becomes head of the state police."
+    ]
+   ]
+  },
+  {
+   "id": "burrell",
+   "n": "Ervin Burrell",
+   "r": "Deputy police commissioner",
+   "a": 1,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     1,
+     "Oversees the formation of Daniels's detail."
+    ],
+    [
+     16,
+     "Negotiates with Daniels over the docks case."
+    ],
+    [
+     46,
+     "Attempts to preserve his position through increased arrests."
+    ],
+    [
+     53,
+     "Loses his position as commissioner."
+    ]
+   ]
+  },
+  {
+   "id": "pearlman",
+   "n": "Rhonda Pearlman",
+   "r": "Prosecutor",
+   "a": 4,
+   "x": -390,
+   "y": 802,
+   "f": [
+    [
+     5,
+     "Provides legal support for the wiretap investigation."
+    ],
+    [
+     34,
+     "Works with Daniels to obtain authorization for new surveillance."
+    ],
+    [
+     38,
+     "Supports investigation of political finances."
+    ],
+    [
+     59,
+     "Becomes a judge."
+    ]
+   ]
+  },
+  {
+   "id": "phelan",
+   "n": "Daniel Phelan",
+   "r": "Judge",
+   "a": 0,
+   "x": -40,
+   "y": 1182,
+   "f": [
+    [
+     0,
+     "Hears D'Angelo's case."
+    ],
+    [
+     0,
+     "Receives McNulty's concerns about the Barksdales."
+    ],
+    [
+     1,
+     "His intervention prompts police leadership to establish a detail."
+    ]
+   ]
+  },
+  {
+   "id": "bubbles",
+   "n": "Bubbles",
+   "r": "Police informant",
+   "a": 0,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     0,
+     "Survives through street schemes with Johnny."
+    ],
+    [
+     1,
+     "Helps Greggs identify dealers."
+    ],
+    [
+     9,
+     "Considers getting clean."
+    ],
+    [
+     36,
+     "Works with another young street companion."
+    ],
+    [
+     49,
+     "Accidentally causes Sherrod's death."
+    ],
+    [
+     59,
+     "Continues recovery and is welcomed upstairs by his sister."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "johnny",
+   "n": "Johnny Weeks",
+   "r": "Street hustler",
+   "a": 0,
+   "x": 264,
+   "y": -453,
+   "f": [
+    [
+     0,
+     "Works with Bubbles on street scams."
+    ],
+    [
+     29,
+     "Objects to Bubbles cooperating with police."
+    ],
+    [
+     36,
+     "Is found dead in Hamsterdam."
+    ]
+   ],
+   "dead": 36
+  },
+  {
+   "id": "avon",
+   "n": "Avon Barksdale",
+   "r": "Drug organization leader",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Is D'Angelo's uncle and controls a West Baltimore organization."
+    ],
+    [
+     5,
+     "Rewards members who helped identify Brandon."
+    ],
+    [
+     12,
+     "Is imprisoned."
+    ],
+    [
+     29,
+     "Returns to Baltimore."
+    ],
+    [
+     32,
+     "Learns Stringer arranged D'Angelo's death."
+    ],
+    [
+     35,
+     "Provides information that exposes Stringer to Mouzone."
+    ],
+    [
+     36,
+     "Is arrested again."
+    ],
+    [
+     51,
+     "Helps arrange Marlo's contact with his suppliers from prison."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "stringer",
+   "n": "Russell Stringer Bell",
+   "r": "Drug organization manager",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Works closely with Avon."
+    ],
+    [
+     6,
+     "Changes communications practices in response to police attention."
+    ],
+    [
+     11,
+     "Orders Wallace's killing."
+    ],
+    [
+     18,
+     "Arranges D'Angelo's death."
+    ],
+    [
+     21,
+     "Negotiates with Proposition Joe without Avon's approval."
+    ],
+    [
+     32,
+     "Admits his role in D'Angelo's death to Avon."
+    ],
+    [
+     35,
+     "Is killed by Omar and Brother Mouzone."
+    ]
+   ],
+   "main": true,
+   "dead": 35
+  },
+  {
+   "id": "dangelo",
+   "n": "D'Angelo Barksdale",
+   "r": "Drug crew supervisor",
+   "a": 0,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     0,
+     "Is acquitted of murder and assigned to the pit."
+    ],
+    [
+     2,
+     "Explains the hierarchy of the organization to his younger dealers."
+    ],
+    [
+     5,
+     "Is disturbed by Brandon's death."
+    ],
+    [
+     12,
+     "Rejects a deal to cooperate with prosecutors."
+    ],
+    [
+     16,
+     "Distances himself from Avon's business."
+    ],
+    [
+     18,
+     "Is murdered in prison on Stringer's orders."
+    ]
+   ],
+   "main": true,
+   "dead": 18
+  },
+  {
+   "id": "wallace",
+   "n": "Wallace",
+   "r": "Young street dealer",
+   "a": 2,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     2,
+     "Works for D'Angelo alongside Bodie and Poot."
+    ],
+    [
+     4,
+     "Helps identify Brandon."
+    ],
+    [
+     5,
+     "Is traumatized after seeing Brandon's body."
+    ],
+    [
+     11,
+     "Returns to Baltimore and is killed by Bodie and Poot."
+    ]
+   ],
+   "main": true,
+   "dead": 11
+  },
+  {
+   "id": "bodie",
+   "n": "Preston Bodie Broadus",
+   "r": "Street dealer",
+   "a": 2,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     2,
+     "Works in the pit under D'Angelo."
+    ],
+    [
+     11,
+     "Participates in Wallace's killing."
+    ],
+    [
+     12,
+     "Continues dealing after Avon's imprisonment."
+    ],
+    [
+     39,
+     "Works on a corner that attracts Marlo's attention."
+    ],
+    [
+     49,
+     "Talks to McNulty and is subsequently killed by Marlo's organization."
+    ]
+   ],
+   "main": true,
+   "dead": 49
+  },
+  {
+   "id": "poot",
+   "n": "Malik Poot Carr",
+   "r": "Street dealer",
+   "a": 2,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     2,
+     "Works with Wallace and Bodie."
+    ],
+    [
+     4,
+     "Helps identify Brandon."
+    ],
+    [
+     11,
+     "Participates in Wallace's killing."
+    ],
+    [
+     45,
+     "Returns to the neighborhood after imprisonment."
+    ],
+    [
+     59,
+     "Is no longer working on the corner."
+    ]
+   ]
+  },
+  {
+   "id": "omar",
+   "n": "Omar Little",
+   "r": "Independent stickup man",
+   "a": 2,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     2,
+     "Robs the Barksdale crew."
+    ],
+    [
+     5,
+     "Loses his boyfriend Brandon."
+    ],
+    [
+     18,
+     "Testifies against Bird."
+    ],
+    [
+     23,
+     "Discovers Stringer misled him about Mouzone."
+    ],
+    [
+     35,
+     "Joins Mouzone in killing Stringer."
+    ],
+    [
+     52,
+     "Returns to the conflict after Butchie's killing."
+    ],
+    [
+     57,
+     "Is killed by Kenard."
+    ]
+   ],
+   "main": true,
+   "dead": 57
+  },
+  {
+   "id": "brandon",
+   "n": "Brandon Wright",
+   "r": "Omar's partner",
+   "a": 4,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     4,
+     "Is identified by young Barksdale dealers."
+    ],
+    [
+     4,
+     "Is romantically involved with Omar."
+    ],
+    [
+     5,
+     "Is found dead after being captured by the Barksdale organization."
+    ]
+   ],
+   "dead": 5
+  },
+  {
+   "id": "weebey",
+   "n": "Roland Wee-Bey Brice",
+   "r": "Barksdale enforcer",
+   "a": 2,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     2,
+     "Enforces the organization's rules."
+    ],
+    [
+     5,
+     "Is implicated in Brandon's death."
+    ],
+    [
+     12,
+     "Accepts responsibility for multiple killings and receives a life sentence."
+    ],
+    [
+     37,
+     "Is Namond's father."
+    ],
+    [
+     49,
+     "Allows Colvin to take responsibility for Namond's upbringing."
+    ]
+   ]
+  },
+  {
+   "id": "levy",
+   "n": "Maurice Levy",
+   "r": "Defense attorney",
+   "a": 11,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     11,
+     "Advises the Barksdale leadership."
+    ],
+    [
+     12,
+     "Represents defendants from the organization."
+    ],
+    [
+     50,
+     "Employs former officer Herc."
+    ],
+    [
+     59,
+     "Negotiates an agreement protecting Marlo from prosecution."
+    ]
+   ]
+  },
+  {
+   "id": "brianna",
+   "n": "Brianna Barksdale",
+   "r": "D'Angelo's mother",
+   "a": 12,
+   "x": 831,
+   "y": -373,
+   "f": [
+    [
+     12,
+     "Persuades D'Angelo to remain loyal to his family."
+    ],
+    [
+     19,
+     "Attends his funeral."
+    ],
+    [
+     32,
+     "Faces questions about the circumstances of her son's death."
+    ]
+   ]
+  },
+  {
+   "id": "joe",
+   "n": "Joseph Proposition Joe Stewart",
+   "r": "East Baltimore drug leader",
+   "a": 8,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     8,
+     "Meets Avon at the basketball game."
+    ],
+    [
+     21,
+     "Negotiates a supply arrangement with Stringer."
+    ],
+    [
+     24,
+     "Completes the agreement after Mouzone's departure."
+    ],
+    [
+     47,
+     "Becomes the target of Omar's demands."
+    ],
+    [
+     53,
+     "Is killed after Marlo takes control of his supply network."
+    ]
+   ],
+   "main": true,
+   "dead": 53
+  },
+  {
+   "id": "frank",
+   "n": "Frank Sobotka",
+   "r": "Dockworkers union leader",
+   "a": 13,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     13,
+     "Leads a union struggling to preserve port employment."
+    ],
+    [
+     16,
+     "Explains his reasons for accepting illicit money."
+    ],
+    [
+     20,
+     "Suspects police surveillance."
+    ],
+    [
+     23,
+     "Agrees to cooperate with investigators."
+    ],
+    [
+     24,
+     "Is found dead in the harbor."
+    ]
+   ],
+   "main": true,
+   "dead": 24
+  },
+  {
+   "id": "nick",
+   "n": "Nick Sobotka",
+   "r": "Dockworker",
+   "a": 13,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     13,
+     "Is Frank's nephew."
+    ],
+    [
+     15,
+     "Participates in illicit cargo dealings with Ziggy."
+    ],
+    [
+     21,
+     "Expands his involvement with Vondas."
+    ],
+    [
+     23,
+     "Avoids arrest during the raids."
+    ],
+    [
+     24,
+     "Cooperates with investigators."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "ziggy",
+   "n": "Chester Ziggy Sobotka",
+   "r": "Dockworker",
+   "a": 13,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     15,
+     "Joins Nick in illicit cargo deals."
+    ],
+    [
+     16,
+     "Is Frank's son."
+    ],
+    [
+     17,
+     "Has trouble selling drugs."
+    ],
+    [
+     22,
+     "Kills Glekas and is arrested."
+    ],
+    [
+     23,
+     "Remains in custody as Frank attempts to help him."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "beadie",
+   "n": "Beatrice Russell",
+   "r": "Port police officer",
+   "a": 13,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     13,
+     "Discovers the dead women in a shipping container."
+    ],
+    [
+     17,
+     "Identifies a way to investigate container movements."
+    ],
+    [
+     19,
+     "Works with Freamon to trace freight."
+    ],
+    [
+     36,
+     "Reestablishes contact with McNulty."
+    ],
+    [
+     44,
+     "Shares a domestic life with McNulty."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "valchek",
+   "n": "Stanislau Valchek",
+   "r": "Police commander",
+   "a": 13,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     13,
+     "Resents Frank Sobotka over a church donation."
+    ],
+    [
+     14,
+     "Uses political leverage to secure an investigation of the union."
+    ],
+    [
+     22,
+     "Brings the FBI into the case."
+    ],
+    [
+     59,
+     "Becomes police commissioner."
+    ]
+   ]
+  },
+  {
+   "id": "greek",
+   "n": "The Greek",
+   "r": "Smuggling network leader",
+   "a": 14,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     14,
+     "Operates a smuggling network using the port."
+    ],
+    [
+     23,
+     "Receives advance warning of Frank's cooperation."
+    ],
+    [
+     24,
+     "Leaves Baltimore as the investigation closes in."
+    ],
+    [
+     53,
+     "Accepts a new arrangement with Marlo's organization."
+    ]
+   ]
+  },
+  {
+   "id": "vondas",
+   "n": "Spiros Vondas",
+   "r": "Smuggling intermediary",
+   "a": 15,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     15,
+     "Conducts business with Nick and Ziggy."
+    ],
+    [
+     21,
+     "Expands Nick's role in the drug business."
+    ],
+    [
+     23,
+     "Arranges the meeting that puts Frank in danger."
+    ],
+    [
+     24,
+     "Leaves Baltimore with the Greek."
+    ],
+    [
+     53,
+     "Continues business with Marlo's organization."
+    ]
+   ]
+  },
+  {
+   "id": "mouzone",
+   "n": "Brother Mouzone",
+   "r": "Contract enforcer",
+   "a": 21,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     21,
+     "Is recruited by Avon to protect his territory."
+    ],
+    [
+     23,
+     "Is wounded by Omar after Stringer's deception."
+    ],
+    [
+     34,
+     "Returns to Baltimore seeking answers."
+    ],
+    [
+     35,
+     "Works with Omar to kill Stringer."
+    ]
+   ]
+  },
+  {
+   "id": "colvin",
+   "n": "Howard Bunny Colvin",
+   "r": "Police district commander",
+   "a": 21,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     21,
+     "Questions conventional police responses to street violence."
+    ],
+    [
+     28,
+     "Creates an unauthorized drug-tolerant zone."
+    ],
+    [
+     36,
+     "Loses his command after the experiment is exposed."
+    ],
+    [
+     41,
+     "Helps develop a school intervention."
+    ],
+    [
+     49,
+     "Takes Namond into his household."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "cutty",
+   "n": "Dennis Cutty Wise",
+   "r": "Recently released prisoner",
+   "a": 26,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     26,
+     "Struggles to adjust to civilian life."
+    ],
+    [
+     30,
+     "Decides to leave the drug business."
+    ],
+    [
+     33,
+     "Seeks support for a boxing gym."
+    ],
+    [
+     40,
+     "Attempts to mentor Michael."
+    ],
+    [
+     49,
+     "Remains committed to helping young people."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "marlo",
+   "n": "Marlo Stanfield",
+   "r": "Rival drug leader",
+   "a": 30,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     30,
+     "Challenges Avon's territorial claims."
+    ],
+    [
+     36,
+     "Benefits from Avon's imprisonment."
+    ],
+    [
+     37,
+     "Controls his territory through Chris and Snoop."
+    ],
+    [
+     53,
+     "Eliminates Proposition Joe and takes over his supply arrangement."
+    ],
+    [
+     58,
+     "Is arrested after Freamon's investigation."
+    ],
+    [
+     59,
+     "Avoids prosecution through a negotiated deal."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "carcetti",
+   "n": "Thomas Carcetti",
+   "r": "City councilman",
+   "a": 32,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     32,
+     "Considers a campaign for higher office."
+    ],
+    [
+     36,
+     "His mayoral ambitions become clear."
+    ],
+    [
+     42,
+     "Wins the Democratic primary."
+    ],
+    [
+     48,
+     "Faces a major school deficit."
+    ],
+    [
+     55,
+     "Uses homelessness as a political issue."
+    ],
+    [
+     59,
+     "Becomes governor."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "royce",
+   "n": "Clarence Royce",
+   "r": "Baltimore mayor",
+   "a": 36,
+   "x": 865,
+   "y": 1212,
+   "f": [
+    [
+     36,
+     "Attempts to contain the political fallout from Hamsterdam."
+    ],
+    [
+     39,
+     "Faces a challenge from Carcetti."
+    ],
+    [
+     42,
+     "Loses the mayoral primary."
+    ]
+   ]
+  },
+  {
+   "id": "chris",
+   "n": "Chris Partlow",
+   "r": "Marlo's enforcer",
+   "a": 37,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     37,
+     "Works alongside Snoop to maintain Marlo's authority."
+    ],
+    [
+     41,
+     "Attempts to recruit Michael."
+    ],
+    [
+     46,
+     "Kills the man Michael fears."
+    ],
+    [
+     47,
+     "His organization's concealment of bodies is discovered."
+    ],
+    [
+     59,
+     "Receives a life sentence."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "snoop",
+   "n": "Felicia Snoop Pearson",
+   "r": "Marlo's enforcer",
+   "a": 37,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     37,
+     "Works with Chris Partlow."
+    ],
+    [
+     44,
+     "Helps enforce the organization's control of territory."
+    ],
+    [
+     47,
+     "Is connected to killings hidden in vacant buildings."
+    ],
+    [
+     58,
+     "Is killed by Michael."
+    ]
+   ],
+   "main": true,
+   "dead": 58
+  },
+  {
+   "id": "michael",
+   "n": "Michael Lee",
+   "r": "Middle school student",
+   "a": 37,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     37,
+     "Spends time with Namond, Randy and Dukie."
+    ],
+    [
+     39,
+     "Impresses Bodie while working on his corner."
+    ],
+    [
+     45,
+     "Approaches Chris for help with a family problem."
+    ],
+    [
+     48,
+     "Begins working for Marlo."
+    ],
+    [
+     58,
+     "Kills Snoop after recognizing that he is in danger."
+    ],
+    [
+     59,
+     "Becomes an independent robber."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "namond",
+   "n": "Namond Brice",
+   "r": "Middle school student",
+   "a": 37,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     37,
+     "Is the son of Wee-Bey and is expected to enter the drug business."
+    ],
+    [
+     41,
+     "Joins Colvin's experimental classroom."
+    ],
+    [
+     49,
+     "Is permitted to live with Colvin instead of remaining on the corner."
+    ],
+    [
+     59,
+     "Participates in a school debate."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "randy",
+   "n": "Randy Wagstaff",
+   "r": "Middle school student",
+   "a": 37,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     37,
+     "Is a friend of Michael, Namond and Dukie."
+    ],
+    [
+     41,
+     "Worries about his involvement in the disappearance of a neighborhood boy."
+    ],
+    [
+     46,
+     "Faces growing danger after talking to police."
+    ],
+    [
+     48,
+     "His foster home is attacked."
+    ],
+    [
+     49,
+     "Enters a group home despite Carver's efforts."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "dukie",
+   "n": "Duquan Dukie Weems",
+   "r": "Middle school student",
+   "a": 37,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     37,
+     "Lives in poverty and spends time with Michael and his friends."
+    ],
+    [
+     41,
+     "Receives support from Prez."
+    ],
+    [
+     49,
+     "Struggles with the move to high school."
+    ],
+    [
+     58,
+     "Seeks money from Prez."
+    ],
+    [
+     59,
+     "Is shown using heroin."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bug",
+   "n": "Bug",
+   "r": "Michael's younger brother",
+   "a": 44,
+   "x": 1350,
+   "y": 942,
+   "f": [
+    [
+     44,
+     "His father's return causes Michael distress."
+    ],
+    [
+     48,
+     "Lives with Michael after his family situation changes."
+    ],
+    [
+     58,
+     "Is taken to stay with his aunt for safety."
+    ]
+   ]
+  },
+  {
+   "id": "sherrod",
+   "n": "Sherrod",
+   "r": "Young street companion",
+   "a": 36,
+   "x": -578,
+   "y": 533,
+   "f": [
+    [
+     36,
+     "Becomes acquainted with Bubbles."
+    ],
+    [
+     37,
+     "Spends time working with Bubbles."
+    ],
+    [
+     49,
+     "Dies after consuming a substance Bubbles intended for someone else."
+    ]
+   ],
+   "dead": 49
+  },
+  {
+   "id": "clay",
+   "n": "Clay Davis",
+   "r": "State senator",
+   "a": 7,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     7,
+     "Has a driver connected to money seized from the Barksdale organization."
+    ],
+    [
+     38,
+     "Becomes a target of financial investigation."
+    ],
+    [
+     51,
+     "Faces an expanding corruption case."
+    ],
+    [
+     56,
+     "Is acquitted after presenting himself as a community advocate."
+    ]
+   ]
+  },
+  {
+   "id": "cheese",
+   "n": "Melvin Cheese Wagstaff",
+   "r": "Drug crew member",
+   "a": 22,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     22,
+     "Is Proposition Joe's nephew and works in his organization."
+    ],
+    [
+     53,
+     "Helps Marlo remove Joe."
+    ],
+    [
+     59,
+     "Is killed by Slim Charles during a meeting about the drug business."
+    ]
+   ],
+   "dead": 59
+  },
+  {
+   "id": "gus",
+   "n": "Augustus Gus Haynes",
+   "r": "Newspaper editor",
+   "a": 50,
+   "x": 1186,
+   "y": -280,
+   "f": [
+    [
+     50,
+     "Works as an editor at the Baltimore Sun."
+    ],
+    [
+     52,
+     "Faces pressure from senior newsroom management."
+    ],
+    [
+     54,
+     "Questions aspects of Templeton's reporting."
+    ],
+    [
+     59,
+     "Is reassigned after challenging the newspaper's preferred narrative."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "templeton",
+   "n": "Scott Templeton",
+   "r": "Newspaper reporter",
+   "a": 50,
+   "x": -434,
+   "y": 50,
+   "f": [
+    [
+     50,
+     "Works as a reporter at the Baltimore Sun."
+    ],
+    [
+     54,
+     "Contributes questionable reporting about the alleged serial killer."
+    ],
+    [
+     56,
+     "Claims to receive a call connected to the case."
+    ],
+    [
+     59,
+     "Wins a Pulitzer despite concerns over his work."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "kenard",
+   "n": "Kenard",
+   "r": "Neighborhood child",
+   "a": 49,
+   "x": 1468,
+   "y": 162,
+   "f": [
+    [
+     49,
+     "Spends time around Namond and the street dealers."
+    ],
+    [
+     57,
+     "Encounters and kills Omar."
+    ],
+    [
+     59,
+     "Is shown being taken into police custody."
+    ]
+   ]
+  },
+  {
+   "id": "slim",
+   "n": "Slim Charles",
+   "r": "Barksdale enforcer",
+   "a": 30,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     30,
+     "Works with Avon's organization during its territorial war."
+    ],
+    [
+     36,
+     "Survives the downfall of the Barksdale crew."
+    ],
+    [
+     53,
+     "Has become associated with Proposition Joe's organization."
+    ],
+    [
+     59,
+     "Kills Cheese and continues working in the drug business."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "mcnulty",
+   "phelan",
+   0
+  ],
+  [
+   "mcnulty",
+   "bunk",
+   0
+  ],
+  [
+   "mcnulty",
+   "rawls",
+   0
+  ],
+  [
+   "dangelo",
+   "avon",
+   0
+  ],
+  [
+   "avon",
+   "stringer",
+   0
+  ],
+  [
+   "dangelo",
+   "stringer",
+   0
+  ],
+  [
+   "bubbles",
+   "johnny",
+   0
+  ],
+  [
+   "daniels",
+   "mcnulty",
+   1
+  ],
+  [
+   "daniels",
+   "greggs",
+   1
+  ],
+  [
+   "daniels",
+   "prez",
+   1
+  ],
+  [
+   "daniels",
+   "herc",
+   1
+  ],
+  [
+   "daniels",
+   "carver",
+   1
+  ],
+  [
+   "daniels",
+   "burrell",
+   1
+  ],
+  [
+   "greggs",
+   "bubbles",
+   1
+  ],
+  [
+   "herc",
+   "carver",
+   1
+  ],
+  [
+   "rawls",
+   "daniels",
+   1
+  ],
+  [
+   "freamon",
+   "daniels",
+   2
+  ],
+  [
+   "freamon",
+   "avon",
+   2
+  ],
+  [
+   "dangelo",
+   "bodie",
+   2
+  ],
+  [
+   "dangelo",
+   "wallace",
+   2
+  ],
+  [
+   "dangelo",
+   "poot",
+   2
+  ],
+  [
+   "wallace",
+   "poot",
+   2
+  ],
+  [
+   "wallace",
+   "bodie",
+   2
+  ],
+  [
+   "bodie",
+   "poot",
+   2
+  ],
+  [
+   "omar",
+   "avon",
+   2
+  ],
+  [
+   "omar",
+   "dangelo",
+   2
+  ],
+  [
+   "weebey",
+   "dangelo",
+   2
+  ],
+  [
+   "weebey",
+   "avon",
+   2
+  ],
+  [
+   "omar",
+   "brandon",
+   4
+  ],
+  [
+   "wallace",
+   "brandon",
+   4
+  ],
+  [
+   "poot",
+   "brandon",
+   4
+  ],
+  [
+   "freamon",
+   "prez",
+   4
+  ],
+  [
+   "pearlman",
+   "daniels",
+   5
+  ],
+  [
+   "stringer",
+   "brandon",
+   5
+  ],
+  [
+   "omar",
+   "stringer",
+   7
+  ],
+  [
+   "clay",
+   "daniels",
+   7
+  ],
+  [
+   "joe",
+   "avon",
+   8
+  ],
+  [
+   "joe",
+   "omar",
+   8
+  ],
+  [
+   "mcnulty",
+   "greggs",
+   9
+  ],
+  [
+   "levy",
+   "avon",
+   11
+  ],
+  [
+   "levy",
+   "stringer",
+   11
+  ],
+  [
+   "stringer",
+   "wallace",
+   11
+  ],
+  [
+   "brianna",
+   "dangelo",
+   12
+  ],
+  [
+   "brianna",
+   "avon",
+   12
+  ],
+  [
+   "frank",
+   "nick",
+   13
+  ],
+  [
+   "valchek",
+   "frank",
+   13
+  ],
+  [
+   "beadie",
+   "mcnulty",
+   13
+  ],
+  [
+   "valchek",
+   "burrell",
+   14
+  ],
+  [
+   "frank",
+   "greek",
+   14
+  ],
+  [
+   "nick",
+   "ziggy",
+   15
+  ],
+  [
+   "nick",
+   "vondas",
+   15
+  ],
+  [
+   "ziggy",
+   "vondas",
+   15
+  ],
+  [
+   "frank",
+   "vondas",
+   15
+  ],
+  [
+   "greek",
+   "vondas",
+   15
+  ],
+  [
+   "frank",
+   "ziggy",
+   16
+  ],
+  [
+   "daniels",
+   "valchek",
+   16
+  ],
+  [
+   "daniels",
+   "beadie",
+   16
+  ],
+  [
+   "freamon",
+   "beadie",
+   19
+  ],
+  [
+   "joe",
+   "stringer",
+   19
+  ],
+  [
+   "joe",
+   "greek",
+   19
+  ],
+  [
+   "mouzone",
+   "avon",
+   21
+  ],
+  [
+   "colvin",
+   "rawls",
+   21
+  ],
+  [
+   "cheese",
+   "joe",
+   22
+  ],
+  [
+   "mouzone",
+   "cheese",
+   22
+  ],
+  [
+   "mouzone",
+   "omar",
+   23
+  ],
+  [
+   "mouzone",
+   "stringer",
+   23
+  ],
+  [
+   "cutty",
+   "avon",
+   30
+  ],
+  [
+   "cutty",
+   "slim",
+   30
+  ],
+  [
+   "marlo",
+   "avon",
+   30
+  ],
+  [
+   "marlo",
+   "stringer",
+   30
+  ],
+  [
+   "slim",
+   "avon",
+   30
+  ],
+  [
+   "slim",
+   "stringer",
+   30
+  ],
+  [
+   "bubbles",
+   "colvin",
+   33
+  ],
+  [
+   "colvin",
+   "carcetti",
+   36
+  ],
+  [
+   "carcetti",
+   "royce",
+   36
+  ],
+  [
+   "bubbles",
+   "sherrod",
+   36
+  ],
+  [
+   "chris",
+   "marlo",
+   37
+  ],
+  [
+   "snoop",
+   "marlo",
+   37
+  ],
+  [
+   "chris",
+   "snoop",
+   37
+  ],
+  [
+   "michael",
+   "namond",
+   37
+  ],
+  [
+   "michael",
+   "randy",
+   37
+  ],
+  [
+   "michael",
+   "dukie",
+   37
+  ],
+  [
+   "namond",
+   "randy",
+   37
+  ],
+  [
+   "namond",
+   "dukie",
+   37
+  ],
+  [
+   "randy",
+   "dukie",
+   37
+  ],
+  [
+   "namond",
+   "weebey",
+   37
+  ],
+  [
+   "herc",
+   "royce",
+   38
+  ],
+  [
+   "pearlman",
+   "clay",
+   38
+  ],
+  [
+   "freamon",
+   "clay",
+   38
+  ],
+  [
+   "michael",
+   "bodie",
+   39
+  ],
+  [
+   "michael",
+   "marlo",
+   39
+  ],
+  [
+   "michael",
+   "cutty",
+   40
+  ],
+  [
+   "prez",
+   "dukie",
+   41
+  ],
+  [
+   "prez",
+   "randy",
+   41
+  ],
+  [
+   "prez",
+   "namond",
+   41
+  ],
+  [
+   "colvin",
+   "namond",
+   41
+  ],
+  [
+   "chris",
+   "michael",
+   41
+  ],
+  [
+   "bunk",
+   "omar",
+   43
+  ],
+  [
+   "michael",
+   "bug",
+   44
+  ],
+  [
+   "randy",
+   "herc",
+   46
+  ],
+  [
+   "joe",
+   "marlo",
+   47
+  ],
+  [
+   "randy",
+   "carver",
+   48
+  ],
+  [
+   "kenard",
+   "namond",
+   49
+  ],
+  [
+   "mcnulty",
+   "bodie",
+   49
+  ],
+  [
+   "colvin",
+   "weebey",
+   49
+  ],
+  [
+   "herc",
+   "levy",
+   50
+  ],
+  [
+   "gus",
+   "templeton",
+   50
+  ],
+  [
+   "marlo",
+   "greek",
+   53
+  ],
+  [
+   "marlo",
+   "vondas",
+   53
+  ],
+  [
+   "marlo",
+   "cheese",
+   53
+  ],
+  [
+   "cheese",
+   "slim",
+   53
+  ],
+  [
+   "mcnulty",
+   "templeton",
+   54
+  ],
+  [
+   "mcnulty",
+   "freamon",
+   54
+  ],
+  [
+   "omar",
+   "marlo",
+   55
+  ],
+  [
+   "omar",
+   "chris",
+   55
+  ],
+  [
+   "omar",
+   "kenard",
+   57
+  ],
+  [
+   "michael",
+   "snoop",
+   58
+  ],
+  [
+   "daniels",
+   "carcetti",
+   58
+  ],
+  [
+   "levy",
+   "marlo",
+   59
+  ]
+ ],
+ "couples": [
+  [
+   "omar",
+   "brandon",
+   4,
+   5
+  ],
+  [
+   "mcnulty",
+   "beadie",
+   44
+  ],
+  [
+   "daniels",
+   "pearlman",
+   36
+  ]
+ ],
+ "kids": [
+  [
+   "brianna",
+   "dangelo",
+   12
+  ],
+  [
+   "frank",
+   "ziggy",
+   16
+  ],
+  [
+   "weebey",
+   "namond",
+   37
+  ]
+ ]
+}

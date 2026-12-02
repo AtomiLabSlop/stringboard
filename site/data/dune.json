@@ -1,0 +1,1003 @@
+{
+ "id": "dune",
+ "title": "Dune (Denis Villeneuve Film Series)",
+ "type": "movie",
+ "background": "assets/bg/dune.webp",
+ "parts": [
+  {
+   "n": "Dune (2021)",
+   "short": "Dune"
+  },
+  {
+   "n": "Dune: Part Two (2024)",
+   "short": "Dune: Part Two"
+  }
+ ],
+ "unit": "Minute",
+ "partLabel": "Film",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1020,
+   "title": "Caladan",
+   "text": "House Atreides is ordered to take control of Arrakis. Paul experiences strange dreams and receives training from his family and their allies.",
+   "kw": [
+    "Paul",
+    "Leto",
+    "Jessica",
+    "Caladan",
+    "Arrakis"
+   ]
+  },
+  {
+   "ch": 1035,
+   "title": "The test",
+   "text": "Reverend Mother Mohiam tests Paul's self-control. House Atreides prepares to leave its ancestral home.",
+   "kw": [
+    "Mohiam",
+    "Paul",
+    "Jessica",
+    "Bene Gesserit",
+    "Caladan"
+   ]
+  },
+  {
+   "ch": 1055,
+   "title": "Arrakis",
+   "text": "The Atreides establish themselves on the desert planet and encounter local Fremen representatives. Leto learns how precarious the spice operation is.",
+   "kw": [
+    "Arrakeen",
+    "Leto",
+    "Stilgar",
+    "spice",
+    "Duncan"
+   ]
+  },
+  {
+   "ch": 1075,
+   "title": "The desert",
+   "text": "A spice harvesting operation reveals the planet's dangers and Paul's unusual responses to spice. Jessica learns that local beliefs may offer protection.",
+   "kw": [
+    "sandworm",
+    "spice",
+    "Paul",
+    "Kynes",
+    "Fremen"
+   ]
+  },
+  {
+   "ch": 1100,
+   "title": "House Atreides falls",
+   "text": "A betrayal leaves the Atreides vulnerable to their enemies. Leto dies and Paul and Jessica escape into the desert.",
+   "kw": [
+    "Yueh",
+    "Leto",
+    "Harkonnen",
+    "Jessica",
+    "Paul"
+   ]
+  },
+  {
+   "ch": 1120,
+   "title": "Among the dunes",
+   "text": "Paul struggles with disturbing visions of his future. Duncan and Kynes help the fugitives while the Harkonnens pursue them.",
+   "kw": [
+    "Duncan",
+    "Kynes",
+    "visions",
+    "desert",
+    "Paul"
+   ]
+  },
+  {
+   "ch": 1140,
+   "title": "The Fremen",
+   "text": "Paul and Jessica encounter Stilgar's group and meet Chani. Paul survives a challenge from Jamis and the two outsiders join the Fremen.",
+   "kw": [
+    "Stilgar",
+    "Chani",
+    "Jamis",
+    "Paul",
+    "Jessica"
+   ]
+  },
+  {
+   "ch": 2020,
+   "title": "The survivors",
+   "text": "The Fremen debate whether to accept Paul and Jessica. Jessica agrees to assume a religious role within the community.",
+   "kw": [
+    "Paul",
+    "Jessica",
+    "Stilgar",
+    "Chani",
+    "Reverend Mother"
+   ]
+  },
+  {
+   "ch": 2045,
+   "title": "Life with the Fremen",
+   "text": "Paul learns the customs and skills of the desert people. His bond with Chani grows as he earns respect from the fighters.",
+   "kw": [
+    "Muad'Dib",
+    "Chani",
+    "Stilgar",
+    "sandworm",
+    "Fremen"
+   ]
+  },
+  {
+   "ch": 2070,
+   "title": "The rival heir",
+   "text": "The Harkonnens elevate Feyd-Rautha as a potential replacement for Rabban. Elsewhere, Irulan investigates the political consequences of the fall of House Atreides.",
+   "kw": [
+    "Feyd-Rautha",
+    "Rabban",
+    "Irulan",
+    "Harkonnen",
+    "Giedi Prime"
+   ]
+  },
+  {
+   "ch": 2095,
+   "title": "Reunion and war",
+   "text": "Paul reconnects with Gurney Halleck and learns about resources belonging to his family. The conflict with the Harkonnens intensifies.",
+   "kw": [
+    "Gurney",
+    "Paul",
+    "Rabban",
+    "Atreides",
+    "desert"
+   ]
+  },
+  {
+   "ch": 2120,
+   "title": "The Water of Life",
+   "text": "Paul undergoes a dangerous transformation and survives with Chani's assistance. He gains new knowledge about his ancestry and the paths available to him.",
+   "kw": [
+    "Water of Life",
+    "Paul",
+    "Chani",
+    "Jessica",
+    "ancestry"
+   ]
+  },
+  {
+   "ch": 2140,
+   "title": "A new leader",
+   "text": "Paul embraces the authority that many Fremen believe he possesses. He mobilizes his supporters against the Emperor and the Harkonnens.",
+   "kw": [
+    "Muad'Dib",
+    "Stilgar",
+    "Emperor",
+    "Fremen",
+    "prophecy"
+   ]
+  },
+  {
+   "ch": 2158,
+   "title": "The throne",
+   "text": "Paul defeats his rival and demands political recognition through marriage to Irulan. Chani rejects his new direction while the conflict expands beyond Arrakis.",
+   "kw": [
+    "Paul",
+    "Feyd-Rautha",
+    "Irulan",
+    "Chani",
+    "Imperium"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "paul",
+   "n": "Paul Atreides",
+   "r": "Ducal heir",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Is the son of Duke Leto and Jessica"
+    ],
+    [
+     1,
+     "Survives Mohiam's test"
+    ],
+    [
+     4,
+     "Escapes the destruction of his household"
+    ],
+    [
+     6,
+     "Joins Stilgar's Fremen group"
+    ],
+    [
+     8,
+     "Earns the name Muad'Dib"
+    ],
+    [
+     11,
+     "Discovers his Harkonnen ancestry"
+    ],
+    [
+     12,
+     "Claims religious and political leadership"
+    ],
+    [
+     13,
+     "Demands marriage to Irulan to secure power"
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     8,
+     "Muad'Dib"
+    ]
+   ]
+  },
+  {
+   "id": "jessica",
+   "n": "Lady Jessica",
+   "r": "Bene Gesserit adept",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Is Paul's mother and Leto's partner"
+    ],
+    [
+     1,
+     "Trained Paul in Bene Gesserit abilities"
+    ],
+    [
+     4,
+     "Escapes with Paul"
+    ],
+    [
+     7,
+     "Becomes a Fremen Reverend Mother while pregnant"
+    ],
+    [
+     11,
+     "Is revealed to be the Baron's daughter"
+    ],
+    [
+     12,
+     "Supports Paul's rise to power"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "leto",
+   "n": "Duke Leto Atreides",
+   "r": "Duke of House Atreides",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Is Paul's father and Jessica's partner"
+    ],
+    [
+     2,
+     "Attempts to build an alliance with the Fremen"
+    ],
+    [
+     3,
+     "Prioritizes the safety of workers over spice"
+    ],
+    [
+     4,
+     "Dies after being betrayed by Yueh"
+    ]
+   ],
+   "main": true,
+   "dead": 4
+  },
+  {
+   "id": "chani",
+   "n": "Chani",
+   "r": "Fremen woman",
+   "a": 0,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     0,
+     "Appears in Paul's dreams"
+    ],
+    [
+     6,
+     "Meets Paul in the desert"
+    ],
+    [
+     8,
+     "Teaches Paul about Fremen life and becomes his partner"
+    ],
+    [
+     11,
+     "Helps revive Paul despite her objections"
+    ],
+    [
+     13,
+     "Leaves after Paul announces his intention to marry Irulan"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "duncan",
+   "n": "Duncan Idaho",
+   "r": "Atreides swordmaster",
+   "a": 0,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     0,
+     "Is a trusted warrior of House Atreides"
+    ],
+    [
+     2,
+     "Makes contact with the Fremen"
+    ],
+    [
+     5,
+     "Dies protecting Paul and Jessica"
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "gurney",
+   "n": "Gurney Halleck",
+   "r": "Atreides weapons master",
+   "a": 0,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     0,
+     "Trains Paul in combat"
+    ],
+    [
+     4,
+     "Is separated from Paul during the fall of House Atreides"
+    ],
+    [
+     10,
+     "Reunites with Paul"
+    ],
+    [
+     13,
+     "Kills Rabban during the final conflict"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "mohiam",
+   "n": "Gaius Helen Mohiam",
+   "r": "Bene Gesserit Reverend Mother",
+   "a": 1,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     1,
+     "Exercises authority over Jessica"
+    ],
+    [
+     1,
+     "Tests Paul's abilities"
+    ],
+    [
+     4,
+     "Is associated with the political conspiracy against House Atreides"
+    ],
+    [
+     13,
+     "Witnesses the defeat of the Emperor"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "baron",
+   "n": "Vladimir Harkonnen",
+   "r": "Harkonnen ruler",
+   "a": 1,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     1,
+     "Opposes House Atreides"
+    ],
+    [
+     4,
+     "Survives Leto's final retaliation"
+    ],
+    [
+     9,
+     "Promotes Feyd-Rautha"
+    ],
+    [
+     11,
+     "Is revealed as Jessica's father"
+    ],
+    [
+     13,
+     "Is killed by Paul"
+    ]
+   ],
+   "main": true,
+   "dead": 13
+  },
+  {
+   "id": "rabban",
+   "n": "Glossu Rabban",
+   "r": "Harkonnen enforcer",
+   "a": 1,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     1,
+     "Is the Baron's nephew"
+    ],
+    [
+     4,
+     "Returns to authority on Arrakis"
+    ],
+    [
+     9,
+     "Loses favor to Feyd-Rautha"
+    ],
+    [
+     13,
+     "Is killed by Gurney"
+    ]
+   ],
+   "dead": 13
+  },
+  {
+   "id": "piter",
+   "n": "Piter De Vries",
+   "r": "Harkonnen Mentat",
+   "a": 1,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     1,
+     "Serves Baron Harkonnen"
+    ],
+    [
+     4,
+     "Dies during Leto's final retaliation"
+    ],
+    [
+     4,
+     "Participates in the plot against House Atreides"
+    ]
+   ],
+   "dead": 4
+  },
+  {
+   "id": "yueh",
+   "n": "Wellington Yueh",
+   "r": "Atreides physician",
+   "a": 0,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     0,
+     "Serves as the family's doctor"
+    ],
+    [
+     4,
+     "Betrays Leto under pressure concerning his wife"
+    ],
+    [
+     4,
+     "Is killed by the Harkonnens"
+    ],
+    [
+     4,
+     "Provides Paul and Jessica with a means of escape"
+    ]
+   ],
+   "dead": 4
+  },
+  {
+   "id": "thufir",
+   "n": "Thufir Hawat",
+   "r": "Atreides Mentat",
+   "a": 0,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     0,
+     "Serves the Atreides household"
+    ],
+    [
+     2,
+     "Assesses security on Arrakis"
+    ],
+    [
+     4,
+     "Is separated from Paul during the attack"
+    ]
+   ]
+  },
+  {
+   "id": "kynes",
+   "n": "Liet-Kynes",
+   "r": "Imperial ecologist",
+   "a": 2,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     2,
+     "Oversees matters concerning spice production"
+    ],
+    [
+     3,
+     "Witnesses Leto's conduct during a rescue"
+    ],
+    [
+     5,
+     "Dies while being pursued"
+    ],
+    [
+     5,
+     "Helps Paul and Jessica escape"
+    ]
+   ],
+   "dead": 5
+  },
+  {
+   "id": "stilgar",
+   "n": "Stilgar",
+   "r": "Fremen leader",
+   "a": 2,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     2,
+     "Meets the Atreides delegation"
+    ],
+    [
+     6,
+     "Accepts Paul and Jessica into his group"
+    ],
+    [
+     8,
+     "Supports Paul's development as a Fremen fighter"
+    ],
+    [
+     12,
+     "Accepts Paul as a prophetic leader"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jamis",
+   "n": "Jamis",
+   "r": "Fremen warrior",
+   "a": 6,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     6,
+     "Challenges Paul to a duel"
+    ],
+    [
+     6,
+     "Is a member of Stilgar's group"
+    ],
+    [
+     6,
+     "Is killed by Paul"
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "alia",
+   "n": "Alia",
+   "r": "Jessica's unborn child",
+   "a": 4,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     4,
+     "Jessica's pregnancy is disclosed"
+    ],
+    [
+     7,
+     "Her consciousness is awakened by Jessica's transformation"
+    ],
+    [
+     11,
+     "Communicates with Jessica and appears in Paul's vision"
+    ]
+   ]
+  },
+  {
+   "id": "feyd",
+   "n": "Feyd-Rautha Harkonnen",
+   "r": "Harkonnen heir",
+   "a": 9,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     9,
+     "Is selected to take a greater role in the Harkonnen campaign"
+    ],
+    [
+     9,
+     "Is the Baron's nephew and Rabban's brother"
+    ],
+    [
+     13,
+     "Is killed by Paul"
+    ],
+    [
+     13,
+     "Represents the Emperor in a duel"
+    ]
+   ],
+   "main": true,
+   "dead": 13
+  },
+  {
+   "id": "irulan",
+   "n": "Princess Irulan",
+   "r": "Imperial princess",
+   "a": 7,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     7,
+     "Is the Emperor's daughter and records political events"
+    ],
+    [
+     9,
+     "Discusses the fall of House Atreides with her father and Mohiam"
+    ],
+    [
+     13,
+     "Accepts Paul's marriage demand to protect her father"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "emperor",
+   "n": "Shaddam IV",
+   "r": "Padishah Emperor",
+   "a": 7,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     7,
+     "Rules the Imperium and is Irulan's father"
+    ],
+    [
+     9,
+     "Is implicated in the destruction of House Atreides"
+    ],
+    [
+     13,
+     "Is forced to yield his throne to Paul"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "margot",
+   "n": "Lady Margot Fenring",
+   "r": "Bene Gesserit agent",
+   "a": 9,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     9,
+     "Acts to preserve his bloodline for the Bene Gesserit"
+    ],
+    [
+     9,
+     "Is sent to assess Feyd-Rautha"
+    ],
+    [
+     9,
+     "Tests his psychological vulnerabilities"
+    ]
+   ]
+  },
+  {
+   "id": "shishakli",
+   "n": "Shishakli",
+   "r": "Fremen fighter",
+   "a": 7,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     7,
+     "Is a member of the Fremen community"
+    ],
+    [
+     8,
+     "Fights alongside Chani and Paul"
+    ],
+    [
+     10,
+     "Is captured and killed by Harkonnen forces"
+    ]
+   ],
+   "dead": 10
+  }
+ ],
+ "links": [
+  [
+   "paul",
+   "jessica",
+   0
+  ],
+  [
+   "paul",
+   "leto",
+   0
+  ],
+  [
+   "leto",
+   "jessica",
+   0
+  ],
+  [
+   "paul",
+   "chani",
+   0
+  ],
+  [
+   "paul",
+   "duncan",
+   0
+  ],
+  [
+   "paul",
+   "gurney",
+   0
+  ],
+  [
+   "leto",
+   "yueh",
+   0
+  ],
+  [
+   "leto",
+   "thufir",
+   0
+  ],
+  [
+   "leto",
+   "duncan",
+   0
+  ],
+  [
+   "leto",
+   "gurney",
+   0
+  ],
+  [
+   "paul",
+   "mohiam",
+   1
+  ],
+  [
+   "jessica",
+   "mohiam",
+   1
+  ],
+  [
+   "baron",
+   "rabban",
+   1
+  ],
+  [
+   "baron",
+   "piter",
+   1
+  ],
+  [
+   "leto",
+   "baron",
+   1
+  ],
+  [
+   "leto",
+   "stilgar",
+   2
+  ],
+  [
+   "leto",
+   "kynes",
+   2
+  ],
+  [
+   "paul",
+   "kynes",
+   3
+  ],
+  [
+   "baron",
+   "yueh",
+   4
+  ],
+  [
+   "jessica",
+   "alia",
+   4
+  ],
+  [
+   "paul",
+   "alia",
+   4
+  ],
+  [
+   "paul",
+   "stilgar",
+   6
+  ],
+  [
+   "paul",
+   "jamis",
+   6
+  ],
+  [
+   "stilgar",
+   "jamis",
+   6
+  ],
+  [
+   "chani",
+   "stilgar",
+   6
+  ],
+  [
+   "chani",
+   "shishakli",
+   7
+  ],
+  [
+   "irulan",
+   "emperor",
+   7
+  ],
+  [
+   "feyd",
+   "baron",
+   9
+  ],
+  [
+   "feyd",
+   "rabban",
+   9
+  ],
+  [
+   "feyd",
+   "margot",
+   9
+  ],
+  [
+   "emperor",
+   "mohiam",
+   9
+  ],
+  [
+   "irulan",
+   "mohiam",
+   9
+  ],
+  [
+   "jessica",
+   "baron",
+   11
+  ],
+  [
+   "paul",
+   "baron",
+   11
+  ],
+  [
+   "paul",
+   "emperor",
+   13
+  ],
+  [
+   "paul",
+   "feyd",
+   13
+  ],
+  [
+   "paul",
+   "irulan",
+   13
+  ],
+  [
+   "gurney",
+   "rabban",
+   13
+  ]
+ ],
+ "couples": [
+  [
+   "leto",
+   "jessica",
+   0,
+   4
+  ],
+  [
+   "paul",
+   "chani",
+   8,
+   13
+  ]
+ ],
+ "kids": [
+  [
+   "leto",
+   "paul",
+   0
+  ],
+  [
+   "jessica",
+   "paul",
+   0
+  ],
+  [
+   "jessica",
+   "alia",
+   4
+  ],
+  [
+   "leto",
+   "alia",
+   4
+  ],
+  [
+   "emperor",
+   "irulan",
+   7
+  ],
+  [
+   "baron",
+   "jessica",
+   11
+  ]
+ ]
+}

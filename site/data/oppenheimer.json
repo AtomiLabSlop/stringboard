@@ -1,0 +1,763 @@
+{
+ "id": "oppenheimer",
+ "title": "Oppenheimer",
+ "type": "movie",
+ "background": "assets/bg/oppenheimer.webp",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 12,
+   "title": "Two hearings",
+   "text": "The film frames Oppenheimer's life through a security hearing and Lewis Strauss's confirmation proceedings. Earlier memories establish Oppenheimer's fascination with physics.",
+   "kw": [
+    "Oppenheimer",
+    "Strauss",
+    "hearing",
+    "physics",
+    "memory"
+   ]
+  },
+  {
+   "ch": 30,
+   "title": "European studies",
+   "text": "Oppenheimer develops his scientific interests in Europe before returning to America. His work and teaching bring him into contact with a growing network of physicists.",
+   "kw": [
+    "Cambridge",
+    "Göttingen",
+    "Bohr",
+    "Born",
+    "Berkeley"
+   ]
+  },
+  {
+   "ch": 48,
+   "title": "Personal commitments",
+   "text": "Political activism and personal relationships become significant in Oppenheimer's life in California. His associations later become relevant to questions about his loyalty.",
+   "kw": [
+    "Jean",
+    "Kitty",
+    "Frank",
+    "Berkeley",
+    "politics"
+   ]
+  },
+  {
+   "ch": 65,
+   "title": "A wartime assignment",
+   "text": "General Groves recruits Oppenheimer to lead a secret wartime research program. Oppenheimer proposes bringing scientists together at Los Alamos.",
+   "kw": [
+    "Groves",
+    "Los Alamos",
+    "Manhattan Project",
+    "war",
+    "scientists"
+   ]
+  },
+  {
+   "ch": 90,
+   "title": "Los Alamos",
+   "text": "The research community expands and scientists debate the consequences of their work. Oppenheimer faces security concerns arising from his earlier relationships.",
+   "kw": [
+    "Teller",
+    "Bethe",
+    "Chevalier",
+    "security",
+    "Los Alamos"
+   ]
+  },
+  {
+   "ch": 110,
+   "title": "Pressure and loss",
+   "text": "Personal tragedy and the urgency of the war intensify Oppenheimer's responsibilities. The scientists prepare for a decisive test in New Mexico.",
+   "kw": [
+    "Jean",
+    "Kitty",
+    "Groves",
+    "Trinity",
+    "New Mexico"
+   ]
+  },
+  {
+   "ch": 125,
+   "title": "Trinity",
+   "text": "The first nuclear test succeeds, producing celebration and apprehension. The project enters a new phase as its wartime purpose approaches realization.",
+   "kw": [
+    "Trinity",
+    "Los Alamos",
+    "Groves",
+    "test",
+    "scientists"
+   ]
+  },
+  {
+   "ch": 143,
+   "title": "The aftermath",
+   "text": "Oppenheimer struggles with the consequences of the attacks on Japan. His relationship with political leaders changes as he advocates caution in nuclear policy.",
+   "kw": [
+    "Truman",
+    "Japan",
+    "arms race",
+    "conscience",
+    "Washington"
+   ]
+  },
+  {
+   "ch": 160,
+   "title": "The security hearing",
+   "text": "The proceedings revisit Oppenheimer's political associations and professional disagreements. Testimony exposes divisions between former colleagues.",
+   "kw": [
+    "Teller",
+    "Kitty",
+    "Robb",
+    "hearing",
+    "clearance"
+   ]
+  },
+  {
+   "ch": 171,
+   "title": "Strauss's confirmation",
+   "text": "David Hill challenges Strauss's conduct toward Oppenheimer. The Senate proceedings undermine Strauss's ambitions while Oppenheimer loses his security clearance.",
+   "kw": [
+    "Strauss",
+    "Hill",
+    "Senate",
+    "clearance",
+    "testimony"
+   ]
+  },
+  {
+   "ch": 176,
+   "title": "The conversation",
+   "text": "The film returns to Oppenheimer's meeting with Einstein and reveals their actual discussion. His reflections turn toward the possibility of global destruction.",
+   "kw": [
+    "Einstein",
+    "pond",
+    "chain reaction",
+    "arms race",
+    "future"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "robert",
+   "n": "J. Robert Oppenheimer",
+   "r": "Theoretical physicist",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Is the subject of a security hearing"
+    ],
+    [
+     1,
+     "Studies physics in Europe and teaches in California"
+    ],
+    [
+     2,
+     "Has relationships and political associations that attract scrutiny"
+    ],
+    [
+     3,
+     "Is chosen to lead research at Los Alamos"
+    ],
+    [
+     6,
+     "Witnesses the success of the Trinity test"
+    ],
+    [
+     7,
+     "Becomes troubled by the consequences of nuclear warfare"
+    ],
+    [
+     9,
+     "Loses his security clearance"
+    ],
+    [
+     10,
+     "Reflects on the future consequences of the arms race"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "strauss",
+   "n": "Lewis Strauss",
+   "r": "Government official",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Appears during a Senate confirmation process"
+    ],
+    [
+     3,
+     "His account of Oppenheimer is intercut with the scientist's memories"
+    ],
+    [
+     8,
+     "Is involved in the dispute surrounding Oppenheimer's clearance"
+    ],
+    [
+     9,
+     "Faces adverse testimony about his conduct"
+    ],
+    [
+     10,
+     "Misinterpreted Oppenheimer's conversation with Einstein"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "kitty",
+   "n": "Katherine Oppenheimer",
+   "r": "Robert's wife",
+   "a": 2,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     2,
+     "Marries Oppenheimer"
+    ],
+    [
+     4,
+     "Moves with her family to Los Alamos"
+    ],
+    [
+     5,
+     "Supports Robert during a personal crisis"
+    ],
+    [
+     8,
+     "Challenges the hostile questioning at his hearing"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jean",
+   "n": "Jean Tatlock",
+   "r": "Psychiatrist",
+   "a": 2,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     2,
+     "Has a romantic relationship with Robert"
+    ],
+    [
+     2,
+     "Is associated with communist politics"
+    ],
+    [
+     5,
+     "Her death profoundly affects Robert"
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "frank",
+   "n": "Frank Oppenheimer",
+   "r": "Physicist",
+   "a": 2,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     2,
+     "Has communist political associations"
+    ],
+    [
+     2,
+     "Is Robert's younger brother"
+    ],
+    [
+     6,
+     "Participates in the wartime research effort"
+    ]
+   ]
+  },
+  {
+   "id": "groves",
+   "n": "Leslie Groves",
+   "r": "Army general",
+   "a": 3,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     3,
+     "Chooses Oppenheimer to lead Los Alamos"
+    ],
+    [
+     4,
+     "Works with Oppenheimer despite security concerns"
+    ],
+    [
+     6,
+     "Witnesses the outcome of the research project"
+    ],
+    [
+     8,
+     "Testifies during Oppenheimer's hearing"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bohr",
+   "n": "Niels Bohr",
+   "r": "Physicist",
+   "a": 1,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     1,
+     "Encounters the young Oppenheimer in Europe"
+    ],
+    [
+     4,
+     "Encourages reflection on the political implications of nuclear research"
+    ],
+    [
+     4,
+     "Visits the wartime project"
+    ]
+   ]
+  },
+  {
+   "id": "born",
+   "n": "Max Born",
+   "r": "Physics professor",
+   "a": 1,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     1,
+     "Helps shape Oppenheimer's scientific education"
+    ],
+    [
+     1,
+     "Is a prominent theoretical physicist"
+    ],
+    [
+     1,
+     "Works with Oppenheimer during his European studies"
+    ]
+   ]
+  },
+  {
+   "id": "lawrence",
+   "n": "Ernest Lawrence",
+   "r": "Experimental physicist",
+   "a": 2,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     2,
+     "Works alongside Oppenheimer at Berkeley"
+    ],
+    [
+     3,
+     "Is involved in the wartime scientific effort"
+    ],
+    [
+     8,
+     "Their relationship is affected by disputes over security and politics"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "einstein",
+   "n": "Albert Einstein",
+   "r": "Theoretical physicist",
+   "a": 1,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     1,
+     "Is a prominent scientist within Oppenheimer's professional world"
+    ],
+    [
+     4,
+     "Discusses theoretical concerns with Oppenheimer"
+    ],
+    [
+     10,
+     "Their final conversation is revealed to concern the implications of their work"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "rabi",
+   "n": "Isidor Isaac Rabi",
+   "r": "Physicist",
+   "a": 1,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     1,
+     "Meets Oppenheimer during his European studies"
+    ],
+    [
+     4,
+     "Visits Los Alamos as a consultant"
+    ],
+    [
+     8,
+     "Defends Oppenheimer during his hearing"
+    ]
+   ]
+  },
+  {
+   "id": "teller",
+   "n": "Edward Teller",
+   "r": "Theoretical physicist",
+   "a": 4,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     4,
+     "Advocates research beyond the project's immediate priorities"
+    ],
+    [
+     4,
+     "Works at Los Alamos"
+    ],
+    [
+     8,
+     "Gives testimony damaging to Oppenheimer's position"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bethe",
+   "n": "Hans Bethe",
+   "r": "Theoretical physicist",
+   "a": 4,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     4,
+     "Leads theoretical work within the project"
+    ],
+    [
+     4,
+     "Works at Los Alamos"
+    ],
+    [
+     6,
+     "Participates in the scientific effort that culminates in Trinity"
+    ]
+   ]
+  },
+  {
+   "id": "chevalier",
+   "n": "Haakon Chevalier",
+   "r": "Academic and friend",
+   "a": 2,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     2,
+     "Is a friend of Oppenheimer in California"
+    ],
+    [
+     4,
+     "Discusses a sensitive matter with him"
+    ],
+    [
+     8,
+     "The encounter becomes an issue in the security proceedings"
+    ]
+   ]
+  },
+  {
+   "id": "borden",
+   "n": "William Borden",
+   "r": "Former congressional staffer",
+   "a": 8,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     8,
+     "His allegations become part of the security controversy"
+    ],
+    [
+     8,
+     "Raises accusations about Oppenheimer's loyalty"
+    ],
+    [
+     9,
+     "His involvement is connected to Strauss's campaign"
+    ]
+   ]
+  },
+  {
+   "id": "robb",
+   "n": "Roger Robb",
+   "r": "Hearing counsel",
+   "a": 0,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     0,
+     "Participates in the security proceedings"
+    ],
+    [
+     8,
+     "Challenges testimony from Kitty"
+    ],
+    [
+     8,
+     "Questions Oppenheimer's associations"
+    ]
+   ]
+  },
+  {
+   "id": "hill",
+   "n": "David Hill",
+   "r": "Physicist",
+   "a": 4,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     4,
+     "Participates in wartime scientific research"
+    ],
+    [
+     9,
+     "Criticizes Strauss's conduct toward Oppenheimer"
+    ],
+    [
+     9,
+     "Testifies at Strauss's confirmation proceedings"
+    ]
+   ]
+  },
+  {
+   "id": "truman",
+   "n": "Harry S. Truman",
+   "r": "United States president",
+   "a": 7,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     7,
+     "Meets Oppenheimer after the war"
+    ],
+    [
+     7,
+     "Rejects Oppenheimer's expression of personal guilt"
+    ],
+    [
+     7,
+     "Represents a political approach at odds with Oppenheimer's concerns"
+    ]
+   ]
+  },
+  {
+   "id": "nichols",
+   "n": "Kenneth Nichols",
+   "r": "Army officer",
+   "a": 3,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     3,
+     "Works within the Manhattan Project's military administration"
+    ],
+    [
+     4,
+     "Is concerned with security matters"
+    ],
+    [
+     8,
+     "Appears in the later clearance controversy"
+    ]
+   ]
+  },
+  {
+   "id": "fermi",
+   "n": "Enrico Fermi",
+   "r": "Physicist",
+   "a": 4,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     4,
+     "Works on the wartime scientific effort"
+    ],
+    [
+     6,
+     "Discusses the uncertainties surrounding its outcome"
+    ],
+    [
+     6,
+     "Participates in the Trinity test"
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "robert",
+   "strauss",
+   0
+  ],
+  [
+   "robert",
+   "robb",
+   0
+  ],
+  [
+   "robert",
+   "born",
+   1
+  ],
+  [
+   "robert",
+   "bohr",
+   1
+  ],
+  [
+   "robert",
+   "rabi",
+   1
+  ],
+  [
+   "robert",
+   "kitty",
+   2
+  ],
+  [
+   "robert",
+   "jean",
+   2
+  ],
+  [
+   "robert",
+   "frank",
+   2
+  ],
+  [
+   "robert",
+   "lawrence",
+   2
+  ],
+  [
+   "robert",
+   "chevalier",
+   2
+  ],
+  [
+   "robert",
+   "groves",
+   3
+  ],
+  [
+   "groves",
+   "nichols",
+   3
+  ],
+  [
+   "robert",
+   "nichols",
+   3
+  ],
+  [
+   "robert",
+   "teller",
+   4
+  ],
+  [
+   "robert",
+   "bethe",
+   4
+  ],
+  [
+   "robert",
+   "fermi",
+   4
+  ],
+  [
+   "robert",
+   "einstein",
+   4
+  ],
+  [
+   "robert",
+   "truman",
+   7
+  ],
+  [
+   "robert",
+   "borden",
+   8
+  ],
+  [
+   "strauss",
+   "borden",
+   9
+  ],
+  [
+   "strauss",
+   "hill",
+   9
+  ],
+  [
+   "kitty",
+   "robb",
+   8
+  ],
+  [
+   "strauss",
+   "einstein",
+   10
+  ]
+ ],
+ "couples": [
+  [
+   "robert",
+   "kitty",
+   2
+  ],
+  [
+   "robert",
+   "jean",
+   2,
+   5
+  ]
+ ],
+ "kids": []
+}

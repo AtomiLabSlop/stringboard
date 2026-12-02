@@ -1,0 +1,3112 @@
+{
+ "id": "ff7",
+ "title": "Final Fantasy VII Remake & Rebirth",
+ "type": "game",
+ "background": "assets/bg/ff7.webp",
+ "unit": "Chapter",
+ "ranges": [
+  [
+   1,
+   18,
+   "Final Fantasy VII Remake"
+  ],
+  [
+   19,
+   20,
+   "Episode INTERmission"
+  ],
+  [
+   21,
+   34,
+   "Final Fantasy VII Rebirth"
+  ]
+ ],
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "The Destruction of Mako Reactor 1",
+   "text": "Cloud Strife joins an Avalanche operation targeting a Shinra mako reactor in Midgar. Although the group successfully plants its explosive, Shinra deliberately amplifies the resulting destruction.",
+   "kw": [
+    "Cloud",
+    "Barret",
+    "Avalanche",
+    "Shinra",
+    "Mako Reactor 1",
+    "Jessie",
+    "Midgar"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "Fateful Encounters",
+   "text": "Cloud travels through the damaged streets of Midgar while experiencing disturbing visions of Sephiroth. He encounters a flower seller named Aerith before escaping pursuing Shinra troops.",
+   "kw": [
+    "Cloud",
+    "Aerith",
+    "Sephiroth",
+    "Sector 8",
+    "Shinra",
+    "Whispers"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "Home Sweet Slum",
+   "text": "Cloud reunites with Tifa in the Sector 7 slums and begins working as a mercenary. His activities introduce him to the local community and a Shinra researcher named Chadley.",
+   "kw": [
+    "Tifa",
+    "Cloud",
+    "Sector 7",
+    "Seventh Heaven",
+    "Marlene",
+    "Chadley",
+    "Johnny"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "Mad Dash",
+   "text": "Jessie recruits Cloud, Biggs and Wedge for an operation above the Sector 7 plate. After the group encounters Roche, mysterious entities attack their neighborhood and leave Cloud involved in the next reactor mission.",
+   "kw": [
+    "Jessie",
+    "Biggs",
+    "Wedge",
+    "Roche",
+    "Sector 7",
+    "Whispers",
+    "Shinra warehouse"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "Dogged Pursuit",
+   "text": "Cloud, Tifa and Barret travel toward Mako Reactor 5 aboard Midgar's railway system. Shinra security forces discover their presence, forcing the group to continue through the railway tunnels.",
+   "kw": [
+    "Cloud",
+    "Tifa",
+    "Barret",
+    "Railway",
+    "Shinra security",
+    "Mako Reactor 5"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "Light the Way",
+   "text": "The group navigates industrial infrastructure beneath the upper city to reach the next reactor. They manipulate the artificial lighting and power systems to open a route toward their objective.",
+   "kw": [
+    "Sector 4",
+    "Sun lamps",
+    "Undercity",
+    "Cloud",
+    "Barret",
+    "Tifa",
+    "Reactor"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "A Trap Is Sprung",
+   "text": "Avalanche discovers that its attack on Mako Reactor 5 is being exploited by Shinra for propaganda. After confronting Shinra's Airbuster weapon, Cloud becomes separated from Barret and Tifa.",
+   "kw": [
+    "Airbuster",
+    "Heidegger",
+    "President Shinra",
+    "Mako Reactor 5",
+    "Avalanche",
+    "Propaganda"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "Budding Bodyguard",
+   "text": "Cloud awakens inside a church and reunites with Aerith, whom Shinra's Turks are pursuing. After helping her evade Reno, Cloud accompanies Aerith through the Sector 5 slums and meets her adoptive mother.",
+   "kw": [
+    "Aerith",
+    "Reno",
+    "Rude",
+    "Elmyra",
+    "Sector 5",
+    "Church",
+    "Turks"
+   ]
+  },
+  {
+   "ch": 9,
+   "title": "The Town That Never Sleeps",
+   "text": "Cloud and Aerith follow Tifa into Wall Market, where Don Corneo selects women for private audiences. After infiltrating his mansion, they learn that Shinra intends to destroy the Sector 7 plate.",
+   "kw": [
+    "Wall Market",
+    "Don Corneo",
+    "Tifa",
+    "Aerith",
+    "Andrea Rhodea",
+    "Madam M",
+    "Chocobo Sam",
+    "Sector 7"
+   ]
+  },
+  {
+   "ch": 10,
+   "title": "Rough Waters",
+   "text": "Don Corneo drops Cloud, Tifa and Aerith into the sewer system beneath Midgar. The three cooperate to escape while attempting to reach Sector 7 before Shinra carries out its plan.",
+   "kw": [
+    "Sewers",
+    "Abzu",
+    "Cloud",
+    "Tifa",
+    "Aerith",
+    "Sector 7"
+   ]
+  },
+  {
+   "ch": 11,
+   "title": "Haunted",
+   "text": "The group passes through the abandoned train graveyard while attempting to return to Sector 7. Supernatural encounters obstruct their progress before they discover that fighting has already begun near the plate support.",
+   "kw": [
+    "Train graveyard",
+    "Aerith",
+    "Ghosts",
+    "Eligor",
+    "Sector 7",
+    "Avalanche"
+   ]
+  },
+  {
+   "ch": 12,
+   "title": "Fight for Survival",
+   "text": "Avalanche attempts to defend the Sector 7 support pillar against Shinra. The plate collapses despite the group's efforts, and Aerith is taken into Shinra custody after arranging Marlene's safety.",
+   "kw": [
+    "Sector 7",
+    "Plate collapse",
+    "Biggs",
+    "Jessie",
+    "Reno",
+    "Rude",
+    "Tseng",
+    "Marlene"
+   ]
+  },
+  {
+   "ch": 13,
+   "title": "A Broken World",
+   "text": "Cloud, Barret and Tifa discover that Marlene survived and is staying with Elmyra. Their search beneath the ruins of Sector 7 exposes a hidden Shinra research facility and leads them to Wedge.",
+   "kw": [
+    "Sector 7 ruins",
+    "Marlene",
+    "Elmyra",
+    "Wedge",
+    "Underground laboratory",
+    "Aerith"
+   ]
+  },
+  {
+   "ch": 14,
+   "title": "In Search of Hope",
+   "text": "The group prepares to enter Shinra headquarters and recover Aerith. Information obtained through Don Corneo's associate Leslie Kyle provides a route toward the upper city.",
+   "kw": [
+    "Leslie Kyle",
+    "Don Corneo",
+    "Wall Market",
+    "Aerith",
+    "Shinra headquarters",
+    "Sewers"
+   ]
+  },
+  {
+   "ch": 15,
+   "title": "The Day Midgar Stood Still",
+   "text": "Cloud, Tifa and Barret climb through the wreckage left by the Sector 7 disaster. Their ascent is obstructed by Shinra military forces attempting to secure the devastated area.",
+   "kw": [
+    "Collapsed plate",
+    "Midgar",
+    "Valkyrie",
+    "Shinra military",
+    "Cloud",
+    "Tifa",
+    "Barret"
+   ]
+  },
+  {
+   "ch": 16,
+   "title": "The Belly of the Beast",
+   "text": "The group infiltrates Shinra headquarters and learns more about the corporation's exploitation of the Planet. Inside Hojo's research facilities, they rescue Aerith and encounter an intelligent creature held in captivity.",
+   "kw": [
+    "Shinra Building",
+    "Hojo",
+    "Aerith",
+    "Red XIII",
+    "Ancients",
+    "Promised Land",
+    "Mako"
+   ]
+  },
+  {
+   "ch": 17,
+   "title": "Deliverance from Chaos",
+   "text": "Hojo's experiments and Sephiroth's intervention complicate the group's escape from Shinra headquarters. President Shinra is killed, Rufus assumes authority and the party discovers that mysterious forces are attempting to preserve a predetermined course of events.",
+   "kw": [
+    "Hojo",
+    "Jenova",
+    "Sephiroth",
+    "President Shinra",
+    "Rufus",
+    "Red XIII",
+    "Whispers"
+   ]
+  },
+  {
+   "ch": 18,
+   "title": "Destiny's Crossroads",
+   "text": "The party escapes Midgar and confronts supernatural guardians associated with destiny before battling Sephiroth. Their victory is followed by scenes suggesting that events involving Zack and Biggs may have unfolded differently elsewhere.",
+   "kw": [
+    "Sephiroth",
+    "Whispers",
+    "Destiny",
+    "Zack",
+    "Biggs",
+    "Midgar highway",
+    "Singularity"
+   ]
+  },
+  {
+   "ch": 19,
+   "title": "Wutai's Finest",
+   "text": "Yuffie Kisaragi arrives in Midgar on a mission to steal powerful materia from Shinra. Working with Sonon Kusakabe and members of another Avalanche faction, she becomes involved in the resistance's activities.",
+   "kw": [
+    "Yuffie",
+    "Sonon",
+    "Wutai",
+    "Avalanche HQ",
+    "Nayo",
+    "Zhijie",
+    "Materia"
+   ]
+  },
+  {
+   "ch": 20,
+   "title": "Covert Ops",
+   "text": "Yuffie and Sonon infiltrate Shinra headquarters and encounter experimental weapons and the Deepground operative Nero. Sonon sacrifices himself to protect Yuffie, who escapes Midgar following the Sector 7 catastrophe.",
+   "kw": [
+    "Yuffie",
+    "Sonon",
+    "Nero",
+    "Scarlet",
+    "Deepground",
+    "Shinra headquarters",
+    "Sector 7"
+   ]
+  },
+  {
+   "ch": 21,
+   "title": "Fall of a Hero",
+   "text": "Cloud recounts an expedition to Nibelheim with Sephiroth five years earlier, during which Sephiroth discovered disturbing information about his origins and destroyed the town. Separate scenes follow Zack carrying an incapacitated Cloud through a damaged Midgar.",
+   "kw": [
+    "Nibelheim",
+    "Cloud",
+    "Sephiroth",
+    "Tifa",
+    "Jenova",
+    "Zack",
+    "Shinra Manor"
+   ]
+  },
+  {
+   "ch": 22,
+   "title": "A New Journey Begins",
+   "text": "The party leaves Kalm after Shinra forces arrive and crosses the Grasslands in pursuit of mysterious robed figures. During their passage through the marshes, Cloud experiences another encounter involving Sephiroth.",
+   "kw": [
+    "Kalm",
+    "Grasslands",
+    "Chocobo ranch",
+    "Broden",
+    "Robed figures",
+    "Midgardsormr"
+   ]
+  },
+  {
+   "ch": 23,
+   "title": "Deeper into the Darkness",
+   "text": "The party follows the robed figures through a network of mines toward Junon. They encounter the Turks and discover that Shinra is also investigating the movements of the mysterious individuals.",
+   "kw": [
+    "Mythril Mine",
+    "Tseng",
+    "Elena",
+    "Rude",
+    "Robed figures",
+    "Junon"
+   ]
+  },
+  {
+   "ch": 24,
+   "title": "Dawn of a New Era",
+   "text": "The group reaches Junon, where Rufus Shinra is attending a military inauguration. After becoming involved in the ceremony and encountering Yuffie, the party secures passage aboard a ship bound for Costa del Sol.",
+   "kw": [
+    "Junon",
+    "Rufus",
+    "Yuffie",
+    "Priscilla",
+    "Military parade",
+    "Seventh Infantry",
+    "Shinra"
+   ]
+  },
+  {
+   "ch": 25,
+   "title": "Blood in the Water",
+   "text": "During the voyage aboard the Shinra-8, passengers become threatened by a supernatural incident involving Jenova. Cloud and his companions confront the creature before continuing toward Costa del Sol.",
+   "kw": [
+    "Shinra-8",
+    "Jenova Emergent",
+    "Costa del Sol",
+    "Queen's Blood",
+    "Cloud",
+    "Robed figures"
+   ]
+  },
+  {
+   "ch": 26,
+   "title": "Fool's Paradise",
+   "text": "The party arrives at Costa del Sol and briefly experiences the resort before Shinra's activities disrupt their stay. Hojo attempts to capture members of the group, and Yuffie subsequently joins their journey.",
+   "kw": [
+    "Costa del Sol",
+    "Hojo",
+    "Yuffie",
+    "Beach",
+    "Shinra",
+    "Robotic weapons"
+   ]
+  },
+  {
+   "ch": 27,
+   "title": "Those Left Behind",
+   "text": "The group travels through the mountains toward the former mining community of Corel. Barret's reactions to the region reveal his connection to its destruction and the resentment held against him by its inhabitants.",
+   "kw": [
+    "Mount Corel",
+    "North Corel",
+    "Barret",
+    "Mako reactor",
+    "Mining community",
+    "Shinra"
+   ]
+  },
+  {
+   "ch": 28,
+   "title": "All That Glitters",
+   "text": "The party visits the Gold Saucer, where a mysterious shooting leads them into Corel Prison. Barret encounters his former friend Dyne, and their confrontation reveals the tragic events surrounding Marlene's childhood.",
+   "kw": [
+    "Gold Saucer",
+    "Cait Sith",
+    "Dio",
+    "Dyne",
+    "Barret",
+    "Marlene",
+    "Corel Prison"
+   ]
+  },
+  {
+   "ch": 29,
+   "title": "The Planet Stirs",
+   "text": "The party investigates the region surrounding Gongaga and meets Zack's parents and the local leader Cissnei. At the abandoned reactor, Cloud's unstable behavior endangers Tifa, who subsequently experiences visions within the Lifestream.",
+   "kw": [
+    "Gongaga",
+    "Cissnei",
+    "Zack",
+    "Tifa",
+    "Lifestream",
+    "Weapon",
+    "Mako reactor",
+    "Cid"
+   ]
+  },
+  {
+   "ch": 30,
+   "title": "Watcher of the Vale",
+   "text": "Red XIII returns to Cosmo Canyon and reunites with Bugenhagen. During a journey beneath the canyon, he learns the truth about his father's actions and gains a new understanding of his heritage.",
+   "kw": [
+    "Cosmo Canyon",
+    "Bugenhagen",
+    "Red XIII",
+    "Nanaki",
+    "Seto",
+    "Gi Nattak",
+    "Black Materia"
+   ]
+  },
+  {
+   "ch": 31,
+   "title": "The Long Shadow of Shinra",
+   "text": "Cloud and Tifa return to Nibelheim and discover that the town has been reconstructed following its destruction. Their investigation of Shinra Manor introduces Vincent Valentine and exposes further evidence of Shinra's experimentation.",
+   "kw": [
+    "Nibelheim",
+    "Shinra Manor",
+    "Vincent",
+    "Hojo",
+    "Robed figures",
+    "Cloud",
+    "Tifa"
+   ]
+  },
+  {
+   "ch": 32,
+   "title": "Golden Key",
+   "text": "The party returns to the Gold Saucer to obtain the Keystone required to enter an ancient Cetra temple. Cait Sith betrays the group's trust by surrendering the artifact to Shinra.",
+   "kw": [
+    "Gold Saucer",
+    "Keystone",
+    "Cait Sith",
+    "Dio",
+    "Tseng",
+    "Shinra",
+    "Temple of the Ancients"
+   ]
+  },
+  {
+   "ch": 33,
+   "title": "Where Angels Fear to Tread",
+   "text": "The party enters the Temple of the Ancients, where its members confront memories and supernatural trials. Sephiroth manipulates Cloud during the search for the Black Materia, and Aerith intervenes as the temple collapses.",
+   "kw": [
+    "Temple of the Ancients",
+    "Black Materia",
+    "Sephiroth",
+    "Cloud",
+    "Aerith",
+    "Cetra",
+    "Cait Sith"
+   ]
+  },
+  {
+   "ch": 34,
+   "title": "End of the World",
+   "text": "Cloud follows Aerith toward the Forgotten Capital, where Sephiroth attacks her during a mysterious convergence of events. After battling Jenova and Sephiroth across seemingly overlapping worlds, the group continues its journey while Cloud perceives Aerith differently from his companions.",
+   "kw": [
+    "Forgotten Capital",
+    "Aerith",
+    "Sephiroth",
+    "Zack",
+    "Jenova Lifeclinger",
+    "White Materia",
+    "Multiple worlds",
+    "Reunion"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "cloud",
+   "n": "Cloud Strife",
+   "r": "Mercenary",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Claims to have previously served as a member of SOLDIER."
+    ],
+    [
+     0,
+     "Works with Avalanche against Shinra."
+    ],
+    [
+     1,
+     "Experiences disturbing visions of Sephiroth."
+    ],
+    [
+     2,
+     "Has a longstanding childhood connection with Tifa."
+    ],
+    [
+     20,
+     "Describes himself as having accompanied Sephiroth to Nibelheim five years earlier."
+    ],
+    [
+     28,
+     "Attacks Tifa during a period of apparent manipulation by Sephiroth."
+    ],
+    [
+     32,
+     "Falls under Sephiroth's influence during the search for the Black Materia."
+    ],
+    [
+     33,
+     "Continues to perceive Aerith after the other companions mourn her loss."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "barret",
+   "n": "Barret Wallace",
+   "r": "Avalanche cell leader",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Leads a group of Avalanche members opposing Shinra's mako extraction."
+    ],
+    [
+     0,
+     "Employs Cloud for an operation against Mako Reactor 1."
+    ],
+    [
+     2,
+     "Raises a young girl named Marlene."
+    ],
+    [
+     11,
+     "Survives the destruction of the Sector 7 plate."
+    ],
+    [
+     16,
+     "Is stabbed by Sephiroth but restored by the Whispers."
+    ],
+    [
+     26,
+     "Previously lived in the mining community of Corel."
+    ],
+    [
+     27,
+     "Was a close friend of Dyne before Shinra destroyed their community."
+    ],
+    [
+     27,
+     "Adopted Marlene after believing her biological parents were dead."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tifa",
+   "n": "Tifa Lockhart",
+   "r": "Avalanche member",
+   "a": 2,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     2,
+     "Operates the Seventh Heaven bar in Sector 7."
+    ],
+    [
+     2,
+     "Is a childhood friend of Cloud."
+    ],
+    [
+     2,
+     "Supports Barret's Avalanche cell."
+    ],
+    [
+     8,
+     "Investigates Don Corneo to learn about Shinra's plans."
+    ],
+    [
+     11,
+     "Survives the collapse of the Sector 7 plate."
+    ],
+    [
+     20,
+     "Was present during Sephiroth's destruction of Nibelheim."
+    ],
+    [
+     20,
+     "Questions Cloud's recollection of the Nibelheim incident."
+    ],
+    [
+     28,
+     "Experiences childhood memories while immersed in the Lifestream."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "aerith",
+   "n": "Aerith Gainsborough",
+   "r": "Flower seller",
+   "a": 1,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     1,
+     "Sells flowers in Midgar."
+    ],
+    [
+     1,
+     "Can perceive the mysterious entities surrounding Cloud."
+    ],
+    [
+     7,
+     "Lives with her adoptive mother Elmyra in Sector 5."
+    ],
+    [
+     11,
+     "Agrees to accompany the Turks after helping Marlene reach safety."
+    ],
+    [
+     13,
+     "Is descended from the ancient Cetra people."
+    ],
+    [
+     15,
+     "Was previously held in Shinra's research facilities as a child."
+    ],
+    [
+     28,
+     "Previously had a romantic attachment to Zack Fair."
+    ],
+    [
+     33,
+     "Is apparently killed by Sephiroth in the Forgotten Capital, although Cloud experiences contradictory events."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sephiroth",
+   "n": "Sephiroth",
+   "r": "Mysterious former SOLDIER",
+   "a": 1,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     1,
+     "Appears in visions experienced by Cloud."
+    ],
+    [
+     16,
+     "Is associated with the removal of Jenova from Shinra's custody."
+    ],
+    [
+     16,
+     "Kills President Shinra."
+    ],
+    [
+     17,
+     "Confronts Cloud after the party challenges the Whispers."
+    ],
+    [
+     20,
+     "Was previously celebrated as an exceptional SOLDIER operative."
+    ],
+    [
+     20,
+     "Destroyed Nibelheim after discovering records connected to his origins."
+    ],
+    [
+     32,
+     "Manipulates Cloud into surrendering the Black Materia."
+    ],
+    [
+     33,
+     "Seeks a convergence of worlds that he calls the Reunion."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jessie",
+   "n": "Jessie Rasberry",
+   "r": "Avalanche explosives specialist",
+   "a": 0,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     0,
+     "Prepares explosives for Avalanche's reactor operations."
+    ],
+    [
+     0,
+     "Participates in the attack on Mako Reactor 1."
+    ],
+    [
+     3,
+     "Previously pursued a career as a performer."
+    ],
+    [
+     3,
+     "Has a father suffering from the effects of mako exposure."
+    ],
+    [
+     3,
+     "Recruites Cloud, Biggs and Wedge to obtain replacement explosives."
+    ],
+    [
+     3,
+     "Suffers an injury during an attack by the Whispers."
+    ],
+    [
+     11,
+     "Apparently dies from injuries sustained while defending the Sector 7 pillar."
+    ]
+   ],
+   "dead": 11
+  },
+  {
+   "id": "biggs",
+   "n": "Biggs",
+   "r": "Avalanche strategist",
+   "a": 0,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     0,
+     "Participates in Avalanche's attack on Mako Reactor 1."
+    ],
+    [
+     3,
+     "Assists Jessie's operation above the Sector 7 plate."
+    ],
+    [
+     11,
+     "Is severely injured while defending the Sector 7 pillar."
+    ],
+    [
+     17,
+     "Is shown alive in a room despite his earlier injuries."
+    ],
+    [
+     31,
+     "Appears alongside Zack in scenes depicting another version of Midgar."
+    ],
+    [
+     33,
+     "Is killed by Shinra troops in the world shown through Zack's story."
+    ]
+   ]
+  },
+  {
+   "id": "wedge",
+   "n": "Wedge",
+   "r": "Avalanche operative",
+   "a": 0,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     0,
+     "Participates in Avalanche's attack on Mako Reactor 1."
+    ],
+    [
+     3,
+     "Assists Jessie's operation against a Shinra warehouse."
+    ],
+    [
+     3,
+     "Keeps several cats at his home in Sector 7."
+    ],
+    [
+     11,
+     "Attempts to assist civilians during the attack on Sector 7."
+    ],
+    [
+     12,
+     "Is discovered alive beneath the ruins of the sector."
+    ],
+    [
+     16,
+     "Helps arrange Avalanche assistance during the Shinra headquarters escape."
+    ],
+    [
+     28,
+     "Is revealed to have died after falling from Shinra headquarters."
+    ]
+   ],
+   "dead": 28
+  },
+  {
+   "id": "marlene",
+   "n": "Marlene Wallace",
+   "r": "Barret's adopted daughter",
+   "a": 2,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     2,
+     "Is raised by Barret in Sector 7."
+    ],
+    [
+     2,
+     "Spends time at Seventh Heaven."
+    ],
+    [
+     11,
+     "Is rescued by Aerith during the attack on Sector 7."
+    ],
+    [
+     12,
+     "Stays with Elmyra after the destruction of her neighborhood."
+    ],
+    [
+     27,
+     "Is revealed to be the biological daughter of Dyne and Eleanor."
+    ],
+    [
+     31,
+     "Appears in Zack's world with knowledge concerning Aerith's danger."
+    ]
+   ]
+  },
+  {
+   "id": "elmyra",
+   "n": "Elmyra Gainsborough",
+   "r": "Aerith's adoptive mother",
+   "a": 7,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     7,
+     "Lives with Aerith in the Sector 5 slums."
+    ],
+    [
+     7,
+     "Is protective of Aerith's safety."
+    ],
+    [
+     12,
+     "Found Aerith as a child beside her dying biological mother."
+    ],
+    [
+     12,
+     "Raised Aerith after agreeing to care for her."
+    ],
+    [
+     12,
+     "Provides shelter for Marlene following the Sector 7 catastrophe."
+    ],
+    [
+     20,
+     "Appears in the version of Midgar visited by Zack."
+    ]
+   ]
+  },
+  {
+   "id": "president-shinra",
+   "n": "President Shinra",
+   "r": "Corporate president",
+   "a": 0,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     0,
+     "Leads the Shinra Electric Power Company."
+    ],
+    [
+     0,
+     "Orders additional destruction at Mako Reactor 1."
+    ],
+    [
+     6,
+     "Exploits Avalanche's attacks to support corporate propaganda."
+    ],
+    [
+     11,
+     "His administration carries out the destruction of the Sector 7 plate."
+    ],
+    [
+     15,
+     "Seeks access to a legendary location known as the Promised Land."
+    ],
+    [
+     16,
+     "Is killed by Sephiroth inside Shinra headquarters."
+    ]
+   ],
+   "main": true,
+   "dead": 16
+  },
+  {
+   "id": "rufus",
+   "n": "Rufus Shinra",
+   "r": "Shinra executive",
+   "a": 16,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     16,
+     "Is the son of President Shinra."
+    ],
+    [
+     16,
+     "Assumes leadership of Shinra following his father's death."
+    ],
+    [
+     16,
+     "Confronts Cloud on the roof of Shinra headquarters."
+    ],
+    [
+     23,
+     "Attends a military inauguration ceremony in Junon."
+    ],
+    [
+     23,
+     "Survives an assassination attempt involving Yuffie."
+    ],
+    [
+     31,
+     "Personally confronts Cloud at the Gold Saucer."
+    ],
+    [
+     33,
+     "Continues investigating threats to Shinra's authority."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "heidegger",
+   "n": "Heidegger",
+   "r": "Shinra military director",
+   "a": 0,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     0,
+     "Serves under President Shinra."
+    ],
+    [
+     0,
+     "Oversees military operations responding to Avalanche."
+    ],
+    [
+     6,
+     "Directs the deployment of the Airbuster weapon."
+    ],
+    [
+     11,
+     "Participates in Shinra's operation against Sector 7."
+    ],
+    [
+     23,
+     "Continues serving within Shinra's military leadership under Rufus."
+    ]
+   ]
+  },
+  {
+   "id": "scarlet",
+   "n": "Scarlet",
+   "r": "Shinra weapons director",
+   "a": 15,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     15,
+     "Oversees advanced weapons development for Shinra."
+    ],
+    [
+     19,
+     "Confronts Yuffie and Sonon inside Shinra headquarters."
+    ],
+    [
+     19,
+     "Uses experimental weapons against the intruders."
+    ],
+    [
+     27,
+     "Commands Shinra forces during the confrontation near Corel Prison."
+    ],
+    [
+     28,
+     "Investigates unusual activity involving the Gongaga reactor."
+    ]
+   ]
+  },
+  {
+   "id": "hojo",
+   "n": "Professor Hojo",
+   "r": "Shinra research director",
+   "a": 15,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     15,
+     "Conducts biological experiments for Shinra."
+    ],
+    [
+     15,
+     "Holds Aerith and Red XIII in his research facilities."
+    ],
+    [
+     15,
+     "Studies the Cetra and their connection to the Planet."
+    ],
+    [
+     16,
+     "Has conducted experiments involving the organism known as Jenova."
+    ],
+    [
+     20,
+     "Is associated with research concerning Sephiroth's origins."
+    ],
+    [
+     25,
+     "Attempts to capture members of Cloud's group at Costa del Sol."
+    ],
+    [
+     30,
+     "Has used the laboratories beneath Shinra Manor for experimentation."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "reeve",
+   "n": "Reeve Tuesti",
+   "r": "Urban development director",
+   "a": 11,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     11,
+     "Serves as Shinra's director of urban development."
+    ],
+    [
+     11,
+     "Opposes the plan to destroy the Sector 7 plate."
+    ],
+    [
+     15,
+     "Continues working within Shinra's executive leadership."
+    ],
+    [
+     31,
+     "Is connected to Shinra's surveillance of Cloud's traveling group."
+    ]
+   ]
+  },
+  {
+   "id": "reno",
+   "n": "Reno",
+   "r": "Turks operative",
+   "a": 7,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     7,
+     "Works for Shinra as a member of the Turks."
+    ],
+    [
+     7,
+     "Attempts to take Aerith into Shinra custody."
+    ],
+    [
+     7,
+     "Confronts Cloud inside the Sector 5 church."
+    ],
+    [
+     11,
+     "Participates in the operation to destroy the Sector 7 plate."
+    ],
+    [
+     11,
+     "Works alongside Rude during the pillar confrontation."
+    ],
+    [
+     32,
+     "Participates in Shinra's expedition into the Temple of the Ancients."
+    ]
+   ]
+  },
+  {
+   "id": "rude",
+   "n": "Rude",
+   "r": "Turks operative",
+   "a": 7,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     7,
+     "Serves as a member of Shinra's Turks."
+    ],
+    [
+     7,
+     "Participates in operations involving Aerith."
+    ],
+    [
+     7,
+     "Works alongside Reno."
+    ],
+    [
+     11,
+     "Helps activate the mechanism responsible for the Sector 7 plate collapse."
+    ],
+    [
+     22,
+     "Participates in Shinra's investigation of the robed figures."
+    ],
+    [
+     32,
+     "Accompanies the Turks during the expedition to the Temple of the Ancients."
+    ]
+   ]
+  },
+  {
+   "id": "tseng",
+   "n": "Tseng",
+   "r": "Turks commander",
+   "a": 11,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     11,
+     "Holds a leadership position within Shinra's Turks."
+    ],
+    [
+     11,
+     "Takes Aerith into Shinra custody."
+    ],
+    [
+     12,
+     "Has known Aerith since her childhood."
+    ],
+    [
+     22,
+     "Directs investigations concerning the mysterious robed figures."
+    ],
+    [
+     31,
+     "Receives the Keystone from Cait Sith."
+    ],
+    [
+     32,
+     "Is seriously injured during the expedition into the Temple of the Ancients."
+    ]
+   ]
+  },
+  {
+   "id": "elena",
+   "n": "Elena",
+   "r": "Turks operative",
+   "a": 22,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     22,
+     "Is a relatively new member of the Turks."
+    ],
+    [
+     22,
+     "Works alongside Rude during operations inside the Mythril Mine."
+    ],
+    [
+     22,
+     "Participates in Shinra's investigation of the robed figures."
+    ],
+    [
+     32,
+     "Accompanies the Turks into the Temple of the Ancients."
+    ],
+    [
+     32,
+     "Expresses concern for Tseng following his injuries."
+    ]
+   ]
+  },
+  {
+   "id": "chadley",
+   "n": "Chadley",
+   "r": "Materia researcher",
+   "a": 2,
+   "x": 1350,
+   "y": 942,
+   "f": [
+    [
+     2,
+     "Works as a researcher associated with Shinra."
+    ],
+    [
+     2,
+     "Requests Cloud's assistance collecting combat data."
+    ],
+    [
+     2,
+     "Develops materia using information obtained through field research."
+    ],
+    [
+     17,
+     "Can be revealed as an artificial human created by Hojo through optional research completion."
+    ],
+    [
+     21,
+     "Establishes a research program covering regions outside Midgar."
+    ],
+    [
+     21,
+     "Uses an artificial intelligence named MAI to assist with field investigations."
+    ]
+   ]
+  },
+  {
+   "id": "johnny",
+   "n": "Johnny",
+   "r": "Sector 7 resident",
+   "a": 2,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     2,
+     "Lives in the Sector 7 slums."
+    ],
+    [
+     2,
+     "Knows Tifa and is familiar with Seventh Heaven."
+    ],
+    [
+     2,
+     "Is detained by Shinra security forces."
+    ],
+    [
+     8,
+     "Travels to Wall Market."
+    ],
+    [
+     25,
+     "Has relocated to Costa del Sol and operates a hotel."
+    ]
+   ]
+  },
+  {
+   "id": "roche",
+   "n": "Roche",
+   "r": "SOLDIER operative",
+   "a": 3,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     3,
+     "Serves as a SOLDIER Third Class operative."
+    ],
+    [
+     3,
+     "Is an enthusiastic and highly competitive motorcyclist."
+    ],
+    [
+     3,
+     "Challenges Cloud during the Avalanche operation above Sector 7."
+    ],
+    [
+     23,
+     "Encounters Cloud again during the events in Junon."
+    ],
+    [
+     30,
+     "Undergoes a dangerous procedure intended to increase his abilities."
+    ],
+    [
+     30,
+     "Shows physical deterioration associated with the mysterious robed figures."
+    ]
+   ]
+  },
+  {
+   "id": "corneo",
+   "n": "Don Corneo",
+   "r": "Wall Market crime boss",
+   "a": 8,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     8,
+     "Controls a criminal organization operating in Wall Market."
+    ],
+    [
+     8,
+     "Receives information concerning Shinra's plan to destroy Sector 7."
+    ],
+    [
+     8,
+     "Conducts private selections involving women brought to his mansion."
+    ],
+    [
+     8,
+     "Reveals Shinra's plan when confronted by Cloud, Tifa and Aerith."
+    ],
+    [
+     13,
+     "Abuses his authority over his subordinate Leslie Kyle."
+    ],
+    [
+     31,
+     "Appears at the Gold Saucer during the group's return visit."
+    ]
+   ]
+  },
+  {
+   "id": "andrea",
+   "n": "Andrea Rhodea",
+   "r": "Honeybee Inn owner",
+   "a": 8,
+   "x": -390,
+   "y": 802,
+   "f": [
+    [
+     8,
+     "Operates the Honeybee Inn in Wall Market."
+    ],
+    [
+     8,
+     "Is one of the influential figures involved in Corneo's selection process."
+    ],
+    [
+     8,
+     "Helps Cloud obtain a disguise suitable for entering Corneo's mansion."
+    ]
+   ]
+  },
+  {
+   "id": "madam-m",
+   "n": "Madam M",
+   "r": "Wall Market entrepreneur",
+   "a": 8,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     8,
+     "Operates a massage business in Wall Market."
+    ],
+    [
+     8,
+     "Can endorse candidates for Don Corneo's selection process."
+    ],
+    [
+     8,
+     "Helps Aerith prepare for entry into Corneo's mansion."
+    ]
+   ]
+  },
+  {
+   "id": "chocobo-sam",
+   "n": "Chocobo Sam",
+   "r": "Transport business owner",
+   "a": 8,
+   "x": 831,
+   "y": -373,
+   "f": [
+    [
+     8,
+     "Operates a chocobo transportation business in Wall Market."
+    ],
+    [
+     8,
+     "Possesses influence over Don Corneo's selection process."
+    ],
+    [
+     8,
+     "Provides information concerning Tifa's arrival in Wall Market."
+    ]
+   ]
+  },
+  {
+   "id": "leslie",
+   "n": "Leslie Kyle",
+   "r": "Corneo subordinate",
+   "a": 8,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     8,
+     "Works as an attendant within Don Corneo's organization."
+    ],
+    [
+     8,
+     "Assists Cloud and his companions during their visit to the mansion."
+    ],
+    [
+     13,
+     "Seeks revenge against Corneo over the disappearance of his fiancée."
+    ],
+    [
+     13,
+     "Guides Cloud's group through the sewer system."
+    ],
+    [
+     13,
+     "Provides equipment that helps the group reach the upper city."
+    ]
+   ]
+  },
+  {
+   "id": "red-xiii",
+   "n": "Red XIII",
+   "r": "Shinra research captive",
+   "a": 15,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     15,
+     "Is an intelligent nonhuman creature held in Hojo's laboratory."
+    ],
+    [
+     16,
+     "Possesses knowledge concerning the Whispers and their purpose."
+    ],
+    [
+     17,
+     "Leaves Midgar alongside Cloud's group."
+    ],
+    [
+     29,
+     "Is originally from Cosmo Canyon."
+    ],
+    [
+     29,
+     "Reveals that his real name is Nanaki."
+    ],
+    [
+     29,
+     "Is considerably younger than his earlier behavior suggested."
+    ],
+    [
+     29,
+     "Learns that his father Seto died defending Cosmo Canyon."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     29,
+     "Nanaki"
+    ]
+   ]
+  },
+  {
+   "id": "jenova",
+   "n": "Jenova",
+   "r": "Mysterious biological specimen",
+   "a": 16,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     16,
+     "Is held inside a containment system at Shinra headquarters."
+    ],
+    [
+     16,
+     "Is removed from Shinra's facility during Sephiroth's intervention."
+    ],
+    [
+     20,
+     "Was the subject of experiments associated with Sephiroth's origins."
+    ],
+    [
+     24,
+     "Manifests a hostile form aboard the Shinra-8."
+    ],
+    [
+     32,
+     "Is connected to the catastrophe experienced by the ancient Cetra civilization."
+    ],
+    [
+     33,
+     "Manifests another powerful form during the confrontation at the Forgotten Capital."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "whispers",
+   "n": "The Whispers",
+   "r": "Mysterious supernatural entities",
+   "a": 1,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     1,
+     "Appear around Cloud and Aerith in Midgar."
+    ],
+    [
+     3,
+     "Interfere with Avalanche's activities in Sector 7."
+    ],
+    [
+     7,
+     "Intervene during Cloud's encounter with Reno."
+    ],
+    [
+     16,
+     "Attempt to preserve a predetermined course of events."
+    ],
+    [
+     16,
+     "Restore Barret after he is mortally wounded by Sephiroth."
+    ],
+    [
+     17,
+     "Their central manifestation is defeated by Cloud's group."
+    ],
+    [
+     28,
+     "Different groups of Whispers appear during events involving the Lifestream."
+    ],
+    [
+     33,
+     "Continue to influence events involving Sephiroth and the convergence of worlds."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "zack",
+   "n": "Zack Fair",
+   "r": "SOLDIER operative",
+   "a": 17,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     17,
+     "Carries a sword resembling the weapon used by Cloud."
+    ],
+    [
+     17,
+     "Is shown surviving a confrontation with Shinra troops while protecting an incapacitated Cloud."
+    ],
+    [
+     19,
+     "Visits the Sector 5 church in a scene following Yuffie's story."
+    ],
+    [
+     20,
+     "Appears in a version of Midgar where several members of Cloud's group are incapacitated."
+    ],
+    [
+     28,
+     "Previously lived in Gongaga."
+    ],
+    [
+     28,
+     "Had a romantic relationship with Aerith before his disappearance."
+    ],
+    [
+     31,
+     "Attempts to help both Cloud and Aerith in the world he inhabits."
+    ],
+    [
+     33,
+     "Temporarily fights alongside Cloud against Sephiroth."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "yuffie",
+   "n": "Yuffie Kisaragi",
+   "r": "Wutai ninja",
+   "a": 18,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     18,
+     "Comes from Wutai."
+    ],
+    [
+     18,
+     "Travels to Midgar to steal powerful materia from Shinra."
+    ],
+    [
+     18,
+     "Works with Sonon Kusakabe and Avalanche headquarters."
+    ],
+    [
+     19,
+     "Loses Sonon during their infiltration of Shinra headquarters."
+    ],
+    [
+     23,
+     "Attempts to assassinate Rufus during his inauguration in Junon."
+    ],
+    [
+     25,
+     "Joins Cloud's traveling group."
+    ],
+    [
+     32,
+     "Confronts memories associated with Sonon's death inside the Temple of the Ancients."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sonon",
+   "n": "Sonon Kusakabe",
+   "r": "Wutai operative",
+   "a": 18,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     18,
+     "Is a warrior from Wutai assigned to assist Yuffie."
+    ],
+    [
+     18,
+     "Previously trained under Yuffie's father."
+    ],
+    [
+     18,
+     "Lost his younger sister during the conflict involving Shinra."
+    ],
+    [
+     18,
+     "Participates in the mission to steal advanced materia."
+    ],
+    [
+     19,
+     "Fights Nero alongside Yuffie."
+    ],
+    [
+     19,
+     "Sacrifices himself while protecting Yuffie during their escape."
+    ]
+   ],
+   "dead": 19
+  },
+  {
+   "id": "nayo",
+   "n": "Nayo",
+   "r": "Avalanche headquarters operative",
+   "a": 18,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     18,
+     "Belongs to an Avalanche faction separate from Barret's cell."
+    ],
+    [
+     18,
+     "Acts as a local contact for Yuffie and Sonon."
+    ],
+    [
+     18,
+     "Helps arrange access to Shinra headquarters."
+    ]
+   ]
+  },
+  {
+   "id": "zhijie",
+   "n": "Zhijie",
+   "r": "Avalanche operative",
+   "a": 18,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     18,
+     "Works with Avalanche headquarters."
+    ],
+    [
+     18,
+     "Assists the Wutai operatives with their mission in Midgar."
+    ],
+    [
+     18,
+     "Becomes a target of Shinra's security forces."
+    ],
+    [
+     18,
+     "Receives assistance from Yuffie and Sonon."
+    ]
+   ]
+  },
+  {
+   "id": "nero",
+   "n": "Nero",
+   "r": "Deepground operative",
+   "a": 19,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     19,
+     "Belongs to a secret Shinra military organization known as Deepground."
+    ],
+    [
+     19,
+     "Possesses supernatural abilities involving darkness."
+    ],
+    [
+     19,
+     "Confronts Yuffie and Sonon beneath Shinra headquarters."
+    ],
+    [
+     19,
+     "Is responsible for Sonon's apparent death."
+    ]
+   ]
+  },
+  {
+   "id": "ifalna",
+   "n": "Ifalna",
+   "r": "Cetra survivor",
+   "a": 15,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     15,
+     "Was Aerith's biological mother."
+    ],
+    [
+     15,
+     "Belonged to the ancient Cetra people."
+    ],
+    [
+     15,
+     "Was previously held in Shinra's research facilities."
+    ],
+    [
+     15,
+     "Escaped Shinra with Aerith before dying near a railway station."
+    ],
+    [
+     32,
+     "Appears in Aerith's memories during the trials inside the Temple of the Ancients."
+    ]
+   ],
+   "dead": 15
+  },
+  {
+   "id": "claudia",
+   "n": "Claudia Strife",
+   "r": "Cloud's mother",
+   "a": 20,
+   "x": 865,
+   "y": 1212,
+   "f": [
+    [
+     20,
+     "Is the mother of Cloud Strife."
+    ],
+    [
+     20,
+     "Lived in Nibelheim."
+    ],
+    [
+     20,
+     "Welcomed Cloud during the visit described in his recollection."
+    ],
+    [
+     20,
+     "Died during the destruction of Nibelheim."
+    ]
+   ],
+   "dead": 20
+  },
+  {
+   "id": "brian",
+   "n": "Brian Lockhart",
+   "r": "Tifa's father",
+   "a": 20,
+   "x": -434,
+   "y": 50,
+   "f": [
+    [
+     20,
+     "Is Tifa Lockhart's father."
+    ],
+    [
+     20,
+     "Lived in Nibelheim."
+    ],
+    [
+     20,
+     "Was killed during Sephiroth's attack on the town."
+    ],
+    [
+     20,
+     "His death contributed to Tifa's confrontation with Sephiroth."
+    ]
+   ],
+   "dead": 20
+  },
+  {
+   "id": "broden",
+   "n": "Broden",
+   "r": "Kalm innkeeper",
+   "a": 21,
+   "x": -578,
+   "y": 533,
+   "f": [
+    [
+     21,
+     "Operates an inn in Kalm."
+    ],
+    [
+     21,
+     "Helps Cloud's group evade Shinra during its search of the town."
+    ],
+    [
+     21,
+     "Provides access to an escape route outside Kalm."
+    ],
+    [
+     21,
+     "Shows signs of a condition affecting his physical health."
+    ]
+   ]
+  },
+  {
+   "id": "priscilla",
+   "n": "Priscilla",
+   "r": "Under Junon resident",
+   "a": 23,
+   "x": 1468,
+   "y": 162,
+   "f": [
+    [
+     23,
+     "Lives in the settlement beneath Junon."
+    ],
+    [
+     23,
+     "Has a close relationship with a trained dolphin."
+    ],
+    [
+     23,
+     "Is rescued following an attack near the harbor."
+    ],
+    [
+     23,
+     "Helps Cloud's group reach the upper city."
+    ]
+   ]
+  },
+  {
+   "id": "cait-sith",
+   "n": "Cait Sith",
+   "r": "Robotic fortune teller",
+   "a": 27,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     27,
+     "Appears as a mechanical cat operating at the Gold Saucer."
+    ],
+    [
+     27,
+     "Provides fortune-telling services to visitors."
+    ],
+    [
+     27,
+     "Joins Cloud's traveling party."
+    ],
+    [
+     30,
+     "Assists the group during its investigation of Shinra Manor."
+    ],
+    [
+     31,
+     "Betrays the party by surrendering the Keystone to Tseng."
+    ],
+    [
+     32,
+     "Sacrifices a mechanical body to assist the party inside the Temple of the Ancients."
+    ],
+    [
+     32,
+     "Returns using another mechanical body."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "dio",
+   "n": "Dio",
+   "r": "Gold Saucer owner",
+   "a": 27,
+   "x": -40,
+   "y": 1182,
+   "f": [
+    [
+     27,
+     "Owns and oversees the Gold Saucer amusement resort."
+    ],
+    [
+     27,
+     "Becomes involved in the investigation of a shooting at the resort."
+    ],
+    [
+     27,
+     "Possesses influence over access to Corel Prison."
+    ],
+    [
+     31,
+     "Possesses the Keystone required to enter the Temple of the Ancients."
+    ],
+    [
+     31,
+     "Offers Cloud's group an opportunity to obtain the artifact."
+    ]
+   ]
+  },
+  {
+   "id": "dyne",
+   "n": "Dyne",
+   "r": "Former Corel miner",
+   "a": 27,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     27,
+     "Was a close friend of Barret Wallace."
+    ],
+    [
+     27,
+     "Previously lived in Corel with his wife Eleanor."
+    ],
+    [
+     27,
+     "Is Marlene's biological father."
+    ],
+    [
+     27,
+     "Lost his family and an arm following Shinra's attack on Corel."
+    ],
+    [
+     27,
+     "Believes Marlene died during the destruction of their community."
+    ],
+    [
+     27,
+     "Is responsible for the shooting associated with Corel Prison."
+    ],
+    [
+     27,
+     "Dies following his confrontation with Barret and Shinra forces."
+    ]
+   ],
+   "main": true,
+   "dead": 27
+  },
+  {
+   "id": "eleanor",
+   "n": "Eleanor",
+   "r": "Dyne's wife",
+   "a": 27,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     27,
+     "Was married to Dyne."
+    ],
+    [
+     27,
+     "Was Marlene's biological mother."
+    ],
+    [
+     27,
+     "Died during the destruction of Corel."
+    ],
+    [
+     27,
+     "Her death contributes to Dyne's hostility toward Shinra and Barret."
+    ]
+   ],
+   "dead": 27
+  },
+  {
+   "id": "myrna",
+   "n": "Myrna Wallace",
+   "r": "Barret's wife",
+   "a": 27,
+   "x": 1186,
+   "y": -280,
+   "f": [
+    [
+     27,
+     "Was married to Barret Wallace."
+    ],
+    [
+     27,
+     "Lived in Corel before its destruction."
+    ],
+    [
+     27,
+     "Died during Shinra's attack on the community."
+    ]
+   ],
+   "dead": 27
+  },
+  {
+   "id": "cissnei",
+   "n": "Cissnei",
+   "r": "Gongaga community leader",
+   "a": 28,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     28,
+     "Lives in Gongaga."
+    ],
+    [
+     28,
+     "Coordinates the local community's defense."
+    ],
+    [
+     28,
+     "Is personally acquainted with Zack Fair."
+    ],
+    [
+     28,
+     "Provides assistance to Cloud's group during its stay."
+    ],
+    [
+     28,
+     "Possesses knowledge of Shinra's activities around Gongaga."
+    ]
+   ]
+  },
+  {
+   "id": "zack-parents",
+   "n": "Zack's Parents",
+   "r": "Gongaga residents",
+   "a": 28,
+   "x": 264,
+   "y": -453,
+   "f": [
+    [
+     28,
+     "Are the parents of Zack Fair."
+    ],
+    [
+     28,
+     "Live in Gongaga."
+    ],
+    [
+     28,
+     "Have not received news from their son for several years."
+    ],
+    [
+     28,
+     "Recognize Aerith as someone connected to Zack's life outside Gongaga."
+    ]
+   ]
+  },
+  {
+   "id": "cid",
+   "n": "Cid Highwind",
+   "r": "Freelance pilot",
+   "a": 28,
+   "x": 525,
+   "y": 1348,
+   "f": [
+    [
+     28,
+     "Operates a small aircraft called the Tiny Bronco."
+    ],
+    [
+     28,
+     "Offers transportation services between remote settlements."
+    ],
+    [
+     28,
+     "Agrees to transport Cloud's party."
+    ],
+    [
+     31,
+     "Continues assisting the group's journey despite damage to his aircraft."
+    ],
+    [
+     32,
+     "Helps transport the party toward the Temple of the Ancients."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bugenhagen",
+   "n": "Bugenhagen",
+   "r": "Planetary scholar",
+   "a": 29,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     29,
+     "Lives in Cosmo Canyon."
+    ],
+    [
+     29,
+     "Has served as a guardian and mentor to Nanaki."
+    ],
+    [
+     29,
+     "Studies the Planet and its Lifestream."
+    ],
+    [
+     29,
+     "Explains aspects of the relationship between living beings and planetary energy."
+    ],
+    [
+     29,
+     "Guides Nanaki toward discovering the truth about Seto."
+    ]
+   ]
+  },
+  {
+   "id": "seto",
+   "n": "Seto",
+   "r": "Cosmo Canyon warrior",
+   "a": 29,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     29,
+     "Was Nanaki's father."
+    ],
+    [
+     29,
+     "Was believed by Nanaki to have abandoned his community."
+    ],
+    [
+     29,
+     "Defended Cosmo Canyon against the Gi."
+    ],
+    [
+     29,
+     "Was petrified while protecting the canyon from its attackers."
+    ],
+    [
+     29,
+     "Is revealed to have sacrificed himself rather than abandoned his family."
+    ]
+   ],
+   "dead": 29
+  },
+  {
+   "id": "gi-nattak",
+   "n": "Gi Nattak",
+   "r": "Gi spiritual leader",
+   "a": 29,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     29,
+     "Belongs to the ancient Gi people."
+    ],
+    [
+     29,
+     "Exists as a spirit associated with the caverns beneath Cosmo Canyon."
+    ],
+    [
+     29,
+     "Explains that the Gi cannot return to the Planet's Lifestream."
+    ],
+    [
+     29,
+     "Reveals that the Gi created the Black Materia."
+    ],
+    [
+     29,
+     "Requests the recovery of the Black Materia to end the Gi's suffering."
+    ]
+   ]
+  },
+  {
+   "id": "vincent",
+   "n": "Vincent Valentine",
+   "r": "Former Turks operative",
+   "a": 30,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     30,
+     "Resides in a coffin beneath Shinra Manor."
+    ],
+    [
+     30,
+     "Previously belonged to the Turks."
+    ],
+    [
+     30,
+     "Possesses the ability to transform into a powerful creature."
+    ],
+    [
+     30,
+     "Confronts Cloud's group during its investigation of the manor."
+    ],
+    [
+     30,
+     "Agrees to accompany the group following their encounter."
+    ],
+    [
+     32,
+     "Assists the party during the expedition to the Temple of the Ancients."
+    ]
+   ],
+   "main": true
+  }
+ ],
+ "links": [
+  [
+   "cloud",
+   "barret",
+   0
+  ],
+  [
+   "cloud",
+   "jessie",
+   0
+  ],
+  [
+   "cloud",
+   "biggs",
+   0
+  ],
+  [
+   "cloud",
+   "wedge",
+   0
+  ],
+  [
+   "barret",
+   "jessie",
+   0
+  ],
+  [
+   "barret",
+   "biggs",
+   0
+  ],
+  [
+   "barret",
+   "wedge",
+   0
+  ],
+  [
+   "jessie",
+   "biggs",
+   0
+  ],
+  [
+   "jessie",
+   "wedge",
+   0
+  ],
+  [
+   "biggs",
+   "wedge",
+   0
+  ],
+  [
+   "president-shinra",
+   "heidegger",
+   0
+  ],
+  [
+   "president-shinra",
+   "barret",
+   0
+  ],
+  [
+   "cloud",
+   "aerith",
+   1
+  ],
+  [
+   "cloud",
+   "sephiroth",
+   1
+  ],
+  [
+   "cloud",
+   "whispers",
+   1
+  ],
+  [
+   "aerith",
+   "whispers",
+   1
+  ],
+  [
+   "cloud",
+   "tifa",
+   2
+  ],
+  [
+   "cloud",
+   "chadley",
+   2
+  ],
+  [
+   "cloud",
+   "johnny",
+   2
+  ],
+  [
+   "barret",
+   "tifa",
+   2
+  ],
+  [
+   "barret",
+   "marlene",
+   2
+  ],
+  [
+   "tifa",
+   "marlene",
+   2
+  ],
+  [
+   "tifa",
+   "johnny",
+   2
+  ],
+  [
+   "tifa",
+   "jessie",
+   2
+  ],
+  [
+   "tifa",
+   "biggs",
+   2
+  ],
+  [
+   "tifa",
+   "wedge",
+   2
+  ],
+  [
+   "cloud",
+   "roche",
+   3
+  ],
+  [
+   "jessie",
+   "whispers",
+   3
+  ],
+  [
+   "cloud",
+   "heidegger",
+   6
+  ],
+  [
+   "cloud",
+   "reno",
+   7
+  ],
+  [
+   "cloud",
+   "rude",
+   7
+  ],
+  [
+   "cloud",
+   "elmyra",
+   7
+  ],
+  [
+   "aerith",
+   "elmyra",
+   7
+  ],
+  [
+   "aerith",
+   "reno",
+   7
+  ],
+  [
+   "aerith",
+   "rude",
+   7
+  ],
+  [
+   "reno",
+   "rude",
+   7
+  ],
+  [
+   "cloud",
+   "corneo",
+   8
+  ],
+  [
+   "cloud",
+   "andrea",
+   8
+  ],
+  [
+   "cloud",
+   "madam-m",
+   8
+  ],
+  [
+   "cloud",
+   "chocobo-sam",
+   8
+  ],
+  [
+   "cloud",
+   "leslie",
+   8
+  ],
+  [
+   "aerith",
+   "tifa",
+   8
+  ],
+  [
+   "aerith",
+   "corneo",
+   8
+  ],
+  [
+   "aerith",
+   "madam-m",
+   8
+  ],
+  [
+   "tifa",
+   "corneo",
+   8
+  ],
+  [
+   "corneo",
+   "andrea",
+   8
+  ],
+  [
+   "corneo",
+   "madam-m",
+   8
+  ],
+  [
+   "corneo",
+   "chocobo-sam",
+   8
+  ],
+  [
+   "corneo",
+   "leslie",
+   8
+  ],
+  [
+   "corneo",
+   "president-shinra",
+   8
+  ],
+  [
+   "aerith",
+   "marlene",
+   11
+  ],
+  [
+   "aerith",
+   "tseng",
+   11
+  ],
+  [
+   "reno",
+   "tseng",
+   11
+  ],
+  [
+   "rude",
+   "tseng",
+   11
+  ],
+  [
+   "reno",
+   "barret",
+   11
+  ],
+  [
+   "rude",
+   "barret",
+   11
+  ],
+  [
+   "president-shinra",
+   "reeve",
+   11
+  ],
+  [
+   "reeve",
+   "heidegger",
+   11
+  ],
+  [
+   "elmyra",
+   "marlene",
+   12
+  ],
+  [
+   "elmyra",
+   "barret",
+   12
+  ],
+  [
+   "tifa",
+   "elmyra",
+   12
+  ],
+  [
+   "barret",
+   "leslie",
+   13
+  ],
+  [
+   "tifa",
+   "leslie",
+   13
+  ],
+  [
+   "cloud",
+   "hojo",
+   15
+  ],
+  [
+   "cloud",
+   "red-xiii",
+   15
+  ],
+  [
+   "aerith",
+   "hojo",
+   15
+  ],
+  [
+   "aerith",
+   "red-xiii",
+   15
+  ],
+  [
+   "aerith",
+   "ifalna",
+   15
+  ],
+  [
+   "elmyra",
+   "ifalna",
+   15
+  ],
+  [
+   "hojo",
+   "ifalna",
+   15
+  ],
+  [
+   "hojo",
+   "red-xiii",
+   15
+  ],
+  [
+   "hojo",
+   "president-shinra",
+   15
+  ],
+  [
+   "hojo",
+   "scarlet",
+   15
+  ],
+  [
+   "president-shinra",
+   "scarlet",
+   15
+  ],
+  [
+   "cloud",
+   "rufus",
+   16
+  ],
+  [
+   "cloud",
+   "jenova",
+   16
+  ],
+  [
+   "sephiroth",
+   "jenova",
+   16
+  ],
+  [
+   "sephiroth",
+   "president-shinra",
+   16
+  ],
+  [
+   "sephiroth",
+   "barret",
+   16
+  ],
+  [
+   "hojo",
+   "jenova",
+   16
+  ],
+  [
+   "rufus",
+   "president-shinra",
+   16
+  ],
+  [
+   "rufus",
+   "tseng",
+   16
+  ],
+  [
+   "rufus",
+   "heidegger",
+   16
+  ],
+  [
+   "barret",
+   "red-xiii",
+   16
+  ],
+  [
+   "tifa",
+   "red-xiii",
+   16
+  ],
+  [
+   "red-xiii",
+   "whispers",
+   16
+  ],
+  [
+   "barret",
+   "whispers",
+   16
+  ],
+  [
+   "cloud",
+   "zack",
+   17
+  ],
+  [
+   "sephiroth",
+   "whispers",
+   17
+  ],
+  [
+   "yuffie",
+   "sonon",
+   18
+  ],
+  [
+   "yuffie",
+   "nayo",
+   18
+  ],
+  [
+   "yuffie",
+   "zhijie",
+   18
+  ],
+  [
+   "sonon",
+   "nayo",
+   18
+  ],
+  [
+   "sonon",
+   "zhijie",
+   18
+  ],
+  [
+   "nayo",
+   "zhijie",
+   18
+  ],
+  [
+   "yuffie",
+   "scarlet",
+   19
+  ],
+  [
+   "sonon",
+   "scarlet",
+   19
+  ],
+  [
+   "yuffie",
+   "nero",
+   19
+  ],
+  [
+   "sonon",
+   "nero",
+   19
+  ],
+  [
+   "scarlet",
+   "nero",
+   19
+  ],
+  [
+   "cloud",
+   "claudia",
+   20
+  ],
+  [
+   "tifa",
+   "brian",
+   20
+  ],
+  [
+   "sephiroth",
+   "claudia",
+   20
+  ],
+  [
+   "sephiroth",
+   "brian",
+   20
+  ],
+  [
+   "sephiroth",
+   "tifa",
+   20
+  ],
+  [
+   "sephiroth",
+   "hojo",
+   20
+  ],
+  [
+   "zack",
+   "elmyra",
+   20
+  ],
+  [
+   "cloud",
+   "broden",
+   21
+  ],
+  [
+   "cloud",
+   "elena",
+   22
+  ],
+  [
+   "rude",
+   "elena",
+   22
+  ],
+  [
+   "tseng",
+   "elena",
+   22
+  ],
+  [
+   "cloud",
+   "yuffie",
+   23
+  ],
+  [
+   "yuffie",
+   "rufus",
+   23
+  ],
+  [
+   "cloud",
+   "priscilla",
+   23
+  ],
+  [
+   "barret",
+   "priscilla",
+   23
+  ],
+  [
+   "cloud",
+   "cait-sith",
+   27
+  ],
+  [
+   "cloud",
+   "dio",
+   27
+  ],
+  [
+   "barret",
+   "dyne",
+   27
+  ],
+  [
+   "barret",
+   "eleanor",
+   27
+  ],
+  [
+   "barret",
+   "myrna",
+   27
+  ],
+  [
+   "dyne",
+   "eleanor",
+   27
+  ],
+  [
+   "dyne",
+   "marlene",
+   27
+  ],
+  [
+   "eleanor",
+   "marlene",
+   27
+  ],
+  [
+   "dyne",
+   "scarlet",
+   27
+  ],
+  [
+   "cait-sith",
+   "dio",
+   27
+  ],
+  [
+   "cloud",
+   "dyne",
+   27
+  ],
+  [
+   "aerith",
+   "zack",
+   28
+  ],
+  [
+   "aerith",
+   "zack-parents",
+   28
+  ],
+  [
+   "zack",
+   "zack-parents",
+   28
+  ],
+  [
+   "zack",
+   "cissnei",
+   28
+  ],
+  [
+   "cloud",
+   "cissnei",
+   28
+  ],
+  [
+   "cloud",
+   "cid",
+   28
+  ],
+  [
+   "tifa",
+   "cissnei",
+   28
+  ],
+  [
+   "scarlet",
+   "tifa",
+   28
+  ],
+  [
+   "red-xiii",
+   "bugenhagen",
+   29
+  ],
+  [
+   "red-xiii",
+   "seto",
+   29
+  ],
+  [
+   "red-xiii",
+   "gi-nattak",
+   29
+  ],
+  [
+   "bugenhagen",
+   "seto",
+   29
+  ],
+  [
+   "seto",
+   "gi-nattak",
+   29
+  ],
+  [
+   "cloud",
+   "bugenhagen",
+   29
+  ],
+  [
+   "cloud",
+   "gi-nattak",
+   29
+  ],
+  [
+   "cloud",
+   "vincent",
+   30
+  ],
+  [
+   "vincent",
+   "hojo",
+   30
+  ],
+  [
+   "cait-sith",
+   "vincent",
+   30
+  ],
+  [
+   "roche",
+   "hojo",
+   30
+  ],
+  [
+   "cait-sith",
+   "tseng",
+   31
+  ],
+  [
+   "cait-sith",
+   "reeve",
+   31
+  ],
+  [
+   "zack",
+   "biggs",
+   31
+  ],
+  [
+   "zack",
+   "marlene",
+   31
+  ],
+  [
+   "aerith",
+   "sephiroth",
+   32
+  ],
+  [
+   "zack",
+   "sephiroth",
+   33
+  ],
+  [
+   "aerith",
+   "jenova",
+   33
+  ]
+ ],
+ "couples": [
+  [
+   "barret",
+   "myrna",
+   27,
+   27
+  ],
+  [
+   "dyne",
+   "eleanor",
+   27,
+   27
+  ],
+  [
+   "zack",
+   "aerith",
+   28
+  ]
+ ],
+ "kids": [
+  [
+   "barret",
+   "marlene",
+   2
+  ],
+  [
+   "elmyra",
+   "aerith",
+   7
+  ],
+  [
+   "ifalna",
+   "aerith",
+   15
+  ],
+  [
+   "president-shinra",
+   "rufus",
+   16
+  ],
+  [
+   "claudia",
+   "cloud",
+   20
+  ],
+  [
+   "brian",
+   "tifa",
+   20
+  ],
+  [
+   "dyne",
+   "marlene",
+   27
+  ],
+  [
+   "eleanor",
+   "marlene",
+   27
+  ],
+  [
+   "zack-parents",
+   "zack",
+   28
+  ],
+  [
+   "seto",
+   "red-xiii",
+   29
+  ]
+ ]
+}

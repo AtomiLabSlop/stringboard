@@ -1,0 +1,625 @@
+{
+ "id": "deathstranding",
+ "title": "Death Stranding",
+ "type": "game",
+ "unit": "Chapter",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "Prologue: Porter",
+   "text": "Sam Porter Bridges encounters Fragile while transporting cargo through dangerous rain. Their encounter introduces the supernatural dangers affecting travel across America.",
+   "kw": [
+    "Sam",
+    "Fragile",
+    "Timefall",
+    "BTs",
+    "Porter"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "Episode 1: Bridget",
+   "text": "Sam is brought to Capital Knot City and reunited with the dying president Bridget Strand. Following her death, he transports her body and becomes involved in the plan to reconnect isolated settlements.",
+   "kw": [
+    "Sam",
+    "Bridget",
+    "Die-Hardman",
+    "Deadman",
+    "BB"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "Episode 2: Amelie",
+   "text": "Amelie and Die-Hardman ask Sam to continue a westward expedition linking settlements to the chiral network. Sam begins the journey using a bridge baby to detect supernatural threats.",
+   "kw": [
+    "Sam",
+    "Amelie",
+    "Bridges",
+    "Chiral network",
+    "BB"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "Episode 3: Fragile",
+   "text": "Sam reaches the central region and learns more about Fragile's history with Higgs. Their cooperation provides a way to travel between connected locations.",
+   "kw": [
+    "Sam",
+    "Fragile",
+    "Higgs",
+    "South Knot City",
+    "Chiral network"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "Episode 4: Unger",
+   "text": "A supernatural storm transports Sam into a battlefield. He confronts a mysterious soldier who appears intensely interested in his bridge baby.",
+   "kw": [
+    "Sam",
+    "Clifford Unger",
+    "BB",
+    "Battlefield",
+    "Storm"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "Episode 5: Mama",
+   "text": "Sam meets Mama and learns about her connection to a deceased child and her estranged twin Lockne. He helps bring the sisters together so the network can continue expanding.",
+   "kw": [
+    "Mama",
+    "Lockne",
+    "Sam",
+    "Mountain Knot City",
+    "Chiral network"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "Episode 6: Deadman",
+   "text": "Deadman temporarily takes Sam's bridge baby for maintenance. Sam continues his deliveries while learning more about the origin and use of bridge babies.",
+   "kw": [
+    "Deadman",
+    "Sam",
+    "BB",
+    "Mountain region",
+    "Bridges"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "Episode 7: Clifford",
+   "text": "Sam encounters another supernatural battlefield and rescues Deadman and BB. His confrontation with Clifford deepens the mystery surrounding the soldier's connection to the child.",
+   "kw": [
+    "Clifford",
+    "Deadman",
+    "BB",
+    "Sam",
+    "Battlefield"
+   ]
+  },
+  {
+   "ch": 9,
+   "title": "Episode 8: Heartman",
+   "text": "Sam meets Heartman, a researcher whose repeated experiences of death allow him to investigate Beaches. Research into past extinctions points toward a broader threat to humanity.",
+   "kw": [
+    "Heartman",
+    "Sam",
+    "Beach",
+    "Extinction",
+    "Chiral network"
+   ]
+  },
+  {
+   "ch": 10,
+   "title": "Episode 9: Higgs",
+   "text": "Sam reaches Edge Knot City and confronts Higgs, who is using Amelie's powers to accelerate a catastrophe. Fragile helps Sam reach the Beach where the conflict is resolved.",
+   "kw": [
+    "Sam",
+    "Higgs",
+    "Amelie",
+    "Fragile",
+    "Edge Knot City"
+   ]
+  },
+  {
+   "ch": 11,
+   "title": "Episode 10: Die-Hardman",
+   "text": "Sam begins the difficult return journey east as the network becomes unstable. Further communications expose uncertainty about Die-Hardman's history and Amelie's true intentions.",
+   "kw": [
+    "Sam",
+    "Die-Hardman",
+    "Amelie",
+    "Bridges",
+    "Network"
+   ]
+  },
+  {
+   "ch": 12,
+   "title": "Episode 11: Clifford Unger",
+   "text": "Sam is pulled into a final battlefield confrontation with Clifford. The encounter suggests that their connection goes beyond the bridge baby Sam carries.",
+   "kw": [
+    "Sam",
+    "Clifford",
+    "BB",
+    "War",
+    "Memory"
+   ]
+  },
+  {
+   "ch": 13,
+   "title": "Episode 12: Bridges",
+   "text": "Sam returns to Capital Knot City during a major supernatural disturbance. His allies attempt to reach Amelie and prevent the impending extinction event.",
+   "kw": [
+    "Sam",
+    "Bridges",
+    "Capital Knot City",
+    "Amelie",
+    "Extinction"
+   ]
+  },
+  {
+   "ch": 14,
+   "title": "Episode 13: Sam Strand",
+   "text": "Sam confronts Amelie on her Beach and learns that she and Bridget are aspects of one person. He persuades her to delay the extinction event and is ultimately rescued by his friends.",
+   "kw": [
+    "Sam",
+    "Amelie",
+    "Bridget",
+    "Beach",
+    "Extinction Entity"
+   ]
+  },
+  {
+   "ch": 15,
+   "title": "Episode 14: Lou",
+   "text": "Die-Hardman's past and Sam's childhood are revealed through memories of Clifford. Sam refuses to dispose of his bridge baby and discovers that Lou is alive after removing her from the pod.",
+   "kw": [
+    "Sam",
+    "Lou",
+    "Clifford",
+    "Die-Hardman",
+    "BB",
+    "Memory"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "sam",
+   "n": "Sam Porter Bridges",
+   "r": "Porter",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Delivers cargo across isolated America."
+    ],
+    [
+     1,
+     "Accepts a mission to expand the chiral network."
+    ],
+    [
+     5,
+     "Helps reunite Mama and Lockne."
+    ],
+    [
+     13,
+     "Persuades Amelie to delay extinction."
+    ],
+    [
+     14,
+     "Learns that Clifford was his father."
+    ],
+    [
+     14,
+     "Rescues Lou from the pod."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "fragile",
+   "n": "Fragile",
+   "r": "Delivery company leader",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Meets Sam during a Timefall storm."
+    ],
+    [
+     3,
+     "Was betrayed by Higgs."
+    ],
+    [
+     3,
+     "Helps Sam travel between locations."
+    ],
+    [
+     9,
+     "Helps Sam confront Higgs."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bridget",
+   "n": "Bridget Strand",
+   "r": "President",
+   "a": 1,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     1,
+     "Is the president of the United Cities project."
+    ],
+    [
+     1,
+     "Dies after speaking with Sam."
+    ],
+    [
+     13,
+     "Is revealed to share an identity with Amelie."
+    ]
+   ],
+   "main": true,
+   "dead": 1
+  },
+  {
+   "id": "amelie",
+   "n": "Amelie Strand",
+   "r": "Expedition leader",
+   "a": 1,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     1,
+     "Is associated with Bridget and the plan to reconnect America."
+    ],
+    [
+     2,
+     "Asks Sam to complete the western expedition."
+    ],
+    [
+     9,
+     "Is connected to Higgs's powers."
+    ],
+    [
+     13,
+     "Is revealed as an Extinction Entity."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "die-hardman",
+   "n": "Die-Hardman",
+   "r": "Bridges director",
+   "a": 1,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     1,
+     "Works with Bridget."
+    ],
+    [
+     2,
+     "Directs Sam's mission."
+    ],
+    [
+     14,
+     "Reveals his connection to Clifford and the BB experiments."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "deadman",
+   "n": "Deadman",
+   "r": "Medical specialist",
+   "a": 1,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     1,
+     "Assists Sam with his bridge baby."
+    ],
+    [
+     6,
+     "Maintains the BB pod."
+    ],
+    [
+     7,
+     "Is rescued by Sam from a supernatural battlefield."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "lou",
+   "n": "BB-28",
+   "r": "Bridge baby",
+   "a": 1,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     1,
+     "Is used to detect BTs."
+    ],
+    [
+     2,
+     "Travels with Sam on his deliveries."
+    ],
+    [
+     6,
+     "Requires temporary maintenance."
+    ],
+    [
+     14,
+     "Is removed from the pod alive."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "higgs",
+   "n": "Higgs",
+   "r": "Militant leader",
+   "a": 3,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     3,
+     "Has a hostile history with Fragile."
+    ],
+    [
+     9,
+     "Attempts to accelerate extinction."
+    ],
+    [
+     9,
+     "Is defeated by Sam and Fragile."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "clifford",
+   "n": "Clifford Unger",
+   "r": "Mysterious soldier",
+   "a": 4,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     4,
+     "Confronts Sam in a supernatural battlefield."
+    ],
+    [
+     7,
+     "Appears to recognize Sam's bridge baby."
+    ],
+    [
+     11,
+     "Confronts Sam again."
+    ],
+    [
+     14,
+     "Is revealed to be Sam's biological father."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "mama",
+   "n": "Mama",
+   "r": "Bridges engineer",
+   "a": 5,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     5,
+     "Has a supernatural connection to her dead child."
+    ],
+    [
+     5,
+     "Is Lockne's twin sister."
+    ],
+    [
+     5,
+     "Dies after reuniting with Lockne; their connection continues."
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "lockne",
+   "n": "Lockne",
+   "r": "Network specialist",
+   "a": 5,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     5,
+     "Works at Mountain Knot City."
+    ],
+    [
+     5,
+     "Is Mama's twin sister."
+    ],
+    [
+     5,
+     "Reunites with Mama."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "heartman",
+   "n": "Heartman",
+   "r": "Extinction researcher",
+   "a": 8,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     8,
+     "Studies Beaches and past extinction events."
+    ],
+    [
+     8,
+     "Repeatedly enters a state of clinical death."
+    ],
+    [
+     8,
+     "Helps explain the scale of the threat."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bridges",
+   "n": "Bridges",
+   "r": "Reconnection organization",
+   "a": 1,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     1,
+     "Employs porters and researchers."
+    ],
+    [
+     2,
+     "Directs the expansion of the chiral network."
+    ],
+    [
+     12,
+     "Attempts to prevent extinction."
+    ]
+   ],
+   "main": true
+  }
+ ],
+ "links": [
+  [
+   "sam",
+   "fragile",
+   0
+  ],
+  [
+   "sam",
+   "bridget",
+   1
+  ],
+  [
+   "sam",
+   "die-hardman",
+   1
+  ],
+  [
+   "sam",
+   "deadman",
+   1
+  ],
+  [
+   "sam",
+   "lou",
+   1
+  ],
+  [
+   "sam",
+   "amelie",
+   2
+  ],
+  [
+   "sam",
+   "bridges",
+   1
+  ],
+  [
+   "fragile",
+   "higgs",
+   3
+  ],
+  [
+   "sam",
+   "higgs",
+   3
+  ],
+  [
+   "sam",
+   "clifford",
+   4
+  ],
+  [
+   "sam",
+   "mama",
+   5
+  ],
+  [
+   "mama",
+   "lockne",
+   5
+  ],
+  [
+   "sam",
+   "lockne",
+   5
+  ],
+  [
+   "deadman",
+   "lou",
+   6
+  ],
+  [
+   "sam",
+   "heartman",
+   8
+  ],
+  [
+   "amelie",
+   "higgs",
+   9
+  ],
+  [
+   "amelie",
+   "bridget",
+   13
+  ],
+  [
+   "clifford",
+   "die-hardman",
+   14
+  ]
+ ],
+ "couples": [],
+ "kids": [
+  [
+   "clifford",
+   "sam",
+   14
+  ]
+ ]
+}

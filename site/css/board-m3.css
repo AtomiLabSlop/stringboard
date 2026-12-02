@@ -1,0 +1,423 @@
+/* ================= Board page, Material 3 flat =================
+   Top app bar | board surface | bottom app bar. No shadows, textures, gradients or blur anywhere. */
+body,body.lamp-on{background:var(--md-surface)}
+.app{gap:0;padding:0}
+.top,.tray{margin-inline:0}
+.top::before,.top::after{display:none}
+
+/* ---- top app bar ---- */
+.top.card-surface{background:var(--md-surface);border-radius:0;padding:8px 16px;column-gap:16px;min-height:64px}
+.home{font:500 14px var(--sl-font-sans);color:var(--md-primary);height:40px;padding:0 12px 0 8px;border-radius:20px}
+.home:hover{color:var(--md-primary);background:color-mix(in srgb,transparent,var(--md-primary) var(--md-hover))}
+.home sl-icon{font-size:20px}
+.tlrow{font:500 11px/16px var(--sl-font-sans);letter-spacing:.05em;color:var(--md-on-surface-variant)}
+#tl{--track-color-active:var(--md-primary);--track-color-inactive:var(--md-primary-container);--track-height:4px;--thumb-size:20px}
+#tl::part(input){border-radius:2px}
+.tlstep sl-icon-button,#undoBtn,#redoBtn,#infoBtn,#aboutBtn{font-size:22px}
+.tlstep sl-icon-button::part(base),#undoBtn::part(base),#redoBtn::part(base),#infoBtn::part(base),#aboutBtn::part(base){padding:9px}
+#tlNext.ep::part(base){color:var(--md-on-tertiary-container);background:var(--md-tertiary-container)}
+#infoBtn[aria-expanded=true]::part(base){color:var(--md-on-secondary-container);background:var(--md-secondary-container)}
+.hw{gap:4px}.hw sl-divider{margin:0 6px}
+#updBtn::part(base){background:var(--md-primary);border-color:var(--md-primary);color:var(--md-on-primary)}
+#updBtn:hover::part(base){background:color-mix(in srgb,var(--md-primary),#fff 8%)}
+.lampwrap{color:var(--md-on-surface-variant);font-size:22px;gap:6px;margin-left:4px}
+#lampBtn{--sl-color-primary-600:var(--md-primary)}
+body.lamp-on .lampwrap .bulb{color:var(--md-tertiary);filter:none}
+body.lamp-on .top,body.lamp-on .tray{filter:none}
+
+/* chapter box: a flat container under the slider */
+.capfloat{background:var(--md-inverse-surface);color:var(--md-inverse-on-surface);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;border-radius:12px;padding:8px 8px 8px 16px}
+.capfloat .caprow{font-size:14px;line-height:20px}
+.capfloat .caprow b{font-weight:500}
+.capfloat sl-icon-button{color:var(--md-inverse-on-surface);font-size:18px}
+.capfloat sl-icon-button::part(base):hover{background:rgb(255 255 255 / 10%)}
+.capfloat.pinned #capPin{color:var(--md-inverse-primary)}
+.capfloat #capD{font-size:14px;line-height:20px;color:var(--md-inverse-on-surface);opacity:.9}
+
+/* ---- board container: frame colour becomes a flat border, the print a quiet label ---- */
+.frameWrap{padding:0 16px}
+.frame{border-radius:16px;box-shadow:none;padding:28px 8px 8px}
+.frame::before,.frame::after{display:none}
+.frame.f-black{background:#2b2929}
+.frame.f-white{background:var(--md-surface-container-highest)}
+.frame.f-lightwood{background:#c9a87c}
+.frame.f-darkwood{background:#4a3627}
+.fprint{height:28px;font:500 11px/1 var(--sl-font-sans);letter-spacing:.14em;-webkit-mask-image:none;mask-image:none;text-shadow:none!important}
+.fprint b{font-weight:700;font-size:11px;letter-spacing:.14em}
+.f-darkwood .fprint,.f-black .fprint{color:rgb(255 255 255 / 70%)}
+.f-lightwood .fprint{color:rgb(40 24 10 / 70%)}
+.f-white .fprint{color:var(--md-on-surface-variant)}
+.board{border-radius:10px;box-shadow:none}
+.board.bg-gloss{background:#fff}
+.board.bg-cork{background:#e6d3b3}
+.board.bg-darkcork{background:#6b5039}
+.board.bg-leather{background:#38383a;box-shadow:none}
+.board.bg-map{background:#01abc9}
+
+/* lamp, flat: the board background dims, cards stay as they are */
+.lampbg{background:rgb(0 0 0 / 42%)!important;mix-blend-mode:normal!important}
+.lamp{display:none}
+.lamp-on .card{filter:none}
+
+/* ---- zoom: a flat pill ---- */
+.zoom.card-surface{background:var(--md-surface-container-high);border-radius:20px;box-shadow:none;padding:0 4px;opacity:.55}
+.zoom:hover,.zoom:focus-within{opacity:1}
+.zpct{color:var(--md-on-surface);font:500 12px var(--sl-font-sans);border-radius:16px}
+.zpct:hover{background:color-mix(in srgb,transparent,var(--md-on-surface) var(--md-hover))}
+
+/* ---- strings & pins: flat ---- */
+.strings{filter:none}
+
+/* ---- cards: flat M3 cards ---- */
+.card{--bgc:var(--md-surface-container-lowest);--fg:var(--md-on-surface);--fg2:var(--md-on-surface-variant);border-radius:12px;box-shadow:none!important;
+  outline:1px solid var(--md-outline-variant);outline-offset:-1px;font-family:var(--sl-font-sans)}
+.st-authentic .card:not(.note-card){background:var(--bgc)!important;box-shadow:none!important}
+.st-authentic .card .pht{box-shadow:none}
+.st-authentic .card .pht::after{display:none}
+.st-flat .card{box-shadow:none}
+.card .pht{background:var(--md-surface-container-highest);border-radius:8px}
+.st-circle .card .pht{border-radius:50%}
+.card .nm{font-weight:500}
+.card.main .rl{color:var(--md-primary)}
+.card.note-card{--bgc:var(--md-tertiary-container);--fg:var(--md-on-tertiary-container);--fg2:#5d4200;outline-color:transparent}
+.card.dropping{outline:2px dashed var(--md-tertiary);outline-offset:4px}
+.card.dead .pht img,.card.dead .pht svg{filter:grayscale(1) opacity(.7)}
+.card.dead .pht::before{display:none}
+.card.dead .back .bn::after{color:var(--md-primary)}
+.font-sans .card,.font-sans .note .txt,.f-sans{font-family:var(--sl-font-sans)}
+
+/* settings square: a small tonal circle */
+.card .cset{width:26px;height:26px;border-radius:50%;background:var(--md-secondary-container);color:var(--md-on-secondary-container);font-size:16px;top:6px;right:6px}
+.card .cset:hover{background:color-mix(in srgb,var(--md-secondary-container),#000 6%)}
+
+/* corner fold: a plain triangle cut, a flat flap, no shading */
+.card{--cm:max(24px,calc(var(--inv,1) * 64px));clip-path:polygon(calc(0px - var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(100% - var(--curl) - var(--cm)),calc(100% - var(--curl) - var(--cm)) calc(100% + var(--cm)),calc(0px - var(--cm)) calc(100% + var(--cm)))!important;   /* corner cut, room left around for the raised shadow */
+-webkit-mask:none!important;mask:none!important}
+.card .curl{filter:none}
+.card .curl .flap{fill:color-mix(in srgb,var(--bgc),#000 12%)}
+/* the outline would be cut with the corner: draw the fold edge instead */
+.card .curl::after{content:none}
+
+/* ---- sticky notes: flat squares ---- */
+.note{filter:none!important;border-radius:4px!important;background:var(--nc)!important;color:#2e2610}
+.note.yellow{--nc:#ffdea3}.note.blue{--nc:#cde5ff}
+.note.sel{outline:2px solid var(--md-primary);outline-offset:3px}
+.ghost{filter:none;border-radius:4px;transform:translate(-50%,-50%)}
+
+/* ---- group outline toolbar ---- */
+.gtools{background:var(--md-inverse-surface);border:0;border-radius:8px 8px 0 0}
+.gtools button{font:500 12px/1 var(--sl-font-sans);letter-spacing:.02em;color:var(--md-inverse-on-surface);padding:8px 10px}
+.gtools button+button{border-left:1px solid rgb(255 255 255 / 12%)}
+.gtools sl-icon{font-size:15px}
+.grpbox.mod .gmod{color:var(--md-inverse-primary)}
+
+/* ---- bottom app bar: tools as icon buttons ---- */
+.tray.card-surface{background:var(--md-surface-container);border-radius:0;padding:12px 16px;margin-top:12px;align-items:center;min-height:80px}
+.ledge{padding:0;gap:8px;align-items:center}
+.ledge::after{display:none}
+.marker,.eraser{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;filter:none;background:var(--md-surface-container-highest);color:var(--md-on-surface-variant);font-size:24px;position:relative;transition:background-color .15s,color .15s}
+.marker:hover,.eraser:hover{transform:none;background:color-mix(in srgb,var(--md-surface-container-highest),var(--md-on-surface) var(--md-hover))}
+.marker[aria-pressed=true],.eraser[aria-pressed=true]{transform:none;background:var(--md-primary-container);color:var(--md-on-primary-container)}
+.marker .pdot{position:absolute;right:9px;bottom:9px;width:12px;height:12px;border-radius:50%;background:var(--pc);box-shadow:0 0 0 2px var(--md-surface-container-highest)}
+.marker[aria-pressed=true] .pdot{box-shadow:0 0 0 2px var(--md-primary-container)}
+.pens{margin:0 4px;align-self:center}
+.sw button{border:0;box-shadow:inset 0 0 0 1px rgb(0 0 0 / 12%)}
+.sw button[aria-pressed=true]{outline:2px solid var(--md-primary);outline-offset:2px}
+.traymid{padding:0}
+.trayr{gap:12px;align-items:center}
+.pads{gap:8px;padding:0}
+.pad{width:56px;height:56px;border-radius:16px;box-shadow:none;background:var(--c);display:grid;place-items:center;color:rgb(0 0 0 / 55%);font-size:24px}
+.pad{--c:#ffdea3}.pad.blue{--c:#cde5ff}
+.pad::after{display:none}
+.pad:hover{transform:none;background:color-mix(in srgb,var(--c),#000 6%)}
+.pensizes{box-shadow:none;background:var(--md-surface-container-high);border-radius:12px}
+.pensizes::after{background:var(--md-surface-container-high);border-color:transparent}
+
+/* closed notebook: a flat mini card */
+.nbslot{width:104px;height:56px;border-radius:12px;align-self:center}
+.nbthumb{width:104px;height:56px}
+.nbthumb:hover{transform:none}
+.mpage{background:var(--md-surface-container-lowest);border-radius:12px;box-shadow:none;outline:1px solid var(--md-outline-variant);outline-offset:-1px;padding:7px 8px 0 10px}
+.mhead{border-bottom:1px solid var(--md-outline-variant)}
+.mhead b{font-weight:500;color:var(--md-on-surface)}
+.mtext{color:var(--md-on-surface-variant)}
+.mtabs{padding-top:8px}
+.mtabs i{border-radius:0 3px 3px 0}
+.nbslot.empty{outline:1px dashed var(--md-outline);outline-offset:-1px;border-radius:12px}
+
+/* ---- notebook: a flat sheet with M3-style side tabs ---- */
+.notebook{bottom:104px;right:24px;animation:none}
+.nbpage{background:var(--md-surface-container-lowest);border-radius:16px;box-shadow:none;outline:1px solid var(--md-outline-variant);outline-offset:-1px}
+.nbhead{border-bottom:1px solid var(--md-outline-variant);padding:8px 8px 8px 20px}
+#nbName{font:500 16px/24px var(--sl-font-sans);color:var(--md-on-surface);border-bottom-width:2px}
+#nbName:focus{border-bottom-color:var(--md-primary)}
+#nbText{background:none;font:400 15px/24px var(--sl-font-sans);color:var(--md-on-surface);padding:12px 20px}
+.nbt{box-shadow:none;filter:none;border-radius:0 8px 8px 0;opacity:.75}
+.nbt:hover,.nbt.on{opacity:1}
+.nbt span{text-shadow:none;font-weight:500}
+.nbt.add{background:var(--md-surface-container-high);color:var(--md-on-surface-variant);opacity:1}
+.notebook.pinned #nbPin{color:var(--md-primary)}
+
+/* ---- side sheets (settings, card) ---- */
+.panel{background:var(--md-surface-container-low);border:1px solid var(--md-outline-variant);border-radius:16px;box-shadow:none;color:var(--md-on-surface)}
+.panel h2{font:400 22px/28px var(--sl-font-sans)}
+.panel h3{font:500 14px/20px var(--sl-font-sans);letter-spacing:.01em;text-transform:none;color:var(--md-on-surface)}
+.panel sl-radio-group::part(form-control-label),.flabel{font-size:12px;font-weight:500;color:var(--md-on-surface-variant)}
+.panel sl-radio-button::part(button){height:32px;font-size:13px;padding:0 12px}
+.panel sl-radio-group::part(button-group__base){row-gap:6px}
+.notebar{background:var(--md-surface-container-high);border:0;border-radius:12px;box-shadow:none}
+.fine{color:var(--md-on-surface-variant)}.fine a{color:var(--md-primary)}
+
+/* ---- snackbar ---- */
+.toast{background:var(--md-inverse-surface);color:var(--md-inverse-on-surface);border:0;border-radius:4px;padding:6px 8px 6px 16px;font-size:14px;bottom:104px;min-height:48px}
+.toast sl-button::part(base){color:var(--md-inverse-primary);background:none;border:0}
+.toast sl-button::part(base):hover{background:rgb(255 255 255 / 8%)}
+
+/* ---- dialogs ---- */
+.about .reviews{background:var(--md-surface-container);border:0;border-radius:12px}
+.about .stars{color:var(--md-tertiary)}
+.about .support{border-top-color:var(--md-outline-variant)}
+.epdlg .eptitle{color:var(--md-on-surface);font-weight:500}
+
+@media (max-width:860px){.frameWrap{padding:0 8px}.frame{padding:24px 6px 6px}.tray.card-surface{padding:8px}.marker,.eraser,.pad{width:48px;height:48px}}
+
+/* settings choices wrap, so they are M3 filter chips (8px corners, own outline, 8px apart) rather than a joined segmented row */
+.panel sl-radio-group::part(button-group__base){gap:8px;flex-wrap:wrap}
+.panel sl-radio-button::part(button){border-radius:8px!important;margin:0!important}
+.panel sl-radio-button[checked]::part(button){border-color:transparent}
+
+/* ===== v2: the board fills the screen; header and tray float over it, a little see-through. No frame, no lamp. ===== */
+.app{--gap:12px;--top-h:64px;--tray-h:80px;display:block;height:100dvh;position:relative;padding:0}
+.frameWrap{position:absolute;inset:0;padding:0}
+.frame,.frame.f-black,.frame.f-white,.frame.f-lightwood,.frame.f-darkwood{padding:0;border-radius:0;background:none}
+.fprint{display:none}
+.board{border-radius:0}
+.lampwrap,.lampwrap+sl-divider{display:none}
+.lampbg,.lamp{display:none!important}
+.top.card-surface,.tray.card-surface{position:absolute;left:var(--gap);right:var(--gap);z-index:40;border-radius:16px;
+  background:rgb(255 255 255 / 84%);-webkit-backdrop-filter:blur(14px) saturate(1.1);backdrop-filter:blur(14px) saturate(1.1);outline:1px solid rgb(0 0 0 / 6%);outline-offset:-1px}
+.top.card-surface{top:var(--gap);min-height:var(--top-h);overflow:visible;isolation:isolate}
+.tray.card-surface{bottom:var(--gap);margin:0;min-height:var(--tray-h);z-index:41}
+/* the chosen title's picture, faint, behind the header */
+.top.card-surface::before{content:"";display:block;position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;
+  background:var(--game-bg) center/cover no-repeat;opacity:.2}
+/* everything that sat inside the board's edge now clears the floating bars */
+.zoom{top:calc(var(--top-h) + var(--gap) * 2)}
+.panel{top:calc(var(--top-h) + var(--gap) * 2);bottom:calc(var(--tray-h) + var(--gap) * 2);right:var(--gap)}
+.toast{bottom:calc(var(--tray-h) + var(--gap) * 2)}
+.notebook{bottom:calc(var(--tray-h) + var(--gap) * 2);right:calc(var(--gap) + 12px)}
+@media (max-width:860px){.app{--top-h:104px;--tray-h:72px;--gap:8px}}
+
+/* switch: Shoelace moves the thumb itself; only the size changes when on */
+sl-switch[checked]::part(thumb){transform:none}
+/* chips: outline drawn inside, so wrapping never shaves a border off */
+.panel sl-radio-button::part(button){border:0!important;box-shadow:inset 0 0 0 1px var(--md-outline)}
+.panel sl-radio-button[checked]::part(button){box-shadow:none}
+.zoom{right:var(--gap)}
+
+/* chapter box v3: light, see-through like the bars, right under the header, full description, pin only */
+.capfloat,.capfloat.open{background:rgb(255 255 255 / 84%);-webkit-backdrop-filter:blur(14px) saturate(1.1);backdrop-filter:blur(14px) saturate(1.1);outline:1px solid rgb(0 0 0 / 6%);outline-offset:-1px;
+  color:var(--md-on-surface);border-radius:16px;padding:10px 8px 12px 16px;max-width:none}
+.capfloat .caprow b{color:var(--md-on-surface);white-space:normal}
+.capfloat #capD{color:var(--md-on-surface-variant);opacity:1;margin:4px 40px 0 0}
+.capfloat sl-icon-button{color:var(--md-on-surface-variant)}
+.capfloat sl-icon-button::part(base):hover{background:color-mix(in srgb,transparent,var(--md-on-surface) var(--md-hover))}
+.capfloat.pinned #capPin{color:var(--md-primary)}
+
+/* ===== v3: Material colours only (no cork, wood, leather) ===== */
+.board.bg-gloss{background:#ffffff}
+.board.bg-cork{background:var(--md-surface-container)}
+.board.bg-darkcork{background:#ffedea}
+.board.bg-leather{background:#332f2f}
+.board.bg-gloss,.board.bg-cork,.board.bg-darkcork{--gfill:rgb(30 27 26 / 8%);--gfill-hot:rgb(30 27 26 / 5%)}
+.board.bg-leather{--gfill:rgb(255 255 255 / 12%);--gfill-hot:rgb(255 255 255 / 7%)}
+.sw-line{background:var(--c)!important;border-style:dashed!important}
+.card .pht{background:color-mix(in srgb,var(--bgc),#000 7%)}
+
+/* chips: never shaved at the edge when they wrap (Shoelace pulls grouped buttons 1px left) */
+.panel sl-radio-group::part(button-group){padding:2px;margin:-2px}
+.panel sl-radio-button{margin:0!important}
+/* no picture yet: the photo area is plain white */
+.card .pht:not(.has){background:#fff}
+/* inside a group's outline the board shows it can be grabbed */
+.board.ongroup{cursor:grab}
+.board.grouping,.board.grouping *{cursor:grabbing!important}
+/* the card whose settings are open */
+.card.editing{outline:2px solid var(--md-primary);outline-offset:-2px}   /* inside the edge: the corner clip would cut an outer ring */
+/* buttons show whenever the pointer is at the group; 'bare' = the on-hover look previewed as it is when not hovered */
+.grpbox.tools .gtools{display:flex}
+.grpbox.bare .gline{display:none}
+/* Group suggestion on a pile of overlapping cards: a small tonal chip at the pile's top-right corner */
+.gsuggest{position:absolute;pointer-events:auto;display:flex;align-items:center;gap:5px;transform:translate(-100%,-50%) scale(var(--inv,1));transform-origin:100% 50%;
+  font:500 12px/1 var(--sl-font-sans);color:var(--md-on-secondary-container);background:var(--md-secondary-container);border:0;border-radius:8px;padding:6px 10px 6px 8px;cursor:pointer;white-space:nowrap;outline:1px solid rgb(0 0 0 / 8%)}
+.gsuggest:hover{background:color-mix(in srgb,var(--md-secondary-container),#000 6%)}
+.gsuggest sl-icon{font-size:15px}
+
+/* ===================== v4: Refactoring UI pass ===================== */
+/* 1. strings and pins rest in grey (focus mode); the hovered card's own strings light up via inline style */
+.board{--str-dim:#c9c1bf;--pin-dim:#a9a19f}
+.board.bg-leather{--str-dim:#6e6765;--pin-dim:#857d7b}
+.strings.focus path.str{stroke:var(--str-dim);transition:stroke .12s}
+.pins.focus circle{fill:var(--pin-dim)}
+
+/* 2. dead characters step back */
+.card.dead{opacity:.7}
+.card.dead:hover,.card.dead.editing{opacity:1}
+
+/* 3. far away: the role line goes, the name grows to stay readable (box size unchanged) */
+.board.far .card .rl,.board.far .card .facts{display:none}
+.board.far .card .nm{font-size:1.3em;line-height:1.15;white-space:normal;overflow-wrap:anywhere}
+
+/* 4. fewer borders: cards stand out from the board by their colour alone; chips are tonal fills */
+.card{outline:0}
+.card.editing{outline:2px solid var(--md-primary);outline-offset:-2px}
+.panel sl-radio-button::part(button){box-shadow:none;background:var(--md-surface-container-highest)}
+.panel sl-radio-button:hover::part(button){background:color-mix(in srgb,var(--md-surface-container-highest),var(--md-on-surface) var(--md-hover))}
+.panel sl-radio-button[checked]::part(button){background:var(--md-secondary-container);color:var(--md-on-secondary-container)}
+
+/* 5. one strong action in the header: Next is a plain icon that turns primary when it can move you on */
+#tlNext.ep::part(base){background:none;color:var(--md-primary)}
+#tlNext.ep::part(base):hover{background:color-mix(in srgb,transparent,var(--md-primary) var(--md-hover))}
+
+/* main characters: an accent strip on top instead of a red role line */
+.card.main{box-shadow:inset 0 4px 0 var(--md-primary)!important}
+.card.main .rl{color:var(--fg2)}
+
+/* spacing and type: 4/8 px steps, M3 sizes (title 22, section 14/500, labels 12/500, body 14, help 12) */
+.panel{padding:16px 20px 24px}
+.panel h2{font:400 22px/28px var(--sl-font-sans);margin:0}
+.panel h3{font:500 14px/20px var(--sl-font-sans);margin:0}
+.sec{gap:16px}
+.ctl{gap:12px}
+.flabel,.panel sl-radio-group::part(form-control-label),.panel sl-range::part(form-control-label){font:500 12px/16px var(--sl-font-sans);color:var(--md-on-surface-variant);margin:0 0 8px}
+.panel .tip,.panel .fine{font-size:12px;line-height:16px;margin:0}
+.panel sl-switch::part(label){font-size:14px;line-height:20px}
+.panel sl-divider{--spacing:24px}
+#cardPanel .facts li,#cpFacts li{font-size:14px;line-height:20px}
+
+/* floating bars get a hint of lift so they read as above the board */
+.top.card-surface,.tray.card-surface,.capfloat{box-shadow:0 1px 2px rgb(0 0 0 / 6%),0 2px 8px rgb(0 0 0 / 6%)!important}
+
+/* user pictures: a faint inner edge so white photos don't melt into a white card */
+.card .pht.has{position:relative}
+.card .pht.has::after{content:"";display:block!important;position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgb(0 0 0 / 10%);pointer-events:none}
+.card .pht.has img{object-fit:cover}
+
+/* settings that change the look must win over the defaults above */
+.card{border-radius:4px}
+.st-cardround .card{border-radius:14px}
+.card .pht{border-radius:2px}
+.st-rounded .card .pht{border-radius:10px}
+.st-circle .card .pht{border-radius:50%}
+.st-authentic .card:not(.note-card){box-shadow:0 1px 2px rgb(0 0 0 / 10%),0 2px 6px rgb(0 0 0 / 8%)!important}
+.st-authentic .card.main:not(.note-card){box-shadow:inset 0 4px 0 var(--md-primary),0 1px 2px rgb(0 0 0 / 10%),0 2px 6px rgb(0 0 0 / 8%)!important}
+.st-flat .card{box-shadow:none!important}
+.st-flat .card.main{box-shadow:inset 0 4px 0 var(--md-primary)!important}
+
+/* empty board */
+.boardempty{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;text-align:center;color:var(--md-on-surface-variant);font-size:14px;line-height:20px;max-width:340px;pointer-events:none}
+.boardempty b{display:block;font-size:16px;font-weight:500;color:var(--md-on-surface);margin-bottom:4px}
+
+/* ===================== phones (≤640px): menu drawer, compact bars, bottom sheets ===================== */
+.m-only{display:none!important}
+.mdrawer::part(panel){width:min(300px,84vw);background:var(--md-surface-container-low);border-radius:0 16px 16px 0}
+.mdrawer::part(title){font:500 16px/24px var(--sl-font-sans)}
+.mnav{display:grid;gap:2px}
+.mnav a,.mnav button{display:flex;align-items:center;gap:12px;height:48px;padding:0 16px;border:0;border-radius:24px;background:none;color:var(--md-on-surface);font:500 14px var(--sl-font-sans);text-decoration:none;cursor:pointer;text-align:left}
+.mnav a:hover,.mnav button:hover{background:color-mix(in srgb,transparent,var(--md-on-surface) var(--md-hover))}
+.mnav sl-icon{font-size:22px;color:var(--md-on-surface-variant)}
+.mnav hr{border:0;border-top:1px solid var(--md-outline-variant);margin:8px 16px}
+@media (max-width:640px){
+  .m-only{display:inline-flex!important}
+  .app{--gap:8px;--top-h:104px;--tray-h:64px}
+  /* header: [menu] [S4E4] ……… [undo][redo][flag] / slider row */
+  .top.card-surface{display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:auto auto;align-items:center;column-gap:4px;row-gap:0;padding:4px 4px 6px;min-height:0}
+  #menuBtn{grid-row:1;grid-column:1;font-size:24px}
+  .mpos{grid-row:1;grid-column:2;font:500 16px/24px var(--sl-font-sans);color:var(--md-on-surface);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hw{grid-row:1;grid-column:3;gap:0}
+  .tl{grid-row:2;grid-column:1/-1;padding:0 8px}
+  .home,#updBtn,#infoBtn,#aboutBtn,.hw sl-divider,.lampwrap{display:none!important}
+  #updIcon{color:var(--md-on-primary)}
+  #updIcon::part(base){background:var(--md-primary);color:var(--md-on-primary)}
+  .tlrow{gap:6px}
+  .tlrow>span:first-child,.tlrow>span:nth-child(3){display:none}
+  /* zoom: pinch instead; Fit lives in the menu */
+  .zoom{display:none}
+  /* tray: marker, eraser, notes, notebook; colours appear only while the marker is on */
+  .tray.card-surface{padding:8px;min-height:0;gap:8px;justify-content:space-between}
+  .traymid{display:none}
+  .ledge{gap:6px}
+  .marker,.eraser,.pad{width:48px;height:48px;border-radius:14px;font-size:22px}
+  .pens{position:absolute;left:8px;bottom:calc(100% + 8px);display:none;grid-auto-flow:column;gap:6px;padding:8px;border-radius:16px;background:rgb(255 255 255 / 92%);box-shadow:0 2px 8px rgb(0 0 0 / 12%)}
+  .tray:has(#pen[aria-pressed=true]) .pens{display:grid}
+  .pens .sw{display:flex;gap:6px}
+  .pensizes{bottom:calc(100% + 64px)}
+  .trayr{gap:6px}
+  .nbslot,.nbthumb{width:48px;height:48px}
+  .nbthumb .mhead b,.nbthumb .mtext,.nbthumb .mtabs{display:none}
+  .mpage{display:grid;place-items:center;padding:0}
+  .mpage::before{content:"";width:22px;height:22px;background:var(--md-on-surface-variant);-webkit-mask:url(../assets/icons/menu_book.svg) center/contain no-repeat;mask:url(../assets/icons/menu_book.svg) center/contain no-repeat}
+  /* panels become bottom sheets over the tray */
+  .panel{left:0;right:0!important;top:auto!important;bottom:0!important;width:auto!important;max-height:72dvh;border-radius:28px 28px 0 0;border:0;z-index:60;padding-top:28px;box-shadow:0 -2px 12px rgb(0 0 0 / 12%)}
+  .panel::before{content:"";position:absolute;top:10px;left:50%;width:32px;height:4px;margin-left:-16px;border-radius:2px;background:var(--md-outline-variant)}
+  /* notebook: full width above the tray */
+  .notebook{left:var(--gap);right:var(--gap)!important;bottom:calc(var(--tray-h) + var(--gap) * 2);width:auto}
+  .nbpage{width:auto}
+  /* chapter box spans the header width */
+  .capfloat{left:0!important;width:100%!important}
+  .toast{left:var(--gap);right:var(--gap);transform:none;bottom:calc(var(--tray-h) + var(--gap) * 2)}
+  .gtools button{padding:8px}
+  .gtools button{font-size:0;gap:0}.gtools sl-icon{font-size:18px}
+}
+@media (max-width:640px){
+  .tlrow{display:flex;align-items:center}
+  .tlrow #tl{flex:1;min-width:0}
+  /* a bottom sheet replaces the tray while it is open */
+  .app:has(.panel:not([hidden])) .tray{display:none}
+}
+
+/* bin for sticky notes, bottom-right while a note is dragged */
+.trash{position:fixed;right:16px;bottom:16px;z-index:200;display:flex;align-items:center;gap:8px;height:64px;padding:0 20px;border-radius:20px;
+  background:var(--md-surface-container-highest);color:var(--md-on-surface-variant);font:500 14px var(--sl-font-sans);box-shadow:0 2px 8px rgb(0 0 0 / 16%);transition:background-color .12s,color .12s,transform .12s;pointer-events:none}
+.trash[hidden]{display:none}
+.trash sl-icon{font-size:26px}
+.trash.over{background:var(--md-error);color:#fff;transform:scale(1.06)}
+.note.binning{opacity:.55}
+.gmore{display:none!important}
+
+@media (max-width:640px){
+  /* groups: always outlined, one settings button opens Modify / Ungroup */
+  .gtools button:not(.gmore){display:none!important}
+  .gtools .gmore{display:flex!important;padding:10px}
+  .grpbox.menu .gtools .gmod,.grpbox.menu .gtools .gun{display:flex!important;font-size:13px;gap:6px;padding:10px 12px}
+  .gtools sl-icon{font-size:20px}
+  .glook{display:none!important}
+  /* notebook: icon centred, no pin */
+  .nbthumb{display:grid;place-items:center}
+  .nbthumb .mpage{position:absolute;inset:0;width:auto;height:auto;border-radius:14px;display:grid;place-items:center;padding:0}
+  #nbPin{display:none}
+  /* a tapped card: a big pencil just outside its top-right corner */
+  .card.hot .cset{width:calc(44px * var(--inv,1));height:calc(44px * var(--inv,1));top:calc(-26px * var(--inv,1));right:calc(-50px * var(--inv,1));font-size:calc(24px * var(--inv,1));opacity:1;outline:calc(3px * var(--inv,1)) solid var(--md-surface)}
+  /* comfortable tap targets */
+  sl-icon-button::part(base){padding:10px}
+  .panel sl-radio-button::part(button){height:40px;padding:0 16px;font-size:14px}
+  .sw button{width:36px;height:36px}
+  sl-switch{--width:52px;--height:32px;--thumb-size:16px}
+  sl-switch[checked]::part(thumb){width:24px;height:24px}
+  #tl{--thumb-size:24px}
+  #noteBar sl-button::part(base){min-height:40px}
+  .mnav a,.mnav button{height:52px}
+  .gsuggest{padding:10px 14px;font-size:14px}
+  .trash{right:12px;bottom:12px;height:72px;padding:0 24px}
+}
+
+@media (max-width:640px){
+  /* groups: a solid soft grey area, no outline */
+  .board{--gfill:rgb(30 27 26 / 7%);--gfill-hot:rgb(30 27 26 / 10%)}
+  .board.bg-leather{--gfill:rgb(255 255 255 / 10%);--gfill-hot:rgb(255 255 255 / 14%)}
+  .grpbox .gline{display:none}
+  .grpfill.hot{background:var(--gfill-hot)}
+  /* notebook button: only the icon, centred both ways */
+  .nbthumb .mhead,.nbthumb .mtext,.nbthumb .mtabs{display:none!important}
+  .nbthumb .mpage::before{margin:auto}
+}

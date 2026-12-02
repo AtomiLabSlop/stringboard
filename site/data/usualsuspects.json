@@ -1,0 +1,742 @@
+{
+ "id": "usualsuspects",
+ "title": "The Usual Suspects",
+ "type": "movie",
+ "background": "assets/bg/usualsuspects.webp",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 5,
+   "title": "The burning ship",
+   "text": "A wounded man named Keaton encounters a mysterious figure aboard a ship shortly before a fire consumes the scene. The figure's identity and the events leading to the disaster remain unclear.",
+   "kw": [
+    "Keaton",
+    "ship",
+    "harbor",
+    "Keyser",
+    "fire",
+    "mystery"
+   ]
+  },
+  {
+   "ch": 13,
+   "title": "The survivors",
+   "text": "Investigators examine the aftermath of the harbor incident and begin questioning a survivor known as Verbal Kint. A badly injured Hungarian man may possess additional information.",
+   "kw": [
+    "Verbal",
+    "Kujan",
+    "Baer",
+    "Rabin",
+    "survivor",
+    "harbor"
+   ]
+  },
+  {
+   "ch": 24,
+   "title": "The lineup",
+   "text": "Verbal describes how five suspects were brought together during a police investigation in New York. His account introduces their criminal histories and the proposal that they work together.",
+   "kw": [
+    "Keaton",
+    "McManus",
+    "Fenster",
+    "Hockney",
+    "Verbal",
+    "lineup"
+   ]
+  },
+  {
+   "ch": 37,
+   "title": "The New York job",
+   "text": "The men undertake a robbery in Verbal's account and expose corrupt police activity. Their success brings them to California, where a contact offers another opportunity.",
+   "kw": [
+    "New York",
+    "jewels",
+    "corrupt police",
+    "Redfoot",
+    "California",
+    "crew"
+   ]
+  },
+  {
+   "ch": 51,
+   "title": "The California connection",
+   "text": "The group's next assignment goes wrong when the recovered material is not what they expected. Redfoot directs them toward the person who arranged the job.",
+   "kw": [
+    "Redfoot",
+    "Saul",
+    "heroin",
+    "California",
+    "robbery",
+    "suspicion"
+   ]
+  },
+  {
+   "ch": 63,
+   "title": "The name Söze",
+   "text": "A man called Kobayashi claims that all five criminals have interfered with a powerful figure's business. Verbal recounts a legend about Keyser Söze whose truth is not established.",
+   "kw": [
+    "Kobayashi",
+    "Keyser Söze",
+    "legend",
+    "debts",
+    "ship",
+    "coercion"
+   ]
+  },
+  {
+   "ch": 76,
+   "title": "No escape",
+   "text": "Fenster attempts to leave the group and is subsequently found dead in Verbal's account. The others confront Kobayashi, who uses threats against people they care about to compel their cooperation.",
+   "kw": [
+    "Fenster",
+    "Kobayashi",
+    "Edie",
+    "threat",
+    "crew",
+    "obligation"
+   ]
+  },
+  {
+   "ch": 89,
+   "title": "The harbor operation",
+   "text": "The group approaches the ship believing that its objective involves a valuable drug shipment. Their search fails to uncover the expected cargo, and the encounter turns fatal for several members.",
+   "kw": [
+    "San Pedro",
+    "ship",
+    "Hockney",
+    "McManus",
+    "missing cargo",
+    "Verbal"
+   ]
+  },
+  {
+   "ch": 95,
+   "title": "A different objective",
+   "text": "The investigators discover that a man aboard the ship could identify Söze and that the shipment story may have been a pretext. Kujan develops a theory that places Keaton at the center of the conspiracy.",
+   "kw": [
+    "Marquez",
+    "Baer",
+    "Kujan",
+    "Edie",
+    "Keaton",
+    "witness"
+   ]
+  },
+  {
+   "ch": 99,
+   "title": "Kujan's conclusion",
+   "text": "Kujan presses Verbal to accept that Keaton manipulated the others and was responsible for the harbor incident. Verbal appears to accept this interpretation but refuses to provide testimony.",
+   "kw": [
+    "Kujan",
+    "Verbal",
+    "Keaton",
+    "interrogation",
+    "theory",
+    "release"
+   ]
+  },
+  {
+   "ch": 103,
+   "title": "The invented account",
+   "text": "After Verbal leaves, Kujan recognizes that details of the story correspond to objects and writing in the office. A police sketch and Verbal's changing physical manner reveal that the interrogation has concealed his true identity.",
+   "kw": [
+    "Bulletin board",
+    "coffee cup",
+    "sketch",
+    "Verbal",
+    "Keyser Söze",
+    "Kobayashi"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "keaton",
+   "n": "Dean Keaton",
+   "r": "Former police officer",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Is wounded aboard a ship and confronted by an unidentified man."
+    ],
+    [
+     2,
+     "Verbal describes him as a former police officer with a criminal history."
+    ],
+    [
+     2,
+     "Has a relationship with lawyer Edie Finneran."
+    ],
+    [
+     3,
+     "Participates in the group's New York robbery according to Verbal."
+    ],
+    [
+     8,
+     "His death and involvement in the harbor incident become central to Kujan's investigation."
+    ],
+    [
+     9,
+     "Kujan suspects him of being Söze, but the final evidence undermines this theory."
+    ]
+   ],
+   "main": true,
+   "dead": 8
+  },
+  {
+   "id": "verbal",
+   "n": "Roger Verbal Kint",
+   "r": "Surviving suspect",
+   "a": 1,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     1,
+     "Is questioned after surviving the harbor incident."
+    ],
+    [
+     2,
+     "Claims he met four other suspects in a police lineup."
+    ],
+    [
+     5,
+     "Provides an account of the legend of Keyser Söze."
+    ],
+    [
+     7,
+     "Claims he witnessed the harbor incident from a comparatively safe position."
+    ],
+    [
+     9,
+     "Appears to accept Kujan's interpretation of Keaton's role."
+    ],
+    [
+     10,
+     "Is revealed to have fabricated numerous details during questioning."
+    ],
+    [
+     10,
+     "The sketch and his behavior identify him as Keyser Söze."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     10,
+     "Keyser Söze"
+    ]
+   ]
+  },
+  {
+   "id": "kujan",
+   "n": "Dave Kujan",
+   "r": "Customs agent",
+   "a": 1,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     1,
+     "Insists on questioning Verbal about the harbor incident."
+    ],
+    [
+     2,
+     "Has a particular interest in Keaton's criminal history."
+    ],
+    [
+     8,
+     "Develops a theory linking Keaton to Söze."
+    ],
+    [
+     9,
+     "Persuades Verbal to appear to accept his theory."
+    ],
+    [
+     10,
+     "Recognizes the invented details in Verbal's story and pursues him too late."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "baer",
+   "n": "Jack Baer",
+   "r": "FBI agent",
+   "a": 1,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     1,
+     "Investigates the harbor incident and the injured Hungarian survivor."
+    ],
+    [
+     7,
+     "Obtains information connecting the incident to Keyser Söze."
+    ],
+    [
+     8,
+     "Helps identify the true importance of a man aboard the ship."
+    ],
+    [
+     10,
+     "Receives a composite image identifying the suspect."
+    ]
+   ]
+  },
+  {
+   "id": "rabin",
+   "n": "Jeff Rabin",
+   "r": "Police sergeant",
+   "a": 1,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     1,
+     "Works at the police station where Verbal is questioned."
+    ],
+    [
+     1,
+     "Allows Kujan to use his office for the interview."
+    ],
+    [
+     10,
+     "His office is revealed to contain material Verbal used when constructing his account."
+    ]
+   ]
+  },
+  {
+   "id": "kovacs",
+   "n": "Arkosh Kovash",
+   "r": "Injured witness",
+   "a": 1,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     1,
+     "Is a Hungarian survivor of the harbor incident."
+    ],
+    [
+     7,
+     "Claims that he saw Keyser Söze."
+    ],
+    [
+     10,
+     "Provides the description used to produce the composite identifying Verbal."
+    ]
+   ]
+  },
+  {
+   "id": "mcmanus",
+   "n": "Michael McManus",
+   "r": "Criminal suspect",
+   "a": 2,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     2,
+     "Is one of the five men in Verbal's lineup account."
+    ],
+    [
+     2,
+     "Proposes that the group cooperate on a robbery."
+    ],
+    [
+     4,
+     "Participates in the unsuccessful California assignment according to Verbal."
+    ],
+    [
+     6,
+     "Becomes involved in the confrontation with Kobayashi."
+    ],
+    [
+     8,
+     "Is reported killed during the harbor incident."
+    ]
+   ],
+   "main": true,
+   "dead": 8
+  },
+  {
+   "id": "fenster",
+   "n": "Fred Fenster",
+   "r": "Criminal suspect",
+   "a": 2,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     2,
+     "Is associated with McManus in Verbal's account."
+    ],
+    [
+     3,
+     "Participates in the group's criminal activities according to Verbal."
+    ],
+    [
+     6,
+     "Attempts to escape the demands attributed to Söze."
+    ],
+    [
+     6,
+     "Is reported found dead after trying to leave."
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "hockney",
+   "n": "Todd Hockney",
+   "r": "Criminal suspect",
+   "a": 2,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     2,
+     "Appears as one of the men in the lineup described by Verbal."
+    ],
+    [
+     3,
+     "Participates in the group's robbery in Verbal's account."
+    ],
+    [
+     5,
+     "Is accused of having interfered with Söze's interests."
+    ],
+    [
+     8,
+     "Is reported killed during the harbor incident."
+    ]
+   ],
+   "main": true,
+   "dead": 8
+  },
+  {
+   "id": "edie",
+   "n": "Edie Finneran",
+   "r": "Lawyer",
+   "a": 2,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     2,
+     "Is Keaton's girlfriend and attempts to support his efforts to leave criminal activity."
+    ],
+    [
+     6,
+     "Is used as leverage against Keaton in Verbal's account."
+    ],
+    [
+     8,
+     "Is revealed to have represented a man who could identify Söze."
+    ],
+    [
+     8,
+     "Investigators report her murder."
+    ]
+   ],
+   "dead": 8
+  },
+  {
+   "id": "redfoot",
+   "n": "Redfoot",
+   "r": "Criminal intermediary",
+   "a": 3,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     3,
+     "Is presented by Verbal as a California contact for the group's stolen goods."
+    ],
+    [
+     4,
+     "Arranges a job that does not yield the expected valuables."
+    ],
+    [
+     4,
+     "Directs the men toward the person responsible for arranging the assignment."
+    ],
+    [
+     10,
+     "His name is among the details whose reliability is undermined by the final revelation."
+    ]
+   ]
+  },
+  {
+   "id": "kobayashi",
+   "n": "Kobayashi",
+   "r": "Criminal intermediary",
+   "a": 5,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     5,
+     "Claims to represent Keyser Söze and imposes an assignment on the group in Verbal's account."
+    ],
+    [
+     6,
+     "Uses information about the men's personal connections to compel their cooperation."
+    ],
+    [
+     10,
+     "The name is revealed to have been taken from an object in the police office."
+    ],
+    [
+     10,
+     "A man resembling the described intermediary collects Verbal after his release; his actual name remains unknown."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "soze",
+   "n": "Keyser Söze",
+   "r": "Legendary crime figure",
+   "a": 5,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     5,
+     "Is described as a feared figure who conducts business through intermediaries."
+    ],
+    [
+     5,
+     "His alleged history is presented as an underworld legend, not established fact."
+    ],
+    [
+     8,
+     "Is linked by investigators to the man held aboard the ship."
+    ],
+    [
+     10,
+     "Is identified with the survivor questioned under the name Verbal Kint."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "marquez",
+   "n": "Arturo Marquez",
+   "r": "Potential identifying witness",
+   "a": 8,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     8,
+     "Was a smuggler able to identify Keyser Söze."
+    ],
+    [
+     8,
+     "Had been represented by Edie Finneran."
+    ],
+    [
+     8,
+     "Investigators conclude that his presence was the real reason for the harbor operation."
+    ],
+    [
+     8,
+     "Was killed during the incident."
+    ]
+   ],
+   "dead": 8
+  }
+ ],
+ "links": [
+  [
+   "verbal",
+   "kujan",
+   1
+  ],
+  [
+   "kujan",
+   "baer",
+   1
+  ],
+  [
+   "kujan",
+   "rabin",
+   1
+  ],
+  [
+   "baer",
+   "kovacs",
+   1
+  ],
+  [
+   "verbal",
+   "keaton",
+   2
+  ],
+  [
+   "verbal",
+   "mcmanus",
+   2
+  ],
+  [
+   "verbal",
+   "fenster",
+   2
+  ],
+  [
+   "verbal",
+   "hockney",
+   2
+  ],
+  [
+   "keaton",
+   "edie",
+   2
+  ],
+  [
+   "keaton",
+   "mcmanus",
+   2
+  ],
+  [
+   "keaton",
+   "fenster",
+   2
+  ],
+  [
+   "keaton",
+   "hockney",
+   2
+  ],
+  [
+   "mcmanus",
+   "fenster",
+   2
+  ],
+  [
+   "mcmanus",
+   "hockney",
+   2
+  ],
+  [
+   "fenster",
+   "hockney",
+   2
+  ],
+  [
+   "kujan",
+   "keaton",
+   2
+  ],
+  [
+   "redfoot",
+   "mcmanus",
+   3
+  ],
+  [
+   "redfoot",
+   "keaton",
+   3
+  ],
+  [
+   "redfoot",
+   "verbal",
+   3
+  ],
+  [
+   "redfoot",
+   "kobayashi",
+   5
+  ],
+  [
+   "kobayashi",
+   "soze",
+   5
+  ],
+  [
+   "kobayashi",
+   "keaton",
+   5
+  ],
+  [
+   "kobayashi",
+   "verbal",
+   5
+  ],
+  [
+   "kobayashi",
+   "mcmanus",
+   5
+  ],
+  [
+   "kobayashi",
+   "fenster",
+   5
+  ],
+  [
+   "kobayashi",
+   "hockney",
+   5
+  ],
+  [
+   "kobayashi",
+   "edie",
+   6
+  ],
+  [
+   "kovacs",
+   "soze",
+   7
+  ],
+  [
+   "baer",
+   "soze",
+   8
+  ],
+  [
+   "marquez",
+   "soze",
+   8
+  ],
+  [
+   "marquez",
+   "edie",
+   8
+  ],
+  [
+   "marquez",
+   "baer",
+   8
+  ],
+  [
+   "keaton",
+   "soze",
+   9
+  ],
+  [
+   "verbal",
+   "soze",
+   10
+  ]
+ ],
+ "couples": [
+  [
+   "keaton",
+   "edie",
+   2,
+   8
+  ]
+ ],
+ "kids": []
+}

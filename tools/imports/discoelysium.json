@@ -1,0 +1,2408 @@
+{
+ "id": "discoelysium",
+ "title": "Disco Elysium",
+ "type": "game",
+ "unit": "Mission",
+ "theme": {
+  "colors": [
+   "#252C2D",
+   "#80694C",
+   "#A44B32",
+   "#B6B7A1"
+  ],
+  "motif": "revolution"
+ },
+ "notes": {
+  "scope": "The Final Cut, covering the complete murder investigation and selected identity, cryptozoology and personal tasks relevant to the detective board.",
+  "ordering": "The game has no fixed linear chapter structure. Positions follow one possible investigation order using in-game task names.",
+  "spoiler_safety": "Each position represents completion of the corresponding task. Optional discoveries and alternative task orders require completed-task tracking for fully accurate spoiler protection.",
+  "branching": "Conditional discoveries are identified in the facts. Death positions are assigned only to characters whose deaths are established or unavoidable during the completed investigation.",
+  "sources": [
+   "https://discoelysium.wiki.gg/wiki/Tasks",
+   "https://discoelysium.wiki.gg/wiki/Characters",
+   "https://www.gamebanshee.com/discoelysium/walkthrough/walkthroughsummary.php",
+   "https://www.gamepressure.com/disco-elysium/list-of-all-main-tasks/z0e41f",
+   "https://discoelysium.wiki.gg/wiki/The_Tribunal",
+   "https://discoelysium.wiki.gg/wiki/Deserter",
+   "https://discoelysium.wiki.gg/wiki/The_Return"
+  ]
+ },
+ "steps": [
+  [
+   1,
+   "Interview the cafeteria manager",
+   "A detective awakens in a ruined hostel room with almost no memory of his identity or circumstances. After meeting Lieutenant Kim Kitsuragi, he questions cafeteria manager Garte about a corpse hanging behind the building.",
+   [
+    "Whirling-in-Rags",
+    "Garte",
+    "Kim Kitsuragi",
+    "Amnesia",
+    "Martinaise",
+    "Revachol"
+   ]
+  ],
+  [
+   2,
+   "Ask Kim to tell you about the case",
+   "Kim explains the purpose of their investigation and their responsibilities as officers of the Revachol Citizens Militia. The detective learns that they have been assigned to investigate a suspected lynching.",
+   [
+    "Kim",
+    "RCM",
+    "Police",
+    "Lynching",
+    "Precincts",
+    "Investigation"
+   ]
+  ],
+  [
+   3,
+   "Inspect victim's body",
+   "The detectives examine the corpse hanging behind the Whirling-in-Rags and encounter two hostile children nearby. Physical evidence suggests that several people were present when the body was suspended.",
+   [
+    "Hanged Man",
+    "Cuno",
+    "Cunoesse",
+    "Footprints",
+    "Courtyard",
+    "Belt"
+   ]
+  ],
+  [
+   4,
+   "Open trash container",
+   "The detectives inspect a locked rubbish container near the crime scene. Its contents include discarded clothing and potentially important material connected to the investigation.",
+   [
+    "Trash container",
+    "Clothing",
+    "Evidence",
+    "Courtyard",
+    "Garte"
+   ]
+  ],
+  [
+   5,
+   "Find your paperwork",
+   "The detective recovers his damaged police ledger from the rubbish container. Examining its contents offers information about his profession and previous activities.",
+   [
+    "Ledger",
+    "RCM",
+    "Case files",
+    "Identity",
+    "Paperwork"
+   ]
+  ],
+  [
+   6,
+   "Read your ledger and name the case",
+   "The detective examines the available paperwork and establishes a working title for the murder investigation. Personal material hidden within the ledger can also reveal traces of his forgotten life.",
+   [
+    "Ledger",
+    "Case name",
+    "Memories",
+    "Investigation",
+    "Postcard"
+   ]
+  ],
+  [
+   7,
+   "Interview the Union boss",
+   "The detective gains access to the harbor and meets Evrart Claire, leader of the Dockworkers' Union. Evrart discusses the strike, the murdered man and the local group claiming responsibility for the killing.",
+   [
+    "Evrart Claire",
+    "Measurehead",
+    "Dockworkers' Union",
+    "Harbor",
+    "Hardie Boys",
+    "Strike"
+   ]
+  ],
+  [
+   8,
+   "Getting the body down",
+   "The detectives arrange for the corpse to be removed from the tree. Depending on the available options, the operation can involve assistance from the Dockworkers' Union.",
+   [
+    "Hanged Man",
+    "Measurehead",
+    "Kim",
+    "Courtyard",
+    "Autopsy"
+   ]
+  ],
+  [
+   9,
+   "Perform field autopsy",
+   "The detectives examine the corpse and document its physical condition. The examination provides evidence about the victim's injuries and the circumstances surrounding his death.",
+   [
+    "Autopsy",
+    "Hanged Man",
+    "Kim",
+    "Forensic evidence",
+    "Injuries"
+   ]
+  ],
+  [
+   10,
+   "Find the bullet before you get fooled",
+   "Further examination can uncover a bullet lodged inside the victim's head. Its presence challenges the initial assumption that the man was killed by hanging.",
+   [
+    "Bullet",
+    "Autopsy",
+    "Hanged Man",
+    "Ballistics",
+    "Cause of death"
+   ]
+  ],
+  [
+   11,
+   "Fridge victim's body",
+   "If further examination is necessary, the detectives can arrange temporary storage for the corpse. A disused commercial building contains refrigeration equipment that can preserve the remaining evidence.",
+   [
+    "Corpse",
+    "Doomed Commercial Area",
+    "Refrigerator",
+    "Ice bear",
+    "Evidence"
+   ]
+  ],
+  [
+   12,
+   "The victim's tattoos",
+   "The detectives investigate the extensive tattoos covering the victim's body. Information about their significance can help reconstruct aspects of his personal history and military career.",
+   [
+    "Tattoos",
+    "Mercenary",
+    "Military history",
+    "Victim",
+    "Identification"
+   ]
+  ],
+  [
+   13,
+   "Interview the Wild Pines rep",
+   "The detective meets Joyce Messier, a representative of the company involved in the harbor dispute. Their conversation establishes the relationship between Wild Pines, the striking workers and private security contractors.",
+   [
+    "Joyce Messier",
+    "Wild Pines",
+    "Strike",
+    "Yacht",
+    "Dockworkers' Union"
+   ]
+  ],
+  [
+   14,
+   "Joyce's info on the lynching",
+   "Joyce provides information identifying the dead man as a mercenary connected to the company's security operation. She warns that his surviving colleagues may attempt to retaliate against the people they believe killed him.",
+   [
+    "Lely",
+    "Krenel",
+    "Joyce",
+    "Mercenaries",
+    "Tribunal",
+    "Wild Pines"
+   ]
+  ],
+  [
+   15,
+   "End-of-day debrief with Kim",
+   "The detectives review their findings and assess the progress of the investigation. Kim discusses the case and the detective's unusual behavior while offering an opportunity to resolve outstanding questions.",
+   [
+    "Kim",
+    "Case review",
+    "RCM",
+    "Whirling-in-Rags",
+    "Investigation"
+   ]
+  ],
+  [
+   16,
+   "Interrogate the vigilantes",
+   "The detectives question Titus Hardie and his associates at the Whirling-in-Rags. The group claims responsibility for the lynching and presents the killing as retaliation for an alleged assault.",
+   [
+    "Titus Hardie",
+    "Hardie Boys",
+    "Elizabeth Beaufort",
+    "Union",
+    "Confession",
+    "Vigilantes"
+   ]
+  ],
+  [
+   17,
+   "The smoker on the balcony",
+   "The detective investigates a potential witness living near the crime scene. Contact with a young man associated with the apartment building provides another avenue for questioning.",
+   [
+    "Smoker",
+    "Capeside Apartments",
+    "Witness",
+    "Balcony",
+    "Courtyard"
+   ]
+  ],
+  [
+   18,
+   "Interview the Sunday friend",
+   "The detectives question an acquaintance of the smoker who witnessed activity near the crime scene. His account provides further information about the people involved in hanging the victim.",
+   [
+    "Sunday Friend",
+    "Smoker",
+    "Witness",
+    "Lynching",
+    "Capeside Apartments"
+   ]
+  ],
+  [
+   19,
+   "Run the number on the victim's armour",
+   "The detective investigates the identifying information recorded on the victim's military equipment. Assistance from the RCM's communications network helps establish his identity and background.",
+   [
+    "Ellis Kortenaer",
+    "Armour",
+    "Alice DeMettrie",
+    "RCM",
+    "Krenel",
+    "Identification"
+   ]
+  ],
+  [
+   20,
+   "Send victim's body to processing",
+   "Once the field examination is complete, the detectives arrange transportation of the corpse for further processing. Kim may temporarily leave Martinaise to deliver it.",
+   [
+    "Corpse",
+    "Kim",
+    "RCM",
+    "Forensics",
+    "Evidence"
+   ]
+  ],
+  [
+   21,
+   "Prove your authority to Titus Hardie",
+   "The detective challenges Titus's control over the interrogation and attempts to establish cooperation. A successful confrontation identifies Klaasje as the woman at the center of the Hardie Boys' account.",
+   [
+    "Titus",
+    "Authority",
+    "Klaasje",
+    "Hardie Boys",
+    "Elizabeth",
+    "Testimony"
+   ]
+  ],
+  [
+   22,
+   "Speak to the assault victim",
+   "The detective questions Klaasje about her relationship with the dead mercenary. Her account contradicts the Hardie Boys' explanation and raises serious doubts about their confession.",
+   [
+    "Klaasje",
+    "Lely",
+    "Titus",
+    "Whirling-in-Rags",
+    "Testimony",
+    "Contradiction"
+   ]
+  ],
+  [
+   23,
+   "Doorgunner Megamix",
+   "The Hardie Boys present a recording associated with the dead mercenary. Examining the material and discussing it with witnesses reveals information about his conduct during earlier military operations.",
+   [
+    "Recording",
+    "Lely",
+    "Hardie Boys",
+    "Klaasje",
+    "Krenel",
+    "Military history"
+   ]
+  ],
+  [
+   24,
+   "Get the whole story from Titus",
+   "The detective confronts Titus with inconsistencies in the group's account. Titus acknowledges that the circumstances surrounding the corpse were different from those described in the original confession.",
+   [
+    "Titus",
+    "Staged lynching",
+    "Hardie Boys",
+    "Bullet",
+    "Klaasje",
+    "Ruby"
+   ]
+  ],
+  [
+   25,
+   "Question Klaasje about the dead man",
+   "Further questioning establishes that the mercenary was shot while spending time with Klaasje. She explains her reasons for avoiding the authorities and describes Ruby's involvement in concealing the circumstances of the death.",
+   [
+    "Klaasje",
+    "Ruby",
+    "Lely",
+    "Corporate espionage",
+    "Cover-up",
+    "Window"
+   ]
+  ],
+  [
+   26,
+   "Make Titus give up Ruby's location",
+   "The detective pressures Titus for information about Ruby, who has disappeared following the murder. Titus eventually identifies the western coast as an area where she may be hiding.",
+   [
+    "Ruby",
+    "Titus",
+    "Hardie Boys",
+    "Coast",
+    "Hideout"
+   ]
+  ],
+  [
+   27,
+   "Determine where the shot came from",
+   "The detectives reconstruct possible trajectories using the damaged window and a map of Martinaise. Several potential locations remain under consideration until additional evidence becomes available.",
+   [
+    "Ballistics",
+    "Window",
+    "Map",
+    "Trajectory",
+    "Martinaise",
+    "Shooter"
+   ]
+  ],
+  [
+   28,
+   "Who made the call reporting the crime?",
+   "The detective investigates the anonymous report that brought the RCM to Martinaise. Further questioning can establish that Klaasje contacted the authorities despite her concerns about being identified.",
+   [
+    "Klaasje",
+    "Telephone",
+    "Anonymous report",
+    "RCM",
+    "Witness"
+   ]
+  ],
+  [
+   29,
+   "Find the traffic hooligan",
+   "After gaining access to western Martinaise, the detectives investigate a motor carriage partially submerged near the coast. Evidence indicates that the vehicle belonged to the detective himself.",
+   [
+    "Motor carriage",
+    "Water lock",
+    "Coast",
+    "RCM",
+    "Traffic accident"
+   ]
+  ],
+  [
+   30,
+   "Track down your badge",
+   "The detective retrieves his identification from the submerged motor carriage. The recovered document establishes his real name, rank and police affiliation.",
+   [
+    "Police badge",
+    "Harrier Du Bois",
+    "Identity",
+    "Precinct 41",
+    "Motor carriage"
+   ]
+  ],
+  [
+   31,
+   "Ask about Ruby in the village",
+   "The detectives question residents of the fishing village about Ruby's activities. Local information and evidence from her accommodation help narrow the search to the surrounding industrial ruins.",
+   [
+    "Ruby",
+    "Fishing village",
+    "Isobel",
+    "Lilienne Carter",
+    "Coast"
+   ]
+  ],
+  [
+   32,
+   "Find Morell, the Cryptozoologist",
+   "The detective encounters a researcher searching the coastal marshes for an unusual insect. Morell's work connects to stories previously told by his wife Lena.",
+   [
+    "Morell",
+    "Lena",
+    "Gary",
+    "Cryptozoology",
+    "Reeds",
+    "Insulindian Phasmid"
+   ]
+  ],
+  [
+   33,
+   "Inspect the traps",
+   "The detective assists Morell by examining traps intended to detect an elusive species. The investigation finds no definitive specimen but provides additional information about the creature's supposed characteristics.",
+   [
+    "Traps",
+    "Morell",
+    "Locusts",
+    "Marshes",
+    "Cryptozoology"
+   ]
+  ],
+  [
+   34,
+   "The Missing Insects Case",
+   "The detective investigates why insects have disappeared from one of the cryptozoologists' traps. Questioning Cuno can provide a mundane explanation for the missing specimens.",
+   [
+    "Cuno",
+    "Locusts",
+    "Traps",
+    "Morell",
+    "Cryptozoology"
+   ]
+  ],
+  [
+   35,
+   "Arrest Klaasje",
+   "The detective can challenge further inconsistencies in Klaasje's statements and decide whether to place her under arrest. Alternatively, she can remain free under arrangements determined by the detective.",
+   [
+    "Klaasje",
+    "Kim",
+    "False identity",
+    "Arrest",
+    "Witness",
+    "Choice"
+   ]
+  ],
+  [
+   36,
+   "Look for Ruby on the coast",
+   "The detectives locate Ruby beneath the abandoned Feld building, where she uses an unusual device to obstruct their approach. Her testimony challenges Klaasje's account, and the confrontation ends with Ruby either escaping or dying.",
+   [
+    "Ruby",
+    "Feld building",
+    "Pale latitude compressor",
+    "Klaasje",
+    "Coast",
+    "Suspect"
+   ]
+  ],
+  [
+   37,
+   "Return to the Whirling-in-Rags",
+   "The detectives return to find surviving mercenaries confronting the Hardie Boys in the street. The violent confrontation causes several deaths, leaves the detective injured and can remove Kim from the investigation.",
+   [
+    "Mercenary Tribunal",
+    "Hardie Boys",
+    "Raul Kortenaer",
+    "Ruud",
+    "De Paule",
+    "Kim",
+    "Whirling-in-Rags"
+   ]
+  ],
+  [
+   38,
+   "Inspect the window in Klaasje's bedroom",
+   "After recovering from the confrontation, the detective revisits the room where the mercenary was shot. The remaining evidence directs the investigation toward an island in the bay.",
+   [
+    "Klaasje",
+    "Window",
+    "Trajectory",
+    "Island",
+    "Ballistics",
+    "Sniper"
+   ]
+  ],
+  [
+   39,
+   "Go to the island",
+   "The detective obtains a boat from Lilienne and travels to a former military installation in the bay. Evidence within the ruins indicates that someone has been living there for an extended period.",
+   [
+    "Lilienne",
+    "Boat",
+    "Island",
+    "Sea fortress",
+    "Ruins",
+    "Investigation"
+   ]
+  ],
+  [
+   40,
+   "Find fuel for the generator",
+   "The detective can investigate the equipment within the abandoned military installation. Recovering fuel allows the old generator to be brought back into operation.",
+   [
+    "Generator",
+    "Fuel",
+    "Sea fortress",
+    "Military bunker",
+    "Island"
+   ]
+  ],
+  [
+   41,
+   "Open the blast door",
+   "The detective can restore power to part of the fortress and investigate its protected interior. The installation contains remnants of Revachol's military past.",
+   [
+    "Blast door",
+    "Generator",
+    "Bunker",
+    "Revolution",
+    "Military ruins"
+   ]
+  ],
+  [
+   42,
+   "Offer figurines to Dolores Dei",
+   "If the detective rests within the island's fortress, he can experience a dream involving a woman associated with his forgotten past. The encounter exposes unresolved grief surrounding a former romantic relationship.",
+   [
+    "Dolores Dei",
+    "Dream",
+    "Dora",
+    "Memory",
+    "Figurines",
+    "Relationship"
+   ]
+  ],
+  [
+   43,
+   "Find the murder weapon",
+   "The detective encounters an elderly man occupying the island and examines his old military rifle. The weapon can be connected to the bullet and other evidence gathered during the investigation.",
+   [
+    "Deserter",
+    "Rifle",
+    "Bullet",
+    "Island",
+    "Evidence",
+    "Iosef Dros"
+   ]
+  ],
+  [
+   44,
+   "Extract a confession from the Deserter",
+   "The detective questions Iosef Dros about his presence on the island and the death of the mercenary. By confronting him with the evidence, the detective can obtain an admission of responsibility.",
+   [
+    "Iosef Dros",
+    "Lely",
+    "Confession",
+    "Klaasje",
+    "Murder",
+    "Island"
+   ]
+  ],
+  [
+   45,
+   "Extract a motive",
+   "Further interrogation explores Dros's political beliefs, prolonged isolation and fixation on Klaasje. His testimony connects the murder to both personal jealousy and resentment of the social order that followed the revolution.",
+   [
+    "Deserter",
+    "Jealousy",
+    "Communism",
+    "Revolution",
+    "Klaasje",
+    "Motive"
+   ]
+  ],
+  [
+   46,
+   "Inspect the phasmid",
+   "An extraordinary insect emerges from the reeds near the Deserter, confirming that the creature sought by the cryptozoologists exists. Depending on the detective's abilities and earlier preparations, the encounter can reveal a possible connection to Dros's deteriorating condition.",
+   [
+    "Insulindian Phasmid",
+    "Dros",
+    "Reeds",
+    "Cryptozoology",
+    "Pheromones",
+    "Discovery"
+   ]
+  ],
+  [
+   47,
+   "The Return",
+   "The detective returns to the mainland and encounters colleagues from Precinct 41. Their final assessment reveals more about his professional history and determines whether he can continue his career with the RCM.",
+   [
+    "Jean Vicquemare",
+    "Judit Minot",
+    "Trant Heidelstam",
+    "Precinct 41",
+    "Kim",
+    "Debrief",
+    "Future"
+   ]
+  ]
+ ],
+ "chars": [
+  {
+   "id": "detective",
+   "name": "The Detective",
+   "role": "Amnesiac police officer",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Awakens in the Whirling-in-Rags without remembering his identity."
+    ],
+    [
+     2,
+     "Is an officer of the Revachol Citizens Militia."
+    ],
+    [
+     5,
+     "Recovers a damaged ledger containing his police paperwork."
+    ],
+    [
+     29,
+     "Is responsible for driving a police motor carriage into the sea."
+    ],
+    [
+     30,
+     "Is identified as Lieutenant Harrier Du Bois of Precinct 41."
+    ],
+    [
+     37,
+     "Survives the confrontation between the mercenaries and the Hardie Boys."
+    ],
+    [
+     44,
+     "Can obtain a confession from the man responsible for the murder."
+    ],
+    [
+     47,
+     "Faces an assessment of his professional conduct by his former colleagues."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "rename": [
+    [
+     30,
+     "Harrier Du Bois"
+    ]
+   ]
+  },
+  {
+   "id": "kim",
+   "name": "Kim Kitsuragi",
+   "role": "RCM lieutenant",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Is assigned to investigate the hanging alongside the detective."
+    ],
+    [
+     2,
+     "Serves with Precinct 57 of the Revachol Citizens Militia."
+    ],
+    [
+     3,
+     "Assists with the examination of the crime scene."
+    ],
+    [
+     9,
+     "Helps conduct the victim's field autopsy."
+    ],
+    [
+     27,
+     "Participates in reconstructing the circumstances of the shooting."
+    ],
+    [
+     30,
+     "Helps the detective establish his identity."
+    ],
+    [
+     37,
+     "Can be seriously wounded during the mercenary tribunal."
+    ],
+    [
+     47,
+     "If present, can recommend that the detective be allowed to continue police work."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "garte",
+   "name": "Garte",
+   "role": "Cafeteria manager",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Manages the cafeteria at the Whirling-in-Rags."
+    ],
+    [
+     1,
+     "Demands payment for damage caused by the detective."
+    ],
+    [
+     1,
+     "Provides directions to the corpse behind the hostel."
+    ],
+    [
+     16,
+     "Allows the Hardie Boys to occupy part of the cafeteria."
+    ],
+    [
+     37,
+     "Survives the mercenary confrontation outside his establishment."
+    ],
+    [
+     38,
+     "Can provide information concerning Klaasje's departure."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "klaasje",
+   "name": "Miss Oranje Disco Dancer",
+   "role": "Hostel guest",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Is staying at the Whirling-in-Rags."
+    ],
+    [
+     21,
+     "Is identified by Titus as Klaasje Amandou."
+    ],
+    [
+     22,
+     "Was romantically involved with the dead mercenary."
+    ],
+    [
+     22,
+     "Denies the Hardie Boys' claim that the mercenary assaulted her."
+    ],
+    [
+     25,
+     "Was present when the mercenary was shot."
+    ],
+    [
+     25,
+     "Previously worked in corporate espionage."
+    ],
+    [
+     28,
+     "Can admit that she reported the death to the RCM."
+    ],
+    [
+     35,
+     "Can reveal another identity and faces possible arrest over her involvement in the cover-up."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "rename": [
+    [
+     21,
+     "Klaasje Amandou"
+    ],
+    [
+     35,
+     "Katarzine Alasije"
+    ]
+   ]
+  },
+  {
+   "id": "hanged-man",
+   "name": "The Hanged Man",
+   "role": "Murder victim",
+   "from": 3,
+   "facts": [
+    [
+     3,
+     "Is found dead behind the Whirling-in-Rags."
+    ],
+    [
+     9,
+     "Has extensive injuries and distinctive tattoos."
+    ],
+    [
+     10,
+     "Can be discovered to have suffered a gunshot wound."
+    ],
+    [
+     14,
+     "Was employed as a mercenary connected to Wild Pines."
+    ],
+    [
+     19,
+     "Is identified as Ellis Kortenaer, also known as Lely."
+    ],
+    [
+     22,
+     "Had a romantic relationship with Klaasje."
+    ],
+    [
+     25,
+     "Was shot before his body was suspended from the tree."
+    ],
+    [
+     44,
+     "Was killed by Iosef Dros."
+    ]
+   ],
+   "main": true,
+   "dead": 3,
+   "rename": [
+    [
+     14,
+     "Lely"
+    ],
+    [
+     19,
+     "Ellis Kortenaer"
+    ]
+   ]
+  },
+  {
+   "id": "cuno",
+   "name": "Cuno",
+   "role": "Neighborhood child",
+   "from": 3,
+   "facts": [
+    [
+     3,
+     "Spends time near the corpse behind the Whirling-in-Rags."
+    ],
+    [
+     3,
+     "Is closely associated with Cunoesse."
+    ],
+    [
+     3,
+     "Frequently behaves aggressively toward the detectives."
+    ],
+    [
+     34,
+     "Can be connected to the disappearance of insects from a cryptozoology trap."
+    ],
+    [
+     37,
+     "Can accompany the detective if Kim is hospitalized."
+    ],
+    [
+     47,
+     "Can receive an opportunity to become involved with the RCM."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "cunoesse",
+   "name": "Cunoesse",
+   "role": "Neighborhood child",
+   "from": 3,
+   "facts": [
+    [
+     3,
+     "Spends time with Cuno near the crime scene."
+    ],
+    [
+     3,
+     "Encourages Cuno's hostile behavior toward the police."
+    ],
+    [
+     3,
+     "Uses expressions associated with the Suru people."
+    ],
+    [
+     3,
+     "Attempts to intimidate the detectives during their examination of the corpse."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "evrart",
+   "name": "Evrart Claire",
+   "role": "Dockworkers' Union leader",
+   "from": 7,
+   "facts": [
+    [
+     7,
+     "Leads the Dockworkers' Union in Martinaise."
+    ],
+    [
+     7,
+     "Operates from a shipping container inside the harbor."
+    ],
+    [
+     7,
+     "Is involved in negotiations with Wild Pines over the ongoing strike."
+    ],
+    [
+     7,
+     "Claims to possess information concerning the detective."
+    ],
+    [
+     7,
+     "Identifies Titus Hardie's group as responsible for the lynching."
+    ],
+    [
+     8,
+     "Can arrange assistance with removing the corpse."
+    ],
+    [
+     14,
+     "His dispute with Wild Pines has contributed to the arrival of private mercenaries."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "measurehead",
+   "name": "Measurehead",
+   "role": "Union security guard",
+   "from": 7,
+   "facts": [
+    [
+     7,
+     "Controls access to part of the harbor."
+    ],
+    [
+     7,
+     "Works for the Dockworkers' Union."
+    ],
+    [
+     7,
+     "Promotes an elaborate racial ideology."
+    ],
+    [
+     7,
+     "Can obstruct or permit the detective's entry into the harbor."
+    ],
+    [
+     8,
+     "Can remove the corpse on Evrart Claire's instructions."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "joyce",
+   "name": "Joyce Messier",
+   "role": "Wild Pines representative",
+   "from": 13,
+   "facts": [
+    [
+     13,
+     "Represents the Wild Pines Group during its dispute with the Dockworkers' Union."
+    ],
+    [
+     13,
+     "Uses a yacht moored near Martinaise."
+    ],
+    [
+     13,
+     "Has been unable to gain access to Evrart Claire's harbor office."
+    ],
+    [
+     14,
+     "Possesses information about the mercenary killed behind the Whirling-in-Rags."
+    ],
+    [
+     14,
+     "Warns the detectives about the planned retaliation by surviving mercenaries."
+    ],
+    [
+     14,
+     "Recognizes the potential for the labor dispute to escalate into violence."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "titus",
+   "name": "Titus Hardie",
+   "role": "Union enforcer",
+   "from": 16,
+   "facts": [
+    [
+     16,
+     "Leads the Hardie Boys."
+    ],
+    [
+     16,
+     "Acts as a local enforcer associated with the Dockworkers' Union."
+    ],
+    [
+     16,
+     "Claims that his group killed the mercenary in retaliation for an assault."
+    ],
+    [
+     21,
+     "Identifies Klaasje as the alleged victim of the assault."
+    ],
+    [
+     24,
+     "Acknowledges that the hanging was staged."
+    ],
+    [
+     26,
+     "Provides information concerning Ruby's possible whereabouts."
+    ],
+    [
+     37,
+     "Confronts the mercenaries during the tribunal."
+    ],
+    [
+     37,
+     "Can survive or die depending on the confrontation's outcome."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "elizabeth",
+   "name": "Elizabeth Beaufort",
+   "role": "Union legal counsel",
+   "from": 16,
+   "facts": [
+    [
+     16,
+     "Provides legal representation to the Hardie Boys."
+    ],
+    [
+     16,
+     "Attempts to limit the detectives' questioning of the group."
+    ],
+    [
+     16,
+     "Is associated with the Dockworkers' Union."
+    ],
+    [
+     21,
+     "Challenges the detective's attempts to establish authority."
+    ],
+    [
+     37,
+     "Can be killed during the mercenary tribunal."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "glen",
+   "name": "Glen",
+   "role": "Hardie Boys member",
+   "from": 16,
+   "facts": [
+    [
+     16,
+     "Belongs to Titus Hardie's group."
+    ],
+    [
+     16,
+     "Supports the group's initial account of the killing."
+    ],
+    [
+     26,
+     "Has a personal connection to Ruby."
+    ],
+    [
+     37,
+     "Participates in the confrontation with the mercenaries."
+    ],
+    [
+     37,
+     "Is killed during the tribunal."
+    ]
+   ],
+   "main": false,
+   "dead": 37
+  },
+  {
+   "id": "angus",
+   "name": "Fat Angus",
+   "role": "Hardie Boys member",
+   "from": 16,
+   "facts": [
+    [
+     16,
+     "Belongs to the Hardie Boys."
+    ],
+    [
+     16,
+     "Appears uncomfortable during portions of the police interrogation."
+    ],
+    [
+     23,
+     "Demonstrates familiarity with radio equipment."
+    ],
+    [
+     24,
+     "Can reveal information contradicting the group's original story."
+    ],
+    [
+     37,
+     "Dies during the confrontation with the mercenaries."
+    ]
+   ],
+   "main": false,
+   "dead": 37
+  },
+  {
+   "id": "theo",
+   "name": "Theo",
+   "role": "Veteran union enforcer",
+   "from": 16,
+   "facts": [
+    [
+     16,
+     "Is an older member of the Hardie Boys."
+    ],
+    [
+     16,
+     "Previously led the group before Titus assumed leadership."
+    ],
+    [
+     16,
+     "Rarely contributes to the detectives' interrogation."
+    ],
+    [
+     37,
+     "Is killed during the mercenary tribunal."
+    ]
+   ],
+   "main": false,
+   "dead": 37
+  },
+  {
+   "id": "alain",
+   "name": "Alain",
+   "role": "Hardie Boys member",
+   "from": 16,
+   "facts": [
+    [
+     16,
+     "Belongs to Titus Hardie's group of union enforcers."
+    ],
+    [
+     16,
+     "Supports the group's initial explanation of the lynching."
+    ],
+    [
+     16,
+     "Participates in the collective interrogation at the Whirling-in-Rags."
+    ],
+    [
+     37,
+     "Can survive or die during the mercenary tribunal."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "eugene",
+   "name": "Eugene",
+   "role": "Hardie Boys member",
+   "from": 16,
+   "facts": [
+    [
+     16,
+     "Belongs to the Hardie Boys."
+    ],
+    [
+     16,
+     "Supports Titus during the police interrogation."
+    ],
+    [
+     16,
+     "Participates in the group's local enforcement activities."
+    ],
+    [
+     37,
+     "Can survive or die during the confrontation with the mercenaries."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "shanky",
+   "name": "Shanky",
+   "role": "Hardie Boys member",
+   "from": 16,
+   "facts": [
+    [
+     16,
+     "Belongs to the Hardie Boys."
+    ],
+    [
+     16,
+     "Participates in the group's collective account of the lynching."
+    ],
+    [
+     16,
+     "Frequently responds with hostility during police questioning."
+    ],
+    [
+     37,
+     "His fate during the mercenary tribunal depends on the confrontation's outcome."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "smoker",
+   "name": "The Smoker on the Balcony",
+   "role": "Apartment resident",
+   "from": 17,
+   "facts": [
+    [
+     17,
+     "Is encountered on a balcony at the Capeside Apartments."
+    ],
+    [
+     17,
+     "Lives near the location where the corpse was discovered."
+    ],
+    [
+     17,
+     "Is acquainted with a man known as the Sunday Friend."
+    ],
+    [
+     18,
+     "Can direct the investigation toward another witness."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "sunday-friend",
+   "name": "The Sunday Friend",
+   "role": "International official",
+   "from": 18,
+   "facts": [
+    [
+     18,
+     "Is personally acquainted with the smoker."
+    ],
+    [
+     18,
+     "Works within an international administrative organization."
+    ],
+    [
+     18,
+     "Was present near the crime scene when the body was suspended."
+    ],
+    [
+     18,
+     "Provides information about the apparent number of participants."
+    ],
+    [
+     18,
+     "Describes the incident as unusually quiet."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "alice",
+   "name": "Alice DeMettrie",
+   "role": "RCM radio operator",
+   "from": 19,
+   "facts": [
+    [
+     19,
+     "Communicates with the detectives through Kim's motor carriage radio."
+    ],
+    [
+     19,
+     "Provides assistance with official police information requests."
+    ],
+    [
+     19,
+     "Helps investigate the identifying number recorded on the victim's armour."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "ruby",
+   "name": "Ruby",
+   "role": "Union associate",
+   "from": 24,
+   "facts": [
+    [
+     24,
+     "Is identified as someone connected to the staged lynching."
+    ],
+    [
+     25,
+     "Was acquainted with Klaasje before the murder."
+    ],
+    [
+     25,
+     "Helped organize the concealment of the mercenary's death."
+    ],
+    [
+     26,
+     "Has disappeared from her usual locations in Martinaise."
+    ],
+    [
+     31,
+     "Previously rented accommodation in the fishing village."
+    ],
+    [
+     36,
+     "Has constructed a device that produces disruptive effects associated with the Pale."
+    ],
+    [
+     36,
+     "Claims that Klaasje was responsible for initiating the cover-up."
+    ],
+    [
+     36,
+     "Can escape or die during the confrontation beneath the Feld building."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "lilienne",
+   "name": "Lilienne Carter",
+   "role": "Fishing village resident",
+   "from": 29,
+   "facts": [
+    [
+     29,
+     "Lives on the western coast of Martinaise."
+    ],
+    [
+     31,
+     "Works in the local fishing community."
+    ],
+    [
+     31,
+     "Is raising children following the death of her husband."
+    ],
+    [
+     31,
+     "Possesses information about people staying in the village."
+    ],
+    [
+     39,
+     "Provides a boat that allows the detective to reach the island."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "isobel",
+   "name": "Isobel",
+   "role": "Fishing village resident",
+   "from": 31,
+   "facts": [
+    [
+     31,
+     "Lives in the fishing village west of central Martinaise."
+    ],
+    [
+     31,
+     "Provides information about Ruby's recent accommodation."
+    ],
+    [
+     31,
+     "Can offer the detective a place to stay."
+    ],
+    [
+     31,
+     "Has lived through significant changes in the local community."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "lena",
+   "name": "Lena",
+   "role": "Cryptozoology enthusiast",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Can be encountered inside the Whirling-in-Rags."
+    ],
+    [
+     1,
+     "Uses a wheelchair."
+    ],
+    [
+     32,
+     "Is married to the cryptozoologist Morell."
+    ],
+    [
+     32,
+     "Believes in the existence of the Insulindian Phasmid."
+    ],
+    [
+     32,
+     "Has supported Morell's long-running search for the creature."
+    ],
+    [
+     46,
+     "Her belief in the creature's existence is vindicated by the island discovery."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "morell",
+   "name": "Morell",
+   "role": "Cryptozoologist",
+   "from": 32,
+   "facts": [
+    [
+     32,
+     "Investigates reports of creatures whose existence has not been scientifically established."
+    ],
+    [
+     32,
+     "Is married to Lena."
+    ],
+    [
+     32,
+     "Searches the coastal reeds for the Insulindian Phasmid."
+    ],
+    [
+     32,
+     "Works with an associate named Gary."
+    ],
+    [
+     33,
+     "Uses traps containing insects to attract the suspected creature."
+    ],
+    [
+     46,
+     "The creature he has been searching for is discovered by the detective."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "gary",
+   "name": "Gary",
+   "role": "Cryptozoologist's associate",
+   "from": 32,
+   "facts": [
+    [
+     32,
+     "Accompanies Morell during his investigations along the coast."
+    ],
+    [
+     32,
+     "Holds reactionary political beliefs."
+    ],
+    [
+     32,
+     "Has access to an apartment in Martinaise."
+    ],
+    [
+     32,
+     "Can be questioned about his activities and possessions during the murder investigation."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "scab-leader",
+   "name": "Scab Leader",
+   "role": "Strikebreaker",
+   "from": 7,
+   "facts": [
+    [
+     7,
+     "Is present among the strikebreakers outside the harbor."
+    ],
+    [
+     7,
+     "Publicly opposes the Dockworkers' Union's control of the harbor entrance."
+    ],
+    [
+     37,
+     "Is revealed to be Raul Kortenaer, a Krenel mercenary."
+    ],
+    [
+     37,
+     "Previously served alongside Ellis Kortenaer."
+    ],
+    [
+     37,
+     "Seeks retaliation against the Hardie Boys for Ellis's death."
+    ],
+    [
+     37,
+     "Can be killed or incapacitated during the tribunal."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "rename": [
+    [
+     37,
+     "Raul Kortenaer"
+    ]
+   ]
+  },
+  {
+   "id": "ruud",
+   "name": "Ruud Hoenkloewen",
+   "role": "Krenel mercenary",
+   "from": 37,
+   "facts": [
+    [
+     37,
+     "Serves in the same mercenary unit as Raul Kortenaer."
+    ],
+    [
+     37,
+     "Previously served alongside the dead mercenary."
+    ],
+    [
+     37,
+     "Participates in the tribunal against the Hardie Boys."
+    ],
+    [
+     37,
+     "His fate depends on the outcome of the confrontation."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "de-paule",
+   "name": "Phillis de Paule",
+   "role": "Krenel mercenary",
+   "from": 37,
+   "facts": [
+    [
+     37,
+     "Belongs to the mercenary unit associated with Ellis Kortenaer."
+    ],
+    [
+     37,
+     "Participates in the confrontation outside the Whirling-in-Rags."
+    ],
+    [
+     37,
+     "Supports Raul Kortenaer's attempt to retaliate against the Hardie Boys."
+    ],
+    [
+     37,
+     "Kills Glen during the tribunal."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "jean",
+   "name": "Man with Sunglasses",
+   "role": "Mysterious observer",
+   "from": 31,
+   "facts": [
+    [
+     31,
+     "Can be encountered inside the Whirling-in-Rags after several days."
+    ],
+    [
+     31,
+     "Appears familiar with the detective despite his unusual presentation."
+    ],
+    [
+     47,
+     "Is revealed to be Jean Vicquemare, an RCM officer from Precinct 41."
+    ],
+    [
+     47,
+     "Has been the detective's regular police partner."
+    ],
+    [
+     47,
+     "Has become frustrated by the detective's previous behavior."
+    ],
+    [
+     47,
+     "Participates in deciding whether the detective can return to police work."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "rename": [
+    [
+     47,
+     "Jean Vicquemare"
+    ]
+   ]
+  },
+  {
+   "id": "judit",
+   "name": "Horse-Faced Woman",
+   "role": "Mysterious observer",
+   "from": 31,
+   "facts": [
+    [
+     31,
+     "Can be encountered alongside the man wearing sunglasses."
+    ],
+    [
+     31,
+     "Appears to recognize the detective."
+    ],
+    [
+     47,
+     "Is identified as Patrol Officer Judit Minot."
+    ],
+    [
+     47,
+     "Serves with the detective's colleagues at Precinct 41."
+    ],
+    [
+     47,
+     "Participates in the final discussion concerning the detective's future."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [
+    [
+     47,
+     "Judit Minot"
+    ]
+   ]
+  },
+  {
+   "id": "trant",
+   "name": "Trant Heidelstam",
+   "role": "Knowledgeable civilian",
+   "from": 31,
+   "facts": [
+    [
+     31,
+     "Can be encountered near the Feld building with his son."
+    ],
+    [
+     31,
+     "Possesses detailed knowledge of local history and technology."
+    ],
+    [
+     47,
+     "Works as a special consultant associated with Precinct 41."
+    ],
+    [
+     47,
+     "Participates in the assessment of the detective's psychological condition."
+    ],
+    [
+     47,
+     "Offers interpretations of the detective's recent behavior and memory loss."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "dora",
+   "name": "Dolores Dei",
+   "role": "Figure from memories",
+   "from": 42,
+   "facts": [
+    [
+     42,
+     "Appears in a dream experienced by the detective on the island."
+    ],
+    [
+     42,
+     "Represents the detective's former romantic partner within the dream."
+    ],
+    [
+     42,
+     "Is associated with his unresolved feelings about their separation."
+    ],
+    [
+     42,
+     "The detective's memories connect the figure to a woman named Dora Ingerlund."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "rename": [
+    [
+     42,
+     "Dora Ingerlund"
+    ]
+   ]
+  },
+  {
+   "id": "deserter",
+   "name": "The Deserter",
+   "role": "Former revolutionary soldier",
+   "from": 43,
+   "facts": [
+    [
+     43,
+     "Is identified as Iosef Lilianovich Dros."
+    ],
+    [
+     43,
+     "Has lived in isolation within the former military installation on the island."
+    ],
+    [
+     43,
+     "Previously served the revolutionary Commune of Revachol."
+    ],
+    [
+     43,
+     "Possesses a rifle connected to the murder investigation."
+    ],
+    [
+     44,
+     "Can confess to shooting Ellis Kortenaer."
+    ],
+    [
+     45,
+     "Has observed Klaasje from the island and developed a fixation on her."
+    ],
+    [
+     45,
+     "Retains intense resentment toward the political order established after the revolution."
+    ],
+    [
+     46,
+     "Becomes unresponsive following the appearance of the unusual insect."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "rename": [
+    [
+     43,
+     "Iosef Lilianovich Dros"
+    ]
+   ]
+  },
+  {
+   "id": "phasmid",
+   "name": "Insulindian Phasmid",
+   "role": "Elusive insect",
+   "from": 32,
+   "facts": [
+    [
+     32,
+     "Is the subject of Morell and Lena's cryptozoological investigations."
+    ],
+    [
+     32,
+     "Is believed to inhabit areas containing coastal reeds."
+    ],
+    [
+     33,
+     "Has not been conclusively documented by the researchers."
+    ],
+    [
+     46,
+     "Is discovered alive near the Deserter's dwelling."
+    ],
+    [
+     46,
+     "Possesses extraordinary camouflage that allows it to remain undetected."
+    ],
+    [
+     46,
+     "Can communicate with the detective through an unusual subjective experience."
+    ],
+    [
+     46,
+     "May have influenced the Deserter's neurological condition through prolonged chemical exposure."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  }
+ ],
+ "links": [
+  [
+   "detective",
+   "kim",
+   1
+  ],
+  [
+   "detective",
+   "garte",
+   1
+  ],
+  [
+   "detective",
+   "klaasje",
+   1
+  ],
+  [
+   "detective",
+   "lena",
+   1
+  ],
+  [
+   "garte",
+   "klaasje",
+   1
+  ],
+  [
+   "detective",
+   "hanged-man",
+   3
+  ],
+  [
+   "detective",
+   "cuno",
+   3
+  ],
+  [
+   "detective",
+   "cunoesse",
+   3
+  ],
+  [
+   "kim",
+   "hanged-man",
+   3
+  ],
+  [
+   "kim",
+   "cuno",
+   3
+  ],
+  [
+   "cuno",
+   "cunoesse",
+   3
+  ],
+  [
+   "cuno",
+   "hanged-man",
+   3
+  ],
+  [
+   "cunoesse",
+   "hanged-man",
+   3
+  ],
+  [
+   "detective",
+   "evrart",
+   7
+  ],
+  [
+   "detective",
+   "measurehead",
+   7
+  ],
+  [
+   "detective",
+   "scab-leader",
+   7
+  ],
+  [
+   "evrart",
+   "measurehead",
+   7
+  ],
+  [
+   "evrart",
+   "scab-leader",
+   7
+  ],
+  [
+   "measurehead",
+   "scab-leader",
+   7
+  ],
+  [
+   "evrart",
+   "hanged-man",
+   7
+  ],
+  [
+   "measurehead",
+   "hanged-man",
+   8
+  ],
+  [
+   "detective",
+   "joyce",
+   13
+  ],
+  [
+   "kim",
+   "joyce",
+   13
+  ],
+  [
+   "joyce",
+   "evrart",
+   13
+  ],
+  [
+   "joyce",
+   "measurehead",
+   13
+  ],
+  [
+   "joyce",
+   "hanged-man",
+   14
+  ],
+  [
+   "detective",
+   "titus",
+   16
+  ],
+  [
+   "detective",
+   "elizabeth",
+   16
+  ],
+  [
+   "kim",
+   "titus",
+   16
+  ],
+  [
+   "kim",
+   "elizabeth",
+   16
+  ],
+  [
+   "evrart",
+   "titus",
+   16
+  ],
+  [
+   "evrart",
+   "elizabeth",
+   16
+  ],
+  [
+   "titus",
+   "elizabeth",
+   16
+  ],
+  [
+   "titus",
+   "garte",
+   16
+  ],
+  [
+   "titus",
+   "hanged-man",
+   16
+  ],
+  [
+   "titus",
+   "glen",
+   16
+  ],
+  [
+   "titus",
+   "angus",
+   16
+  ],
+  [
+   "titus",
+   "theo",
+   16
+  ],
+  [
+   "titus",
+   "alain",
+   16
+  ],
+  [
+   "titus",
+   "eugene",
+   16
+  ],
+  [
+   "titus",
+   "shanky",
+   16
+  ],
+  [
+   "elizabeth",
+   "glen",
+   16
+  ],
+  [
+   "elizabeth",
+   "angus",
+   16
+  ],
+  [
+   "elizabeth",
+   "theo",
+   16
+  ],
+  [
+   "elizabeth",
+   "alain",
+   16
+  ],
+  [
+   "elizabeth",
+   "eugene",
+   16
+  ],
+  [
+   "elizabeth",
+   "shanky",
+   16
+  ],
+  [
+   "glen",
+   "hanged-man",
+   16
+  ],
+  [
+   "angus",
+   "hanged-man",
+   16
+  ],
+  [
+   "theo",
+   "hanged-man",
+   16
+  ],
+  [
+   "alain",
+   "hanged-man",
+   16
+  ],
+  [
+   "eugene",
+   "hanged-man",
+   16
+  ],
+  [
+   "shanky",
+   "hanged-man",
+   16
+  ],
+  [
+   "detective",
+   "smoker",
+   17
+  ],
+  [
+   "detective",
+   "sunday-friend",
+   18
+  ],
+  [
+   "smoker",
+   "sunday-friend",
+   18
+  ],
+  [
+   "sunday-friend",
+   "hanged-man",
+   18
+  ],
+  [
+   "detective",
+   "alice",
+   19
+  ],
+  [
+   "kim",
+   "alice",
+   19
+  ],
+  [
+   "alice",
+   "hanged-man",
+   19
+  ],
+  [
+   "titus",
+   "klaasje",
+   21
+  ],
+  [
+   "klaasje",
+   "hanged-man",
+   22
+  ],
+  [
+   "titus",
+   "ruby",
+   24
+  ],
+  [
+   "ruby",
+   "hanged-man",
+   24
+  ],
+  [
+   "ruby",
+   "klaasje",
+   25
+  ],
+  [
+   "ruby",
+   "glen",
+   26
+  ],
+  [
+   "ruby",
+   "angus",
+   26
+  ],
+  [
+   "detective",
+   "lilienne",
+   29
+  ],
+  [
+   "detective",
+   "isobel",
+   31
+  ],
+  [
+   "detective",
+   "jean",
+   31
+  ],
+  [
+   "detective",
+   "judit",
+   31
+  ],
+  [
+   "detective",
+   "trant",
+   31
+  ],
+  [
+   "jean",
+   "judit",
+   31
+  ],
+  [
+   "lilienne",
+   "isobel",
+   31
+  ],
+  [
+   "ruby",
+   "isobel",
+   31
+  ],
+  [
+   "detective",
+   "morell",
+   32
+  ],
+  [
+   "detective",
+   "gary",
+   32
+  ],
+  [
+   "lena",
+   "morell",
+   32
+  ],
+  [
+   "morell",
+   "gary",
+   32
+  ],
+  [
+   "lena",
+   "phasmid",
+   32
+  ],
+  [
+   "morell",
+   "phasmid",
+   32
+  ],
+  [
+   "gary",
+   "phasmid",
+   32
+  ],
+  [
+   "cuno",
+   "morell",
+   34
+  ],
+  [
+   "kim",
+   "klaasje",
+   35
+  ],
+  [
+   "detective",
+   "ruby",
+   36
+  ],
+  [
+   "kim",
+   "ruby",
+   36
+  ],
+  [
+   "detective",
+   "ruud",
+   37
+  ],
+  [
+   "detective",
+   "de-paule",
+   37
+  ],
+  [
+   "scab-leader",
+   "hanged-man",
+   37
+  ],
+  [
+   "ruud",
+   "hanged-man",
+   37
+  ],
+  [
+   "de-paule",
+   "hanged-man",
+   37
+  ],
+  [
+   "scab-leader",
+   "ruud",
+   37
+  ],
+  [
+   "scab-leader",
+   "de-paule",
+   37
+  ],
+  [
+   "ruud",
+   "de-paule",
+   37
+  ],
+  [
+   "titus",
+   "scab-leader",
+   37
+  ],
+  [
+   "titus",
+   "ruud",
+   37
+  ],
+  [
+   "titus",
+   "de-paule",
+   37
+  ],
+  [
+   "kim",
+   "scab-leader",
+   37
+  ],
+  [
+   "kim",
+   "ruud",
+   37
+  ],
+  [
+   "kim",
+   "de-paule",
+   37
+  ],
+  [
+   "glen",
+   "de-paule",
+   37
+  ],
+  [
+   "detective",
+   "dora",
+   42
+  ],
+  [
+   "detective",
+   "deserter",
+   43
+  ],
+  [
+   "deserter",
+   "hanged-man",
+   44
+  ],
+  [
+   "deserter",
+   "klaasje",
+   45
+  ],
+  [
+   "detective",
+   "phasmid",
+   46
+  ],
+  [
+   "deserter",
+   "phasmid",
+   46
+  ],
+  [
+   "jean",
+   "trant",
+   47
+  ],
+  [
+   "judit",
+   "trant",
+   47
+  ],
+  [
+   "jean",
+   "kim",
+   47
+  ],
+  [
+   "judit",
+   "kim",
+   47
+  ],
+  [
+   "trant",
+   "kim",
+   47
+  ]
+ ],
+ "couples": [
+  [
+   "lena",
+   "morell",
+   32,
+   null
+  ]
+ ],
+ "kids": []
+}

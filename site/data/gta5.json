@@ -1,0 +1,3686 @@
+{
+ "id": "gta5",
+ "title": "Grand Theft Auto V",
+ "type": "game",
+ "unit": "Mission",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "Prologue",
+   "text": "A robbery in Ludendorff ends disastrously for Michael, Trevor and Brad. Trevor escapes after Michael and Brad are wounded, and a subsequent funeral suggests that Michael has died.",
+   "kw": [
+    "North Yankton",
+    "Ludendorff",
+    "Michael",
+    "Trevor",
+    "Brad",
+    "Robbery",
+    "Funeral"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "Franklin and Lamar",
+   "text": "Franklin Clinton and Lamar Davis recover two expensive cars while working for a Los Santos dealership. Their activities introduce Franklin's dissatisfaction with his current circumstances and his ambition to find better opportunities.",
+   "kw": [
+    "Franklin",
+    "Lamar",
+    "Simeon",
+    "Los Santos",
+    "Repossession",
+    "Dealership"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "Repossession",
+   "text": "Simeon sends Franklin and Lamar to recover a motorcycle from a customer. The assignment becomes a confrontation with gang members, after which Lamar decides to keep the motorcycle.",
+   "kw": [
+    "Franklin",
+    "Lamar",
+    "Simeon",
+    "Vagos",
+    "Motorcycle",
+    "Vespucci"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "Complications",
+   "text": "Franklin attempts to recover a vehicle belonging to Michael's son Jimmy. Michael intervenes and forces Franklin to confront Simeon, ending Franklin's employment at the dealership.",
+   "kw": [
+    "Franklin",
+    "Michael",
+    "Jimmy",
+    "Simeon",
+    "Rockford Hills",
+    "Dealership"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "Father/Son",
+   "text": "Jimmy contacts Michael after becoming trapped aboard the family's stolen yacht. Franklin helps Michael recover Jimmy, although they are unable to save the boat.",
+   "kw": [
+    "Michael",
+    "Franklin",
+    "Jimmy",
+    "Yacht",
+    "Family",
+    "Highway"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "Pulling Favors",
+   "text": "Franklin reluctantly agrees to help his acquaintance Tonya with a towing assignment. The encounter illustrates the obligations and relationships Franklin is attempting to leave behind.",
+   "kw": [
+    "Franklin",
+    "Tonya",
+    "JB",
+    "Tow truck",
+    "South Los Santos"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "Chop",
+   "text": "Lamar persuades Franklin to participate in an attempted kidnapping involving a rival gang member. Their plan fails after Lamar compromises the group's anonymity, forcing Franklin to release the captive.",
+   "kw": [
+    "Franklin",
+    "Lamar",
+    "Chop",
+    "D",
+    "Ballas",
+    "Kidnapping"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "Marriage Counseling",
+   "text": "Michael discovers Amanda with her tennis instructor and pursues the man with Franklin's assistance. Their destructive retaliation damages a property belonging to the family of criminal businessman Martin Madrazo, leaving Michael with a substantial debt.",
+   "kw": [
+    "Michael",
+    "Amanda",
+    "Franklin",
+    "Kyle Chavis",
+    "Martin Madrazo",
+    "Debt"
+   ]
+  },
+  {
+   "ch": 9,
+   "title": "Daddy's Little Girl",
+   "text": "Michael attempts to spend time with Jimmy at the beach but learns that Tracey is aboard a yacht with entertainment industry figures. His intervention creates another confrontation within the family.",
+   "kw": [
+    "Michael",
+    "Jimmy",
+    "Tracey",
+    "Vespucci Beach",
+    "Yacht",
+    "Family"
+   ]
+  },
+  {
+   "ch": 10,
+   "title": "Friend Request",
+   "text": "Michael reconnects with Lester Crest while seeking a means of obtaining money. Lester assigns him an operation against technology entrepreneur Jay Norris, whose subsequent death demonstrates Lester's continuing involvement in criminal activities.",
+   "kw": [
+    "Michael",
+    "Lester",
+    "Lifeinvader",
+    "Jay Norris",
+    "Technology",
+    "Television"
+   ]
+  },
+  {
+   "ch": 11,
+   "title": "The Long Stretch",
+   "text": "Franklin and Lamar accompany the recently released Stretch to a meeting involving a drug transaction. The encounter becomes an ambush, increasing Franklin's distrust of his older acquaintance.",
+   "kw": [
+    "Franklin",
+    "Lamar",
+    "Stretch",
+    "D",
+    "Ballas",
+    "Ambush"
+   ]
+  },
+  {
+   "ch": 12,
+   "title": "The Good Husband",
+   "text": "In an optional family mission, Amanda asks Michael for assistance after being detained over an alleged theft. Michael can intervene and help her return home.",
+   "kw": [
+    "Michael",
+    "Amanda",
+    "Police",
+    "Shopping",
+    "Family"
+   ]
+  },
+  {
+   "ch": 13,
+   "title": "Casing the Jewel Store",
+   "text": "Michael and Lester investigate the Vangelico jewelry store as a possible source of money to repay Madrazo. They discuss potential approaches and select additional people to participate in the robbery.",
+   "kw": [
+    "Michael",
+    "Lester",
+    "Vangelico",
+    "Rockford Hills",
+    "Heist planning",
+    "Crew"
+   ]
+  },
+  {
+   "ch": 14,
+   "title": "Carbine Rifles",
+   "text": "If the direct approach is selected, Michael obtains equipment required for the jewelry store operation. The assignment completes a major preparation for that version of the robbery.",
+   "kw": [
+    "Michael",
+    "Lester",
+    "Equipment",
+    "Vangelico",
+    "Loud approach"
+   ]
+  },
+  {
+   "ch": 15,
+   "title": "Bugstars Equipment",
+   "text": "If the disguised approach is selected, Michael obtains a vehicle associated with a pest-control company. The preparation supports the alternative plan for entering the jewelry store.",
+   "kw": [
+    "Michael",
+    "Bugstars",
+    "Vangelico",
+    "Vehicle",
+    "Smart approach"
+   ]
+  },
+  {
+   "ch": 16,
+   "title": "BZ Gas Grenades",
+   "text": "The disguised jewelry store approach requires an additional piece of specialized equipment. Michael obtains it before the crew begins the operation.",
+   "kw": [
+    "Michael",
+    "Lester",
+    "Vangelico",
+    "Equipment",
+    "Smart approach"
+   ]
+  },
+  {
+   "ch": 17,
+   "title": "The Jewel Store Job",
+   "text": "Michael, Franklin and their recruited associates rob Vangelico using the selected approach. News coverage of the robbery attracts the attention of someone familiar with Michael's previous criminal career.",
+   "kw": [
+    "Michael",
+    "Franklin",
+    "Lester",
+    "Vangelico",
+    "Jewelry",
+    "Heist",
+    "News"
+   ]
+  },
+  {
+   "ch": 18,
+   "title": "Mr. Philips",
+   "text": "Trevor Philips is revealed to be living in Blaine County, where he recognizes a detail from the jewelry robbery news report. After killing Johnny Klebitz, Trevor confronts members of the Lost Motorcycle Club while considering whether Michael survived Ludendorff.",
+   "kw": [
+    "Trevor",
+    "Johnny Klebitz",
+    "Ashley Butler",
+    "Lost MC",
+    "Ron",
+    "Wade",
+    "Sandy Shores"
+   ]
+  },
+  {
+   "ch": 19,
+   "title": "Trevor Philips Industries",
+   "text": "Trevor attempts to establish a business relationship with representatives of a Chinese criminal organization. An attack by a rival gang threatens his operation and complicates the proposed arrangement.",
+   "kw": [
+    "Trevor",
+    "Chef",
+    "Tao Cheng",
+    "Translator",
+    "Aztecas",
+    "Methamphetamine"
+   ]
+  },
+  {
+   "ch": 20,
+   "title": "Nervous Ron",
+   "text": "Trevor and Ron undertake an operation involving aircraft and cargo controlled by their rivals. Their activities expand Trevor's business interests around the Sandy Shores airfield.",
+   "kw": [
+    "Trevor",
+    "Ron",
+    "Lost MC",
+    "Airfield",
+    "Aircraft",
+    "Cargo"
+   ]
+  },
+  {
+   "ch": 21,
+   "title": "Crystal Maze",
+   "text": "Trevor learns that the Cheng family's representatives are considering a deal with the O'Neil brothers instead of him. He responds by attacking the competing operation, creating a lasting conflict with the family.",
+   "kw": [
+    "Trevor",
+    "O'Neil brothers",
+    "Tao Cheng",
+    "Elwood O'Neil",
+    "Competition",
+    "Grapeseed"
+   ]
+  },
+  {
+   "ch": 22,
+   "title": "Friends Reunited",
+   "text": "Wade obtains information about Michael's whereabouts, prompting Trevor to leave Blaine County. They travel to Los Santos and establish temporary accommodation with Wade's cousin Floyd.",
+   "kw": [
+    "Trevor",
+    "Wade",
+    "Michael",
+    "Floyd",
+    "Los Santos",
+    "Vespucci"
+   ]
+  },
+  {
+   "ch": 23,
+   "title": "Fame or Shame",
+   "text": "Trevor confronts Michael at his home, confirming that his former partner survived the Ludendorff robbery. The reunion is interrupted when they learn that Tracey is auditioning for a television talent show hosted by Lazlow Jones.",
+   "kw": [
+    "Trevor",
+    "Michael",
+    "Tracey",
+    "Lazlow",
+    "Fame or Shame",
+    "Reunion"
+   ]
+  },
+  {
+   "ch": 24,
+   "title": "Dead Man Walking",
+   "text": "FIB agent Dave Norton demands Michael's assistance with an investigation involving Ferdinand Kerimov. Michael discovers that the man believed to be dead is actually alive and being held elsewhere.",
+   "kw": [
+    "Michael",
+    "Dave Norton",
+    "Ferdinand Kerimov",
+    "FIB",
+    "IAA",
+    "Morgue"
+   ]
+  },
+  {
+   "ch": 25,
+   "title": "Three's Company",
+   "text": "Dave introduces Michael to his superior Steve Haines, who requires assistance with recovering Kerimov from the IAA. Michael recruits Franklin and Trevor, bringing the three protagonists together for a government-directed operation.",
+   "kw": [
+    "Michael",
+    "Franklin",
+    "Trevor",
+    "Steve Haines",
+    "Dave Norton",
+    "Kerimov",
+    "IAA"
+   ]
+  },
+  {
+   "ch": 26,
+   "title": "By the Book",
+   "text": "Steve Haines uses Trevor and Michael to extract information from Kerimov and eliminate a suspected target. Trevor ultimately disregards the instructions concerning Kerimov's fate and allows him to leave.",
+   "kw": [
+    "Trevor",
+    "Michael",
+    "Steve Haines",
+    "Dave Norton",
+    "Kerimov",
+    "FIB"
+   ]
+  },
+  {
+   "ch": 27,
+   "title": "Hood Safari",
+   "text": "Franklin and Lamar return to their old neighborhood with Trevor for another proposed drug transaction. The deal becomes a confrontation with rival gang members, forcing the group to escape.",
+   "kw": [
+    "Franklin",
+    "Lamar",
+    "Trevor",
+    "Grove Street",
+    "Ballas",
+    "Drug deal"
+   ]
+  },
+  {
+   "ch": 28,
+   "title": "Did Somebody Say Yoga?",
+   "text": "Michael's attempt to participate in a yoga session with Amanda and her instructor ends in another argument. Following an unsettling experience involving Jimmy, Michael returns home to discover that his family has left.",
+   "kw": [
+    "Michael",
+    "Amanda",
+    "Fabien",
+    "Jimmy",
+    "Yoga",
+    "Family separation"
+   ]
+  },
+  {
+   "ch": 29,
+   "title": "Scouting the Port",
+   "text": "Trevor uses Floyd's employment at the Los Santos docks to investigate Merryweather's activities. His observations lead him to propose an operation against valuable government-related cargo.",
+   "kw": [
+    "Trevor",
+    "Floyd",
+    "Wade",
+    "Merryweather",
+    "Port of Los Santos",
+    "Cargo"
+   ]
+  },
+  {
+   "ch": 30,
+   "title": "Minisub",
+   "text": "Trevor obtains a small submersible required for his proposed maritime operation. The acquisition prepares the crew for either version of the Merryweather job.",
+   "kw": [
+    "Trevor",
+    "Submersible",
+    "Merryweather",
+    "Port",
+    "Heist preparation"
+   ]
+  },
+  {
+   "ch": 31,
+   "title": "Cargobob",
+   "text": "The offshore approach requires additional transportation equipment for the maritime operation. Trevor obtains a military helicopter before proceeding with the selected plan.",
+   "kw": [
+    "Trevor",
+    "Cargobob",
+    "Merryweather",
+    "Offshore approach",
+    "Helicopter"
+   ]
+  },
+  {
+   "ch": 32,
+   "title": "The Merryweather Heist",
+   "text": "Trevor recruits Michael and Franklin to recover a mysterious device protected by Merryweather. Lester identifies the stolen object as dangerous government property, forcing the crew to return it without receiving a financial reward.",
+   "kw": [
+    "Trevor",
+    "Michael",
+    "Franklin",
+    "Lester",
+    "Merryweather",
+    "Prototype",
+    "Heist"
+   ]
+  },
+  {
+   "ch": 33,
+   "title": "The Hotel Assassination",
+   "text": "Lester employs Franklin to eliminate pharmaceutical executive Brett Lowrey as part of a financial scheme. Completing the assignment also contributes to Franklin's improved financial position and his relocation to a new home.",
+   "kw": [
+    "Franklin",
+    "Lester",
+    "Brett Lowrey",
+    "Bilkinton",
+    "Hotel",
+    "Stock market"
+   ]
+  },
+  {
+   "ch": 34,
+   "title": "Blitz Play: Planning",
+   "text": "Steve Haines and Dave Norton commission another unauthorized operation involving funds associated with the IAA. Michael, Franklin and Trevor agree to undertake the assignment while making the necessary preparations.",
+   "kw": [
+    "Steve Haines",
+    "Dave Norton",
+    "Michael",
+    "Franklin",
+    "Trevor",
+    "FIB"
+   ]
+  },
+  {
+   "ch": 35,
+   "title": "Boiler Suits",
+   "text": "The crew obtains clothing required for the upcoming operation. The purchase forms part of the preparations demanded by their government contacts.",
+   "kw": [
+    "Boiler suits",
+    "Michael",
+    "Franklin",
+    "Trevor",
+    "Preparation"
+   ]
+  },
+  {
+   "ch": 36,
+   "title": "Masks",
+   "text": "The protagonists obtain disguises for their next assignment. Their preparations continue as the FIB-directed operation approaches.",
+   "kw": [
+    "Masks",
+    "Disguises",
+    "Franklin",
+    "Michael",
+    "Trevor"
+   ]
+  },
+  {
+   "ch": 37,
+   "title": "Trash Truck",
+   "text": "The crew acquires a municipal vehicle required by Michael's proposed operation. Its recovery completes another preparation objective.",
+   "kw": [
+    "Trash truck",
+    "Vehicle",
+    "Los Santos",
+    "FIB",
+    "Preparation"
+   ]
+  },
+  {
+   "ch": 38,
+   "title": "Tow Truck",
+   "text": "A second specialized vehicle is obtained for the upcoming government-directed robbery. The protagonists continue assembling the resources required by their plan.",
+   "kw": [
+    "Tow truck",
+    "Vehicle",
+    "Preparation",
+    "Los Santos",
+    "Blitz Play"
+   ]
+  },
+  {
+   "ch": 39,
+   "title": "Getaway Vehicle: Blitz Play",
+   "text": "The crew secures transportation for leaving the upcoming operation. With the principal resources assembled, the protagonists can proceed with the assignment.",
+   "kw": [
+    "Getaway vehicle",
+    "Preparation",
+    "Michael",
+    "Franklin",
+    "Trevor"
+   ]
+  },
+  {
+   "ch": 40,
+   "title": "Blitz Play",
+   "text": "Michael, Franklin and Trevor carry out the robbery demanded by their FIB contacts. Michael subsequently delivers the recovered material to Devin Weston, opening a new series of lucrative but questionable assignments.",
+   "kw": [
+    "Michael",
+    "Franklin",
+    "Trevor",
+    "Devin Weston",
+    "FIB",
+    "IAA",
+    "Armored vehicle"
+   ]
+  },
+  {
+   "ch": 41,
+   "title": "I Fought the Law...",
+   "text": "Devin Weston commissions the protagonists to recover two exceptionally valuable sports cars. The assignment introduces the group's continuing work for Devin and his associate Molly Schultz.",
+   "kw": [
+    "Devin Weston",
+    "Molly Schultz",
+    "Franklin",
+    "Michael",
+    "Trevor",
+    "Sports cars"
+   ]
+  },
+  {
+   "ch": 42,
+   "title": "Eye in the Sky",
+   "text": "Trevor and Franklin cooperate to locate a rare automobile for Devin Weston. Their investigation leads them to its owner, Chad Mulligan, and another vehicle is added to Devin's collection.",
+   "kw": [
+    "Trevor",
+    "Franklin",
+    "Devin",
+    "Chad Mulligan",
+    "Z-Type",
+    "Vehicle"
+   ]
+  },
+  {
+   "ch": 43,
+   "title": "Mr. Richards",
+   "text": "Michael meets film producer Solomon Richards, who is struggling with difficulties involving an actor and a director. Michael resolves the dispute and begins developing a relationship with the film industry.",
+   "kw": [
+    "Michael",
+    "Solomon Richards",
+    "Rocco Pelosi",
+    "Milton McIlroy",
+    "Anton Beaudelaire",
+    "Richards Majestic"
+   ]
+  },
+  {
+   "ch": 44,
+   "title": "Caida Libre",
+   "text": "Martin Madrazo employs Michael and Trevor to recover sensitive material carried by his cousin Javier. Trevor's subsequent dispute with Martin escalates when he abducts Martin's wife Patricia, forcing Michael and Trevor to leave Los Santos temporarily.",
+   "kw": [
+    "Michael",
+    "Trevor",
+    "Martin Madrazo",
+    "Patricia",
+    "Javier",
+    "Blaine County"
+   ]
+  },
+  {
+   "ch": 45,
+   "title": "Deep Inside",
+   "text": "Franklin obtains another rare automobile for Devin Weston's collection from a film studio. The assignment further connects Devin's business activities with the entertainment industry.",
+   "kw": [
+    "Franklin",
+    "Devin",
+    "JB 700",
+    "Film studio",
+    "Vehicle"
+   ]
+  },
+  {
+   "ch": 46,
+   "title": "Minor Turbulence",
+   "text": "Trevor attempts to obtain valuable cargo being transported by Merryweather. The operation fails to provide the expected financial reward, leaving Trevor's conflict with the private military company unresolved.",
+   "kw": [
+    "Trevor",
+    "Ron",
+    "Merryweather",
+    "Cargo aircraft",
+    "Blaine County"
+   ]
+  },
+  {
+   "ch": 47,
+   "title": "Paleto Score Setup",
+   "text": "Michael, Trevor and Lester investigate a bank in Paleto Bay as a potential source of funding for another FIB assignment. Their assessment leads to preparations for a particularly difficult robbery.",
+   "kw": [
+    "Michael",
+    "Trevor",
+    "Lester",
+    "Paleto Bay",
+    "Bank",
+    "FIB"
+   ]
+  },
+  {
+   "ch": 48,
+   "title": "Predator",
+   "text": "The surviving O'Neil brothers attempt to retaliate against Trevor. Franklin, Michael and Trevor pursue them into the wilderness, where the conflict with the rival family comes to an end.",
+   "kw": [
+    "Trevor",
+    "Franklin",
+    "Michael",
+    "O'Neil brothers",
+    "Chop",
+    "Raton Canyon"
+   ]
+  },
+  {
+   "ch": 49,
+   "title": "Military Hardware",
+   "text": "The protagonists obtain equipment needed for the planned Paleto Bay robbery. The acquisition allows preparations for the operation to be completed.",
+   "kw": [
+    "Military equipment",
+    "Paleto Bay",
+    "Michael",
+    "Trevor",
+    "Heist preparation"
+   ]
+  },
+  {
+   "ch": 50,
+   "title": "The Paleto Score",
+   "text": "Michael, Trevor, Franklin and their selected associate rob the Paleto Bay bank. They survive a substantial confrontation with authorities and obtain funds needed to continue the FIB's operations.",
+   "kw": [
+    "Paleto Bay",
+    "Michael",
+    "Trevor",
+    "Franklin",
+    "Bank",
+    "Heist",
+    "FIB"
+   ]
+  },
+  {
+   "ch": 51,
+   "title": "Derailed",
+   "text": "Michael and Trevor undertake an operation involving valuable cargo transported by train. The recovered material provides Michael with a means of resolving their conflict with Martin Madrazo.",
+   "kw": [
+    "Michael",
+    "Trevor",
+    "Train",
+    "Cargo",
+    "Martin Madrazo",
+    "Raton Canyon"
+   ]
+  },
+  {
+   "ch": 52,
+   "title": "Monkey Business",
+   "text": "The protagonists participate in an FIB operation against an IAA research facility to recover an experimental substance. Afterward, Trevor reluctantly returns Patricia to Martin, allowing him and Michael to resume their lives in Los Santos.",
+   "kw": [
+    "Michael",
+    "Trevor",
+    "Franklin",
+    "Steve Haines",
+    "Dave Norton",
+    "Humane Labs",
+    "Patricia"
+   ]
+  },
+  {
+   "ch": 53,
+   "title": "Hang Ten",
+   "text": "Trevor's presence in Floyd's apartment leads to a confrontation when Floyd's fiancée Debra returns home. After a violent incident, Trevor leaves with Wade and establishes a new base at the Vanilla Unicorn.",
+   "kw": [
+    "Trevor",
+    "Floyd",
+    "Debra",
+    "Wade",
+    "Vanilla Unicorn",
+    "Los Santos"
+   ]
+  },
+  {
+   "ch": 54,
+   "title": "Surveying the Score",
+   "text": "The protagonists begin investigating the Union Depository as the target of an exceptionally valuable robbery. Lester helps assess the location and its security before developing the larger operation.",
+   "kw": [
+    "Union Depository",
+    "Michael",
+    "Trevor",
+    "Franklin",
+    "Lester",
+    "Gold"
+   ]
+  },
+  {
+   "ch": 55,
+   "title": "Bury the Hatchet",
+   "text": "Trevor travels to Ludendorff after becoming suspicious of Michael's account of their failed robbery. He discovers Brad's remains inside Michael's grave, confirming that Michael deceived him, while Michael subsequently falls into the custody of Cheng's organization.",
+   "kw": [
+    "Trevor",
+    "Michael",
+    "Brad",
+    "North Yankton",
+    "Grave",
+    "Dave Norton",
+    "Triads"
+   ]
+  },
+  {
+   "ch": 56,
+   "title": "Pack Man",
+   "text": "Franklin, Lamar and Trevor transport the valuable automobiles collected for Devin Weston. The assignment ends with the delivery of the vehicles but leaves Franklin frustrated by Devin's unwillingness to provide immediate payment.",
+   "kw": [
+    "Franklin",
+    "Lamar",
+    "Trevor",
+    "Devin Weston",
+    "Cars",
+    "Delivery"
+   ]
+  },
+  {
+   "ch": 57,
+   "title": "Fresh Meat",
+   "text": "Franklin learns that Michael has been captured by members of Cheng's organization. With assistance from Lester, Franklin locates Michael and rescues him, while Trevor refuses to reconcile with his former partner.",
+   "kw": [
+    "Franklin",
+    "Michael",
+    "Lester",
+    "Wei Cheng",
+    "Triads",
+    "Rescue"
+   ]
+  },
+  {
+   "ch": 58,
+   "title": "The Ballad of Rocco",
+   "text": "Michael discovers Rocco Pelosi threatening Solomon Richards over their business dispute. Michael intervenes, resolves the immediate threat and strengthens his position within Solomon's film production.",
+   "kw": [
+    "Michael",
+    "Solomon",
+    "Rocco Pelosi",
+    "Gianni",
+    "Film studio"
+   ]
+  },
+  {
+   "ch": 59,
+   "title": "Cleaning Out the Bureau",
+   "text": "Steve Haines requires Michael to remove compromising information held by the FIB. Michael and Lester investigate the bureau's headquarters and begin organizing an unauthorized operation against the agency itself.",
+   "kw": [
+    "Michael",
+    "Lester",
+    "Steve Haines",
+    "FIB headquarters",
+    "Evidence"
+   ]
+  },
+  {
+   "ch": 60,
+   "title": "Architect's Plans",
+   "text": "Franklin obtains information needed to understand the layout of the FIB headquarters. Michael and Lester use the recovered material to select an approach for the upcoming raid.",
+   "kw": [
+    "Franklin",
+    "Lester",
+    "Michael",
+    "Architect",
+    "FIB building",
+    "Plans"
+   ]
+  },
+  {
+   "ch": 61,
+   "title": "Fire Truck",
+   "text": "If the disguised approach is selected for the bureau operation, the crew obtains an emergency vehicle. The acquisition is part of the preparation required for that branch.",
+   "kw": [
+    "Fire truck",
+    "FIB",
+    "Fire crew approach",
+    "Preparation",
+    "Vehicle"
+   ]
+  },
+  {
+   "ch": 62,
+   "title": "Getaway Vehicle: Bureau Raid",
+   "text": "The disguised approach requires additional transportation for leaving the bureau operation. The crew arranges the necessary vehicle before proceeding.",
+   "kw": [
+    "Getaway vehicle",
+    "FIB",
+    "Fire crew approach",
+    "Preparation",
+    "Lester"
+   ]
+  },
+  {
+   "ch": 63,
+   "title": "The Bureau Raid",
+   "text": "Michael, Franklin and their selected associates enter the FIB headquarters using the chosen approach. The operation removes the material threatening Steve Haines while further exposing the protagonists to conflict within the agency.",
+   "kw": [
+    "Michael",
+    "Franklin",
+    "FIB",
+    "Steve Haines",
+    "Lester",
+    "Evidence"
+   ]
+  },
+  {
+   "ch": 64,
+   "title": "The Wrap Up",
+   "text": "Michael meets Dave Norton at the Kortz Center, where competing government interests trigger a violent confrontation. Trevor intervenes to help Michael escape, although their personal conflict remains unresolved.",
+   "kw": [
+    "Michael",
+    "Trevor",
+    "Dave Norton",
+    "Steve Haines",
+    "Andreas Sanchez",
+    "Kortz Center",
+    "Merryweather"
+   ]
+  },
+  {
+   "ch": 65,
+   "title": "Reuniting the Family",
+   "text": "Michael attempts to repair his relationship with Amanda, Jimmy and Tracey. A series of confrontations and a family counseling session lead them to return to their shared home.",
+   "kw": [
+    "Michael",
+    "Amanda",
+    "Jimmy",
+    "Tracey",
+    "Dr. Friedlander",
+    "Family"
+   ]
+  },
+  {
+   "ch": 66,
+   "title": "Doting Dad",
+   "text": "In an optional family assignment, Tracey asks Michael for help dealing with a man who has been following her. Michael can intervene on her behalf as part of his efforts to rebuild their relationship.",
+   "kw": [
+    "Michael",
+    "Tracey",
+    "Stalker",
+    "Family",
+    "Los Santos"
+   ]
+  },
+  {
+   "ch": 67,
+   "title": "Legal Trouble",
+   "text": "Devin Weston attempts to interfere with Solomon's film by having Molly remove its valuable production material. Michael pursues her to the airport, where Molly dies in an accident and Michael recovers the film.",
+   "kw": [
+    "Michael",
+    "Solomon",
+    "Devin",
+    "Molly",
+    "Airport",
+    "Film"
+   ]
+  },
+  {
+   "ch": 68,
+   "title": "Lamar Down",
+   "text": "Franklin learns from Tanisha that Lamar has been drawn into another dangerous situation involving Stretch. With Michael and Trevor's assistance, Franklin rescues Lamar from rival gang members.",
+   "kw": [
+    "Franklin",
+    "Lamar",
+    "Tanisha",
+    "Stretch",
+    "Michael",
+    "Trevor",
+    "Sawmill"
+   ]
+  },
+  {
+   "ch": 69,
+   "title": "Meltdown",
+   "text": "Michael attends the premiere of Solomon's film, celebrating his new career in the entertainment industry. Devin's threats force him to abandon the celebration and protect his family from an attack at their home.",
+   "kw": [
+    "Michael",
+    "Solomon",
+    "Devin",
+    "Amanda",
+    "Tracey",
+    "Jimmy",
+    "Merryweather"
+   ]
+  },
+  {
+   "ch": 70,
+   "title": "Parenting 101",
+   "text": "In an optional family mission, Jimmy contacts Michael after being abducted by people angered by his online behavior. Michael can intervene and bring Jimmy home safely.",
+   "kw": [
+    "Michael",
+    "Jimmy",
+    "Kidnapping",
+    "Internet",
+    "Family"
+   ]
+  },
+  {
+   "ch": 71,
+   "title": "Planning the Big Score",
+   "text": "Lester presents the protagonists with alternative plans for robbing the Union Depository. The selected approach determines the crew and additional resources required for the operation.",
+   "kw": [
+    "Michael",
+    "Franklin",
+    "Trevor",
+    "Lester",
+    "Union Depository",
+    "Heist planning"
+   ]
+  },
+  {
+   "ch": 72,
+   "title": "Stingers",
+   "text": "The subtle approach requires specialized equipment for the upcoming gold robbery. The crew obtains the necessary material as part of its preparations.",
+   "kw": [
+    "Stingers",
+    "Union Depository",
+    "Subtle approach",
+    "Equipment",
+    "Preparation"
+   ]
+  },
+  {
+   "ch": 73,
+   "title": "Gauntlet: Pillbox Hill",
+   "text": "The subtle approach requires several vehicles of a particular type. The crew obtains one of the necessary cars from Pillbox Hill and prepares it for the operation.",
+   "kw": [
+    "Gauntlet",
+    "Pillbox Hill",
+    "Vehicle",
+    "Subtle approach",
+    "Preparation"
+   ]
+  },
+  {
+   "ch": 74,
+   "title": "Gauntlet: Rockford Hills",
+   "text": "Another required vehicle is recovered from Rockford Hills. Its acquisition contributes to the completion of the subtle approach preparations.",
+   "kw": [
+    "Gauntlet",
+    "Rockford Hills",
+    "Vehicle",
+    "Union Depository",
+    "Preparation"
+   ]
+  },
+  {
+   "ch": 75,
+   "title": "Gauntlet: Mission Row",
+   "text": "The crew obtains the remaining required car from Mission Row. With the necessary vehicles assembled, the subtle approach moves closer to readiness.",
+   "kw": [
+    "Gauntlet",
+    "Mission Row",
+    "Vehicle",
+    "Subtle approach",
+    "Preparation"
+   ]
+  },
+  {
+   "ch": 76,
+   "title": "Sidetracked",
+   "text": "The obvious approach requires transportation resources associated with the railway network. The protagonists obtain the necessary equipment for the selected operation.",
+   "kw": [
+    "Railway",
+    "Trevor",
+    "Michael",
+    "Union Depository",
+    "Obvious approach"
+   ]
+  },
+  {
+   "ch": 77,
+   "title": "Driller",
+   "text": "The crew acquires industrial equipment needed for the direct approach to the Union Depository. Its recovery completes another major component of the alternative plan.",
+   "kw": [
+    "Industrial equipment",
+    "Driller",
+    "Union Depository",
+    "Obvious approach",
+    "Preparation"
+   ]
+  },
+  {
+   "ch": 78,
+   "title": "Getaway Vehicle: The Big Score",
+   "text": "The crew prepares additional transportation for the obvious approach. The necessary resources are assembled before the protagonists undertake their largest robbery.",
+   "kw": [
+    "Getaway vehicle",
+    "Union Depository",
+    "Obvious approach",
+    "Preparation"
+   ]
+  },
+  {
+   "ch": 79,
+   "title": "The Big Score",
+   "text": "Michael, Trevor, Franklin and their recruited associates carry out the Union Depository robbery using the chosen approach. The successful operation provides an enormous financial reward, but the protagonists still face threats from their former employers and rivals.",
+   "kw": [
+    "Michael",
+    "Trevor",
+    "Franklin",
+    "Lester",
+    "Union Depository",
+    "Gold",
+    "Heist"
+   ]
+  },
+  {
+   "ch": 80,
+   "title": "Something Sensible / The Time's Come / The Third Way",
+   "text": "Franklin must choose between eliminating Trevor, eliminating Michael or refusing both demands. The first two endings result in the death of the selected partner, while the third brings the protagonists together to eliminate their remaining enemies and preserve their alliance.",
+   "kw": [
+    "Franklin",
+    "Michael",
+    "Trevor",
+    "Lester",
+    "Devin Weston",
+    "Steve Haines",
+    "Choice",
+    "Ending"
+   ]
+  },
+  {
+   "ch": 81,
+   "title": "The Multi Target Assassination",
+   "text": "In an optional assignment, Lester employs Franklin to eliminate individuals involved in a corporate legal dispute. The operation reflects Lester's continuing manipulation of financial markets.",
+   "kw": [
+    "Franklin",
+    "Lester",
+    "Redwood Cigarettes",
+    "Jurors",
+    "Stock market"
+   ]
+  },
+  {
+   "ch": 82,
+   "title": "The Vice Assassination",
+   "text": "Lester commissions Franklin to eliminate Jackson Skinner, an executive associated with the technology company Facade. The assignment forms part of Lester's wider financial strategy.",
+   "kw": [
+    "Franklin",
+    "Lester",
+    "Jackson Skinner",
+    "Facade",
+    "Stock market"
+   ]
+  },
+  {
+   "ch": 83,
+   "title": "The Bus Assassination",
+   "text": "Franklin accepts an optional assignment targeting businessman Isaac Penny. The operation is connected to Lester's interests in the Vapid Motor Company.",
+   "kw": [
+    "Franklin",
+    "Lester",
+    "Isaac Penny",
+    "Vapid",
+    "Stock market"
+   ]
+  },
+  {
+   "ch": 84,
+   "title": "The Construction Assassination",
+   "text": "Lester commissions Franklin to eliminate property developer Enzo Bonelli. The assignment concludes the optional series of financially motivated operations.",
+   "kw": [
+    "Franklin",
+    "Lester",
+    "Enzo Bonelli",
+    "GoldCoast",
+    "Construction",
+    "Stock market"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "michael",
+   "n": "Michael Townley",
+   "r": "Career criminal",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Participates in the Ludendorff robbery with Trevor and Brad."
+    ],
+    [
+     3,
+     "Is revealed to be alive and living under the name Michael De Santa."
+    ],
+    [
+     7,
+     "Becomes indebted to Martin Madrazo."
+    ],
+    [
+     16,
+     "Returns to organized robbery with assistance from Franklin and Lester."
+    ],
+    [
+     23,
+     "Maintains a secret arrangement with FIB agent Dave Norton."
+    ],
+    [
+     42,
+     "Begins working with film producer Solomon Richards."
+    ],
+    [
+     54,
+     "Is exposed as having deceived Trevor about Brad's death and their failed robbery."
+    ],
+    [
+     79,
+     "Dies in Ending B but survives Endings A and C."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     3,
+     "Michael De Santa"
+    ]
+   ]
+  },
+  {
+   "id": "trevor",
+   "n": "Trevor Philips",
+   "r": "Career criminal",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Participates in the failed Ludendorff robbery with Michael and Brad."
+    ],
+    [
+     17,
+     "Operates a criminal business in Blaine County."
+    ],
+    [
+     21,
+     "Travels to Los Santos after discovering that Michael may be alive."
+    ],
+    [
+     22,
+     "Reunites with Michael after nine years."
+    ],
+    [
+     43,
+     "Abducts Patricia Madrazo and develops an emotional attachment to her."
+    ],
+    [
+     54,
+     "Discovers that Brad is dead and buried in Michael's grave."
+    ],
+    [
+     63,
+     "Helps Michael survive the confrontation at the Kortz Center."
+    ],
+    [
+     79,
+     "Dies in Ending A but survives Endings B and C."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "franklin",
+   "n": "Franklin Clinton",
+   "r": "Aspiring criminal",
+   "a": 1,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     1,
+     "Works as a vehicle repossession agent for Simeon Yetarian."
+    ],
+    [
+     1,
+     "Is a longtime friend of Lamar Davis."
+    ],
+    [
+     3,
+     "Meets Michael and loses his employment at the dealership."
+    ],
+    [
+     16,
+     "Participates in the Vangelico robbery."
+    ],
+    [
+     24,
+     "Begins working with Michael and Trevor on FIB-directed assignments."
+    ],
+    [
+     32,
+     "Receives a new home in Vinewood Hills."
+    ],
+    [
+     67,
+     "Rescues Lamar with assistance from Michael and Trevor."
+    ],
+    [
+     79,
+     "Determines the fate of his two partners through the final story choice."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "brad",
+   "n": "Brad Snider",
+   "r": "Robbery crew member",
+   "a": 0,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     0,
+     "Participates in the Ludendorff robbery alongside Michael and Trevor."
+    ],
+    [
+     0,
+     "Is shot during the failed robbery."
+    ],
+    [
+     17,
+     "Is believed by Trevor to be imprisoned."
+    ],
+    [
+     54,
+     "Is revealed to have died during the Ludendorff incident."
+    ],
+    [
+     54,
+     "Was buried in the grave publicly identified as Michael's."
+    ],
+    [
+     54,
+     "Correspondence received by Trevor in Brad's name was part of Dave Norton's deception."
+    ]
+   ],
+   "main": true,
+   "dead": 54
+  },
+  {
+   "id": "dave",
+   "n": "Dave Norton",
+   "r": "FIB agent",
+   "a": 23,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     23,
+     "Maintains a private arrangement with Michael."
+    ],
+    [
+     23,
+     "Uses Michael to obtain information about Ferdinand Kerimov."
+    ],
+    [
+     24,
+     "Works under Steve Haines within the FIB."
+    ],
+    [
+     39,
+     "Participates in unauthorized operations targeting the IAA."
+    ],
+    [
+     54,
+     "Is revealed to have helped Michael fake his death in Ludendorff."
+    ],
+    [
+     54,
+     "Maintained correspondence with Trevor while impersonating the deceased Brad."
+    ],
+    [
+     63,
+     "Survives the confrontation involving several competing government organizations."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "lamar",
+   "n": "Lamar Davis",
+   "r": "Street gang member",
+   "a": 1,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     1,
+     "Is Franklin's longtime friend and coworker."
+    ],
+    [
+     2,
+     "Frequently pursues opportunities that Franklin considers irresponsible."
+    ],
+    [
+     6,
+     "Owns a dog named Chop."
+    ],
+    [
+     10,
+     "Maintains loyalty toward Stretch despite Franklin's suspicions."
+    ],
+    [
+     26,
+     "Introduces Trevor to criminal activities around South Los Santos."
+    ],
+    [
+     55,
+     "Helps transport vehicles collected for Devin Weston."
+    ],
+    [
+     67,
+     "Is rescued after Stretch's activities place him in danger."
+    ],
+    [
+     79,
+     "Helps the protagonists during the final confrontation if Ending C is selected."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "simeon",
+   "n": "Simeon Yetarian",
+   "r": "Car dealership owner",
+   "a": 1,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     1,
+     "Operates a vehicle dealership in Los Santos."
+    ],
+    [
+     1,
+     "Employs Franklin and Lamar as repossession agents."
+    ],
+    [
+     2,
+     "Uses aggressive methods to recover vehicles from customers."
+    ],
+    [
+     3,
+     "Becomes involved in a confrontation with Michael over Jimmy's vehicle."
+    ],
+    [
+     3,
+     "Terminates his working relationship with Franklin."
+    ]
+   ]
+  },
+  {
+   "id": "amanda",
+   "n": "Amanda De Santa",
+   "r": "Michael's wife",
+   "a": 3,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     3,
+     "Is married to Michael and lives in Rockford Hills."
+    ],
+    [
+     4,
+     "Is the mother of Jimmy and Tracey."
+    ],
+    [
+     7,
+     "Is discovered with tennis instructor Kyle Chavis."
+    ],
+    [
+     27,
+     "Practices yoga with instructor Fabien LaRouche."
+    ],
+    [
+     27,
+     "Leaves Michael's home with their children."
+    ],
+    [
+     64,
+     "Returns to the family home following reconciliation."
+    ],
+    [
+     68,
+     "Is threatened by Devin Weston's campaign against Michael."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jimmy",
+   "n": "Jimmy De Santa",
+   "r": "Michael's son",
+   "a": 3,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     3,
+     "Is Michael and Amanda's son."
+    ],
+    [
+     3,
+     "Obtained a vehicle through Simeon's dealership."
+    ],
+    [
+     4,
+     "Becomes trapped aboard the family's stolen yacht."
+    ],
+    [
+     4,
+     "Is rescued through Franklin and Michael's intervention."
+    ],
+    [
+     27,
+     "Drugs Michael and takes his car during the family's separation."
+    ],
+    [
+     64,
+     "Returns to the family home."
+    ],
+    [
+     69,
+     "Can require Michael's assistance following an abduction connected to his online behavior."
+    ]
+   ]
+  },
+  {
+   "id": "tracey",
+   "n": "Tracey De Santa",
+   "r": "Aspiring entertainer",
+   "a": 4,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     4,
+     "Is Michael and Amanda's daughter and Jimmy's sister."
+    ],
+    [
+     8,
+     "Attempts to establish connections within the entertainment industry."
+    ],
+    [
+     22,
+     "Auditions for the television program Fame or Shame."
+    ],
+    [
+     22,
+     "Her audition is interrupted by Michael and Trevor."
+    ],
+    [
+     27,
+     "Leaves the family home with Amanda and Jimmy."
+    ],
+    [
+     64,
+     "Returns following the family's reconciliation."
+    ],
+    [
+     68,
+     "Is endangered during the attack on the De Santa residence."
+    ]
+   ]
+  },
+  {
+   "id": "denise",
+   "n": "Denise Clinton",
+   "r": "Franklin's aunt",
+   "a": 1,
+   "x": 1186,
+   "y": -280,
+   "f": [
+    [
+     1,
+     "Is Franklin's aunt."
+    ],
+    [
+     1,
+     "Shares a house with Franklin in South Los Santos."
+    ],
+    [
+     1,
+     "Frequently disagrees with Franklin about their living arrangement."
+    ],
+    [
+     32,
+     "No longer shares Franklin's principal residence after he receives a new home."
+    ]
+   ]
+  },
+  {
+   "id": "tanisha",
+   "n": "Tanisha Jackson",
+   "r": "Franklin's former girlfriend",
+   "a": 10,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     10,
+     "Previously shared a romantic relationship with Franklin."
+    ],
+    [
+     10,
+     "Wants a more stable life than Franklin's criminal activities can provide."
+    ],
+    [
+     67,
+     "Informs Franklin that Lamar is in serious danger."
+    ],
+    [
+     67,
+     "Persuades Franklin to help his old friend despite their disagreements."
+    ],
+    [
+     79,
+     "Has pursued a different life rather than restoring her relationship with Franklin."
+    ]
+   ]
+  },
+  {
+   "id": "chop",
+   "n": "Chop",
+   "r": "Lamar's dog",
+   "a": 6,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     6,
+     "Is a Rottweiler owned by Lamar."
+    ],
+    [
+     6,
+     "Accompanies Franklin during an attempted kidnapping."
+    ],
+    [
+     6,
+     "Subsequently spends much of his time in Franklin's care."
+    ],
+    [
+     47,
+     "Helps Franklin search for the surviving O'Neil brothers."
+    ]
+   ]
+  },
+  {
+   "id": "tonya",
+   "n": "Tonya Wiggins",
+   "r": "Neighborhood acquaintance",
+   "a": 5,
+   "x": 525,
+   "y": 1348,
+   "f": [
+    [
+     5,
+     "Has known Franklin since before his involvement with Michael."
+    ],
+    [
+     5,
+     "Is romantically involved with JB Bradshaw."
+    ],
+    [
+     5,
+     "Asks Franklin to perform towing work because JB is unavailable."
+    ],
+    [
+     5,
+     "Can offer Franklin additional optional towing assignments."
+    ]
+   ]
+  },
+  {
+   "id": "stretch",
+   "n": "Stretch",
+   "r": "Veteran gang member",
+   "a": 10,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     10,
+     "Is an older gang member recently released from prison."
+    ],
+    [
+     10,
+     "Is respected by Lamar but distrusted by Franklin."
+    ],
+    [
+     10,
+     "Participates in a transaction that becomes an ambush."
+    ],
+    [
+     67,
+     "Is revealed to have arranged another dangerous situation for Lamar."
+    ],
+    [
+     79,
+     "Is killed by Michael if Ending C is selected."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     10,
+     "Harold Joseph"
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "n": "D",
+   "r": "Ballas gang member",
+   "a": 6,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     6,
+     "Belongs to the Ballas."
+    ],
+    [
+     6,
+     "Is targeted by Lamar's attempted kidnapping."
+    ],
+    [
+     6,
+     "Is released after the kidnapping plan is compromised."
+    ],
+    [
+     10,
+     "Is encountered again during the transaction involving Stretch."
+    ]
+   ]
+  },
+  {
+   "id": "lester",
+   "n": "Lester Crest",
+   "r": "Criminal strategist",
+   "a": 9,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     9,
+     "Is an old acquaintance of Michael."
+    ],
+    [
+     9,
+     "Possesses extensive technical and investigative abilities."
+    ],
+    [
+     12,
+     "Organizes preparations for the Vangelico robbery."
+    ],
+    [
+     31,
+     "Identifies the danger associated with the device stolen from Merryweather."
+    ],
+    [
+     32,
+     "Employs Franklin in financially motivated assassination assignments."
+    ],
+    [
+     56,
+     "Helps Franklin locate Michael following his abduction."
+    ],
+    [
+     70,
+     "Develops alternative approaches for robbing the Union Depository."
+    ],
+    [
+     79,
+     "Develops a plan to protect all three protagonists if Franklin chooses Ending C."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "friedlander",
+   "n": "Dr. Isiah Friedlander",
+   "r": "Psychotherapist",
+   "a": 1,
+   "x": -289,
+   "y": -247,
+   "f": [
+    [
+     1,
+     "Provides psychological counseling to Michael."
+    ],
+    [
+     1,
+     "Discusses Michael's dissatisfaction with his family and retirement."
+    ],
+    [
+     27,
+     "Continues serving as a professional contact during Michael's personal difficulties."
+    ],
+    [
+     64,
+     "Conducts a counseling session involving Michael's family."
+    ]
+   ]
+  },
+  {
+   "id": "martin",
+   "n": "Martin Madrazo",
+   "r": "Criminal businessman",
+   "a": 7,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     7,
+     "Exercises substantial influence within organized crime."
+    ],
+    [
+     7,
+     "Demands compensation after Michael damages a property associated with his family."
+    ],
+    [
+     16,
+     "Receives repayment following the jewelry store robbery."
+    ],
+    [
+     43,
+     "Employs Michael and Trevor to recover sensitive material from Javier."
+    ],
+    [
+     43,
+     "Becomes Trevor's enemy following a personal dispute."
+    ],
+    [
+     51,
+     "Is reunited with Patricia after Michael resolves their conflict."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "patricia",
+   "n": "Patricia Madrazo",
+   "r": "Martin's wife",
+   "a": 43,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     43,
+     "Is married to Martin Madrazo."
+    ],
+    [
+     43,
+     "Is abducted by Trevor following his confrontation with Martin."
+    ],
+    [
+     45,
+     "Stays at Trevor's residence in Sandy Shores."
+    ],
+    [
+     45,
+     "Develops a personal attachment to Trevor."
+    ],
+    [
+     51,
+     "Returns to Martin after Trevor reluctantly agrees to release her."
+    ]
+   ]
+  },
+  {
+   "id": "kyle",
+   "n": "Kyle Chavis",
+   "r": "Tennis instructor",
+   "a": 7,
+   "x": -390,
+   "y": 802,
+   "f": [
+    [
+     7,
+     "Provides tennis instruction to Amanda."
+    ],
+    [
+     7,
+     "Is discovered with Amanda by Michael."
+    ],
+    [
+     7,
+     "Escapes Michael's immediate confrontation."
+    ],
+    [
+     7,
+     "His encounter with Michael indirectly causes the conflict with Martin Madrazo."
+    ]
+   ]
+  },
+  {
+   "id": "jay-norris",
+   "n": "Jay Norris",
+   "r": "Technology executive",
+   "a": 9,
+   "x": 831,
+   "y": -373,
+   "f": [
+    [
+     9,
+     "Is the founder and chief executive of Lifeinvader."
+    ],
+    [
+     9,
+     "Is preparing to unveil a new technology product."
+    ],
+    [
+     9,
+     "Becomes the target of an operation organized by Lester."
+    ],
+    [
+     9,
+     "Dies during a televised product presentation."
+    ]
+   ],
+   "dead": 9
+  },
+  {
+   "id": "ron",
+   "n": "Ron Jakowski",
+   "r": "Trevor's business associate",
+   "a": 17,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     17,
+     "Lives near Trevor in Sandy Shores."
+    ],
+    [
+     17,
+     "Works with Trevor's criminal enterprise."
+    ],
+    [
+     17,
+     "Frequently expresses suspicions involving government conspiracies."
+    ],
+    [
+     19,
+     "Participates in Trevor's operation involving aircraft and cargo."
+    ],
+    [
+     21,
+     "Continues managing business activities while Trevor travels to Los Santos."
+    ],
+    [
+     45,
+     "Assists Trevor during the operation against Merryweather's cargo aircraft."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "wade",
+   "n": "Wade Hebert",
+   "r": "Trevor's associate",
+   "a": 17,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     17,
+     "Works under Trevor in Blaine County."
+    ],
+    [
+     21,
+     "Obtains information concerning Michael's possible whereabouts."
+    ],
+    [
+     21,
+     "Travels to Los Santos with Trevor."
+    ],
+    [
+     21,
+     "Is Floyd's cousin and arranges temporary accommodation at his apartment."
+    ],
+    [
+     28,
+     "Helps Trevor investigate activities at the port."
+    ],
+    [
+     52,
+     "Moves with Trevor to the Vanilla Unicorn following the incident involving Floyd and Debra."
+    ]
+   ]
+  },
+  {
+   "id": "chef",
+   "n": "Chef",
+   "r": "Trevor's business partner",
+   "a": 18,
+   "x": 1596,
+   "y": 468,
+   "f": [
+    [
+     18,
+     "Works in Trevor's manufacturing operation in Blaine County."
+    ],
+    [
+     18,
+     "Helps defend the business against a rival gang."
+    ],
+    [
+     18,
+     "Maintains a working relationship with Trevor despite his volatile behavior."
+    ],
+    [
+     46,
+     "Can become available as a potential participant in later heists."
+    ]
+   ]
+  },
+  {
+   "id": "johnny",
+   "n": "Johnny Klebitz",
+   "r": "Motorcycle club member",
+   "a": 17,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     17,
+     "Belongs to the Lost Motorcycle Club."
+    ],
+    [
+     17,
+     "Has a troubled relationship with Ashley Butler."
+    ],
+    [
+     17,
+     "Confronts Trevor over his involvement with Ashley."
+    ],
+    [
+     17,
+     "Is killed by Trevor."
+    ]
+   ],
+   "dead": 17
+  },
+  {
+   "id": "ashley",
+   "n": "Ashley Butler",
+   "r": "Lost MC associate",
+   "a": 17,
+   "x": 865,
+   "y": 1212,
+   "f": [
+    [
+     17,
+     "Is personally involved with Johnny Klebitz."
+    ],
+    [
+     17,
+     "Has developed a destructive association with Trevor."
+    ],
+    [
+     17,
+     "Struggles with substance dependence."
+    ],
+    [
+     17,
+     "Witnesses the aftermath of Trevor's killing of Johnny."
+    ]
+   ]
+  },
+  {
+   "id": "terry",
+   "n": "Terry Thorpe",
+   "r": "Lost MC member",
+   "a": 17,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     17,
+     "Belongs to the Lost Motorcycle Club."
+    ],
+    [
+     17,
+     "Is a longtime associate of Johnny Klebitz."
+    ],
+    [
+     17,
+     "Attempts to warn other club members about Trevor."
+    ],
+    [
+     17,
+     "Is killed during the confrontation with Trevor."
+    ]
+   ],
+   "dead": 17
+  },
+  {
+   "id": "clay",
+   "n": "Clay Simons",
+   "r": "Lost MC member",
+   "a": 17,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     17,
+     "Belongs to the Lost Motorcycle Club."
+    ],
+    [
+     17,
+     "Is associated with Johnny Klebitz and Terry Thorpe."
+    ],
+    [
+     17,
+     "Attempts to escape Trevor following Johnny's death."
+    ],
+    [
+     17,
+     "Is killed during Trevor's pursuit of the motorcycle club members."
+    ]
+   ],
+   "dead": 17
+  },
+  {
+   "id": "tao",
+   "n": "Tao Cheng",
+   "r": "Triad representative",
+   "a": 18,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     18,
+     "Represents business interests connected to a Chinese criminal organization."
+    ],
+    [
+     18,
+     "Travels with a translator while investigating Trevor's operation."
+    ],
+    [
+     20,
+     "Becomes involved in negotiations with the competing O'Neil business."
+    ],
+    [
+     54,
+     "His family's organization retaliates against Trevor through Michael."
+    ],
+    [
+     79,
+     "His family's criminal interests are targeted by the protagonists in Ending C."
+    ]
+   ]
+  },
+  {
+   "id": "translator",
+   "n": "Cheng's Translator",
+   "r": "Triad business intermediary",
+   "a": 18,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     18,
+     "Accompanies Tao Cheng during negotiations in Blaine County."
+    ],
+    [
+     18,
+     "Communicates business requirements to Trevor."
+    ],
+    [
+     20,
+     "Informs Trevor that another business has been selected."
+    ],
+    [
+     20,
+     "Acts as an intermediary between Trevor and the Cheng family's organization."
+    ]
+   ]
+  },
+  {
+   "id": "wei",
+   "n": "Wei Cheng",
+   "r": "Triad leader",
+   "a": 54,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     54,
+     "Leads the criminal organization associated with Tao Cheng."
+    ],
+    [
+     54,
+     "Is Tao's father."
+    ],
+    [
+     54,
+     "Holds Michael responsible for damage to the organization's business interests through his association with Trevor."
+    ],
+    [
+     56,
+     "His organization loses its captive when Franklin rescues Michael."
+    ],
+    [
+     79,
+     "Is killed by Franklin if Ending C is selected."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "oneils",
+   "n": "The O'Neil Brothers",
+   "r": "Rival criminal family",
+   "a": 20,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     20,
+     "Operate a competing business in Blaine County."
+    ],
+    [
+     20,
+     "Are considered potential business partners by the Cheng organization."
+    ],
+    [
+     20,
+     "Suffer major losses when Trevor destroys their operation."
+    ],
+    [
+     47,
+     "Their surviving members attempt to retaliate against Trevor."
+    ],
+    [
+     47,
+     "The remaining brothers are killed during the ensuing confrontation."
+    ]
+   ],
+   "dead": 47
+  },
+  {
+   "id": "floyd",
+   "n": "Floyd Hebert",
+   "r": "Dockworker",
+   "a": 21,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     21,
+     "Is Wade's cousin."
+    ],
+    [
+     21,
+     "Lives with his fiancée Debra in Los Santos."
+    ],
+    [
+     21,
+     "Reluctantly provides accommodation to Trevor and Wade."
+    ],
+    [
+     28,
+     "Works at the Port of Los Santos."
+    ],
+    [
+     28,
+     "Is pressured into helping Trevor investigate Merryweather."
+    ],
+    [
+     52,
+     "Dies following the confrontation involving Trevor and Debra."
+    ]
+   ],
+   "dead": 52
+  },
+  {
+   "id": "debra",
+   "n": "Debra",
+   "r": "Floyd's fiancée",
+   "a": 21,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     21,
+     "Is engaged to Floyd."
+    ],
+    [
+     21,
+     "Shares the apartment occupied by Trevor and Wade during her absence."
+    ],
+    [
+     52,
+     "Returns home and confronts Floyd and Trevor."
+    ],
+    [
+     52,
+     "Dies following the violent confrontation at the apartment."
+    ]
+   ],
+   "dead": 52
+  },
+  {
+   "id": "lazlow",
+   "n": "Lazlow Jones",
+   "r": "Television presenter",
+   "a": 22,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     22,
+     "Hosts the talent show Fame or Shame."
+    ],
+    [
+     22,
+     "Oversees Tracey's audition for the program."
+    ],
+    [
+     22,
+     "Is confronted and humiliated by Michael and Trevor."
+    ],
+    [
+     64,
+     "Encounters Michael again during efforts to reconcile with Tracey."
+    ]
+   ]
+  },
+  {
+   "id": "steve",
+   "n": "Steve Haines",
+   "r": "Corrupt FIB agent",
+   "a": 24,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     24,
+     "Is Dave Norton's superior within the FIB."
+    ],
+    [
+     24,
+     "Uses Michael and his associates for unauthorized operations against the IAA."
+    ],
+    [
+     25,
+     "Directs the coercive interrogation of Ferdinand Kerimov."
+    ],
+    [
+     33,
+     "Commissions an operation targeting funds associated with the IAA."
+    ],
+    [
+     58,
+     "Requires Michael to remove compromising evidence from FIB headquarters."
+    ],
+    [
+     63,
+     "Becomes involved in a confrontation with competing government organizations."
+    ],
+    [
+     79,
+     "Is killed by Trevor if Ending C is selected."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sanchez",
+   "n": "Andreas Sanchez",
+   "r": "FIB agent",
+   "a": 24,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     24,
+     "Works alongside Steve Haines and Dave Norton."
+    ],
+    [
+     33,
+     "Participates in meetings concerning unauthorized FIB activities."
+    ],
+    [
+     63,
+     "Is revealed to have been cooperating with a competing FIB faction."
+    ],
+    [
+     63,
+     "Is killed by Steve Haines during the Kortz Center confrontation."
+    ]
+   ],
+   "dead": 63
+  },
+  {
+   "id": "kerimov",
+   "n": "Ferdinand Kerimov",
+   "r": "Government intelligence subject",
+   "a": 23,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     23,
+     "Is the subject of an investigation assigned to Michael by Dave Norton."
+    ],
+    [
+     23,
+     "Has been incorrectly represented as deceased."
+    ],
+    [
+     24,
+     "Is recovered from IAA custody by Michael and his associates."
+    ],
+    [
+     25,
+     "Is subjected to coercive interrogation by Trevor under Steve Haines' direction."
+    ],
+    [
+     25,
+     "Is allowed to escape after Trevor disregards the instructions concerning his fate."
+    ]
+   ],
+   "rs": [
+    [
+     24,
+     "Mr. K"
+    ]
+   ]
+  },
+  {
+   "id": "fabien",
+   "n": "Fabien LaRouche",
+   "r": "Yoga instructor",
+   "a": 27,
+   "x": -434,
+   "y": 50,
+   "f": [
+    [
+     27,
+     "Provides yoga instruction to Amanda."
+    ],
+    [
+     27,
+     "Encourages Michael to participate in a yoga session."
+    ],
+    [
+     27,
+     "Becomes involved in an argument between Michael and Amanda."
+    ],
+    [
+     64,
+     "Is confronted by Michael during the family's reconciliation process."
+    ]
+   ]
+  },
+  {
+   "id": "devin",
+   "n": "Devin Weston",
+   "r": "Billionaire businessman",
+   "a": 39,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     39,
+     "Maintains connections with senior FIB personnel."
+    ],
+    [
+     40,
+     "Employs Franklin, Michael and Trevor to recover valuable automobiles."
+    ],
+    [
+     40,
+     "Works closely with his associate Molly Schultz."
+    ],
+    [
+     55,
+     "Withholds the expected payment for the completed vehicle assignments."
+    ],
+    [
+     66,
+     "Attempts to undermine Solomon Richards' film production."
+    ],
+    [
+     68,
+     "Uses Merryweather personnel to threaten Michael's family."
+    ],
+    [
+     79,
+     "Demands that Franklin kill Michael."
+    ],
+    [
+     79,
+     "Is killed by the three protagonists if Ending C is selected."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "molly",
+   "n": "Molly Schultz",
+   "r": "Devin's legal associate",
+   "a": 40,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     40,
+     "Works closely with Devin Weston."
+    ],
+    [
+     40,
+     "Helps coordinate assignments involving valuable automobiles."
+    ],
+    [
+     55,
+     "Receives the vehicles recovered for Devin's collection."
+    ],
+    [
+     66,
+     "Attempts to remove material connected to Solomon Richards' film."
+    ],
+    [
+     66,
+     "Dies in an accident at Los Santos International Airport."
+    ]
+   ],
+   "dead": 66
+  },
+  {
+   "id": "chad",
+   "n": "Chad Mulligan",
+   "r": "Rare automobile owner",
+   "a": 41,
+   "x": 1468,
+   "y": 162,
+   "f": [
+    [
+     41,
+     "Owns a rare Z-Type automobile sought by Devin Weston."
+    ],
+    [
+     41,
+     "Is located through Trevor and Franklin's investigation."
+    ],
+    [
+     41,
+     "Loses his vehicle during Franklin's assignment."
+    ],
+    [
+     41,
+     "Can survive or die depending on the player's actions."
+    ]
+   ]
+  },
+  {
+   "id": "solomon",
+   "n": "Solomon Richards",
+   "r": "Film producer",
+   "a": 42,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     42,
+     "Operates within the Richards Majestic film studio."
+    ],
+    [
+     42,
+     "Is struggling to complete a film due to disputes involving its personnel."
+    ],
+    [
+     42,
+     "Employs Michael to resolve production difficulties."
+    ],
+    [
+     57,
+     "Receives further assistance from Michael when threatened by Rocco."
+    ],
+    [
+     66,
+     "His film production is threatened by Devin Weston."
+    ],
+    [
+     68,
+     "Celebrates the premiere of Meltdown with Michael."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "rocco",
+   "n": "Rocco Pelosi",
+   "r": "Entertainment industry criminal",
+   "a": 42,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     42,
+     "Interferes with Solomon Richards' film production."
+    ],
+    [
+     42,
+     "Exercises influence over Milton McIlroy and Anton Beaudelaire."
+    ],
+    [
+     42,
+     "Is confronted by Michael over the production dispute."
+    ],
+    [
+     57,
+     "Returns with Gianni to threaten Solomon."
+    ],
+    [
+     57,
+     "Is killed by Michael."
+    ]
+   ],
+   "dead": 57
+  },
+  {
+   "id": "milton",
+   "n": "Milton McIlroy",
+   "r": "Film actor",
+   "a": 42,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     42,
+     "Is employed as an actor in Solomon Richards' production."
+    ],
+    [
+     42,
+     "Becomes involved in a dispute concerning his contractual obligations."
+    ],
+    [
+     42,
+     "Is associated with Rocco Pelosi during the dispute."
+    ],
+    [
+     42,
+     "Returns to work following Michael's intervention."
+    ]
+   ]
+  },
+  {
+   "id": "anton",
+   "n": "Anton Beaudelaire",
+   "r": "Film director",
+   "a": 42,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     42,
+     "Works as a director on Solomon Richards' film."
+    ],
+    [
+     42,
+     "Becomes involved in a dispute affecting the production."
+    ],
+    [
+     42,
+     "Is persuaded by Michael to resume work."
+    ]
+   ]
+  },
+  {
+   "id": "javier",
+   "n": "Javier Madrazo",
+   "r": "Martin's cousin",
+   "a": 43,
+   "x": -40,
+   "y": 1182,
+   "f": [
+    [
+     43,
+     "Is Martin Madrazo's cousin."
+    ],
+    [
+     43,
+     "Possesses material that could compromise Martin."
+    ],
+    [
+     43,
+     "Attempts to leave the region aboard an aircraft."
+    ],
+    [
+     43,
+     "Is killed during the operation assigned to Michael and Trevor."
+    ]
+   ],
+   "dead": 43
+  },
+  {
+   "id": "brett",
+   "n": "Brett Lowrey",
+   "r": "Pharmaceutical executive",
+   "a": 32,
+   "x": 264,
+   "y": -453,
+   "f": [
+    [
+     32,
+     "Is a senior executive at Bilkinton Research."
+    ],
+    [
+     32,
+     "Becomes the target of a financially motivated operation organized by Lester."
+    ],
+    [
+     32,
+     "Is killed by Franklin."
+    ]
+   ],
+   "dead": 32
+  },
+  {
+   "id": "packie",
+   "n": "Patrick McReary",
+   "r": "Optional heist associate",
+   "a": 12,
+   "x": -380,
+   "y": 1028,
+   "f": [
+    [
+     12,
+     "Can become available as a crew member if encountered during an optional event."
+    ],
+    [
+     12,
+     "Possesses experience in organized robberies."
+    ],
+    [
+     16,
+     "Can participate in the Vangelico robbery."
+    ],
+    [
+     49,
+     "Can be recruited for the Paleto Bay operation."
+    ]
+   ]
+  },
+  {
+   "id": "rickie",
+   "n": "Rickie Lukens",
+   "r": "Technical specialist",
+   "a": 9,
+   "x": 1350,
+   "y": 942,
+   "f": [
+    [
+     9,
+     "Works at Lifeinvader when Michael visits its offices."
+    ],
+    [
+     12,
+     "Can become available as a technical specialist for Lester's robberies."
+    ],
+    [
+     16,
+     "Can participate in the Vangelico operation."
+    ],
+    [
+     62,
+     "Can contribute technical assistance during the bureau raid if recruited."
+    ]
+   ]
+  },
+  {
+   "id": "fib",
+   "n": "Federal Investigation Bureau",
+   "r": "Federal law enforcement",
+   "a": 23,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     23,
+     "Employs Dave Norton."
+    ],
+    [
+     24,
+     "Includes a corrupt faction operating under Steve Haines."
+    ],
+    [
+     24,
+     "Maintains a rivalry with the International Affairs Agency."
+    ],
+    [
+     39,
+     "Its corrupt agents employ the protagonists in unauthorized operations."
+    ],
+    [
+     58,
+     "Possesses evidence threatening Steve Haines."
+    ],
+    [
+     63,
+     "Its competing internal factions become involved in the Kortz Center confrontation."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "iaa",
+   "n": "International Affairs Agency",
+   "r": "Government intelligence agency",
+   "a": 24,
+   "x": -578,
+   "y": 533,
+   "f": [
+    [
+     24,
+     "Maintains custody of Ferdinand Kerimov before the protagonists' intervention."
+    ],
+    [
+     24,
+     "Competes with the FIB for government authority and funding."
+    ],
+    [
+     39,
+     "Becomes the target of an unauthorized operation organized by corrupt FIB personnel."
+    ],
+    [
+     51,
+     "Is associated with the research facility targeted by the protagonists."
+    ],
+    [
+     63,
+     "Participates in the confrontation involving rival government organizations."
+    ]
+   ]
+  },
+  {
+   "id": "merryweather",
+   "n": "Merryweather Security",
+   "r": "Private military company",
+   "a": 28,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     28,
+     "Protects valuable cargo at the Port of Los Santos."
+    ],
+    [
+     31,
+     "Is targeted by Trevor's unsuccessful attempt to profit from government property."
+    ],
+    [
+     45,
+     "Transports cargo targeted by Trevor during an aerial operation."
+    ],
+    [
+     63,
+     "Participates in the confrontation involving Michael and government agencies."
+    ],
+    [
+     68,
+     "Provides personnel used to threaten Michael's family."
+    ],
+    [
+     79,
+     "Confronts the protagonists if Ending C is selected."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "lost-mc",
+   "n": "The Lost Motorcycle Club",
+   "r": "Outlaw motorcycle club",
+   "a": 17,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     17,
+     "Maintains criminal operations in Blaine County."
+    ],
+    [
+     17,
+     "Includes Johnny Klebitz, Terry Thorpe and Clay Simons."
+    ],
+    [
+     17,
+     "Becomes a major enemy of Trevor following Johnny's death."
+    ],
+    [
+     19,
+     "Loses resources during Trevor and Ron's operations."
+    ],
+    [
+     21,
+     "Suffers further losses before Trevor departs for Los Santos."
+    ]
+   ]
+  },
+  {
+   "id": "ballas",
+   "n": "The Ballas",
+   "r": "Los Santos street gang",
+   "a": 6,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     6,
+     "Operates in South Los Santos."
+    ],
+    [
+     6,
+     "Includes the gang member targeted by Lamar's kidnapping attempt."
+    ],
+    [
+     10,
+     "Is involved in the transaction that becomes an ambush against Franklin's group."
+    ],
+    [
+     26,
+     "Maintains influence around Grove Street."
+    ],
+    [
+     67,
+     "Participates in the operation that places Lamar in danger."
+    ]
+   ]
+  },
+  {
+   "id": "families",
+   "n": "The Families",
+   "r": "Los Santos street gang",
+   "a": 1,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     1,
+     "Is associated with Franklin and Lamar's neighborhood."
+    ],
+    [
+     6,
+     "Maintains a rivalry with the Ballas."
+    ],
+    [
+     10,
+     "Includes acquaintances of Franklin and Lamar such as Stretch."
+    ],
+    [
+     67,
+     "Its internal loyalties become increasingly complicated by Stretch's dealings with rival gang members."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "michael",
+   "trevor",
+   0
+  ],
+  [
+   "michael",
+   "brad",
+   0
+  ],
+  [
+   "trevor",
+   "brad",
+   0
+  ],
+  [
+   "franklin",
+   "lamar",
+   1
+  ],
+  [
+   "franklin",
+   "simeon",
+   1
+  ],
+  [
+   "lamar",
+   "simeon",
+   1
+  ],
+  [
+   "franklin",
+   "denise",
+   1
+  ],
+  [
+   "michael",
+   "friedlander",
+   1
+  ],
+  [
+   "franklin",
+   "families",
+   1
+  ],
+  [
+   "lamar",
+   "families",
+   1
+  ],
+  [
+   "franklin",
+   "michael",
+   3
+  ],
+  [
+   "franklin",
+   "jimmy",
+   3
+  ],
+  [
+   "michael",
+   "jimmy",
+   3
+  ],
+  [
+   "michael",
+   "amanda",
+   3
+  ],
+  [
+   "michael",
+   "simeon",
+   3
+  ],
+  [
+   "michael",
+   "tracey",
+   4
+  ],
+  [
+   "amanda",
+   "jimmy",
+   4
+  ],
+  [
+   "amanda",
+   "tracey",
+   4
+  ],
+  [
+   "jimmy",
+   "tracey",
+   4
+  ],
+  [
+   "franklin",
+   "tonya",
+   5
+  ],
+  [
+   "franklin",
+   "chop",
+   6
+  ],
+  [
+   "lamar",
+   "chop",
+   6
+  ],
+  [
+   "franklin",
+   "d",
+   6
+  ],
+  [
+   "lamar",
+   "d",
+   6
+  ],
+  [
+   "d",
+   "ballas",
+   6
+  ],
+  [
+   "families",
+   "ballas",
+   6
+  ],
+  [
+   "franklin",
+   "ballas",
+   6
+  ],
+  [
+   "lamar",
+   "ballas",
+   6
+  ],
+  [
+   "amanda",
+   "kyle",
+   7
+  ],
+  [
+   "michael",
+   "kyle",
+   7
+  ],
+  [
+   "michael",
+   "martin",
+   7
+  ],
+  [
+   "franklin",
+   "martin",
+   7
+  ],
+  [
+   "michael",
+   "lester",
+   9
+  ],
+  [
+   "lester",
+   "jay-norris",
+   9
+  ],
+  [
+   "michael",
+   "jay-norris",
+   9
+  ],
+  [
+   "michael",
+   "rickie",
+   9
+  ],
+  [
+   "franklin",
+   "stretch",
+   10
+  ],
+  [
+   "lamar",
+   "stretch",
+   10
+  ],
+  [
+   "stretch",
+   "d",
+   10
+  ],
+  [
+   "stretch",
+   "families",
+   10
+  ],
+  [
+   "franklin",
+   "tanisha",
+   10
+  ],
+  [
+   "lester",
+   "rickie",
+   12
+  ],
+  [
+   "lester",
+   "packie",
+   12
+  ],
+  [
+   "franklin",
+   "lester",
+   16
+  ],
+  [
+   "trevor",
+   "ron",
+   17
+  ],
+  [
+   "trevor",
+   "wade",
+   17
+  ],
+  [
+   "trevor",
+   "johnny",
+   17
+  ],
+  [
+   "trevor",
+   "ashley",
+   17
+  ],
+  [
+   "trevor",
+   "terry",
+   17
+  ],
+  [
+   "trevor",
+   "clay",
+   17
+  ],
+  [
+   "johnny",
+   "ashley",
+   17
+  ],
+  [
+   "johnny",
+   "terry",
+   17
+  ],
+  [
+   "johnny",
+   "clay",
+   17
+  ],
+  [
+   "terry",
+   "clay",
+   17
+  ],
+  [
+   "johnny",
+   "lost-mc",
+   17
+  ],
+  [
+   "terry",
+   "lost-mc",
+   17
+  ],
+  [
+   "clay",
+   "lost-mc",
+   17
+  ],
+  [
+   "trevor",
+   "lost-mc",
+   17
+  ],
+  [
+   "ron",
+   "lost-mc",
+   19
+  ],
+  [
+   "trevor",
+   "chef",
+   18
+  ],
+  [
+   "trevor",
+   "tao",
+   18
+  ],
+  [
+   "trevor",
+   "translator",
+   18
+  ],
+  [
+   "tao",
+   "translator",
+   18
+  ],
+  [
+   "trevor",
+   "oneils",
+   20
+  ],
+  [
+   "tao",
+   "oneils",
+   20
+  ],
+  [
+   "translator",
+   "oneils",
+   20
+  ],
+  [
+   "wade",
+   "floyd",
+   21
+  ],
+  [
+   "trevor",
+   "floyd",
+   21
+  ],
+  [
+   "floyd",
+   "debra",
+   21
+  ],
+  [
+   "trevor",
+   "amanda",
+   22
+  ],
+  [
+   "trevor",
+   "jimmy",
+   22
+  ],
+  [
+   "trevor",
+   "tracey",
+   22
+  ],
+  [
+   "trevor",
+   "lazlow",
+   22
+  ],
+  [
+   "michael",
+   "lazlow",
+   22
+  ],
+  [
+   "tracey",
+   "lazlow",
+   22
+  ],
+  [
+   "michael",
+   "dave",
+   23
+  ],
+  [
+   "dave",
+   "kerimov",
+   23
+  ],
+  [
+   "michael",
+   "kerimov",
+   23
+  ],
+  [
+   "dave",
+   "fib",
+   23
+  ],
+  [
+   "franklin",
+   "trevor",
+   24
+  ],
+  [
+   "michael",
+   "steve",
+   24
+  ],
+  [
+   "franklin",
+   "steve",
+   24
+  ],
+  [
+   "trevor",
+   "steve",
+   24
+  ],
+  [
+   "dave",
+   "steve",
+   24
+  ],
+  [
+   "steve",
+   "sanchez",
+   24
+  ],
+  [
+   "dave",
+   "sanchez",
+   24
+  ],
+  [
+   "steve",
+   "fib",
+   24
+  ],
+  [
+   "sanchez",
+   "fib",
+   24
+  ],
+  [
+   "fib",
+   "iaa",
+   24
+  ],
+  [
+   "kerimov",
+   "iaa",
+   24
+  ],
+  [
+   "trevor",
+   "kerimov",
+   24
+  ],
+  [
+   "franklin",
+   "dave",
+   24
+  ],
+  [
+   "trevor",
+   "dave",
+   24
+  ],
+  [
+   "steve",
+   "kerimov",
+   25
+  ],
+  [
+   "lamar",
+   "trevor",
+   26
+  ],
+  [
+   "trevor",
+   "ballas",
+   26
+  ],
+  [
+   "amanda",
+   "fabien",
+   27
+  ],
+  [
+   "michael",
+   "fabien",
+   27
+  ],
+  [
+   "trevor",
+   "merryweather",
+   28
+  ],
+  [
+   "floyd",
+   "merryweather",
+   28
+  ],
+  [
+   "wade",
+   "merryweather",
+   28
+  ],
+  [
+   "trevor",
+   "lester",
+   31
+  ],
+  [
+   "michael",
+   "merryweather",
+   31
+  ],
+  [
+   "franklin",
+   "merryweather",
+   31
+  ],
+  [
+   "lester",
+   "brett",
+   32
+  ],
+  [
+   "franklin",
+   "brett",
+   32
+  ],
+  [
+   "michael",
+   "devin",
+   39
+  ],
+  [
+   "steve",
+   "devin",
+   39
+  ],
+  [
+   "franklin",
+   "devin",
+   40
+  ],
+  [
+   "trevor",
+   "devin",
+   40
+  ],
+  [
+   "devin",
+   "molly",
+   40
+  ],
+  [
+   "franklin",
+   "molly",
+   40
+  ],
+  [
+   "michael",
+   "molly",
+   40
+  ],
+  [
+   "trevor",
+   "chad",
+   41
+  ],
+  [
+   "franklin",
+   "chad",
+   41
+  ],
+  [
+   "michael",
+   "solomon",
+   42
+  ],
+  [
+   "michael",
+   "rocco",
+   42
+  ],
+  [
+   "solomon",
+   "rocco",
+   42
+  ],
+  [
+   "solomon",
+   "milton",
+   42
+  ],
+  [
+   "solomon",
+   "anton",
+   42
+  ],
+  [
+   "rocco",
+   "milton",
+   42
+  ],
+  [
+   "rocco",
+   "anton",
+   42
+  ],
+  [
+   "michael",
+   "milton",
+   42
+  ],
+  [
+   "michael",
+   "anton",
+   42
+  ],
+  [
+   "martin",
+   "patricia",
+   43
+  ],
+  [
+   "martin",
+   "javier",
+   43
+  ],
+  [
+   "michael",
+   "javier",
+   43
+  ],
+  [
+   "trevor",
+   "martin",
+   43
+  ],
+  [
+   "trevor",
+   "patricia",
+   43
+  ],
+  [
+   "michael",
+   "patricia",
+   43
+  ],
+  [
+   "ron",
+   "merryweather",
+   45
+  ],
+  [
+   "franklin",
+   "oneils",
+   47
+  ],
+  [
+   "michael",
+   "oneils",
+   47
+  ],
+  [
+   "trevor",
+   "debra",
+   52
+  ],
+  [
+   "wade",
+   "debra",
+   52
+  ],
+  [
+   "wei",
+   "tao",
+   54
+  ],
+  [
+   "wei",
+   "trevor",
+   54
+  ],
+  [
+   "wei",
+   "michael",
+   54
+  ],
+  [
+   "wei",
+   "translator",
+   54
+  ],
+  [
+   "dave",
+   "brad",
+   54
+  ],
+  [
+   "lamar",
+   "devin",
+   55
+  ],
+  [
+   "franklin",
+   "wei",
+   56
+  ],
+  [
+   "stretch",
+   "ballas",
+   67
+  ],
+  [
+   "tanisha",
+   "lamar",
+   67
+  ],
+  [
+   "michael",
+   "lamar",
+   67
+  ],
+  [
+   "michael",
+   "stretch",
+   67
+  ],
+  [
+   "devin",
+   "solomon",
+   66
+  ],
+  [
+   "molly",
+   "solomon",
+   66
+  ],
+  [
+   "devin",
+   "merryweather",
+   68
+  ],
+  [
+   "devin",
+   "amanda",
+   68
+  ],
+  [
+   "devin",
+   "tracey",
+   68
+  ]
+ ],
+ "couples": [
+  [
+   "michael",
+   "amanda",
+   3
+  ],
+  [
+   "floyd",
+   "debra",
+   21,
+   52
+  ],
+  [
+   "martin",
+   "patricia",
+   43
+  ]
+ ],
+ "kids": [
+  [
+   "michael",
+   "jimmy",
+   3
+  ],
+  [
+   "amanda",
+   "jimmy",
+   4
+  ],
+  [
+   "michael",
+   "tracey",
+   4
+  ],
+  [
+   "amanda",
+   "tracey",
+   4
+  ],
+  [
+   "wei",
+   "tao",
+   54
+  ]
+ ]
+}

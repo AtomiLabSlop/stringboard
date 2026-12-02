@@ -1,0 +1,2500 @@
+{
+ "id": "cyberpunk2077",
+ "title": "Cyberpunk 2077",
+ "type": "game",
+ "unit": "Mission",
+ "theme": {
+  "colors": [
+   "#10141C",
+   "#FCEE0A",
+   "#00D4E5",
+   "#B72D54"
+  ],
+  "motif": "neon"
+ },
+ "notes": {
+  "scope": "Base game main story, including alternative lifepaths and endings. Phantom Liberty and optional side jobs are excluded.",
+  "ordering": "Act 2 contains parallel storylines that can be completed in different orders. These positions represent one valid progression.",
+  "spoiler_safety": "Alternative lifepaths and endings require branch-aware filtering in addition to numeric position filtering. Conditional deaths and romances are not recorded as unconditional events.",
+  "lifepaths": {
+   "nomad": [
+    1
+   ],
+   "streetkid": [
+    2
+   ],
+   "corpo": [
+    3
+   ]
+  },
+  "ending_paths": {
+   "the_devil": [
+    30,
+    31,
+    32
+   ],
+   "the_star": [
+    33,
+    34,
+    35,
+    39,
+    40
+   ],
+   "the_sun": [
+    36,
+    37,
+    39,
+    41
+   ],
+   "secret": [
+    38,
+    39,
+    41
+   ],
+   "temperance_nomad": [
+    33,
+    34,
+    35,
+    39,
+    42
+   ],
+   "temperance_rogue": [
+    36,
+    37,
+    39,
+    42
+   ],
+   "temperance_secret": [
+    38,
+    39,
+    42
+   ]
+  },
+  "sources": [
+   "https://www.powerpyx.com/cyberpunk-2077-walkthrough-all-missions/",
+   "https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Main_Jobs",
+   "https://www.rpgsite.net/feature/14978-cyberpunk-2077-mission-list-all-main-story-missions-for-20-and-phantom-liberty"
+  ]
+ },
+ "steps": [
+  [
+   1,
+   "The Nomad",
+   "V leaves their former nomad clan and accepts a smuggling job involving Jackie Welles. After crossing the border into Night City, the two escape corporate pursuers and begin a partnership.",
+   [
+    "V",
+    "Jackie Welles",
+    "Badlands",
+    "Border",
+    "Smuggling",
+    "Nomads"
+   ]
+  ],
+  [
+   2,
+   "The Streetkid",
+   "In this alternative opening, V returns to Heywood and accepts a job to steal an expensive vehicle. Jackie attempts to steal the same car, and their shared encounter with the police leads to a friendship.",
+   [
+    "V",
+    "Jackie Welles",
+    "Heywood",
+    "Kirk Sawyer",
+    "Pepe",
+    "Police"
+   ]
+  ],
+  [
+   3,
+   "The Corpo-Rat",
+   "In this alternative opening, V works in Arasaka's counterintelligence division under Arthur Jenkins. A corporate power struggle costs V their position, leaving Jackie to help them begin a different life.",
+   [
+    "V",
+    "Arasaka",
+    "Arthur Jenkins",
+    "Susan Abernathy",
+    "Jackie Welles",
+    "Counterintelligence"
+   ]
+  ],
+  [
+   4,
+   "Practice Makes Perfect",
+   "Jackie offers V a combat training simulation before their next assignment. T-Bug assists with instruction covering weapons, hacking and stealth.",
+   [
+    "V",
+    "Jackie",
+    "T-Bug",
+    "Militech",
+    "Training",
+    "Quickhacking"
+   ]
+  ],
+  [
+   5,
+   "The Rescue",
+   "V and Jackie investigate an apartment where scavengers are holding a kidnapped woman. With T-Bug's assistance, they locate Sandra Dorsett and arrange emergency medical treatment.",
+   [
+    "Sandra Dorsett",
+    "Scavengers",
+    "Trauma Team",
+    "T-Bug",
+    "Jackie",
+    "Wakako"
+   ]
+  ],
+  [
+   6,
+   "The Ripperdoc",
+   "V visits Viktor Vektor to receive upgraded cyberware. Jackie introduces V to the prospect of working for the influential fixer Dexter DeShawn.",
+   [
+    "Viktor Vektor",
+    "Misty",
+    "Jackie",
+    "Dexter DeShawn",
+    "Cyberware",
+    "Kiroshi"
+   ]
+  ],
+  [
+   7,
+   "The Ride",
+   "Dexter explains a lucrative assignment involving advanced technology belonging to Arasaka. V must acquire a robotic prototype and meet the client who has arranged access to the target.",
+   [
+    "Dexter DeShawn",
+    "Relic",
+    "Arasaka",
+    "Flathead",
+    "Maelstrom",
+    "Evelyn Parker"
+   ]
+  ],
+  [
+   8,
+   "The Pickup",
+   "V negotiates with the Maelstrom gang to obtain a Flathead robot previously purchased by Dexter. Contact with Militech representative Meredith Stout creates several possible ways to resolve the transaction.",
+   [
+    "Maelstrom",
+    "Royce",
+    "Dum Dum",
+    "Brick",
+    "Meredith Stout",
+    "Flathead",
+    "All Foods"
+   ]
+  ],
+  [
+   9,
+   "The Information",
+   "V meets Evelyn Parker at Lizzie's Bar and works with Judy Alvarez to examine a recording of Yorinobu Arasaka's penthouse. The investigation identifies the Relic's location and security arrangements.",
+   [
+    "Evelyn Parker",
+    "Judy Alvarez",
+    "Yorinobu Arasaka",
+    "Relic",
+    "Braindance",
+    "Konpeki Plaza",
+    "Adam Smasher"
+   ]
+  ],
+  [
+   10,
+   "The Heist",
+   "V and Jackie infiltrate Konpeki Plaza to steal the Relic but witness Yorinobu kill his father, Saburo. The operation collapses, Jackie dies from his injuries, T-Bug is lost and Dexter shoots V after their escape.",
+   [
+    "Konpeki Plaza",
+    "Saburo Arasaka",
+    "Yorinobu",
+    "Jackie",
+    "T-Bug",
+    "Relic",
+    "Dexter",
+    "Delamain"
+   ]
+  ],
+  [
+   11,
+   "Love Like Fire",
+   "V experiences Johnny Silverhand's memories of an attack on Arasaka Tower in 2023. The recollection depicts Johnny's capture and the use of technology capable of digitizing human consciousness.",
+   [
+    "Johnny Silverhand",
+    "Rogue",
+    "Spider Murphy",
+    "Shaitan",
+    "Adam Smasher",
+    "Soulkiller",
+    "2023"
+   ]
+  ],
+  [
+   12,
+   "Playing for Time",
+   "Takemura retrieves V from a landfill after killing Dexter, but Arasaka forces pursue them both. Viktor discovers that the Relic has revived V and is gradually replacing their identity with Johnny Silverhand's digital consciousness.",
+   [
+    "Goro Takemura",
+    "Dexter",
+    "Viktor",
+    "Johnny",
+    "Relic",
+    "Misty",
+    "Tom's Diner"
+   ]
+  ],
+  [
+   13,
+   "Automatic Love",
+   "V contacts Judy to investigate Evelyn's disappearance and visits the Clouds establishment. Conversations with its staff reveal that Evelyn suffered a serious incident and was transferred elsewhere.",
+   [
+    "Judy",
+    "Evelyn",
+    "Clouds",
+    "Woodman",
+    "Skye",
+    "Angel",
+    "Dolls"
+   ]
+  ],
+  [
+   14,
+   "The Space in Between",
+   "V follows the trail to Fingers, a ripperdoc operating in Japantown. His account indicates that Evelyn was taken away after he failed to repair her condition.",
+   [
+    "Fingers",
+    "Evelyn",
+    "Judy",
+    "Japantown",
+    "Wakako",
+    "Ripperdoc"
+   ]
+  ],
+  [
+   15,
+   "Disasterpiece",
+   "V and Judy investigate an illegal braindance recording to identify the facility where Evelyn is being held. They enter a scavenger operation and recover her alive.",
+   [
+    "Evelyn",
+    "Judy",
+    "Scavengers",
+    "Braindance",
+    "Electric Corporation",
+    "Rescue"
+   ]
+  ],
+  [
+   16,
+   "Double Life",
+   "Judy helps V examine recordings recovered from Evelyn's experiences. The material connects Evelyn's original assignment to the Voodoo Boys and their interest in Johnny Silverhand.",
+   [
+    "Evelyn",
+    "Judy",
+    "Voodoo Boys",
+    "Brigitte",
+    "Johnny",
+    "Braindance"
+   ]
+  ],
+  [
+   17,
+   "M'ap Tann Pèlen",
+   "V travels to Pacifica and establishes contact with Placide, a member of the Voodoo Boys. Placide offers access to the gang's leadership in exchange for investigating an operation inside the Grand Imperial Mall.",
+   [
+    "Pacifica",
+    "Placide",
+    "Voodoo Boys",
+    "Grand Imperial Mall",
+    "Animals",
+    "Mr. Hands"
+   ]
+  ],
+  [
+   18,
+   "I Walk the Line",
+   "V infiltrates the mall and discovers a NetWatch agent investigating the Voodoo Boys. The agent challenges Placide's account of the operation, forcing V to decide whom to trust.",
+   [
+    "Placide",
+    "NetWatch",
+    "Bryce Mosley",
+    "Sasquatch",
+    "Animals",
+    "Grand Imperial Mall"
+   ]
+  ],
+  [
+   19,
+   "Never Fade Away",
+   "During a connection arranged by the Voodoo Boys, V experiences Johnny's memories of Alt Cunningham's abduction in 2013. The memories depict an attempt to rescue Alt from Arasaka and reveal her connection to Soulkiller.",
+   [
+    "Johnny",
+    "Alt Cunningham",
+    "Rogue",
+    "Thompson",
+    "Arasaka",
+    "Soulkiller",
+    "2013"
+   ]
+  ],
+  [
+   20,
+   "Transmission",
+   "Brigitte uses V's connection to Johnny to establish contact with Alt Cunningham beyond the Blackwall. Alt explains that access to Mikoshi could allow her to separate V from Johnny.",
+   [
+    "Brigitte",
+    "Alt Cunningham",
+    "Blackwall",
+    "Mikoshi",
+    "Voodoo Boys",
+    "Cyberspace"
+   ]
+  ],
+  [
+   21,
+   "Ghost Town",
+   "V approaches Rogue for help locating Anders Hellman, an engineer connected to the Relic. Rogue introduces Panam Palmer, who requires assistance recovering her stolen vehicle and cargo before helping V.",
+   [
+    "Rogue",
+    "Panam Palmer",
+    "Anders Hellman",
+    "Nash",
+    "Raffen Shiv",
+    "Rocky Ridge",
+    "Afterlife"
+   ]
+  ],
+  [
+   22,
+   "Lightning Breaks",
+   "V and Panam prepare an operation to intercept the transport carrying Hellman. They interfere with local power infrastructure and bring the aircraft down in the Badlands.",
+   [
+    "Panam",
+    "Hellman",
+    "Kang Tao",
+    "Badlands",
+    "Power station",
+    "AV"
+   ]
+  ],
+  [
+   23,
+   "Life During Wartime",
+   "V and Panam investigate the aircraft crash and locate survivors from the Aldecaldos. After capturing Hellman, V learns more about the Relic's operation and the severity of their condition.",
+   [
+    "Anders Hellman",
+    "Panam",
+    "Mitch",
+    "Scorpion",
+    "Saul",
+    "Kang Tao",
+    "Relic"
+   ]
+  ],
+  [
+   24,
+   "Down on the Street",
+   "Takemura introduces V to Sandayu Oda in an attempt to obtain assistance from within Arasaka. When Oda refuses, Takemura and V obtain information from Wakako about an upcoming corporate parade.",
+   [
+    "Takemura",
+    "Sandayu Oda",
+    "Hanako Arasaka",
+    "Wakako",
+    "Japantown",
+    "Parade"
+   ]
+  ],
+  [
+   25,
+   "Gimme Danger",
+   "V and Takemura investigate an Arasaka industrial facility connected to the parade. V infiltrates the compound and compromises the systems controlling Hanako's parade float.",
+   [
+    "Takemura",
+    "Arasaka",
+    "Industrial Park",
+    "Hanako",
+    "Parade float",
+    "Security"
+   ]
+  ],
+  [
+   26,
+   "Play It Safe",
+   "V helps Takemura bypass security during the Arasaka memorial parade. After V confronts Oda, Takemura takes Hanako away from the procession so that she can hear their account of Saburo's death.",
+   [
+    "Takemura",
+    "Hanako",
+    "Oda",
+    "Arasaka",
+    "Parade",
+    "Adam Smasher"
+   ]
+  ],
+  [
+   27,
+   "Search and Destroy",
+   "V meets Takemura and Hanako at a hideout, but Arasaka forces attack the building. After escaping, V receives a message from Hanako indicating that she is willing to discuss cooperation.",
+   [
+    "Takemura",
+    "Hanako",
+    "Arasaka",
+    "Hideout",
+    "Johnny",
+    "Proxy"
+   ]
+  ],
+  [
+   28,
+   "Tapeworm",
+   "Across several episodes of deteriorating health, V has increasingly personal conversations with Johnny. Their relationship develops as Johnny discusses his past and proposes confronting Adam Smasher with Rogue's assistance.",
+   [
+    "Johnny",
+    "V",
+    "Relic",
+    "Dog tags",
+    "Rogue",
+    "Adam Smasher"
+   ]
+  ],
+  [
+   29,
+   "Nocturne Op55N1",
+   "V meets Hanako at Embers, where she proposes a plan to challenge Yorinobu's control of Arasaka. After another medical crisis, V must decide how to proceed with the remaining time available, including the option of abandoning further attempts to survive.",
+   [
+    "Hanako",
+    "Embers",
+    "Viktor",
+    "Misty",
+    "Johnny",
+    "Arasaka",
+    "Choice"
+   ]
+  ],
+  [
+   30,
+   "Last Caress",
+   "On Hanako's route, V travels to an Arasaka estate to recover her from corporate security forces. Together they prepare to confront Yorinobu's administration.",
+   [
+    "Hanako",
+    "Hellman",
+    "Arasaka estate",
+    "Corporate security",
+    "Yorinobu"
+   ]
+  ],
+  [
+   31,
+   "Totalimmortal",
+   "Hanako presents Saburo's digital consciousness to Arasaka's leadership as evidence against Yorinobu. V confronts Adam Smasher while Hanako moves to reclaim control of the corporation.",
+   [
+    "Hanako",
+    "Saburo",
+    "Yorinobu",
+    "Adam Smasher",
+    "Arasaka Tower",
+    "Engram"
+   ]
+  ],
+  [
+   32,
+   "Where Is My Mind?",
+   "After Arasaka removes the Relic, V undergoes medical testing aboard an orbital facility. With their long-term survival still uncertain, V must choose between returning to Earth and entering Arasaka's digital preservation program.",
+   [
+    "Orbital station",
+    "Relic",
+    "Arasaka",
+    "Secure Your Soul",
+    "Saburo",
+    "Yorinobu"
+   ]
+  ],
+  [
+   33,
+   "We Gotta Live Together",
+   "On the Aldecaldos route, Panam brings V to the nomad camp and presents a plan to reach Mikoshi through a construction project. Saul agrees to support the operation.",
+   [
+    "Panam",
+    "Saul",
+    "Aldecaldos",
+    "Mitch",
+    "Basilisk",
+    "Mikoshi"
+   ]
+  ],
+  [
+   34,
+   "Forward to Death",
+   "The Aldecaldos advance toward a construction facility that provides access beneath Arasaka Tower. V and Panam participate in the operation while the clan faces substantial resistance.",
+   [
+    "Panam",
+    "Saul",
+    "Mitch",
+    "Aldecaldos",
+    "Basilisk",
+    "Construction site"
+   ]
+  ],
+  [
+   35,
+   "Belly of the Beast",
+   "V enters Arasaka's underground infrastructure with Panam and Saul. Adam Smasher kills Saul during the confrontation before V reaches Mikoshi.",
+   [
+    "Panam",
+    "Saul",
+    "Adam Smasher",
+    "Mikoshi",
+    "Arasaka",
+    "Alt Cunningham"
+   ]
+  ],
+  [
+   36,
+   "For Whom the Bell Tolls",
+   "On Rogue's route, Johnny takes control of V's body and recruits Rogue for an assault on Arasaka Tower. Rogue brings together resources and allies for the operation.",
+   [
+    "Johnny",
+    "Rogue",
+    "Afterlife",
+    "Weyland",
+    "Arasaka Tower",
+    "Mikoshi"
+   ]
+  ],
+  [
+   37,
+   "Knockin' on Heaven's Door",
+   "Johnny and Rogue fight their way through Arasaka Tower to reach Mikoshi. Rogue dies during the confrontation with Adam Smasher, leaving Johnny to complete the operation.",
+   [
+    "Johnny",
+    "Rogue",
+    "Adam Smasher",
+    "Weyland",
+    "Arasaka Tower",
+    "Mikoshi"
+   ]
+  ],
+  [
+   38,
+   "(Don't Fear) The Reaper",
+   "On the secret route, V and Johnny enter Arasaka Tower without recruiting their friends for the assault. If V survives the operation, they gain access to Mikoshi without exposing Rogue or the Aldecaldos to the other routes' losses.",
+   [
+    "V",
+    "Johnny",
+    "Arasaka Tower",
+    "Adam Smasher",
+    "Mikoshi",
+    "Alt Cunningham"
+   ]
+  ],
+  [
+   39,
+   "Changes",
+   "Inside Mikoshi, Alt separates V's consciousness from Johnny's and reveals that the Relic has permanently altered V's body. V and Johnny must decide which of them will return to the physical world.",
+   [
+    "V",
+    "Johnny",
+    "Alt Cunningham",
+    "Mikoshi",
+    "Soulkiller",
+    "Engram",
+    "Blackwall"
+   ]
+  ],
+  [
+   40,
+   "All Along the Watchtower",
+   "V returns to their body and joins Panam and the Aldecaldos in leaving Night City. The clan offers connections that may provide another opportunity to seek treatment.",
+   [
+    "V",
+    "Panam",
+    "Aldecaldos",
+    "Mitch",
+    "Night City",
+    "Arizona"
+   ]
+  ],
+  [
+   41,
+   "Path of Glory",
+   "V becomes a prominent mercenary associated with the Afterlife and accepts a dangerous assignment from Mr. Blue Eyes. The mission takes V toward the Crystal Palace orbital casino.",
+   [
+    "V",
+    "Afterlife",
+    "Mr. Blue Eyes",
+    "Crystal Palace",
+    "Space",
+    "Mercenary"
+   ]
+  ],
+  [
+   42,
+   "New Dawn Fades",
+   "Johnny remains in V's body and prepares to leave Night City. Before departing, he acknowledges the people and experiences that shaped his second chance at life.",
+   [
+    "Johnny",
+    "V",
+    "Steve",
+    "Columbarium",
+    "Guitar",
+    "Night City"
+   ]
+  ]
+ ],
+ "chars": [
+  {
+   "id": "v",
+   "name": "V",
+   "role": "Mercenary",
+   "from": 1,
+   "facts": [
+    [
+     5,
+     "Works as a mercenary alongside Jackie Welles."
+    ],
+    [
+     7,
+     "Accepts a contract to steal Arasaka's Relic."
+    ],
+    [
+     10,
+     "Inserts the damaged Relic into their own neural interface."
+    ],
+    [
+     10,
+     "Is shot by Dexter DeShawn."
+    ],
+    [
+     12,
+     "Survives because the Relic reconstructs damaged neural tissue."
+    ],
+    [
+     12,
+     "Shares their mind with Johnny Silverhand's digital consciousness."
+    ],
+    [
+     23,
+     "Learns that removing the Relic is extremely dangerous."
+    ],
+    [
+     29,
+     "Faces a decision about whom to trust with their survival."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "jackie",
+   "name": "Jackie Welles",
+   "role": "Mercenary",
+   "from": 1,
+   "facts": [
+    [
+     4,
+     "Works alongside V as a mercenary."
+    ],
+    [
+     5,
+     "Participates in the rescue of Sandra Dorsett."
+    ],
+    [
+     6,
+     "Is romantically involved with Misty."
+    ],
+    [
+     6,
+     "Hopes to become a prominent Night City mercenary."
+    ],
+    [
+     10,
+     "Participates in the theft of the Relic."
+    ],
+    [
+     10,
+     "Transfers the Relic to V after sustaining serious injuries."
+    ],
+    [
+     10,
+     "Dies before reaching safety."
+    ]
+   ],
+   "main": true,
+   "dead": 10
+  },
+  {
+   "id": "johnny",
+   "name": "Johnny Silverhand",
+   "role": "Rockerboy",
+   "from": 11,
+   "facts": [
+    [
+     11,
+     "Was a musician and opponent of Arasaka."
+    ],
+    [
+     11,
+     "Participated in an attack on Arasaka Tower in 2023."
+    ],
+    [
+     11,
+     "His memories depict a confrontation with Adam Smasher."
+    ],
+    [
+     12,
+     "Exists as a digital consciousness stored on the Relic."
+    ],
+    [
+     12,
+     "Shares V's neural system."
+    ],
+    [
+     19,
+     "Previously had a romantic relationship with Alt Cunningham."
+    ],
+    [
+     20,
+     "Can communicate with Alt through V's neural connection."
+    ],
+    [
+     28,
+     "Wants to settle his unfinished conflict with Adam Smasher."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "t-bug",
+   "name": "T-Bug",
+   "role": "Netrunner",
+   "from": 4,
+   "facts": [
+    [
+     4,
+     "Provides V with virtual combat training."
+    ],
+    [
+     5,
+     "Assists V and Jackie remotely during their rescue assignment."
+    ],
+    [
+     10,
+     "Supports the Konpeki Plaza infiltration."
+    ],
+    [
+     10,
+     "Loses contact with the team after Arasaka security detects the intrusion."
+    ]
+   ],
+   "main": false,
+   "dead": 10
+  },
+  {
+   "id": "viktor",
+   "name": "Viktor Vektor",
+   "role": "Ripperdoc",
+   "from": 6,
+   "facts": [
+    [
+     6,
+     "Operates a cyberware clinic in Little China."
+    ],
+    [
+     6,
+     "Has an established friendship with V."
+    ],
+    [
+     6,
+     "Installs upgraded cyberware for V on credit."
+    ],
+    [
+     12,
+     "Treats V following the failed Arasaka operation."
+    ],
+    [
+     12,
+     "Identifies the Relic as the cause of V's neurological condition."
+    ],
+    [
+     29,
+     "Treats V after another serious episode of neurological deterioration."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "misty",
+   "name": "Misty Olszewski",
+   "role": "Esoterica shop owner",
+   "from": 6,
+   "facts": [
+    [
+     6,
+     "Operates Misty's Esoterica near Viktor's clinic."
+    ],
+    [
+     6,
+     "Is Jackie's romantic partner."
+    ],
+    [
+     12,
+     "Mourns Jackie's death."
+    ],
+    [
+     12,
+     "Helps V understand their new circumstances."
+    ],
+    [
+     12,
+     "Provides medication affecting Johnny's influence over V."
+    ],
+    [
+     29,
+     "Supports V while they consider their remaining options."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "dexter",
+   "name": "Dexter DeShawn",
+   "role": "Fixer",
+   "from": 7,
+   "facts": [
+    [
+     7,
+     "Hires V and Jackie for a major corporate theft."
+    ],
+    [
+     7,
+     "Works with Evelyn Parker to arrange the assignment."
+    ],
+    [
+     8,
+     "Previously purchased the Flathead from Maelstrom."
+    ],
+    [
+     10,
+     "Coordinates the Konpeki Plaza operation."
+    ],
+    [
+     10,
+     "Shoots V following the failed heist."
+    ],
+    [
+     12,
+     "Is forced by Takemura to reveal V's location."
+    ],
+    [
+     12,
+     "Is killed by Takemura."
+    ]
+   ],
+   "main": true,
+   "dead": 12
+  },
+  {
+   "id": "evelyn",
+   "name": "Evelyn Parker",
+   "role": "Doll",
+   "from": 9,
+   "facts": [
+    [
+     9,
+     "Is the client behind Dexter's Relic theft assignment."
+    ],
+    [
+     9,
+     "Has access to Yorinobu Arasaka's penthouse through her work."
+    ],
+    [
+     9,
+     "Is a friend of Judy Alvarez."
+    ],
+    [
+     9,
+     "Proposes excluding Dexter from the eventual payment."
+    ],
+    [
+     13,
+     "Previously worked at Clouds."
+    ],
+    [
+     15,
+     "Is recovered from a scavenger facility."
+    ],
+    [
+     16,
+     "Was originally hired by the Voodoo Boys to record information about Yorinobu's penthouse."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "judy",
+   "name": "Judy Alvarez",
+   "role": "Braindance technician",
+   "from": 9,
+   "facts": [
+    [
+     9,
+     "Works with braindance recordings at Lizzie's Bar."
+    ],
+    [
+     9,
+     "Is associated with the Mox."
+    ],
+    [
+     9,
+     "Helps V analyze Evelyn's recording of Konpeki Plaza."
+    ],
+    [
+     13,
+     "Assists V in investigating Evelyn's disappearance."
+    ],
+    [
+     15,
+     "Helps locate and rescue Evelyn."
+    ],
+    [
+     16,
+     "Recovers recordings connecting Evelyn to the Voodoo Boys."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "takemura",
+   "name": "Goro Takemura",
+   "role": "Arasaka bodyguard",
+   "from": 10,
+   "facts": [
+    [
+     10,
+     "Serves as Saburo Arasaka's personal bodyguard."
+    ],
+    [
+     10,
+     "Is present at Konpeki Plaza during Saburo's visit."
+    ],
+    [
+     12,
+     "Kills Dexter after locating V."
+    ],
+    [
+     12,
+     "Becomes a target of Arasaka's own forces."
+    ],
+    [
+     12,
+     "Seeks evidence against Yorinobu Arasaka."
+    ],
+    [
+     24,
+     "Attempts to gain support through Sandayu Oda."
+    ],
+    [
+     26,
+     "Removes Hanako from the corporate parade."
+    ],
+    [
+     27,
+     "Is caught in an Arasaka attack on the hideout."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "saburo",
+   "name": "Saburo Arasaka",
+   "role": "Corporate patriarch",
+   "from": 10,
+   "facts": [
+    [
+     10,
+     "Leads the Arasaka Corporation."
+    ],
+    [
+     10,
+     "Is Yorinobu Arasaka's father."
+    ],
+    [
+     10,
+     "Travels to Night City to confront Yorinobu over the Relic."
+    ],
+    [
+     10,
+     "Is killed by Yorinobu in his penthouse."
+    ],
+    [
+     11,
+     "Appears in Johnny's recollection of his capture in 2023."
+    ],
+    [
+     24,
+     "Is being commemorated by Arasaka in a public memorial parade."
+    ]
+   ],
+   "main": true,
+   "dead": 10
+  },
+  {
+   "id": "yorinobu",
+   "name": "Yorinobu Arasaka",
+   "role": "Corporate heir",
+   "from": 9,
+   "facts": [
+    [
+     9,
+     "Possesses an advanced Relic prototype."
+    ],
+    [
+     9,
+     "Keeps the prototype inside his Konpeki Plaza penthouse."
+    ],
+    [
+     10,
+     "Is the son of Saburo Arasaka."
+    ],
+    [
+     10,
+     "Kills his father during a private confrontation."
+    ],
+    [
+     10,
+     "Claims that Saburo was poisoned."
+    ],
+    [
+     12,
+     "Has taken control of Arasaka."
+    ],
+    [
+     24,
+     "Is Hanako Arasaka's brother."
+    ],
+    [
+     29,
+     "Faces opposition from Hanako within the corporation."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "hanako",
+   "name": "Hanako Arasaka",
+   "role": "Arasaka executive",
+   "from": 26,
+   "facts": [
+    [
+     26,
+     "Is Saburo Arasaka's daughter and Yorinobu's sister."
+    ],
+    [
+     26,
+     "Participates in the memorial parade honoring her father."
+    ],
+    [
+     26,
+     "Is protected by Sandayu Oda."
+    ],
+    [
+     26,
+     "Is taken away by Takemura."
+    ],
+    [
+     27,
+     "Hears V's account of Saburo's death."
+    ],
+    [
+     27,
+     "Contacts V through a remotely controlled proxy."
+    ],
+    [
+     29,
+     "Offers to help V in exchange for assistance against Yorinobu."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "smasher",
+   "name": "Adam Smasher",
+   "role": "Corporate cyborg",
+   "from": 9,
+   "facts": [
+    [
+     9,
+     "Is associated with Yorinobu Arasaka."
+    ],
+    [
+     9,
+     "Possesses extensive cybernetic body modifications."
+    ],
+    [
+     10,
+     "Is present at Konpeki Plaza during the failed heist."
+    ],
+    [
+     11,
+     "Appears as an adversary in Johnny's memories of 2023."
+    ],
+    [
+     26,
+     "Is present during the Arasaka memorial parade."
+    ],
+    [
+     28,
+     "Remains a target of Johnny's desire for revenge."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "rogue",
+   "name": "Rogue Amendiares",
+   "role": "Fixer",
+   "from": 11,
+   "facts": [
+    [
+     11,
+     "Participates in Johnny's remembered attack on Arasaka Tower."
+    ],
+    [
+     19,
+     "Previously worked with Johnny as a mercenary."
+    ],
+    [
+     19,
+     "Assisted Johnny in his attempt to rescue Alt Cunningham."
+    ],
+    [
+     21,
+     "Operates as an influential fixer at the Afterlife."
+    ],
+    [
+     21,
+     "Provides information about Anders Hellman's transport."
+    ],
+    [
+     21,
+     "Connects V with Panam Palmer."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "alt",
+   "name": "Alt Cunningham",
+   "role": "Netrunner",
+   "from": 19,
+   "facts": [
+    [
+     19,
+     "Was romantically involved with Johnny Silverhand in 2013."
+    ],
+    [
+     19,
+     "Developed the technology known as Soulkiller."
+    ],
+    [
+     19,
+     "Was abducted by Arasaka because of her technical expertise."
+    ],
+    [
+     19,
+     "Her physical body dies during Johnny's attempted rescue as depicted in his memories."
+    ],
+    [
+     20,
+     "Exists as a digital intelligence beyond the Blackwall."
+    ],
+    [
+     20,
+     "Requires access to Mikoshi to separate V and Johnny."
+    ],
+    [
+     39,
+     "Can transfer human consciousness into digital form."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "panam",
+   "name": "Panam Palmer",
+   "role": "Nomad mercenary",
+   "from": 21,
+   "facts": [
+    [
+     21,
+     "Previously traveled with the Aldecaldos."
+    ],
+    [
+     21,
+     "Has separated herself from the clan following disagreements."
+    ],
+    [
+     21,
+     "Works with Rogue as an independent mercenary."
+    ],
+    [
+     21,
+     "Requires help recovering her vehicle and stolen cargo."
+    ],
+    [
+     22,
+     "Helps V intercept Anders Hellman's transport."
+    ],
+    [
+     23,
+     "Attempts to rescue members of her former clan."
+    ],
+    [
+     23,
+     "Has a strained relationship with Saul Bright."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "hellman",
+   "name": "Anders Hellman",
+   "role": "Relic engineer",
+   "from": 23,
+   "facts": [
+    [
+     23,
+     "Was involved in the development of the advanced Relic prototype."
+    ],
+    [
+     23,
+     "Is attempting to leave Arasaka for Kang Tao."
+    ],
+    [
+     23,
+     "Is captured following the crash of his transport."
+    ],
+    [
+     23,
+     "Examines V's neurological condition."
+    ],
+    [
+     23,
+     "Explains that the Relic is modifying V's brain to accommodate Johnny."
+    ],
+    [
+     23,
+     "Provides information about the Relic's design."
+    ],
+    [
+     23,
+     "Is left in Takemura's custody."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "saul",
+   "name": "Saul Bright",
+   "role": "Aldecaldos leader",
+   "from": 23,
+   "facts": [
+    [
+     23,
+     "Leads the Aldecaldos nomad clan."
+    ],
+    [
+     23,
+     "Has disagreements with Panam about the clan's future."
+    ],
+    [
+     23,
+     "Questions Panam about the events surrounding Hellman's transport."
+    ],
+    [
+     23,
+     "Is responsible for the welfare of the clan's members."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "mitch",
+   "name": "Mitch Anderson",
+   "role": "Aldecaldos mechanic",
+   "from": 21,
+   "facts": [
+    [
+     21,
+     "Is a member of the Aldecaldos."
+    ],
+    [
+     21,
+     "Is a longtime friend of Panam."
+    ],
+    [
+     21,
+     "Works closely with Scorpion."
+    ],
+    [
+     23,
+     "Is captured following the aircraft crash."
+    ],
+    [
+     23,
+     "Is rescued by V."
+    ],
+    [
+     23,
+     "Survives the encounter in which Scorpion dies."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "scorpion",
+   "name": "Driss Meriana",
+   "role": "Aldecaldos nomad",
+   "from": 21,
+   "facts": [
+    [
+     21,
+     "Is known within the clan as Scorpion."
+    ],
+    [
+     21,
+     "Is a friend of Panam and Mitch."
+    ],
+    [
+     21,
+     "Belongs to the Aldecaldos."
+    ],
+    [
+     23,
+     "Responds to the crash of Hellman's transport."
+    ],
+    [
+     23,
+     "Is killed during the resulting conflict with Kang Tao forces."
+    ]
+   ],
+   "main": false,
+   "dead": 23,
+   "rename": [
+    [
+     21,
+     "Scorpion"
+    ]
+   ]
+  },
+  {
+   "id": "wakako",
+   "name": "Wakako Okada",
+   "role": "Fixer",
+   "from": 5,
+   "facts": [
+    [
+     5,
+     "Arranges the assignment to recover Sandra Dorsett."
+    ],
+    [
+     5,
+     "Works as a fixer in Night City."
+    ],
+    [
+     14,
+     "Is connected to the arrangements that led to Evelyn's transfer from Fingers."
+    ],
+    [
+     24,
+     "Provides information about the Arasaka memorial parade."
+    ],
+    [
+     24,
+     "Helps V and Takemura investigate the procession's security."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "sandra",
+   "name": "Sandra Dorsett",
+   "role": "Kidnapping victim",
+   "from": 5,
+   "facts": [
+    [
+     5,
+     "Is being held by scavengers in an apartment."
+    ],
+    [
+     5,
+     "Has a premium Trauma Team medical subscription."
+    ],
+    [
+     5,
+     "Has been fitted with unauthorized technology interfering with her medical monitoring."
+    ],
+    [
+     5,
+     "Is rescued by V and Jackie."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "delamain",
+   "name": "Delamain",
+   "role": "Transport AI",
+   "from": 10,
+   "facts": [
+    [
+     10,
+     "Operates an autonomous premium transportation service."
+    ],
+    [
+     10,
+     "Provides transportation for the Konpeki Plaza operation."
+    ],
+    [
+     10,
+     "Transports V and the wounded Jackie away from the hotel."
+    ],
+    [
+     12,
+     "Provides emergency transportation to Viktor's clinic."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "meredith",
+   "name": "Meredith Stout",
+   "role": "Militech agent",
+   "from": 8,
+   "facts": [
+    [
+     8,
+     "Works for Militech."
+    ],
+    [
+     8,
+     "Is investigating the theft of corporate military equipment."
+    ],
+    [
+     8,
+     "Suspects that information about the shipment was leaked internally."
+    ],
+    [
+     8,
+     "Can provide V with a payment chip for the Maelstrom transaction."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "royce",
+   "name": "Simon Randall",
+   "role": "Maelstrom leader",
+   "from": 8,
+   "facts": [
+    [
+     8,
+     "Is known as Royce."
+    ],
+    [
+     8,
+     "Has taken leadership of Maelstrom from Brick."
+    ],
+    [
+     8,
+     "Controls access to the stolen Flathead."
+    ],
+    [
+     8,
+     "Refuses to recognize Dexter's previous payment."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [
+    [
+     8,
+     "Royce"
+    ]
+   ]
+  },
+  {
+   "id": "dum-dum",
+   "name": "Dum Dum",
+   "role": "Maelstrom member",
+   "from": 8,
+   "facts": [
+    [
+     8,
+     "Belongs to the Maelstrom gang."
+    ],
+    [
+     8,
+     "Receives V and Jackie at the All Foods facility."
+    ],
+    [
+     8,
+     "Demonstrates the Flathead prototype."
+    ],
+    [
+     8,
+     "Participates in negotiations over its transfer."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "brick",
+   "name": "Brick",
+   "role": "Former Maelstrom leader",
+   "from": 8,
+   "facts": [
+    [
+     8,
+     "Previously led Maelstrom."
+    ],
+    [
+     8,
+     "Accepted Dexter's original payment for the Flathead."
+    ],
+    [
+     8,
+     "Has been overthrown by Royce."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "woodman",
+   "name": "Oswald Forrest",
+   "role": "Clouds manager",
+   "from": 13,
+   "facts": [
+    [
+     13,
+     "Is known as Woodman."
+    ],
+    [
+     13,
+     "Manages the Clouds establishment."
+    ],
+    [
+     13,
+     "Was responsible for Evelyn after the incident at Clouds."
+    ],
+    [
+     13,
+     "Is connected to Evelyn's transfer to Fingers."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [
+    [
+     13,
+     "Woodman"
+    ]
+   ]
+  },
+  {
+   "id": "fingers",
+   "name": "Finn Gerstatt",
+   "role": "Ripperdoc",
+   "from": 14,
+   "facts": [
+    [
+     14,
+     "Operates under the name Fingers."
+    ],
+    [
+     14,
+     "Runs a clinic in Japantown."
+    ],
+    [
+     14,
+     "Treats people working in the local entertainment industry."
+    ],
+    [
+     14,
+     "Previously attempted to treat Evelyn Parker."
+    ],
+    [
+     14,
+     "Allowed Evelyn to be taken away after failing to restore her condition."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [
+    [
+     14,
+     "Fingers"
+    ]
+   ]
+  },
+  {
+   "id": "brigitte",
+   "name": "Maman Brigitte",
+   "role": "Voodoo Boys leader",
+   "from": 16,
+   "facts": [
+    [
+     16,
+     "Appears in recordings recovered from Evelyn."
+    ],
+    [
+     16,
+     "Was involved in commissioning Evelyn's surveillance of Yorinobu."
+    ],
+    [
+     19,
+     "Uses V's neural connection to access Johnny's memories."
+    ],
+    [
+     20,
+     "Leads the Voodoo Boys' attempt to contact Alt Cunningham."
+    ],
+    [
+     20,
+     "Seeks communication with digital intelligences beyond the Blackwall."
+    ]
+   ],
+   "main": true,
+   "dead": null
+  },
+  {
+   "id": "placide",
+   "name": "Placide",
+   "role": "Voodoo Boys operative",
+   "from": 17,
+   "facts": [
+    [
+     17,
+     "Is a prominent member of the Voodoo Boys in Pacifica."
+    ],
+    [
+     17,
+     "Recruits V to investigate the Grand Imperial Mall."
+    ],
+    [
+     17,
+     "Establishes a direct network connection with V."
+    ],
+    [
+     18,
+     "Has inserted malicious software into V's system."
+    ],
+    [
+     18,
+     "Is using V in an operation against NetWatch."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "mosley",
+   "name": "Bryce Mosley",
+   "role": "NetWatch agent",
+   "from": 18,
+   "facts": [
+    [
+     18,
+     "Operates from inside the Grand Imperial Mall."
+    ],
+    [
+     18,
+     "Works for NetWatch."
+    ],
+    [
+     18,
+     "Is investigating the Voodoo Boys."
+    ],
+    [
+     18,
+     "Has restricted the network access of several Voodoo Boys members."
+    ],
+    [
+     18,
+     "Informs V that Placide has installed malicious software in their system."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "sasquatch",
+   "name": "Matilda K. Rose",
+   "role": "Animals gang leader",
+   "from": 18,
+   "facts": [
+    [
+     18,
+     "Is known as Sasquatch."
+    ],
+    [
+     18,
+     "Leads Animals gang members occupying the Grand Imperial Mall."
+    ],
+    [
+     18,
+     "Uses extensive physical augmentation."
+    ],
+    [
+     18,
+     "Opposes V's infiltration of the facility."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [
+    [
+     18,
+     "Sasquatch"
+    ]
+   ]
+  },
+  {
+   "id": "oda",
+   "name": "Sandayu Oda",
+   "role": "Arasaka bodyguard",
+   "from": 24,
+   "facts": [
+    [
+     24,
+     "Serves as Hanako Arasaka's personal bodyguard."
+    ],
+    [
+     24,
+     "Has a professional history with Takemura."
+    ],
+    [
+     24,
+     "Refuses to assist Takemura in challenging Yorinobu."
+    ],
+    [
+     26,
+     "Attempts to prevent V from interfering with the memorial parade."
+    ],
+    [
+     26,
+     "Is defeated by V."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "spider",
+   "name": "Spider Murphy",
+   "role": "Netrunner",
+   "from": 11,
+   "facts": [
+    [
+     11,
+     "Appears in Johnny's memories of the 2023 Arasaka Tower attack."
+    ],
+    [
+     11,
+     "Works alongside Johnny and Rogue."
+    ],
+    [
+     11,
+     "Provides technical assistance during the operation."
+    ],
+    [
+     11,
+     "Has advanced expertise in corporate network infiltration."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "shaitan",
+   "name": "Shaitan",
+   "role": "Cyborg mercenary",
+   "from": 11,
+   "facts": [
+    [
+     11,
+     "Appears in Johnny's recollection of the Arasaka Tower assault."
+    ],
+    [
+     11,
+     "Possesses extensive cybernetic modifications."
+    ],
+    [
+     11,
+     "Participates in the operation alongside Johnny and Rogue."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "thompson",
+   "name": "Lyle Thompson",
+   "role": "Investigative journalist",
+   "from": 19,
+   "facts": [
+    [
+     19,
+     "Appears in Johnny's memories of Alt Cunningham's abduction."
+    ],
+    [
+     19,
+     "Works as a media investigator."
+    ],
+    [
+     19,
+     "Informs Johnny about Arasaka's involvement in Alt's disappearance."
+    ],
+    [
+     19,
+     "Participates in the attempt to rescue Alt."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "mr-hands",
+   "name": "Mr. Hands",
+   "role": "Fixer",
+   "from": 17,
+   "facts": [
+    [
+     17,
+     "Operates as a fixer with connections in Pacifica."
+    ],
+    [
+     17,
+     "Provides V with information about contacting the Voodoo Boys."
+    ],
+    [
+     17,
+     "Acts as an intermediary between mercenaries and local organizations."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "weyland",
+   "name": "Crispin Weyland",
+   "role": "Mercenary",
+   "from": 36,
+   "facts": [
+    [
+     36,
+     "Works with Rogue on the operation against Arasaka Tower."
+    ],
+    [
+     36,
+     "Is recruited to provide armed support during the assault."
+    ],
+    [
+     37,
+     "Participates in the operation to reach Mikoshi."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  },
+  {
+   "id": "blue-eyes",
+   "name": "Mr. Blue Eyes",
+   "role": "Mysterious client",
+   "from": 41,
+   "facts": [
+    [
+     41,
+     "Offers V an assignment involving the Crystal Palace."
+    ],
+    [
+     41,
+     "Possesses resources sufficient to arrange an orbital operation."
+    ],
+    [
+     41,
+     "Suggests that completing the assignment could benefit V personally."
+    ]
+   ],
+   "main": false,
+   "dead": null
+  }
+ ],
+ "links": [
+  [
+   "v",
+   "jackie",
+   1
+  ],
+  [
+   "v",
+   "t-bug",
+   4
+  ],
+  [
+   "jackie",
+   "t-bug",
+   4
+  ],
+  [
+   "v",
+   "sandra",
+   5
+  ],
+  [
+   "jackie",
+   "sandra",
+   5
+  ],
+  [
+   "v",
+   "wakako",
+   5
+  ],
+  [
+   "wakako",
+   "sandra",
+   5
+  ],
+  [
+   "v",
+   "viktor",
+   6
+  ],
+  [
+   "v",
+   "misty",
+   6
+  ],
+  [
+   "jackie",
+   "misty",
+   6
+  ],
+  [
+   "jackie",
+   "viktor",
+   6
+  ],
+  [
+   "misty",
+   "viktor",
+   6
+  ],
+  [
+   "v",
+   "dexter",
+   7
+  ],
+  [
+   "jackie",
+   "dexter",
+   7
+  ],
+  [
+   "dexter",
+   "t-bug",
+   7
+  ],
+  [
+   "v",
+   "meredith",
+   8
+  ],
+  [
+   "v",
+   "royce",
+   8
+  ],
+  [
+   "v",
+   "dum-dum",
+   8
+  ],
+  [
+   "royce",
+   "dum-dum",
+   8
+  ],
+  [
+   "royce",
+   "brick",
+   8
+  ],
+  [
+   "dexter",
+   "brick",
+   8
+  ],
+  [
+   "meredith",
+   "royce",
+   8
+  ],
+  [
+   "v",
+   "evelyn",
+   9
+  ],
+  [
+   "v",
+   "judy",
+   9
+  ],
+  [
+   "evelyn",
+   "judy",
+   9
+  ],
+  [
+   "evelyn",
+   "dexter",
+   9
+  ],
+  [
+   "evelyn",
+   "yorinobu",
+   9
+  ],
+  [
+   "yorinobu",
+   "smasher",
+   9
+  ],
+  [
+   "v",
+   "yorinobu",
+   10
+  ],
+  [
+   "v",
+   "saburo",
+   10
+  ],
+  [
+   "v",
+   "delamain",
+   10
+  ],
+  [
+   "jackie",
+   "delamain",
+   10
+  ],
+  [
+   "dexter",
+   "delamain",
+   10
+  ],
+  [
+   "saburo",
+   "yorinobu",
+   10
+  ],
+  [
+   "saburo",
+   "takemura",
+   10
+  ],
+  [
+   "yorinobu",
+   "takemura",
+   10
+  ],
+  [
+   "saburo",
+   "smasher",
+   10
+  ],
+  [
+   "johnny",
+   "rogue",
+   11
+  ],
+  [
+   "johnny",
+   "spider",
+   11
+  ],
+  [
+   "johnny",
+   "shaitan",
+   11
+  ],
+  [
+   "johnny",
+   "smasher",
+   11
+  ],
+  [
+   "johnny",
+   "saburo",
+   11
+  ],
+  [
+   "rogue",
+   "spider",
+   11
+  ],
+  [
+   "rogue",
+   "shaitan",
+   11
+  ],
+  [
+   "spider",
+   "shaitan",
+   11
+  ],
+  [
+   "v",
+   "johnny",
+   12
+  ],
+  [
+   "v",
+   "takemura",
+   12
+  ],
+  [
+   "takemura",
+   "dexter",
+   12
+  ],
+  [
+   "takemura",
+   "viktor",
+   12
+  ],
+  [
+   "takemura",
+   "delamain",
+   12
+  ],
+  [
+   "viktor",
+   "johnny",
+   12
+  ],
+  [
+   "misty",
+   "johnny",
+   12
+  ],
+  [
+   "v",
+   "woodman",
+   13
+  ],
+  [
+   "evelyn",
+   "woodman",
+   13
+  ],
+  [
+   "judy",
+   "woodman",
+   13
+  ],
+  [
+   "v",
+   "fingers",
+   14
+  ],
+  [
+   "evelyn",
+   "fingers",
+   14
+  ],
+  [
+   "judy",
+   "fingers",
+   14
+  ],
+  [
+   "woodman",
+   "fingers",
+   14
+  ],
+  [
+   "wakako",
+   "fingers",
+   14
+  ],
+  [
+   "evelyn",
+   "brigitte",
+   16
+  ],
+  [
+   "v",
+   "placide",
+   17
+  ],
+  [
+   "v",
+   "mr-hands",
+   17
+  ],
+  [
+   "placide",
+   "brigitte",
+   17
+  ],
+  [
+   "v",
+   "mosley",
+   18
+  ],
+  [
+   "v",
+   "sasquatch",
+   18
+  ],
+  [
+   "placide",
+   "mosley",
+   18
+  ],
+  [
+   "placide",
+   "sasquatch",
+   18
+  ],
+  [
+   "mosley",
+   "sasquatch",
+   18
+  ],
+  [
+   "mosley",
+   "brigitte",
+   18
+  ],
+  [
+   "v",
+   "brigitte",
+   19
+  ],
+  [
+   "johnny",
+   "brigitte",
+   19
+  ],
+  [
+   "johnny",
+   "alt",
+   19
+  ],
+  [
+   "johnny",
+   "thompson",
+   19
+  ],
+  [
+   "alt",
+   "thompson",
+   19
+  ],
+  [
+   "alt",
+   "rogue",
+   19
+  ],
+  [
+   "rogue",
+   "thompson",
+   19
+  ],
+  [
+   "v",
+   "alt",
+   20
+  ],
+  [
+   "brigitte",
+   "alt",
+   20
+  ],
+  [
+   "v",
+   "rogue",
+   21
+  ],
+  [
+   "v",
+   "panam",
+   21
+  ],
+  [
+   "v",
+   "mitch",
+   21
+  ],
+  [
+   "v",
+   "scorpion",
+   21
+  ],
+  [
+   "rogue",
+   "panam",
+   21
+  ],
+  [
+   "panam",
+   "mitch",
+   21
+  ],
+  [
+   "panam",
+   "scorpion",
+   21
+  ],
+  [
+   "mitch",
+   "scorpion",
+   21
+  ],
+  [
+   "v",
+   "hellman",
+   23
+  ],
+  [
+   "panam",
+   "hellman",
+   23
+  ],
+  [
+   "takemura",
+   "hellman",
+   23
+  ],
+  [
+   "v",
+   "saul",
+   23
+  ],
+  [
+   "panam",
+   "saul",
+   23
+  ],
+  [
+   "saul",
+   "mitch",
+   23
+  ],
+  [
+   "saul",
+   "scorpion",
+   23
+  ],
+  [
+   "v",
+   "oda",
+   24
+  ],
+  [
+   "takemura",
+   "oda",
+   24
+  ],
+  [
+   "takemura",
+   "wakako",
+   24
+  ],
+  [
+   "v",
+   "hanako",
+   26
+  ],
+  [
+   "hanako",
+   "saburo",
+   26
+  ],
+  [
+   "hanako",
+   "yorinobu",
+   26
+  ],
+  [
+   "hanako",
+   "takemura",
+   26
+  ],
+  [
+   "hanako",
+   "oda",
+   26
+  ],
+  [
+   "hanako",
+   "smasher",
+   26
+  ],
+  [
+   "johnny",
+   "weyland",
+   36
+  ],
+  [
+   "rogue",
+   "weyland",
+   36
+  ],
+  [
+   "v",
+   "blue-eyes",
+   41
+  ]
+ ],
+ "couples": [
+  [
+   "jackie",
+   "misty",
+   6,
+   10
+  ]
+ ],
+ "kids": [
+  [
+   "saburo",
+   "yorinobu",
+   10
+  ],
+  [
+   "saburo",
+   "hanako",
+   26
+  ]
+ ]
+}

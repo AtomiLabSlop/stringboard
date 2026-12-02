@@ -1,21 +1,23 @@
 <!DOCTYPE html>
-<html lang="en" class="sl-theme-dark"><head><meta charset="utf-8"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<html lang="en" class="sl-theme-light"><head><meta charset="utf-8"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Stringboard</title>
 <meta name="description" content="A spoiler-safe detective board that helps you keep track of characters and plot in games, movies, TV series and books.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/dark.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css">
+<script type="module" src="js/m3.js?v=__V__"></script>
 <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
 <link rel="stylesheet" href="css/common.css?v=__V__">
+<link rel="stylesheet" href="css/m3.css?v=__V__">
 <style>
 #step2{display:grid;gap:22px}
-.reveal{padding:14px 16px;border:1px solid var(--sl-color-warning-200);border-radius:var(--sl-border-radius-medium);background:color-mix(in srgb,var(--sl-color-warning-50),transparent 40%)}
-.reveal p{margin:4px 0 0 28px;font-size:var(--sl-font-size-small);color:var(--muted)}
+.reveal{padding:12px 16px;border:0;border-radius:12px;background:var(--md-error-container);color:#410002}
+.reveal p{margin:4px 0 0 28px;font-size:var(--sl-font-size-small);color:#410002;opacity:.8}
 .hidden{display:none!important}
 .soonTag{font-size:12px;color:var(--muted);margin-left:8px}
-.soon{margin:-8px 0 0;color:var(--muted);font-size:var(--sl-font-size-small)}.soon a{color:var(--sl-color-primary-600)}
-.mlnote{margin-top:12px;padding:12px 14px;border:1px solid #d9b44a;border-radius:var(--sl-border-radius-medium);background:rgba(217,180,74,.07);font-size:var(--sl-font-size-small);color:var(--muted)}
+.soon{margin:-8px 0 0;color:var(--muted);font-size:var(--sl-font-size-small)}.soon a{color:var(--md-primary)}
+.mlnote{margin-top:12px;padding:12px 16px;border:0;border-radius:12px;background:var(--md-tertiary-container);font-size:var(--sl-font-size-small);color:var(--md-on-tertiary-container)}
+.behind{display:block;margin-top:4px;color:var(--md-sys-color-on-surface-variant,#555)}.behind a{color:inherit}
 .checkrow{display:flex;gap:12px;align-items:center;margin-top:10px}.checkrow .status{margin:0;min-height:0}
 .mlnote b{color:var(--ink);font-weight:600}.mlnote p{margin:2px 0 0}
 #mlProg{margin-top:10px}#mlProg sl-progress-bar{--height:8px}
@@ -23,15 +25,22 @@
 #step2{gap:var(--sb-gap)}
 .form sl-select::part(form-control-help-text),.form sl-input::part(form-control-help-text),.form sl-textarea::part(form-control-help-text),.soon,.reveal p,.mlnote,.status{font-size:13px;line-height:1.45}
 .reveal sl-checkbox::part(label){font-size:14px}
-#game sl-option{--sl-color-primary-600:var(--sl-color-neutral-100);--sl-color-neutral-0:var(--sl-color-neutral-1000)} /* no red 'current' row when the list opens */
+#game sl-option{--sl-color-primary-600:transparent;--sl-color-neutral-0:var(--md-on-surface)} /* no red 'current' row when the list opens */
 </style>  <script defer src="https://cloud.umami.is/script.js" data-website-id="649aba25-22a0-4c1a-bffc-bd0dc1293fdb"></script>
 </head><body>
 <main>
-<img class="logo" src="assets/logo.png" alt="AtomiLabSlop Stringboard" width="1100" height="378">
+<sl-icon-button class="aboutfab" data-about name="question-circle" label="About AtomiLabSlop"></sl-icon-button>
+<div class="hero"><img class="logo" src="assets/logo.png" alt="AtomiLabSlop Stringboard" width="1100" height="378"></div>
 <p class="tag">A spoiler-safe detective board for characters and plot. Tell us where you are, and we only pin up what you've already seen.</p>
 
 <div class="form card-surface">
-  <sl-radio-group id="cat" label="What are you following?" value="game" size="medium">
+  <div class="catcards" role="radiogroup" aria-labelledby="catLbl"><span class="catlbl" id="catLbl">What are you following?</span>
+    <button type="button" role="radio" data-v="game"><sl-icon name="sports_esports"></sl-icon><b>Games</b><small data-ex="game"></small></button>
+    <button type="button" role="radio" data-v="series"><sl-icon name="tv"></sl-icon><b>TV series</b><small data-ex="series"></small></button>
+    <button type="button" role="radio" data-v="movie"><sl-icon name="movie"></sl-icon><b>Movies</b><small data-ex="movie"></small></button>
+    <button type="button" role="radio" data-v="book"><sl-icon name="menu_book"></sl-icon><b>Books</b><small data-ex="book"></small></button>
+  </div>
+  <sl-radio-group id="cat" label="What are you following?" value="game" size="medium" hidden>
     <sl-radio-button value="game">Games</sl-radio-button><sl-radio-button value="series">TV series</sl-radio-button><sl-radio-button value="movie">Movies</sl-radio-button><sl-radio-button value="book">Books</sl-radio-button>
   </sl-radio-group>
   <sl-select id="game" label="Title" placeholder="Choose a title…" size="medium"></sl-select>
@@ -62,12 +71,12 @@
   </div>
 
   <div class="row">
-    <sl-button id="reset" size="medium" outline>Reset fields</sl-button>
+    <sl-button id="reset" size="medium" variant="text">Reset fields</sl-button>
     <sl-button id="start" variant="primary" size="medium" disabled>Start</sl-button>
   </div>
 </div>
 <p class="continue hidden" id="cont"></p>
-<footer><a href="vote.html">Vote for the next board</a> · Fan-made project by AtomiLabSlop. Not affiliated with or endorsed by any game publisher. <a href="https://github.com/AtomiLabSlop/stringboard">Open source on GitHub</a>. UI built with <a href="https://shoelace.style">Shoelace</a>.</footer>
+<footer><a href="vote.html">Vote for the next board</a> · <a href="#" data-about>About</a> · Fan-made project by AtomiLabSlop. Not affiliated with or endorsed by any game publisher. <a href="https://github.com/AtomiLabSlop/stringboard">Open source on GitHub</a>. UI built with <a href="https://shoelace.style">Shoelace</a>.</footer>
 </main>
 
 <sl-dialog id="spoil" class="warn" label="Spoiler warning">
@@ -76,6 +85,7 @@
   <sl-button slot="footer" id="spYes" variant="primary">Reveal everything</sl-button>
 </sl-dialog>
 
+<script src="js/about.js?v=__V__"></script>
 <script src="js/themes.js?v=__V__"></script>
 <script src="js/story.js?v=__V__"></script>
 <script type="module">
@@ -92,7 +102,7 @@ const lastText=()=>String(last.value||'').trim();
 function showResult(m){
   const n=chNum();status.className='status';
   if(m>=0){status.textContent='✓ Found it. Your latest progress will be on the board.';status.classList.add('ok')}
-  else{status.textContent='Not found. The board will start from '+(SB.typeOf(S)==='game'&&!SB.isSaga(S)?'the beginning of Chapter '+n:'the point you entered')+'. Try a scene, a mission name or a character you just met.';status.classList.add('no')}
+  else{status.textContent='Not found. The board will start from '+(SB.typeOf(S)==='game'&&!SB.isSaga(S)&&!S.unit?'the beginning of Chapter '+n:SB.typeOf(S)==='game'&&!SB.isSaga(S)?'the end of '+SB.posLabel(S,n):'the point you entered')+'. Try a scene, a mission name or a character you just met.';status.classList.add('no')}
 }
 async function runCheck(){
   const txt=lastText();if(!S||!chNum()||!txt)return -1;
@@ -128,7 +138,13 @@ customElements.whenDefined('sl-option').then(()=>game.updateComplete).then(()=>{
 }
 document.querySelectorAll('a.voteLink').forEach(a=>a.addEventListener('click',()=>{a.href='vote.html?cat='+$('#cat').value}));
 $('#cat').addEventListener('sl-change',fillTitles);
+// category cards stand in for the radio group: same value, an icon and an example title each
+const syncCats=()=>document.querySelectorAll('.catcards button').forEach(b=>{const on=b.dataset.v===($('#cat').value||'game');b.classList.toggle('on',on);b.setAttribute('aria-checked',on)});
+document.querySelectorAll('.catcards button').forEach(b=>b.addEventListener('click',()=>{$('#cat').value=b.dataset.v;$('#cat').dispatchEvent(new CustomEvent('sl-change'));syncCats()}));
+document.querySelectorAll('.catcards small').forEach(e=>{const t=CAT.titles.find(x=>x.type===e.dataset.ex&&x.status!=='soon');e.textContent=t?t.title.replace(/ \(.*\)$/,''):''});
+$('#cat').addEventListener('sl-change',syncCats);syncCats();
 fillTitles();
+let airingP=null;const airing=()=>airingP||(airingP=fetch('data/airing.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>j.shows||{}).catch(()=>({})));
 game.addEventListener('sl-change',async()=>{
   S=null;SB.applyBackground(null);$('#soonPick').classList.add('hidden');update();
   if(!game.value)return;
@@ -140,6 +156,9 @@ game.addEventListener('sl-change',async()=>{
   const U=SB.unitsOf(S||{type:entry&&entry.type});part.hidden=!SB.isSaga(S);
   if(SB.isSaga(S)){part.label=U.partLabel;part.placeholder='Choose a '+U.partLabel.toLowerCase()+'…';part.innerHTML='';S.parts.forEach((p,i)=>{const o=document.createElement('sl-option');o.value=String(i+1);o.textContent=p.n;part.append(o)});part.value='';}
   if(S){ch.label=U.label;ch.placeholder=U.placeholder;$('#chHelp').innerHTML=U.help;ch.inputmode=SB.typeOf(S)==='series'?'text':'numeric';}
+  // series: say when episodes have aired after what this board covers (dates from the scheduled TVmaze check)
+  if(S&&SB.typeOf(S)==='series'){const a=(await airing())[game.value];
+    if(a&&a.aired>a.covered)$('#chHelp').innerHTML+=` <span class="behind">This board covers up to ${SB.fmtPos('series',a.covered)}. Newer episodes have aired and are on their way. <a href="https://www.tvmaze.com" target="_blank" rel="noopener">Episode dates: TVmaze</a></span>`;}
   // the optional "what happened last" field speaks the title's language
   const isGame=SB.typeOf(S)==='game';
   last.label=isGame?'What did you do last? (optional)':'What happened last? (optional)';
@@ -154,7 +173,7 @@ game.addEventListener('sl-change',async()=>{
 $('#check').addEventListener('click',async()=>{const b=$('#check');b.loading=true;await runCheck();b.loading=false});
 ch.addEventListener('sl-input',update);part.addEventListener('sl-change',update);last.addEventListener('sl-input',update);all.addEventListener('sl-change',update);
 ch.addEventListener('keydown',e=>{if(e.key==='Enter')start.click()});
-$('#reset').addEventListener('click',()=>{SB.applyBackground(null);$('#cat').value='game';fillTitles();game.value='';ch.value='';last.value='';all.checked=false;S=null;$('#cont').classList.add('hidden');update();game.focus()});
+$('#reset').addEventListener('click',()=>{SB.applyBackground(null);$('#cat').value='game';syncCats();fillTitles();game.value='';ch.value='';last.value='';all.checked=false;S=null;$('#cont').classList.add('hidden');update();game.focus()});
 function go(now,reveal){
   const g=game.value,st=SB.getState(g);
   st.now=now;st.nowCh=S.steps[now]?S.steps[now].ch:null;st.reveal=!!reveal;st.chapter=reveal?SB.maxChapter(S):Math.min(chNum(),SB.maxChapter(S));st.type=SB.typeOf(S);

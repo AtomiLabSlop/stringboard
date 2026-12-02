@@ -1,0 +1,1552 @@
+{
+ "id": "rdr",
+ "title": "Red Dead Redemption",
+ "type": "game",
+ "unit": "Mission",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "Exodus in America",
+   "text": "John Marston arrives in Blackwater under the supervision of federal agents and travels to Armadillo. His attempt to confront former associate Bill Williamson at Fort Mercer ends with John being shot.",
+   "kw": [
+    "John",
+    "Bill",
+    "Fort Mercer",
+    "Armadillo",
+    "Blackwater"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "New Friends, Old Problems",
+   "text": "Bonnie MacFarlane helps John recover at her family's ranch. In return, he begins helping with ranch work and protecting livestock.",
+   "kw": [
+    "John",
+    "Bonnie",
+    "Ranch",
+    "Recovery",
+    "Livestock"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "Obstacles in Our Path",
+   "text": "Bonnie challenges John to a friendly race around the ranch. Their conversation establishes a growing friendship.",
+   "kw": [
+    "John",
+    "Bonnie",
+    "Horses",
+    "Ranch",
+    "Race"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "This Is Armadillo, USA",
+   "text": "John accompanies Bonnie into Armadillo to obtain supplies. He begins learning more about the town and its inhabitants.",
+   "kw": [
+    "John",
+    "Bonnie",
+    "Armadillo",
+    "Doctor",
+    "Shopping"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "Women and Cattle",
+   "text": "John assists Bonnie with moving cattle around the ranch. The work introduces him to another aspect of ranch life.",
+   "kw": [
+    "John",
+    "Bonnie",
+    "Cattle",
+    "Pasture",
+    "Ranch"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "Wild Horses, Tamed Passions",
+   "text": "John joins Bonnie and Drew MacFarlane in catching wild horses. Their work helps maintain the ranch's resources.",
+   "kw": [
+    "John",
+    "Bonnie",
+    "Drew",
+    "Horses",
+    "Ranch"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "A Tempest Looms",
+   "text": "A storm threatens the MacFarlane herd. John and Bonnie work together to bring the cattle back to safety.",
+   "kw": [
+    "John",
+    "Bonnie",
+    "Storm",
+    "Cattle",
+    "Ranch"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "Political Realities in Armadillo",
+   "text": "John seeks assistance from Marshal Leigh Johnson. The marshal agrees to cooperate if John helps deal with criminals threatening Armadillo.",
+   "kw": [
+    "John",
+    "Johnson",
+    "Armadillo",
+    "Law",
+    "Bandits"
+   ]
+  },
+  {
+   "ch": 9,
+   "title": "Justice in Pike's Basin",
+   "text": "John joins the marshal and his deputies in dealing with cattle thieves. Their success strengthens his connection with local law enforcement.",
+   "kw": [
+    "John",
+    "Johnson",
+    "Jonah",
+    "Eli",
+    "Pike's Basin"
+   ]
+  },
+  {
+   "ch": 10,
+   "title": "Old Swindler Blues",
+   "text": "John encounters an injured traveling salesman named Nigel West Dickens. He brings the man to Armadillo for medical treatment.",
+   "kw": [
+    "John",
+    "Dickens",
+    "Armadillo",
+    "Doctor",
+    "Wagon"
+   ]
+  },
+  {
+   "ch": 11,
+   "title": "Spare the Rod, Spoil the Bandit",
+   "text": "John helps the marshal investigate violence in the surrounding countryside. The operation establishes a connection between the criminals and Bill Williamson's gang.",
+   "kw": [
+    "John",
+    "Johnson",
+    "Bill",
+    "Bandits",
+    "New Austin"
+   ]
+  },
+  {
+   "ch": 12,
+   "title": "The Burning",
+   "text": "Bonnie and John search for Drew and return to discover a fire at the ranch. John helps save the horses from the burning barn.",
+   "kw": [
+    "John",
+    "Bonnie",
+    "Drew",
+    "Barn",
+    "Fire"
+   ]
+  },
+  {
+   "ch": 13,
+   "title": "Hanging Bonnie MacFarlane",
+   "text": "Bill's gang takes Bonnie captive. John and the lawmen rescue her during a confrontation in Tumbleweed.",
+   "kw": [
+    "John",
+    "Bonnie",
+    "Johnson",
+    "Bill",
+    "Tumbleweed"
+   ]
+  },
+  {
+   "ch": 14,
+   "title": "You Shall Not Give False Testimony, Except for Profit",
+   "text": "John helps Nigel demonstrate his supposed medicinal remedy. The demonstration reveals Nigel's reliance on deception rather than medicine.",
+   "kw": [
+    "John",
+    "Dickens",
+    "Elixir",
+    "Sales",
+    "Customers"
+   ]
+  },
+  {
+   "ch": 15,
+   "title": "Exhuming and Other Fine Hobbies",
+   "text": "John meets the grave robber Seth Briars, who seeks a missing portion of a treasure map. John helps Seth confront his former associate Moses.",
+   "kw": [
+    "John",
+    "Seth",
+    "Moses",
+    "Treasure map",
+    "Graves"
+   ]
+  },
+  {
+   "ch": 16,
+   "title": "A Gentle Drive with Friends",
+   "text": "John drives Seth while the grave robber searches for clues among stolen bodies. Their journey is interrupted by men pursuing Seth.",
+   "kw": [
+    "John",
+    "Seth",
+    "Corpses",
+    "Treasure",
+    "Wagon"
+   ]
+  },
+  {
+   "ch": 17,
+   "title": "Let the Dead Bury Their Dead",
+   "text": "Seth and John investigate a mansion in Tumbleweed in search of treasure. The discovery disappoints Seth, but he remains part of John's plan.",
+   "kw": [
+    "John",
+    "Seth",
+    "Tumbleweed",
+    "Mansion",
+    "Treasure"
+   ]
+  },
+  {
+   "ch": 18,
+   "title": "Liars, Cheats and Other Proud Americans",
+   "text": "Nigel asks John to enter a race while he promotes his products. The arrangement helps Nigel raise money for their larger plan.",
+   "kw": [
+    "John",
+    "Dickens",
+    "Race",
+    "Wagon",
+    "Money"
+   ]
+  },
+  {
+   "ch": 19,
+   "title": "A Frenchman, a Welshman and an Irishman",
+   "text": "John meets Irish, who claims to know where a useful weapon can be found. His first attempt to obtain it reveals Irish's unreliable nature.",
+   "kw": [
+    "John",
+    "Irish",
+    "Welshman",
+    "Frenchman",
+    "Weapon"
+   ]
+  },
+  {
+   "ch": 20,
+   "title": "Man Is Born Unto Trouble",
+   "text": "Irish directs John toward a mine where the promised weapon is supposedly kept. John retrieves it despite armed resistance.",
+   "kw": [
+    "John",
+    "Irish",
+    "Mine",
+    "Weapon",
+    "New Austin"
+   ]
+  },
+  {
+   "ch": 21,
+   "title": "On Shaky's Ground",
+   "text": "John helps Irish obtain ammunition by rescuing an associate named Shaky. The supplies complete another part of the planned attack on Fort Mercer.",
+   "kw": [
+    "John",
+    "Irish",
+    "Shaky",
+    "Ammunition",
+    "Warehouse"
+   ]
+  },
+  {
+   "ch": 22,
+   "title": "Can a Swindler Change His Spots?",
+   "text": "John helps Nigel evade angry people pursuing him over his business activities. The incident reinforces the questionable nature of Nigel's trade.",
+   "kw": [
+    "John",
+    "Dickens",
+    "Elixir",
+    "Pursuers",
+    "Wagon"
+   ]
+  },
+  {
+   "ch": 23,
+   "title": "The Sport of Kings, and Liars",
+   "text": "Nigel persuades John to participate in another race. Their success helps prepare the final operation against Bill Williamson.",
+   "kw": [
+    "John",
+    "Dickens",
+    "Horses",
+    "Race",
+    "Fort Mercer"
+   ]
+  },
+  {
+   "ch": 24,
+   "title": "The Assault on Fort Mercer",
+   "text": "John and his allies storm Fort Mercer using their assembled resources. They discover that Bill has escaped into Mexico, where another former gang member is believed to be hiding.",
+   "kw": [
+    "John",
+    "Bill",
+    "Johnson",
+    "Dickens",
+    "Seth",
+    "Irish",
+    "Fort Mercer"
+   ]
+  },
+  {
+   "ch": 25,
+   "title": "We Shall Be Together in Paradise",
+   "text": "Irish accompanies John across the border into Mexico. The journey is interrupted by armed opposition, but John reaches Nuevo Paraíso.",
+   "kw": [
+    "John",
+    "Irish",
+    "Mexico",
+    "River",
+    "Nuevo Paraiso"
+   ]
+  },
+  {
+   "ch": 26,
+   "title": "Civilization, at Any Price",
+   "text": "John encounters Captain Vicente de Santa and becomes involved with the Mexican military. He assists a government operation in exchange for information about his targets.",
+   "kw": [
+    "John",
+    "De Santa",
+    "Allende",
+    "Army",
+    "Mexico"
+   ]
+  },
+  {
+   "ch": 27,
+   "title": "The Demon Drink",
+   "text": "John helps De Santa's troops attack a settlement suspected of supporting rebels. The operation exposes the brutality of the government's campaign.",
+   "kw": [
+    "John",
+    "De Santa",
+    "Tesoro Azul",
+    "Army",
+    "Rebels"
+   ]
+  },
+  {
+   "ch": 28,
+   "title": "Empty Promises",
+   "text": "John assists a military operation against rebels in the countryside. The authorities continue offering cooperation without delivering the information he needs.",
+   "kw": [
+    "John",
+    "De Santa",
+    "Army",
+    "Rebels",
+    "Mexico"
+   ]
+  },
+  {
+   "ch": 29,
+   "title": "Mexican Caesar",
+   "text": "John escorts a military train carrying supplies. He continues working with government forces while their promises concerning his targets remain unfulfilled.",
+   "kw": [
+    "John",
+    "De Santa",
+    "Train",
+    "Army",
+    "Supplies"
+   ]
+  },
+  {
+   "ch": 30,
+   "title": "The Gunslinger's Tragedy",
+   "text": "John meets retired gunslinger Landon Ricketts in Chuparosa. Ricketts offers advice and helps John confront trouble in the town.",
+   "kw": [
+    "John",
+    "Ricketts",
+    "Chuparosa",
+    "Gunslinger",
+    "Mexico"
+   ]
+  },
+  {
+   "ch": 31,
+   "title": "Landon Ricketts Rides Again",
+   "text": "John assists Ricketts in helping a woman held by government forces. Their cooperation brings John closer to opponents of the Mexican regime.",
+   "kw": [
+    "John",
+    "Ricketts",
+    "Luisa",
+    "Prisoners",
+    "Mexico"
+   ]
+  },
+  {
+   "ch": 32,
+   "title": "Lucky in Love",
+   "text": "John becomes involved in a dispute during a poker game with Ricketts. The incident escalates into a confrontation that threatens another person's safety.",
+   "kw": [
+    "John",
+    "Ricketts",
+    "Poker",
+    "Chuparosa",
+    "Duel"
+   ]
+  },
+  {
+   "ch": 33,
+   "title": "The Mexican Wagon Train",
+   "text": "John and Ricketts attempt to rescue prisoners being transported by the military. Their success demonstrates Ricketts's willingness to oppose government abuses.",
+   "kw": [
+    "John",
+    "Ricketts",
+    "Prisoners",
+    "Wagons",
+    "Army"
+   ]
+  },
+  {
+   "ch": 34,
+   "title": "My Sister's Keeper",
+   "text": "Luisa Fortuna asks John to protect her sister Miranda. John helps Miranda escape across the border, supporting the family despite his existing arrangements with the army.",
+   "kw": [
+    "John",
+    "Luisa",
+    "Miranda",
+    "Border",
+    "Rebels"
+   ]
+  },
+  {
+   "ch": 35,
+   "title": "Must a Savior Die?",
+   "text": "Luisa asks John to rescue revolutionary leader Abraham Reyes. John frees Reyes from government custody and becomes involved with the rebellion.",
+   "kw": [
+    "John",
+    "Luisa",
+    "Reyes",
+    "Execution",
+    "Rebels"
+   ]
+  },
+  {
+   "ch": 36,
+   "title": "Cowards Die Many Times",
+   "text": "The Mexican military betrays John after promising information about his former associates. Rebels led by Reyes intervene and help him survive.",
+   "kw": [
+    "John",
+    "De Santa",
+    "Allende",
+    "Reyes",
+    "Betrayal"
+   ]
+  },
+  {
+   "ch": 37,
+   "title": "Father Abraham",
+   "text": "John assists Luisa and the revolutionaries in an operation against a government convoy. He becomes more directly involved in their struggle against Allende's forces.",
+   "kw": [
+    "John",
+    "Luisa",
+    "Reyes",
+    "Convoy",
+    "Rebellion"
+   ]
+  },
+  {
+   "ch": 38,
+   "title": "Captain De Santa's Downfall",
+   "text": "John and the rebels capture De Santa while seeking information about Javier Escuella. De Santa's fate is determined during the confrontation.",
+   "kw": [
+    "John",
+    "De Santa",
+    "Luisa",
+    "Javier",
+    "Rebels"
+   ]
+  },
+  {
+   "ch": 39,
+   "title": "The Great Mexican Train Robbery",
+   "text": "Reyes recruits John for an operation involving a military train. The stolen supplies strengthen the revolutionary forces.",
+   "kw": [
+    "John",
+    "Reyes",
+    "Train",
+    "Supplies",
+    "Rebels"
+   ]
+  },
+  {
+   "ch": 40,
+   "title": "The Gates of El Presidio",
+   "text": "John joins Reyes in attacking the fortress where Javier Escuella is hiding. He confronts Javier and can capture or kill him.",
+   "kw": [
+    "John",
+    "Reyes",
+    "Javier",
+    "El Presidio",
+    "Fortress"
+   ]
+  },
+  {
+   "ch": 41,
+   "title": "An Appointed Time",
+   "text": "John and Reyes attack Allende's stronghold while searching for Bill Williamson. Luisa dies during the fighting, and the confrontation with Bill and Allende ends John's principal objectives in Mexico.",
+   "kw": [
+    "John",
+    "Reyes",
+    "Luisa",
+    "Bill",
+    "Allende",
+    "Escalera"
+   ]
+  },
+  {
+   "ch": 42,
+   "title": "Bear One Another's Burdens",
+   "text": "John returns to federal agents in West Elizabeth and assists them in investigating Dutch van der Linde. Their search exposes the danger posed by Dutch's new gang.",
+   "kw": [
+    "John",
+    "Ross",
+    "Fordham",
+    "Dutch",
+    "Blackwater"
+   ]
+  },
+  {
+   "ch": 43,
+   "title": "Great Men Are Not Always Wise",
+   "text": "John assists the federal agents during a bank robbery involving Dutch. Dutch escapes, leaving John to continue the search for his former leader.",
+   "kw": [
+    "John",
+    "Dutch",
+    "Ross",
+    "Fordham",
+    "Bank"
+   ]
+  },
+  {
+   "ch": 44,
+   "title": "At Home with Dutch",
+   "text": "John accompanies Professor Harold MacDougal and Nastas while investigating Dutch's activities. Their journey exposes tensions surrounding the professor's research and Dutch's followers.",
+   "kw": [
+    "John",
+    "MacDougal",
+    "Nastas",
+    "Dutch",
+    "West Elizabeth"
+   ]
+  },
+  {
+   "ch": 45,
+   "title": "For Purely Scientific Purposes",
+   "text": "MacDougal and Nastas join John on another investigation involving Dutch's gang. An attempt at negotiation ends in violence and Nastas is killed.",
+   "kw": [
+    "John",
+    "MacDougal",
+    "Nastas",
+    "Dutch",
+    "Gang"
+   ]
+  },
+  {
+   "ch": 46,
+   "title": "The Prodigal Son Returns (to Yale)",
+   "text": "John helps MacDougal escape Blackwater after Dutch's gang threatens him. The professor departs, leaving John to continue the federal assignment.",
+   "kw": [
+    "John",
+    "MacDougal",
+    "Dutch",
+    "Blackwater",
+    "Yale"
+   ]
+  },
+  {
+   "ch": 47,
+   "title": "And You Will Know the Truth",
+   "text": "John joins federal agents and soldiers in an operation against Dutch's forces. The confrontation drives the gang toward its mountain stronghold.",
+   "kw": [
+    "John",
+    "Ross",
+    "Fordham",
+    "Dutch",
+    "Army"
+   ]
+  },
+  {
+   "ch": 48,
+   "title": "And the Truth Will Set You Free",
+   "text": "John confronts Dutch following the attack on his stronghold. Dutch takes his own life, and the agents allow John to return to his family.",
+   "kw": [
+    "John",
+    "Dutch",
+    "Ross",
+    "Cochinay",
+    "Family"
+   ]
+  },
+  {
+   "ch": 49,
+   "title": "The Outlaw's Return",
+   "text": "John returns to Beecher's Hope and reunites with Abigail and Jack. He begins trying to rebuild the ranch and repair his relationship with his family.",
+   "kw": [
+    "John",
+    "Abigail",
+    "Jack",
+    "Uncle",
+    "Beecher's Hope"
+   ]
+  },
+  {
+   "ch": 50,
+   "title": "Pestilence",
+   "text": "John helps Abigail protect the ranch's crops from pests. The work represents his attempt to resume a peaceful family life.",
+   "kw": [
+    "John",
+    "Abigail",
+    "Crops",
+    "Ranch",
+    "Birds"
+   ]
+  },
+  {
+   "ch": 51,
+   "title": "Old Friends, New Problems",
+   "text": "John helps Abigail deliver ranch produce to MacFarlane's Ranch. He encounters Bonnie again and returns to Beecher's Hope.",
+   "kw": [
+    "John",
+    "Abigail",
+    "Bonnie",
+    "Wagon",
+    "Ranch"
+   ]
+  },
+  {
+   "ch": 52,
+   "title": "By Sweat and Toil",
+   "text": "John and Uncle work to manage cattle at the ranch. John continues trying to establish a sustainable livelihood for his family.",
+   "kw": [
+    "John",
+    "Uncle",
+    "Cattle",
+    "Ranch",
+    "Work"
+   ]
+  },
+  {
+   "ch": 53,
+   "title": "A Continual Feast",
+   "text": "John helps Uncle acquire wild horses for the ranch. The two continue the practical work required to maintain Beecher's Hope.",
+   "kw": [
+    "John",
+    "Uncle",
+    "Horses",
+    "Beecher's Hope",
+    "Ranch"
+   ]
+  },
+  {
+   "ch": 54,
+   "title": "John Marston and Son",
+   "text": "John takes Jack hunting and attempts to teach him practical survival skills. Their time together offers an opportunity to rebuild their relationship.",
+   "kw": [
+    "John",
+    "Jack",
+    "Hunting",
+    "Elk",
+    "Family"
+   ]
+  },
+  {
+   "ch": 55,
+   "title": "Wolves, Dogs and Sons",
+   "text": "John and Jack work together to protect the ranch's livestock from wolves. Jack gains more experience in the responsibilities of ranch life.",
+   "kw": [
+    "John",
+    "Jack",
+    "Wolves",
+    "Cattle",
+    "Ranch"
+   ]
+  },
+  {
+   "ch": 56,
+   "title": "Spare the Love, Spoil the Child",
+   "text": "Jack goes hunting without John and encounters a dangerous animal. John intervenes and brings him home safely.",
+   "kw": [
+    "John",
+    "Jack",
+    "Hunting",
+    "Bear",
+    "Family"
+   ]
+  },
+  {
+   "ch": 57,
+   "title": "The Last Enemy That Shall Be Destroyed",
+   "text": "Federal forces attack Beecher's Hope despite John's completion of their demands. Uncle is killed, and John sacrifices himself to allow Abigail and Jack to escape.",
+   "kw": [
+    "John",
+    "Abigail",
+    "Jack",
+    "Uncle",
+    "Ross",
+    "Beecher's Hope"
+   ]
+  },
+  {
+   "ch": 58,
+   "title": "Remember My Family",
+   "text": "Years later, Jack investigates Edgar Ross's whereabouts. He confronts the retired agent and kills him, bringing the Marston family's story to its final confrontation.",
+   "kw": [
+    "Jack",
+    "Ross",
+    "Revenge",
+    "River",
+    "Marston"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "john",
+   "n": "John Marston",
+   "r": "Former outlaw",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Is forced by federal agents to pursue Bill Williamson."
+    ],
+    [
+     1,
+     "Recovers at MacFarlane's Ranch."
+    ],
+    [
+     23,
+     "Learns Bill fled to Mexico."
+    ],
+    [
+     39,
+     "Confronts Javier Escuella."
+    ],
+    [
+     47,
+     "Confronts Dutch for the last time."
+    ],
+    [
+     48,
+     "Reunites with his family."
+    ],
+    [
+     56,
+     "Sacrifices himself during the attack on his ranch."
+    ]
+   ],
+   "main": true,
+   "dead": 56
+  },
+  {
+   "id": "bill",
+   "n": "Bill Williamson",
+   "r": "Former gang associate",
+   "a": 0,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     0,
+     "Refuses John's demand to surrender."
+    ],
+    [
+     12,
+     "His gang captures Bonnie."
+    ],
+    [
+     23,
+     "Escapes to Mexico."
+    ],
+    [
+     40,
+     "Dies during the confrontation in Escalera."
+    ]
+   ],
+   "main": true,
+   "dead": 40
+  },
+  {
+   "id": "bonnie",
+   "n": "Bonnie MacFarlane",
+   "r": "Rancher",
+   "a": 1,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     1,
+     "Helps John recover from his wounds."
+    ],
+    [
+     5,
+     "Works with her father Drew."
+    ],
+    [
+     12,
+     "Is rescued from captivity."
+    ],
+    [
+     50,
+     "Meets John again after his return home."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "drew",
+   "n": "Drew MacFarlane",
+   "r": "Ranch owner",
+   "a": 5,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     5,
+     "Is Bonnie's father."
+    ],
+    [
+     5,
+     "Helps manage the family ranch."
+    ],
+    [
+     11,
+     "Survives an attack in the countryside."
+    ]
+   ]
+  },
+  {
+   "id": "johnson",
+   "n": "Leigh Johnson",
+   "r": "Armadillo marshal",
+   "a": 7,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     7,
+     "Agrees to help John in return for assistance."
+    ],
+    [
+     8,
+     "Leads law enforcement operations."
+    ],
+    [
+     23,
+     "Participates in the assault on Fort Mercer."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "eli",
+   "n": "Eli",
+   "r": "Deputy marshal",
+   "a": 8,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     8,
+     "Works under Marshal Johnson."
+    ],
+    [
+     12,
+     "Assists the rescue of Bonnie."
+    ],
+    [
+     23,
+     "Supports the operation against Fort Mercer."
+    ]
+   ]
+  },
+  {
+   "id": "jonah",
+   "n": "Jonah",
+   "r": "Deputy marshal",
+   "a": 8,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     8,
+     "Works with Johnson and Eli."
+    ],
+    [
+     12,
+     "Participates in operations against Bill's gang."
+    ],
+    [
+     23,
+     "Helps attack Fort Mercer."
+    ]
+   ]
+  },
+  {
+   "id": "dickens",
+   "n": "Nigel West Dickens",
+   "r": "Traveling salesman",
+   "a": 9,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     9,
+     "Is rescued by John."
+    ],
+    [
+     13,
+     "Promotes a dubious medicinal remedy."
+    ],
+    [
+     23,
+     "Helps John gain access to Fort Mercer."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "seth",
+   "n": "Seth Briars",
+   "r": "Grave robber",
+   "a": 14,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     14,
+     "Searches for a treasure map."
+    ],
+    [
+     16,
+     "Finds disappointing treasure."
+    ],
+    [
+     23,
+     "Assists the Fort Mercer operation."
+    ]
+   ]
+  },
+  {
+   "id": "irish",
+   "n": "Irish",
+   "r": "Unreliable arms supplier",
+   "a": 18,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     18,
+     "Claims to know where John can find a weapon."
+    ],
+    [
+     20,
+     "Helps acquire ammunition."
+    ],
+    [
+     24,
+     "Accompanies John into Mexico."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "de-santa",
+   "n": "Vicente de Santa",
+   "r": "Mexican army captain",
+   "a": 25,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     25,
+     "Employs John for military operations."
+    ],
+    [
+     35,
+     "Participates in the betrayal of John."
+    ],
+    [
+     37,
+     "Is captured by John and the rebels."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "allende",
+   "n": "Agustín Allende",
+   "r": "Mexican military governor",
+   "a": 25,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     25,
+     "Commands government forces in the region."
+    ],
+    [
+     35,
+     "Participates in the government's betrayal."
+    ],
+    [
+     40,
+     "Is killed after the rebels seize his stronghold."
+    ]
+   ],
+   "main": true,
+   "dead": 40
+  },
+  {
+   "id": "ricketts",
+   "n": "Landon Ricketts",
+   "r": "Retired gunslinger",
+   "a": 29,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     29,
+     "Offers John advice in Chuparosa."
+    ],
+    [
+     30,
+     "Helps rescue Luisa."
+    ],
+    [
+     32,
+     "Assists in freeing military prisoners."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "luisa",
+   "n": "Luisa Fortuna",
+   "r": "Revolutionary supporter",
+   "a": 30,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     30,
+     "Is rescued with Ricketts's help."
+    ],
+    [
+     33,
+     "Asks John to help her sister Miranda."
+    ],
+    [
+     34,
+     "Seeks the rescue of Reyes."
+    ],
+    [
+     40,
+     "Dies during the uprising."
+    ]
+   ],
+   "main": true,
+   "dead": 40
+  },
+  {
+   "id": "miranda",
+   "n": "Miranda Fortuna",
+   "r": "Luisa's sister",
+   "a": 33,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     33,
+     "Is Luisa's sister."
+    ],
+    [
+     33,
+     "Needs to escape Mexico."
+    ],
+    [
+     33,
+     "Is escorted toward the border by John."
+    ]
+   ]
+  },
+  {
+   "id": "reyes",
+   "n": "Abraham Reyes",
+   "r": "Revolutionary leader",
+   "a": 34,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     34,
+     "Is rescued by John."
+    ],
+    [
+     35,
+     "Helps John survive the government's betrayal."
+    ],
+    [
+     40,
+     "Seizes power following the defeat of Allende."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "javier",
+   "n": "Javier Escuella",
+   "r": "Former gang associate",
+   "a": 23,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     23,
+     "Is believed to be in Mexico."
+    ],
+    [
+     37,
+     "Is sought by John and the rebels."
+    ],
+    [
+     39,
+     "Can be captured or killed by John."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "ross",
+   "n": "Edgar Ross",
+   "r": "Federal agent",
+   "a": 0,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     0,
+     "Is one of the agents compelling John to cooperate."
+    ],
+    [
+     41,
+     "Directs the pursuit of Dutch."
+    ],
+    [
+     56,
+     "Leads the operation against John's ranch."
+    ],
+    [
+     57,
+     "Is killed by Jack."
+    ]
+   ],
+   "main": true,
+   "dead": 57
+  },
+  {
+   "id": "fordham",
+   "n": "Archer Fordham",
+   "r": "Federal agent",
+   "a": 0,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     0,
+     "Works alongside Ross."
+    ],
+    [
+     41,
+     "Assists the operation against Dutch."
+    ],
+    [
+     47,
+     "Participates in concluding John's assignment."
+    ]
+   ]
+  },
+  {
+   "id": "dutch",
+   "n": "Dutch van der Linde",
+   "r": "Former gang leader",
+   "a": 41,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     41,
+     "Leads a new gang in West Elizabeth."
+    ],
+    [
+     42,
+     "Escapes the confrontation at the bank."
+    ],
+    [
+     47,
+     "Dies after his final confrontation with John."
+    ]
+   ],
+   "main": true,
+   "dead": 47
+  },
+  {
+   "id": "macdougal",
+   "n": "Harold MacDougal",
+   "r": "Anthropologist",
+   "a": 43,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     43,
+     "Investigates local Indigenous communities."
+    ],
+    [
+     44,
+     "Survives the failed meeting with Dutch's gang."
+    ],
+    [
+     45,
+     "Escapes to return to Yale."
+    ]
+   ]
+  },
+  {
+   "id": "nastas",
+   "n": "Nastas",
+   "r": "Government intermediary",
+   "a": 43,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     43,
+     "Works with MacDougal."
+    ],
+    [
+     43,
+     "Helps investigate Dutch's gang."
+    ],
+    [
+     44,
+     "Is killed during a meeting with the gang."
+    ]
+   ],
+   "dead": 44
+  },
+  {
+   "id": "abigail",
+   "n": "Abigail Marston",
+   "r": "John's wife",
+   "a": 48,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     48,
+     "Reunites with John at Beecher's Hope."
+    ],
+    [
+     50,
+     "Helps manage the ranch's affairs."
+    ],
+    [
+     56,
+     "Escapes the attack with Jack."
+    ],
+    [
+     57,
+     "Is shown to have died in the intervening years."
+    ]
+   ],
+   "main": true,
+   "dead": 57
+  },
+  {
+   "id": "jack",
+   "n": "Jack Marston",
+   "r": "John's son",
+   "a": 48,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     48,
+     "Reunites with John."
+    ],
+    [
+     53,
+     "Learns to hunt with his father."
+    ],
+    [
+     56,
+     "Escapes the attack with Abigail."
+    ],
+    [
+     57,
+     "Confronts Ross years later."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "uncle",
+   "n": "Uncle",
+   "r": "Ranch resident",
+   "a": 48,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     48,
+     "Lives at Beecher's Hope."
+    ],
+    [
+     51,
+     "Helps John manage livestock."
+    ],
+    [
+     56,
+     "Is killed defending the ranch."
+    ]
+   ],
+   "dead": 56
+  }
+ ],
+ "links": [
+  [
+   "john",
+   "bill",
+   0
+  ],
+  [
+   "john",
+   "ross",
+   0
+  ],
+  [
+   "john",
+   "fordham",
+   0
+  ],
+  [
+   "ross",
+   "fordham",
+   0
+  ],
+  [
+   "john",
+   "bonnie",
+   1
+  ],
+  [
+   "bonnie",
+   "drew",
+   5
+  ],
+  [
+   "john",
+   "drew",
+   5
+  ],
+  [
+   "john",
+   "johnson",
+   7
+  ],
+  [
+   "johnson",
+   "eli",
+   8
+  ],
+  [
+   "johnson",
+   "jonah",
+   8
+  ],
+  [
+   "john",
+   "dickens",
+   9
+  ],
+  [
+   "bonnie",
+   "bill",
+   12
+  ],
+  [
+   "john",
+   "seth",
+   14
+  ],
+  [
+   "john",
+   "irish",
+   18
+  ],
+  [
+   "john",
+   "javier",
+   23
+  ],
+  [
+   "john",
+   "de-santa",
+   25
+  ],
+  [
+   "de-santa",
+   "allende",
+   25
+  ],
+  [
+   "john",
+   "allende",
+   25
+  ],
+  [
+   "john",
+   "ricketts",
+   29
+  ],
+  [
+   "ricketts",
+   "luisa",
+   30
+  ],
+  [
+   "john",
+   "luisa",
+   30
+  ],
+  [
+   "luisa",
+   "miranda",
+   33
+  ],
+  [
+   "john",
+   "miranda",
+   33
+  ],
+  [
+   "john",
+   "reyes",
+   34
+  ],
+  [
+   "luisa",
+   "reyes",
+   34
+  ],
+  [
+   "reyes",
+   "allende",
+   35
+  ],
+  [
+   "reyes",
+   "de-santa",
+   35
+  ],
+  [
+   "john",
+   "dutch",
+   41
+  ],
+  [
+   "ross",
+   "dutch",
+   41
+  ],
+  [
+   "john",
+   "macdougal",
+   43
+  ],
+  [
+   "john",
+   "nastas",
+   43
+  ],
+  [
+   "macdougal",
+   "nastas",
+   43
+  ],
+  [
+   "dutch",
+   "nastas",
+   44
+  ],
+  [
+   "john",
+   "abigail",
+   48
+  ],
+  [
+   "john",
+   "jack",
+   48
+  ],
+  [
+   "abigail",
+   "jack",
+   48
+  ],
+  [
+   "john",
+   "uncle",
+   48
+  ],
+  [
+   "abigail",
+   "bonnie",
+   50
+  ],
+  [
+   "jack",
+   "ross",
+   57
+  ]
+ ],
+ "couples": [
+  [
+   "john",
+   "abigail",
+   48,
+   56
+  ]
+ ],
+ "kids": [
+  [
+   "drew",
+   "bonnie",
+   5
+  ],
+  [
+   "john",
+   "jack",
+   48
+  ],
+  [
+   "abigail",
+   "jack",
+   48
+  ]
+ ]
+}

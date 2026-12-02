@@ -1,0 +1,718 @@
+{
+ "id": "inception",
+ "title": "Inception",
+ "type": "movie",
+ "unit": "Minute",
+ "theme": {
+  "colors": [
+   "#253039",
+   "#687881",
+   "#C3AF88",
+   "#73554B"
+  ],
+  "motif": "totem"
+ },
+ "notes": {
+  "scope": "Original theatrical film only.",
+  "runtime_minutes": 148,
+  "ordering": "Screen presentation order, not fictional chronology.",
+  "spoiler_safety": "Minute positions are approximate, rounded toward the end of the relevant sequence where possible. Steps represent completed sequences, not scene starts. Not frame-verified; playback editions and logos may shift timing.",
+  "qualification": "Dream deaths are not physical deaths. Mal’s card combines the real person and her projection, distinguished in facts. The final top is unresolved.",
+  "sources": [
+   "https://www.thestorydepartment.com/structure-inception/",
+   "https://en.wikipedia.org/wiki/Inception"
+  ]
+ },
+ "steps": [
+  [
+   15,
+   "Extraction",
+   "Cobb and Arthur attempt to obtain confidential information from Saito through a layered dream. The attempt fails, but Saito recognizes their abilities.",
+   [
+    "Cobb",
+    "Arthur",
+    "Saito",
+    "dream",
+    "extraction",
+    "Mal"
+   ]
+  ],
+  [
+   21,
+   "A new assignment",
+   "Saito offers Cobb a way to return to his children if he can plant an idea in another person's mind. Cobb accepts despite Arthur's reservations.",
+   [
+    "Saito",
+    "Cobb",
+    "children",
+    "inception",
+    "offer"
+   ]
+  ],
+  [
+   34,
+   "The architect",
+   "Cobb recruits Ariadne through Miles and introduces her to shared dreaming. She discovers that Cobb's subconscious can disrupt a constructed environment.",
+   [
+    "Ariadne",
+    "Miles",
+    "Paris",
+    "architecture",
+    "Mal"
+   ]
+  ],
+  [
+   44,
+   "Assembling the team",
+   "Cobb recruits Eames and Yusuf to help execute an unusually complex operation. Arthur explains the risk posed by Cobb's memories of his deceased wife.",
+   [
+    "Eames",
+    "Yusuf",
+    "Arthur",
+    "sedation",
+    "Mal",
+    "team"
+   ]
+  ],
+  [
+   61,
+   "The target",
+   "The team studies Robert Fischer's relationship with his dying father and business adviser Peter Browning. They prepare a layered dream designed to lead Robert toward a personal decision.",
+   [
+    "Robert Fischer",
+    "Maurice",
+    "Browning",
+    "plan",
+    "inheritance"
+   ]
+  ],
+  [
+   74,
+   "The first dream",
+   "During the flight the group enters its first shared dream and encounters unexpectedly aggressive projections. Saito is badly injured, and the team learns why dying under the sedative is dangerous.",
+   [
+    "Rain",
+    "Yusuf",
+    "Saito",
+    "projections",
+    "limbo",
+    "Fischer"
+   ]
+  ],
+  [
+   81,
+   "Cobb's confession",
+   "Cobb tells Ariadne about his life with Mal and the circumstances surrounding her death. The account explains why his return home is difficult and why Mal remains a disruptive presence.",
+   [
+    "Mal",
+    "Cobb",
+    "Ariadne",
+    "anniversary",
+    "children",
+    "guilt"
+   ]
+  ],
+  [
+   85,
+   "Entering the hotel",
+   "The team uses Robert's anxiety to guide him into another layer of the dream. Yusuf remains behind while the others continue the operation.",
+   [
+    "Van",
+    "hotel",
+    "Fischer",
+    "Yusuf",
+    "Eames"
+   ]
+  ],
+  [
+   96,
+   "A false ally",
+   "Cobb persuades Robert that he is protecting him from an intrusion into his mind. Robert agrees to enter a deeper dream in an attempt to discover Browning's intentions.",
+   [
+    "Mr. Charles",
+    "Browning",
+    "hotel",
+    "Arthur",
+    "trust"
+   ]
+  ],
+  [
+   113,
+   "The snow fortress",
+   "The group approaches its intended final dream environment while Arthur and Yusuf prepare their respective exits. Mal intervenes and Robert falls into limbo, forcing a change of plan.",
+   [
+    "Fortress",
+    "Fischer",
+    "Mal",
+    "Eames",
+    "Ariadne",
+    "limbo"
+   ]
+  ],
+  [
+   128,
+   "The truth about Mal",
+   "Cobb and Ariadne find the world he once shared with Mal. He admits planting an idea in his wife's mind and accepts that the woman confronting him is only a projection.",
+   [
+    "Limbo",
+    "Mal",
+    "Cobb",
+    "inception",
+    "memory",
+    "guilt"
+   ]
+  ],
+  [
+   134,
+   "The planted decision",
+   "Robert returns to the fortress dream and experiences an imagined reconciliation with his father. The team leaves the dream layers while Cobb stays behind to search for Saito.",
+   [
+    "Robert",
+    "Maurice",
+    "safe",
+    "paper windmill",
+    "synchronized kicks"
+   ]
+  ],
+  [
+   142,
+   "Home",
+   "Cobb and Saito meet again in limbo before the travelers awaken on the plane. Cobb returns home and reunites with his children, leaving the final state of his spinning top unresolved.",
+   [
+    "Saito",
+    "airplane",
+    "immigration",
+    "children",
+    "top",
+    "ambiguity"
+   ]
+  ]
+ ],
+ "chars": [
+  {
+   "id": "cobb",
+   "name": "Dom Cobb",
+   "role": "Dream extractor",
+   "facts": [
+    [
+     15,
+     "Uses shared dreams to steal information."
+    ],
+    [
+     21,
+     "Accepts Saito's assignment to regain access to his children."
+    ],
+    [
+     34,
+     "Recruitment of Ariadne reveals disruptions from his subconscious."
+    ],
+    [
+     81,
+     "Explains that Mal died after rejecting waking reality."
+    ],
+    [
+     128,
+     "Admits he planted an idea in Mal's mind while in limbo."
+    ],
+    [
+     142,
+     "Returns to his children; the final shot leaves the reality question open."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 3
+  },
+  {
+   "id": "arthur",
+   "name": "Arthur",
+   "role": "Dream point man",
+   "facts": [
+    [
+     15,
+     "Works with Cobb during the Saito extraction."
+    ],
+    [
+     21,
+     "Questions whether inception can be performed reliably."
+    ],
+    [
+     44,
+     "Helps Ariadne understand the rules of dream construction."
+    ],
+    [
+     96,
+     "Coordinates the hotel layer of the operation."
+    ],
+    [
+     134,
+     "Helps the team leave the dream levels."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 15
+  },
+  {
+   "id": "saito",
+   "name": "Saito",
+   "role": "Businessman",
+   "facts": [
+    [
+     15,
+     "Recognizes Cobb's skill despite the failed extraction."
+    ],
+    [
+     21,
+     "Offers Cobb a return home in exchange for inception."
+    ],
+    [
+     44,
+     "Insists on joining the operation."
+    ],
+    [
+     74,
+     "Is wounded inside the first dream."
+    ],
+    [
+     128,
+     "Dies within a dream and enters limbo."
+    ],
+    [
+     142,
+     "Awakens on the plane and makes the promised call."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 3
+  },
+  {
+   "id": "mal",
+   "name": "Mal",
+   "role": "Mysterious woman",
+   "facts": [
+    [
+     15,
+     "Disrupts Cobb's extraction attempt."
+    ],
+    [
+     34,
+     "Appears unexpectedly in Ariadne's constructed dream."
+    ],
+    [
+     44,
+     "Is revealed to be Cobb's deceased wife; the dream figure is his projection."
+    ],
+    [
+     81,
+     "Cobb recounts her death and its consequences."
+    ],
+    [
+     128,
+     "Cobb admits that an idea he planted in her mind continued affecting her after they woke."
+    ]
+   ],
+   "main": true,
+   "dead": 44,
+   "from": 15
+  },
+  {
+   "id": "ariadne",
+   "name": "Ariadne",
+   "role": "Dream architect",
+   "facts": [
+    [
+     34,
+     "Is recruited through Miles and learns dream construction."
+    ],
+    [
+     44,
+     "Discovers that Cobb's subconscious threatens the assignment."
+    ],
+    [
+     81,
+     "Learns the circumstances of Mal's death."
+    ],
+    [
+     113,
+     "Proposes entering limbo to recover Robert."
+    ],
+    [
+     128,
+     "Helps Cobb confront the projection of Mal."
+    ],
+    [
+     134,
+     "Leaves limbo and returns with the rest of the team."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 34
+  },
+  {
+   "id": "miles",
+   "name": "Miles",
+   "role": "Architecture professor",
+   "facts": [
+    [
+     34,
+     "Knows Cobb and teaches architecture in Paris."
+    ],
+    [
+     34,
+     "Introduces Cobb to Ariadne."
+    ],
+    [
+     142,
+     "Meets Cobb upon his arrival home."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 34
+  },
+  {
+   "id": "eames",
+   "name": "Eames",
+   "role": "Dream forger",
+   "facts": [
+    [
+     44,
+     "Is recruited for his ability to impersonate people in dreams."
+    ],
+    [
+     61,
+     "Studies Browning to manipulate Robert's expectations."
+    ],
+    [
+     96,
+     "Uses impersonation to influence the target."
+    ],
+    [
+     134,
+     "Helps complete the operation in the fortress dream."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 44
+  },
+  {
+   "id": "yusuf",
+   "name": "Yusuf",
+   "role": "Chemist",
+   "facts": [
+    [
+     44,
+     "Develops a sedative suitable for a multilayered dream."
+    ],
+    [
+     74,
+     "Hosts the first dream layer."
+    ],
+    [
+     85,
+     "Remains in the first layer while the team descends."
+    ],
+    [
+     134,
+     "Provides the timing needed for the group's return."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 44
+  },
+  {
+   "id": "robert",
+   "name": "Robert Fischer",
+   "role": "Corporate heir",
+   "facts": [
+    [
+     61,
+     "Is the son of a powerful businessman and the target of inception."
+    ],
+    [
+     61,
+     "Has a difficult relationship with his father."
+    ],
+    [
+     96,
+     "Trusts Cobb's invented identity as a security adviser."
+    ],
+    [
+     113,
+     "Is shot within the fortress dream and falls into limbo."
+    ],
+    [
+     134,
+     "Experiences an imagined reconciliation with his father and adopts the planted idea."
+    ]
+   ],
+   "main": true,
+   "dead": null,
+   "from": 61
+  },
+  {
+   "id": "maurice",
+   "name": "Maurice Fischer",
+   "role": "Corporate patriarch",
+   "facts": [
+    [
+     61,
+     "Is Robert's father and heads a major business empire."
+    ],
+    [
+     61,
+     "Is seriously ill and emotionally distant from Robert."
+    ],
+    [
+     74,
+     "Has died before the team's operation on the flight."
+    ],
+    [
+     134,
+     "A projection of him appears in Robert's final dream encounter."
+    ]
+   ],
+   "main": false,
+   "dead": 74,
+   "from": 61
+  },
+  {
+   "id": "browning",
+   "name": "Peter Browning",
+   "role": "Business adviser",
+   "facts": [
+    [
+     61,
+     "Is a trusted associate of Maurice Fischer and Robert's godfather."
+    ],
+    [
+     61,
+     "Becomes a model for Eames's impersonation."
+    ],
+    [
+     96,
+     "An imagined version of him is used to guide Robert into the deeper dream."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 61
+  },
+  {
+   "id": "children",
+   "name": "Cobb's Children",
+   "role": "Cobb's family",
+   "facts": [
+    [
+     21,
+     "Are separated from Cobb while he remains abroad."
+    ],
+    [
+     81,
+     "Their father explains why he left them behind."
+    ],
+    [
+     142,
+     "Are reunited with Cobb at home."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 21
+  },
+  {
+   "id": "nash",
+   "name": "Nash",
+   "role": "Dream architect",
+   "facts": [
+    [
+     15,
+     "Participates in the attempted extraction from Saito."
+    ],
+    [
+     15,
+     "His construction contains an error that exposes the dream."
+    ],
+    [
+     21,
+     "Is removed from Cobb's team following the failed assignment."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "from": 15
+  }
+ ],
+ "links": [
+  [
+   "cobb",
+   "arthur",
+   15
+  ],
+  [
+   "cobb",
+   "saito",
+   15
+  ],
+  [
+   "arthur",
+   "saito",
+   15
+  ],
+  [
+   "cobb",
+   "mal",
+   15
+  ],
+  [
+   "arthur",
+   "mal",
+   15
+  ],
+  [
+   "cobb",
+   "nash",
+   15
+  ],
+  [
+   "saito",
+   "nash",
+   15
+  ],
+  [
+   "cobb",
+   "children",
+   21
+  ],
+  [
+   "cobb",
+   "miles",
+   34
+  ],
+  [
+   "miles",
+   "ariadne",
+   34
+  ],
+  [
+   "cobb",
+   "ariadne",
+   34
+  ],
+  [
+   "ariadne",
+   "mal",
+   34
+  ],
+  [
+   "cobb",
+   "eames",
+   44
+  ],
+  [
+   "cobb",
+   "yusuf",
+   44
+  ],
+  [
+   "arthur",
+   "ariadne",
+   44
+  ],
+  [
+   "eames",
+   "yusuf",
+   44
+  ],
+  [
+   "robert",
+   "maurice",
+   61
+  ],
+  [
+   "robert",
+   "browning",
+   61
+  ],
+  [
+   "maurice",
+   "browning",
+   61
+  ],
+  [
+   "cobb",
+   "robert",
+   61
+  ],
+  [
+   "eames",
+   "browning",
+   61
+  ],
+  [
+   "saito",
+   "robert",
+   61
+  ],
+  [
+   "yusuf",
+   "robert",
+   74
+  ],
+  [
+   "mal",
+   "children",
+   81
+  ],
+  [
+   "eames",
+   "robert",
+   96
+  ],
+  [
+   "ariadne",
+   "robert",
+   113
+  ],
+  [
+   "mal",
+   "robert",
+   113
+  ],
+  [
+   "miles",
+   "children",
+   142
+  ]
+ ],
+ "couples": [
+  [
+   "cobb",
+   "mal",
+   44,
+   44
+  ]
+ ],
+ "kids": [
+  [
+   "maurice",
+   "robert",
+   61
+  ],
+  [
+   "cobb",
+   "children",
+   21
+  ],
+  [
+   "mal",
+   "children",
+   81
+  ]
+ ]
+}

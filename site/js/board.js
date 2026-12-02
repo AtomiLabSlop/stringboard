@@ -4,11 +4,12 @@ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAl
 const NS = 'http://www.w3.org/2000/svg';
 const GAME = new URLSearchParams(location.search).get('game') || 'gta6';
 const VW = 1100, VH = 1000;
-const COL = { red: '#9b2423', yellow: '#b98b2e', green: '#4f5d3a', blue: '#2b4562', white: '#e6e0d3', black: '#262522' };
-const COL_NAME = { red: 'Oxblood', yellow: 'Ochre', green: 'Olive', blue: 'Ink blue', white: 'Bone', black: 'Graphite', line: 'Fishing line' };
-const LINE = 'rgba(226,232,236,.55)'; // fishing line: clear nylon, strings only
-const CARD_BG = { white: '#f5f2eb', cream: '#e9dfcb', tan: '#b49873', sage: '#a7ae9a', slate: '#3e4247', black: '#1d1c1a' };
-const DEF = { cardSize: 1, imgSize: 1, shape: 'rect', rounded: false, cardRounded: false, style: 'authentic', font: 'sans', fontSize: 1, tilt: 3, bg: 'cork', frame: 'darkwood', strColor: 'red', tension: .25, pinColor: 'red', penColor: 'red', penSize: 'fine', cardBg: null, lamp: false, strW: 'normal', strSee: false, couples: true, kids: true, facts: 'back', grpShow: 'hover' };
+const COL = { red: '#d1786b', yellow: '#b78932', green: '#779a67', blue: '#6c93c4', white: '#998e8c', black: '#59504f' };   // soft M3 tones (tone 60)
+const COL_NAME = { red: 'Red', yellow: 'Amber', green: 'Green', blue: 'Blue', white: 'Grey', black: 'Dark', line: 'Clear line' };
+const LINE = 'rgba(123,118,117,.55)'; // clear line: a faint see-through grey, strings only
+const CARD_BG = { white: '#ffffff', cream: '#efe6e5', tan: '#ffdad6', sage: '#ffdea3', slate: '#d1e4ff', black: '#332f2f' };   // keys kept for saved boards
+const CARD_BG_NAME = { default: 'Default', white: 'White', cream: 'Neutral', tan: 'Red tint', sage: 'Amber tint', slate: 'Blue tint', black: 'Dark' };
+const DEF = { cardSize: 1, imgSize: 1, shape: 'rect', rounded: false, cardRounded: false, style: 'authentic', font: 'sans', fontSize: 1, tilt: 3, bg: 'cork', frame: 'white', strColor: 'red', tension: .25, pinColor: 'red', penColor: 'red', penSize: 'fine', cardBg: null, lamp: false, strW: 'normal', strSee: false, couples: true, kids: true, facts: 'back', grpShow: 'hover', strFocus: true };
 const STR_W = { thin: 1.3, normal: 2, thick: 3.2 };
 
 let IMGS = {};
@@ -74,10 +75,8 @@ function buildCards() {
     d.dataset.id = c.id; d.tabIndex = 0; d.setAttribute('role', 'button');
     d.innerHTML = `<div class="phw"><div class="pht">${sil(c)}<img alt="" referrerpolicy="no-referrer" draggable="false"></div>${XSVG}</div><div class="nm"></div><div class="rl"></div><div class="ex"></div><ul class="cf"></ul>` +
       `<div class="back"><div class="bn"></div><ul class="bf"></ul></div><svg class="cink" aria-hidden="true"></svg>` +
-      `<svg class="curl" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="cg-${c.id}" x1=".66" y1=".66" x2=".18" y2=".18">` +
-      `<stop offset="0" class="s0"/><stop offset=".12" class="s1"/><stop offset=".42" class="s2"/><stop offset=".78" class="s3"/><stop offset="1" class="s4"/></linearGradient></defs>` +
-      `<path d="M100 0 C82 36 36 66 -16 84 Q-8 95 0 100 Q70 70 100 0Z" fill="url(#cg-${c.id})"/><path d="M100 0 Q70 70 0 100" fill="none" stroke="rgba(0,0,0,.12)" stroke-width="1"/></svg>` +
-      `<button class="corner" type="button" tabindex="-1" aria-label="Turn card over"></button><button class="cset" type="button" tabindex="-1" aria-label="Card settings"><sl-icon name="gear"></sl-icon></button>`;
+      `<svg class="curl" viewBox="0 0 100 100" aria-hidden="true"><path d="M100 0 L0 0 L0 100Z" class="flap"/></svg>` +
+      `<button class="corner" type="button" tabindex="-1" aria-label="Turn card over"></button><button class="cset" type="button" tabindex="-1" aria-label="Card settings"><sl-icon name="edit"></sl-icon></button>`;
     d.querySelector('.cset').addEventListener('click', e => { e.stopPropagation(); openCardPanel(c.id); });
     d.addEventListener('pointerenter', () => hotCard(d));
     d.querySelector('img').addEventListener('error', e => { e.target.dataset.failed = e.target.getAttribute('src') || ''; e.target.parentNode.classList.remove('has'); });
@@ -90,8 +89,8 @@ function buildCards() {
   });
 }
 const byId = id => S.chars.find(c => c.id === id);
-/* hand-drawn red cross for characters who died, a little wider than the photo */
-const XSVG = `<svg class="xx" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g filter="url(#inkRough)" fill="none" stroke="#a8201a" stroke-width="7.5" stroke-linecap="round" opacity=".92"><path d="M4 7 C30 32 62 66 97 94"/><path d="M95 5 C68 34 40 60 6 96"/><path d="M12 14 C34 36 58 60 88 86" stroke-width="3" opacity=".5"/></g></svg>`;
+/* red cross for characters who died, a little wider than the photo */
+const XSVG = `<svg class="xx" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#625d5c" stroke-width="3.5" stroke-linecap="round"><path d="M6 6 L94 94"/><path d="M94 6 L6 94"/></g></svg>`;
 const flipped = new Set(), expanded = new Set();
 /* turning a card over: the whole corner square counts, including the cut-out hole where the pointer would otherwise hit the board */
 document.addEventListener('pointerdown', e => {
@@ -109,11 +108,18 @@ document.addEventListener('pointerdown', e => {
 let cornerTap = 0;
 /* the lifted corner leaves a hole the pointer falls through; keep the card "hot" while the pointer is anywhere inside its box */
 function hotCard(d) {
-  if (d.classList.contains('hot')) return; d.classList.add('hot');
-  const off = e => { const r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) { d.classList.remove('hot'); document.removeEventListener('pointermove', off); } };
+  if (d.classList.contains('hot')) return; d.classList.add('hot'); lightStrings(d.dataset.id);
+  const off = e => { const r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) { d.classList.remove('hot'); if (litId === d.dataset.id) lightStrings(null); document.removeEventListener('pointermove', off); } };
   document.addEventListener('pointermove', off);
 }          // view-only: which cards are turned over / opened up
 const factsMode = id => (st.cards[id] || {}).facts || st.set.facts;
+/* any interaction anywhere else turns flipped cards face up again */
+document.addEventListener('pointerdown', e => {
+  if (!flipped.size && !expanded.size) return;
+  const on = e.target.closest && e.target.closest('#cards .card'), keep = on && on.dataset.id;
+  [...flipped].forEach(id => { if (id !== keep) cornerClick(id); });
+  [...expanded].forEach(id => { if (id !== keep) cornerClick(id); });
+}, true);
 function cornerClick(id) {
   const m = factsMode(id), d = els[id];
   if (m === 'peek') { expanded.has(id) ? expanded.delete(id) : expanded.add(id); renderCards(); return; }
@@ -159,19 +165,25 @@ function stackOf(id) {
   for (let k = 0; k < out.length; k++) { const A = cardBox(out[k]); all.forEach(o => { if (!out.includes(o) && boxesTouch(A, cardBox(o))) out.push(o); }); }
   return out;
 }
+/* piles: groups of 2+ visible cards that overlap each other, even a little */
+function piles() {
+  const ids = S.chars.map(c => c.id).filter(shown), done = new Set(), out = [];
+  ids.forEach(id => { if (done.has(id)) return; const s = stackOf(id); s.forEach(x => done.add(x)); if (s.length > 1) out.push(s); });
+  return out;
+}
 const groupIdx = id => (st.groups || []).findIndex(g => g.includes(id));
 /* groups as they show at this point of the story: only cards already on the board, and only if 2+ of them are */
 const visGroups = (v = view) => (st.groups || []).map(g => g.filter(id => byId(id) && byId(id).a <= v)).filter(g => g.length > 1);
 /* cards that move as one: user groups and families, merged where they share a card */
 function rigidSets(v = view) {
   const root = {}, find = x => root[x] == null || root[x] === x ? x : (root[x] = find(root[x])), join = (a, b) => { root[find(a)] = find(b); };
-  const vg = visGroups(v), bonds = bondsAt(v);
+  const vg = visGroups(v), loose = new Set(st.loose || []), bonds = bondsAt(v).filter(({ a, b }) => !loose.has(a) && !loose.has(b));   // ungrouped families move freely
   vg.forEach(g => g.slice(1).forEach(x => join(g[0], x))); bonds.forEach(({ a, b }) => join(a, b));
   const sets = {}; S.chars.forEach(c => { if (c.a > v) return; const r = find(c.id); (sets[r] = sets[r] || []).push(c.id); });
   return Object.values(sets).filter(ids => ids.length > 1).map(ids => ({ ids, key: ids.slice().sort().join(','),
     user: vg.some(g => g.some(x => ids.includes(x))), fam: bonds.some(({ a }) => ids.includes(a)) }));
 }
-var modifyKey = null, hoverKey = null, grpLayer = null, grpFill = null;   // var: used by renders that can run before this point
+var tapKey = null, modifyKey = null, hoverKey = null, grpLayer = null, grpFill = null, lookPreview = null;   // lookPreview: pointer spot after the look button was clicked   // var: used by renders that can run before this point
 function moveGroup(id, np) {
   const set = rigidSets().find(g => g.ids.includes(id)); if (!set || set.key === modifyKey) return;   // in Modify, cards move one by one
   const c = byId(id), old = st.pos[id] || { x: c.x, y: c.y }, dx = np.x - old.x, dy = np.y - old.y; if (!dx && !dy) return;
@@ -193,7 +205,7 @@ const GRP_SHOW = ['hover', 'line', 'fill'], GRP_SHOW_NAME = { hover: 'Outline on
 function drawGroups() {
   if (!grpLayer) { grpLayer = document.createElement('div'); grpLayer.className = 'grplayer'; stage.insertBefore(grpLayer, $('#notes'));
     grpFill = document.createElement('div'); grpFill.className = 'grpfills'; stage.insertBefore(grpFill, cardsEl); }   // fills sit under the cards
-  const sets = mode ? [] : rigidSets().filter(g => g.ids.filter(shown).length > 1), show = st.set.grpShow || 'hover', seen = new Set();
+  const sets = mode ? [] : rigidSets().filter(g => g.ids.filter(shown).length > 1), phone = compact(), show = phone ? 'fill' : st.set.grpShow || 'hover', seen = new Set();   // phones: no hover, so groups always show as a soft grey area
   if (modifyKey && !sets.some(g => g.key === modifyKey)) modifyKey = null;
   grpLayer.style.setProperty('--inv', 1 / scale);
   sets.forEach(g => {
@@ -201,24 +213,39 @@ function drawGroups() {
     let el = grpLayer.querySelector(`[data-key="${g.key}"]`);
     if (!el) {
       el = document.createElement('div'); el.className = 'grpbox'; el.dataset.key = g.key;
-      el.innerHTML = '<svg class="gline" aria-hidden="true"><rect class="d" width="100%" height="100%" rx="12"/><rect class="l" width="100%" height="100%" rx="12"/></svg><div class="gtools"><button type="button" class="gmod"></button><button type="button" class="gun"><sl-icon name="x-lg"></sl-icon>Ungroup</button>'
+      el.innerHTML = '<svg class="gline" aria-hidden="true"><rect class="d" width="100%" height="100%" rx="12"/><rect class="l" width="100%" height="100%" rx="12"/></svg><div class="gtools"><button type="button" class="gmore" aria-label="Group settings"><sl-icon name="settings"></sl-icon></button><button type="button" class="gmod"></button><button type="button" class="gun"><sl-icon name="x-lg"></sl-icon>Ungroup</button>'
         + '<button type="button" class="glook" aria-label="How groups show"><sl-icon name="eye"></sl-icon></button></div>';
-      el.querySelector('.gmod').addEventListener('click', e => { e.stopPropagation(); toggleModify(g.key); });
+      el.querySelector('.gmore').addEventListener('click', e => { e.stopPropagation(); el.classList.toggle('menu'); });
+      el.querySelector('.gmod').addEventListener('click', e => { e.stopPropagation(); el.classList.remove('menu'); toggleModify(g.key); });
       el.querySelector('.gun').addEventListener('click', e => { e.stopPropagation(); ungroup(el.dataset.key); });
       el.querySelector('.glook').addEventListener('click', e => { e.stopPropagation();
-        st.set.grpShow = GRP_SHOW[(GRP_SHOW.indexOf(st.set.grpShow || 'hover') + 1) % 3]; save(); syncSettings(); drawGroups(); toast(GRP_SHOW_NAME[st.set.grpShow] + '.'); });
+        st.set.grpShow = GRP_SHOW[(GRP_SHOW.indexOf(st.set.grpShow || 'hover') + 1) % 3]; lookPreview = { x: e.clientX, y: e.clientY }; save(); syncSettings(); drawGroups(); toast(GRP_SHOW_NAME[st.set.grpShow] + '.'); });
       grpLayer.append(el);
     }
-    const r = groupRect(g.ids), mod = g.key === modifyKey, hot = g.key === hoverKey || mod;
+    // right after the look button is clicked the hovered group shows the chosen look as it is when not hovered, until the pointer moves
+    const r = groupRect(g.ids), mod = g.key === modifyKey, near = phone ? g.key === tapKey || mod : g.key === hoverKey || mod, /* phones: the settings button comes with a tap */ hot = near && !(lookPreview && !mod);
     let f = grpFill.querySelector(`[data-key="${g.key}"]`); if (!f) { f = document.createElement('div'); f.className = 'grpfill'; f.dataset.key = g.key; grpFill.append(f); }
     Object.assign(el.style, { left: r.x + 'px', top: r.y + 'px', width: r.w + 'px', height: r.h + 'px' }); f.style.cssText = el.style.cssText;
     f.className = 'grpfill' + (mod ? ' mod' : hot ? ' hot' : show === 'fill' ? ' on' : '');
-    el.classList.toggle('on', hot || show !== 'hover'); el.classList.toggle('hot', hot); el.classList.toggle('mod', mod);
+    el.classList.toggle('on', near || show !== 'hover'); el.classList.toggle('hot', hot); el.classList.toggle('mod', mod);
+    el.classList.toggle('tools', near); el.classList.toggle('bare', near && !hot && show === 'hover');
     el.classList.toggle('fill', show === 'fill' && !hot); el.classList.toggle('fam', g.fam && !g.user);
     el.querySelector('.gmod').innerHTML = mod ? '<sl-icon name="check-lg"></sl-icon>Done' : '<sl-icon name="arrows-move"></sl-icon>Modify';
     el.querySelector('.gmod').title = mod ? 'Lock the cards in place again' : 'Move these cards one by one';
-    el.querySelector('.gun').hidden = !g.user;
     el.querySelector('.glook').title = 'Showing: ' + GRP_SHOW_NAME[show].toLowerCase() + '. Click to change.';
+  });
+  // semi-automatic grouping: any pile of overlapping cards that isn't one group yet gets a Group button at its top-right corner
+  if (!mode) piles().forEach(ids => {
+    if (sets.some(g => ids.every(id => g.ids.includes(id)))) return;
+    const key = 'p:' + ids.slice().sort().join(','); seen.add(key);
+    let b = grpLayer.querySelector(`[data-key="${key}"]`);
+    if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'gsuggest'; b.dataset.key = key; b.title = 'Make these cards a group';
+      b.innerHTML = '<sl-icon name="group_work"></sl-icon>Group';
+      b.addEventListener('pointerdown', e => e.stopPropagation());
+      b.addEventListener('click', e => { e.stopPropagation(); const ids = b.dataset.key.slice(2).split(',');
+        st.loose = (st.loose || []).filter(id => !ids.includes(id)); setGroup(ids[0], true); toast('Cards grouped. They move together now.', 'Undo', undo); });
+      grpLayer.append(b); }
+    const r = groupRect(ids); Object.assign(b.style, { left: (r.x + r.w) + 'px', top: r.y + 'px' });
   });
   [...grpLayer.children, ...grpFill.children].forEach(el => { if (!seen.has(el.dataset.key)) el.remove(); });
 }
@@ -230,27 +257,22 @@ function toggleModify(key) {
 function ungroup(key) {
   const ids = key.split(','); if (modifyKey === key) modifyKey = null;
   st.groups = (st.groups || []).filter(g => !g.some(x => ids.includes(x))); hoverKey = null;
+  st.loose = [...new Set([...(st.loose || []), ...ids.filter(id => partnersOf(id).length)])];   // families too
   save(); renderStrings();
-  if (openCard && ids.includes(openCard)) syncGroupSwitch(openCard);
-  toast('Cards ungrouped.', 'Undo', undo);
+  toast('Cards ungrouped. They move one by one now.', 'Undo', undo);
 }
 board.addEventListener('pointermove', e => {
   if (e.buttons) return;                                               // dragging: renderStrings keeps the outlines in step
+  if (lookPreview && Math.hypot(e.clientX - lookPreview.x, e.clientY - lookPreview.y) > 4) { lookPreview = null; drawGroups(); }
   const v = toVirtual(e), top = 34 / scale; let hit = null;
   rigidSets().forEach(g => { if (hit || g.ids.filter(shown).length < 2) return; const r = groupRect(g.ids);
     if (v.x >= r.x && v.x <= r.x + r.w && v.y >= r.y - top && v.y <= r.y + r.h) hit = g.key; });
   if (hit !== hoverKey) { hoverKey = hit; drawGroups(); }
+  board.classList.toggle('ongroup', !!hit && !e.target.closest('.card,.note'));   // grab cursor inside an outline
 });
 board.addEventListener('pointerleave', () => { hoverKey = null; drawGroups(); });
 board.addEventListener('wheel', () => requestAnimationFrame(drawGroups), { passive: true });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && modifyKey) toggleModify(modifyKey); });
-function syncGroupSwitch(id) {
-  const sw = $('#cpGroup'), inG = groupIdx(id) >= 0;
-  sw.checked = inG; sw.disabled = !inG && stackOf(id).length < 2;
-  $('#cpGroupTip').textContent = sw.disabled ? 'This card doesn’t overlap any other card. Drag it onto another card to group them.'
-    : inG ? 'Grouped cards move together; hover the group and press Modify to move them one by one. Someone tied to several of them gets one string, to the nearest card.'
-    : 'Ties together every card in this overlapping pile (' + stackOf(id).length + ' cards).';
-}
 const custom = id => (st.cards[id] = st.cards[id] || {});
 /* Stacking: cards under strings 10+, strings 500, cards over strings 600+, notes 900, pins 1000. Last moved card is highest in its layer. */
 function cardZ(id) { const i = st.order.indexOf(id); return ((st.cards[id] || {}).over ? 600 : 10) + (i < 0 ? 0 : i + 1); }
@@ -267,13 +289,17 @@ function applySettings() {
   if (s.bg === 'map' && !hasMap) s.bg = 'cork';
   board.className = 'board bg-' + s.bg;
   $('#frame').className = 'frame f-' + s.frame;
-  document.body.classList.toggle('lamp-on', s.lamp);
+  s.lamp = false; document.body.classList.toggle('lamp-on', false);
   $('#lampBtn').checked = s.lamp;
   $('#pen').style.setProperty('--pc', COL[s.penColor]);
   renderCards(); renderNotes(); renderInk();
 }
 function renderCards() {
   const s = st.set;
+  // nothing pinned up yet (very start of a story): say so instead of an empty board
+  let empty = $('#boardEmpty'); if (!empty) { empty = document.createElement('div'); empty.id = 'boardEmpty'; empty.className = 'boardempty';
+    empty.innerHTML = '<b>Nothing pinned up yet</b>Move on in the story with the arrow next to the slider, or press Update progress.'; board.append(empty); }
+  empty.hidden = S.chars.some(c => c.a <= view);
   S.chars.forEach(c => {
     const d = els[c.id], cu = st.cards[c.id] || {}, vis = c.a <= view;
     d.hidden = !vis; if (!vis) return;
@@ -285,7 +311,7 @@ function renderCards() {
     d.style.left = p.x + 'px'; d.style.top = p.y + 'px'; d.style.zIndex = cardZ(c.id);
     d.style.rotate = (hash(c.id) * s.tilt).toFixed(2) + 'deg';
     const bgKey = cu.bg || (!c.note && s.cardBg), bg = bgKey ? CARD_BG[bgKey] : null;
-    if (bg) { const dark = lum(bg) < .35; d.style.setProperty('--bgc', bg); d.style.setProperty('--fg', dark ? '#f4efe4' : '#231a12'); d.style.setProperty('--fg2', dark ? '#cbbfa9' : '#5a4a3a'); }
+    if (bg) { const dark = lum(bg) < .35; d.style.setProperty('--bgc', bg); d.style.setProperty('--fg', dark ? '#f7efee' : '#1e1b1a'); d.style.setProperty('--fg2', dark ? '#ccc5c4' : '#4a4645'); }
     else ['--bgc', '--fg', '--fg2'].forEach(k => d.style.removeProperty(k));
     d.classList.toggle('dead', !!c.dead && view >= c.dead);
     const facts = c.f.filter(([st0]) => st0 <= view).map(([, x]) => x), fm = factsMode(c.id);
@@ -333,8 +359,7 @@ function renderStrings() {
     if (pairs.has([a, b].sort().join('|'))) { pins.add(a); pins.add(b); return; } // couples sit together, no string
     const [x1, y1] = pinOf(a), [x2, y2] = pinOf(b), len = Math.hypot(x2 - x1, y2 - y1);
     const sag = s.tension * len * .28, d = `M${x1} ${y1} Q${(x1 + x2) / 2} ${(y1 + y2) / 2 + sag} ${x2} ${y2}`;
-    out += `<path d="${d}" fill="none" stroke="${col}" stroke-width="${base}" stroke-linecap="round" opacity="${line ? 1 : .94}"/>`;
-    if (line) out += `<path d="${d}" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="${Math.max(.6, base * .3)}" stroke-linecap="round" transform="translate(-.4 -.5)"/>`;
+    out += `<path class="str" data-a="${a}" data-b="${b}" d="${d}" fill="none" stroke="${col}" stroke-width="${base}" stroke-linecap="round" opacity="${line ? 1 : .94}"/>`;
     pins.add(a); pins.add(b);
   });
   // see-through: where a string crosses a card, it fades so the card shows through
@@ -349,59 +374,117 @@ function renderStrings() {
   }
   S.chars.forEach(c => { if (c.a <= view) pins.add(c.id); });
   const pc = COL[s.pinColor]; let pout = '';
-  pins.forEach(id => { const [x, y] = pinOf(id); pout += `<circle cx="${x + 1.5}" cy="${y + 2.5}" r="6" fill="rgba(0,0,0,.35)"/><circle cx="${x}" cy="${y}" r="6.5" fill="${pc}" stroke="rgba(0,0,0,.45)" stroke-width="1"/><circle cx="${x - 2}" cy="${y - 2}" r="2" fill="rgba(255,255,255,.65)"/>`; });
-  strSvg.innerHTML = out; pinSvg.innerHTML = pout; drawGroups();
+  pins.forEach(id => { const [x, y] = pinOf(id); pout += `<circle data-id="${id}" cx="${x}" cy="${y}" r="6" fill="${pc}"/>`; });   // flat pin
+  strSvg.innerHTML = out; pinSvg.innerHTML = pout;
+  strSvg.classList.toggle('focus', !!s.strFocus); pinSvg.classList.toggle('focus', !!s.strFocus); lightStrings(litId);
+  drawGroups();
+}
+/* focus mode: strings and pins rest in a quiet grey; the card under the pointer lights up its own strings (colour + width) */
+let litId = null;
+function lightStrings(id) {
+  litId = id; const s = st.set; if (!s.strFocus) return;
+  const col = s.strColor === 'line' ? LINE : COL[s.strColor], w = (STR_W[s.strW] || 2) * 1.5, on = new Set(id ? [id] : []);
+  strSvg.querySelectorAll('path.str').forEach(p => { const hit = id && (p.dataset.a === id || p.dataset.b === id);
+    p.classList.toggle('lit', !!hit); p.style.stroke = hit ? col : ''; p.style.strokeWidth = hit ? w : ''; if (hit) { on.add(p.dataset.a); on.add(p.dataset.b); } });
+  pinSvg.querySelectorAll('circle').forEach(c => { c.style.fill = on.has(c.dataset.id) ? COL[s.pinColor] : ''; });
 }
 function renderTimeline() {
   const tl = $('#tl'); tl.max = st.now; tl.value = view;
+  setMPos();
   const s = S.steps[view];
   $('#capT').textContent = (view === st.now ? 'Now · ' : '') + SB.posLabel(S, s.ch) + ' · ' + s.title + '.';
   $('#capD').textContent = s.text;
   $('#tlPrev').disabled = view <= 0;
-  const ne = view >= st.now && nextEpisode();   // TV: at your progress, Next offers the following episode
-  $('#tlNext').disabled = view >= st.now && !ne; $('#tlNext').label = ne ? 'Next episode' : 'Next event';
-  $('#tlNext').classList.toggle('ep', !!ne);
+  const more = view >= st.now && st.now < S.steps.length - 1;   // at your progress, Next asks how far you've got
+  $('#tlNext').disabled = view >= st.now && !more; $('#tlNext').label = more ? 'Move on in the story' : 'Next event';
+  $('#tlNext').classList.toggle('ep', more);
 }
-/* the episode after the one you're at (series only): { ch, i, title } where i is the last step of that episode */
-function nextEpisode() {
-  if (SB.typeOf(S) !== 'series') return null;
-  const cur = S.steps[st.now].ch, s = S.steps.find(x => x.ch > cur); if (!s) return null;
-  return { ch: s.ch, i: SB.chapterEnd(S, s.ch), title: s.title };
+/* Move on: the units that come next (chapters, episodes, books' chapters). Minutes and pages aren't units you can pick,
+   so those titles only get the text field. Labels only, never titles, so nothing ahead is spoiled. */
+function nextUnits(max = 8) {
+  const ty = SB.typeOf(S), discrete = ty === 'game' || ty === 'series' || (SB.isSaga(S) && S.unit === 'Chapter');
+  if (!discrete) return [];
+  const cur = Math.max(S.steps[st.now].ch, st.atCh && SB.chapterEnd(S, st.atCh) === st.now ? st.atCh : 0), out = [];
+  if (SB.isSaga(S) && S.parts.every(p => p.chapters)) {   // books with known chapter counts: every chapter, in order
+    for (let b = Math.floor(cur / 1000), c = cur % 1000 + 1; b <= S.parts.length && out.length < max; c++) {
+      if (c > S.parts[b - 1].chapters) { b++; c = 0; continue; }
+      out.push(b * 1000 + c);
+    }
+    return out;
+  }
+  S.steps.forEach(x => { if (x.ch > cur && !out.includes(x.ch) && out.length < max) out.push(x.ch); });
+  return out;
 }
+const MOVE = {
+  game: { t: 'Moving on?', u: 'Chapter you have started', ph: 'A mission you finished, or someone you met' },
+  series: { t: 'Watched more?', u: 'Last episode watched', ph: 'A scene you saw, or someone who showed up' },
+  movie: { t: 'Watched more?', u: '', ph: 'A scene you saw, or someone who showed up' },
+  book: { t: 'Read more?', u: 'Chapter you have finished', ph: 'Something that happened, or someone you met' }
+};
+async function openMoveOn() {
+  const ty = SB.typeOf(S), M = MOVE[SB.isSaga(S) ? (S.unit === 'Chapter' ? 'book' : 'movie') : ty] || MOVE.game, units = nextUnits(), sel = $('#nxPos');
+  const uLbl = ty === 'game' && S.unit && !SB.isSaga(S) ? SB.unitsOf(S).label : M.u;
+  $('#nxDlg').label = M.t; $('#nxTxt').placeholder = M.ph; $('#nxTxt').value = ''; $('#nxMsg').textContent = ''; $('#nxMsg').className = 'status';
+  sel.hidden = !units.length; sel.label = uLbl; sel.innerHTML = '';
+  units.forEach(ch => { const o = document.createElement('sl-option'); o.value = String(ch); o.textContent = SB.posLabel(S, ch); sel.append(o); });
+  $('#nxHelp').textContent = units.length ? 'The board will show everything up to there. Add what happened last if you are partway through.'
+    : 'Tell us what happened last or who you met, and we pin up everything up to that point.';
+  $('#nxDlg').show();
+  if (units.length) { await customElements.whenDefined('sl-option'); await sel.updateComplete; sel.value = String(units[0]); }
+  syncMoveBtn();
+}
+function syncMoveBtn() { const v = $('#nxPos').hidden ? '' : $('#nxPos').value; $('#nxGo').textContent = v ? 'Move to ' + SB.posLabel(S, +v) : 'Update board'; }
 /* chapter box: pops up for 5 s when you move through the story; chevron opens the details, pin keeps it up */
 let capT = null, capPinned = false, capOpen = false;
 const capBox = $('#capBox');
 // line the box up with the slider track: same left edge, same width
-function placeCap() { const t = $('#tl').getBoundingClientRect(), p = $('.tl').getBoundingClientRect(); capBox.style.left = (t.left - p.left) + 'px'; capBox.style.width = t.width + 'px'; }
+function setMPos() { const e = $('#mPos'); if (e) e.textContent = SB.posLabel(S, S.steps[view].ch); }
+function placeCap() {   // at the slider's width, just under the header
+  const t = $('#tl').getBoundingClientRect(), p = $('.tl').getBoundingClientRect(), h = $('.top').getBoundingClientRect();
+  capBox.style.left = (t.left - p.left) + 'px'; capBox.style.width = t.width + 'px'; capBox.style.top = (h.bottom - p.top + 6) + 'px';
+}
 addEventListener('resize', placeCap);
 function flashCap() {
   placeCap(); capBox.classList.add('on'); clearTimeout(capT);
   if (!capPinned) capT = setTimeout(() => { if (!capBox.matches(':hover')) capHide(); else flashCap(); }, 4000);
 }
-function capHide() { if (capPinned) return; capBox.classList.remove('on'); setDetails(false); }
-function setDetails(open) {
-  capOpen = open; $('#capD').hidden = !open; $('#capPin').hidden = !open; capBox.classList.toggle('open', open);
-  $('#capMore').name = open ? 'chevron-up' : 'chevron-down'; $('#capMore').label = open ? 'Hide details' : 'Show details'; $('#capMore').setAttribute('aria-expanded', open);
-  if (!open && capPinned) setPin(false);
+function capHide() { if (capPinned) return; capBox.classList.remove("on"); }
+function setDetails() {   // the whole description always shows; only the pin decides whether the box stays
+  capOpen = true; $('#capD').hidden = false; $('#capPin').hidden = false; capBox.classList.add('open');
 }
 function setPin(on) {
   capPinned = on; $('#capPin').name = on ? 'pin-fill' : 'pin-angle'; $('#capPin').label = on ? 'Let it hide again' : 'Keep this visible';
   capBox.classList.toggle('pinned', on); if (on) clearTimeout(capT); else flashCap();
 }
-$('#capMore').addEventListener('click', () => { setDetails(!capOpen); flashCap(); });
+setDetails();
+// hovering the slider shows the box; it goes again shortly after the pointer leaves (unless it's over the box or pinned)
+$('.tlrow').addEventListener('pointerenter', () => flashCap());
+$('.tlrow').addEventListener('pointerleave', () => { if (capPinned) return; clearTimeout(capT); capT = setTimeout(() => { if (!capBox.matches(':hover') && !$('.tlrow').matches(':hover')) capHide(); }, 700); });
 $('#capPin').addEventListener('click', () => setPin(!capPinned));
-capBox.addEventListener('pointerleave', () => { if (!capPinned) flashCap(); });
+capBox.addEventListener('pointerleave', () => { if (capPinned) return; clearTimeout(capT); capT = setTimeout(() => { if (!capBox.matches(':hover') && !$('.tlrow').matches(':hover')) capHide(); }, 700); });
 function stepTo(v) { v = Math.max(0, Math.min(st.now, v)); if (v === view) return; view = v; renderTimeline(); renderCards(); flashCap(); if (openCard) openCardPanel(openCard); }
 $('#tlPrev').addEventListener('click', () => stepTo(view - 1));
-$('#tlNext').addEventListener('click', () => {
-  if (view < st.now) return stepTo(view + 1);
-  const ne = nextEpisode(); if (!ne) return;
-  const lab = SB.posLabel(S, ne.ch);
-  $('#epTitle').textContent = lab + ' · ' + ne.title; $('#epGo').textContent = 'Move to ' + lab; $('#epGo').dataset.i = ne.i;
-  $('#epDlg').show();
+$('#tlNext').addEventListener('click', () => { if (view < st.now) return stepTo(view + 1); openMoveOn(); });
+$('#nxPos').addEventListener('sl-change', syncMoveBtn);
+$('#nxCancel').addEventListener('click', () => $('#nxDlg').hide());
+$('#nxGo').addEventListener('click', async () => {
+  if ($('#nxGo').loading) return;
+  const v = $('#nxPos').hidden ? 0 : +$('#nxPos').value, txt = String($('#nxTxt').value || '').trim(), msg = $('#nxMsg');
+  if (!v && !txt) { msg.textContent = 'Tell us what happened last or who you met.'; msg.className = 'status no'; return; }
+  const base = v ? SB.basePos(S, v) : st.now, lim = v ? SB.chapterEnd(S, v) : S.steps.length - 1;
+  let m = -1;
+  if (txt) {
+    $('#nxGo').loading = true;
+    try { m = (await SB.smartMatch(S, txt, st.now, lim, () => {})).i; } catch (e) { m = SB.match(S, txt, st.now, lim); }
+    $('#nxGo').loading = false;
+  }
+  const next = Math.max(base, m);
+  if (next <= st.now && v && !txt) {   // a chapter with nothing new in it: remember you got there, so Next carries on from it
+    st.atCh = v; save(); $('#nxDlg').hide(); toast('Nothing new to pin up by ' + SB.posLabel(S, v) + '.'); return;
+  }
+  if (next <= st.now) { msg.textContent = "Couldn't recognize that yet. Try a mission or scene name, or someone you just met."; msg.className = 'status no'; return; }
+  $('#nxDlg').hide(); advanceTo(next);
 });
-$('#epCancel').addEventListener('click', () => $('#epDlg').hide());
-$('#epGo').addEventListener('click', () => { $('#epDlg').hide(); advanceTo(+$('#epGo').dataset.i); });
 /* ---------- scaling: board keeps a fixed virtual space so cards stay put relative to the map ---------- */
 /* zoom + pan (not part of the saved board) */
 let zoom = 1; const pan = { x: 0, y: 0 }; const ZMIN = 0.5, ZMAX = 3;
@@ -420,6 +503,12 @@ function cardsBox() {
 function clampPan(r) {
   const b = cardsBox(); if (!b) return;
   const tx = (r.width - VW * scale) / 2, ty = (r.height - VH * scale) / 2;
+  if (compact()) {   // phones: zoom wherever you pinch; only keep at least a strip of the cards on screen
+    const m = 80, L = tx + pan.x + b.x0 * scale, R = tx + pan.x + b.x1 * scale, T = ty + pan.y + b.y0 * scale, B = ty + pan.y + b.y1 * scale;
+    if (R < m) pan.x += m - R; if (L > r.width - m) pan.x -= L - (r.width - m);
+    if (B < m) pan.y += m - B; if (T > r.height - m) pan.y -= T - (r.height - m);
+    return;
+  }
   const sx = tx + pan.x + b.cx * scale, sy = ty + pan.y + b.cy * scale;
   if (sx < 0) pan.x -= sx; if (sx > r.width) pan.x -= sx - r.width;
   if (sy < 0) pan.y -= sy; if (sy > r.height) pan.y -= sy - r.height;
@@ -428,10 +517,12 @@ function layout() {
   const r = board.getBoundingClientRect();
   scale = Math.min(r.width / VW, r.height / VH) * zoom;
   clampPan(r);
+  stage.style.setProperty('--inv', 1 / scale);   // lets on-board controls keep a fixed on-screen size
   stage.style.transform = `translate(${(r.width - VW * scale) / 2 + pan.x}px,${(r.height - VH * scale) / 2 + pan.y}px) scale(${scale})`;
   $('#mapStage').style.transform = stage.style.transform; // the map sits under the lamp's shading, so it darkens like the board
   $('#zPct').textContent = Math.round(zoom * 100) + '%';
   board.classList.toggle('zoomed', zoom > 1);
+  board.classList.toggle('far', scale * st.set.cardSize * st.set.fontSize < .68);   // text would be under ~9px: cards show just the name, bigger
 }
 function zoomTo(z, cx, cy) {
   const r = board.getBoundingClientRect();
@@ -448,11 +539,13 @@ $('#zIn').addEventListener('click', () => zoomTo(zoom * 1.25));
 $('#zOut').addEventListener('click', () => zoomTo(zoom / 1.25));
 $('#zFit').addEventListener('click', () => {
   const b = cardsBox(); if (!b) return;
-  const r = board.getBoundingClientRect(), base = Math.min(r.width / VW, r.height / VH), M = 10;
-  const s = Math.min((r.width - 2 * M) / (b.x1 - b.x0), (r.height - 2 * M) / (b.y1 - b.y0));
+  const r = board.getBoundingClientRect(), base = Math.min(r.width / VW, r.height / VH), M = 16;
+  // the header and the tray float over the board: fit the cards into the space between them
+  const it = Math.max(0, $('.top').getBoundingClientRect().bottom - r.top), ib = Math.max(0, r.bottom - $('.tray').getBoundingClientRect().top), h = r.height - it - ib;
+  const s = Math.min((r.width - 2 * M) / (b.x1 - b.x0), (h - 2 * M) / (b.y1 - b.y0));
   zoom = Math.min(ZMAX, Math.max(ZMIN, s / base)); const s2 = base * zoom;
   pan.x = r.width / 2 - ((b.x0 + b.x1) / 2) * s2 - (r.width - VW * s2) / 2;
-  pan.y = r.height / 2 - ((b.y0 + b.y1) / 2) * s2 - (r.height - VH * s2) / 2;
+  pan.y = it + h / 2 - ((b.y0 + b.y1) / 2) * s2 - (r.height - VH * s2) / 2;
   layout(); if (openCard) placeCardPanel(openCard); hideNoteBar();
 });
 $('#zPct').addEventListener('click', () => { pan.x = pan.y = 0; zoomTo(1); });
@@ -462,11 +555,30 @@ board.addEventListener('wheel', e => {
   const dy = Math.max(-60, Math.min(60, e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY));
   zoomTo(zoom * Math.exp(-dy * .0035), e.clientX, e.clientY);
 }, { passive: false });
+/* a group or family can be grabbed anywhere inside its outline, not only on a card */
+function groupAt(e) {
+  const v = toVirtual(e);
+  return rigidSets().find(g => { if (g.ids.filter(shown).length < 2) return false; const r = groupRect(g.ids); return v.x >= r.x && v.x <= r.x + r.w && v.y >= r.y && v.y <= r.y + r.h; });
+}
+board.addEventListener('pointerdown', e => {
+  if (mode || e.button > 0 || e.target.closest('.card,.note,.panel,#noteBar,.zoom,.grpbox,.capfloat')) return;
+  const g = groupAt(e); if (!g) return;
+  e.preventDefault(); e.stopImmediatePropagation();
+  const ids = g.ids.filter(shown), start = toVirtual(e), from = {}; let moved = false;
+  ids.forEach(id => { const b = cardBox(id); from[id] = { x: b.x, y: b.y }; });
+  const mv = ev => { const v = toVirtual(ev), dx = Math.round(v.x - start.x), dy = Math.round(v.y - start.y);
+    if (!moved && Math.hypot(dx, dy) * scale < 4) return; moved = true; board.classList.add('grouping');
+    ids.forEach(id => { const n = { x: from[id].x + dx, y: from[id].y + dy }; st.pos[id] = n; els[id].style.left = n.x + 'px'; els[id].style.top = n.y + 'px'; });
+    renderStrings(); };
+  const up = () => { board.removeEventListener('pointermove', mv); board.removeEventListener('pointerup', up); board.removeEventListener('pointercancel', up);
+    board.classList.remove('grouping'); if (moved) { save(); clearTimeout(hist.t); commitHist(); } };
+  board.setPointerCapture(e.pointerId); board.addEventListener('pointermove', mv); board.addEventListener('pointerup', up); board.addEventListener('pointercancel', up);
+});
 /* drag the empty board to pan */
 board.addEventListener('pointerdown', e => {
   if (mode || e.button > 0 || e.target.closest('.card,.note,.panel,#noteBar,.zoom,.grpbox')) return;
   const sx = e.clientX, sy = e.clientY, p0 = { ...pan }; let moved = false;
-  const mv = ev => { const dx = ev.clientX - sx, dy = ev.clientY - sy; if (!moved && Math.hypot(dx, dy) < 4) return; moved = true; board.classList.add('panning'); pan.x = p0.x + dx; pan.y = p0.y + dy; layout(); };
+  const mv = ev => { if (pinched) return; const dx = ev.clientX - sx, dy = ev.clientY - sy; if (!moved && Math.hypot(dx, dy) < 4) return; moved = true; board.classList.add('panning'); pan.x = p0.x + dx; pan.y = p0.y + dy; layout(); };
   const up = () => { board.removeEventListener('pointermove', mv); board.removeEventListener('pointerup', up); board.removeEventListener('pointercancel', up); board.classList.remove('panning'); if (moved && openCard) placeCardPanel(openCard); };
   board.setPointerCapture(e.pointerId); board.addEventListener('pointermove', mv); board.addEventListener('pointerup', up); board.addEventListener('pointercancel', up);
 });
@@ -477,17 +589,19 @@ function toVirtual(e) { const r = stage.getBoundingClientRect(); return { x: (e.
 function dragify(el, get, set, onClick) {
   el.addEventListener('pointerdown', e => {
     if (mode || e.button > 0 || e.target.closest('.corner,.cset,.back ul')) return;
-    if (e.target.closest('.txt') && document.activeElement === e.target.closest('.txt')) return;
+    if (e.target.closest('.txt') && document.activeElement === e.target.closest('.txt') && e.pointerType !== 'touch') return;
     if (!e.target.closest('.txt')) e.preventDefault();
     el._drag(e);
   });
   el._drag = (e, click = onClick) => {
-    const start = toVirtual(e), p0 = { ...get() }; let moved = false;
+    const start = toVirtual(e), p0 = { ...get() }, isNote = el.classList.contains('note'); let moved = false, overTrash = false;
     el.setPointerCapture(e.pointerId);
     const mv = ev => {
+      if (pinched && ev.pointerType === 'touch') return;   // the board was pinched during this gesture
       const v = toVirtual(ev), dx = v.x - start.x, dy = v.y - start.y;
       if (!moved && Math.hypot(dx, dy) * scale < 5) return;
-      if (!moved) { moved = true; el.classList.add('drag'); hideNoteBar(); if (el.classList.contains('card')) bringToFront(el.dataset.id); }
+      if (!moved) { moved = true; el.classList.add('drag'); hideNoteBar(); if (el.classList.contains('card')) bringToFront(el.dataset.id); if (isNote) $('#trash').hidden = false; }
+      if (isNote) { const t = $('#trash').getBoundingClientRect(); overTrash = ev.clientX >= t.left && ev.clientX <= t.right && ev.clientY >= t.top && ev.clientY <= t.bottom; $('#trash').classList.toggle('over', overTrash); el.classList.toggle('binning', overTrash); }
       const np = { x: Math.round(p0.x + dx), y: Math.round(p0.y + dy) };   // anywhere: the board pans and zooms to follow
       el.style.left = np.x + 'px'; el.style.top = np.y + 'px'; set(np);
       renderStrings();
@@ -495,6 +609,8 @@ function dragify(el, get, set, onClick) {
     const up = ev => {
       el.removeEventListener('pointermove', mv); el.removeEventListener('pointerup', up); el.removeEventListener('pointercancel', up);
       el.classList.remove('drag');
+      if (isNote) { $('#trash').hidden = true; $('#trash').classList.remove('over'); }
+      if (isNote && moved && overTrash) { deleteNote(el.dataset.nid, p0); return; }   // dropped on the bin
       if (ev.type === 'pointercancel' && !moved) return;
       if (moved) { save(); if (openCard && el.dataset.id === openCard) placeCardPanel(openCard); } else click && click(e);
     };
@@ -505,7 +621,7 @@ function dragify(el, get, set, onClick) {
 /* ---------- card panel ---------- */
 function openCardPanel(id) {
   const c = byId(id), cu = st.cards[id] || {};
-  openCard = id; closePanel('info');
+  openCard = id; closePanel('info'); markEditing();
   $('#cpName').textContent = cu.n || c.n;
   const ul = $('#cpFacts'); ul.innerHTML = '';
   c.f.filter(([s]) => s <= view).forEach(([, t]) => { const li = document.createElement('li'); li.textContent = t; ul.append(li); });
@@ -513,13 +629,13 @@ function openCardPanel(id) {
   $('#cpBg').innerHTML = '';
   Object.entries({ default: null, ...CARD_BG }).forEach(([k, v]) => {
     const b = document.createElement('button'); b.type = 'button';
-    b.style.setProperty('--c', v || (c.note ? '#f2d96a' : '#f6f1e6')); b.title = k === 'default' ? 'Default' : k;
+    b.style.setProperty('--c', v || (c.note ? '#ffdea3' : '#ffffff')); b.title = CARD_BG_NAME[k] || k;
     b.setAttribute('aria-label', 'Card colour ' + b.title); b.setAttribute('aria-pressed', (cu.bg || 'default') === k);
     b.onclick = () => { custom(id).bg = k === 'default' ? undefined : k; save(); renderCards(); openCardPanel(id); };
     $('#cpBg').append(b);
   });
   $('#cpLayer').value = cu.over ? 'over' : 'under';
-  $('#cpFactsMode').value = factsMode(id); syncGroupSwitch(id);
+  $('#cpFactsMode').value = factsMode(id);
   $('#cpImgWrap').hidden = !!c.note;
   const def = IMGS[id]; $('#cpCredit').hidden = !(def && def.credit && !cu.img); $('#cpCredit').textContent = def && def.credit ? 'Default image: ' + def.credit : '';
   const kind = cu.img ? (cu.img.startsWith('data:') ? 'file' : 'url') : 'default';
@@ -530,22 +646,29 @@ function openCardPanel(id) {
   placeCardPanel(id);
 }
 /* Put the card panel on whichever side of the board has room, so it never covers the card itself. */
+/* card settings always dock on the right, like every other panel; if the card would end up under it,
+   the view glides left just enough to keep the card in sight */
+let panAnim = 0;
 function placeCardPanel(id) {
   const p = $('#cardPanel'), d = els[id];
   if (!d || d.hidden) { closePanel('cardPanel'); return; }
-  const br = board.getBoundingClientRect(), cr = d.getBoundingClientRect(), m = 8, W = Math.min(340, br.width - 2 * m);
-  const sp = { right: br.right - cr.right, left: cr.left - br.left, bottom: br.bottom - cr.bottom, top: cr.top - br.top };
-  Object.assign(p.style, { left: 'auto', right: 'auto', top: 'auto', bottom: 'auto', width: 'auto', height: 'auto' });
-  let side = sp.right >= W + 2 * m ? 'right' : sp.left >= W + 2 * m ? 'left' : null;
-  if (!side) side = Object.entries({ right: sp.right * br.height, left: sp.left * br.height, bottom: sp.bottom * br.width, top: sp.top * br.width }).sort((a, b) => b[1] - a[1])[0][0];
-  if (side === 'right' || side === 'left') {
-    const w = Math.min(W, sp[side] - 2 * m);
-    Object.assign(p.style, { [side]: m + 'px', top: m + 'px', bottom: m + 'px', width: Math.max(w, 160) + 'px' });
-  } else {
-    Object.assign(p.style, { left: m + 'px', right: m + 'px' });
-    if (side === 'bottom') Object.assign(p.style, { top: (cr.bottom - br.top + m) + 'px', bottom: m + 'px' });
-    else Object.assign(p.style, { top: m + 'px', bottom: (br.bottom - cr.top + m) + 'px' });
-  }
+  Object.assign(p.style, { left: '', right: '', top: '', bottom: '', width: '', height: '' });
+  requestAnimationFrame(() => {
+    const pr = p.getBoundingClientRect(), cr = d.getBoundingClientRect(), br = board.getBoundingClientRect(), gap = 24;
+    if (compact()) {   // bottom sheet: the card goes above it, under the header
+      const top = $('.top').getBoundingClientRect().bottom + 12, room = pr.top - gap - top;
+      const want = cr.height <= room ? top + (room - cr.height) / 2 : top, dy = want - cr.top; if (Math.abs(dy) < 4) return;
+      const y0 = pan.y, t0 = performance.now(), run = ++panAnim;
+      const stepY = now => { if (run !== panAnim) return; const k = Math.min(1, (now - t0) / 320), e = 1 - (1 - k) ** 3; pan.y = y0 + dy * e; layout(); if (k < 1) requestAnimationFrame(stepY); };
+      requestAnimationFrame(stepY); return;
+    }
+    const over = cr.right - (pr.left - gap); if (over <= 0) return;
+    const shift = Math.min(over, cr.left - br.left - gap); if (shift <= 0) return;   // never push the card off the left edge
+    const x0 = pan.x, t0 = performance.now(), D = 320, run = ++panAnim;
+    const step = now => { if (run !== panAnim) return; const k = Math.min(1, (now - t0) / D), e = 1 - (1 - k) ** 3;
+      pan.x = x0 - shift * e; layout(); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  });
 }
 $$('#cpImg sl-button').forEach(b => b.addEventListener('click', () => {
   const id = openCard, v = b.dataset.v; if (!id) return;
@@ -620,7 +743,9 @@ function applyPendingUrl() {
   const v = String($('#cpUrl').value || '').trim(), cur = (st.cards[openCard] || {}).img;
   if (v && v !== cur && !setCardImageFromUrl(openCard, v)) toast('Paste a link that starts with https://');
 }
-function closePanel(id) { if (id === 'cardPanel') applyPendingUrl(); $('#' + id).hidden = true; if (id === 'info') $('#infoBtn').setAttribute('aria-expanded', 'false'); if (id === 'cardPanel') openCard = null; }
+function closePanel(id) { if (id === 'cardPanel') applyPendingUrl(); $('#' + id).hidden = true; if (id === 'info') $('#infoBtn').setAttribute('aria-expanded', 'false'); if (id === 'cardPanel') { openCard = null; markEditing(); } }
+/* the card whose settings are open is outlined */
+function markEditing() { $$('#cards .card.editing').forEach(c => c.classList.remove('editing')); if (openCard && els[openCard]) els[openCard].classList.add('editing'); }
 $$('[data-close]').forEach(b => b.addEventListener('click', () => closePanel(b.dataset.close)));
 document.addEventListener('pointerdown', e => {
   const t = e.target;
@@ -644,11 +769,11 @@ function syncSettings() {
   $('#sCardRound').checked = s.cardRounded;
   $('#sRound').checked = s.rounded; $('#sRound').disabled = s.shape === 'circle';
   ['shape', 'style', 'font', 'bg', 'frame', 'strW', 'facts', 'grpShow'].forEach(k => { $('#g-' + k).value = s[k]; });
-  $('#sSee').checked = s.strSee; $('#sCouples').checked = s.couples; $('#sKids').checked = s.kids;
+  $('#sSee').checked = s.strSee; $('#sFocus').checked = !!s.strFocus; $('#sCouples').checked = s.couples; $('#sKids').checked = s.kids;
   const cb = $('#swCardBg'); cb.innerHTML = '';
   Object.entries({ default: null, ...CARD_BG }).forEach(([k, v]) => {
     const b = document.createElement('button'); b.type = 'button';
-    b.style.setProperty('--c', v || '#f6f1e6'); b.title = k === 'default' ? 'Default' : k;
+    b.style.setProperty('--c', v || '#ffffff'); b.title = CARD_BG_NAME[k] || k;
     b.setAttribute('aria-label', 'All cards colour ' + b.title); b.setAttribute('aria-pressed', (s.cardBg || 'default') === k);
     b.onclick = () => {
       st.set.cardBg = k === 'default' ? null : k;
@@ -671,6 +796,7 @@ $('#g-facts').addEventListener('sl-change', e => {             // board-wide cho
   if (e.target.value !== 'back') toast('Cards grew taller and may overlap. Tidy them up?', 'Tidy up', arrangeAll);
 });
 $('#sSee').addEventListener('sl-change', e => { st.set.strSee = e.target.checked; save(); renderStrings(); });
+$('#sFocus').addEventListener('sl-change', e => { st.set.strFocus = e.target.checked; save(); renderStrings(); });
 $('#sCouples').addEventListener('sl-change', e => { st.set.couples = e.target.checked; save(); renderStrings(); if (e.target.checked) toast('Couples will sit together. Arrange the board now?', 'Auto-arrange', arrangeAll); });
 $('#sKids').addEventListener('sl-change', e => { st.set.kids = e.target.checked; save(); renderStrings(); if (e.target.checked) toast('Children will sit with a parent. Arrange the board now?', 'Auto-arrange', arrangeAll); });
 $('#infoBtn').addEventListener('click', () => {
@@ -688,6 +814,38 @@ $('#resetStyles').addEventListener('click', () => {
 });
 $('#arrangeAll').addEventListener('click', arrangeAll);
 $('#arrangeTray').addEventListener('click', arrangeAll);
+/* ---------- phones: menu drawer, icon-only update, short position label, pinch zoom ---------- */
+function compact() { return matchMedia('(max-width: 640px)').matches; }
+document.addEventListener('pointerdown', e => {
+  if (e.pointerType !== 'touch') return;
+  const card = e.target.closest && e.target.closest('#cards .card');
+  $$('#cards .card.hot').forEach(d => { if (d !== card) { d.classList.remove('hot'); if (litId === d.dataset.id) lightStrings(null); } });   // touch has no 'pointer left'
+  if (!compact() || e.target.closest('.gtools')) return;
+  const g = board.contains(e.target) ? groupAt(e) : null, k = g ? g.key : null;
+  if (k !== tapKey) { tapKey = k; $$('.grpbox.menu').forEach(b => b.classList.remove('menu')); drawGroups(); }
+}, true);
+$('#menuBtn').addEventListener('click', () => $('#menuDrawer').show());
+$('#updIcon').addEventListener('click', () => $('#updBtn').click());
+$$('.mnav button').forEach(b => b.addEventListener('click', () => {
+  $('#menuDrawer').hide(); const a = b.dataset.act;
+  if (a === 'settings') $('#infoBtn').click(); else if (a === 'arrange') arrangeAll(); else if (a === 'fit') $('#zFit').click();
+  else if (a === 'notebook') nbOpen(true); else if (a === 'about') $('#about').show();
+}));
+const touches = new Map(); let pinch = null, pinched = false;   // pinched: this gesture has pinched, so the leftover finger does nothing
+board.addEventListener('pointerdown', e => {
+  if (e.pointerType !== 'touch') return;
+  if (e.isPrimary) { touches.clear(); pinch = null; pinched = false; }   // first finger = a fresh gesture (drops any lost touches)
+  touches.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (touches.size === 2) { const [a, b] = [...touches.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) || 1, z: zoom }; pinched = true; board.classList.add('pinching'); }
+}, true);
+board.addEventListener('pointermove', e => {
+  if (!touches.has(e.pointerId)) return; touches.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (!pinch || touches.size < 2) return; e.stopImmediatePropagation();
+  const [a, b] = [...touches.values()], d = Math.hypot(a.x - b.x, a.y - b.y);
+  zoomTo(pinch.z * d / pinch.d, (a.x + b.x) / 2, (a.y + b.y) / 2);
+}, true);
+const endTouch = e => { touches.delete(e.pointerId); if (touches.size < 2 && pinch) { pinch = null; board.classList.remove('pinching'); } };
+board.addEventListener('pointerup', endTouch, true); board.addEventListener('pointercancel', endTouch, true);
 $('#resetAll').addEventListener('click', () => {
   Object.assign(st, { pos: {}, cards: {}, ink: [], cardInk: {}, notes: [], order: [], notebook: '', nb: null, set: Object.assign({}, DEF) });
   flipped.clear(); expanded.clear(); closePanel('info');
@@ -695,7 +853,6 @@ $('#resetAll').addEventListener('click', () => {
   requestAnimationFrame(() => { Object.assign(st.pos, arrange(visIds(st.now), { spread: 900 })); renderCards(); save(); clearTimeout(hist.t); commitHist();
     toast('Everything is back to a fresh board. Your progress stayed.', 'Undo', undo); });
 });
-$('#cpGroup').addEventListener('sl-change', e => { if (!openCard) return; setGroup(openCard, e.target.checked); syncGroupSwitch(openCard); });
 $('#cpArrange').addEventListener('click', () => { if (openCard) arrangeAround(openCard); });
 $('#clearInk').addEventListener('click', () => { const old = st.ink, oldC = st.cardInk; st.ink = []; st.cardInk = {}; save(); renderInk(); renderCards(); toast('Drawings cleared.', 'Undo', () => { st.ink = old; st.cardInk = oldC; save(); renderInk(); renderCards(); }); });
 
@@ -933,7 +1090,7 @@ $('#uGo').addEventListener('click', async () => {
 });
 /* move your progress forward to step `next`: new cards get pinned up (shared by Update progress and Next episode) */
 function advanceTo(next) {
-  undoNow = st.now; const fresh = S.chars.filter(c => c.a > st.now && c.a <= next).map(c => c.id);
+  delete st.atCh; undoNow = st.now; const fresh = S.chars.filter(c => c.a > st.now && c.a <= next).map(c => c.id);
   st.now = next; view = next;
   renderTimeline(); renderCards(); flashCap();
   if (fresh.length) placeNew(fresh, next);
@@ -988,11 +1145,11 @@ function strokeSvg(s, k, w) {
   const mult = PEN_W[s.w] || 1, sw = w * mult, col = COL[s.c];
   if (mult >= 2) {
     const d = smoothD(s.p, k);
-    return `<g opacity=".88" filter="url(#inkRough)"><path d="${d}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="butt" stroke-linejoin="round"/>` +
+    return `<g opacity=".9"><path d="${d}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="butt" stroke-linejoin="round"/>` +
       `<path d="${d}" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="${sw * .35}" stroke-linecap="butt" stroke-linejoin="round"/></g>`;
   }
   const a = s.p[0], b = s.p[s.p.length - 1];
-  return `<g opacity=".88" filter="url(#inkRough)"><path d="${smoothD(s.p, k)}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"/>` +
+  return `<g opacity=".9"><path d="${smoothD(s.p, k)}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"/>` +
     `<circle cx="${a[0] * k}" cy="${a[1] * k}" r="${sw / 2}" fill="${col}"/><circle cx="${b[0] * k}" cy="${b[1] * k}" r="${sw / 2}" fill="${col}"/></g>`;
 }
 function renderInk() { ink.innerHTML = st.ink.map(s => strokeSvg(s, 1, 4)).join(''); }
@@ -1046,7 +1203,7 @@ board.addEventListener('pointerdown', e => {
 function renderNotes() {
   notesEl.innerHTML = '';
   st.notes.forEach(n => {
-    const d = document.createElement('div');
+    const d = document.createElement('div'); d.dataset.nid = n.id;
     d.className = `note ${n.size} ${n.color} font-${n.font}` + (selNote === n.id ? ' sel' : '');
     d.style.left = n.x + 'px'; d.style.top = n.y + 'px'; d.style.rotate = n.rot + 'deg';
     const t = document.createElement('div'); t.className = 'txt'; t.contentEditable = 'true'; t.spellcheck = false; t.textContent = n.text || '';
@@ -1071,11 +1228,13 @@ $$('#noteBar .seg sl-button').forEach(b => b.addEventListener('click', () => {
   n[b.parentNode.dataset.k] = b.dataset.v; save(); const id = n.id; renderNotes();
   const el = [...notesEl.children][st.notes.indexOf(n)]; selectNote(id, el);
 }));
-$('#noteDel').addEventListener('click', () => {
-  const i = st.notes.findIndex(x => x.id === selNote); if (i < 0) return;
-  const [gone] = st.notes.splice(i, 1); save(); hideNoteBar(); renderNotes();
+function deleteNote(id, back) {
+  const i = st.notes.findIndex(x => x.id === id); if (i < 0) return;
+  const [gone] = st.notes.splice(i, 1); if (back) { gone.x = back.x; gone.y = back.y; }   // undo puts it back where it was picked up
+  save(); hideNoteBar(); renderNotes();
   toast('Note deleted.', 'Undo', () => { st.notes.splice(i, 0, gone); save(); renderNotes(); });
-});
+}
+$('#noteDel').addEventListener('click', () => deleteNote(selNote));
 board.addEventListener('pointerdown', e => { if (!e.target.closest('.note,#noteBar')) hideNoteBar(); });
 $$('.pad').forEach(pad => pad.addEventListener('pointerdown', e => {
   e.preventDefault(); const color = pad.dataset.color;
@@ -1125,6 +1284,7 @@ function nbSync() {
 }
 function nbOpen(open) {
   $('#nb').hidden = !open; $('#nbTab').setAttribute('aria-expanded', open); $('#nbTab').classList.toggle('out', open); $('.nbslot').classList.toggle('empty', open);
+  if (open && compact() && nbPinned) $('#nbPin').click();   // no pinning on phones: the notebook covers most of the screen
   if (open) { nbSync(); requestAnimationFrame(() => $('#nbText').focus()); }
 }
 $('#nbTab').addEventListener('click', () => nbOpen($('#nb').hidden));
@@ -1139,7 +1299,6 @@ $('#nbDel').addEventListener('click', () => {
   clearTimeout(hist.t); commitHist(); toast(`Deleted the “${gone}” tab.`, 'Undo', undo);
 });
 document.addEventListener('pointerdown', e => { if (!nbPinned && !$('#nb').hidden && !e.target.closest('#nb,#nbTab')) nbOpen(false); }, true);
-$('#aboutBtn').addEventListener('click', () => $('#about').show());
 
 /* ---------- start ---------- */
 $('#undoBtn').addEventListener('click', undo);
@@ -1173,7 +1332,13 @@ document.addEventListener('keydown', e => {
     requestAnimationFrame(() => { const free = visIds(st.now).filter(id => !st.pos[id]);
       if (free.length) Object.assign(st.pos, arrange(free, { spread: 900 }));
       st.lay = 1; renderCards(); hist.last = snap(st); save(); requestAnimationFrame(() => $('#zFit').click()); });
-  } else requestAnimationFrame(() => requestAnimationFrame(() => $('#zFit').click()));   // the board always opens fitted to its cards
+  } else requestAnimationFrame(() => {
+    // opened before, but most cards have no place yet (e.g. new chapters): lay those out too, then fit
+    const vis = visIds(st.now), free = vis.filter(id => !st.pos[id]);
+    if (free.length && free.length >= vis.length / 2) { Object.assign(st.pos, arrange(vis, { spread: 900 })); renderCards(); hist.last = snap(st); save(); }
+    else if (free.length) { placeNew(free, st.now); renderCards(); save(); }
+    requestAnimationFrame(() => $('#zFit').click());   // the board always opens fitted to its cards
+  });
   save();
 })();
 }

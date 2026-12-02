@@ -1,0 +1,2848 @@
+{
+ "id": "tlou",
+ "title": "The Last of Us Part I & II",
+ "type": "game",
+ "unit": "Chapter",
+ "ranges": [
+  [
+   1,
+   12,
+   "The Last of Us Part I"
+  ],
+  [
+   13,
+   18,
+   "Left Behind"
+  ],
+  [
+   19,
+   29,
+   "The Last of Us Part II"
+  ]
+ ],
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "Hometown",
+   "text": "Joel attempts to escape a rapidly developing epidemic with his daughter Sarah and brother Tommy. Their escape ends in tragedy when Sarah is fatally wounded by a soldier.",
+   "kw": [
+    "Joel",
+    "Sarah",
+    "Tommy",
+    "Outbreak",
+    "Texas",
+    "Infection"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "The Quarantine Zone",
+   "text": "Twenty years later, Joel works as a smuggler alongside Tess in a militarized Boston quarantine zone. After confronting a weapons dealer named Robert, they accept a Firefly assignment to transport a teenage girl named Ellie outside the city.",
+   "kw": [
+    "Boston",
+    "Joel",
+    "Tess",
+    "Robert",
+    "Marlene",
+    "Ellie",
+    "Fireflies",
+    "FEDRA"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "The Outskirts",
+   "text": "Joel and Tess discover that Ellie has been bitten but has not developed the expected symptoms of infection. After finding their intended Firefly contacts dead, Tess reveals that she has also been infected and remains behind while Joel continues the journey with Ellie.",
+   "kw": [
+    "Ellie",
+    "Immunity",
+    "Tess",
+    "Capitol Building",
+    "Fireflies",
+    "Infected",
+    "Boston"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "Bill's Town",
+   "text": "Joel seeks assistance from Bill, an isolated survivalist who can help them obtain transportation. Their search for a working vehicle leads to the discovery of Bill's deceased former partner Frank and eventually provides Joel and Ellie with a means of leaving town.",
+   "kw": [
+    "Bill",
+    "Frank",
+    "Lincoln",
+    "Car battery",
+    "High school",
+    "Survival",
+    "Vehicle"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "Pittsburgh",
+   "text": "Joel and Ellie are ambushed by hostile survivors after entering Pittsburgh. While attempting to escape the city, they meet two brothers named Henry and Sam and agree to travel together.",
+   "kw": [
+    "Pittsburgh",
+    "Hunters",
+    "Henry",
+    "Sam",
+    "Joel",
+    "Ellie",
+    "Escape"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "The Suburbs",
+   "text": "The four survivors travel through abandoned sewers and a residential neighborhood while escaping their pursuers. After Sam reveals signs of infection, Henry kills his transformed brother and subsequently takes his own life.",
+   "kw": [
+    "Henry",
+    "Sam",
+    "Sewers",
+    "Suburbs",
+    "Ish",
+    "Infection",
+    "Loss"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "Tommy's Dam",
+   "text": "Joel reunites with Tommy at a hydroelectric facility operated by a growing survivor community. Although Joel initially intends to transfer responsibility for Ellie to his brother, a confrontation with Ellie persuades him to continue their journey himself.",
+   "kw": [
+    "Tommy",
+    "Maria",
+    "Hydroelectric dam",
+    "Jackson",
+    "Joel",
+    "Ellie",
+    "Sarah"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "The University",
+   "text": "Joel and Ellie investigate a former Firefly research facility at the University of Eastern Colorado. They discover that the researchers relocated to Salt Lake City, but Joel suffers a serious injury during their escape from hostile survivors.",
+   "kw": [
+    "University",
+    "Fireflies",
+    "Salt Lake City",
+    "Research",
+    "Joel",
+    "Ellie",
+    "Injury"
+   ]
+  },
+  {
+   "ch": 9,
+   "title": "Lakeside Resort",
+   "text": "Ellie attempts to find food and medicine for the injured Joel and encounters a man named David. After discovering the violent practices of his community, she escapes captivity and kills David before reuniting with Joel.",
+   "kw": [
+    "Winter",
+    "David",
+    "James",
+    "Medicine",
+    "Silver Lake",
+    "Cannibals",
+    "Joel",
+    "Ellie"
+   ]
+  },
+  {
+   "ch": 10,
+   "title": "Bus Depot",
+   "text": "Joel and Ellie reach Salt Lake City and experience a brief moment of peace while observing giraffes. Their journey through flooded infrastructure ends when Ellie loses consciousness and Firefly soldiers intercept Joel.",
+   "kw": [
+    "Salt Lake City",
+    "Giraffes",
+    "Bus depot",
+    "Flooded tunnel",
+    "Fireflies",
+    "Ellie"
+   ]
+  },
+  {
+   "ch": 11,
+   "title": "The Firefly Lab",
+   "text": "Marlene explains that the proposed medical procedure to investigate Ellie's immunity will kill her. Joel rejects the sacrifice, removes Ellie from the hospital by force and kills Marlene to prevent further pursuit.",
+   "kw": [
+    "Hospital",
+    "Marlene",
+    "Surgeon",
+    "Vaccine",
+    "Ellie",
+    "Joel",
+    "Fireflies"
+   ]
+  },
+  {
+   "ch": 12,
+   "title": "Jackson",
+   "text": "Joel and Ellie return toward Tommy's settlement, where Ellie expresses her guilt about surviving while others died. Joel maintains his false account of the hospital events when Ellie asks him to confirm that he has told her the truth.",
+   "kw": [
+    "Jackson",
+    "Joel",
+    "Ellie",
+    "Riley",
+    "Survivor's guilt",
+    "Promise",
+    "Deception"
+   ]
+  },
+  {
+   "ch": 13,
+   "title": "Back in a Flash",
+   "text": "The story revisits Ellie's attempts to obtain medical supplies after Joel's injury and an earlier encounter with her friend Riley. While searching an abandoned Colorado shopping mall, Ellie discovers evidence of a crashed military helicopter.",
+   "kw": [
+    "Ellie",
+    "Joel",
+    "Riley",
+    "Colorado",
+    "Shopping mall",
+    "Medical supplies"
+   ]
+  },
+  {
+   "ch": 14,
+   "title": "Mallrats",
+   "text": "In a flashback to Boston, Riley takes Ellie through an abandoned shopping mall despite the restrictions imposed by military authorities. Their exploration reveals that Riley has become involved with the Fireflies.",
+   "kw": [
+    "Riley",
+    "Ellie",
+    "Boston",
+    "Liberty Gardens",
+    "Fireflies",
+    "Friendship"
+   ]
+  },
+  {
+   "ch": 15,
+   "title": "So Close",
+   "text": "Returning to the period following Joel's injury, Ellie attempts to reach the crashed helicopter inside the Colorado mall. Restoring access through the building requires navigating flooded areas and avoiding infected individuals.",
+   "kw": [
+    "Colorado mall",
+    "Helicopter",
+    "Generator",
+    "Infected",
+    "Medicine",
+    "Joel"
+   ]
+  },
+  {
+   "ch": 16,
+   "title": "Fun and Games",
+   "text": "Ellie and Riley enjoy their time inside the Boston mall, sharing games, jokes and music. Riley reveals that she is expected to leave Boston, prompting Ellie to express her feelings and ask her to stay.",
+   "kw": [
+    "Riley",
+    "Ellie",
+    "Carousel",
+    "Arcade",
+    "Music",
+    "Kiss",
+    "Fireflies"
+   ]
+  },
+  {
+   "ch": 17,
+   "title": "The Enemy of My Enemy",
+   "text": "Ellie retrieves medical supplies from the crashed helicopter but discovers that hostile survivors are searching the mall. She must return to Joel while navigating a confrontation between the newcomers and the infected.",
+   "kw": [
+    "Medical kit",
+    "Helicopter",
+    "Hostile survivors",
+    "Infected",
+    "Colorado mall",
+    "Joel"
+   ]
+  },
+  {
+   "ch": 18,
+   "title": "Escape from Liberty Gardens",
+   "text": "The Boston flashback reveals that both Ellie and Riley were bitten while escaping infected attackers. Riley persuades Ellie to remain with her rather than immediately give up, while the parallel storyline shows Ellie returning to treat Joel's injuries.",
+   "kw": [
+    "Riley",
+    "Ellie",
+    "Bites",
+    "Immunity",
+    "Liberty Gardens",
+    "Joel",
+    "Survival"
+   ]
+  },
+  {
+   "ch": 19,
+   "title": "Jackson",
+   "text": "Several years after the hospital incident, Joel and Ellie live in Jackson, where Ellie has developed feelings for Dina and maintains a strained relationship with Joel. A visiting group led by Abby captures and kills Joel after he and Tommy help Abby escape infected attackers, prompting Ellie to pursue those responsible.",
+   "kw": [
+    "Jackson",
+    "Joel",
+    "Ellie",
+    "Dina",
+    "Abby",
+    "Tommy",
+    "Jesse",
+    "Revenge"
+   ]
+  },
+  {
+   "ch": 20,
+   "title": "Seattle Day 1 (Ellie)",
+   "text": "Ellie and Dina reach Seattle while searching for Abby's group and Tommy. After encountering the Washington Liberation Front and finding evidence of its conflict with another faction, they establish a refuge inside a theater, where Dina reveals her pregnancy.",
+   "kw": [
+    "Seattle",
+    "WLF",
+    "Dina",
+    "Jordan",
+    "Leah",
+    "Nick",
+    "Theater",
+    "Pregnancy"
+   ]
+  },
+  {
+   "ch": 21,
+   "title": "Seattle Day 2 (Ellie)",
+   "text": "Ellie reunites with Jesse and continues searching for Abby's associates, eventually locating Nora at a hospital. Her confrontation with Nora yields information about Abby's whereabouts, while flashbacks reveal Ellie's growing suspicions concerning Joel's account of the Firefly hospital.",
+   "kw": [
+    "Jesse",
+    "Nora",
+    "Hospital",
+    "Hillcrest",
+    "Seraphites",
+    "Museum",
+    "Fireflies",
+    "Aquarium"
+   ]
+  },
+  {
+   "ch": 22,
+   "title": "Seattle Day 3 (Ellie)",
+   "text": "Ellie reaches the aquarium and kills Owen and Mel during a confrontation, discovering afterward that Mel was pregnant. After returning to the theater, Abby confronts the group, kills Jesse and threatens the surviving companions.",
+   "kw": [
+    "Aquarium",
+    "Owen",
+    "Mel",
+    "Jesse",
+    "Abby",
+    "Theater",
+    "Tommy",
+    "Map"
+   ]
+  },
+  {
+   "ch": 23,
+   "title": "The Park",
+   "text": "A flashback to Salt Lake City reveals Abby's relationship with her father, a Firefly surgeon named Jerry Anderson. Discovering his body after Joel's attack explains the personal motivation behind Abby's pursuit of Joel.",
+   "kw": [
+    "Abby Anderson",
+    "Jerry Anderson",
+    "Marlene",
+    "Fireflies",
+    "Salt Lake City",
+    "Hospital",
+    "Revenge"
+   ]
+  },
+  {
+   "ch": 24,
+   "title": "Seattle Day 1 (Abby)",
+   "text": "The narrative returns to the beginning of Abby's time in Seattle and introduces her relationships within the WLF. While searching for Owen, she is captured by Seraphites and rescued by two young siblings named Yara and Lev before reaching the aquarium.",
+   "kw": [
+    "Abby",
+    "Manny",
+    "Isaac",
+    "Mel",
+    "Owen",
+    "Yara",
+    "Lev",
+    "WLF"
+   ]
+  },
+  {
+   "ch": 25,
+   "title": "Seattle Day 2 (Abby)",
+   "text": "Abby returns to help Yara and Lev after leaving them in temporary shelter. She travels with Lev to obtain surgical supplies from a hospital, allowing Mel to amputate Yara's badly injured arm.",
+   "kw": [
+    "Abby",
+    "Lev",
+    "Yara",
+    "Mel",
+    "Nora",
+    "Hospital",
+    "Rat King",
+    "Medical supplies"
+   ]
+  },
+  {
+   "ch": 26,
+   "title": "Seattle Day 3 (Abby)",
+   "text": "Abby and Yara pursue Lev to the Seraphite island while the WLF launches an assault on its settlements. After losing Manny and Yara, Abby discovers Owen and Mel dead at the aquarium, confronts Ellie at the theater and ultimately spares Ellie and Dina after Lev intervenes.",
+   "kw": [
+    "Seraphite island",
+    "Lev",
+    "Yara",
+    "Isaac",
+    "Manny",
+    "Aquarium",
+    "Theater",
+    "Abby"
+   ]
+  },
+  {
+   "ch": 27,
+   "title": "The Farm",
+   "text": "Ellie and Dina establish a life together on a farm while raising Dina's infant son JJ. Ellie's continuing trauma and new information supplied by Tommy lead her to leave the family in search of Abby.",
+   "kw": [
+    "Farm",
+    "Ellie",
+    "Dina",
+    "JJ",
+    "Tommy",
+    "Trauma",
+    "Santa Barbara"
+   ]
+  },
+  {
+   "ch": 28,
+   "title": "Santa Barbara",
+   "text": "Abby and Lev investigate a possible Firefly settlement but are captured by a group known as the Rattlers. Ellie eventually finds them imprisoned near the coast, frees them and forces a final confrontation with Abby before allowing her to escape with Lev.",
+   "kw": [
+    "Santa Barbara",
+    "Abby",
+    "Lev",
+    "Rattlers",
+    "Fireflies",
+    "Beach",
+    "Ellie",
+    "Forgiveness"
+   ]
+  },
+  {
+   "ch": 29,
+   "title": "The Farm (Epilogue)",
+   "text": "Ellie returns to the farm and discovers that Dina and JJ have departed. A final flashback reveals that Ellie had expressed a willingness to begin repairing her relationship with Joel shortly before his death, and she leaves the farmhouse after attempting to play his guitar.",
+   "kw": [
+    "Ellie",
+    "Joel",
+    "Dina",
+    "JJ",
+    "Guitar",
+    "Porch",
+    "Memory",
+    "Departure"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "joel",
+   "n": "Joel",
+   "r": "Survivor",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Is Sarah's father and Tommy's older brother."
+    ],
+    [
+     0,
+     "Loses Sarah during the initial outbreak."
+    ],
+    [
+     1,
+     "Works as a smuggler alongside Tess in Boston."
+    ],
+    [
+     2,
+     "Learns that Ellie appears immune to the infection."
+    ],
+    [
+     6,
+     "Chooses to continue protecting Ellie rather than leave her with Tommy."
+    ],
+    [
+     10,
+     "Prevents the Fireflies from performing a procedure that would kill Ellie."
+    ],
+    [
+     11,
+     "Maintains a false account of what occurred at the hospital."
+    ],
+    [
+     18,
+     "Is killed by Abby during an encounter outside Jackson."
+    ]
+   ],
+   "main": true,
+   "dead": 18
+  },
+  {
+   "id": "ellie",
+   "n": "Ellie",
+   "r": "Firefly escort subject",
+   "a": 1,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     1,
+     "Is entrusted to Joel and Tess by Marlene."
+    ],
+    [
+     2,
+     "Has survived an infected bite without developing the expected symptoms."
+    ],
+    [
+     8,
+     "Protects Joel while he recovers from a serious injury."
+    ],
+    [
+     11,
+     "Questions Joel's account of the Firefly hospital."
+    ],
+    [
+     17,
+     "Survived the infected attack in which Riley was also bitten."
+    ],
+    [
+     18,
+     "Begins a pursuit of Abby following Joel's death."
+    ],
+    [
+     21,
+     "Kills Owen and Mel while searching for Abby."
+    ],
+    [
+     28,
+     "Returns to an empty farmhouse after abandoning her final attempt to kill Abby."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sarah",
+   "n": "Sarah",
+   "r": "Joel's daughter",
+   "a": 0,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     0,
+     "Lives with her father Joel in Texas."
+    ],
+    [
+     0,
+     "Gives Joel a wristwatch for his birthday."
+    ],
+    [
+     0,
+     "Attempts to escape the outbreak alongside Joel and Tommy."
+    ],
+    [
+     0,
+     "Dies after being shot by a soldier."
+    ],
+    [
+     6,
+     "Her death remains a painful subject for Joel."
+    ]
+   ],
+   "main": true,
+   "dead": 0
+  },
+  {
+   "id": "tommy",
+   "n": "Tommy",
+   "r": "Joel's brother",
+   "a": 0,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     0,
+     "Is Joel's younger brother and Sarah's uncle."
+    ],
+    [
+     0,
+     "Attempts to help Joel and Sarah escape the outbreak."
+    ],
+    [
+     6,
+     "Has previously served with the Fireflies."
+    ],
+    [
+     6,
+     "Is married to Maria and helps establish a survivor community."
+    ],
+    [
+     18,
+     "Survives the encounter in which Abby kills Joel."
+    ],
+    [
+     19,
+     "Travels to Seattle seeking the people responsible."
+    ],
+    [
+     25,
+     "Is seriously injured during Abby's confrontation at the theater."
+    ],
+    [
+     26,
+     "Provides Ellie with information suggesting Abby has traveled to California."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tess",
+   "n": "Tess",
+   "r": "Boston smuggler",
+   "a": 1,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     1,
+     "Works alongside Joel in Boston's quarantine zone."
+    ],
+    [
+     1,
+     "Has been involved in an unsuccessful weapons transaction with Robert."
+    ],
+    [
+     1,
+     "Agrees to escort Ellie in exchange for supplies."
+    ],
+    [
+     2,
+     "Discovers evidence of Ellie's unusual immunity."
+    ],
+    [
+     2,
+     "Reveals that she has been bitten by an infected individual."
+    ],
+    [
+     2,
+     "Remains behind to help Joel and Ellie escape pursuing soldiers."
+    ],
+    [
+     2,
+     "Dies during the confrontation at the Capitol Building."
+    ]
+   ],
+   "main": true,
+   "dead": 2
+  },
+  {
+   "id": "robert",
+   "n": "Robert",
+   "r": "Weapons dealer",
+   "a": 1,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     1,
+     "Operates within Boston's criminal networks."
+    ],
+    [
+     1,
+     "Previously agreed to provide weapons to Joel and Tess."
+    ],
+    [
+     1,
+     "Sold the promised weapons to the Fireflies instead."
+    ],
+    [
+     1,
+     "Is confronted by Joel and Tess over the transaction."
+    ],
+    [
+     1,
+     "Is killed by Tess."
+    ]
+   ],
+   "dead": 1
+  },
+  {
+   "id": "marlene",
+   "n": "Marlene",
+   "r": "Firefly leader",
+   "a": 1,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     1,
+     "Leads Firefly operations in Boston."
+    ],
+    [
+     1,
+     "Has taken responsibility for Ellie's safety."
+    ],
+    [
+     1,
+     "Employs Joel and Tess to transport Ellie outside the quarantine zone."
+    ],
+    [
+     10,
+     "Authorizes a medical procedure that is expected to kill Ellie."
+    ],
+    [
+     10,
+     "Attempts to persuade Joel that the procedure is necessary."
+    ],
+    [
+     10,
+     "Is killed by Joel outside the hospital."
+    ],
+    [
+     22,
+     "Is shown discussing the proposed procedure with Abby's father before Joel's attack."
+    ]
+   ],
+   "main": true,
+   "dead": 10
+  },
+  {
+   "id": "bill",
+   "n": "Bill",
+   "r": "Independent survivalist",
+   "a": 3,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     3,
+     "Lives alone in a heavily fortified town."
+    ],
+    [
+     3,
+     "Has an established arrangement with Joel involving smuggling and supplies."
+    ],
+    [
+     3,
+     "Maintains traps and defenses against infected individuals."
+    ],
+    [
+     3,
+     "Previously lived with a partner named Frank."
+    ],
+    [
+     3,
+     "Discovers that Frank attempted to leave the town and subsequently died."
+    ],
+    [
+     3,
+     "Helps Joel and Ellie obtain a working vehicle."
+    ]
+   ]
+  },
+  {
+   "id": "frank",
+   "n": "Frank",
+   "r": "Bill's former partner",
+   "a": 3,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     3,
+     "Previously lived with Bill."
+    ],
+    [
+     3,
+     "Had become frustrated with their isolated way of life."
+    ],
+    [
+     3,
+     "Attempted to leave the town using a vehicle."
+    ],
+    [
+     3,
+     "Was bitten by an infected individual."
+    ],
+    [
+     3,
+     "Is discovered dead inside an abandoned house."
+    ],
+    [
+     3,
+     "Left a letter expressing resentment toward Bill."
+    ]
+   ],
+   "dead": 3
+  },
+  {
+   "id": "henry",
+   "n": "Henry",
+   "r": "Traveling survivor",
+   "a": 4,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     4,
+     "Travels with his younger brother Sam."
+    ],
+    [
+     4,
+     "Is attempting to escape the hostile survivors controlling Pittsburgh."
+    ],
+    [
+     4,
+     "Agrees to cooperate with Joel and Ellie."
+    ],
+    [
+     5,
+     "Helps protect the group during their journey through the suburbs."
+    ],
+    [
+     5,
+     "Kills Sam after Sam becomes infected and attacks Ellie."
+    ],
+    [
+     5,
+     "Takes his own life immediately afterward."
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "sam",
+   "n": "Sam",
+   "r": "Young survivor",
+   "a": 4,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     4,
+     "Is Henry's younger brother."
+    ],
+    [
+     4,
+     "Develops a friendship with Ellie."
+    ],
+    [
+     4,
+     "Depends on Henry for protection during their travels."
+    ],
+    [
+     5,
+     "Is bitten during the group's escape from infected attackers."
+    ],
+    [
+     5,
+     "Conceals his injury from the others."
+    ],
+    [
+     5,
+     "Is killed by Henry after transforming and attacking Ellie."
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "ish",
+   "n": "Ish",
+   "r": "Former sewer resident",
+   "a": 5,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     5,
+     "Previously survived the outbreak aboard a boat."
+    ],
+    [
+     5,
+     "Established a shelter within an abandoned sewer system."
+    ],
+    [
+     5,
+     "Helped create a community that included several families."
+    ],
+    [
+     5,
+     "His written accounts document the destruction of the shelter following an infected intrusion."
+    ],
+    [
+     5,
+     "Escaped the sewer community with some of its survivors according to recovered notes."
+    ]
+   ]
+  },
+  {
+   "id": "maria",
+   "n": "Maria",
+   "r": "Settlement leader",
+   "a": 6,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     6,
+     "Is married to Tommy."
+    ],
+    [
+     6,
+     "Helps organize a survivor community near Jackson."
+    ],
+    [
+     6,
+     "Participates in protecting the community's hydroelectric facility."
+    ],
+    [
+     6,
+     "Is concerned about the danger of Tommy accompanying Ellie."
+    ],
+    [
+     18,
+     "Continues exercising leadership within Jackson."
+    ],
+    [
+     18,
+     "Allows Ellie and Dina to leave in pursuit of Tommy."
+    ],
+    [
+     26,
+     "Her relationship with Tommy has deteriorated following the events in Seattle."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "david",
+   "n": "David",
+   "r": "Survivor community leader",
+   "a": 8,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     8,
+     "Leads a group of survivors living near Silver Lake."
+    ],
+    [
+     8,
+     "Initially offers Ellie medicine in exchange for food."
+    ],
+    [
+     8,
+     "Reveals that the men who attacked Joel at the university belonged to his group."
+    ],
+    [
+     8,
+     "Is involved in a community practicing cannibalism."
+    ],
+    [
+     8,
+     "Attempts to manipulate and imprison Ellie."
+    ],
+    [
+     8,
+     "Pursues Ellie after she escapes captivity."
+    ],
+    [
+     8,
+     "Is killed by Ellie during their final confrontation."
+    ]
+   ],
+   "main": true,
+   "dead": 8
+  },
+  {
+   "id": "james",
+   "n": "James",
+   "r": "David's associate",
+   "a": 8,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     8,
+     "Travels alongside David while searching for food."
+    ],
+    [
+     8,
+     "Provides medicine for the exchange arranged with Ellie."
+    ],
+    [
+     8,
+     "Distrusts Ellie and objects to David's interest in her."
+    ],
+    [
+     8,
+     "Participates in holding Ellie captive."
+    ],
+    [
+     8,
+     "Is killed by Ellie during her escape."
+    ]
+   ],
+   "dead": 8
+  },
+  {
+   "id": "surgeon",
+   "n": "Firefly Surgeon",
+   "r": "Medical researcher",
+   "a": 10,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     10,
+     "Works at the Firefly hospital in Salt Lake City."
+    ],
+    [
+     10,
+     "Prepares to operate on Ellie in an attempt to develop a vaccine."
+    ],
+    [
+     10,
+     "Believes the procedure could provide a means of combating the infection."
+    ],
+    [
+     10,
+     "Is killed by Joel while attempting to prevent Ellie's removal."
+    ],
+    [
+     22,
+     "Is identified as Jerry Anderson, Abby's father."
+    ],
+    [
+     22,
+     "His death is revealed as the motivation behind Abby's revenge against Joel."
+    ]
+   ],
+   "main": true,
+   "dead": 10,
+   "rs": [
+    [
+     22,
+     "Jerry Anderson"
+    ]
+   ]
+  },
+  {
+   "id": "riley",
+   "n": "Riley",
+   "r": "Ellie's childhood friend",
+   "a": 11,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     11,
+     "Was Ellie's friend before Ellie left Boston."
+    ],
+    [
+     11,
+     "Died following an infected attack that Ellie survived."
+    ],
+    [
+     12,
+     "Previously shared accommodation with Ellie in Boston's military school."
+    ],
+    [
+     13,
+     "Has joined the Fireflies."
+    ],
+    [
+     15,
+     "Shares a romantic moment with Ellie during their visit to the mall."
+    ],
+    [
+     15,
+     "Is expected to leave Boston for a Firefly assignment."
+    ],
+    [
+     17,
+     "Is bitten alongside Ellie during their attempt to escape."
+    ],
+    [
+     17,
+     "Persuades Ellie to spend their remaining time together rather than immediately surrender to their circumstances."
+    ]
+   ],
+   "main": true,
+   "dead": 11,
+   "rs": [
+    [
+     12,
+     "Riley Abel"
+    ]
+   ]
+  },
+  {
+   "id": "dina",
+   "n": "Dina",
+   "r": "Jackson patrol member",
+   "a": 18,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     18,
+     "Lives in Jackson and participates in patrols outside the settlement."
+    ],
+    [
+     18,
+     "Previously had a romantic relationship with Jesse."
+    ],
+    [
+     18,
+     "Develops a romantic relationship with Ellie."
+    ],
+    [
+     18,
+     "Accompanies Ellie on her journey to Seattle."
+    ],
+    [
+     19,
+     "Reveals that she is pregnant with Jesse's child."
+    ],
+    [
+     25,
+     "Survives Abby's attack at the theater after Lev intervenes."
+    ],
+    [
+     26,
+     "Raises her son JJ while living on a farm with Ellie."
+    ],
+    [
+     28,
+     "Has left the farmhouse with JJ before Ellie returns."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jesse",
+   "n": "Jesse",
+   "r": "Jackson patrol leader",
+   "a": 18,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     18,
+     "Helps organize patrols around Jackson."
+    ],
+    [
+     18,
+     "Is a friend of Ellie and the former boyfriend of Dina."
+    ],
+    [
+     20,
+     "Has traveled to Seattle independently of Ellie and Dina."
+    ],
+    [
+     20,
+     "Reunites with the pair and assists their investigation."
+    ],
+    [
+     20,
+     "Learns that Dina is pregnant."
+    ],
+    [
+     21,
+     "Disagrees with Ellie's decision to pursue Abby rather than help Tommy."
+    ],
+    [
+     21,
+     "Is killed by Abby at the theater."
+    ]
+   ],
+   "main": true,
+   "dead": 21
+  },
+  {
+   "id": "abby",
+   "n": "Abby",
+   "r": "Visiting survivor",
+   "a": 18,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     18,
+     "Travels to the Jackson area with a group of associates."
+    ],
+    [
+     18,
+     "Is rescued from infected attackers by Joel and Tommy."
+    ],
+    [
+     18,
+     "Kills Joel after identifying him."
+    ],
+    [
+     22,
+     "Is revealed to be the daughter of the Firefly surgeon killed by Joel."
+    ],
+    [
+     23,
+     "Serves with the Washington Liberation Front and maintains a close relationship with Owen."
+    ],
+    [
+     24,
+     "Risks her safety to obtain medical treatment for Yara."
+    ],
+    [
+     25,
+     "Turns against the WLF to protect Lev and later spares Ellie and Dina."
+    ],
+    [
+     27,
+     "Survives captivity in Santa Barbara and escapes with Lev after Ellie releases her."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     22,
+     "Abigail Anderson"
+    ]
+   ]
+  },
+  {
+   "id": "owen",
+   "n": "Owen",
+   "r": "Abby's associate",
+   "a": 18,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     18,
+     "Accompanies Abby and the other visitors to Jackson."
+    ],
+    [
+     18,
+     "Attempts to limit further violence following Joel's death."
+    ],
+    [
+     21,
+     "Is discovered at the Seattle aquarium with Mel."
+    ],
+    [
+     21,
+     "Is killed during a confrontation with Ellie."
+    ],
+    [
+     23,
+     "Previously shared a romantic relationship with Abby."
+    ],
+    [
+     23,
+     "Is expecting a child with Mel."
+    ],
+    [
+     23,
+     "Has become disillusioned with the WLF's war against the Seraphites."
+    ],
+    [
+     23,
+     "Hopes to travel to Santa Barbara in search of surviving Fireflies."
+    ]
+   ],
+   "main": true,
+   "dead": 21,
+   "rs": [
+    [
+     23,
+     "Owen Moore"
+    ]
+   ]
+  },
+  {
+   "id": "mel",
+   "n": "Mel",
+   "r": "Abby's associate",
+   "a": 18,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     18,
+     "Accompanies Abby's group to Jackson."
+    ],
+    [
+     21,
+     "Is encountered alongside Owen at the aquarium."
+    ],
+    [
+     21,
+     "Is killed by Ellie during their confrontation."
+    ],
+    [
+     21,
+     "Is discovered to have been pregnant."
+    ],
+    [
+     23,
+     "Works as a medical professional within the WLF."
+    ],
+    [
+     23,
+     "Is romantically involved with Owen."
+    ],
+    [
+     24,
+     "Performs the amputation required to save Yara's life."
+    ],
+    [
+     25,
+     "Expresses distrust of Abby because of her behavior toward Owen and others."
+    ]
+   ],
+   "main": true,
+   "dead": 21
+  },
+  {
+   "id": "manny",
+   "n": "Manny",
+   "r": "Abby's associate",
+   "a": 18,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     18,
+     "Participates in Abby's journey to Jackson."
+    ],
+    [
+     18,
+     "Is present during Joel's killing."
+    ],
+    [
+     23,
+     "Serves as a WLF soldier alongside Abby."
+    ],
+    [
+     23,
+     "Shares living quarters with Abby at the stadium."
+    ],
+    [
+     23,
+     "Maintains a close friendship with Abby and Mel."
+    ],
+    [
+     25,
+     "Helps Abby confront a hostile sniper near the marina."
+    ],
+    [
+     25,
+     "Is killed by Tommy during the confrontation."
+    ]
+   ],
+   "dead": 25,
+   "rs": [
+    [
+     23,
+     "Manny Alvarez"
+    ]
+   ]
+  },
+  {
+   "id": "nora",
+   "n": "Nora",
+   "r": "Abby's associate",
+   "a": 18,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     18,
+     "Is present with Abby's group during the events outside Jackson."
+    ],
+    [
+     20,
+     "Works at a WLF-controlled hospital in Seattle."
+    ],
+    [
+     20,
+     "Recognizes Ellie from the events at the Firefly hospital."
+    ],
+    [
+     20,
+     "Attempts to escape Ellie's questioning."
+    ],
+    [
+     20,
+     "Is exposed to infectious spores while escaping through the hospital."
+    ],
+    [
+     20,
+     "Dies following Ellie's interrogation."
+    ],
+    [
+     24,
+     "Previously helped Abby obtain medical supplies during the same period in Seattle."
+    ]
+   ],
+   "dead": 20,
+   "rs": [
+    [
+     20,
+     "Nora Harris"
+    ]
+   ]
+  },
+  {
+   "id": "jordan",
+   "n": "Jordan",
+   "r": "Abby's associate",
+   "a": 18,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     18,
+     "Accompanies Abby's group to Jackson."
+    ],
+    [
+     18,
+     "Participates in restraining Ellie during Joel's killing."
+    ],
+    [
+     19,
+     "Is encountered as a member of the WLF in Seattle."
+    ],
+    [
+     19,
+     "Recognizes Ellie after her capture."
+    ],
+    [
+     19,
+     "Is killed by Ellie during her escape with Dina."
+    ]
+   ],
+   "dead": 19
+  },
+  {
+   "id": "leah",
+   "n": "Leah",
+   "r": "Abby's associate",
+   "a": 19,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     19,
+     "Is identified through evidence connecting her to Abby's group."
+    ],
+    [
+     19,
+     "Had a romantic relationship with Jordan."
+    ],
+    [
+     19,
+     "Worked within the Washington Liberation Front."
+    ],
+    [
+     19,
+     "Is found dead at the television station following a Seraphite attack."
+    ],
+    [
+     19,
+     "Possessed photographs that help Ellie identify members of Abby's group."
+    ]
+   ],
+   "dead": 19
+  },
+  {
+   "id": "nick",
+   "n": "Nick",
+   "r": "Abby's associate",
+   "a": 19,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     19,
+     "Is identified as a member of the group connected to Joel's death."
+    ],
+    [
+     19,
+     "Served within the Washington Liberation Front."
+    ],
+    [
+     19,
+     "Is found dead inside a Seattle hotel."
+    ],
+    [
+     19,
+     "Evidence suggests that Tommy interrogated him before killing him."
+    ]
+   ],
+   "dead": 19
+  },
+  {
+   "id": "isaac",
+   "n": "Isaac Dixon",
+   "r": "WLF commander",
+   "a": 23,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     23,
+     "Commands the Washington Liberation Front."
+    ],
+    [
+     23,
+     "Exercises substantial authority over its military operations."
+    ],
+    [
+     23,
+     "Is organizing a major assault against the Seraphites."
+    ],
+    [
+     23,
+     "Questions Abby and Manny concerning Owen's disappearance."
+    ],
+    [
+     25,
+     "Confronts Abby after discovering her cooperation with Lev."
+    ],
+    [
+     25,
+     "Is shot by Yara during the confrontation on the Seraphite island."
+    ],
+    [
+     25,
+     "Dies during the resulting conflict."
+    ]
+   ],
+   "main": true,
+   "dead": 25
+  },
+  {
+   "id": "lev",
+   "n": "Lev",
+   "r": "Seraphite fugitive",
+   "a": 23,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     23,
+     "Escapes from the Seraphites alongside his older sister Yara."
+    ],
+    [
+     23,
+     "Helps rescue Abby from captivity."
+    ],
+    [
+     23,
+     "Is being pursued by members of his former community."
+    ],
+    [
+     24,
+     "Is a transgender boy who rejected the role assigned to him by the Seraphites."
+    ],
+    [
+     24,
+     "Helps Abby reach the hospital to obtain medical supplies for Yara."
+    ],
+    [
+     25,
+     "Returns to the Seraphite island in an attempt to rescue his mother."
+    ],
+    [
+     25,
+     "Persuades Abby not to kill Dina during the confrontation at the theater."
+    ],
+    [
+     27,
+     "Escapes Santa Barbara alongside Abby."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "yara",
+   "n": "Yara",
+   "r": "Seraphite fugitive",
+   "a": 23,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     23,
+     "Is Lev's older sister."
+    ],
+    [
+     23,
+     "Has abandoned the Seraphite community to protect Lev."
+    ],
+    [
+     23,
+     "Suffers a severe arm injury while held captive."
+    ],
+    [
+     24,
+     "Receives medical treatment from Mel after Abby and Lev recover surgical supplies."
+    ],
+    [
+     24,
+     "Explains aspects of Lev's conflict with the Seraphites."
+    ],
+    [
+     25,
+     "Accompanies Abby to the island in search of Lev."
+    ],
+    [
+     25,
+     "Shoots Isaac while protecting Abby and Lev."
+    ],
+    [
+     25,
+     "Is killed by WLF soldiers during the confrontation."
+    ]
+   ],
+   "main": true,
+   "dead": 25
+  },
+  {
+   "id": "lev-mother",
+   "n": "Lev and Yara's Mother",
+   "r": "Seraphite community member",
+   "a": 24,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     24,
+     "Is the mother of Lev and Yara."
+    ],
+    [
+     24,
+     "Remains devoted to the Seraphite community's religious practices."
+    ],
+    [
+     24,
+     "Does not accept Lev's decision to reject his assigned role."
+    ],
+    [
+     25,
+     "Confronts Lev when he returns to their home."
+    ],
+    [
+     25,
+     "Dies accidentally during their struggle."
+    ]
+   ],
+   "dead": 25
+  },
+  {
+   "id": "prophet",
+   "n": "The Seraphite Prophet",
+   "r": "Religious founder",
+   "a": 19,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     19,
+     "Is depicted in murals and religious imagery throughout Seattle."
+    ],
+    [
+     20,
+     "Her teachings form the foundation of the Seraphite community's beliefs."
+    ],
+    [
+     23,
+     "Died before the current conflict between the WLF and the Seraphites."
+    ],
+    [
+     24,
+     "Is described by Lev as having promoted teachings different from some of the community's current practices."
+    ],
+    [
+     25,
+     "Her legacy continues influencing the Seraphite settlements on the island."
+    ]
+   ],
+   "dead": 23
+  },
+  {
+   "id": "seth",
+   "n": "Seth",
+   "r": "Jackson resident",
+   "a": 18,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     18,
+     "Works within the Jackson community."
+    ],
+    [
+     18,
+     "Made a hostile remark concerning Ellie and Dina's relationship during a community dance."
+    ],
+    [
+     18,
+     "Offers Ellie an apology and food the following morning."
+    ],
+    [
+     28,
+     "His behavior at the dance is connected to an argument between Ellie and Joel."
+    ]
+   ]
+  },
+  {
+   "id": "eugene",
+   "n": "Eugene Linden",
+   "r": "Former Jackson resident",
+   "a": 18,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     18,
+     "Previously belonged to the Jackson community."
+    ],
+    [
+     18,
+     "Was formerly associated with the Fireflies."
+    ],
+    [
+     18,
+     "Previously participated in Firefly activities alongside Tommy."
+    ],
+    [
+     18,
+     "Died before the beginning of Ellie's Jackson patrol."
+    ],
+    [
+     18,
+     "Maintained a concealed marijuana-growing operation beneath a library."
+    ]
+   ],
+   "dead": 18
+  },
+  {
+   "id": "whitney",
+   "n": "Whitney",
+   "r": "WLF soldier",
+   "a": 20,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     20,
+     "Serves within the Washington Liberation Front."
+    ],
+    [
+     20,
+     "Is stationed at the hospital during Ellie's search for Nora."
+    ],
+    [
+     20,
+     "Is playing a handheld video game when Ellie approaches her."
+    ],
+    [
+     20,
+     "Is killed during her encounter with Ellie."
+    ],
+    [
+     24,
+     "Is shown interacting with Abby earlier during the hospital's operations."
+    ]
+   ],
+   "dead": 20
+  },
+  {
+   "id": "jj",
+   "n": "JJ",
+   "r": "Dina's infant son",
+   "a": 26,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     26,
+     "Is the biological son of Dina and Jesse."
+    ],
+    [
+     26,
+     "Lives on a farm with Dina and Ellie."
+    ],
+    [
+     26,
+     "Is cared for by Ellie as part of their shared household."
+    ],
+    [
+     26,
+     "Remains with Dina when Ellie leaves for California."
+    ],
+    [
+     28,
+     "Is no longer at the farmhouse when Ellie returns."
+    ]
+   ]
+  },
+  {
+   "id": "fireflies",
+   "n": "The Fireflies",
+   "r": "Resistance organization",
+   "a": 1,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     1,
+     "Oppose the military administration of quarantine zones."
+    ],
+    [
+     1,
+     "Operate resistance networks in multiple American cities."
+    ],
+    [
+     2,
+     "Believe Ellie's immunity could help develop a treatment for the infection."
+    ],
+    [
+     10,
+     "Prepare a medical procedure at their Salt Lake City hospital."
+    ],
+    [
+     22,
+     "Their surviving former members include Abby and her associates."
+    ],
+    [
+     23,
+     "Are believed by Owen to have surviving members in California."
+    ],
+    [
+     27,
+     "Appear to have established communications from a location near Santa Barbara."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "fedra",
+   "n": "FEDRA",
+   "r": "Military emergency authority",
+   "a": 1,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     1,
+     "Administers quarantine zones established after the outbreak."
+    ],
+    [
+     1,
+     "Enforces movement restrictions and infection screening."
+    ],
+    [
+     1,
+     "Opposes Firefly resistance activities."
+    ],
+    [
+     2,
+     "Its soldiers pursue Joel, Tess and Ellie outside Boston."
+    ],
+    [
+     13,
+     "Operates the military institution where Ellie and Riley were raised."
+    ],
+    [
+     19,
+     "Previously controlled Seattle before being overthrown by the WLF."
+    ]
+   ]
+  },
+  {
+   "id": "hunters",
+   "n": "Pittsburgh Hunters",
+   "r": "Hostile survivor faction",
+   "a": 4,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     4,
+     "Control substantial portions of Pittsburgh."
+    ],
+    [
+     4,
+     "Attack travelers entering their territory."
+    ],
+    [
+     4,
+     "Previously participated in resistance against military authority."
+    ],
+    [
+     4,
+     "Treat outsiders as sources of supplies rather than potential allies."
+    ],
+    [
+     5,
+     "Continue pursuing Joel's group beyond the city."
+    ]
+   ]
+  },
+  {
+   "id": "wlf",
+   "n": "Washington Liberation Front",
+   "r": "Seattle militia",
+   "a": 19,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     19,
+     "Controls substantial portions of Seattle."
+    ],
+    [
+     19,
+     "Previously overthrew FEDRA's administration of the city."
+    ],
+    [
+     19,
+     "Includes members of the group responsible for Joel's death."
+    ],
+    [
+     19,
+     "Is engaged in a territorial conflict with the Seraphites."
+    ],
+    [
+     23,
+     "Operates a large settlement inside a sports stadium."
+    ],
+    [
+     23,
+     "Is commanded by Isaac Dixon."
+    ],
+    [
+     25,
+     "Launches a major assault against the Seraphite island."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "seraphites",
+   "n": "The Seraphites",
+   "r": "Religious survivor faction",
+   "a": 19,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     19,
+     "Are associated with religious symbols and graffiti found throughout Seattle."
+    ],
+    [
+     19,
+     "Are engaged in violent conflict with the Washington Liberation Front."
+    ],
+    [
+     20,
+     "Use distinctive forms of communication and reject certain modern technologies."
+    ],
+    [
+     23,
+     "Maintain strict religious and social traditions."
+    ],
+    [
+     24,
+     "Their community has condemned Lev for rejecting his assigned role."
+    ],
+    [
+     25,
+     "Maintain settlements on an island near Seattle."
+    ],
+    [
+     25,
+     "Suffer extensive destruction during the WLF assault."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "rattlers",
+   "n": "The Rattlers",
+   "r": "California survivor faction",
+   "a": 27,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     27,
+     "Operate around Santa Barbara."
+    ],
+    [
+     27,
+     "Capture travelers and maintain a system of forced labor."
+    ],
+    [
+     27,
+     "Capture Abby and Lev during their search for the Fireflies."
+    ],
+    [
+     27,
+     "Imprison captives within a fortified resort."
+    ],
+    [
+     27,
+     "Are confronted by Ellie during her search for Abby."
+    ],
+    [
+     27,
+     "Lose control of numerous prisoners following Ellie's intervention."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "joel",
+   "sarah",
+   0
+  ],
+  [
+   "joel",
+   "tommy",
+   0
+  ],
+  [
+   "tommy",
+   "sarah",
+   0
+  ],
+  [
+   "joel",
+   "tess",
+   1
+  ],
+  [
+   "joel",
+   "robert",
+   1
+  ],
+  [
+   "joel",
+   "marlene",
+   1
+  ],
+  [
+   "joel",
+   "ellie",
+   1
+  ],
+  [
+   "tess",
+   "robert",
+   1
+  ],
+  [
+   "tess",
+   "marlene",
+   1
+  ],
+  [
+   "tess",
+   "ellie",
+   1
+  ],
+  [
+   "marlene",
+   "ellie",
+   1
+  ],
+  [
+   "marlene",
+   "robert",
+   1
+  ],
+  [
+   "marlene",
+   "fireflies",
+   1
+  ],
+  [
+   "robert",
+   "fireflies",
+   1
+  ],
+  [
+   "fireflies",
+   "fedra",
+   1
+  ],
+  [
+   "joel",
+   "fedra",
+   1
+  ],
+  [
+   "tess",
+   "fedra",
+   1
+  ],
+  [
+   "ellie",
+   "fireflies",
+   2
+  ],
+  [
+   "ellie",
+   "fedra",
+   2
+  ],
+  [
+   "joel",
+   "fireflies",
+   2
+  ],
+  [
+   "tess",
+   "fireflies",
+   2
+  ],
+  [
+   "joel",
+   "bill",
+   3
+  ],
+  [
+   "ellie",
+   "bill",
+   3
+  ],
+  [
+   "bill",
+   "frank",
+   3
+  ],
+  [
+   "joel",
+   "henry",
+   4
+  ],
+  [
+   "joel",
+   "sam",
+   4
+  ],
+  [
+   "ellie",
+   "henry",
+   4
+  ],
+  [
+   "ellie",
+   "sam",
+   4
+  ],
+  [
+   "henry",
+   "sam",
+   4
+  ],
+  [
+   "joel",
+   "hunters",
+   4
+  ],
+  [
+   "ellie",
+   "hunters",
+   4
+  ],
+  [
+   "henry",
+   "hunters",
+   4
+  ],
+  [
+   "hunters",
+   "fedra",
+   4
+  ],
+  [
+   "joel",
+   "maria",
+   6
+  ],
+  [
+   "ellie",
+   "tommy",
+   6
+  ],
+  [
+   "ellie",
+   "maria",
+   6
+  ],
+  [
+   "tommy",
+   "maria",
+   6
+  ],
+  [
+   "tommy",
+   "fireflies",
+   6
+  ],
+  [
+   "ellie",
+   "sarah",
+   6
+  ],
+  [
+   "ellie",
+   "david",
+   8
+  ],
+  [
+   "ellie",
+   "james",
+   8
+  ],
+  [
+   "david",
+   "james",
+   8
+  ],
+  [
+   "joel",
+   "david",
+   8
+  ],
+  [
+   "joel",
+   "surgeon",
+   10
+  ],
+  [
+   "ellie",
+   "surgeon",
+   10
+  ],
+  [
+   "marlene",
+   "surgeon",
+   10
+  ],
+  [
+   "surgeon",
+   "fireflies",
+   10
+  ],
+  [
+   "ellie",
+   "riley",
+   11
+  ],
+  [
+   "riley",
+   "fireflies",
+   13
+  ],
+  [
+   "riley",
+   "fedra",
+   13
+  ],
+  [
+   "ellie",
+   "dina",
+   18
+  ],
+  [
+   "ellie",
+   "jesse",
+   18
+  ],
+  [
+   "ellie",
+   "abby",
+   18
+  ],
+  [
+   "ellie",
+   "seth",
+   18
+  ],
+  [
+   "ellie",
+   "eugene",
+   18
+  ],
+  [
+   "joel",
+   "abby",
+   18
+  ],
+  [
+   "joel",
+   "dina",
+   18
+  ],
+  [
+   "joel",
+   "jesse",
+   18
+  ],
+  [
+   "tommy",
+   "abby",
+   18
+  ],
+  [
+   "tommy",
+   "jesse",
+   18
+  ],
+  [
+   "tommy",
+   "eugene",
+   18
+  ],
+  [
+   "eugene",
+   "fireflies",
+   18
+  ],
+  [
+   "dina",
+   "jesse",
+   18
+  ],
+  [
+   "dina",
+   "seth",
+   18
+  ],
+  [
+   "dina",
+   "eugene",
+   18
+  ],
+  [
+   "dina",
+   "maria",
+   18
+  ],
+  [
+   "maria",
+   "jesse",
+   18
+  ],
+  [
+   "abby",
+   "owen",
+   18
+  ],
+  [
+   "abby",
+   "mel",
+   18
+  ],
+  [
+   "abby",
+   "manny",
+   18
+  ],
+  [
+   "abby",
+   "nora",
+   18
+  ],
+  [
+   "abby",
+   "jordan",
+   18
+  ],
+  [
+   "joel",
+   "owen",
+   18
+  ],
+  [
+   "joel",
+   "mel",
+   18
+  ],
+  [
+   "joel",
+   "manny",
+   18
+  ],
+  [
+   "joel",
+   "nora",
+   18
+  ],
+  [
+   "joel",
+   "jordan",
+   18
+  ],
+  [
+   "ellie",
+   "jordan",
+   18
+  ],
+  [
+   "owen",
+   "manny",
+   18
+  ],
+  [
+   "owen",
+   "jordan",
+   18
+  ],
+  [
+   "ellie",
+   "leah",
+   19
+  ],
+  [
+   "ellie",
+   "nick",
+   19
+  ],
+  [
+   "tommy",
+   "nick",
+   19
+  ],
+  [
+   "jordan",
+   "leah",
+   19
+  ],
+  [
+   "abby",
+   "leah",
+   19
+  ],
+  [
+   "abby",
+   "nick",
+   19
+  ],
+  [
+   "abby",
+   "wlf",
+   19
+  ],
+  [
+   "jordan",
+   "wlf",
+   19
+  ],
+  [
+   "leah",
+   "wlf",
+   19
+  ],
+  [
+   "nick",
+   "wlf",
+   19
+  ],
+  [
+   "ellie",
+   "wlf",
+   19
+  ],
+  [
+   "dina",
+   "wlf",
+   19
+  ],
+  [
+   "tommy",
+   "wlf",
+   19
+  ],
+  [
+   "wlf",
+   "fedra",
+   19
+  ],
+  [
+   "wlf",
+   "seraphites",
+   19
+  ],
+  [
+   "prophet",
+   "seraphites",
+   19
+  ],
+  [
+   "ellie",
+   "nora",
+   20
+  ],
+  [
+   "ellie",
+   "whitney",
+   20
+  ],
+  [
+   "ellie",
+   "seraphites",
+   20
+  ],
+  [
+   "nora",
+   "wlf",
+   20
+  ],
+  [
+   "whitney",
+   "wlf",
+   20
+  ],
+  [
+   "nora",
+   "fireflies",
+   20
+  ],
+  [
+   "ellie",
+   "owen",
+   21
+  ],
+  [
+   "ellie",
+   "mel",
+   21
+  ],
+  [
+   "abby",
+   "jesse",
+   21
+  ],
+  [
+   "abby",
+   "surgeon",
+   22
+  ],
+  [
+   "abby",
+   "marlene",
+   22
+  ],
+  [
+   "abby",
+   "fireflies",
+   22
+  ],
+  [
+   "owen",
+   "fireflies",
+   22
+  ],
+  [
+   "abby",
+   "isaac",
+   23
+  ],
+  [
+   "abby",
+   "yara",
+   23
+  ],
+  [
+   "abby",
+   "lev",
+   23
+  ],
+  [
+   "owen",
+   "mel",
+   23
+  ],
+  [
+   "owen",
+   "wlf",
+   23
+  ],
+  [
+   "mel",
+   "wlf",
+   23
+  ],
+  [
+   "manny",
+   "wlf",
+   23
+  ],
+  [
+   "mel",
+   "manny",
+   23
+  ],
+  [
+   "mel",
+   "fireflies",
+   23
+  ],
+  [
+   "manny",
+   "fireflies",
+   23
+  ],
+  [
+   "isaac",
+   "wlf",
+   23
+  ],
+  [
+   "isaac",
+   "abby",
+   23
+  ],
+  [
+   "isaac",
+   "manny",
+   23
+  ],
+  [
+   "isaac",
+   "owen",
+   23
+  ],
+  [
+   "isaac",
+   "seraphites",
+   23
+  ],
+  [
+   "yara",
+   "lev",
+   23
+  ],
+  [
+   "yara",
+   "seraphites",
+   23
+  ],
+  [
+   "lev",
+   "seraphites",
+   23
+  ],
+  [
+   "lev",
+   "prophet",
+   24
+  ],
+  [
+   "lev",
+   "lev-mother",
+   24
+  ],
+  [
+   "yara",
+   "lev-mother",
+   24
+  ],
+  [
+   "lev-mother",
+   "seraphites",
+   24
+  ],
+  [
+   "lev",
+   "mel",
+   24
+  ],
+  [
+   "yara",
+   "mel",
+   24
+  ],
+  [
+   "yara",
+   "owen",
+   24
+  ],
+  [
+   "abby",
+   "whitney",
+   24
+  ],
+  [
+   "nora",
+   "mel",
+   24
+  ],
+  [
+   "manny",
+   "tommy",
+   25
+  ],
+  [
+   "isaac",
+   "yara",
+   25
+  ],
+  [
+   "isaac",
+   "lev",
+   25
+  ],
+  [
+   "yara",
+   "wlf",
+   25
+  ],
+  [
+   "lev",
+   "wlf",
+   25
+  ],
+  [
+   "lev",
+   "ellie",
+   25
+  ],
+  [
+   "lev",
+   "dina",
+   25
+  ],
+  [
+   "abby",
+   "dina",
+   25
+  ],
+  [
+   "lev",
+   "tommy",
+   25
+  ],
+  [
+   "ellie",
+   "jj",
+   26
+  ],
+  [
+   "dina",
+   "jj",
+   26
+  ],
+  [
+   "jesse",
+   "jj",
+   26
+  ],
+  [
+   "abby",
+   "rattlers",
+   27
+  ],
+  [
+   "lev",
+   "rattlers",
+   27
+  ],
+  [
+   "ellie",
+   "rattlers",
+   27
+  ],
+  [
+   "lev",
+   "fireflies",
+   27
+  ]
+ ],
+ "couples": [
+  [
+   "bill",
+   "frank",
+   3,
+   3
+  ],
+  [
+   "tommy",
+   "maria",
+   6,
+   26
+  ],
+  [
+   "ellie",
+   "riley",
+   15,
+   17
+  ],
+  [
+   "ellie",
+   "dina",
+   18,
+   26
+  ],
+  [
+   "jordan",
+   "leah",
+   19,
+   19
+  ],
+  [
+   "owen",
+   "mel",
+   23,
+   23
+  ]
+ ],
+ "kids": [
+  [
+   "joel",
+   "sarah",
+   0
+  ],
+  [
+   "surgeon",
+   "abby",
+   22
+  ],
+  [
+   "lev-mother",
+   "lev",
+   24
+  ],
+  [
+   "lev-mother",
+   "yara",
+   24
+  ],
+  [
+   "dina",
+   "jj",
+   26
+  ],
+  [
+   "jesse",
+   "jj",
+   26
+  ]
+ ]
+}

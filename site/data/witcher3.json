@@ -1,0 +1,3281 @@
+{
+ "id": "witcher3",
+ "title": "The Witcher 3: Wild Hunt",
+ "type": "game",
+ "background": "assets/bg/witcher3.webp",
+ "unit": "Mission",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "Kaer Morhen",
+   "text": "Geralt dreams of his time at the witcher fortress, where Vesemir supervises Ciri's training. The familiar setting becomes a nightmare involving the Wild Hunt before Geralt awakens.",
+   "kw": [
+    "Geralt",
+    "Ciri",
+    "Yennefer",
+    "Vesemir",
+    "Kaer Morhen",
+    "Wild Hunt"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "Lilac and Gooseberries",
+   "text": "Geralt and Vesemir search White Orchard for Yennefer, following information about her recent movements. A Nilfgaardian officer offers assistance in exchange for dealing with a dangerous monster.",
+   "kw": [
+    "White Orchard",
+    "Yennefer",
+    "Vesemir",
+    "Nilfgaard",
+    "Griffin",
+    "Inn"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "The Beast of White Orchard",
+   "text": "Geralt investigates a griffin that has been attacking travelers and soldiers. After killing it with Vesemir's assistance, he obtains information about Yennefer's destination.",
+   "kw": [
+    "Griffin",
+    "White Orchard",
+    "Vesemir",
+    "Nilfgaardian garrison",
+    "Monster contract",
+    "Vizima"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "The Incident at White Orchard",
+   "text": "A confrontation breaks out inside the White Orchard inn. After the fighting, Yennefer arrives and asks Geralt to accompany her to Vizima.",
+   "kw": [
+    "White Orchard",
+    "Inn",
+    "Yennefer",
+    "Vesemir",
+    "Vizima"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "Imperial Audience",
+   "text": "Emperor Emhyr var Emreis commissions Geralt to find Ciri, his missing daughter. Yennefer explains that Ciri is being pursued by the Wild Hunt and provides several locations where the investigation can begin.",
+   "kw": [
+    "Emhyr",
+    "Ciri",
+    "Yennefer",
+    "Vizima",
+    "Wild Hunt",
+    "Velen",
+    "Novigrad",
+    "Skellige"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "In Ciri's Footsteps",
+   "text": "Geralt begins investigating reports of Ciri's movements across several regions. The search requires following independent leads in Velen, Novigrad and Skellige.",
+   "kw": [
+    "Ciri",
+    "Velen",
+    "Novigrad",
+    "Skellige",
+    "Investigation"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "The Nilfgaardian Connection",
+   "text": "Geralt searches for Hendrik, a Nilfgaardian intelligence agent operating in Velen. Finding him dead, Geralt recovers notes identifying local figures who may know something about Ciri.",
+   "kw": [
+    "Hendrik",
+    "Heatherton",
+    "Velen",
+    "Wild Hunt",
+    "Bloody Baron",
+    "Witch"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "Bloody Baron",
+   "text": "Geralt visits Crow's Perch and meets the military commander known as the Bloody Baron. The Baron acknowledges that Ciri previously stayed under his protection.",
+   "kw": [
+    "Crow's Perch",
+    "Bloody Baron",
+    "Ciri",
+    "Velen",
+    "Refuge"
+   ]
+  },
+  {
+   "ch": 9,
+   "title": "Ciri's Story: The King of the Wolves",
+   "text": "The Baron's account reveals that Ciri encountered a frightened child while traveling through Velen. After protecting the girl from a dangerous creature, Ciri accompanies her toward safety.",
+   "kw": [
+    "Ciri",
+    "Gretka",
+    "Werewolf",
+    "Forest",
+    "Crow's Perch"
+   ]
+  },
+  {
+   "ch": 10,
+   "title": "Family Matters",
+   "text": "The Baron asks Geralt to investigate the disappearance of his wife and daughter. Evidence inside Crow's Perch suggests that the family experienced domestic violence and that supernatural forces may be involved.",
+   "kw": [
+    "Bloody Baron",
+    "Anna",
+    "Tamara",
+    "Crow's Perch",
+    "Pellar",
+    "Family"
+   ]
+  },
+  {
+   "ch": 11,
+   "title": "A Princess in Distress",
+   "text": "Geralt visits a local pellar who possesses information about the Baron's family. Before assisting Geralt, the pellar asks him to recover his missing goat.",
+   "kw": [
+    "Pellar",
+    "Princess",
+    "Blackbough",
+    "Goat",
+    "Anna",
+    "Ritual"
+   ]
+  },
+  {
+   "ch": 12,
+   "title": "Ciri's Story: The Race",
+   "text": "The Baron recalls an occasion when Ciri participated in a horse race near Crow's Perch. Their recreation is interrupted by the appearance of a basilisk.",
+   "kw": [
+    "Ciri",
+    "Bloody Baron",
+    "Horse race",
+    "Basilisk",
+    "Velen"
+   ]
+  },
+  {
+   "ch": 13,
+   "title": "Hunting a Witch",
+   "text": "Geralt follows reports of a witch living near Midcopse. He discovers that the woman is Keira Metz, a sorceress who has been concealing herself in Velen.",
+   "kw": [
+    "Keira Metz",
+    "Midcopse",
+    "Velen",
+    "Sorceress",
+    "Ciri"
+   ]
+  },
+  {
+   "ch": 14,
+   "title": "Wandering in the Dark",
+   "text": "Keira accompanies Geralt through underground elven ruins containing evidence of Ciri's passage. They encounter a Wild Hunt warrior and discover messages left by a mysterious elven mage.",
+   "kw": [
+    "Keira Metz",
+    "Nithral",
+    "Elven ruins",
+    "Wild Hunt",
+    "Ciri",
+    "Magic lamp"
+   ]
+  },
+  {
+   "ch": 15,
+   "title": "Ladies of the Wood",
+   "text": "Geralt investigates supernatural beings worshipped by the inhabitants of Crookback Bog. The Crones offer information about Ciri in exchange for dealing with a presence beneath an ancient tree.",
+   "kw": [
+    "Crones",
+    "Crookback Bog",
+    "Gran",
+    "Orphans",
+    "Downwarren",
+    "Ancient Oak"
+   ]
+  },
+  {
+   "ch": 16,
+   "title": "The Whispering Hillock",
+   "text": "Geralt encounters a spirit imprisoned beneath the Ancient Oak. He must decide how to respond to its claims about the Crones and the threatened children of the bog.",
+   "kw": [
+    "Tree spirit",
+    "Crones",
+    "Ancient Oak",
+    "Downwarren",
+    "Orphans",
+    "Choice"
+   ]
+  },
+  {
+   "ch": 17,
+   "title": "Ciri's Story: Fleeing the Bog",
+   "text": "The Crones reveal their encounter with Ciri after she arrived in Crookback Bog. Ciri escapes their attempt to capture her while the Wild Hunt continues its pursuit.",
+   "kw": [
+    "Ciri",
+    "Crones",
+    "Crookback Bog",
+    "Wild Hunt",
+    "Escape"
+   ]
+  },
+  {
+   "ch": 18,
+   "title": "Ciri's Story: Out of the Shadows",
+   "text": "After Geralt resolves the investigation into the Baron's missing family, the Baron completes his account of Ciri's visit. The final recollection reveals Ciri's extraordinary abilities and her subsequent departure toward Novigrad.",
+   "kw": [
+    "Ciri",
+    "Bloody Baron",
+    "Basilisk",
+    "Teleportation",
+    "Anna",
+    "Novigrad"
+   ]
+  },
+  {
+   "ch": 19,
+   "title": "Pyres of Novigrad",
+   "text": "Geralt enters Novigrad and witnesses the persecution of people associated with magic. He locates Triss Merigold, who is living under increasingly dangerous conditions.",
+   "kw": [
+    "Novigrad",
+    "Triss Merigold",
+    "Eternal Fire",
+    "Witch hunters",
+    "Temple Guard",
+    "Putrid Grove"
+   ]
+  },
+  {
+   "ch": 20,
+   "title": "Novigrad Dreaming",
+   "text": "Geralt seeks assistance from Corinne Tilly, a specialist capable of investigating memories through dreams. Her work helps establish that Ciri contacted Dandelion during her stay in the city.",
+   "kw": [
+    "Corinne Tilly",
+    "Sarah",
+    "Dreaming",
+    "Dandelion",
+    "Ciri",
+    "Haunted house"
+   ]
+  },
+  {
+   "ch": 21,
+   "title": "Broken Flowers",
+   "text": "Geralt searches for Dandelion by interviewing people recorded in the bard's personal notes. With assistance from Zoltan and Priscilla, he discovers that Dandelion became involved in a complicated criminal operation.",
+   "kw": [
+    "Dandelion",
+    "Zoltan",
+    "Priscilla",
+    "Rosemary and Thyme",
+    "Novigrad",
+    "Investigation"
+   ]
+  },
+  {
+   "ch": 22,
+   "title": "Get Junior",
+   "text": "Geralt investigates Whoreson Junior and the criminal organizations operating in Novigrad. His search takes him through several businesses and eventually toward Junior's protected residence in Oxenfurt.",
+   "kw": [
+    "Whoreson Junior",
+    "Dijkstra",
+    "Cleaver",
+    "King of Beggars",
+    "Oxenfurt",
+    "Vernon Roche"
+   ]
+  },
+  {
+   "ch": 23,
+   "title": "Ciri's Story: Visiting Junior",
+   "text": "Ciri's encounter with Whoreson Junior reveals that he harmed her associate Dudu. She confronts Junior and attempts to escape his men.",
+   "kw": [
+    "Ciri",
+    "Dudu",
+    "Whoreson Junior",
+    "Dandelion",
+    "Oxenfurt"
+   ]
+  },
+  {
+   "ch": 24,
+   "title": "A Favor for Radovid",
+   "text": "King Radovid requests Geralt's assistance in locating the fugitive sorceress Philippa Eilhart. The assignment reflects the king's broader campaign against practitioners of magic.",
+   "kw": [
+    "Radovid",
+    "Philippa Eilhart",
+    "Redania",
+    "Oxenfurt",
+    "Witch hunters"
+   ]
+  },
+  {
+   "ch": 25,
+   "title": "Count Reuven's Treasure",
+   "text": "Dijkstra asks Geralt to investigate the theft of his hidden fortune. The investigation connects Dandelion to the robbery and reveals that the bard has fallen into the custody of the witch hunters.",
+   "kw": [
+    "Dijkstra",
+    "Dandelion",
+    "Triss",
+    "Caleb Menge",
+    "Treasure",
+    "Witch hunters"
+   ]
+  },
+  {
+   "ch": 26,
+   "title": "The Play's the Thing",
+   "text": "Geralt and Priscilla organize a theatrical performance intended to attract Dudu. The doppler's ability to impersonate other people provides a possible means of rescuing Dandelion.",
+   "kw": [
+    "Geralt",
+    "Priscilla",
+    "Dudu",
+    "Irina Renarde",
+    "Theater",
+    "Dandelion"
+   ]
+  },
+  {
+   "ch": 27,
+   "title": "A Poet Under Pressure",
+   "text": "Geralt and his allies arrange an interception of the convoy transporting Dandelion. After freeing the bard, Geralt learns more about Ciri's escape from Novigrad.",
+   "kw": [
+    "Dandelion",
+    "Zoltan",
+    "Dudu",
+    "Witch hunters",
+    "Convoy",
+    "Rescue"
+   ]
+  },
+  {
+   "ch": 28,
+   "title": "Ciri's Story: Breakneck Speed",
+   "text": "Dandelion recounts his attempted escape from Novigrad alongside Ciri. With their pursuers closing in, Ciri uses her abilities to disappear.",
+   "kw": [
+    "Ciri",
+    "Dandelion",
+    "Novigrad",
+    "Temple Guard",
+    "Horseback",
+    "Teleportation"
+   ]
+  },
+  {
+   "ch": 29,
+   "title": "Destination: Skellige",
+   "text": "Geralt arranges passage to the Skellige Isles aboard a ship commanded by Captain Wolverstone. After an attack at sea, he reaches the islands and continues his search for Yennefer.",
+   "kw": [
+    "Skellige",
+    "Captain Wolverstone",
+    "Shipwreck",
+    "Pirates",
+    "Ard Skellig",
+    "Yennefer"
+   ]
+  },
+  {
+   "ch": 30,
+   "title": "The King is Dead – Long Live the King",
+   "text": "Geralt reunites with Yennefer during ceremonies following King Bran's death. They investigate the chambers of the druid Ermion and obtain a magical artifact that may help locate Ciri.",
+   "kw": [
+    "Yennefer",
+    "Crach an Craite",
+    "Ermion",
+    "King Bran",
+    "Mask of Uroboros",
+    "Kaer Trolde"
+   ]
+  },
+  {
+   "ch": 31,
+   "title": "Echoes of the Past",
+   "text": "Geralt and Yennefer examine the aftermath of a powerful magical disturbance. Using the Mask of Uroboros, they reconstruct evidence of Ciri's encounter with the Wild Hunt.",
+   "kw": [
+    "Yennefer",
+    "Ciri",
+    "Ermion",
+    "Mask of Uroboros",
+    "Wild Hunt",
+    "Magical disturbance"
+   ]
+  },
+  {
+   "ch": 32,
+   "title": "Missing Persons",
+   "text": "Geralt and Yennefer travel to Lofoten, where survivors describe a recent attack by the Wild Hunt. Their investigation identifies a missing man named Skjall as an important witness.",
+   "kw": [
+    "Lofoten",
+    "Skjall",
+    "Wild Hunt",
+    "Ciri",
+    "Yennefer",
+    "Freya's Garden"
+   ]
+  },
+  {
+   "ch": 33,
+   "title": "Nameless",
+   "text": "The investigation leads Geralt into Freya's Garden, where he discovers Skjall's body. Yennefer uses forbidden magic to recover information from the deceased man.",
+   "kw": [
+    "Skjall",
+    "Yennefer",
+    "Freya's Garden",
+    "Morkvarg",
+    "Necromancy",
+    "Ciri"
+   ]
+  },
+  {
+   "ch": 34,
+   "title": "The Calm Before the Storm",
+   "text": "Skjall's memories reveal that Ciri recovered in Lofoten before another attack by the Wild Hunt. Her subsequent escape involves an elven companion and a boat, providing a connection to a mysterious cursed creature.",
+   "kw": [
+    "Ciri",
+    "Skjall",
+    "Astrid",
+    "Lofoten",
+    "Wild Hunt",
+    "Boat",
+    "Uma"
+   ]
+  },
+  {
+   "ch": 35,
+   "title": "A Mysterious Passenger",
+   "text": "If the earlier investigations have not already established the creature's whereabouts, Geralt seeks information about the unusual passenger found after Ciri's escape. The lead directs him toward Uma.",
+   "kw": [
+    "Uma",
+    "Skellige",
+    "Boat",
+    "Crow's Perch",
+    "Ciri"
+   ]
+  },
+  {
+   "ch": 36,
+   "title": "Ugly Baby",
+   "text": "Geralt retrieves Uma from Crow's Perch and takes him to Kaer Morhen. Yennefer prepares to investigate the curse with assistance from the witchers.",
+   "kw": [
+    "Uma",
+    "Kaer Morhen",
+    "Yennefer",
+    "Vesemir",
+    "Eskel",
+    "Lambert"
+   ]
+  },
+  {
+   "ch": 37,
+   "title": "Disturbance",
+   "text": "Geralt helps Yennefer locate the source of interference affecting her magical equipment. Removing the disturbance allows her preparations to continue.",
+   "kw": [
+    "Yennefer",
+    "Kaer Morhen",
+    "Dimeritium",
+    "Potestaquisitor",
+    "Megascope"
+   ]
+  },
+  {
+   "ch": 38,
+   "title": "To Bait a Forktail...",
+   "text": "Geralt accompanies Eskel in tracking a forktail near Kaer Morhen. The witchers collect material required for Yennefer's preparations.",
+   "kw": [
+    "Eskel",
+    "Geralt",
+    "Forktail",
+    "Kaer Morhen",
+    "Alchemy"
+   ]
+  },
+  {
+   "ch": 39,
+   "title": "The Final Trial",
+   "text": "Geralt and Lambert travel to the Circle of Elements to prepare a magical object. Their journey revisits places associated with the witchers' difficult childhood training.",
+   "kw": [
+    "Lambert",
+    "Geralt",
+    "Circle of Elements",
+    "Old Speartip",
+    "Witcher training",
+    "Phylactery"
+   ]
+  },
+  {
+   "ch": 40,
+   "title": "No Place Like Home",
+   "text": "The witchers spend an evening together while Vesemir attempts an alternative method of removing Uma's curse. Their conversations reveal more about their shared history and relationships.",
+   "kw": [
+    "Geralt",
+    "Lambert",
+    "Eskel",
+    "Vesemir",
+    "Yennefer",
+    "Kaer Morhen"
+   ]
+  },
+  {
+   "ch": 41,
+   "title": "Va Fail, Elaine",
+   "text": "Yennefer and the witchers perform a dangerous procedure to break Uma's curse. The creature is restored to his original form as the elven mage Avallac'h, who provides information about Ciri's hiding place.",
+   "kw": [
+    "Uma",
+    "Avallac'h",
+    "Yennefer",
+    "Trial of the Grasses",
+    "Curse",
+    "Isle of Mists"
+   ]
+  },
+  {
+   "ch": 42,
+   "title": "Brothers in Arms: Velen",
+   "text": "Geralt seeks potential assistance from acquaintances in Velen before confronting the Wild Hunt. Earlier decisions concerning Keira Metz determine whether she can join the defense.",
+   "kw": [
+    "Keira Metz",
+    "Velen",
+    "Allies",
+    "Kaer Morhen",
+    "Wild Hunt"
+   ]
+  },
+  {
+   "ch": 43,
+   "title": "Brothers in Arms: Novigrad",
+   "text": "Geralt approaches associates in Novigrad and its surrounding regions for assistance. Their willingness to participate depends partly on his previous dealings with them.",
+   "kw": [
+    "Triss",
+    "Zoltan",
+    "Vernon Roche",
+    "Ves",
+    "Dijkstra",
+    "Kaer Morhen"
+   ]
+  },
+  {
+   "ch": 44,
+   "title": "Brothers in Arms: Skellige",
+   "text": "Geralt requests help from his allies in Skellige. Members of the island clans and the druid Ermion can contribute to the coming confrontation.",
+   "kw": [
+    "Crach an Craite",
+    "Ermion",
+    "Hjalmar",
+    "Cerys",
+    "Skellige",
+    "Allies"
+   ]
+  },
+  {
+   "ch": 45,
+   "title": "Brothers in Arms: Nilfgaard",
+   "text": "Geralt requests military assistance from Emperor Emhyr. Their disagreement over command of the proposed forces prevents Nilfgaardian soldiers from joining the defense.",
+   "kw": [
+    "Emhyr",
+    "Geralt",
+    "Vizima",
+    "Nilfgaard",
+    "Kaer Morhen"
+   ]
+  },
+  {
+   "ch": 46,
+   "title": "The Isle of Mists",
+   "text": "Geralt travels to a magically concealed island using guidance provided by Avallac'h. After helping a group of dwarves, he discovers Ciri and reunites with her.",
+   "kw": [
+    "Ciri",
+    "Geralt",
+    "Avallac'h",
+    "Isle of Mists",
+    "Dwarves",
+    "Reunion"
+   ]
+  },
+  {
+   "ch": 47,
+   "title": "The Battle of Kaer Morhen",
+   "text": "Geralt and his allies defend Kaer Morhen against the Wild Hunt. Vesemir is killed while protecting Ciri, whose uncontrolled magical response forces the attackers to withdraw.",
+   "kw": [
+    "Kaer Morhen",
+    "Vesemir",
+    "Ciri",
+    "Imlerith",
+    "Caranthir",
+    "Wild Hunt",
+    "Eredin"
+   ]
+  },
+  {
+   "ch": 48,
+   "title": "Blood on the Battlefield",
+   "text": "The survivors mourn Vesemir and consider their next course of action. Ciri proposes confronting one of the Wild Hunt's commanders during a gathering at Bald Mountain.",
+   "kw": [
+    "Vesemir",
+    "Ciri",
+    "Geralt",
+    "Avallac'h",
+    "Funeral",
+    "Bald Mountain"
+   ]
+  },
+  {
+   "ch": 49,
+   "title": "Bald Mountain",
+   "text": "Geralt and Ciri travel to a gathering associated with the Crones and Imlerith. Geralt kills Imlerith, while Ciri defeats two of the three Crones.",
+   "kw": [
+    "Imlerith",
+    "Brewess",
+    "Whispess",
+    "Weavess",
+    "Ciri",
+    "Bald Mountain"
+   ]
+  },
+  {
+   "ch": 50,
+   "title": "Final Preparations",
+   "text": "Geralt returns to Novigrad to coordinate preparations for the final confrontation. His allies investigate magical resources, political threats and ways to weaken the Wild Hunt.",
+   "kw": [
+    "Novigrad",
+    "Yennefer",
+    "Triss",
+    "Ciri",
+    "Avallac'h",
+    "Lodge of Sorceresses"
+   ]
+  },
+  {
+   "ch": 51,
+   "title": "Blindingly Obvious",
+   "text": "Geralt and Triss locate Philippa Eilhart, who has been hiding in an animal form. Philippa's magical knowledge makes her an important potential ally against the Wild Hunt.",
+   "kw": [
+    "Philippa Eilhart",
+    "Triss",
+    "Dijkstra",
+    "Bathhouse",
+    "Owl",
+    "Lodge"
+   ]
+  },
+  {
+   "ch": 52,
+   "title": "The Great Escape",
+   "text": "Yennefer investigates the imprisonment of the sorceress Margarita Laux-Antille. Geralt infiltrates the prison and helps free her from the witch hunters.",
+   "kw": [
+    "Yennefer",
+    "Margarita",
+    "Oxenfurt",
+    "Witch hunters",
+    "Prison",
+    "Lodge"
+   ]
+  },
+  {
+   "ch": 53,
+   "title": "Payback",
+   "text": "Ciri asks Geralt to accompany her through Novigrad to revisit people connected to her earlier stay. The encounters allow her to settle unresolved personal matters.",
+   "kw": [
+    "Ciri",
+    "Geralt",
+    "Novigrad",
+    "Bea",
+    "Valdo",
+    "Whoreson Junior"
+   ]
+  },
+  {
+   "ch": 54,
+   "title": "Through Time and Space",
+   "text": "Avallac'h guides Geralt through several worlds to reach the Aen Elle elf Ge'els. Evidence concerning the former elven king persuades Ge'els to withhold support from Eredin.",
+   "kw": [
+    "Avallac'h",
+    "Ge'els",
+    "Eredin",
+    "Auberon",
+    "Aen Elle",
+    "White Frost",
+    "Portals"
+   ]
+  },
+  {
+   "ch": 55,
+   "title": "A Final Kindness",
+   "text": "If the relevant earlier decisions have been made, Geralt encounters the former witch hunter Caleb Menge's associate, a man named Moritz. The circumstances reflect the continued persecution of magic users in Novigrad.",
+   "kw": [
+    "Novigrad",
+    "Witch hunters",
+    "Magic",
+    "Persecution",
+    "Conditional encounter"
+   ]
+  },
+  {
+   "ch": 56,
+   "title": "It Takes Three to Tango",
+   "text": "If Geralt has committed himself romantically to both Triss and Yennefer, the two sorceresses arrange a meeting with him. Their response brings both competing romantic relationships to an end.",
+   "kw": [
+    "Geralt",
+    "Triss",
+    "Yennefer",
+    "Kingfisher Inn",
+    "Romance",
+    "Choice"
+   ]
+  },
+  {
+   "ch": 57,
+   "title": "Battle Preparations",
+   "text": "The allies travel to Skellige to organize the final confrontation with the Wild Hunt. Their plan involves assembling magical resources and drawing Eredin into a location where he can be challenged.",
+   "kw": [
+    "Skellige",
+    "Sunstone",
+    "Avallac'h",
+    "Yennefer",
+    "Philippa",
+    "Wild Hunt"
+   ]
+  },
+  {
+   "ch": 58,
+   "title": "The Sunstone",
+   "text": "Geralt searches for an ancient elven artifact capable of summoning the Wild Hunt. Philippa accompanies him through underground ruins and helps recover the Sunstone.",
+   "kw": [
+    "Sunstone",
+    "Philippa",
+    "Elven ruins",
+    "Skellige",
+    "Eredin",
+    "Naglfar"
+   ]
+  },
+  {
+   "ch": 59,
+   "title": "Veni Vidi Vigo",
+   "text": "Geralt approaches the Nilfgaardian fleet to secure the release of Fringilla Vigo. Her magical abilities are required for the planned confrontation.",
+   "kw": [
+    "Fringilla Vigo",
+    "Emhyr",
+    "Nilfgaardian fleet",
+    "Yennefer",
+    "Lodge",
+    "Skellige"
+   ]
+  },
+  {
+   "ch": 60,
+   "title": "Child of the Elder Blood",
+   "text": "Geralt, Ciri and Yennefer investigate Avallac'h's hidden laboratory. Research concerning Ciri's ancestry and magical abilities raises questions about the elven mage's personal motivations.",
+   "kw": [
+    "Ciri",
+    "Avallac'h",
+    "Elder Blood",
+    "Lara Dorren",
+    "Laboratory",
+    "Elven genealogy"
+   ]
+  },
+  {
+   "ch": 61,
+   "title": "Skjall's Grave",
+   "text": "If Geralt agrees to accompany Ciri, they visit the burial grounds near Lofoten. Ciri honors Skjall's memory and challenges the treatment he received from his community.",
+   "kw": [
+    "Ciri",
+    "Skjall",
+    "Lofoten",
+    "Grave",
+    "Geralt"
+   ]
+  },
+  {
+   "ch": 62,
+   "title": "On Thin Ice",
+   "text": "The assembled allies draw the Wild Hunt into a confrontation near Undvik. Ciri and Geralt defeat Caranthir, and Geralt subsequently kills Eredin.",
+   "kw": [
+    "Eredin",
+    "Caranthir",
+    "Ciri",
+    "Geralt",
+    "Undvik",
+    "Naglfar",
+    "Wild Hunt"
+   ]
+  },
+  {
+   "ch": 63,
+   "title": "Tedd Deireadh, The Final Age",
+   "text": "Geralt and Yennefer investigate a growing magical catastrophe and discover Ciri with Avallac'h. Ciri chooses to confront the White Frost directly, with her fate influenced by earlier experiences and decisions.",
+   "kw": [
+    "Ciri",
+    "White Frost",
+    "Avallac'h",
+    "Yennefer",
+    "Tower",
+    "Elder Blood"
+   ]
+  },
+  {
+   "ch": 64,
+   "title": "Something Ends, Something Begins",
+   "text": "The epilogue reveals the consequences of Geralt's decisions and Ciri's confrontation with the White Frost. Depending on the preceding choices, Ciri can become a witcher, prepare to become empress or fail to return.",
+   "kw": [
+    "Geralt",
+    "Ciri",
+    "White Orchard",
+    "Nilfgaard",
+    "Witcher",
+    "Empress",
+    "Consequences"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "geralt",
+   "n": "Geralt of Rivia",
+   "r": "Witcher",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Is a witcher associated with Kaer Morhen."
+    ],
+    [
+     0,
+     "Has helped raise and train Ciri."
+    ],
+    [
+     1,
+     "Is searching for Yennefer with Vesemir."
+    ],
+    [
+     4,
+     "Accepts Emhyr's request to locate Ciri."
+    ],
+    [
+     40,
+     "Helps remove the curse affecting Uma."
+    ],
+    [
+     45,
+     "Reunites with Ciri on the Isle of Mists."
+    ],
+    [
+     48,
+     "Kills Imlerith at Bald Mountain."
+    ],
+    [
+     61,
+     "Defeats Eredin during the confrontation near Undvik."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "ciri",
+   "n": "Cirilla Fiona Elen Riannon",
+   "r": "Witcher-trained fugitive",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Was trained by witchers at Kaer Morhen."
+    ],
+    [
+     4,
+     "Is the biological daughter of Emperor Emhyr."
+    ],
+    [
+     4,
+     "Is being pursued by the Wild Hunt."
+    ],
+    [
+     17,
+     "Possesses extraordinary magical abilities."
+    ],
+    [
+     27,
+     "Can travel between locations using supernatural powers."
+    ],
+    [
+     45,
+     "Has been hiding on the Isle of Mists."
+    ],
+    [
+     46,
+     "Releases immense magical energy following Vesemir's death."
+    ],
+    [
+     62,
+     "Chooses to confront the White Frost."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "yennefer",
+   "n": "Yennefer of Vengerberg",
+   "r": "Sorceress",
+   "a": 0,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     0,
+     "Has a close personal relationship with Geralt."
+    ],
+    [
+     0,
+     "Has helped raise Ciri."
+    ],
+    [
+     3,
+     "Reunites with Geralt in White Orchard."
+    ],
+    [
+     4,
+     "Is cooperating with Emhyr to locate Ciri."
+    ],
+    [
+     32,
+     "Uses necromancy to recover information from Skjall."
+    ],
+    [
+     40,
+     "Performs the procedure that removes Uma's curse."
+    ],
+    [
+     51,
+     "Organizes Margarita's rescue."
+    ],
+    [
+     62,
+     "Helps Geralt locate Ciri during the final magical catastrophe."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "vesemir",
+   "n": "Vesemir",
+   "r": "Senior witcher",
+   "a": 0,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     0,
+     "Is an experienced witcher associated with Kaer Morhen."
+    ],
+    [
+     0,
+     "Has supervised Ciri's witcher training."
+    ],
+    [
+     1,
+     "Accompanies Geralt during the search for Yennefer."
+    ],
+    [
+     2,
+     "Helps Geralt defeat the White Orchard griffin."
+    ],
+    [
+     39,
+     "Attempts to remove Uma's curse using an alternative method."
+    ],
+    [
+     46,
+     "Defends Kaer Morhen against the Wild Hunt."
+    ],
+    [
+     46,
+     "Is killed by Imlerith while protecting Ciri."
+    ]
+   ],
+   "main": true,
+   "dead": 46
+  },
+  {
+   "id": "emhyr",
+   "n": "Emhyr var Emreis",
+   "r": "Nilfgaardian emperor",
+   "a": 4,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     4,
+     "Rules the Nilfgaardian Empire."
+    ],
+    [
+     4,
+     "Is Ciri's biological father."
+    ],
+    [
+     4,
+     "Commissions Geralt to locate Ciri."
+    ],
+    [
+     4,
+     "Employs Yennefer in the investigation."
+    ],
+    [
+     44,
+     "Refuses to provide troops unless his own officer commands them."
+    ],
+    [
+     58,
+     "Has Fringilla Vigo in Nilfgaardian custody."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "eredin",
+   "n": "Eredin",
+   "r": "Wild Hunt leader",
+   "a": 4,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     4,
+     "Leads the Wild Hunt pursuing Ciri."
+    ],
+    [
+     40,
+     "Is connected to the curse placed upon Avallac'h."
+    ],
+    [
+     45,
+     "Seeks to exploit Ciri's extraordinary abilities."
+    ],
+    [
+     46,
+     "Leads the attack on Kaer Morhen."
+    ],
+    [
+     53,
+     "Is implicated in the death of the previous Aen Elle king."
+    ],
+    [
+     53,
+     "Depends on support from influential Aen Elle elves."
+    ],
+    [
+     61,
+     "Is killed by Geralt."
+    ]
+   ],
+   "main": true,
+   "dead": 61,
+   "rs": [
+    [
+     53,
+     "Eredin Bréacc Glas"
+    ]
+   ]
+  },
+  {
+   "id": "hendrik",
+   "n": "Hendrik",
+   "r": "Nilfgaardian spy",
+   "a": 6,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     6,
+     "Operated as a Nilfgaardian intelligence agent in Velen."
+    ],
+    [
+     6,
+     "Investigated reports concerning Ciri."
+    ],
+    [
+     6,
+     "Was killed during the Wild Hunt's attack on Heatherton."
+    ],
+    [
+     6,
+     "Left notes connecting Ciri to the Bloody Baron and a witch."
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "baron",
+   "n": "Bloody Baron",
+   "r": "Military commander",
+   "a": 7,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     7,
+     "Commands the soldiers occupying Crow's Perch."
+    ],
+    [
+     7,
+     "Previously provided shelter to Ciri."
+    ],
+    [
+     9,
+     "Is married to Anna and has a daughter named Tamara."
+    ],
+    [
+     9,
+     "Has subjected his wife to domestic violence."
+    ],
+    [
+     9,
+     "Is searching for his missing family."
+    ],
+    [
+     17,
+     "Reveals that Ciri used extraordinary abilities to save him."
+    ],
+    [
+     17,
+     "Directs Geralt toward Novigrad."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     7,
+     "Philip Strenger"
+    ]
+   ]
+  },
+  {
+   "id": "gretka",
+   "n": "Gretka",
+   "r": "Displaced child",
+   "a": 8,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     8,
+     "Was abandoned in the forests of Velen."
+    ],
+    [
+     8,
+     "Encountered Ciri while alone in the wilderness."
+    ],
+    [
+     8,
+     "Was protected by Ciri from a werewolf."
+    ],
+    [
+     8,
+     "Was taken to safety at Crow's Perch."
+    ]
+   ]
+  },
+  {
+   "id": "anna",
+   "n": "Anna Strenger",
+   "r": "Missing family member",
+   "a": 9,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     9,
+     "Is the wife of Philip Strenger."
+    ],
+    [
+     9,
+     "Is Tamara's mother."
+    ],
+    [
+     9,
+     "Disappeared from Crow's Perch following conflict with her husband."
+    ],
+    [
+     17,
+     "Is revealed to be serving the Crones in Crookback Bog."
+    ],
+    [
+     17,
+     "Is the woman known to the children of the bog as Gran."
+    ]
+   ],
+   "rs": [
+    [
+     17,
+     "Gran"
+    ]
+   ]
+  },
+  {
+   "id": "tamara",
+   "n": "Tamara Strenger",
+   "r": "Baron's daughter",
+   "a": 9,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     9,
+     "Is the daughter of Philip and Anna Strenger."
+    ],
+    [
+     9,
+     "Left Crow's Perch with her mother."
+    ],
+    [
+     17,
+     "Has sought assistance from the Eternal Fire's followers."
+    ],
+    [
+     17,
+     "Is living away from her father."
+    ]
+   ]
+  },
+  {
+   "id": "pellar",
+   "n": "The Pellar",
+   "r": "Folk practitioner",
+   "a": 10,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     10,
+     "Lives near Blackbough in Velen."
+    ],
+    [
+     10,
+     "Practices rituals and traditional supernatural remedies."
+    ],
+    [
+     10,
+     "Owns a goat named Princess."
+    ],
+    [
+     10,
+     "Possesses information concerning the Baron's missing family."
+    ],
+    [
+     17,
+     "Can assist Geralt in investigating the supernatural consequences of Anna's miscarriage."
+    ]
+   ]
+  },
+  {
+   "id": "keira",
+   "n": "Keira Metz",
+   "r": "Sorceress",
+   "a": 12,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     12,
+     "Lives in hiding near Midcopse."
+    ],
+    [
+     12,
+     "Is acquainted with Geralt."
+    ],
+    [
+     12,
+     "Previously had connections to the Temerian royal court."
+    ],
+    [
+     13,
+     "Accompanies Geralt through ancient elven ruins."
+    ],
+    [
+     13,
+     "Helps investigate messages left for Ciri."
+    ],
+    [
+     41,
+     "Can agree to help defend Kaer Morhen."
+    ],
+    [
+     46,
+     "Can participate in the battle against the Wild Hunt."
+    ]
+   ]
+  },
+  {
+   "id": "nithral",
+   "n": "Nithral",
+   "r": "Wild Hunt warrior",
+   "a": 13,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     13,
+     "Belongs to the Wild Hunt."
+    ],
+    [
+     13,
+     "Participates in the search through the elven ruins."
+    ],
+    [
+     13,
+     "Opposes Geralt and Keira during their investigation."
+    ],
+    [
+     13,
+     "Is killed during the confrontation."
+    ]
+   ],
+   "dead": 13
+  },
+  {
+   "id": "crones",
+   "n": "The Crones",
+   "r": "Ancient supernatural sisters",
+   "a": 14,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     14,
+     "Are worshipped by inhabitants of Velen."
+    ],
+    [
+     14,
+     "Are associated with Crookback Bog."
+    ],
+    [
+     14,
+     "Exercise authority over nearby communities."
+    ],
+    [
+     14,
+     "Demand that Geralt deal with the spirit beneath the Ancient Oak."
+    ],
+    [
+     16,
+     "Previously attempted to capture Ciri."
+    ],
+    [
+     17,
+     "Have imposed supernatural obligations upon Anna Strenger."
+    ],
+    [
+     48,
+     "Two of the three sisters are killed by Ciri."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tree-spirit",
+   "n": "The Whispering Hillock",
+   "r": "Imprisoned spirit",
+   "a": 15,
+   "x": -390,
+   "y": 802,
+   "f": [
+    [
+     15,
+     "Is a supernatural entity imprisoned beneath the Ancient Oak."
+    ],
+    [
+     15,
+     "Is regarded as dangerous by the Crones."
+    ],
+    [
+     15,
+     "Claims that the children of Crookback Bog are threatened."
+    ],
+    [
+     15,
+     "Can be released or destroyed by Geralt."
+    ]
+   ]
+  },
+  {
+   "id": "triss",
+   "n": "Triss Merigold",
+   "r": "Sorceress",
+   "a": 18,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     18,
+     "Lives under persecution in Novigrad."
+    ],
+    [
+     18,
+     "Has previously shared a romantic relationship with Geralt."
+    ],
+    [
+     18,
+     "Uses magic while avoiding the city's witch hunters."
+    ],
+    [
+     24,
+     "Assists Geralt in investigating Dijkstra's missing treasure."
+    ],
+    [
+     42,
+     "Can be approached for assistance against the Wild Hunt."
+    ],
+    [
+     46,
+     "Participates in the defense of Kaer Morhen."
+    ],
+    [
+     50,
+     "Helps Geralt locate Philippa Eilhart."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "corinne",
+   "n": "Corinne Tilly",
+   "r": "Oneiromancer",
+   "a": 19,
+   "x": 831,
+   "y": -373,
+   "f": [
+    [
+     19,
+     "Practices magical investigation through dreams."
+    ],
+    [
+     19,
+     "Is troubled by nightmares inside a supposedly haunted house."
+    ],
+    [
+     19,
+     "Receives assistance from Geralt."
+    ],
+    [
+     19,
+     "Helps Geralt establish a connection between Ciri and Dandelion."
+    ]
+   ]
+  },
+  {
+   "id": "sarah",
+   "n": "Sarah",
+   "r": "Godling",
+   "a": 19,
+   "x": 1350,
+   "y": 942,
+   "f": [
+    [
+     19,
+     "Lives inside a house in Novigrad."
+    ],
+    [
+     19,
+     "Is responsible for Corinne Tilly's supernatural nightmares."
+    ],
+    [
+     19,
+     "Is attempting to prevent people from occupying her home."
+    ],
+    [
+     19,
+     "Can reach an agreement with Geralt concerning the house."
+    ]
+   ]
+  },
+  {
+   "id": "dandelion",
+   "n": "Dandelion",
+   "r": "Bard",
+   "a": 19,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     19,
+     "Is a longtime friend of Geralt."
+    ],
+    [
+     19,
+     "Was contacted by Ciri during her visit to Novigrad."
+    ],
+    [
+     20,
+     "Has been involved in a complicated operation involving the city's criminals."
+    ],
+    [
+     24,
+     "Participated in the theft of Dijkstra's treasure."
+    ],
+    [
+     24,
+     "Has been captured by witch hunters."
+    ],
+    [
+     26,
+     "Is rescued by Geralt and his allies."
+    ],
+    [
+     27,
+     "Witnessed Ciri's escape using her supernatural abilities."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "zoltan",
+   "n": "Zoltan Chivay",
+   "r": "Dwarven adventurer",
+   "a": 20,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     20,
+     "Is a longtime friend of Geralt and Dandelion."
+    ],
+    [
+     20,
+     "Helps investigate Dandelion's disappearance."
+    ],
+    [
+     26,
+     "Assists in the operation to rescue Dandelion."
+    ],
+    [
+     42,
+     "Agrees to help defend Kaer Morhen."
+    ],
+    [
+     46,
+     "Can participate in the battle against the Wild Hunt."
+    ]
+   ]
+  },
+  {
+   "id": "priscilla",
+   "n": "Priscilla",
+   "r": "Troubadour",
+   "a": 20,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     20,
+     "Performs music in Novigrad."
+    ],
+    [
+     20,
+     "Is romantically involved with Dandelion."
+    ],
+    [
+     20,
+     "Knows about Dandelion's recent activities."
+    ],
+    [
+     25,
+     "Helps Geralt write and organize a theatrical performance."
+    ],
+    [
+     25,
+     "Assists in establishing contact with Dudu."
+    ]
+   ]
+  },
+  {
+   "id": "dijkstra",
+   "n": "Sigi Reuven",
+   "r": "Novigrad crime boss",
+   "a": 21,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     21,
+     "Is also known as Sigismund Dijkstra."
+    ],
+    [
+     21,
+     "Operates a bathhouse in Novigrad."
+    ],
+    [
+     21,
+     "Is an influential member of the city's criminal network."
+    ],
+    [
+     24,
+     "Has lost a substantial fortune through theft."
+    ],
+    [
+     24,
+     "Employs Geralt to investigate the missing treasure."
+    ],
+    [
+     42,
+     "Declines to personally participate in the defense of Kaer Morhen."
+    ],
+    [
+     50,
+     "Has a complicated personal history with Philippa Eilhart."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     21,
+     "Sigismund Dijkstra"
+    ]
+   ]
+  },
+  {
+   "id": "junior",
+   "n": "Whoreson Junior",
+   "r": "Criminal gang leader",
+   "a": 21,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     21,
+     "Is one of Novigrad's major criminal figures."
+    ],
+    [
+     21,
+     "Is also known as Cyprian Wiley."
+    ],
+    [
+     21,
+     "Maintains criminal businesses in Novigrad."
+    ],
+    [
+     21,
+     "Is receiving protection through connections to Radovid."
+    ],
+    [
+     22,
+     "Was involved in harming Dudu."
+    ],
+    [
+     22,
+     "Was confronted by Ciri following their failed arrangement."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     21,
+     "Cyprian Wiley"
+    ]
+   ]
+  },
+  {
+   "id": "cleaver",
+   "n": "Carlo Varese",
+   "r": "Dwarven crime boss",
+   "a": 21,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     21,
+     "Is known as Cleaver."
+    ],
+    [
+     21,
+     "Leads a criminal organization in Novigrad."
+    ],
+    [
+     21,
+     "Has become an enemy of Whoreson Junior."
+    ],
+    [
+     21,
+     "Can offer Geralt assistance against Junior's organization."
+    ]
+   ],
+   "rs": [
+    [
+     21,
+     "Cleaver"
+    ]
+   ]
+  },
+  {
+   "id": "king-of-beggars",
+   "n": "King of Beggars",
+   "r": "Criminal network leader",
+   "a": 18,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     18,
+     "Controls the Putrid Grove in Novigrad."
+    ],
+    [
+     18,
+     "Provides a degree of protection to persecuted individuals."
+    ],
+    [
+     18,
+     "Maintains connections with Triss Merigold."
+    ],
+    [
+     21,
+     "Participates in Novigrad's criminal power structure."
+    ]
+   ]
+  },
+  {
+   "id": "roche",
+   "n": "Vernon Roche",
+   "r": "Temerian resistance commander",
+   "a": 21,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     21,
+     "Is a former commander of Temerian special forces."
+    ],
+    [
+     21,
+     "Leads resistance fighters operating against Nilfgaard."
+    ],
+    [
+     21,
+     "Has an established history with Geralt."
+    ],
+    [
+     21,
+     "Helps arrange contact with King Radovid."
+    ],
+    [
+     42,
+     "Can agree to assist Geralt against the Wild Hunt."
+    ],
+    [
+     46,
+     "Can participate in the defense of Kaer Morhen."
+    ]
+   ]
+  },
+  {
+   "id": "ves",
+   "n": "Ves",
+   "r": "Temerian resistance fighter",
+   "a": 42,
+   "x": 865,
+   "y": 1212,
+   "f": [
+    [
+     42,
+     "Serves with Vernon Roche's resistance forces."
+    ],
+    [
+     42,
+     "Has previously served in the Temerian Blue Stripes."
+    ],
+    [
+     42,
+     "Can accompany Roche to Kaer Morhen."
+    ],
+    [
+     46,
+     "Can participate in the defense against the Wild Hunt."
+    ]
+   ]
+  },
+  {
+   "id": "radovid",
+   "n": "Radovid V",
+   "r": "King of Redania",
+   "a": 21,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     21,
+     "Rules the Kingdom of Redania."
+    ],
+    [
+     21,
+     "Maintains connections with Whoreson Junior."
+    ],
+    [
+     23,
+     "Is pursuing Philippa Eilhart."
+    ],
+    [
+     23,
+     "Supports widespread persecution of magic users."
+    ],
+    [
+     51,
+     "His authorities are responsible for imprisoning Margarita Laux-Antille."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "menge",
+   "n": "Caleb Menge",
+   "r": "Witch hunter commander",
+   "a": 18,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     18,
+     "Commands witch hunters operating in Novigrad."
+    ],
+    [
+     18,
+     "Participates in the persecution of people associated with magic."
+    ],
+    [
+     24,
+     "Possesses information concerning Dandelion's imprisonment."
+    ],
+    [
+     24,
+     "Is connected to the seizure of Dijkstra's stolen fortune."
+    ],
+    [
+     24,
+     "Dies during Geralt and Triss's investigation."
+    ]
+   ],
+   "dead": 24
+  },
+  {
+   "id": "dudu",
+   "n": "Dudu",
+   "r": "Doppler",
+   "a": 22,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     22,
+     "Possesses the supernatural ability to impersonate other people."
+    ],
+    [
+     22,
+     "Is acquainted with Ciri and Dandelion."
+    ],
+    [
+     22,
+     "Was captured and harmed by Whoreson Junior."
+    ],
+    [
+     25,
+     "Is contacted through Geralt's theatrical performance."
+    ],
+    [
+     26,
+     "Uses his shapeshifting abilities to assist Dandelion's rescue."
+    ]
+   ]
+  },
+  {
+   "id": "philippa",
+   "n": "Philippa Eilhart",
+   "r": "Fugitive sorceress",
+   "a": 23,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     23,
+     "Is being hunted by King Radovid."
+    ],
+    [
+     23,
+     "Was an influential sorceress with political connections."
+    ],
+    [
+     23,
+     "Has lost her eyesight."
+    ],
+    [
+     50,
+     "Has been concealing herself in the form of an owl."
+    ],
+    [
+     50,
+     "Has a complicated personal history with Dijkstra."
+    ],
+    [
+     57,
+     "Helps Geralt recover the Sunstone."
+    ],
+    [
+     61,
+     "Supports the magical preparations against the Wild Hunt."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "crach",
+   "n": "Crach an Craite",
+   "r": "Skellige clan leader",
+   "a": 29,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     29,
+     "Leads Clan an Craite in Skellige."
+    ],
+    [
+     29,
+     "Is an old acquaintance of Geralt and Yennefer."
+    ],
+    [
+     29,
+     "Is the father of Cerys and Hjalmar."
+    ],
+    [
+     43,
+     "Provides support for Geralt's preparations against the Wild Hunt."
+    ],
+    [
+     61,
+     "Participates in the confrontation against Eredin's forces."
+    ],
+    [
+     61,
+     "Is killed by Eredin."
+    ]
+   ],
+   "dead": 61
+  },
+  {
+   "id": "cerys",
+   "n": "Cerys an Craite",
+   "r": "Skellige noblewoman",
+   "a": 29,
+   "x": -434,
+   "y": 50,
+   "f": [
+    [
+     29,
+     "Is the daughter of Crach an Craite."
+    ],
+    [
+     29,
+     "Is Hjalmar's sister."
+    ],
+    [
+     29,
+     "Belongs to one of Skellige's influential clans."
+    ],
+    [
+     29,
+     "Is a contender for the Skellige throne."
+    ]
+   ]
+  },
+  {
+   "id": "hjalmar",
+   "n": "Hjalmar an Craite",
+   "r": "Skellige warrior",
+   "a": 29,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     29,
+     "Is the son of Crach an Craite."
+    ],
+    [
+     29,
+     "Is Cerys an Craite's brother."
+    ],
+    [
+     29,
+     "Is a contender for the Skellige throne."
+    ],
+    [
+     43,
+     "Can agree to assist Geralt against the Wild Hunt."
+    ],
+    [
+     46,
+     "Can participate in the defense of Kaer Morhen."
+    ]
+   ]
+  },
+  {
+   "id": "ermion",
+   "n": "Ermion",
+   "r": "Skellige druid",
+   "a": 29,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     29,
+     "Is an influential druid in Skellige."
+    ],
+    [
+     29,
+     "Has known Geralt and Yennefer for many years."
+    ],
+    [
+     29,
+     "Possesses the Mask of Uroboros."
+    ],
+    [
+     30,
+     "Opposes the unauthorized use of the mask."
+    ],
+    [
+     43,
+     "Agrees to assist against the Wild Hunt."
+    ],
+    [
+     46,
+     "Can participate in the defense of Kaer Morhen."
+    ]
+   ]
+  },
+  {
+   "id": "skjall",
+   "n": "Skjall",
+   "r": "Skellige villager",
+   "a": 31,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     31,
+     "Lived in the village of Lofoten."
+    ],
+    [
+     31,
+     "Disappeared following an attack by the Wild Hunt."
+    ],
+    [
+     32,
+     "Is discovered dead in Freya's Garden."
+    ],
+    [
+     33,
+     "Previously helped Ciri recover from her ordeal."
+    ],
+    [
+     33,
+     "Was attracted to Ciri."
+    ],
+    [
+     33,
+     "Was condemned by his community for apparent cowardice."
+    ],
+    [
+     60,
+     "Can receive a personal tribute from Ciri."
+    ]
+   ],
+   "dead": 32
+  },
+  {
+   "id": "astrid",
+   "n": "Astrid",
+   "r": "Skellige villager",
+   "a": 33,
+   "x": 1468,
+   "y": 162,
+   "f": [
+    [
+     33,
+     "Is Skjall's sister."
+    ],
+    [
+     33,
+     "Lives in Lofoten."
+    ],
+    [
+     33,
+     "Helps Ciri during her recovery."
+    ],
+    [
+     33,
+     "Encourages Ciri to spend time with Skjall."
+    ]
+   ]
+  },
+  {
+   "id": "morkvarg",
+   "n": "Morkvarg",
+   "r": "Cursed raider",
+   "a": 32,
+   "x": -578,
+   "y": 533,
+   "f": [
+    [
+     32,
+     "Previously operated as a violent raider in Skellige."
+    ],
+    [
+     32,
+     "Is affected by a supernatural curse."
+    ],
+    [
+     32,
+     "Haunts Freya's Garden in a monstrous form."
+    ],
+    [
+     32,
+     "Cannot permanently escape his condition through ordinary death."
+    ]
+   ]
+  },
+  {
+   "id": "avallach",
+   "n": "Uma",
+   "r": "Cursed creature",
+   "a": 7,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     7,
+     "Is a malformed creature residing at Crow's Perch."
+    ],
+    [
+     33,
+     "Is connected to the circumstances surrounding Ciri's escape from Skellige."
+    ],
+    [
+     35,
+     "Is taken to Kaer Morhen for investigation."
+    ],
+    [
+     40,
+     "Is revealed to be the Aen Elle mage Avallac'h."
+    ],
+    [
+     40,
+     "Has been helping Ciri escape the Wild Hunt."
+    ],
+    [
+     40,
+     "Provides information about Ciri's hiding place."
+    ],
+    [
+     59,
+     "Has extensively researched Ciri's Elder Blood ancestry."
+    ],
+    [
+     62,
+     "Assists Ciri in reaching the location of her confrontation with the White Frost."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     40,
+     "Avallac'h"
+    ]
+   ]
+  },
+  {
+   "id": "eskel",
+   "n": "Eskel",
+   "r": "Witcher",
+   "a": 35,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     35,
+     "Is a witcher from the School of the Wolf."
+    ],
+    [
+     35,
+     "Has known Geralt since their witcher training."
+    ],
+    [
+     37,
+     "Helps collect ingredients required for Uma's treatment."
+    ],
+    [
+     40,
+     "Assists in the removal of Uma's curse."
+    ],
+    [
+     46,
+     "Defends Kaer Morhen against the Wild Hunt."
+    ],
+    [
+     46,
+     "Survives the confrontation."
+    ]
+   ]
+  },
+  {
+   "id": "lambert",
+   "n": "Lambert",
+   "r": "Witcher",
+   "a": 35,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     35,
+     "Is a witcher from the School of the Wolf."
+    ],
+    [
+     35,
+     "Has a longstanding relationship with Geralt and Eskel."
+    ],
+    [
+     38,
+     "Resents aspects of his childhood witcher training."
+    ],
+    [
+     38,
+     "Helps prepare an object required for Uma's treatment."
+    ],
+    [
+     40,
+     "Participates in the removal of Uma's curse."
+    ],
+    [
+     46,
+     "Participates in the defense of Kaer Morhen."
+    ]
+   ]
+  },
+  {
+   "id": "imlerith",
+   "n": "Imlerith",
+   "r": "Wild Hunt general",
+   "a": 46,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     46,
+     "Serves Eredin as a powerful Wild Hunt commander."
+    ],
+    [
+     46,
+     "Participates in the assault on Kaer Morhen."
+    ],
+    [
+     46,
+     "Kills Vesemir during the confrontation with Ciri."
+    ],
+    [
+     47,
+     "Is expected to attend a gathering at Bald Mountain."
+    ],
+    [
+     48,
+     "Is confronted and killed by Geralt."
+    ]
+   ],
+   "main": true,
+   "dead": 48
+  },
+  {
+   "id": "caranthir",
+   "n": "Caranthir",
+   "r": "Wild Hunt navigator",
+   "a": 46,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     46,
+     "Serves as a powerful magical member of the Wild Hunt."
+    ],
+    [
+     46,
+     "Assists in the attack on Kaer Morhen."
+    ],
+    [
+     46,
+     "Uses powerful magic during the confrontation with the witchers."
+    ],
+    [
+     61,
+     "Confronts Ciri during the final battle."
+    ],
+    [
+     61,
+     "Is killed during his subsequent confrontation with Geralt."
+    ]
+   ],
+   "main": true,
+   "dead": 61
+  },
+  {
+   "id": "brewess",
+   "n": "Brewess",
+   "r": "Crone of Velen",
+   "a": 14,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     14,
+     "Is one of the three Crones of Crookback Bog."
+    ],
+    [
+     14,
+     "Shares authority over the bog with her sisters."
+    ],
+    [
+     16,
+     "Is involved in the Crones' attempt to capture Ciri."
+    ],
+    [
+     48,
+     "Is killed by Ciri at Bald Mountain."
+    ]
+   ],
+   "dead": 48
+  },
+  {
+   "id": "whispess",
+   "n": "Whispess",
+   "r": "Crone of Velen",
+   "a": 14,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     14,
+     "Is one of the three Crones of Crookback Bog."
+    ],
+    [
+     14,
+     "Participates in the supernatural control of local inhabitants."
+    ],
+    [
+     16,
+     "Is involved in the Crones' encounter with Ciri."
+    ],
+    [
+     48,
+     "Is killed by Ciri at Bald Mountain."
+    ]
+   ],
+   "dead": 48
+  },
+  {
+   "id": "weavess",
+   "n": "Weavess",
+   "r": "Crone of Velen",
+   "a": 14,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     14,
+     "Is one of the three Crones of Crookback Bog."
+    ],
+    [
+     14,
+     "Shares supernatural authority with her sisters."
+    ],
+    [
+     16,
+     "Is involved in the pursuit of Ciri."
+    ],
+    [
+     48,
+     "Escapes the confrontation in which her sisters are killed."
+    ],
+    [
+     48,
+     "Steals Ciri's witcher medallion during her escape."
+    ]
+   ]
+  },
+  {
+   "id": "margarita",
+   "n": "Margarita Laux-Antille",
+   "r": "Imprisoned sorceress",
+   "a": 51,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     51,
+     "Is a member of the Lodge of Sorceresses."
+    ],
+    [
+     51,
+     "Has been imprisoned by the witch hunters."
+    ],
+    [
+     51,
+     "Previously led the magical academy at Aretuza."
+    ],
+    [
+     51,
+     "Is rescued through the efforts of Geralt and Yennefer."
+    ],
+    [
+     61,
+     "Supports the allied magical operations against the Wild Hunt."
+    ]
+   ]
+  },
+  {
+   "id": "geels",
+   "n": "Ge'els",
+   "r": "Aen Elle nobleman",
+   "a": 53,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     53,
+     "Is an influential member of Aen Elle society."
+    ],
+    [
+     53,
+     "Initially supports Eredin's rule."
+    ],
+    [
+     53,
+     "Receives evidence concerning the death of King Auberon."
+    ],
+    [
+     53,
+     "Agrees to withhold assistance from Eredin."
+    ]
+   ]
+  },
+  {
+   "id": "auberon",
+   "n": "Auberon Muircetach",
+   "r": "Former elven king",
+   "a": 53,
+   "x": -40,
+   "y": 1182,
+   "f": [
+    [
+     53,
+     "Previously ruled the Aen Elle."
+    ],
+    [
+     53,
+     "Died before the events of Geralt's current investigation."
+    ],
+    [
+     53,
+     "His death is connected to Eredin's actions."
+    ],
+    [
+     53,
+     "Evidence concerning his death influences Ge'els' decision."
+    ]
+   ],
+   "dead": 53
+  },
+  {
+   "id": "fringilla",
+   "n": "Fringilla Vigo",
+   "r": "Sorceress",
+   "a": 58,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     58,
+     "Is a Nilfgaardian sorceress."
+    ],
+    [
+     58,
+     "Is a member of the Lodge of Sorceresses."
+    ],
+    [
+     58,
+     "Has been held aboard Emhyr's fleet."
+    ],
+    [
+     58,
+     "Is released through Geralt's intervention."
+    ],
+    [
+     61,
+     "Contributes to the magical confrontation against the Wild Hunt."
+    ]
+   ]
+  },
+  {
+   "id": "lara-dorren",
+   "n": "Lara Dorren",
+   "r": "Historical elven mage",
+   "a": 59,
+   "x": 264,
+   "y": -453,
+   "f": [
+    [
+     59,
+     "Was an elven mage associated with the Elder Blood lineage."
+    ],
+    [
+     59,
+     "Is one of Ciri's ancestors."
+    ],
+    [
+     59,
+     "Has been the subject of Avallac'h's extensive genealogical research."
+    ],
+    [
+     59,
+     "Her ancestry is connected to Ciri's extraordinary magical abilities."
+    ]
+   ],
+   "dead": 59
+  }
+ ],
+ "links": [
+  [
+   "geralt",
+   "ciri",
+   0
+  ],
+  [
+   "geralt",
+   "yennefer",
+   0
+  ],
+  [
+   "geralt",
+   "vesemir",
+   0
+  ],
+  [
+   "yennefer",
+   "ciri",
+   0
+  ],
+  [
+   "vesemir",
+   "ciri",
+   0
+  ],
+  [
+   "geralt",
+   "emhyr",
+   4
+  ],
+  [
+   "yennefer",
+   "emhyr",
+   4
+  ],
+  [
+   "emhyr",
+   "ciri",
+   4
+  ],
+  [
+   "eredin",
+   "ciri",
+   4
+  ],
+  [
+   "geralt",
+   "hendrik",
+   6
+  ],
+  [
+   "emhyr",
+   "hendrik",
+   6
+  ],
+  [
+   "geralt",
+   "baron",
+   7
+  ],
+  [
+   "baron",
+   "ciri",
+   7
+  ],
+  [
+   "ciri",
+   "gretka",
+   8
+  ],
+  [
+   "baron",
+   "gretka",
+   8
+  ],
+  [
+   "baron",
+   "anna",
+   9
+  ],
+  [
+   "baron",
+   "tamara",
+   9
+  ],
+  [
+   "anna",
+   "tamara",
+   9
+  ],
+  [
+   "geralt",
+   "anna",
+   9
+  ],
+  [
+   "geralt",
+   "tamara",
+   9
+  ],
+  [
+   "geralt",
+   "pellar",
+   10
+  ],
+  [
+   "pellar",
+   "anna",
+   10
+  ],
+  [
+   "pellar",
+   "baron",
+   10
+  ],
+  [
+   "geralt",
+   "keira",
+   12
+  ],
+  [
+   "geralt",
+   "nithral",
+   13
+  ],
+  [
+   "keira",
+   "nithral",
+   13
+  ],
+  [
+   "geralt",
+   "crones",
+   14
+  ],
+  [
+   "crones",
+   "brewess",
+   14
+  ],
+  [
+   "crones",
+   "whispess",
+   14
+  ],
+  [
+   "crones",
+   "weavess",
+   14
+  ],
+  [
+   "brewess",
+   "whispess",
+   14
+  ],
+  [
+   "brewess",
+   "weavess",
+   14
+  ],
+  [
+   "whispess",
+   "weavess",
+   14
+  ],
+  [
+   "geralt",
+   "tree-spirit",
+   15
+  ],
+  [
+   "crones",
+   "tree-spirit",
+   15
+  ],
+  [
+   "crones",
+   "ciri",
+   16
+  ],
+  [
+   "ciri",
+   "brewess",
+   16
+  ],
+  [
+   "ciri",
+   "whispess",
+   16
+  ],
+  [
+   "ciri",
+   "weavess",
+   16
+  ],
+  [
+   "anna",
+   "crones",
+   17
+  ],
+  [
+   "geralt",
+   "triss",
+   18
+  ],
+  [
+   "geralt",
+   "king-of-beggars",
+   18
+  ],
+  [
+   "triss",
+   "king-of-beggars",
+   18
+  ],
+  [
+   "triss",
+   "menge",
+   18
+  ],
+  [
+   "geralt",
+   "corinne",
+   19
+  ],
+  [
+   "corinne",
+   "sarah",
+   19
+  ],
+  [
+   "geralt",
+   "dandelion",
+   19
+  ],
+  [
+   "ciri",
+   "dandelion",
+   19
+  ],
+  [
+   "geralt",
+   "zoltan",
+   20
+  ],
+  [
+   "geralt",
+   "priscilla",
+   20
+  ],
+  [
+   "dandelion",
+   "zoltan",
+   20
+  ],
+  [
+   "dandelion",
+   "priscilla",
+   20
+  ],
+  [
+   "zoltan",
+   "priscilla",
+   20
+  ],
+  [
+   "geralt",
+   "dijkstra",
+   21
+  ],
+  [
+   "geralt",
+   "junior",
+   21
+  ],
+  [
+   "geralt",
+   "cleaver",
+   21
+  ],
+  [
+   "geralt",
+   "roche",
+   21
+  ],
+  [
+   "geralt",
+   "radovid",
+   21
+  ],
+  [
+   "dijkstra",
+   "junior",
+   21
+  ],
+  [
+   "cleaver",
+   "junior",
+   21
+  ],
+  [
+   "dijkstra",
+   "cleaver",
+   21
+  ],
+  [
+   "dijkstra",
+   "king-of-beggars",
+   21
+  ],
+  [
+   "cleaver",
+   "king-of-beggars",
+   21
+  ],
+  [
+   "king-of-beggars",
+   "junior",
+   21
+  ],
+  [
+   "radovid",
+   "junior",
+   21
+  ],
+  [
+   "roche",
+   "radovid",
+   21
+  ],
+  [
+   "ciri",
+   "junior",
+   22
+  ],
+  [
+   "ciri",
+   "dudu",
+   22
+  ],
+  [
+   "junior",
+   "dudu",
+   22
+  ],
+  [
+   "dandelion",
+   "dudu",
+   22
+  ],
+  [
+   "radovid",
+   "philippa",
+   23
+  ],
+  [
+   "geralt",
+   "philippa",
+   23
+  ],
+  [
+   "geralt",
+   "menge",
+   24
+  ],
+  [
+   "dandelion",
+   "dijkstra",
+   24
+  ],
+  [
+   "dandelion",
+   "menge",
+   24
+  ],
+  [
+   "dijkstra",
+   "menge",
+   24
+  ],
+  [
+   "triss",
+   "dijkstra",
+   24
+  ],
+  [
+   "geralt",
+   "dudu",
+   25
+  ],
+  [
+   "priscilla",
+   "dudu",
+   25
+  ],
+  [
+   "geralt",
+   "crach",
+   29
+  ],
+  [
+   "yennefer",
+   "crach",
+   29
+  ],
+  [
+   "geralt",
+   "ermion",
+   29
+  ],
+  [
+   "yennefer",
+   "ermion",
+   29
+  ],
+  [
+   "crach",
+   "ermion",
+   29
+  ],
+  [
+   "crach",
+   "cerys",
+   29
+  ],
+  [
+   "crach",
+   "hjalmar",
+   29
+  ],
+  [
+   "cerys",
+   "hjalmar",
+   29
+  ],
+  [
+   "geralt",
+   "skjall",
+   32
+  ],
+  [
+   "yennefer",
+   "skjall",
+   32
+  ],
+  [
+   "geralt",
+   "morkvarg",
+   32
+  ],
+  [
+   "ciri",
+   "skjall",
+   33
+  ],
+  [
+   "ciri",
+   "astrid",
+   33
+  ],
+  [
+   "skjall",
+   "astrid",
+   33
+  ],
+  [
+   "geralt",
+   "avallach",
+   35
+  ],
+  [
+   "yennefer",
+   "avallach",
+   35
+  ],
+  [
+   "geralt",
+   "eskel",
+   35
+  ],
+  [
+   "geralt",
+   "lambert",
+   35
+  ],
+  [
+   "eskel",
+   "lambert",
+   35
+  ],
+  [
+   "vesemir",
+   "eskel",
+   35
+  ],
+  [
+   "vesemir",
+   "lambert",
+   35
+  ],
+  [
+   "yennefer",
+   "eskel",
+   35
+  ],
+  [
+   "yennefer",
+   "lambert",
+   35
+  ],
+  [
+   "ciri",
+   "avallach",
+   40
+  ],
+  [
+   "eredin",
+   "avallach",
+   40
+  ],
+  [
+   "vesemir",
+   "avallach",
+   40
+  ],
+  [
+   "eskel",
+   "avallach",
+   40
+  ],
+  [
+   "lambert",
+   "avallach",
+   40
+  ],
+  [
+   "roche",
+   "ves",
+   42
+  ],
+  [
+   "geralt",
+   "ves",
+   42
+  ],
+  [
+   "geralt",
+   "hjalmar",
+   43
+  ],
+  [
+   "geralt",
+   "imlerith",
+   46
+  ],
+  [
+   "geralt",
+   "caranthir",
+   46
+  ],
+  [
+   "eredin",
+   "imlerith",
+   46
+  ],
+  [
+   "eredin",
+   "caranthir",
+   46
+  ],
+  [
+   "imlerith",
+   "caranthir",
+   46
+  ],
+  [
+   "imlerith",
+   "vesemir",
+   46
+  ],
+  [
+   "ciri",
+   "imlerith",
+   46
+  ],
+  [
+   "ciri",
+   "caranthir",
+   46
+  ],
+  [
+   "eskel",
+   "caranthir",
+   46
+  ],
+  [
+   "geralt",
+   "eredin",
+   46
+  ],
+  [
+   "triss",
+   "philippa",
+   50
+  ],
+  [
+   "dijkstra",
+   "philippa",
+   50
+  ],
+  [
+   "geralt",
+   "margarita",
+   51
+  ],
+  [
+   "yennefer",
+   "margarita",
+   51
+  ],
+  [
+   "radovid",
+   "margarita",
+   51
+  ],
+  [
+   "geralt",
+   "geels",
+   53
+  ],
+  [
+   "avallach",
+   "geels",
+   53
+  ],
+  [
+   "geels",
+   "eredin",
+   53
+  ],
+  [
+   "geels",
+   "auberon",
+   53
+  ],
+  [
+   "eredin",
+   "auberon",
+   53
+  ],
+  [
+   "yennefer",
+   "philippa",
+   57
+  ],
+  [
+   "geralt",
+   "fringilla",
+   58
+  ],
+  [
+   "yennefer",
+   "fringilla",
+   58
+  ],
+  [
+   "emhyr",
+   "fringilla",
+   58
+  ],
+  [
+   "ciri",
+   "lara-dorren",
+   59
+  ],
+  [
+   "avallach",
+   "lara-dorren",
+   59
+  ],
+  [
+   "crach",
+   "eredin",
+   61
+  ]
+ ],
+ "couples": [
+  [
+   "baron",
+   "anna",
+   9
+  ],
+  [
+   "dandelion",
+   "priscilla",
+   20
+  ]
+ ],
+ "kids": [
+  [
+   "emhyr",
+   "ciri",
+   4
+  ],
+  [
+   "baron",
+   "tamara",
+   9
+  ],
+  [
+   "anna",
+   "tamara",
+   9
+  ],
+  [
+   "crach",
+   "cerys",
+   29
+  ],
+  [
+   "crach",
+   "hjalmar",
+   29
+  ]
+ ]
+}

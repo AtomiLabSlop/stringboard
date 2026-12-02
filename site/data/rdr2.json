@@ -1,0 +1,2711 @@
+{
+ "id": "rdr2",
+ "title": "Red Dead Redemption 2",
+ "type": "game",
+ "background": "assets/bg/rdr2.webp",
+ "unit": "Chapter",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1,
+   "title": "Colter",
+   "text": "The Van der Linde gang shelters in an abandoned mining settlement after a disastrous robbery in Blackwater. Arthur helps rescue John Marston, encounters the rival O'Driscoll gang and participates in the robbery of a train belonging to Leviticus Cornwall.",
+   "kw": [
+    "Colter",
+    "Blackwater",
+    "Arthur Morgan",
+    "Dutch",
+    "O'Driscolls",
+    "Cornwall",
+    "Snowstorm"
+   ]
+  },
+  {
+   "ch": 2,
+   "title": "Horseshoe Overlook",
+   "text": "The gang establishes a camp near Valentine and attempts to rebuild its finances through robberies and debt collection. Arthur encounters Pinkerton agents, while Cornwall begins actively pursuing the gang.",
+   "kw": [
+    "Valentine",
+    "Horseshoe Overlook",
+    "Pinkertons",
+    "Thomas Downes",
+    "Sean",
+    "Cornwall",
+    "Strawberry"
+   ]
+  },
+  {
+   "ch": 3,
+   "title": "Clemens Point",
+   "text": "Dutch attempts to profit from the rivalry between the Gray and Braithwaite families near Rhodes. The scheme collapses when Sean is killed and Jack is abducted, forcing the gang to confront the Braithwaites and relocate.",
+   "kw": [
+    "Rhodes",
+    "Grays",
+    "Braithwaites",
+    "Jack",
+    "Sean",
+    "Clemens Point",
+    "Shady Belle"
+   ]
+  },
+  {
+   "ch": 4,
+   "title": "Saint Denis",
+   "text": "The gang recovers Jack from Angelo Bronte and pursues increasingly dangerous opportunities in Saint Denis. Dutch kills Bronte, but a subsequent bank robbery ends with Hosea and Lenny dead, John captured and several gang members escaping aboard a ship.",
+   "kw": [
+    "Saint Denis",
+    "Angelo Bronte",
+    "Shady Belle",
+    "Hosea",
+    "Lenny",
+    "Bank robbery",
+    "Pinkertons"
+   ]
+  },
+  {
+   "ch": 5,
+   "title": "Guarma",
+   "text": "Arthur and several gang members become stranded on Guarma, where they assist rebels fighting Alberto Fussar before returning to America. The reunited gang faces another Pinkerton attack, and Molly is killed after claiming responsibility for betraying them.",
+   "kw": [
+    "Guarma",
+    "Fussar",
+    "Hercule Fontaine",
+    "Lakay",
+    "Molly",
+    "Pinkertons",
+    "Beaver Hollow"
+   ]
+  },
+  {
+   "ch": 6,
+   "title": "Beaver Hollow",
+   "text": "Arthur confronts his terminal illness while Dutch becomes increasingly involved in the conflict between the Wapiti people and the government. Micah is exposed as an informant, the gang disintegrates and Arthur dies after attempting to secure an escape for John and his family.",
+   "kw": [
+    "Beaver Hollow",
+    "Tuberculosis",
+    "Wapiti",
+    "Micah",
+    "Dutch",
+    "John",
+    "Betrayal",
+    "Annesburg"
+   ]
+  },
+  {
+   "ch": 7,
+   "title": "Epilogue, Part I: Pronghorn Ranch",
+   "text": "In 1907, John attempts to support Abigail and Jack through legitimate employment under an assumed name. His continued involvement in violence strains his family relationships, but he eventually purchases land at Beecher's Hope.",
+   "kw": [
+    "John Marston",
+    "Jim Milton",
+    "Pronghorn Ranch",
+    "Abigail",
+    "Jack",
+    "Sadie",
+    "Beecher's Hope"
+   ]
+  },
+  {
+   "ch": 8,
+   "title": "Epilogue, Part II: Beecher's Hope",
+   "text": "John builds a home with assistance from Uncle and Charles and reunites with Abigail and Jack. He joins Sadie and Charles in pursuing Micah, culminating in a confrontation on Mount Hagen before returning to his family.",
+   "kw": [
+    "Beecher's Hope",
+    "Charles",
+    "Sadie",
+    "Micah",
+    "Mount Hagen",
+    "Dutch",
+    "Edgar Ross",
+    "Marriage"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "arthur",
+   "n": "Arthur Morgan",
+   "r": "Gang enforcer",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Is a senior member of Dutch's gang."
+    ],
+    [
+     0,
+     "Helps Javier rescue John in the mountains."
+    ],
+    [
+     1,
+     "Collects debts on behalf of Leopold Strauss."
+    ],
+    [
+     1,
+     "Confronts the seriously ill Thomas Downes."
+    ],
+    [
+     3,
+     "Participates in the failed Saint Denis bank robbery."
+    ],
+    [
+     5,
+     "Is diagnosed with tuberculosis."
+    ],
+    [
+     5,
+     "Learns that Micah has been informing the Pinkertons."
+    ],
+    [
+     5,
+     "Dies following the collapse of the gang."
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "dutch",
+   "n": "Dutch van der Linde",
+   "r": "Gang leader",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Leads the Van der Linde gang."
+    ],
+    [
+     0,
+     "Is a longtime enemy of Colm O'Driscoll."
+    ],
+    [
+     1,
+     "Insists that the gang can eventually escape the authorities."
+    ],
+    [
+     2,
+     "Attempts to exploit the Gray-Braithwaite feud."
+    ],
+    [
+     3,
+     "Kills Angelo Bronte."
+    ],
+    [
+     5,
+     "Encourages Eagle Flies to confront the army."
+    ],
+    [
+     5,
+     "Sides with Micah against Arthur and John."
+    ],
+    [
+     7,
+     "Shoots Micah during the Mount Hagen confrontation."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "john",
+   "n": "John Marston",
+   "r": "Gang gunslinger",
+   "a": 0,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     0,
+     "Is rescued after becoming stranded in the mountains."
+    ],
+    [
+     0,
+     "Is Jack's father."
+    ],
+    [
+     2,
+     "Helps search for his abducted son."
+    ],
+    [
+     3,
+     "Is arrested during the Saint Denis bank robbery."
+    ],
+    [
+     5,
+     "Escapes prison with Arthur and Sadie's assistance."
+    ],
+    [
+     5,
+     "Survives the gang's final confrontation."
+    ],
+    [
+     6,
+     "Purchases land at Beecher's Hope."
+    ],
+    [
+     7,
+     "Kills Micah and returns to his family."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     6,
+     "Jim Milton"
+    ]
+   ]
+  },
+  {
+   "id": "hosea",
+   "n": "Hosea Matthews",
+   "r": "Gang strategist",
+   "a": 0,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     0,
+     "Is Dutch's longtime partner and adviser."
+    ],
+    [
+     0,
+     "Helps guide the gang following the Blackwater robbery."
+    ],
+    [
+     1,
+     "Investigates opportunities involving the Emerald Ranch fence."
+    ],
+    [
+     2,
+     "Develops schemes involving the Braithwaite family."
+    ],
+    [
+     3,
+     "Helps organize the Saint Denis bank robbery."
+    ],
+    [
+     3,
+     "Is executed by Agent Milton."
+    ]
+   ],
+   "main": true,
+   "dead": 3
+  },
+  {
+   "id": "micah",
+   "n": "Micah Bell",
+   "r": "Gang gunslinger",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Rides with Dutch and Arthur during their search for supplies."
+    ],
+    [
+     0,
+     "Encounters Sadie Adler at her family ranch."
+    ],
+    [
+     1,
+     "Is imprisoned in Strawberry and freed by Arthur."
+    ],
+    [
+     4,
+     "Survives the shipwreck and returns from Guarma."
+    ],
+    [
+     5,
+     "Becomes one of Dutch's closest advisers."
+    ],
+    [
+     5,
+     "Is identified by Milton as a Pinkerton informant recruited after Guarma."
+    ],
+    [
+     5,
+     "Turns against Arthur and John."
+    ],
+    [
+     7,
+     "Is killed during a confrontation with Dutch and John."
+    ]
+   ],
+   "main": true,
+   "dead": 7
+  },
+  {
+   "id": "sadie",
+   "n": "Sadie Adler",
+   "r": "Rancher's wife",
+   "a": 0,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     0,
+     "Is discovered hiding at the Adler ranch."
+    ],
+    [
+     0,
+     "Her husband was killed by the O'Driscolls."
+    ],
+    [
+     2,
+     "Begins taking an active role in armed operations."
+    ],
+    [
+     4,
+     "Helps protect the gang members left in America."
+    ],
+    [
+     5,
+     "Assists Arthur in rescuing John and Abigail."
+    ],
+    [
+     6,
+     "Works as a bounty hunter."
+    ],
+    [
+     7,
+     "Helps John locate Micah on Mount Hagen."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "charles",
+   "n": "Charles Smith",
+   "r": "Gang hunter",
+   "a": 0,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     0,
+     "Is a member of the Van der Linde gang."
+    ],
+    [
+     0,
+     "Teaches Arthur hunting techniques in the mountains."
+    ],
+    [
+     1,
+     "Participates in the operation to rescue Sean."
+    ],
+    [
+     4,
+     "Helps Arthur investigate Beaver Hollow."
+    ],
+    [
+     5,
+     "Supports Rains Fall and the Wapiti people."
+    ],
+    [
+     5,
+     "Leaves to assist the displaced Wapiti community."
+    ],
+    [
+     7,
+     "Reveals that he buried Arthur and Susan."
+    ],
+    [
+     7,
+     "Helps John build his home and confront Micah."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "abigail",
+   "n": "Abigail Roberts",
+   "r": "Gang member",
+   "a": 0,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     0,
+     "Is Jack Marston's mother."
+    ],
+    [
+     0,
+     "Asks Arthur to help find John."
+    ],
+    [
+     2,
+     "Becomes distressed when Jack disappears."
+    ],
+    [
+     3,
+     "Is reunited with Jack."
+    ],
+    [
+     5,
+     "Is captured by the Pinkertons."
+    ],
+    [
+     5,
+     "Kills Agent Milton while escaping captivity."
+    ],
+    [
+     6,
+     "Leaves John because of his continued involvement in violence."
+    ],
+    [
+     7,
+     "Returns to John and marries him."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     7,
+     "Abigail Marston"
+    ]
+   ]
+  },
+  {
+   "id": "jack",
+   "n": "Jack Marston",
+   "r": "Gang member's child",
+   "a": 0,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     0,
+     "Is the son of John and Abigail."
+    ],
+    [
+     1,
+     "Goes fishing with Arthur near the gang's camp."
+    ],
+    [
+     1,
+     "Is present when Arthur encounters the Pinkertons."
+    ],
+    [
+     2,
+     "Is abducted by the Braithwaites."
+    ],
+    [
+     3,
+     "Is returned to his family by Angelo Bronte."
+    ],
+    [
+     5,
+     "Escapes the gang's collapse with Abigail and Tilly."
+    ],
+    [
+     6,
+     "Lives with his parents under an assumed family identity."
+    ],
+    [
+     7,
+     "Settles with his family at Beecher's Hope."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bill",
+   "n": "Bill Williamson",
+   "r": "Gang gunslinger",
+   "a": 0,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     0,
+     "Is a member of Dutch's gang."
+    ],
+    [
+     0,
+     "Helps prepare the explosives for Cornwall's train robbery."
+    ],
+    [
+     1,
+     "Becomes involved in a saloon brawl in Valentine."
+    ],
+    [
+     2,
+     "Helps rob the Valentine bank."
+    ],
+    [
+     4,
+     "Survives the shipwreck and Guarma conflict."
+    ],
+    [
+     5,
+     "Sides with Dutch during the gang's final division."
+    ],
+    [
+     5,
+     "Escapes the confrontation at Beaver Hollow."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "javier",
+   "n": "Javier Escuella",
+   "r": "Gang gunslinger",
+   "a": 0,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     0,
+     "Helps Arthur search for John."
+    ],
+    [
+     1,
+     "Participates in the rescue of Sean."
+    ],
+    [
+     2,
+     "Helps steal horses from the Braithwaites."
+    ],
+    [
+     4,
+     "Is captured by Fussar's forces on Guarma."
+    ],
+    [
+     4,
+     "Is rescued by Arthur and Dutch."
+    ],
+    [
+     5,
+     "Remains loyal to Dutch during the gang's division."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "lenny",
+   "n": "Lenny Summers",
+   "r": "Gang gunslinger",
+   "a": 0,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     0,
+     "Participates in the robbery of Cornwall's train."
+    ],
+    [
+     1,
+     "Reports that Micah has been arrested in Strawberry."
+    ],
+    [
+     1,
+     "Spends an evening drinking with Arthur in Valentine."
+    ],
+    [
+     2,
+     "Helps Arthur attack a Lemoyne Raiders position."
+    ],
+    [
+     3,
+     "Participates in the Saint Denis bank robbery."
+    ],
+    [
+     3,
+     "Is killed while escaping across the rooftops."
+    ]
+   ],
+   "main": true,
+   "dead": 3
+  },
+  {
+   "id": "sean",
+   "n": "Sean MacGuire",
+   "r": "Gang gunslinger",
+   "a": 1,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     1,
+     "Was captured following the Blackwater robbery."
+    ],
+    [
+     1,
+     "Is rescued from bounty hunters near Blackwater."
+    ],
+    [
+     1,
+     "Returns to the gang at Horseshoe Overlook."
+    ],
+    [
+     2,
+     "Helps Arthur burn the Gray family's tobacco fields."
+    ],
+    [
+     2,
+     "Is killed in an ambush in Rhodes."
+    ]
+   ],
+   "dead": 2
+  },
+  {
+   "id": "susan",
+   "n": "Susan Grimshaw",
+   "r": "Camp supervisor",
+   "a": 0,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     0,
+     "Helps organize the gang's camp."
+    ],
+    [
+     1,
+     "Enforces responsibilities among camp members."
+    ],
+    [
+     3,
+     "Helps Arthur rescue Tilly from the Foreman brothers."
+    ],
+    [
+     4,
+     "Kills Molly after her confession of betrayal."
+    ],
+    [
+     5,
+     "Supports Arthur during the final confrontation with Micah."
+    ],
+    [
+     5,
+     "Is shot by Micah."
+    ]
+   ],
+   "dead": 5
+  },
+  {
+   "id": "molly",
+   "n": "Molly O'Shea",
+   "r": "Gang member",
+   "a": 0,
+   "x": -390,
+   "y": 802,
+   "f": [
+    [
+     0,
+     "Is Dutch's romantic partner."
+    ],
+    [
+     2,
+     "Becomes increasingly dissatisfied with Dutch's treatment of her."
+    ],
+    [
+     3,
+     "Remains with the gang at Shady Belle."
+    ],
+    [
+     4,
+     "Claims to have informed the authorities about the gang."
+    ],
+    [
+     4,
+     "Is killed by Susan Grimshaw."
+    ],
+    [
+     5,
+     "Is cleared of informing when Milton reveals that she never provided information."
+    ]
+   ],
+   "dead": 4
+  },
+  {
+   "id": "uncle",
+   "n": "Uncle",
+   "r": "Gang member",
+   "a": 0,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     0,
+     "Travels with the Van der Linde gang."
+    ],
+    [
+     1,
+     "Accompanies Arthur and several women to Valentine."
+    ],
+    [
+     1,
+     "Frequently avoids camp responsibilities."
+    ],
+    [
+     5,
+     "Leaves the gang before its final confrontation."
+    ],
+    [
+     6,
+     "Reunites with John in Blackwater."
+    ],
+    [
+     7,
+     "Helps establish Beecher's Hope."
+    ],
+    [
+     7,
+     "Is rescued from the Skinner Brothers by John and Charles."
+    ]
+   ]
+  },
+  {
+   "id": "pearson",
+   "n": "Simon Pearson",
+   "r": "Camp cook",
+   "a": 0,
+   "x": 831,
+   "y": -373,
+   "f": [
+    [
+     0,
+     "Prepares food for the gang."
+    ],
+    [
+     0,
+     "Has previously served in the navy."
+    ],
+    [
+     1,
+     "Manages food and material donations at camp."
+    ],
+    [
+     2,
+     "Accompanies Sadie and Arthur on a supply trip."
+    ],
+    [
+     5,
+     "Leaves the gang as its situation deteriorates."
+    ],
+    [
+     7,
+     "Is shown operating a general store in Rhodes."
+    ]
+   ]
+  },
+  {
+   "id": "strauss",
+   "n": "Leopold Strauss",
+   "r": "Gang moneylender",
+   "a": 0,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     0,
+     "Travels with the Van der Linde gang."
+    ],
+    [
+     1,
+     "Operates a moneylending business for the gang."
+    ],
+    [
+     1,
+     "Sends Arthur to collect money from Thomas Downes."
+    ],
+    [
+     2,
+     "Continues pursuing the Downes family's outstanding debt."
+    ],
+    [
+     7,
+     "Is revealed to have died in government custody without betraying the gang."
+    ]
+   ],
+   "dead": 7
+  },
+  {
+   "id": "karen",
+   "n": "Karen Jones",
+   "r": "Gang con artist",
+   "a": 0,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     0,
+     "Is a member of the Van der Linde gang."
+    ],
+    [
+     1,
+     "Investigates potential robbery targets in Valentine."
+    ],
+    [
+     2,
+     "Helps distract bank employees during the Valentine robbery."
+    ],
+    [
+     2,
+     "Is affected by Sean's death."
+    ],
+    [
+     5,
+     "Develops increasingly severe problems with alcohol."
+    ],
+    [
+     5,
+     "Disappears from the gang before its final confrontation."
+    ]
+   ]
+  },
+  {
+   "id": "tilly",
+   "n": "Tilly Jackson",
+   "r": "Gang member",
+   "a": 0,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     0,
+     "Travels with Dutch's gang."
+    ],
+    [
+     1,
+     "Accompanies Arthur and the others to Valentine."
+    ],
+    [
+     1,
+     "Is confronted by a man connected to her former gang."
+    ],
+    [
+     3,
+     "Is abducted by Anthony Foreman and subsequently rescued."
+    ],
+    [
+     5,
+     "Helps protect Jack while Abigail is held captive."
+    ],
+    [
+     7,
+     "Is shown living with her own family."
+    ]
+   ]
+  },
+  {
+   "id": "mary-beth",
+   "n": "Mary-Beth Gaskill",
+   "r": "Gang pickpocket",
+   "a": 0,
+   "x": 865,
+   "y": 1212,
+   "f": [
+    [
+     0,
+     "Is a member of Dutch's gang."
+    ],
+    [
+     1,
+     "Joins the gang's reconnaissance trip to Valentine."
+    ],
+    [
+     1,
+     "Enjoys reading and writing."
+    ],
+    [
+     3,
+     "Discovers Kieran's body as the O'Driscolls attack camp."
+    ],
+    [
+     5,
+     "Leaves the gang before its final collapse."
+    ],
+    [
+     7,
+     "Has become a writer."
+    ]
+   ]
+  },
+  {
+   "id": "swanson",
+   "n": "Orville Swanson",
+   "r": "Reverend",
+   "a": 0,
+   "x": 1350,
+   "y": 942,
+   "f": [
+    [
+     0,
+     "Travels with the Van der Linde gang."
+    ],
+    [
+     1,
+     "Struggles with substance abuse."
+    ],
+    [
+     1,
+     "Is rescued by Arthur from an approaching train."
+    ],
+    [
+     5,
+     "Leaves the gang before its final collapse."
+    ],
+    [
+     7,
+     "Is revealed through a newspaper to have returned to religious service."
+    ]
+   ]
+  },
+  {
+   "id": "trelawny",
+   "n": "Josiah Trelawny",
+   "r": "Gang associate",
+   "a": 1,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     1,
+     "Provides information about Sean's captivity."
+    ],
+    [
+     1,
+     "Works with Dutch's gang without permanently residing at camp."
+    ],
+    [
+     2,
+     "Provides information about profitable stagecoach robberies."
+    ],
+    [
+     2,
+     "Is captured by bounty hunters and rescued by Arthur and Charles."
+    ],
+    [
+     3,
+     "Organizes a robbery aboard a gambling riverboat."
+    ],
+    [
+     5,
+     "Departs before the gang's final confrontation."
+    ]
+   ]
+  },
+  {
+   "id": "kieran",
+   "n": "Kieran Duffy",
+   "r": "O'Driscoll captive",
+   "a": 0,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     0,
+     "Is captured by Arthur following an attack on an O'Driscoll camp."
+    ],
+    [
+     0,
+     "Has been associated with Colm O'Driscoll's gang."
+    ],
+    [
+     1,
+     "Provides information about an O'Driscoll hideout."
+    ],
+    [
+     1,
+     "Saves Arthur's life during the attack on Six Point Cabin."
+    ],
+    [
+     1,
+     "Is permitted to remain with Dutch's gang."
+    ],
+    [
+     3,
+     "Is captured and killed by the O'Driscolls."
+    ]
+   ],
+   "dead": 3
+  },
+  {
+   "id": "davey",
+   "n": "Davey Callander",
+   "r": "Wounded gang member",
+   "a": 0,
+   "x": -578,
+   "y": 533,
+   "f": [
+    [
+     0,
+     "Was wounded during the Blackwater disaster."
+    ],
+    [
+     0,
+     "Is transported to Colter with the fleeing gang."
+    ],
+    [
+     0,
+     "Dies shortly after the gang reaches shelter."
+    ]
+   ],
+   "dead": 0
+  },
+  {
+   "id": "col",
+   "n": "Colm O'Driscoll",
+   "r": "Rival gang leader",
+   "a": 0,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     0,
+     "Leads the O'Driscoll gang."
+    ],
+    [
+     0,
+     "Has a longstanding feud with Dutch."
+    ],
+    [
+     0,
+     "His gang is responsible for attacking the Adler ranch."
+    ],
+    [
+     2,
+     "Uses a supposed peace meeting to capture Arthur."
+    ],
+    [
+     3,
+     "His gang attacks the camp at Shady Belle."
+    ],
+    [
+     5,
+     "Is executed by hanging in Saint Denis."
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "cornwall",
+   "n": "Leviticus Cornwall",
+   "r": "Industrial magnate",
+   "a": 1,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     1,
+     "Owns the train robbed by Dutch's gang in the mountains."
+    ],
+    [
+     1,
+     "Confronts Dutch in Valentine over the robbery."
+    ],
+    [
+     1,
+     "Employs investigators pursuing the gang."
+    ],
+    [
+     3,
+     "Has business interests connected to oil production."
+    ],
+    [
+     5,
+     "Meets Pinkerton agents in Annesburg."
+    ],
+    [
+     5,
+     "Is shot and killed by Dutch."
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "milton",
+   "n": "Andrew Milton",
+   "r": "Pinkerton agent",
+   "a": 1,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     1,
+     "Investigates the Van der Linde gang."
+    ],
+    [
+     1,
+     "Approaches Arthur while he is fishing with Jack."
+    ],
+    [
+     1,
+     "Offers Arthur an opportunity to surrender Dutch."
+    ],
+    [
+     2,
+     "Confronts the gang at Clemens Point."
+    ],
+    [
+     3,
+     "Kills Hosea during the Saint Denis bank robbery."
+    ],
+    [
+     5,
+     "Reveals that Micah has been providing information."
+    ],
+    [
+     5,
+     "Is killed by Abigail."
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "ross",
+   "n": "Edgar Ross",
+   "r": "Pinkerton agent",
+   "a": 1,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     1,
+     "Works alongside Agent Milton."
+    ],
+    [
+     1,
+     "Accompanies Milton during his encounter with Arthur and Jack."
+    ],
+    [
+     2,
+     "Participates in the confrontation at Clemens Point."
+    ],
+    [
+     5,
+     "Participates in the pursuit of the remaining gang members."
+    ],
+    [
+     7,
+     "Investigates Micah's death with Archer Fordham."
+    ],
+    [
+     7,
+     "Locates Beecher's Hope."
+    ]
+   ]
+  },
+  {
+   "id": "mary",
+   "n": "Mary Linton",
+   "r": "Arthur's former partner",
+   "a": 1,
+   "x": -434,
+   "y": 50,
+   "f": [
+    [
+     1,
+     "Previously had a romantic relationship with Arthur."
+    ],
+    [
+     1,
+     "Asks Arthur to help her brother Jamie."
+    ],
+    [
+     1,
+     "Her family disapproves of Arthur's criminal lifestyle."
+    ],
+    [
+     3,
+     "Attempts to reconnect with Arthur in Saint Denis."
+    ],
+    [
+     3,
+     "Asks Arthur for assistance with her father."
+    ],
+    [
+     5,
+     "Ends her hopes of a future with Arthur and returns his ring."
+    ],
+    [
+     7,
+     "Visits Arthur's grave."
+    ]
+   ]
+  },
+  {
+   "id": "jamie",
+   "n": "Jamie Gillis",
+   "r": "Mary's brother",
+   "a": 1,
+   "x": 1468,
+   "y": 162,
+   "f": [
+    [
+     1,
+     "Is Mary Linton's younger brother."
+    ],
+    [
+     1,
+     "Has joined a religious movement called the Chelonians."
+    ],
+    [
+     1,
+     "Attempts to flee from Arthur."
+    ],
+    [
+     1,
+     "Is persuaded by Arthur to return to Mary."
+    ]
+   ]
+  },
+  {
+   "id": "thomas-downes",
+   "n": "Thomas Downes",
+   "r": "Indebted farmer",
+   "a": 1,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     1,
+     "Collects money for charitable causes in Valentine."
+    ],
+    [
+     1,
+     "Intervenes during Arthur's fight with Tommy."
+    ],
+    [
+     1,
+     "Owes money to Leopold Strauss."
+    ],
+    [
+     1,
+     "Is seriously ill when Arthur visits his farm."
+    ],
+    [
+     1,
+     "Coughs blood onto Arthur during their confrontation."
+    ],
+    [
+     2,
+     "Is confirmed to have died."
+    ],
+    [
+     5,
+     "Is identified by Arthur as the likely source of his tuberculosis."
+    ]
+   ],
+   "dead": 2
+  },
+  {
+   "id": "edith-downes",
+   "n": "Edith Downes",
+   "r": "Farmer's wife",
+   "a": 1,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     1,
+     "Is married to Thomas Downes."
+    ],
+    [
+     1,
+     "Witnesses Arthur's confrontation with her husband."
+    ],
+    [
+     2,
+     "Is left responsible for her husband's debt after his death."
+    ],
+    [
+     3,
+     "Encounters Arthur again in Saint Denis."
+    ],
+    [
+     7,
+     "Is shown leaving with her son for a new life."
+    ]
+   ]
+  },
+  {
+   "id": "archie-downes",
+   "n": "Archie Downes",
+   "r": "Farmer's son",
+   "a": 1,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     1,
+     "Is the son of Thomas and Edith Downes."
+    ],
+    [
+     2,
+     "Faces Arthur during the collection of his deceased father's debt."
+    ],
+    [
+     7,
+     "Is shown departing alongside his mother."
+    ]
+   ]
+  },
+  {
+   "id": "catherine",
+   "n": "Catherine Braithwaite",
+   "r": "Braithwaite matriarch",
+   "a": 2,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     2,
+     "Leads the Braithwaite family."
+    ],
+    [
+     2,
+     "Maintains a longstanding rivalry with the Gray family."
+    ],
+    [
+     2,
+     "Employs Hosea and other gang members in schemes against the Grays."
+    ],
+    [
+     2,
+     "Is involved in Jack Marston's abduction."
+    ],
+    [
+     2,
+     "Reveals that Jack has been sent to Angelo Bronte."
+    ],
+    [
+     2,
+     "Dies after returning to her burning mansion."
+    ]
+   ],
+   "dead": 2
+  },
+  {
+   "id": "leigh-gray",
+   "n": "Leigh Gray",
+   "r": "Rhodes sheriff",
+   "a": 2,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     2,
+     "Serves as the sheriff of Rhodes."
+    ],
+    [
+     2,
+     "Belongs to the Gray family."
+    ],
+    [
+     2,
+     "Temporarily deputizes members of Dutch's gang."
+    ],
+    [
+     2,
+     "Turns against the gang during the Rhodes ambush."
+    ],
+    [
+     2,
+     "Is killed during the confrontation."
+    ]
+   ],
+   "dead": 2
+  },
+  {
+   "id": "beau",
+   "n": "Beau Gray",
+   "r": "Gray family member",
+   "a": 2,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     2,
+     "Belongs to the Gray family."
+    ],
+    [
+     2,
+     "Is in love with Penelope Braithwaite."
+    ],
+    [
+     2,
+     "Employs Arthur to deliver correspondence to Penelope."
+    ],
+    [
+     2,
+     "Opposes the feud separating their families."
+    ]
+   ]
+  },
+  {
+   "id": "penelope",
+   "n": "Penelope Braithwaite",
+   "r": "Braithwaite family member",
+   "a": 2,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     2,
+     "Belongs to the Braithwaite family."
+    ],
+    [
+     2,
+     "Maintains a secret relationship with Beau Gray."
+    ],
+    [
+     2,
+     "Receives a letter from Beau through Arthur."
+    ],
+    [
+     2,
+     "Supports the women's suffrage movement."
+    ]
+   ]
+  },
+  {
+   "id": "bronte",
+   "n": "Angelo Bronte",
+   "r": "Crime boss",
+   "a": 3,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     3,
+     "Controls a criminal organization in Saint Denis."
+    ],
+    [
+     3,
+     "Has taken custody of Jack Marston."
+    ],
+    [
+     3,
+     "Returns Jack after the gang performs a favor for him."
+    ],
+    [
+     3,
+     "Introduces Dutch to influential Saint Denis figures."
+    ],
+    [
+     3,
+     "Provides information that leads the gang into a failed trolley station robbery."
+    ],
+    [
+     3,
+     "Is captured during an attack on his mansion."
+    ],
+    [
+     3,
+     "Is drowned by Dutch."
+    ]
+   ],
+   "main": true,
+   "dead": 3
+  },
+  {
+   "id": "lemieux",
+   "n": "Henri Lemieux",
+   "r": "Saint Denis mayor",
+   "a": 3,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     3,
+     "Serves as mayor of Saint Denis."
+    ],
+    [
+     3,
+     "Hosts a gathering attended by wealthy and influential residents."
+    ],
+    [
+     3,
+     "Meets Arthur during the gathering."
+    ],
+    [
+     3,
+     "Is acquainted with Angelo Bronte and Alberto Fussar."
+    ]
+   ]
+  },
+  {
+   "id": "anthony-foreman",
+   "n": "Anthony Foreman",
+   "r": "Gang leader",
+   "a": 3,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     3,
+     "Leads the Foreman brothers."
+    ],
+    [
+     3,
+     "Was associated with Tilly before she joined Dutch's gang."
+    ],
+    [
+     3,
+     "Is responsible for abducting Tilly."
+    ],
+    [
+     3,
+     "Is captured by Arthur during Tilly's rescue."
+    ]
+   ]
+  },
+  {
+   "id": "rains-fall",
+   "n": "Rains Fall",
+   "r": "Wapiti chief",
+   "a": 3,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     3,
+     "Leads the Wapiti people."
+    ],
+    [
+     3,
+     "Is Eagle Flies' father."
+    ],
+    [
+     3,
+     "Seeks help obtaining evidence of plans to dispossess his people."
+    ],
+    [
+     5,
+     "Attempts to avoid a military confrontation."
+    ],
+    [
+     5,
+     "Opposes Dutch's encouragement of armed resistance."
+    ],
+    [
+     5,
+     "Witnesses the death of his son."
+    ],
+    [
+     7,
+     "Has survived the conflict."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "eagle-flies",
+   "n": "Eagle Flies",
+   "r": "Wapiti warrior",
+   "a": 3,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     3,
+     "Is the son of Rains Fall."
+    ],
+    [
+     3,
+     "Assists Arthur in obtaining documents from Cornwall's oil refinery."
+    ],
+    [
+     5,
+     "Supports armed resistance against the government."
+    ],
+    [
+     5,
+     "Becomes involved in Dutch's plans against the army."
+    ],
+    [
+     5,
+     "Is captured and subsequently rescued."
+    ],
+    [
+     5,
+     "Is mortally wounded while saving Arthur."
+    ],
+    [
+     5,
+     "Dies after being brought back to his father."
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "fussar",
+   "n": "Alberto Fussar",
+   "r": "Plantation owner",
+   "a": 3,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     3,
+     "Attends the mayor's gathering in Saint Denis."
+    ],
+    [
+     4,
+     "Controls plantations and military forces on Guarma."
+    ],
+    [
+     4,
+     "Uses forced labor on his plantations."
+    ],
+    [
+     4,
+     "Holds Javier captive."
+    ],
+    [
+     4,
+     "Attempts to prevent the gang from leaving Guarma."
+    ],
+    [
+     4,
+     "Is killed during the escape operation."
+    ]
+   ],
+   "dead": 4
+  },
+  {
+   "id": "hercule",
+   "n": "Hercule Fontaine",
+   "r": "Rebel ally",
+   "a": 4,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     4,
+     "Supports resistance against Alberto Fussar."
+    ],
+    [
+     4,
+     "Helps Arthur and the gang escape captivity."
+    ],
+    [
+     4,
+     "Assists in defending rebel positions."
+    ],
+    [
+     4,
+     "Helps secure transportation away from Guarma."
+    ]
+   ]
+  },
+  {
+   "id": "levi-simon",
+   "n": "Levi Simon",
+   "r": "Plantation overseer",
+   "a": 4,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     4,
+     "Works for Alberto Fussar on Guarma."
+    ],
+    [
+     4,
+     "Participates in the imprisonment of the stranded gang members."
+    ],
+    [
+     4,
+     "Attempts to prevent the gang's departure."
+    ],
+    [
+     4,
+     "Is killed during the gang's escape."
+    ]
+   ],
+   "dead": 4
+  },
+  {
+   "id": "captain-monroe",
+   "n": "Captain Monroe",
+   "r": "Army officer",
+   "a": 5,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     5,
+     "Is an officer in the United States Army."
+    ],
+    [
+     5,
+     "Attempts to assist the Wapiti people."
+    ],
+    [
+     5,
+     "Opposes the mistreatment of the reservation's inhabitants."
+    ],
+    [
+     5,
+     "Receives assistance from Arthur."
+    ],
+    [
+     5,
+     "Escapes military custody with Arthur's help."
+    ]
+   ]
+  },
+  {
+   "id": "colonel-favours",
+   "n": "Colonel Henry Favours",
+   "r": "Army commander",
+   "a": 5,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     5,
+     "Commands military operations involving the Wapiti reservation."
+    ],
+    [
+     5,
+     "Opposes Rains Fall's efforts to negotiate peacefully."
+    ],
+    [
+     5,
+     "Attempts to prosecute Captain Monroe."
+    ],
+    [
+     5,
+     "Shoots Eagle Flies during the refinery confrontation."
+    ],
+    [
+     5,
+     "Is killed by Arthur."
+    ]
+   ],
+   "dead": 5
+  },
+  {
+   "id": "geddes",
+   "n": "David Geddes",
+   "r": "Ranch owner",
+   "a": 6,
+   "x": -40,
+   "y": 1182,
+   "f": [
+    [
+     6,
+     "Owns Pronghorn Ranch."
+    ],
+    [
+     6,
+     "Employs John under the name Jim Milton."
+    ],
+    [
+     6,
+     "Faces intimidation from the Laramie gang."
+    ],
+    [
+     6,
+     "Appreciates John's assistance in protecting the ranch."
+    ],
+    [
+     6,
+     "Supports John's attempt to obtain a bank loan."
+    ]
+   ]
+  },
+  {
+   "id": "tom-dickens",
+   "n": "Tom Dickens",
+   "r": "Ranch foreman",
+   "a": 6,
+   "x": 264,
+   "y": -453,
+   "f": [
+    [
+     6,
+     "Works at Pronghorn Ranch."
+    ],
+    [
+     6,
+     "Introduces John to his ranch duties."
+    ],
+    [
+     6,
+     "Works under David Geddes."
+    ],
+    [
+     6,
+     "Helps manage the ranch during its conflict with the Laramie gang."
+    ]
+   ]
+  },
+  {
+   "id": "cleet",
+   "n": "Cleet",
+   "r": "Micah's associate",
+   "a": 5,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     5,
+     "Joins the gang through Micah."
+    ],
+    [
+     5,
+     "Participates in the final train robbery."
+    ],
+    [
+     7,
+     "Is located by Sadie in Strawberry."
+    ],
+    [
+     7,
+     "Reveals Micah's location on Mount Hagen."
+    ],
+    [
+     7,
+     "Is killed following his interrogation."
+    ]
+   ],
+   "dead": 7
+  },
+  {
+   "id": "joe",
+   "n": "Joe",
+   "r": "Micah's associate",
+   "a": 5,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     5,
+     "Is recruited into the gang through Micah."
+    ],
+    [
+     5,
+     "Supports Micah during the gang's final operations."
+    ],
+    [
+     7,
+     "Remains associated with Micah's new gang."
+    ],
+    [
+     7,
+     "Is killed by John on Mount Hagen."
+    ]
+   ],
+   "dead": 7
+  },
+  {
+   "id": "fordham",
+   "n": "Archer Fordham",
+   "r": "Government investigator",
+   "a": 7,
+   "x": 1186,
+   "y": -280,
+   "f": [
+    [
+     7,
+     "Works alongside Edgar Ross."
+    ],
+    [
+     7,
+     "Investigates the aftermath of the Mount Hagen confrontation."
+    ],
+    [
+     7,
+     "Participates in the investigation leading to Beecher's Hope."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "arthur",
+   "dutch",
+   0
+  ],
+  [
+   "arthur",
+   "hosea",
+   0
+  ],
+  [
+   "arthur",
+   "john",
+   0
+  ],
+  [
+   "arthur",
+   "micah",
+   0
+  ],
+  [
+   "arthur",
+   "sadie",
+   0
+  ],
+  [
+   "arthur",
+   "charles",
+   0
+  ],
+  [
+   "arthur",
+   "abigail",
+   0
+  ],
+  [
+   "arthur",
+   "bill",
+   0
+  ],
+  [
+   "arthur",
+   "javier",
+   0
+  ],
+  [
+   "arthur",
+   "lenny",
+   0
+  ],
+  [
+   "arthur",
+   "susan",
+   0
+  ],
+  [
+   "arthur",
+   "pearson",
+   0
+  ],
+  [
+   "arthur",
+   "kieran",
+   0
+  ],
+  [
+   "dutch",
+   "hosea",
+   0
+  ],
+  [
+   "dutch",
+   "micah",
+   0
+  ],
+  [
+   "dutch",
+   "john",
+   0
+  ],
+  [
+   "dutch",
+   "molly",
+   0
+  ],
+  [
+   "dutch",
+   "bill",
+   0
+  ],
+  [
+   "dutch",
+   "javier",
+   0
+  ],
+  [
+   "dutch",
+   "susan",
+   0
+  ],
+  [
+   "dutch",
+   "davey",
+   0
+  ],
+  [
+   "dutch",
+   "col",
+   0
+  ],
+  [
+   "john",
+   "abigail",
+   0
+  ],
+  [
+   "john",
+   "jack",
+   0
+  ],
+  [
+   "john",
+   "javier",
+   0
+  ],
+  [
+   "abigail",
+   "jack",
+   0
+  ],
+  [
+   "kieran",
+   "col",
+   0
+  ],
+  [
+   "sadie",
+   "col",
+   0
+  ],
+  [
+   "sadie",
+   "micah",
+   0
+  ],
+  [
+   "arthur",
+   "jack",
+   1
+  ],
+  [
+   "arthur",
+   "sean",
+   1
+  ],
+  [
+   "arthur",
+   "uncle",
+   1
+  ],
+  [
+   "arthur",
+   "strauss",
+   1
+  ],
+  [
+   "arthur",
+   "karen",
+   1
+  ],
+  [
+   "arthur",
+   "tilly",
+   1
+  ],
+  [
+   "arthur",
+   "mary-beth",
+   1
+  ],
+  [
+   "arthur",
+   "swanson",
+   1
+  ],
+  [
+   "arthur",
+   "trelawny",
+   1
+  ],
+  [
+   "arthur",
+   "cornwall",
+   1
+  ],
+  [
+   "arthur",
+   "milton",
+   1
+  ],
+  [
+   "arthur",
+   "ross",
+   1
+  ],
+  [
+   "arthur",
+   "mary",
+   1
+  ],
+  [
+   "arthur",
+   "jamie",
+   1
+  ],
+  [
+   "arthur",
+   "thomas-downes",
+   1
+  ],
+  [
+   "arthur",
+   "edith-downes",
+   1
+  ],
+  [
+   "arthur",
+   "archie-downes",
+   1
+  ],
+  [
+   "dutch",
+   "cornwall",
+   1
+  ],
+  [
+   "dutch",
+   "milton",
+   1
+  ],
+  [
+   "dutch",
+   "trelawny",
+   1
+  ],
+  [
+   "hosea",
+   "strauss",
+   1
+  ],
+  [
+   "john",
+   "sean",
+   1
+  ],
+  [
+   "charles",
+   "sean",
+   1
+  ],
+  [
+   "javier",
+   "sean",
+   1
+  ],
+  [
+   "trelawny",
+   "sean",
+   1
+  ],
+  [
+   "milton",
+   "ross",
+   1
+  ],
+  [
+   "milton",
+   "cornwall",
+   1
+  ],
+  [
+   "mary",
+   "jamie",
+   1
+  ],
+  [
+   "strauss",
+   "thomas-downes",
+   1
+  ],
+  [
+   "thomas-downes",
+   "edith-downes",
+   1
+  ],
+  [
+   "thomas-downes",
+   "archie-downes",
+   1
+  ],
+  [
+   "edith-downes",
+   "archie-downes",
+   1
+  ],
+  [
+   "karen",
+   "sean",
+   1
+  ],
+  [
+   "arthur",
+   "catherine",
+   2
+  ],
+  [
+   "arthur",
+   "leigh-gray",
+   2
+  ],
+  [
+   "arthur",
+   "beau",
+   2
+  ],
+  [
+   "arthur",
+   "penelope",
+   2
+  ],
+  [
+   "arthur",
+   "col",
+   2
+  ],
+  [
+   "dutch",
+   "catherine",
+   2
+  ],
+  [
+   "dutch",
+   "leigh-gray",
+   2
+  ],
+  [
+   "hosea",
+   "catherine",
+   2
+  ],
+  [
+   "catherine",
+   "leigh-gray",
+   2
+  ],
+  [
+   "catherine",
+   "jack",
+   2
+  ],
+  [
+   "catherine",
+   "penelope",
+   2
+  ],
+  [
+   "leigh-gray",
+   "beau",
+   2
+  ],
+  [
+   "leigh-gray",
+   "sean",
+   2
+  ],
+  [
+   "beau",
+   "penelope",
+   2
+  ],
+  [
+   "john",
+   "catherine",
+   2
+  ],
+  [
+   "john",
+   "milton",
+   2
+  ],
+  [
+   "sadie",
+   "pearson",
+   2
+  ],
+  [
+   "bill",
+   "karen",
+   2
+  ],
+  [
+   "bill",
+   "lenny",
+   2
+  ],
+  [
+   "arthur",
+   "bronte",
+   3
+  ],
+  [
+   "arthur",
+   "lemieux",
+   3
+  ],
+  [
+   "arthur",
+   "rains-fall",
+   3
+  ],
+  [
+   "arthur",
+   "eagle-flies",
+   3
+  ],
+  [
+   "dutch",
+   "bronte",
+   3
+  ],
+  [
+   "dutch",
+   "lemieux",
+   3
+  ],
+  [
+   "john",
+   "bronte",
+   3
+  ],
+  [
+   "jack",
+   "bronte",
+   3
+  ],
+  [
+   "bronte",
+   "catherine",
+   3
+  ],
+  [
+   "bronte",
+   "lemieux",
+   3
+  ],
+  [
+   "lemieux",
+   "fussar",
+   3
+  ],
+  [
+   "hosea",
+   "milton",
+   3
+  ],
+  [
+   "susan",
+   "tilly",
+   3
+  ],
+  [
+   "arthur",
+   "anthony-foreman",
+   3
+  ],
+  [
+   "susan",
+   "anthony-foreman",
+   3
+  ],
+  [
+   "tilly",
+   "anthony-foreman",
+   3
+  ],
+  [
+   "mary-beth",
+   "kieran",
+   3
+  ],
+  [
+   "arthur",
+   "fussar",
+   4
+  ],
+  [
+   "arthur",
+   "hercule",
+   4
+  ],
+  [
+   "arthur",
+   "levi-simon",
+   4
+  ],
+  [
+   "dutch",
+   "fussar",
+   4
+  ],
+  [
+   "dutch",
+   "hercule",
+   4
+  ],
+  [
+   "javier",
+   "fussar",
+   4
+  ],
+  [
+   "fussar",
+   "hercule",
+   4
+  ],
+  [
+   "fussar",
+   "levi-simon",
+   4
+  ],
+  [
+   "hercule",
+   "levi-simon",
+   4
+  ],
+  [
+   "susan",
+   "molly",
+   4
+  ],
+  [
+   "arthur",
+   "captain-monroe",
+   5
+  ],
+  [
+   "arthur",
+   "colonel-favours",
+   5
+  ],
+  [
+   "arthur",
+   "cleet",
+   5
+  ],
+  [
+   "arthur",
+   "joe",
+   5
+  ],
+  [
+   "dutch",
+   "rains-fall",
+   5
+  ],
+  [
+   "dutch",
+   "eagle-flies",
+   5
+  ],
+  [
+   "charles",
+   "rains-fall",
+   5
+  ],
+  [
+   "charles",
+   "eagle-flies",
+   5
+  ],
+  [
+   "john",
+   "sadie",
+   5
+  ],
+  [
+   "john",
+   "micah",
+   5
+  ],
+  [
+   "abigail",
+   "sadie",
+   5
+  ],
+  [
+   "abigail",
+   "milton",
+   5
+  ],
+  [
+   "abigail",
+   "tilly",
+   5
+  ],
+  [
+   "tilly",
+   "jack",
+   5
+  ],
+  [
+   "micah",
+   "milton",
+   5
+  ],
+  [
+   "micah",
+   "cleet",
+   5
+  ],
+  [
+   "micah",
+   "joe",
+   5
+  ],
+  [
+   "micah",
+   "susan",
+   5
+  ],
+  [
+   "sadie",
+   "milton",
+   5
+  ],
+  [
+   "rains-fall",
+   "eagle-flies",
+   3
+  ],
+  [
+   "rains-fall",
+   "captain-monroe",
+   5
+  ],
+  [
+   "rains-fall",
+   "colonel-favours",
+   5
+  ],
+  [
+   "eagle-flies",
+   "colonel-favours",
+   5
+  ],
+  [
+   "captain-monroe",
+   "colonel-favours",
+   5
+  ],
+  [
+   "john",
+   "geddes",
+   6
+  ],
+  [
+   "john",
+   "tom-dickens",
+   6
+  ],
+  [
+   "john",
+   "uncle",
+   6
+  ],
+  [
+   "geddes",
+   "tom-dickens",
+   6
+  ],
+  [
+   "john",
+   "charles",
+   7
+  ],
+  [
+   "charles",
+   "uncle",
+   7
+  ],
+  [
+   "charles",
+   "sadie",
+   7
+  ],
+  [
+   "charles",
+   "micah",
+   7
+  ],
+  [
+   "sadie",
+   "micah",
+   7
+  ],
+  [
+   "sadie",
+   "cleet",
+   7
+  ],
+  [
+   "john",
+   "cleet",
+   7
+  ],
+  [
+   "john",
+   "joe",
+   7
+  ],
+  [
+   "ross",
+   "fordham",
+   7
+  ]
+ ],
+ "couples": [
+  [
+   "dutch",
+   "molly",
+   0,
+   4
+  ],
+  [
+   "john",
+   "abigail",
+   0
+  ],
+  [
+   "thomas-downes",
+   "edith-downes",
+   1,
+   2
+  ],
+  [
+   "beau",
+   "penelope",
+   2
+  ]
+ ],
+ "kids": [
+  [
+   "john",
+   "jack",
+   0
+  ],
+  [
+   "abigail",
+   "jack",
+   0
+  ],
+  [
+   "thomas-downes",
+   "archie-downes",
+   1
+  ],
+  [
+   "edith-downes",
+   "archie-downes",
+   1
+  ],
+  [
+   "rains-fall",
+   "eagle-flies",
+   3
+  ]
+ ]
+}

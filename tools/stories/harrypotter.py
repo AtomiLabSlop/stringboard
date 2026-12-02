@@ -1,13 +1,13 @@
 META = {"id": "harrypotter", "title": "Harry Potter (all seven books)", "type": "book", "background": "assets/bg/harrypotter.webp",
         "unit": "Chapter", "partLabel": "Book",
         "parts": [
-            {"n": "1. Philosopher's Stone", "short": "Philosopher's Stone"},
-            {"n": "2. Chamber of Secrets", "short": "Chamber of Secrets"},
-            {"n": "3. Prisoner of Azkaban", "short": "Prisoner of Azkaban"},
-            {"n": "4. Goblet of Fire", "short": "Goblet of Fire"},
-            {"n": "5. Order of the Phoenix", "short": "Order of the Phoenix"},
-            {"n": "6. Half-Blood Prince", "short": "Half-Blood Prince"},
-            {"n": "7. Deathly Hallows", "short": "Deathly Hallows"}]}
+            {"n": "1. Philosopher's Stone", "short": "Philosopher's Stone", "chapters": 17},
+            {"n": "2. Chamber of Secrets", "short": "Chamber of Secrets", "chapters": 18},
+            {"n": "3. Prisoner of Azkaban", "short": "Prisoner of Azkaban", "chapters": 22},
+            {"n": "4. Goblet of Fire", "short": "Goblet of Fire", "chapters": 37},
+            {"n": "5. Order of the Phoenix", "short": "Order of the Phoenix", "chapters": 38},
+            {"n": "6. Half-Blood Prince", "short": "Half-Blood Prince", "chapters": 30},
+            {"n": "7. Deathly Hallows", "short": "Deathly Hallows", "chapters": 36}]}
 
 # positions: book * 1000 + chapter. Chapter numbers are the same in every edition; the epilogue counts as chapter 37 of book 7.
 STEPS = [

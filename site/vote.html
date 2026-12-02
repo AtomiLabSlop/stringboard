@@ -1,21 +1,22 @@
 <!DOCTYPE html>
-<html lang="en" class="sl-theme-dark"><head><meta charset="utf-8"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<html lang="en" class="sl-theme-light"><head><meta charset="utf-8"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vote for the next board · Stringboard</title>
 <meta name="description" content="Vote for the games, TV series, movies and books that should get a spoiler-safe Stringboard next.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/dark.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css">
+<script type="module" src="js/m3.js?v=__V__"></script>
 <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
 <link rel="stylesheet" href="css/common.css?v=__V__">
+<link rel="stylesheet" href="css/m3.css?v=__V__">
 <style>
 .list{display:grid;gap:8px;margin:0;padding:0;list-style:none;align-content:start}
-.row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:8px 8px 8px 14px;border:1px solid var(--line);border-radius:var(--sl-border-radius-medium);position:relative;overflow:hidden;min-height:48px;box-sizing:border-box}
-.row .bar{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--sl-color-primary-600),transparent 82%);transition:width .3s ease-out;pointer-events:none}
+.row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:8px 8px 8px 16px;border:0;background:var(--md-surface-container-lowest);border-radius:12px;position:relative;overflow:hidden;min-height:48px;box-sizing:border-box}
+.row .bar{position:absolute;inset:0 auto 0 0;background:var(--md-primary-container);transition:width .3s ease-out;pointer-events:none}
 .row .name{position:relative;font-size:14px;font-weight:500;min-width:0;overflow-wrap:anywhere}
 .row .act{position:relative;display:flex;gap:10px;align-items:center}
 .row .n{font-size:13px;font-variant-numeric:tabular-nums;color:var(--muted);min-width:2ch;text-align:right}
-.row.mine{border-color:var(--sl-color-primary-600)}
+.row.mine{box-shadow:inset 0 0 0 2px var(--md-primary)}
 .suggest{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end}
 .help{margin:6px 0 0}
 .status{min-height:1.2em;margin:0;font-size:13px;color:var(--muted)}
@@ -25,7 +26,7 @@
 </style>  <script defer src="https://cloud.umami.is/script.js" data-website-id="649aba25-22a0-4c1a-bffc-bd0dc1293fdb"></script>
 </head><body>
 <main>
-<a href="./" aria-label="Back to Stringboard"><img class="logo" src="assets/logo.png" alt="AtomiLabSlop Stringboard" width="1100" height="378"></a>
+<a href="./" aria-label="Back to Stringboard"><div class="hero"><img class="logo" src="assets/logo.png" alt="AtomiLabSlop Stringboard" width="1100" height="378"></div></a>
 <p class="tag"><b>Vote for the next board.</b> Each board is written by hand, chapter by chapter, so it can stay spoiler-free. Vote for the ones you want next, or suggest your own. One vote per title, and you can take it back.</p>
 
 <div class="form card-surface">

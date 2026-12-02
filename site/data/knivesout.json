@@ -1,0 +1,1366 @@
+{
+ "id": "knivesout",
+ "title": "Knives Out: A Benoit Blanc Mystery Collection",
+ "type": "movie",
+ "background": "assets/bg/knivesout.webp",
+ "parts": [
+  {
+   "n": "Knives Out (2019)",
+   "short": "Knives Out"
+  },
+  {
+   "n": "Glass Onion: A Knives Out Mystery (2022)",
+   "short": "Glass Onion"
+  },
+  {
+   "n": "Wake Up Dead Man: A Knives Out Mystery (2025)",
+   "short": "Wake Up Dead Man"
+  }
+ ],
+ "unit": "Minute",
+ "partLabel": "Film",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1012,
+   "title": "The morning after",
+   "text": "A housekeeper discovers Harlan dead in his study. Police begin interviewing the family.",
+   "kw": [
+    "Harlan",
+    "Fran",
+    "mansion",
+    "police",
+    "birthday"
+   ]
+  },
+  {
+   "ch": 1034,
+   "title": "Family interviews",
+   "text": "Blanc listens to incompatible accounts of the birthday gathering. The relatives have financial and personal grievances.",
+   "kw": [
+    "Blanc",
+    "Linda",
+    "Walt",
+    "Joni",
+    "Richard"
+   ]
+  },
+  {
+   "ch": 1055,
+   "title": "Marta's account",
+   "text": "A flashback shows why Marta believes she caused Harlan's death. She attempts to protect her family while cooperating with the detective.",
+   "kw": [
+    "Marta",
+    "medication",
+    "alibi",
+    "Harlan",
+    "flashback"
+   ]
+  },
+  {
+   "ch": 1075,
+   "title": "The inheritance",
+   "text": "The lawyer announces that Marta inherits the estate. Ransom offers her assistance after the family turns against her.",
+   "kw": [
+    "will",
+    "Marta",
+    "Ransom",
+    "inheritance",
+    "family"
+   ]
+  },
+  {
+   "ch": 1095,
+   "title": "The blackmail",
+   "text": "A threatening message and a destroyed laboratory complicate Marta's position. She finds Fran in distress and seeks medical help.",
+   "kw": [
+    "Fran",
+    "letter",
+    "report",
+    "Marta",
+    "Ransom"
+   ]
+  },
+  {
+   "ch": 1118,
+   "title": "Blanc's reconstruction",
+   "text": "Evidence clears Marta of the suspected medical error. Blanc identifies Ransom's deception and the origin of his involvement.",
+   "kw": [
+    "toxicology",
+    "Blanc",
+    "Ransom",
+    "Marta",
+    "confession"
+   ]
+  },
+  {
+   "ch": 1126,
+   "title": "The estate",
+   "text": "Ransom's final attempt to escape responsibility fails. Marta remains at the house as the family watches from below.",
+   "kw": [
+    "arrest",
+    "Marta",
+    "mansion",
+    "inheritance",
+    "knife"
+   ]
+  },
+  {
+   "ch": 2020,
+   "title": "The invitations",
+   "text": "A group of acquaintances receives elaborate invitations from billionaire Miles Bron. Blanc joins them for a weekend on a Greek island.",
+   "kw": [
+    "Miles",
+    "Blanc",
+    "Claire",
+    "Lionel",
+    "Birdie",
+    "Duke"
+   ]
+  },
+  {
+   "ch": 2045,
+   "title": "Island games",
+   "text": "The guests gather for a staged murder mystery. Their financial reliance on Miles and their troubled history become apparent.",
+   "kw": [
+    "island",
+    "Glass Onion",
+    "Andi",
+    "Whiskey",
+    "Peg",
+    "Miles"
+   ]
+  },
+  {
+   "ch": 2075,
+   "title": "A real death",
+   "text": "Duke dies unexpectedly and the gathering descends into panic. The person known to the guests as Andi is attacked.",
+   "kw": [
+    "Duke",
+    "Blanc",
+    "Andi",
+    "Miles",
+    "panic"
+   ]
+  },
+  {
+   "ch": 2100,
+   "title": "The other story",
+   "text": "A flashback reveals that the woman at the island is Helen, Andi's twin. She and Blanc have been investigating Andi's death together.",
+   "kw": [
+    "Helen",
+    "Andi",
+    "Blanc",
+    "flashback",
+    "napkin"
+   ]
+  },
+  {
+   "ch": 2125,
+   "title": "The culprit",
+   "text": "Blanc explains the connections between the deaths and Miles's actions. The guests initially refuse to support Helen's accusations.",
+   "kw": [
+    "Miles",
+    "Duke",
+    "Andi",
+    "Helen",
+    "evidence"
+   ]
+  },
+  {
+   "ch": 2134,
+   "title": "The aftermath",
+   "text": "Helen destroys Miles's prized possessions and his reputation collapses. The guests finally agree to testify against him.",
+   "kw": [
+    "Helen",
+    "Klear",
+    "Glass Onion",
+    "art",
+    "witnesses"
+   ]
+  },
+  {
+   "ch": 3025,
+   "title": "A troubled parish",
+   "text": "Jud arrives at a church led by the abrasive Jefferson Wicks. He learns about a missing family fortune and meets the congregation.",
+   "kw": [
+    "Jud",
+    "Wicks",
+    "Martha",
+    "Grace",
+    "church"
+   ]
+  },
+  {
+   "ch": 3055,
+   "title": "Good Friday",
+   "text": "Wicks is found dead during a service and suspicion falls on Jud. Police chief Geraldine Scott brings Blanc into the investigation.",
+   "kw": [
+    "Wicks",
+    "Jud",
+    "Scott",
+    "Blanc",
+    "parish"
+   ]
+  },
+  {
+   "ch": 3080,
+   "title": "Hidden motives",
+   "text": "Blanc and Jud question the congregation and uncover Wicks's plans. Cy's connection to Wicks changes the apparent inheritance dispute.",
+   "kw": [
+    "Cy",
+    "Vera",
+    "Blanc",
+    "Jud",
+    "inheritance"
+   ]
+  },
+  {
+   "ch": 3105,
+   "title": "The apparent resurrection",
+   "text": "Jud witnesses a disturbing event at the mausoleum. Further discoveries complicate the investigation and leave him doubting himself.",
+   "kw": [
+    "Samson",
+    "Jud",
+    "mausoleum",
+    "Nat",
+    "Blanc"
+   ]
+  },
+  {
+   "ch": 3136,
+   "title": "Confession",
+   "text": "Blanc reconstructs the crime and Martha reveals her involvement. The missing jewel and the additional deaths are explained.",
+   "kw": [
+    "Martha",
+    "Nat",
+    "Samson",
+    "diamond",
+    "Blanc"
+   ]
+  },
+  {
+   "ch": 3141,
+   "title": "A new beginning",
+   "text": "Jud prepares to reopen the church with a new name. The final image discloses where the missing jewel remains.",
+   "kw": [
+    "Jud",
+    "Blanc",
+    "Cy",
+    "church",
+    "crucifix"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "blanc",
+   "n": "Benoit Blanc",
+   "r": "Private detective",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Joins the investigation of Harlan's death"
+    ],
+    [
+     2,
+     "Works with Marta"
+    ],
+    [
+     5,
+     "Identifies the person responsible for the scheme"
+    ],
+    [
+     7,
+     "Attends Miles's island gathering"
+    ],
+    [
+     10,
+     "Is secretly working with Helen"
+    ],
+    [
+     14,
+     "Investigates Wicks's death"
+    ],
+    [
+     17,
+     "Allows Martha to confess"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "harlan",
+   "n": "Harlan Thrombey",
+   "r": "Crime novelist",
+   "a": 0,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     0,
+     "Is found dead at his estate"
+    ],
+    [
+     2,
+     "Tries to protect Marta in the flashback"
+    ],
+    [
+     3,
+     "Leaves his property to Marta"
+    ],
+    [
+     5,
+     "Was not fatally poisoned by Marta"
+    ]
+   ],
+   "main": true,
+   "dead": 0
+  },
+  {
+   "id": "marta",
+   "n": "Marta Cabrera",
+   "r": "Personal nurse",
+   "a": 1,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     1,
+     "Worked as Harlan's nurse"
+    ],
+    [
+     2,
+     "Believes she made a fatal mistake"
+    ],
+    [
+     3,
+     "Inherits the estate"
+    ],
+    [
+     5,
+     "Is cleared of causing the suspected overdose"
+    ],
+    [
+     6,
+     "Remains at the mansion"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "ransom",
+   "n": "Ransom Drysdale",
+   "r": "Harlan's grandson",
+   "a": 1,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     1,
+     "Is Linda and Richard's son"
+    ],
+    [
+     3,
+     "Offers Marta help after the will reading"
+    ],
+    [
+     5,
+     "Is revealed as the architect of the deception"
+    ],
+    [
+     6,
+     "Is arrested"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "linda",
+   "n": "Linda Drysdale",
+   "r": "Business owner",
+   "a": 1,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     1,
+     "Is Harlan's daughter"
+    ],
+    [
+     1,
+     "Is married to Richard"
+    ],
+    [
+     3,
+     "Receives no inheritance from Harlan"
+    ]
+   ]
+  },
+  {
+   "id": "richard",
+   "n": "Richard Drysdale",
+   "r": "Linda's husband",
+   "a": 1,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     1,
+     "Has a secret affair"
+    ],
+    [
+     1,
+     "Is Ransom's father"
+    ],
+    [
+     1,
+     "Is married to Linda"
+    ],
+    [
+     3,
+     "Objects to the will"
+    ]
+   ]
+  },
+  {
+   "id": "walt",
+   "n": "Walt Thrombey",
+   "r": "Publishing executive",
+   "a": 1,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     1,
+     "Is Harlan's son"
+    ],
+    [
+     1,
+     "Manages the publishing business"
+    ],
+    [
+     3,
+     "Pressures Marta over the inheritance"
+    ]
+   ]
+  },
+  {
+   "id": "joni",
+   "n": "Joni Thrombey",
+   "r": "Lifestyle entrepreneur",
+   "a": 1,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     1,
+     "Has received money for Meg's education"
+    ],
+    [
+     1,
+     "Is Harlan's widowed daughter-in-law"
+    ],
+    [
+     1,
+     "Is Meg's mother"
+    ],
+    [
+     3,
+     "Opposes the will"
+    ]
+   ]
+  },
+  {
+   "id": "meg",
+   "n": "Meg Thrombey",
+   "r": "College student",
+   "a": 1,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     1,
+     "Is Joni's daughter"
+    ],
+    [
+     1,
+     "Is close to Marta"
+    ],
+    [
+     3,
+     "Faces pressure from her family"
+    ]
+   ]
+  },
+  {
+   "id": "fran",
+   "n": "Fran",
+   "r": "Housekeeper",
+   "a": 0,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     0,
+     "Finds Harlan's body"
+    ],
+    [
+     4,
+     "Is found in medical distress"
+    ],
+    [
+     5,
+     "Had obtained evidence concerning Harlan's death"
+    ],
+    [
+     6,
+     "Her death is confirmed"
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "elliott",
+   "n": "Lieutenant Elliott",
+   "r": "Police detective",
+   "a": 0,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     0,
+     "Investigates Harlan's death"
+    ],
+    [
+     1,
+     "Interviews family members"
+    ],
+    [
+     6,
+     "Participates in Ransom's arrest"
+    ]
+   ]
+  },
+  {
+   "id": "miles",
+   "n": "Miles Bron",
+   "r": "Technology billionaire",
+   "a": 7,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     7,
+     "Invites friends to his island"
+    ],
+    [
+     8,
+     "Supports their careers and projects"
+    ],
+    [
+     11,
+     "Is exposed as responsible for Andi and Duke's deaths"
+    ],
+    [
+     12,
+     "Loses the support of his friends"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "andi",
+   "n": "Cassandra Brand",
+   "r": "Former business partner",
+   "a": 8,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     8,
+     "Is known to the group as Miles's estranged cofounder"
+    ],
+    [
+     10,
+     "Is revealed to have died before the gathering"
+    ],
+    [
+     11,
+     "Had evidence challenging Miles's account of their company's origins"
+    ]
+   ],
+   "main": true,
+   "dead": 10
+  },
+  {
+   "id": "helen",
+   "n": "Helen Brand",
+   "r": "Andi's twin sister",
+   "a": 10,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     10,
+     "Has taken Andi's place at the island"
+    ],
+    [
+     10,
+     "Recruited Blanc to investigate her sister's death"
+    ],
+    [
+     11,
+     "Confronts Miles over the evidence"
+    ],
+    [
+     12,
+     "Persuades the group to turn against him"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "duke",
+   "n": "Duke Cody",
+   "r": "Online personality",
+   "a": 7,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     7,
+     "Receives an invitation from Miles"
+    ],
+    [
+     8,
+     "Is romantically involved with Whiskey"
+    ],
+    [
+     9,
+     "Dies during the gathering"
+    ],
+    [
+     11,
+     "Is revealed to have been killed by Miles"
+    ]
+   ],
+   "dead": 9
+  },
+  {
+   "id": "whiskey",
+   "n": "Whiskey",
+   "r": "Duke's girlfriend",
+   "a": 8,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     8,
+     "Accompanies Duke to the island"
+    ],
+    [
+     8,
+     "Has ambitions beyond Duke's online career"
+    ],
+    [
+     9,
+     "Is present when Duke dies"
+    ]
+   ]
+  },
+  {
+   "id": "claire",
+   "n": "Claire Debella",
+   "r": "Politician",
+   "a": 7,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     7,
+     "Is invited to the island"
+    ],
+    [
+     8,
+     "Depends on Miles's backing"
+    ],
+    [
+     12,
+     "Agrees to testify against Miles"
+    ]
+   ]
+  },
+  {
+   "id": "lionel",
+   "n": "Lionel Toussaint",
+   "r": "Scientist",
+   "a": 7,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     7,
+     "Works for Miles"
+    ],
+    [
+     8,
+     "Has concerns about Miles's energy project"
+    ],
+    [
+     12,
+     "Agrees to support Helen"
+    ]
+   ]
+  },
+  {
+   "id": "birdie",
+   "n": "Birdie Jay",
+   "r": "Fashion entrepreneur",
+   "a": 7,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     7,
+     "Is a member of Miles's circle"
+    ],
+    [
+     8,
+     "Travels with her assistant Peg"
+    ],
+    [
+     12,
+     "Withdraws her support from Miles"
+    ]
+   ]
+  },
+  {
+   "id": "peg",
+   "n": "Peg",
+   "r": "Birdie's assistant",
+   "a": 8,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     8,
+     "Attempts to manage Birdie's public controversies"
+    ],
+    [
+     8,
+     "Works for Birdie"
+    ],
+    [
+     12,
+     "Witnesses the collapse of Miles's gathering"
+    ]
+   ]
+  },
+  {
+   "id": "jud",
+   "n": "Jud Duplenticy",
+   "r": "Catholic priest",
+   "a": 13,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     13,
+     "Is transferred to Wicks's parish"
+    ],
+    [
+     14,
+     "Becomes a suspect in Wicks's death"
+    ],
+    [
+     15,
+     "Assists Blanc with the investigation"
+    ],
+    [
+     16,
+     "Fears he may be responsible for another death"
+    ],
+    [
+     17,
+     "Hears Martha's confession"
+    ],
+    [
+     18,
+     "Reopens the church"
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "wicks",
+   "n": "Jefferson Wicks",
+   "r": "Monsignor",
+   "a": 13,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     13,
+     "Leads the parish"
+    ],
+    [
+     14,
+     "Dies during a service"
+    ],
+    [
+     15,
+     "Is revealed to be Cy's biological father"
+    ],
+    [
+     17,
+     "Had sought the missing family fortune"
+    ]
+   ],
+   "main": true,
+   "dead": 14
+  },
+  {
+   "id": "martha",
+   "n": "Martha Delacroix",
+   "r": "Church secretary",
+   "a": 13,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     13,
+     "Serves as Wicks's trusted assistant"
+    ],
+    [
+     15,
+     "Knows the parish's history"
+    ],
+    [
+     17,
+     "Confesses her role in Wicks's death"
+    ],
+    [
+     17,
+     "Dies after seeking forgiveness"
+    ]
+   ],
+   "main": true,
+   "dead": 17
+  },
+  {
+   "id": "scott",
+   "n": "Geraldine Scott",
+   "r": "Police chief",
+   "a": 14,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     14,
+     "Enlists Blanc's assistance"
+    ],
+    [
+     14,
+     "Investigates Wicks's death"
+    ],
+    [
+     17,
+     "Attends the final reconstruction"
+    ]
+   ]
+  },
+  {
+   "id": "nat",
+   "n": "Nat Sharp",
+   "r": "Local doctor",
+   "a": 13,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     13,
+     "Belongs to Wicks's congregation"
+    ],
+    [
+     14,
+     "Examines Wicks after the incident"
+    ],
+    [
+     16,
+     "Is found dead"
+    ],
+    [
+     17,
+     "Is identified as Martha's accomplice"
+    ]
+   ],
+   "main": true,
+   "dead": 16
+  },
+  {
+   "id": "samson",
+   "n": "Samson Holt",
+   "r": "Church groundskeeper",
+   "a": 13,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     13,
+     "Works at the church"
+    ],
+    [
+     16,
+     "Is found dead near Jud"
+    ],
+    [
+     17,
+     "Had assisted Martha with her plan"
+    ]
+   ],
+   "dead": 16
+  },
+  {
+   "id": "cy",
+   "n": "Cy Draven",
+   "r": "Political influencer",
+   "a": 13,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     13,
+     "Belongs to the congregation"
+    ],
+    [
+     15,
+     "Is revealed as Wicks's biological son"
+    ],
+    [
+     18,
+     "Suspects Jud has retained the fortune"
+    ]
+   ]
+  },
+  {
+   "id": "vera",
+   "n": "Vera Draven",
+   "r": "Lawyer",
+   "a": 13,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     13,
+     "Is Cy's adoptive mother"
+    ],
+    [
+     13,
+     "Is part of the congregation"
+    ],
+    [
+     15,
+     "Learns more about Wicks's plans for Cy"
+    ]
+   ]
+  },
+  {
+   "id": "lee",
+   "n": "Lee Ross",
+   "r": "Writer",
+   "a": 13,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     13,
+     "Is a parishioner"
+    ],
+    [
+     15,
+     "Is among those questioned over Wicks's plans"
+    ],
+    [
+     17,
+     "Attends the gathering at the church"
+    ]
+   ]
+  },
+  {
+   "id": "simone",
+   "n": "Simone Vivane",
+   "r": "Former cellist",
+   "a": 13,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     13,
+     "Belongs to the parish"
+    ],
+    [
+     15,
+     "Her hopes and relationship with the church become relevant to the investigation"
+    ],
+    [
+     17,
+     "Attends the final gathering"
+    ]
+   ]
+  },
+  {
+   "id": "grace",
+   "n": "Grace Wicks",
+   "r": "Wicks family member",
+   "a": 13,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     13,
+     "Sought her father's missing inheritance"
+    ],
+    [
+     13,
+     "Was Jefferson's mother"
+    ],
+    [
+     17,
+     "Martha reveals the truth about their conflict"
+    ]
+   ]
+  },
+  {
+   "id": "prentice",
+   "n": "Prentice Wicks",
+   "r": "Former parish priest",
+   "a": 13,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     13,
+     "Left behind a disputed fortune"
+    ],
+    [
+     13,
+     "Was Jefferson's grandfather"
+    ],
+    [
+     17,
+     "Is revealed to have concealed the jewel by swallowing it"
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "blanc",
+   "harlan",
+   0
+  ],
+  [
+   "blanc",
+   "elliott",
+   0
+  ],
+  [
+   "harlan",
+   "fran",
+   0
+  ],
+  [
+   "harlan",
+   "marta",
+   1
+  ],
+  [
+   "harlan",
+   "linda",
+   1
+  ],
+  [
+   "harlan",
+   "walt",
+   1
+  ],
+  [
+   "harlan",
+   "ransom",
+   1
+  ],
+  [
+   "harlan",
+   "joni",
+   1
+  ],
+  [
+   "linda",
+   "richard",
+   1
+  ],
+  [
+   "linda",
+   "ransom",
+   1
+  ],
+  [
+   "richard",
+   "ransom",
+   1
+  ],
+  [
+   "joni",
+   "meg",
+   1
+  ],
+  [
+   "meg",
+   "marta",
+   1
+  ],
+  [
+   "blanc",
+   "marta",
+   2
+  ],
+  [
+   "marta",
+   "ransom",
+   3
+  ],
+  [
+   "marta",
+   "fran",
+   4
+  ],
+  [
+   "blanc",
+   "ransom",
+   5
+  ],
+  [
+   "blanc",
+   "miles",
+   7
+  ],
+  [
+   "miles",
+   "duke",
+   7
+  ],
+  [
+   "miles",
+   "claire",
+   7
+  ],
+  [
+   "miles",
+   "lionel",
+   7
+  ],
+  [
+   "miles",
+   "birdie",
+   7
+  ],
+  [
+   "miles",
+   "andi",
+   8
+  ],
+  [
+   "duke",
+   "whiskey",
+   8
+  ],
+  [
+   "birdie",
+   "peg",
+   8
+  ],
+  [
+   "blanc",
+   "helen",
+   10
+  ],
+  [
+   "helen",
+   "andi",
+   10
+  ],
+  [
+   "helen",
+   "miles",
+   10
+  ],
+  [
+   "jud",
+   "wicks",
+   13
+  ],
+  [
+   "jud",
+   "martha",
+   13
+  ],
+  [
+   "wicks",
+   "martha",
+   13
+  ],
+  [
+   "wicks",
+   "grace",
+   13
+  ],
+  [
+   "wicks",
+   "prentice",
+   13
+  ],
+  [
+   "grace",
+   "prentice",
+   13
+  ],
+  [
+   "jud",
+   "samson",
+   13
+  ],
+  [
+   "wicks",
+   "nat",
+   13
+  ],
+  [
+   "wicks",
+   "vera",
+   13
+  ],
+  [
+   "wicks",
+   "lee",
+   13
+  ],
+  [
+   "wicks",
+   "simone",
+   13
+  ],
+  [
+   "vera",
+   "cy",
+   13
+  ],
+  [
+   "jud",
+   "scott",
+   14
+  ],
+  [
+   "blanc",
+   "scott",
+   14
+  ],
+  [
+   "blanc",
+   "jud",
+   14
+  ],
+  [
+   "blanc",
+   "wicks",
+   14
+  ],
+  [
+   "wicks",
+   "cy",
+   15
+  ],
+  [
+   "martha",
+   "nat",
+   17
+  ],
+  [
+   "martha",
+   "samson",
+   17
+  ],
+  [
+   "martha",
+   "grace",
+   17
+  ]
+ ],
+ "couples": [
+  [
+   "linda",
+   "richard",
+   1
+  ],
+  [
+   "duke",
+   "whiskey",
+   8,
+   9
+  ]
+ ],
+ "kids": [
+  [
+   "harlan",
+   "linda",
+   1
+  ],
+  [
+   "harlan",
+   "walt",
+   1
+  ],
+  [
+   "linda",
+   "ransom",
+   1
+  ],
+  [
+   "richard",
+   "ransom",
+   1
+  ],
+  [
+   "joni",
+   "meg",
+   1
+  ],
+  [
+   "prentice",
+   "grace",
+   13
+  ],
+  [
+   "grace",
+   "wicks",
+   13
+  ],
+  [
+   "vera",
+   "cy",
+   13
+  ],
+  [
+   "wicks",
+   "cy",
+   15
+  ]
+ ]
+}
