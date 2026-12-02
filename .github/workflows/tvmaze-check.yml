@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  TARGET: ${{ vars.CONTENT_BRANCH || 'm3' }}   # the branch whose boards are checked (main once m3 is merged)
+  TARGET: ${{ vars.CONTENT_BRANCH || 'main' }}   # the branch whose boards are checked
   TITLE: New episodes to add
 
 jobs:
@@ -42,7 +42,7 @@ jobs:
           git -c user.name="AtomiLabSlop" -c user.email="noreply@atomilab.fi" commit -m "TVmaze check: update airing info"
           git push origin HEAD:${TARGET}
           # pushes made with the workflow token don't trigger other workflows, so start the deploy explicitly
-          if [ "$TARGET" = "main" ]; then wf=deploy-ftp.yml; else wf=deploy-m3.yml; fi
+          wf=deploy-ftp.yml
           gh workflow run "$wf" --ref "$TARGET"
 
       - name: Open, update or close the issue
