@@ -371,6 +371,20 @@
       }
     },
     {
+      "id": "theboys",
+      "type": "series",
+      "title": "The Boys",
+      "theme": {
+        "colors": [
+          "#19191E",
+          "#A62335",
+          "#E4D9C5",
+          "#2E4564"
+        ],
+        "motif": "city"
+      }
+    },
+    {
       "id": "breakingbad",
       "type": "series",
       "title": "Breaking Bad",
@@ -401,6 +415,49 @@
       "background": "assets/bg/dark.webp"
     },
     {
+      "id": "expanse",
+      "type": "series",
+      "title": "The Expanse",
+      "theme": {
+        "colors": [
+          "#121B26",
+          "#457A9B",
+          "#B46B43",
+          "#B7C7CB"
+        ],
+        "motif": "stars"
+      }
+    },
+    {
+      "id": "got",
+      "type": "series",
+      "title": "Game of Thrones",
+      "theme": {
+        "colors": [
+          "#0b0b0f",
+          "#2a2a35",
+          "#3a1410",
+          "#ff8a3d"
+        ],
+        "motif": "embers"
+      },
+      "background": "assets/bg/got.webp"
+    },
+    {
+      "id": "hotd",
+      "type": "series",
+      "title": "House of the Dragon",
+      "theme": {
+        "colors": [
+          "#22191B",
+          "#8B252E",
+          "#B48D52",
+          "#BFC0B4"
+        ],
+        "motif": "embers"
+      }
+    },
+    {
       "id": "tloutv",
       "type": "series",
       "title": "The Last of Us",
@@ -412,6 +469,35 @@
           "#B8BDB0"
         ],
         "motif": "forest"
+      }
+    },
+    {
+      "id": "lost",
+      "type": "series",
+      "title": "Lost",
+      "theme": {
+        "colors": [
+          "#062a2e",
+          "#0e6a6a",
+          "#c9b27a",
+          "#f6f1d6"
+        ],
+        "motif": "waves"
+      },
+      "background": "assets/bg/lost.webp"
+    },
+    {
+      "id": "madmen",
+      "type": "series",
+      "title": "Mad Men",
+      "theme": {
+        "colors": [
+          "#282723",
+          "#8D2F32",
+          "#C4A87D",
+          "#E6DFCF"
+        ],
+        "motif": "city"
       }
     },
     {
@@ -544,6 +630,20 @@
       }
     },
     {
+      "id": "strangerthings",
+      "type": "series",
+      "title": "Stranger Things",
+      "theme": {
+        "colors": [
+          "#12151D",
+          "#992D3B",
+          "#526E79",
+          "#D3AB74"
+        ],
+        "motif": "rain"
+      }
+    },
+    {
       "id": "succession",
       "type": "series",
       "title": "Succession",
@@ -588,42 +688,9 @@
       }
     },
     {
-      "id": "got",
-      "type": "series",
-      "title": "Game of Thrones / House of the Dragon",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#0b0b0f",
-          "#2a2a35",
-          "#3a1410",
-          "#ff8a3d"
-        ],
-        "motif": "embers"
-      },
-      "background": "assets/bg/got.webp"
-    },
-    {
-      "id": "lost",
-      "type": "series",
-      "title": "Lost",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#062a2e",
-          "#0e6a6a",
-          "#c9b27a",
-          "#f6f1d6"
-        ],
-        "motif": "waves"
-      },
-      "background": "assets/bg/lost.webp"
-    },
-    {
       "id": "thewire",
       "type": "series",
       "title": "The Wire",
-      "status": "soon",
       "theme": {
         "colors": [
           "#0a0c10",
