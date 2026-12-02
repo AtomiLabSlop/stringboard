@@ -718,10 +718,23 @@
       "background": "assets/bg/bladerunner.webp"
     },
     {
+      "id": "dune1984",
+      "type": "movie",
+      "title": "Dune (1984)",
+      "theme": {
+        "colors": [
+          "#2D2721",
+          "#AD8F5E",
+          "#777253",
+          "#AFA7A0"
+        ],
+        "motif": "dunes"
+      }
+    },
+    {
       "id": "dune",
       "type": "movie",
-      "title": "Dune",
-      "status": "soon",
+      "title": "Dune (Villeneuve films)",
       "theme": {
         "colors": [
           "#2a1406",
@@ -734,10 +747,23 @@
       "background": "assets/bg/dune.webp"
     },
     {
+      "id": "hobbit",
+      "type": "movie",
+      "title": "The Hobbit (trilogy)",
+      "theme": {
+        "colors": [
+          "#273129",
+          "#A68140",
+          "#67402B",
+          "#C5BBA0"
+        ],
+        "motif": "forest"
+      }
+    },
+    {
       "id": "inception",
       "type": "movie",
       "title": "Inception",
-      "status": "soon",
       "theme": {
         "colors": [
           "#0b1118",
@@ -752,8 +778,7 @@
     {
       "id": "knivesout",
       "type": "movie",
-      "title": "Knives Out",
-      "status": "soon",
+      "title": "Knives Out (all three films)",
       "theme": {
         "colors": [
           "#1c120c",
@@ -766,10 +791,23 @@
       "background": "assets/bg/knivesout.webp"
     },
     {
+      "id": "lotr",
+      "type": "movie",
+      "title": "The Lord of the Rings (trilogy)",
+      "theme": {
+        "colors": [
+          "#223326",
+          "#6C7951",
+          "#B79A54",
+          "#393D45"
+        ],
+        "motif": "mountains"
+      }
+    },
+    {
       "id": "memento",
       "type": "movie",
       "title": "Memento",
-      "status": "soon",
       "theme": {
         "colors": [
           "#141414",
@@ -785,7 +823,6 @@
       "id": "oppenheimer",
       "type": "movie",
       "title": "Oppenheimer",
-      "status": "soon",
       "theme": {
         "colors": [
           "#100804",
@@ -798,10 +835,23 @@
       "background": "assets/bg/oppenheimer.webp"
     },
     {
+      "id": "starwars",
+      "type": "movie",
+      "title": "Star Wars: The Skywalker Saga",
+      "theme": {
+        "colors": [
+          "#101622",
+          "#D6B65C",
+          "#41668E",
+          "#A53C40"
+        ],
+        "motif": "stars"
+      }
+    },
+    {
       "id": "tenet",
       "type": "movie",
       "title": "Tenet",
-      "status": "soon",
       "theme": {
         "colors": [
           "#0b0f1c",
@@ -817,7 +867,6 @@
       "id": "usualsuspects",
       "type": "movie",
       "title": "The Usual Suspects",
-      "status": "soon",
       "theme": {
         "colors": [
           "#0b0c0d",

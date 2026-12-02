@@ -26,6 +26,17 @@ def slug(s):
     return re.sub(r'[^a-z0-9_-]+', '-', s).strip('-') or 'x'
 
 
+def part(x):
+    """'2. Dune: Part Two (2024)' -> {n: 'Dune: Part Two (2024)', short: 'Dune: Part Two'}"""
+    given = x.get('short') if isinstance(x, dict) else None
+    n = re.sub(r'^\s*\d+\.\s*', '', str(x['n'] if isinstance(x, dict) else x))
+    short = re.sub(r'\s*\(\d{4}\)$', '', n)
+    short = re.sub(r'^Star Wars: Episode [IVX]+ [–-] ', '', short)
+    short = re.sub(r'^The (Lord of the Rings|Hobbit): ', '', short)
+    if given and not given.startswith('Part '): short = given   # "Part Two" alone says nothing
+    return {'n': n, 'short': short}
+
+
 def convert(d, log):
     sid = d['id']
     steps = sorted(d['steps'], key=lambda s: s[0])
@@ -95,7 +106,7 @@ def convert(d, log):
     bg = os.path.join(HERE, '..', 'site', 'assets', 'bg', sid + '.webp')
     if os.path.exists(bg): meta['background'] = f'assets/bg/{sid}.webp'
     if d.get('parts'):
-        meta['parts'] = d['parts']; meta['unit'] = d.get('unit') or 'Chapter'
+        meta['parts'] = [part(x) for x in d['parts']]; meta['unit'] = d.get('unit') or 'Chapter'
         meta['partLabel'] = 'Book' if meta['type'] == 'book' else 'Film'
     elif meta['type'] == 'game':
         meta['unit'] = d.get('unit') or 'Chapter'

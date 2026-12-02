@@ -1,0 +1,489 @@
+{
+ "id": "memento",
+ "title": "Memento",
+ "type": "movie",
+ "background": "assets/bg/memento.webp",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 6,
+   "title": "An unexplained killing",
+   "text": "An instant photograph gradually loses its image in a reversed sequence. Leonard kills a man at an isolated building, but the reason remains unknown.",
+   "kw": [
+    "Photograph",
+    "Leonard",
+    "Teddy",
+    "warehouse",
+    "reversal"
+   ]
+  },
+  {
+   "ch": 12,
+   "title": "A system for memory",
+   "text": "Leonard explains that he cannot retain new memories for long. He uses written records, photographs and tattoos to continue an investigation.",
+   "kw": [
+    "Motel",
+    "memory",
+    "tattoos",
+    "notes",
+    "investigation"
+   ]
+  },
+  {
+   "ch": 27,
+   "title": "A possible lead",
+   "text": "Leonard receives information from Natalie and follows a lead involving a vehicle registration. His own notes make him suspicious of Teddy.",
+   "kw": [
+    "Natalie",
+    "Teddy",
+    "license plate",
+    "diner",
+    "identity"
+   ]
+  },
+  {
+   "ch": 33,
+   "title": "Natalie's house",
+   "text": "Leonard wakes in an unfamiliar room and relies on his records to identify his host. Natalie's relationship to his investigation becomes increasingly important.",
+   "kw": [
+    "Natalie",
+    "bedroom",
+    "photograph",
+    "trust",
+    "memory"
+   ]
+  },
+  {
+   "ch": 51,
+   "title": "The confrontation with Dodd",
+   "text": "The reversed color sequences show Leonard becoming involved in a dispute with Dodd. Teddy helps him remove Dodd from the immediate situation.",
+   "kw": [
+    "Dodd",
+    "Teddy",
+    "motel",
+    "pursuit",
+    "Natalie"
+   ]
+  },
+  {
+   "ch": 57,
+   "title": "Remembering his wife",
+   "text": "Leonard attempts to confront his grief using objects connected to his wife. His inability to remember the experience prevents it from providing lasting closure.",
+   "kw": [
+    "Wife",
+    "possessions",
+    "grief",
+    "memory",
+    "ritual"
+   ]
+  },
+  {
+   "ch": 70,
+   "title": "Unreliable allies",
+   "text": "Leonard's encounters with Teddy and Natalie raise questions about their intentions. His telephone account of a former insurance case continues alongside these encounters.",
+   "kw": [
+    "Teddy",
+    "Natalie",
+    "Sammy",
+    "telephone",
+    "insurance"
+   ]
+  },
+  {
+   "ch": 86,
+   "title": "Natalie's manipulation",
+   "text": "An earlier encounter shows Natalie deliberately exploiting Leonard's inability to remember recent events. Her dispute with Dodd gives context to the situation already seen.",
+   "kw": [
+    "Natalie",
+    "Dodd",
+    "missing pens",
+    "argument",
+    "manipulation"
+   ]
+  },
+  {
+   "ch": 91,
+   "title": "The Jankis account",
+   "text": "Leonard's account of Sammy's marriage ends with a disastrous test of his memory. A brief visual substitution calls the separation between Sammy's history and Leonard's own into question.",
+   "kw": [
+    "Sammy",
+    "wife",
+    "insulin",
+    "recollection",
+    "uncertainty"
+   ]
+  },
+  {
+   "ch": 101,
+   "title": "The two timelines meet",
+   "text": "Leonard follows a lead to Jimmy Grantz and kills him. The black-and-white narrative converges with the color narrative as he photographs the result.",
+   "kw": [
+    "Jimmy",
+    "warehouse",
+    "camera",
+    "Teddy",
+    "convergence"
+   ]
+  },
+  {
+   "ch": 107,
+   "title": "Teddy's explanation",
+   "text": "Teddy offers a different account of Leonard's past and suggests that his search has already been completed. The reliability of this account remains uncertain.",
+   "kw": [
+    "Teddy",
+    "Leonard",
+    "revenge",
+    "past",
+    "deception"
+   ]
+  },
+  {
+   "ch": 112,
+   "title": "Creating the next clue",
+   "text": "Leonard chooses to record Teddy's vehicle registration as a clue for his future self. His decision supplies the missing cause of the killing shown at the beginning.",
+   "kw": [
+    "License plate",
+    "tattoo",
+    "choice",
+    "self-deception",
+    "revenge"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "leonard",
+   "n": "Leonard Shelby",
+   "r": "Amnesiac investigator",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     1,
+     "Cannot reliably form lasting new memories."
+    ],
+    [
+     1,
+     "Uses photographs, notes and tattoos as external memory."
+    ],
+    [
+     2,
+     "Believes a man called John G. attacked his wife."
+    ],
+    [
+     4,
+     "Becomes involved in Natalie's dispute with Dodd."
+    ],
+    [
+     10,
+     "Hears Teddy claim his original revenge was already completed."
+    ],
+    [
+     11,
+     "Deliberately creates a clue implicating Teddy."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "teddy",
+   "n": "Teddy",
+   "r": "Leonard's acquaintance",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Is killed in the opening reversed sequence."
+    ],
+    [
+     2,
+     "Leonard's records warn against trusting him."
+    ],
+    [
+     2,
+     "Is identified by a driving-license lead as John Edward Gammell."
+    ],
+    [
+     4,
+     "Helps Leonard deal with Dodd."
+    ],
+    [
+     10,
+     "Claims he is a police officer who previously assisted Leonard."
+    ],
+    [
+     10,
+     "Claims to have directed Leonard toward Jimmy."
+    ]
+   ],
+   "main": true,
+   "dead": 0,
+   "rs": [
+    [
+     2,
+     "John Edward Gammell"
+    ]
+   ]
+  },
+  {
+   "id": "natalie",
+   "n": "Natalie",
+   "r": "Bartender",
+   "a": 2,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     2,
+     "Provides Leonard with a lead involving a registration number."
+    ],
+    [
+     3,
+     "Allows Leonard to stay at her home."
+    ],
+    [
+     4,
+     "Is associated with the dispute involving Dodd."
+    ],
+    [
+     7,
+     "Deliberately exploits Leonard's condition to obtain help."
+    ],
+    [
+     9,
+     "Her missing boyfriend Jimmy is connected to Leonard's recent actions."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "dodd",
+   "n": "Dodd",
+   "r": "Hostile acquaintance",
+   "a": 4,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     4,
+     "Confronts Leonard during the reversed color narrative."
+    ],
+    [
+     4,
+     "Is restrained by Leonard and removed with Teddy's help."
+    ],
+    [
+     7,
+     "Is a threat Natalie wants Leonard to deal with."
+    ]
+   ]
+  },
+  {
+   "id": "sammy",
+   "n": "Sammy Jankis",
+   "r": "Former insurance claimant",
+   "a": 2,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     2,
+     "Appears in Leonard's account of an insurance investigation."
+    ],
+    [
+     6,
+     "Reportedly suffers from severe memory impairment."
+    ],
+    [
+     8,
+     "Leonard claims Sammy repeatedly gave his wife insulin during a test."
+    ],
+    [
+     10,
+     "Teddy disputes Leonard's account of Sammy's marriage."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sammy-wife",
+   "n": "Mrs. Jankis",
+   "r": "Sammy's wife",
+   "a": 5,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     6,
+     "In Leonard's account she doubts whether Sammy can recover."
+    ],
+    [
+     8,
+     "Attempts a dangerous test of Sammy's memory."
+    ],
+    [
+     8,
+     "Does not survive the test according to Leonard's story."
+    ]
+   ],
+   "dead": 8
+  },
+  {
+   "id": "wife",
+   "n": "Leonard's Wife",
+   "r": "Leonard's spouse",
+   "a": 2,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     2,
+     "Leonard believes she was killed during an attack on their home."
+    ],
+    [
+     5,
+     "Her possessions remain emotionally important to Leonard."
+    ],
+    [
+     10,
+     "Teddy claims she survived the original assault and died later; the film does not settle the claim."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "burt",
+   "n": "Burt",
+   "r": "Motel clerk",
+   "a": 1,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     1,
+     "Works at the motel where Leonard stays."
+    ],
+    [
+     2,
+     "Knows about Leonard's memory problem."
+    ],
+    [
+     4,
+     "Leonard's accommodation becomes part of the confusing sequence of events."
+    ]
+   ]
+  },
+  {
+   "id": "jimmy",
+   "n": "Jimmy Grantz",
+   "r": "Natalie's boyfriend",
+   "a": 7,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     7,
+     "Is connected to Natalie's dispute with Dodd."
+    ],
+    [
+     9,
+     "Arrives to meet Leonard at an isolated building."
+    ],
+    [
+     9,
+     "Is killed by Leonard and photographed."
+    ],
+    [
+     10,
+     "Teddy claims Jimmy was not the original attacker."
+    ]
+   ],
+   "main": true,
+   "dead": 9
+  }
+ ],
+ "links": [
+  [
+   "leonard",
+   "teddy",
+   0
+  ],
+  [
+   "leonard",
+   "natalie",
+   2
+  ],
+  [
+   "leonard",
+   "burt",
+   1
+  ],
+  [
+   "leonard",
+   "wife",
+   2
+  ],
+  [
+   "leonard",
+   "sammy",
+   2
+  ],
+  [
+   "sammy",
+   "sammy-wife",
+   6
+  ],
+  [
+   "leonard",
+   "dodd",
+   4
+  ],
+  [
+   "natalie",
+   "dodd",
+   4
+  ],
+  [
+   "teddy",
+   "dodd",
+   4
+  ],
+  [
+   "natalie",
+   "jimmy",
+   7
+  ],
+  [
+   "leonard",
+   "jimmy",
+   9
+  ],
+  [
+   "teddy",
+   "jimmy",
+   10
+  ]
+ ],
+ "couples": [
+  [
+   "natalie",
+   "jimmy",
+   7,
+   9
+  ],
+  [
+   "sammy",
+   "sammy-wife",
+   6,
+   8
+  ]
+ ],
+ "kids": []
+}

@@ -1,0 +1,806 @@
+{
+ "id": "tenet",
+ "title": "Tenet",
+ "type": "movie",
+ "background": "assets/bg/tenet.webp",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 10,
+   "title": "The opera operation",
+   "text": "An intelligence operative survives a disastrous mission at an opera house and a subsequent interrogation. His loyalty is tested before he receives a new assignment.",
+   "kw": [
+    "Kyiv",
+    "opera",
+    "operative",
+    "rescue",
+    "test",
+    "secrecy"
+   ]
+  },
+  {
+   "ch": 20,
+   "title": "Inverted objects",
+   "text": "The operative learns about objects whose entropy appears reversed. A new investigation takes him toward an arms dealer connected to their origin.",
+   "kw": [
+    "Tenet",
+    "inversion",
+    "Barbara",
+    "entropy",
+    "investigation"
+   ]
+  },
+  {
+   "ch": 31,
+   "title": "Mumbai contacts",
+   "text": "The operative works with Neil to contact a supplier in Mumbai. Priya directs their attention toward a powerful Russian businessman.",
+   "kw": [
+    "Neil",
+    "Priya",
+    "Sanjay",
+    "Mumbai",
+    "Sator",
+    "arms dealer"
+   ]
+  },
+  {
+   "ch": 43,
+   "title": "A way to Sator",
+   "text": "An intelligence contact provides information about Andrei Sator and an art forgery. The operative approaches Kat, whose marriage to Sator gives her a personal reason to cooperate.",
+   "kw": [
+    "Crosby",
+    "Kat",
+    "Arepo",
+    "Goya",
+    "Sator",
+    "Max"
+   ]
+  },
+  {
+   "ch": 57,
+   "title": "The Oslo freeport",
+   "text": "Neil and the operative investigate a protected art storage facility with Mahir's help. They encounter a strange machine and opponents whose movements appear to contradict ordinary time.",
+   "kw": [
+    "Oslo",
+    "freeport",
+    "turnstile",
+    "Neil",
+    "Mahir",
+    "inversion"
+   ]
+  },
+  {
+   "ch": 73,
+   "title": "Inside Sator's circle",
+   "text": "The operative approaches Sator through Kat and becomes involved in his plans. Sator's dealings reveal that his access to unusual materials is not limited to conventional arms trading.",
+   "kw": [
+    "Sator",
+    "Kat",
+    "yacht",
+    "gold",
+    "cooperation",
+    "Volkov"
+   ]
+  },
+  {
+   "ch": 91,
+   "title": "The Tallinn operation",
+   "text": "Neil and the operative attempt to recover an object believed to be nuclear material. Sator intervenes, revealing that he can use inversion to influence events in both temporal directions.",
+   "kw": [
+    "Tallinn",
+    "Neil",
+    "Sator",
+    "Kat",
+    "case",
+    "inversion"
+   ]
+  },
+  {
+   "ch": 106,
+   "title": "Reversing the journey",
+   "text": "Kat is gravely wounded, and a Tenet team intervenes. The operative uses a turnstile and experiences the recent events from a different temporal direction.",
+   "kw": [
+    "Ives",
+    "Wheeler",
+    "Kat",
+    "turnstile",
+    "inversion",
+    "time"
+   ]
+  },
+  {
+   "ch": 116,
+   "title": "Returning to Oslo",
+   "text": "The group travels backward to the freeport to return to forward-moving time and obtain treatment for Kat. The operative recognizes his own involvement in the earlier encounter.",
+   "kw": [
+    "Oslo",
+    "turnstile",
+    "Neil",
+    "Kat",
+    "identity",
+    "repetition"
+   ]
+  },
+  {
+   "ch": 125,
+   "title": "The algorithm",
+   "text": "Priya explains the purpose of the object Sator is assembling and the danger posed by its potential use. The group prepares to prevent the completed device from reaching its intended recipients.",
+   "kw": [
+    "Priya",
+    "algorithm",
+    "future",
+    "entropy",
+    "Sator",
+    "Tenet"
+   ]
+  },
+  {
+   "ch": 132,
+   "title": "The final plan",
+   "text": "Kat reveals Sator's terminal illness and helps identify the moment he intends to end his life. Tenet organizes a coordinated operation while Kat returns to the yacht in Vietnam.",
+   "kw": [
+    "Stalsk-12",
+    "Vietnam",
+    "Kat",
+    "Sator",
+    "Ives",
+    "Mahir"
+   ]
+  },
+  {
+   "ch": 141,
+   "title": "The confrontation",
+   "text": "The Tenet operation recovers the algorithm while Kat confronts Sator. Neil's intervention allows the operative and Ives to escape with the recovered material.",
+   "kw": [
+    "Algorithm",
+    "Neil",
+    "Ives",
+    "Kat",
+    "Sator",
+    "Stalsk-12"
+   ]
+  },
+  {
+   "ch": 146,
+   "title": "A friendship in reverse",
+   "text": "Neil reveals that his relationship with the operative began in the latter's future. The operative recognizes the significance of Neil's earlier intervention and the personal cost of completing the mission.",
+   "kw": [
+    "Neil",
+    "friendship",
+    "red cord",
+    "future",
+    "sacrifice",
+    "Tenet"
+   ]
+  },
+  {
+   "ch": 148,
+   "title": "Protecting Kat",
+   "text": "The operative intervenes when Priya threatens Kat's safety. He recognizes his responsibility for the organization that recruited him and leaves Kat and Max to continue their lives.",
+   "kw": [
+    "Kat",
+    "Max",
+    "Priya",
+    "message",
+    "Protagonist",
+    "future"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "protagonist",
+   "n": "The Protagonist",
+   "r": "Intelligence operative",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Survives an operation in Kyiv and is recruited for a secret assignment."
+    ],
+    [
+     1,
+     "Learns that certain objects move against ordinary time."
+    ],
+    [
+     2,
+     "Recruits Neil to help investigate the source of inverted materials."
+    ],
+    [
+     4,
+     "Encounters an unexplained opponent at the Oslo freeport."
+    ],
+    [
+     8,
+     "Recognizes that one of those opponents was himself."
+    ],
+    [
+     9,
+     "Learns the purpose of the algorithm."
+    ],
+    [
+     12,
+     "Discovers that he recruits Neil in his own future."
+    ],
+    [
+     13,
+     "Accepts responsibility for protecting Kat and organizing the mission."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "neil",
+   "n": "Neil",
+   "r": "Intelligence operative",
+   "a": 2,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     2,
+     "Assists the Protagonist during the Mumbai investigation."
+    ],
+    [
+     4,
+     "Helps investigate the Oslo freeport."
+    ],
+    [
+     7,
+     "Supports the plan to use inversion to save Kat."
+    ],
+    [
+     8,
+     "Reveals that he knew the identity of the freeport opponent."
+    ],
+    [
+     11,
+     "Helps recover the algorithm and save the team."
+    ],
+    [
+     12,
+     "Reveals that he has known the Protagonist for years from his own perspective."
+    ],
+    [
+     12,
+     "Returns to complete the mission despite the evidence of his impending death."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "kat",
+   "n": "Katherine Barton",
+   "r": "Art specialist",
+   "a": 3,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     3,
+     "Is married to Andrei Sator and has a son named Max."
+    ],
+    [
+     3,
+     "Is vulnerable to Sator's control through a disputed Goya drawing."
+    ],
+    [
+     5,
+     "Helps the Protagonist approach Sator."
+    ],
+    [
+     7,
+     "Is wounded during Sator's confrontation with the Protagonist."
+    ],
+    [
+     8,
+     "Returns to forward-moving time after receiving assistance from the team."
+    ],
+    [
+     10,
+     "Reveals Sator's terminal illness and agrees to help delay his death."
+    ],
+    [
+     11,
+     "Kills Sator on the yacht."
+    ],
+    [
+     13,
+     "Survives Priya's attempt to silence her."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sator",
+   "n": "Andrei Sator",
+   "r": "Russian businessman",
+   "a": 2,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     2,
+     "Is identified as a businessman connected to unusual materials."
+    ],
+    [
+     3,
+     "Is Kat's husband and exercises control over her."
+    ],
+    [
+     5,
+     "Receives material through a connection that is not conventional commerce."
+    ],
+    [
+     7,
+     "Uses inversion during the Tallinn confrontation."
+    ],
+    [
+     9,
+     "Is assembling a device on behalf of people in the future."
+    ],
+    [
+     10,
+     "Is terminally ill and intends his death to trigger the disclosure of the algorithm's location."
+    ],
+    [
+     11,
+     "Is killed by Kat before he can complete his intended final act."
+    ]
+   ],
+   "main": true,
+   "dead": 11
+  },
+  {
+   "id": "priya",
+   "n": "Priya Singh",
+   "r": "Arms dealer",
+   "a": 2,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     2,
+     "Is the person controlling the Mumbai arms business."
+    ],
+    [
+     2,
+     "Directs the Protagonist toward Sator."
+    ],
+    [
+     9,
+     "Explains the algorithm's origin and the reason its components were gathered."
+    ],
+    [
+     10,
+     "Agrees to cooperate in the final mission but considers Kat a liability."
+    ],
+    [
+     13,
+     "Is killed by the Protagonist when she attempts to eliminate Kat."
+    ]
+   ],
+   "main": true,
+   "dead": 13
+  },
+  {
+   "id": "sanjay",
+   "n": "Sanjay Singh",
+   "r": "Arms dealer",
+   "a": 2,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     2,
+     "Is publicly associated with the Mumbai arms business."
+    ],
+    [
+     2,
+     "Is Priya's husband."
+    ],
+    [
+     2,
+     "His apparent authority conceals Priya's actual role in the operation."
+    ]
+   ]
+  },
+  {
+   "id": "barbara",
+   "n": "Barbara",
+   "r": "Research scientist",
+   "a": 1,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     1,
+     "Studies objects that exhibit inverted entropy."
+    ],
+    [
+     1,
+     "Introduces the Protagonist to the behavior of inverted material."
+    ],
+    [
+     1,
+     "Warns that the technology has implications extending beyond individual objects."
+    ]
+   ]
+  },
+  {
+   "id": "crosby",
+   "n": "Sir Michael Crosby",
+   "r": "Intelligence contact",
+   "a": 3,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     3,
+     "Provides the Protagonist with information about Sator."
+    ],
+    [
+     3,
+     "Identifies the art forgery as a means of approaching Kat."
+    ],
+    [
+     3,
+     "Mentions an explosion at Stalsk-12, whose significance is established later."
+    ]
+   ]
+  },
+  {
+   "id": "mahir",
+   "n": "Mahir",
+   "r": "Operational associate",
+   "a": 4,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     4,
+     "Helps the Protagonist and Neil investigate the Oslo freeport."
+    ],
+    [
+     10,
+     "Assists with the plan involving Kat and Sator's yacht."
+    ],
+    [
+     11,
+     "Helps Kat escape after the confrontation."
+    ]
+   ]
+  },
+  {
+   "id": "max",
+   "n": "Max",
+   "r": "Kat's son",
+   "a": 3,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     3,
+     "Is the son of Kat and Sator."
+    ],
+    [
+     5,
+     "His safety is central to Kat's reluctance to defy Sator."
+    ],
+    [
+     13,
+     "Continues living with Kat after the operation."
+    ]
+   ]
+  },
+  {
+   "id": "arepo",
+   "n": "Tomás Arepo",
+   "r": "Art forger",
+   "a": 3,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     3,
+     "Is identified as the person behind the disputed Goya drawing."
+    ],
+    [
+     3,
+     "His forgery is connected to Kat's relationship with Sator."
+    ],
+    [
+     3,
+     "Is not an active participant in the events shown."
+    ]
+   ]
+  },
+  {
+   "id": "volkov",
+   "n": "Volkov",
+   "r": "Sator's associate",
+   "a": 5,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     5,
+     "Works as a trusted subordinate of Sator."
+    ],
+    [
+     7,
+     "Assists Sator during his operations involving inverted technology."
+    ],
+    [
+     11,
+     "Attempts to secure the algorithm and is killed during the final confrontation."
+    ]
+   ],
+   "dead": 11
+  },
+  {
+   "id": "ives",
+   "n": "Ives",
+   "r": "Tenet field commander",
+   "a": 7,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     7,
+     "Intervenes during the crisis in Tallinn."
+    ],
+    [
+     7,
+     "Helps organize the team's use of inversion."
+    ],
+    [
+     10,
+     "Commands part of the final Tenet operation."
+    ],
+    [
+     11,
+     "Escapes with the Protagonist and the recovered algorithm."
+    ],
+    [
+     12,
+     "Agrees that the recovered components must be concealed."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "wheeler",
+   "n": "Wheeler",
+   "r": "Tenet operative",
+   "a": 7,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     7,
+     "Assists the team in Tallinn and explains the dangers of inversion."
+    ],
+    [
+     10,
+     "Leads the inverted team during the final operation."
+    ],
+    [
+     11,
+     "Is killed during the operation at Stalsk-12."
+    ]
+   ],
+   "dead": 11
+  },
+  {
+   "id": "tenet-org",
+   "n": "Tenet",
+   "r": "Secret organization",
+   "a": 1,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     1,
+     "Recruits the Protagonist to investigate inverted technology."
+    ],
+    [
+     7,
+     "Has trained teams capable of operating in both directions of time."
+    ],
+    [
+     9,
+     "Seeks to prevent the algorithm from being delivered to the future."
+    ],
+    [
+     13,
+     "The Protagonist is revealed to be central to its future creation."
+    ]
+   ],
+   "main": true
+  }
+ ],
+ "links": [
+  [
+   "protagonist",
+   "tenet-org",
+   1
+  ],
+  [
+   "protagonist",
+   "barbara",
+   1
+  ],
+  [
+   "protagonist",
+   "neil",
+   2
+  ],
+  [
+   "protagonist",
+   "priya",
+   2
+  ],
+  [
+   "priya",
+   "sanjay",
+   2
+  ],
+  [
+   "priya",
+   "sator",
+   2
+  ],
+  [
+   "protagonist",
+   "crosby",
+   3
+  ],
+  [
+   "protagonist",
+   "kat",
+   3
+  ],
+  [
+   "kat",
+   "sator",
+   3
+  ],
+  [
+   "kat",
+   "max",
+   3
+  ],
+  [
+   "sator",
+   "max",
+   3
+  ],
+  [
+   "kat",
+   "arepo",
+   3
+  ],
+  [
+   "sator",
+   "arepo",
+   3
+  ],
+  [
+   "protagonist",
+   "mahir",
+   4
+  ],
+  [
+   "neil",
+   "mahir",
+   4
+  ],
+  [
+   "sator",
+   "volkov",
+   5
+  ],
+  [
+   "protagonist",
+   "sator",
+   5
+  ],
+  [
+   "neil",
+   "sator",
+   6
+  ],
+  [
+   "protagonist",
+   "ives",
+   7
+  ],
+  [
+   "protagonist",
+   "wheeler",
+   7
+  ],
+  [
+   "neil",
+   "ives",
+   7
+  ],
+  [
+   "ives",
+   "tenet-org",
+   7
+  ],
+  [
+   "wheeler",
+   "tenet-org",
+   7
+  ],
+  [
+   "neil",
+   "kat",
+   7
+  ],
+  [
+   "neil",
+   "tenet-org",
+   7
+  ],
+  [
+   "priya",
+   "tenet-org",
+   9
+  ],
+  [
+   "kat",
+   "mahir",
+   10
+  ],
+  [
+   "ives",
+   "wheeler",
+   10
+  ],
+  [
+   "ives",
+   "volkov",
+   11
+  ],
+  [
+   "priya",
+   "kat",
+   13
+  ]
+ ],
+ "couples": [
+  [
+   "kat",
+   "sator",
+   3,
+   11
+  ],
+  [
+   "priya",
+   "sanjay",
+   2
+  ]
+ ],
+ "kids": [
+  [
+   "kat",
+   "max",
+   3
+  ],
+  [
+   "sator",
+   "max",
+   3
+  ]
+ ]
+}
