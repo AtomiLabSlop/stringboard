@@ -91,7 +91,7 @@ body.lamp-on .top,body.lamp-on .tray{filter:none}
 .card .cset:hover{background:color-mix(in srgb,var(--md-secondary-container),#000 6%)}
 
 /* corner fold: a plain triangle cut, a flat flap, no shading */
-.card{clip-path:polygon(-24px -24px,calc(100% + 24px) -24px,calc(100% + 24px) calc(100% - var(--curl) - 24px),calc(100% - var(--curl) - 24px) calc(100% + 24px),-24px calc(100% + 24px))!important;   /* corner cut, room left around for the raised shadow */
+.card{--cm:max(24px,calc(var(--inv,1) * 64px));clip-path:polygon(calc(0px - var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(100% - var(--curl) - var(--cm)),calc(100% - var(--curl) - var(--cm)) calc(100% + var(--cm)),calc(0px - var(--cm)) calc(100% + var(--cm)))!important;   /* corner cut, room left around for the raised shadow */
 -webkit-mask:none!important;mask:none!important}
 .card .curl{filter:none}
 .card .curl .flap{fill:color-mix(in srgb,var(--bgc),#000 12%)}
@@ -374,4 +374,39 @@ sl-switch[checked]::part(thumb){transform:none}
   .tlrow #tl{flex:1;min-width:0}
   /* a bottom sheet replaces the tray while it is open */
   .app:has(.panel:not([hidden])) .tray{display:none}
+}
+
+/* bin for sticky notes, bottom-right while a note is dragged */
+.trash{position:fixed;right:16px;bottom:16px;z-index:200;display:flex;align-items:center;gap:8px;height:64px;padding:0 20px;border-radius:20px;
+  background:var(--md-surface-container-highest);color:var(--md-on-surface-variant);font:500 14px var(--sl-font-sans);box-shadow:0 2px 8px rgb(0 0 0 / 16%);transition:background-color .12s,color .12s,transform .12s;pointer-events:none}
+.trash[hidden]{display:none}
+.trash sl-icon{font-size:26px}
+.trash.over{background:var(--md-error);color:#fff;transform:scale(1.06)}
+.note.binning{opacity:.55}
+.gmore{display:none!important}
+
+@media (max-width:640px){
+  /* groups: always outlined, one settings button opens Modify / Ungroup */
+  .gtools button:not(.gmore){display:none!important}
+  .gtools .gmore{display:flex!important;padding:10px}
+  .grpbox.menu .gtools .gmod,.grpbox.menu .gtools .gun{display:flex!important;font-size:13px;gap:6px;padding:10px 12px}
+  .gtools sl-icon{font-size:20px}
+  .glook{display:none!important}
+  /* notebook: icon centred, no pin */
+  .nbthumb{display:grid;place-items:center}
+  .nbthumb .mpage{position:absolute;inset:0;width:auto;height:auto;border-radius:14px;display:grid;place-items:center;padding:0}
+  #nbPin{display:none}
+  /* a tapped card: a big pencil just outside its top-right corner */
+  .card.hot .cset{width:calc(44px * var(--inv,1));height:calc(44px * var(--inv,1));top:calc(-26px * var(--inv,1));right:calc(-50px * var(--inv,1));font-size:calc(24px * var(--inv,1));opacity:1;outline:calc(3px * var(--inv,1)) solid var(--md-surface)}
+  /* comfortable tap targets */
+  sl-icon-button::part(base){padding:10px}
+  .panel sl-radio-button::part(button){height:40px;padding:0 16px;font-size:14px}
+  .sw button{width:36px;height:36px}
+  sl-switch{--width:52px;--height:32px;--thumb-size:16px}
+  sl-switch[checked]::part(thumb){width:24px;height:24px}
+  #tl{--thumb-size:24px}
+  #noteBar sl-button::part(base){min-height:40px}
+  .mnav a,.mnav button{height:52px}
+  .gsuggest{padding:10px 14px;font-size:14px}
+  .trash{right:12px;bottom:12px;height:72px;padding:0 24px}
 }

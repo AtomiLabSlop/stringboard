@@ -113,6 +113,13 @@ function hotCard(d) {
   document.addEventListener('pointermove', off);
 }          // view-only: which cards are turned over / opened up
 const factsMode = id => (st.cards[id] || {}).facts || st.set.facts;
+/* any interaction anywhere else turns flipped cards face up again */
+document.addEventListener('pointerdown', e => {
+  if (!flipped.size && !expanded.size) return;
+  const on = e.target.closest && e.target.closest('#cards .card'), keep = on && on.dataset.id;
+  [...flipped].forEach(id => { if (id !== keep) cornerClick(id); });
+  [...expanded].forEach(id => { if (id !== keep) cornerClick(id); });
+}, true);
 function cornerClick(id) {
   const m = factsMode(id), d = els[id];
   if (m === 'peek') { expanded.has(id) ? expanded.delete(id) : expanded.add(id); renderCards(); return; }
@@ -198,7 +205,7 @@ const GRP_SHOW = ['hover', 'line', 'fill'], GRP_SHOW_NAME = { hover: 'Outline on
 function drawGroups() {
   if (!grpLayer) { grpLayer = document.createElement('div'); grpLayer.className = 'grplayer'; stage.insertBefore(grpLayer, $('#notes'));
     grpFill = document.createElement('div'); grpFill.className = 'grpfills'; stage.insertBefore(grpFill, cardsEl); }   // fills sit under the cards
-  const sets = mode ? [] : rigidSets().filter(g => g.ids.filter(shown).length > 1), show = st.set.grpShow || 'hover', seen = new Set();
+  const sets = mode ? [] : rigidSets().filter(g => g.ids.filter(shown).length > 1), phone = compact(), show = phone ? 'line' : st.set.grpShow || 'hover', seen = new Set();   // phones: no hover, so outlines always show
   if (modifyKey && !sets.some(g => g.key === modifyKey)) modifyKey = null;
   grpLayer.style.setProperty('--inv', 1 / scale);
   sets.forEach(g => {
@@ -206,16 +213,17 @@ function drawGroups() {
     let el = grpLayer.querySelector(`[data-key="${g.key}"]`);
     if (!el) {
       el = document.createElement('div'); el.className = 'grpbox'; el.dataset.key = g.key;
-      el.innerHTML = '<svg class="gline" aria-hidden="true"><rect class="d" width="100%" height="100%" rx="12"/><rect class="l" width="100%" height="100%" rx="12"/></svg><div class="gtools"><button type="button" class="gmod"></button><button type="button" class="gun"><sl-icon name="x-lg"></sl-icon>Ungroup</button>'
+      el.innerHTML = '<svg class="gline" aria-hidden="true"><rect class="d" width="100%" height="100%" rx="12"/><rect class="l" width="100%" height="100%" rx="12"/></svg><div class="gtools"><button type="button" class="gmore" aria-label="Group settings"><sl-icon name="settings"></sl-icon></button><button type="button" class="gmod"></button><button type="button" class="gun"><sl-icon name="x-lg"></sl-icon>Ungroup</button>'
         + '<button type="button" class="glook" aria-label="How groups show"><sl-icon name="eye"></sl-icon></button></div>';
-      el.querySelector('.gmod').addEventListener('click', e => { e.stopPropagation(); toggleModify(g.key); });
+      el.querySelector('.gmore').addEventListener('click', e => { e.stopPropagation(); el.classList.toggle('menu'); });
+      el.querySelector('.gmod').addEventListener('click', e => { e.stopPropagation(); el.classList.remove('menu'); toggleModify(g.key); });
       el.querySelector('.gun').addEventListener('click', e => { e.stopPropagation(); ungroup(el.dataset.key); });
       el.querySelector('.glook').addEventListener('click', e => { e.stopPropagation();
         st.set.grpShow = GRP_SHOW[(GRP_SHOW.indexOf(st.set.grpShow || 'hover') + 1) % 3]; lookPreview = { x: e.clientX, y: e.clientY }; save(); syncSettings(); drawGroups(); toast(GRP_SHOW_NAME[st.set.grpShow] + '.'); });
       grpLayer.append(el);
     }
     // right after the look button is clicked the hovered group shows the chosen look as it is when not hovered, until the pointer moves
-    const r = groupRect(g.ids), mod = g.key === modifyKey, near = g.key === hoverKey || mod, hot = near && !(lookPreview && !mod);
+    const r = groupRect(g.ids), mod = g.key === modifyKey, near = g.key === hoverKey || mod || phone, hot = near && !(lookPreview && !mod);
     let f = grpFill.querySelector(`[data-key="${g.key}"]`); if (!f) { f = document.createElement('div'); f.className = 'grpfill'; f.dataset.key = g.key; grpFill.append(f); }
     Object.assign(el.style, { left: r.x + 'px', top: r.y + 'px', width: r.w + 'px', height: r.h + 'px' }); f.style.cssText = el.style.cssText;
     f.className = 'grpfill' + (mod ? ' mod' : hot ? ' hot' : show === 'fill' ? ' on' : '');
@@ -494,6 +502,12 @@ function cardsBox() {
 function clampPan(r) {
   const b = cardsBox(); if (!b) return;
   const tx = (r.width - VW * scale) / 2, ty = (r.height - VH * scale) / 2;
+  if (compact()) {   // phones: zoom wherever you pinch; only keep at least a strip of the cards on screen
+    const m = 80, L = tx + pan.x + b.x0 * scale, R = tx + pan.x + b.x1 * scale, T = ty + pan.y + b.y0 * scale, B = ty + pan.y + b.y1 * scale;
+    if (R < m) pan.x += m - R; if (L > r.width - m) pan.x -= L - (r.width - m);
+    if (B < m) pan.y += m - B; if (T > r.height - m) pan.y -= T - (r.height - m);
+    return;
+  }
   const sx = tx + pan.x + b.cx * scale, sy = ty + pan.y + b.cy * scale;
   if (sx < 0) pan.x -= sx; if (sx > r.width) pan.x -= sx - r.width;
   if (sy < 0) pan.y -= sy; if (sy > r.height) pan.y -= sy - r.height;
@@ -502,6 +516,7 @@ function layout() {
   const r = board.getBoundingClientRect();
   scale = Math.min(r.width / VW, r.height / VH) * zoom;
   clampPan(r);
+  stage.style.setProperty('--inv', 1 / scale);   // lets on-board controls keep a fixed on-screen size
   stage.style.transform = `translate(${(r.width - VW * scale) / 2 + pan.x}px,${(r.height - VH * scale) / 2 + pan.y}px) scale(${scale})`;
   $('#mapStage').style.transform = stage.style.transform; // the map sits under the lamp's shading, so it darkens like the board
   $('#zPct').textContent = Math.round(zoom * 100) + '%';
@@ -562,7 +577,7 @@ board.addEventListener('pointerdown', e => {
 board.addEventListener('pointerdown', e => {
   if (mode || e.button > 0 || e.target.closest('.card,.note,.panel,#noteBar,.zoom,.grpbox')) return;
   const sx = e.clientX, sy = e.clientY, p0 = { ...pan }; let moved = false;
-  const mv = ev => { if (pinch) return; const dx = ev.clientX - sx, dy = ev.clientY - sy; if (!moved && Math.hypot(dx, dy) < 4) return; moved = true; board.classList.add('panning'); pan.x = p0.x + dx; pan.y = p0.y + dy; layout(); };
+  const mv = ev => { if (pinched) return; const dx = ev.clientX - sx, dy = ev.clientY - sy; if (!moved && Math.hypot(dx, dy) < 4) return; moved = true; board.classList.add('panning'); pan.x = p0.x + dx; pan.y = p0.y + dy; layout(); };
   const up = () => { board.removeEventListener('pointermove', mv); board.removeEventListener('pointerup', up); board.removeEventListener('pointercancel', up); board.classList.remove('panning'); if (moved && openCard) placeCardPanel(openCard); };
   board.setPointerCapture(e.pointerId); board.addEventListener('pointermove', mv); board.addEventListener('pointerup', up); board.addEventListener('pointercancel', up);
 });
@@ -573,17 +588,19 @@ function toVirtual(e) { const r = stage.getBoundingClientRect(); return { x: (e.
 function dragify(el, get, set, onClick) {
   el.addEventListener('pointerdown', e => {
     if (mode || e.button > 0 || e.target.closest('.corner,.cset,.back ul')) return;
-    if (e.target.closest('.txt') && document.activeElement === e.target.closest('.txt')) return;
+    if (e.target.closest('.txt') && document.activeElement === e.target.closest('.txt') && e.pointerType !== 'touch') return;
     if (!e.target.closest('.txt')) e.preventDefault();
     el._drag(e);
   });
   el._drag = (e, click = onClick) => {
-    const start = toVirtual(e), p0 = { ...get() }; let moved = false;
+    const start = toVirtual(e), p0 = { ...get() }, isNote = el.classList.contains('note'); let moved = false, overTrash = false;
     el.setPointerCapture(e.pointerId);
     const mv = ev => {
+      if (pinched && ev.pointerType === 'touch') return;   // the board was pinched during this gesture
       const v = toVirtual(ev), dx = v.x - start.x, dy = v.y - start.y;
       if (!moved && Math.hypot(dx, dy) * scale < 5) return;
-      if (!moved) { moved = true; el.classList.add('drag'); hideNoteBar(); if (el.classList.contains('card')) bringToFront(el.dataset.id); }
+      if (!moved) { moved = true; el.classList.add('drag'); hideNoteBar(); if (el.classList.contains('card')) bringToFront(el.dataset.id); if (isNote) $('#trash').hidden = false; }
+      if (isNote) { const t = $('#trash').getBoundingClientRect(); overTrash = ev.clientX >= t.left && ev.clientX <= t.right && ev.clientY >= t.top && ev.clientY <= t.bottom; $('#trash').classList.toggle('over', overTrash); el.classList.toggle('binning', overTrash); }
       const np = { x: Math.round(p0.x + dx), y: Math.round(p0.y + dy) };   // anywhere: the board pans and zooms to follow
       el.style.left = np.x + 'px'; el.style.top = np.y + 'px'; set(np);
       renderStrings();
@@ -591,6 +608,8 @@ function dragify(el, get, set, onClick) {
     const up = ev => {
       el.removeEventListener('pointermove', mv); el.removeEventListener('pointerup', up); el.removeEventListener('pointercancel', up);
       el.classList.remove('drag');
+      if (isNote) { $('#trash').hidden = true; $('#trash').classList.remove('over'); }
+      if (isNote && moved && overTrash) { deleteNote(el.dataset.nid, p0); return; }   // dropped on the bin
       if (ev.type === 'pointercancel' && !moved) return;
       if (moved) { save(); if (openCard && el.dataset.id === openCard) placeCardPanel(openCard); } else click && click(e);
     };
@@ -795,7 +814,7 @@ $('#resetStyles').addEventListener('click', () => {
 $('#arrangeAll').addEventListener('click', arrangeAll);
 $('#arrangeTray').addEventListener('click', arrangeAll);
 /* ---------- phones: menu drawer, icon-only update, short position label, pinch zoom ---------- */
-const compact = () => matchMedia('(max-width: 640px)').matches;
+function compact() { return matchMedia('(max-width: 640px)').matches; }
 $('#menuBtn').addEventListener('click', () => $('#menuDrawer').show());
 $('#updIcon').addEventListener('click', () => $('#updBtn').click());
 $$('.mnav button').forEach(b => b.addEventListener('click', () => {
@@ -803,10 +822,12 @@ $$('.mnav button').forEach(b => b.addEventListener('click', () => {
   if (a === 'settings') $('#infoBtn').click(); else if (a === 'arrange') arrangeAll(); else if (a === 'fit') $('#zFit').click();
   else if (a === 'notebook') nbOpen(true); else if (a === 'about') $('#about').show();
 }));
-const touches = new Map(); let pinch = null;
+const touches = new Map(); let pinch = null, pinched = false;   // pinched: this gesture has pinched, so the leftover finger does nothing
 board.addEventListener('pointerdown', e => {
-  if (e.pointerType !== 'touch') return; touches.set(e.pointerId, { x: e.clientX, y: e.clientY });
-  if (touches.size === 2) { const [a, b] = [...touches.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), z: zoom }; board.classList.add('pinching'); }
+  if (e.pointerType !== 'touch') return;
+  if (e.isPrimary) { touches.clear(); pinch = null; pinched = false; }   // first finger = a fresh gesture (drops any lost touches)
+  touches.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (touches.size === 2) { const [a, b] = [...touches.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) || 1, z: zoom }; pinched = true; board.classList.add('pinching'); }
 }, true);
 board.addEventListener('pointermove', e => {
   if (!touches.has(e.pointerId)) return; touches.set(e.pointerId, { x: e.clientX, y: e.clientY });
@@ -1173,7 +1194,7 @@ board.addEventListener('pointerdown', e => {
 function renderNotes() {
   notesEl.innerHTML = '';
   st.notes.forEach(n => {
-    const d = document.createElement('div');
+    const d = document.createElement('div'); d.dataset.nid = n.id;
     d.className = `note ${n.size} ${n.color} font-${n.font}` + (selNote === n.id ? ' sel' : '');
     d.style.left = n.x + 'px'; d.style.top = n.y + 'px'; d.style.rotate = n.rot + 'deg';
     const t = document.createElement('div'); t.className = 'txt'; t.contentEditable = 'true'; t.spellcheck = false; t.textContent = n.text || '';
@@ -1198,11 +1219,13 @@ $$('#noteBar .seg sl-button').forEach(b => b.addEventListener('click', () => {
   n[b.parentNode.dataset.k] = b.dataset.v; save(); const id = n.id; renderNotes();
   const el = [...notesEl.children][st.notes.indexOf(n)]; selectNote(id, el);
 }));
-$('#noteDel').addEventListener('click', () => {
-  const i = st.notes.findIndex(x => x.id === selNote); if (i < 0) return;
-  const [gone] = st.notes.splice(i, 1); save(); hideNoteBar(); renderNotes();
+function deleteNote(id, back) {
+  const i = st.notes.findIndex(x => x.id === id); if (i < 0) return;
+  const [gone] = st.notes.splice(i, 1); if (back) { gone.x = back.x; gone.y = back.y; }   // undo puts it back where it was picked up
+  save(); hideNoteBar(); renderNotes();
   toast('Note deleted.', 'Undo', () => { st.notes.splice(i, 0, gone); save(); renderNotes(); });
-});
+}
+$('#noteDel').addEventListener('click', () => deleteNote(selNote));
 board.addEventListener('pointerdown', e => { if (!e.target.closest('.note,#noteBar')) hideNoteBar(); });
 $$('.pad').forEach(pad => pad.addEventListener('pointerdown', e => {
   e.preventDefault(); const color = pad.dataset.color;
@@ -1252,6 +1275,7 @@ function nbSync() {
 }
 function nbOpen(open) {
   $('#nb').hidden = !open; $('#nbTab').setAttribute('aria-expanded', open); $('#nbTab').classList.toggle('out', open); $('.nbslot').classList.toggle('empty', open);
+  if (open && compact() && nbPinned) $('#nbPin').click();   // no pinning on phones: the notebook covers most of the screen
   if (open) { nbSync(); requestAnimationFrame(() => $('#nbText').focus()); }
 }
 $('#nbTab').addEventListener('click', () => nbOpen($('#nb').hidden));
