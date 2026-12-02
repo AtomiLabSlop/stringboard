@@ -382,6 +382,7 @@ function lightStrings(id) {
 }
 function renderTimeline() {
   const tl = $('#tl'); tl.max = st.now; tl.value = view;
+  setMPos();
   const s = S.steps[view];
   $('#capT').textContent = (view === st.now ? 'Now · ' : '') + SB.posLabel(S, s.ch) + ' · ' + s.title + '.';
   $('#capD').textContent = s.text;
@@ -428,6 +429,7 @@ function syncMoveBtn() { const v = $('#nxPos').hidden ? '' : $('#nxPos').value; 
 let capT = null, capPinned = false, capOpen = false;
 const capBox = $('#capBox');
 // line the box up with the slider track: same left edge, same width
+function setMPos() { const e = $('#mPos'); if (e) e.textContent = SB.posLabel(S, S.steps[view].ch); }
 function placeCap() {   // at the slider's width, just under the header
   const t = $('#tl').getBoundingClientRect(), p = $('.tl').getBoundingClientRect(), h = $('.top').getBoundingClientRect();
   capBox.style.left = (t.left - p.left) + 'px'; capBox.style.width = t.width + 'px'; capBox.style.top = (h.bottom - p.top + 6) + 'px';
@@ -560,7 +562,7 @@ board.addEventListener('pointerdown', e => {
 board.addEventListener('pointerdown', e => {
   if (mode || e.button > 0 || e.target.closest('.card,.note,.panel,#noteBar,.zoom,.grpbox')) return;
   const sx = e.clientX, sy = e.clientY, p0 = { ...pan }; let moved = false;
-  const mv = ev => { const dx = ev.clientX - sx, dy = ev.clientY - sy; if (!moved && Math.hypot(dx, dy) < 4) return; moved = true; board.classList.add('panning'); pan.x = p0.x + dx; pan.y = p0.y + dy; layout(); };
+  const mv = ev => { if (pinch) return; const dx = ev.clientX - sx, dy = ev.clientY - sy; if (!moved && Math.hypot(dx, dy) < 4) return; moved = true; board.classList.add('panning'); pan.x = p0.x + dx; pan.y = p0.y + dy; layout(); };
   const up = () => { board.removeEventListener('pointermove', mv); board.removeEventListener('pointerup', up); board.removeEventListener('pointercancel', up); board.classList.remove('panning'); if (moved && openCard) placeCardPanel(openCard); };
   board.setPointerCapture(e.pointerId); board.addEventListener('pointermove', mv); board.addEventListener('pointerup', up); board.addEventListener('pointercancel', up);
 });
@@ -633,6 +635,13 @@ function placeCardPanel(id) {
   Object.assign(p.style, { left: '', right: '', top: '', bottom: '', width: '', height: '' });
   requestAnimationFrame(() => {
     const pr = p.getBoundingClientRect(), cr = d.getBoundingClientRect(), br = board.getBoundingClientRect(), gap = 24;
+    if (compact()) {   // bottom sheet: the card goes above it, under the header
+      const top = $('.top').getBoundingClientRect().bottom + 12, room = pr.top - gap - top;
+      const want = cr.height <= room ? top + (room - cr.height) / 2 : top, dy = want - cr.top; if (Math.abs(dy) < 4) return;
+      const y0 = pan.y, t0 = performance.now(), run = ++panAnim;
+      const stepY = now => { if (run !== panAnim) return; const k = Math.min(1, (now - t0) / 320), e = 1 - (1 - k) ** 3; pan.y = y0 + dy * e; layout(); if (k < 1) requestAnimationFrame(stepY); };
+      requestAnimationFrame(stepY); return;
+    }
     const over = cr.right - (pr.left - gap); if (over <= 0) return;
     const shift = Math.min(over, cr.left - br.left - gap); if (shift <= 0) return;   // never push the card off the left edge
     const x0 = pan.x, t0 = performance.now(), D = 320, run = ++panAnim;
@@ -785,6 +794,28 @@ $('#resetStyles').addEventListener('click', () => {
 });
 $('#arrangeAll').addEventListener('click', arrangeAll);
 $('#arrangeTray').addEventListener('click', arrangeAll);
+/* ---------- phones: menu drawer, icon-only update, short position label, pinch zoom ---------- */
+const compact = () => matchMedia('(max-width: 640px)').matches;
+$('#menuBtn').addEventListener('click', () => $('#menuDrawer').show());
+$('#updIcon').addEventListener('click', () => $('#updBtn').click());
+$$('.mnav button').forEach(b => b.addEventListener('click', () => {
+  $('#menuDrawer').hide(); const a = b.dataset.act;
+  if (a === 'settings') $('#infoBtn').click(); else if (a === 'arrange') arrangeAll(); else if (a === 'fit') $('#zFit').click();
+  else if (a === 'notebook') nbOpen(true); else if (a === 'about') $('#about').show();
+}));
+const touches = new Map(); let pinch = null;
+board.addEventListener('pointerdown', e => {
+  if (e.pointerType !== 'touch') return; touches.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (touches.size === 2) { const [a, b] = [...touches.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), z: zoom }; board.classList.add('pinching'); }
+}, true);
+board.addEventListener('pointermove', e => {
+  if (!touches.has(e.pointerId)) return; touches.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (!pinch || touches.size < 2) return; e.stopImmediatePropagation();
+  const [a, b] = [...touches.values()], d = Math.hypot(a.x - b.x, a.y - b.y);
+  zoomTo(pinch.z * d / pinch.d, (a.x + b.x) / 2, (a.y + b.y) / 2);
+}, true);
+const endTouch = e => { touches.delete(e.pointerId); if (touches.size < 2 && pinch) { pinch = null; board.classList.remove('pinching'); } };
+board.addEventListener('pointerup', endTouch, true); board.addEventListener('pointercancel', endTouch, true);
 $('#resetAll').addEventListener('click', () => {
   Object.assign(st, { pos: {}, cards: {}, ink: [], cardInk: {}, notes: [], order: [], notebook: '', nb: null, set: Object.assign({}, DEF) });
   flipped.clear(); expanded.clear(); closePanel('info');

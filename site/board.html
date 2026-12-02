@@ -18,6 +18,8 @@
 </defs></svg>
 <div class="app" id="app">
 <header class="top card-surface">
+  <sl-icon-button id="menuBtn" class="m-only" name="menu" label="Menu"></sl-icon-button>
+  <span class="mpos m-only" id="mPos" aria-hidden="true"></span>
   <a class="home" href="index.html"><sl-icon name="house" aria-hidden="true"></sl-icon><span>Home</span></a>
   <div class="tl">
     <div class="tlrow"><span>Start</span><sl-range id="tl" min="0" step="1" tooltip="none" label="Story timeline"></sl-range><span>Now</span>
@@ -30,6 +32,7 @@
   </div>
   <div class="hw">
     <sl-button id="updBtn" outline><sl-icon slot="prefix" name="flag"></sl-icon>Update progress</sl-button>
+    <sl-icon-button id="updIcon" class="m-only" name="flag" label="Update progress"></sl-icon-button>
     <sl-icon-button id="undoBtn" name="arrow-counterclockwise" label="Undo" disabled></sl-icon-button>
     <sl-icon-button id="redoBtn" name="arrow-clockwise" label="Redo" disabled></sl-icon-button>
     <sl-divider vertical></sl-divider>
@@ -299,6 +302,17 @@
   <sl-button slot="footer" id="impNo" outline>Cancel</sl-button>
   <sl-button slot="footer" id="impYes" variant="primary">Open anyway</sl-button>
 </sl-dialog>
+<sl-drawer id="menuDrawer" class="mdrawer" placement="start" label="Stringboard">
+  <nav class="mnav">
+    <a href="index.html"><sl-icon name="house"></sl-icon>Home</a>
+    <button type="button" data-act="settings"><sl-icon name="gear"></sl-icon>Board settings</button>
+    <button type="button" data-act="arrange"><sl-icon name="diagram-3"></sl-icon>Auto-arrange</button>
+    <button type="button" data-act="fit"><sl-icon name="fit_screen"></sl-icon>Fit to screen</button>
+    <button type="button" data-act="notebook"><sl-icon name="menu_book"></sl-icon>Notebook</button>
+    <hr>
+    <button type="button" data-act="about"><sl-icon name="question-circle"></sl-icon>About</button>
+  </nav>
+</sl-drawer>
 <sl-dialog id="nxDlg" label="Moving on?" class="epdlg">
   <sl-select id="nxPos" label="Chapter" style="margin-bottom:16px"></sl-select>
   <sl-textarea id="nxTxt" label="What happened last? (optional)" rows="2" resize="auto"></sl-textarea>
