@@ -410,3 +410,14 @@ sl-switch[checked]::part(thumb){transform:none}
   .gsuggest{padding:10px 14px;font-size:14px}
   .trash{right:12px;bottom:12px;height:72px;padding:0 24px}
 }
+
+@media (max-width:640px){
+  /* groups: a solid soft grey area, no outline */
+  .board{--gfill:rgb(30 27 26 / 7%);--gfill-hot:rgb(30 27 26 / 10%)}
+  .board.bg-leather{--gfill:rgb(255 255 255 / 10%);--gfill-hot:rgb(255 255 255 / 14%)}
+  .grpbox .gline{display:none}
+  .grpfill.hot{background:var(--gfill-hot)}
+  /* notebook button: only the icon, centred both ways */
+  .nbthumb .mhead,.nbthumb .mtext,.nbthumb .mtabs{display:none!important}
+  .nbthumb .mpage::before{margin:auto}
+}

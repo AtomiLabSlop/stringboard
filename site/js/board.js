@@ -183,7 +183,7 @@ function rigidSets(v = view) {
   return Object.values(sets).filter(ids => ids.length > 1).map(ids => ({ ids, key: ids.slice().sort().join(','),
     user: vg.some(g => g.some(x => ids.includes(x))), fam: bonds.some(({ a }) => ids.includes(a)) }));
 }
-var modifyKey = null, hoverKey = null, grpLayer = null, grpFill = null, lookPreview = null;   // lookPreview: pointer spot after the look button was clicked   // var: used by renders that can run before this point
+var tapKey = null, modifyKey = null, hoverKey = null, grpLayer = null, grpFill = null, lookPreview = null;   // lookPreview: pointer spot after the look button was clicked   // var: used by renders that can run before this point
 function moveGroup(id, np) {
   const set = rigidSets().find(g => g.ids.includes(id)); if (!set || set.key === modifyKey) return;   // in Modify, cards move one by one
   const c = byId(id), old = st.pos[id] || { x: c.x, y: c.y }, dx = np.x - old.x, dy = np.y - old.y; if (!dx && !dy) return;
@@ -205,7 +205,7 @@ const GRP_SHOW = ['hover', 'line', 'fill'], GRP_SHOW_NAME = { hover: 'Outline on
 function drawGroups() {
   if (!grpLayer) { grpLayer = document.createElement('div'); grpLayer.className = 'grplayer'; stage.insertBefore(grpLayer, $('#notes'));
     grpFill = document.createElement('div'); grpFill.className = 'grpfills'; stage.insertBefore(grpFill, cardsEl); }   // fills sit under the cards
-  const sets = mode ? [] : rigidSets().filter(g => g.ids.filter(shown).length > 1), phone = compact(), show = phone ? 'line' : st.set.grpShow || 'hover', seen = new Set();   // phones: no hover, so outlines always show
+  const sets = mode ? [] : rigidSets().filter(g => g.ids.filter(shown).length > 1), phone = compact(), show = phone ? 'fill' : st.set.grpShow || 'hover', seen = new Set();   // phones: no hover, so groups always show as a soft grey area
   if (modifyKey && !sets.some(g => g.key === modifyKey)) modifyKey = null;
   grpLayer.style.setProperty('--inv', 1 / scale);
   sets.forEach(g => {
@@ -223,7 +223,7 @@ function drawGroups() {
       grpLayer.append(el);
     }
     // right after the look button is clicked the hovered group shows the chosen look as it is when not hovered, until the pointer moves
-    const r = groupRect(g.ids), mod = g.key === modifyKey, near = g.key === hoverKey || mod || phone, hot = near && !(lookPreview && !mod);
+    const r = groupRect(g.ids), mod = g.key === modifyKey, near = phone ? g.key === tapKey || mod : g.key === hoverKey || mod, /* phones: the settings button comes with a tap */ hot = near && !(lookPreview && !mod);
     let f = grpFill.querySelector(`[data-key="${g.key}"]`); if (!f) { f = document.createElement('div'); f.className = 'grpfill'; f.dataset.key = g.key; grpFill.append(f); }
     Object.assign(el.style, { left: r.x + 'px', top: r.y + 'px', width: r.w + 'px', height: r.h + 'px' }); f.style.cssText = el.style.cssText;
     f.className = 'grpfill' + (mod ? ' mod' : hot ? ' hot' : show === 'fill' ? ' on' : '');
@@ -815,6 +815,14 @@ $('#arrangeAll').addEventListener('click', arrangeAll);
 $('#arrangeTray').addEventListener('click', arrangeAll);
 /* ---------- phones: menu drawer, icon-only update, short position label, pinch zoom ---------- */
 function compact() { return matchMedia('(max-width: 640px)').matches; }
+document.addEventListener('pointerdown', e => {
+  if (e.pointerType !== 'touch') return;
+  const card = e.target.closest && e.target.closest('#cards .card');
+  $$('#cards .card.hot').forEach(d => { if (d !== card) { d.classList.remove('hot'); if (litId === d.dataset.id) lightStrings(null); } });   // touch has no 'pointer left'
+  if (!compact() || e.target.closest('.gtools')) return;
+  const g = board.contains(e.target) ? groupAt(e) : null, k = g ? g.key : null;
+  if (k !== tapKey) { tapKey = k; $$('.grpbox.menu').forEach(b => b.classList.remove('menu')); drawGroups(); }
+}, true);
 $('#menuBtn').addEventListener('click', () => $('#menuDrawer').show());
 $('#updIcon').addEventListener('click', () => $('#updBtn').click());
 $$('.mnav button').forEach(b => b.addEventListener('click', () => {

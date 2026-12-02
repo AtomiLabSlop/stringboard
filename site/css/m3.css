@@ -163,7 +163,9 @@ sl-radio-button::part(button){border:0;box-shadow:inset 0 0 0 1px var(--md-outli
 .about .support{margin-top:22px;padding-top:18px;border-top:1px solid var(--md-outline-variant)}
 .about .support h3{margin:0 0 8px;font-size:14px;font-weight:500;color:var(--md-on-surface)}
 .about .support img{display:block;border-radius:8px}
-.aboutfab{position:fixed;top:12px;right:12px;font-size:24px;z-index:5}
+.aboutfab{position:fixed;top:12px;right:12px;font-size:28px;z-index:5;color:var(--md-on-surface-variant)}
+.aboutfab::part(base){background:#fff;padding:10px;box-shadow:0 1px 3px rgb(0 0 0 / 12%)}
+.aboutfab::part(base):hover{background:color-mix(in srgb,#fff,var(--md-on-surface) 6%)}
 
 /* landing: category cards (icon, name, an example) instead of a segmented row */
 .catcards{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
