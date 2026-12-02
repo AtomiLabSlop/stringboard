@@ -17,6 +17,7 @@
 .soonTag{font-size:12px;color:var(--muted);margin-left:8px}
 .soon{margin:-8px 0 0;color:var(--muted);font-size:var(--sl-font-size-small)}.soon a{color:var(--md-primary)}
 .mlnote{margin-top:12px;padding:12px 16px;border:0;border-radius:12px;background:var(--md-tertiary-container);font-size:var(--sl-font-size-small);color:var(--md-on-tertiary-container)}
+.behind{display:block;margin-top:4px;color:var(--md-sys-color-on-surface-variant,#555)}.behind a{color:inherit}
 .checkrow{display:flex;gap:12px;align-items:center;margin-top:10px}.checkrow .status{margin:0;min-height:0}
 .mlnote b{color:var(--ink);font-weight:600}.mlnote p{margin:2px 0 0}
 #mlProg{margin-top:10px}#mlProg sl-progress-bar{--height:8px}
@@ -143,6 +144,7 @@ document.querySelectorAll('.catcards button').forEach(b=>b.addEventListener('cli
 document.querySelectorAll('.catcards small').forEach(e=>{const t=CAT.titles.find(x=>x.type===e.dataset.ex&&x.status!=='soon');e.textContent=t?t.title.replace(/ \(.*\)$/,''):''});
 $('#cat').addEventListener('sl-change',syncCats);syncCats();
 fillTitles();
+let airingP=null;const airing=()=>airingP||(airingP=fetch('data/airing.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>j.shows||{}).catch(()=>({})));
 game.addEventListener('sl-change',async()=>{
   S=null;SB.applyBackground(null);$('#soonPick').classList.add('hidden');update();
   if(!game.value)return;
@@ -154,6 +156,9 @@ game.addEventListener('sl-change',async()=>{
   const U=SB.unitsOf(S||{type:entry&&entry.type});part.hidden=!SB.isSaga(S);
   if(SB.isSaga(S)){part.label=U.partLabel;part.placeholder='Choose a '+U.partLabel.toLowerCase()+'…';part.innerHTML='';S.parts.forEach((p,i)=>{const o=document.createElement('sl-option');o.value=String(i+1);o.textContent=p.n;part.append(o)});part.value='';}
   if(S){ch.label=U.label;ch.placeholder=U.placeholder;$('#chHelp').innerHTML=U.help;ch.inputmode=SB.typeOf(S)==='series'?'text':'numeric';}
+  // series: say when episodes have aired after what this board covers (dates from the scheduled TVmaze check)
+  if(S&&SB.typeOf(S)==='series'){const a=(await airing())[game.value];
+    if(a&&a.aired>a.covered)$('#chHelp').innerHTML+=` <span class="behind">This board covers up to ${SB.fmtPos('series',a.covered)}. Newer episodes have aired and are on their way. <a href="https://www.tvmaze.com" target="_blank" rel="noopener">Episode dates: TVmaze</a></span>`;}
   // the optional "what happened last" field speaks the title's language
   const isGame=SB.typeOf(S)==='game';
   last.label=isGame?'What did you do last? (optional)':'What happened last? (optional)';
