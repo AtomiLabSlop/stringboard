@@ -1,0 +1,63 @@
+name: Check TVmaze for new episodes
+
+# Every 6 hours: compare each series board with TVmaze's episode list.
+# - site/data/airing.json is updated (the landing page says when newer episodes have aired) and the site redeployed
+# - one issue, "New episodes to add", lists the boards that are behind with a ready prompt for each; closed when none are
+# The board data itself is never changed here: update packages are merged by hand with tools/merge_update.py.
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: tvmaze-check
+  cancel-in-progress: false
+
+env:
+  TARGET: ${{ vars.CONTENT_BRANCH || 'm3' }}   # the branch whose boards are checked (main once m3 is merged)
+  TITLE: New episodes to add
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ env.TARGET }}
+
+      - name: Check TVmaze
+        run: python3 tools/tvmaze_check.py --report report.md
+
+      - name: Save and redeploy if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add site/data/airing.json tools/tvmaze.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git -c user.name="AtomiLabSlop" -c user.email="noreply@atomilab.fi" commit -m "TVmaze check: update airing info"
+          git push origin HEAD:${TARGET}
+          # pushes made with the workflow token don't trigger other workflows, so start the deploy explicitly
+          if [ "$TARGET" = "main" ]; then wf=deploy-ftp.yml; else wf=deploy-m3.yml; fi
+          gh workflow run "$wf" --ref "$TARGET"
+
+      - name: Open, update or close the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          num=$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=open&per_page=100" --jq "[.[] | select(.title == \"${TITLE}\" and .pull_request == null)][0].number // empty")
+          if [ -s report.md ]; then
+            { echo "Episodes that have aired after what these boards cover (checked $(date -u +%F), episode data from TVmaze)."
+              echo
+              echo "Bring the JSON back and merge it with \`python3 tools/merge_update.py update.json\`."
+              echo
+              cat report.md; } > body.md
+            if [ -n "$num" ]; then gh api -X PATCH "repos/${GITHUB_REPOSITORY}/issues/$num" -F body=@body.md >/dev/null
+            else gh api "repos/${GITHUB_REPOSITORY}/issues" -f title="$TITLE" -F body=@body.md >/dev/null; fi
+          elif [ -n "$num" ]; then
+            gh api -X PATCH "repos/${GITHUB_REPOSITORY}/issues/$num" -f state=closed >/dev/null
+          fi
