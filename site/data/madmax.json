@@ -1,0 +1,1609 @@
+{
+ "id": "madmax",
+ "title": "Mad Max",
+ "type": "movie",
+ "parts": [
+  {
+   "n": "Mad Max (1979)",
+   "short": "Mad Max"
+  },
+  {
+   "n": "Mad Max 2 (1981)",
+   "short": "Mad Max 2"
+  },
+  {
+   "n": "Mad Max Beyond Thunderdome (1985)",
+   "short": "Mad Max Beyond Thunderdome"
+  },
+  {
+   "n": "Mad Max: Fury Road (2015)",
+   "short": "Mad Max: Fury Road"
+  },
+  {
+   "n": "Furiosa: A Mad Max Saga (2024)",
+   "short": "Furiosa: A Mad Max Saga"
+  }
+ ],
+ "unit": "Minute",
+ "partLabel": "Film",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1020,
+   "title": "The Main Force Patrol",
+   "text": "Max Rockatansky works as a highway patrol officer in a society losing its ability to maintain order. A pursuit ends in the death of a fugitive known as the Nightrider.",
+   "kw": [
+    "Max",
+    "Goose",
+    "Nightrider",
+    "Main Force Patrol",
+    "highway",
+    "Australia"
+   ]
+  },
+  {
+   "ch": 1045,
+   "title": "The gang's arrival",
+   "text": "Toecutter and his motorcycle gang arrive in the region and terrorize its inhabitants. Johnny the Boy is arrested after an attack but released when the witnesses fail to appear.",
+   "kw": [
+    "Toecutter",
+    "Johnny",
+    "Bubba",
+    "Goose",
+    "gang",
+    "police"
+   ]
+  },
+  {
+   "ch": 1070,
+   "title": "A family holiday",
+   "text": "Goose is badly burned after the gang retaliates against him. Max tries to leave police work behind and takes his family away, but the gang encounters Jessie and her child.",
+   "kw": [
+    "Goose",
+    "Max",
+    "Jessie",
+    "Sprog",
+    "May",
+    "retirement"
+   ]
+  },
+  {
+   "ch": 1093,
+   "title": "Vengeance",
+   "text": "After the attack on his family, Max returns to the road and hunts down members of the gang. He leaves Johnny in a fatal predicament and drives into an increasingly uncertain future.",
+   "kw": [
+    "Max",
+    "Jessie",
+    "Sprog",
+    "Toecutter",
+    "Bubba",
+    "Johnny"
+   ]
+  },
+  {
+   "ch": 2025,
+   "title": "The desert wanderer",
+   "text": "Max survives alone in a world where fuel has become a precious resource. He captures a pilot who leads him toward a fortified refinery surrounded by a hostile gang.",
+   "kw": [
+    "Max",
+    "Gyro Captain",
+    "Dog",
+    "refinery",
+    "fuel",
+    "wasteland"
+   ]
+  },
+  {
+   "ch": 2050,
+   "title": "The refinery",
+   "text": "Max negotiates with a community led by Pappagallo while Lord Humungus offers the inhabitants a deceptive promise of safety. Max agrees to help obtain transport in return for fuel.",
+   "kw": [
+    "Pappagallo",
+    "Humungus",
+    "Wez",
+    "Feral Kid",
+    "refinery",
+    "fuel"
+   ]
+  },
+  {
+   "ch": 2075,
+   "title": "The escape plan",
+   "text": "Max attempts to leave independently but is attacked and loses his vehicle and dog. The Gyro Captain brings him back to the refinery, where Max volunteers to drive the tanker.",
+   "kw": [
+    "Max",
+    "Dog",
+    "Gyro Captain",
+    "Interceptor",
+    "tanker",
+    "refinery"
+   ]
+  },
+  {
+   "ch": 2096,
+   "title": "The decoy",
+   "text": "The settlers escape while Max draws their pursuers away. Humungus and Wez die in the confrontation, and Max learns that the tanker was a decoy while the community's fuel traveled elsewhere.",
+   "kw": [
+    "Max",
+    "Feral Kid",
+    "Humungus",
+    "Wez",
+    "tanker",
+    "settlers"
+   ]
+  },
+  {
+   "ch": 3025,
+   "title": "Bartertown",
+   "text": "After his possessions are stolen, Max reaches a desert trading settlement ruled by Aunty Entity. She offers him a deal involving Master Blaster, who controls the settlement's energy supply.",
+   "kw": [
+    "Max",
+    "Aunty Entity",
+    "Master",
+    "Blaster",
+    "Bartertown",
+    "Underworld"
+   ]
+  },
+  {
+   "ch": 3050,
+   "title": "Thunderdome",
+   "text": "Max confronts Blaster in the settlement's arena but refuses to kill him after seeing his face. Aunty's followers kill Blaster, and Max is banished into the desert.",
+   "kw": [
+    "Max",
+    "Blaster",
+    "Master",
+    "Aunty Entity",
+    "Thunderdome",
+    "exile"
+   ]
+  },
+  {
+   "ch": 3075,
+   "title": "The children of the oasis",
+   "text": "A community of children rescues Max and interprets his arrival through stories about a legendary pilot. Savannah leads a group away in search of civilization despite Max's warning about the dangers outside.",
+   "kw": [
+    "Max",
+    "Savannah",
+    "children",
+    "oasis",
+    "Captain Walker",
+    "Tell"
+   ]
+  },
+  {
+   "ch": 3107,
+   "title": "A new home",
+   "text": "Max helps the children and Master escape Bartertown, then remains behind so their aircraft can take off. The survivors establish a new community in the ruins of a city and preserve the memory of their journey.",
+   "kw": [
+    "Max",
+    "Master",
+    "Savannah",
+    "Jedediah",
+    "aircraft",
+    "city"
+   ]
+  },
+  {
+   "ch": 4025,
+   "title": "The Citadel",
+   "text": "Max is captured by the War Boys of a water-controlling stronghold. Imperator Furiosa departs with a War Rig, then changes course while secretly carrying the wives of Immortan Joe.",
+   "kw": [
+    "Max",
+    "Furiosa",
+    "Immortan Joe",
+    "War Boys",
+    "Citadel",
+    "War Rig"
+   ]
+  },
+  {
+   "ch": 4050,
+   "title": "The pursuit",
+   "text": "Joe's forces pursue Furiosa across the desert, taking Max along as a prisoner and blood donor. After surviving a storm, Max encounters Furiosa and the women and reluctantly joins their escape.",
+   "kw": [
+    "Max",
+    "Furiosa",
+    "Nux",
+    "wives",
+    "storm",
+    "War Rig"
+   ]
+  },
+  {
+   "ch": 4075,
+   "title": "Losses on the road",
+   "text": "The fugitives struggle to outrun the pursuing forces. Angharad dies, and the abandoned War Boy Nux gradually becomes an ally through his connection with Capable.",
+   "kw": [
+    "Angharad",
+    "Capable",
+    "Nux",
+    "Furiosa",
+    "Max",
+    "pursuit"
+   ]
+  },
+  {
+   "ch": 4095,
+   "title": "The vanished Green Place",
+   "text": "Furiosa encounters the surviving women of her former community and learns that her destination no longer exists as she remembers it. Max persuades the group to return to the Citadel rather than continue into an uncertain desert.",
+   "kw": [
+    "Furiosa",
+    "Vuvalini",
+    "Max",
+    "Green Place",
+    "seeds",
+    "Citadel"
+   ]
+  },
+  {
+   "ch": 4120,
+   "title": "The return",
+   "text": "The group fights its way back toward the Citadel, where Joe's death ends his rule. Nux sacrifices himself to protect the survivors, and Max departs as Furiosa and the women are welcomed by the population.",
+   "kw": [
+    "Furiosa",
+    "Max",
+    "Nux",
+    "Immortan Joe",
+    "Citadel",
+    "water"
+   ]
+  },
+  {
+   "ch": 5025,
+   "title": "Taken from the Green Place",
+   "text": "A young Furiosa is abducted from her hidden homeland by members of a roaming horde. Her mother pursues the captors but is killed after Dementus recaptures them.",
+   "kw": [
+    "Furiosa",
+    "Mary Jabassa",
+    "Dementus",
+    "Green Place",
+    "horde",
+    "childhood"
+   ]
+  },
+  {
+   "ch": 5055,
+   "title": "The warlords' bargain",
+   "text": "Dementus reaches the Citadel and later secures control of Gastown. Furiosa is handed over to Immortan Joe as part of the arrangement, escapes confinement and conceals her identity among the settlement's workers.",
+   "kw": [
+    "Dementus",
+    "Immortan Joe",
+    "Furiosa",
+    "Gastown",
+    "Rictus",
+    "Citadel"
+   ]
+  },
+  {
+   "ch": 5090,
+   "title": "Praetorian Jack",
+   "text": "An older Furiosa joins a supply run aboard a War Rig. After a devastating attack, the driver Praetorian Jack recognizes her abilities and offers to teach her the skills needed to travel the wasteland.",
+   "kw": [
+    "Furiosa",
+    "Praetorian Jack",
+    "War Rig",
+    "Octoboss",
+    "road",
+    "Citadel"
+   ]
+  },
+  {
+   "ch": 5125,
+   "title": "The Bullet Farm",
+   "text": "Furiosa and Jack encounter Dementus's forces at the Bullet Farm. Jack is killed after their capture, while Furiosa escapes and returns to the Citadel having lost an arm.",
+   "kw": [
+    "Furiosa",
+    "Jack",
+    "Dementus",
+    "Bullet Farm",
+    "escape",
+    "revenge"
+   ]
+  },
+  {
+   "ch": 5148,
+   "title": "The end of the chase",
+   "text": "As the war between the strongholds concludes, Furiosa confronts Dementus and learns how empty his pursuit of power has become. The storyteller offers competing versions of his fate, and Furiosa's subsequent actions lead toward her escape with Joe's wives.",
+   "kw": [
+    "Furiosa",
+    "Dementus",
+    "History Man",
+    "war",
+    "Citadel",
+    "wives"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "max",
+   "n": "Max Rockatansky",
+   "r": "Highway patrol officer",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Serves with the Main Force Patrol."
+    ],
+    [
+     2,
+     "Attempts to leave police work following Goose's injuries."
+    ],
+    [
+     3,
+     "Retaliates against the gang after losing his family."
+    ],
+    [
+     4,
+     "Travels alone through the wasteland."
+    ],
+    [
+     7,
+     "Helps a refinery community escape its enemies."
+    ],
+    [
+     11,
+     "Helps survivors leave Bartertown."
+    ],
+    [
+     16,
+     "Helps Furiosa return to the Citadel and then departs."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "goose",
+   "n": "Jim Goose",
+   "r": "Patrol officer",
+   "a": 0,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     0,
+     "Is Max's colleague and friend."
+    ],
+    [
+     1,
+     "Arrests Johnny the Boy."
+    ],
+    [
+     2,
+     "Is severely burned in the gang's retaliation."
+    ]
+   ]
+  },
+  {
+   "id": "nightrider",
+   "n": "Nightrider",
+   "r": "Fugitive",
+   "a": 0,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     0,
+     "Flees from the highway patrol."
+    ],
+    [
+     0,
+     "Is pursued by Max."
+    ],
+    [
+     0,
+     "Dies during the pursuit."
+    ]
+   ],
+   "dead": 0
+  },
+  {
+   "id": "toecutter",
+   "n": "Toecutter",
+   "r": "Motorcycle gang leader",
+   "a": 1,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     1,
+     "Leads the motorcycle gang."
+    ],
+    [
+     2,
+     "His gang targets Max's family."
+    ],
+    [
+     3,
+     "Dies while fleeing Max."
+    ]
+   ],
+   "main": true,
+   "dead": 3
+  },
+  {
+   "id": "johnny",
+   "n": "Johnny the Boy",
+   "r": "Motorcycle gang member",
+   "a": 1,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     1,
+     "Is arrested and subsequently released."
+    ],
+    [
+     2,
+     "Is pressured into setting fire to Goose's vehicle."
+    ],
+    [
+     3,
+     "Is left in a potentially fatal predicament by Max."
+    ]
+   ]
+  },
+  {
+   "id": "bubba",
+   "n": "Bubba Zanetti",
+   "r": "Motorcycle gang member",
+   "a": 1,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     1,
+     "Acts as one of Toecutter's principal followers."
+    ],
+    [
+     2,
+     "Participates in the gang's retaliation."
+    ],
+    [
+     3,
+     "Is killed during Max's pursuit."
+    ]
+   ],
+   "dead": 3
+  },
+  {
+   "id": "jessie",
+   "n": "Jessie Rockatansky",
+   "r": "Max's wife",
+   "a": 2,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     2,
+     "Is married to Max and is Sprog's mother."
+    ],
+    [
+     2,
+     "Travels with her family away from the city."
+    ],
+    [
+     3,
+     "Is critically injured during the gang's attack; her ultimate fate is not explicitly shown."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sprog",
+   "n": "Sprog Rockatansky",
+   "r": "Max's child",
+   "a": 2,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     2,
+     "Is the child of Jessie and Max."
+    ],
+    [
+     2,
+     "Accompanies his parents on their trip."
+    ],
+    [
+     3,
+     "Is killed during the gang's attack."
+    ]
+   ],
+   "dead": 3
+  },
+  {
+   "id": "may",
+   "n": "May Swaisey",
+   "r": "Family acquaintance",
+   "a": 2,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     2,
+     "Provides refuge for Max's family."
+    ],
+    [
+     2,
+     "Attempts to protect Jessie from the gang."
+    ],
+    [
+     3,
+     "Cannot prevent the attack on the family."
+    ]
+   ]
+  },
+  {
+   "id": "gyro",
+   "n": "Gyro Captain",
+   "r": "Aircraft pilot",
+   "a": 4,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     4,
+     "Encounters Max in the wasteland."
+    ],
+    [
+     4,
+     "Leads Max toward the refinery."
+    ],
+    [
+     6,
+     "Rescues the injured Max."
+    ],
+    [
+     7,
+     "Joins the escaping community."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "dog",
+   "n": "Dog",
+   "r": "Max's companion",
+   "a": 4,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     4,
+     "Travels with Max."
+    ],
+    [
+     5,
+     "Accompanies him near the refinery."
+    ],
+    [
+     6,
+     "Is killed during the attack on Max."
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "pappagallo",
+   "n": "Pappagallo",
+   "r": "Refinery community leader",
+   "a": 5,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     5,
+     "Leads the fortified community."
+    ],
+    [
+     5,
+     "Negotiates with Max for assistance."
+    ],
+    [
+     7,
+     "Is killed during the escape."
+    ]
+   ],
+   "main": true,
+   "dead": 7
+  },
+  {
+   "id": "humungus",
+   "n": "Lord Humungus",
+   "r": "Wasteland gang leader",
+   "a": 5,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     5,
+     "Commands the forces surrounding the refinery."
+    ],
+    [
+     5,
+     "Offers the inhabitants passage if they surrender their fuel."
+    ],
+    [
+     7,
+     "Dies during the pursuit of Max's tanker."
+    ]
+   ],
+   "main": true,
+   "dead": 7
+  },
+  {
+   "id": "wez",
+   "n": "Wez",
+   "r": "Humungus's enforcer",
+   "a": 4,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     4,
+     "Attacks travelers in the wasteland."
+    ],
+    [
+     5,
+     "Serves with Humungus's forces."
+    ],
+    [
+     7,
+     "Dies during the tanker pursuit."
+    ]
+   ],
+   "dead": 7
+  },
+  {
+   "id": "feral-kid",
+   "n": "The Feral Kid",
+   "r": "Refinery community child",
+   "a": 5,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     5,
+     "Lives among the refinery settlers."
+    ],
+    [
+     6,
+     "Forms a bond with Max."
+    ],
+    [
+     7,
+     "Survives the tanker pursuit."
+    ],
+    [
+     7,
+     "Reveals through narration that he later became a leader of his community."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "aunty",
+   "n": "Aunty Entity",
+   "r": "Bartertown ruler",
+   "a": 8,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     8,
+     "Rules Bartertown."
+    ],
+    [
+     8,
+     "Seeks Max's assistance against Master Blaster."
+    ],
+    [
+     9,
+     "Exiles Max after he refuses to kill Blaster."
+    ],
+    [
+     11,
+     "Allows Max to live after the final pursuit."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "master",
+   "n": "Master",
+   "r": "Energy system operator",
+   "a": 8,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     8,
+     "Works with Blaster to control the settlement's power supply."
+    ],
+    [
+     9,
+     "Loses Blaster after the arena confrontation."
+    ],
+    [
+     11,
+     "Escapes with the children."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "blaster",
+   "n": "Blaster",
+   "r": "Master's protector",
+   "a": 8,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     8,
+     "Provides physical protection for Master."
+    ],
+    [
+     9,
+     "Fights Max in Thunderdome."
+    ],
+    [
+     9,
+     "Is killed after Max refuses to finish him."
+    ]
+   ],
+   "dead": 9
+  },
+  {
+   "id": "savannah",
+   "n": "Savannah Nix",
+   "r": "Oasis community member",
+   "a": 10,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     10,
+     "Believes Max may fulfill the children's legend."
+    ],
+    [
+     10,
+     "Leads a group away from the oasis."
+    ],
+    [
+     11,
+     "Escapes to a ruined city and preserves the community's story."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jedediah",
+   "n": "Jedediah",
+   "r": "Aircraft pilot",
+   "a": 8,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     8,
+     "Steals Max's belongings with assistance from his son."
+    ],
+    [
+     11,
+     "Encounters the escaping group."
+    ],
+    [
+     11,
+     "Flies the survivors away from Bartertown."
+    ]
+   ]
+  },
+  {
+   "id": "furiosa",
+   "n": "Imperator Furiosa",
+   "r": "War Rig commander",
+   "a": 12,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     12,
+     "Commands a War Rig for Immortan Joe."
+    ],
+    [
+     13,
+     "Helps Joe's wives flee and allies with Max."
+    ],
+    [
+     15,
+     "Discovers her childhood homeland has been lost."
+    ],
+    [
+     16,
+     "Kills Joe and returns to the Citadel."
+    ],
+    [
+     17,
+     "Her childhood abduction and her mother's death are revealed."
+    ],
+    [
+     19,
+     "Learns to navigate the wasteland from Jack."
+    ],
+    [
+     20,
+     "Loses her arm during the conflict with Dementus."
+    ],
+    [
+     21,
+     "Confronts the man responsible for her earlier losses."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "joe",
+   "n": "Immortan Joe",
+   "r": "Citadel ruler",
+   "a": 12,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     12,
+     "Controls the Citadel's water and population."
+    ],
+    [
+     12,
+     "Keeps women captive as wives."
+    ],
+    [
+     14,
+     "Pursues Furiosa and the escapees."
+    ],
+    [
+     16,
+     "Is killed by Furiosa."
+    ],
+    [
+     18,
+     "His earlier bargain with Dementus is revealed."
+    ]
+   ],
+   "main": true,
+   "dead": 16
+  },
+  {
+   "id": "nux",
+   "n": "Nux",
+   "r": "War Boy",
+   "a": 13,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     13,
+     "Pursues Furiosa and uses Max as a blood donor."
+    ],
+    [
+     14,
+     "Becomes an ally of the fugitives."
+    ],
+    [
+     14,
+     "Develops an attachment to Capable."
+    ],
+    [
+     16,
+     "Sacrifices himself during the return to the Citadel."
+    ]
+   ],
+   "main": true,
+   "dead": 16
+  },
+  {
+   "id": "angharad",
+   "n": "The Splendid Angharad",
+   "r": "Escaping captive",
+   "a": 12,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     12,
+     "Is one of Joe's wives."
+    ],
+    [
+     13,
+     "Escapes aboard Furiosa's War Rig."
+    ],
+    [
+     14,
+     "Dies during the pursuit while pregnant."
+    ]
+   ],
+   "dead": 14
+  },
+  {
+   "id": "capable",
+   "n": "Capable",
+   "r": "Escaping captive",
+   "a": 12,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     12,
+     "Is one of the women escaping Joe."
+    ],
+    [
+     14,
+     "Offers compassion to Nux."
+    ],
+    [
+     16,
+     "Returns to the Citadel with the survivors."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "toast",
+   "n": "Toast the Knowing",
+   "r": "Escaping captive",
+   "a": 12,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     12,
+     "Escapes with Furiosa and the other wives."
+    ],
+    [
+     13,
+     "Helps the group during the pursuit."
+    ],
+    [
+     16,
+     "Survives the return to the Citadel."
+    ]
+   ]
+  },
+  {
+   "id": "dag",
+   "n": "The Dag",
+   "r": "Escaping captive",
+   "a": 12,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     12,
+     "Is among the women escaping Joe."
+    ],
+    [
+     15,
+     "Receives seeds and knowledge from a Vuvalini elder."
+    ],
+    [
+     16,
+     "Returns to the Citadel with the group."
+    ]
+   ]
+  },
+  {
+   "id": "cheedo",
+   "n": "Cheedo the Fragile",
+   "r": "Escaping captive",
+   "a": 12,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     12,
+     "Leaves the Citadel with Furiosa."
+    ],
+    [
+     14,
+     "Struggles with the dangers of life outside captivity."
+    ],
+    [
+     16,
+     "Helps the group during its return."
+    ]
+   ]
+  },
+  {
+   "id": "rictus",
+   "n": "Rictus Erectus",
+   "r": "Joe's son",
+   "a": 13,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     13,
+     "Participates in Joe's pursuit of the fugitives."
+    ],
+    [
+     14,
+     "Continues fighting for his father's forces."
+    ],
+    [
+     16,
+     "Dies during the final pursuit."
+    ],
+    [
+     18,
+     "Is shown encountering Furiosa during her childhood at the Citadel."
+    ]
+   ],
+   "dead": 16
+  },
+  {
+   "id": "vuvalini",
+   "n": "The Vuvalini",
+   "r": "Wasteland community",
+   "a": 15,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     15,
+     "Include survivors of Furiosa's childhood community."
+    ],
+    [
+     15,
+     "Explain what happened to the Green Place."
+    ],
+    [
+     16,
+     "Assist the group's return to the Citadel."
+    ],
+    [
+     17,
+     "Their homeland is shown as a thriving community during Furiosa's childhood."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "mary",
+   "n": "Mary Jabassa",
+   "r": "Furiosa's mother",
+   "a": 17,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     17,
+     "Belongs to the Green Place community."
+    ],
+    [
+     17,
+     "Pursues her daughter's kidnappers."
+    ],
+    [
+     17,
+     "Is killed after attempting to rescue Furiosa."
+    ]
+   ],
+   "main": true,
+   "dead": 17
+  },
+  {
+   "id": "dementus",
+   "n": "Dementus",
+   "r": "Horde leader",
+   "a": 17,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     17,
+     "Commands the horde that abducts Furiosa."
+    ],
+    [
+     17,
+     "Kills her mother after an attempted escape."
+    ],
+    [
+     18,
+     "Gains control of Gastown through conflict and bargaining."
+    ],
+    [
+     20,
+     "Captures Furiosa and Jack; Jack is killed."
+    ],
+    [
+     21,
+     "Is defeated by Furiosa, with competing accounts of his final fate."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jack",
+   "n": "Praetorian Jack",
+   "r": "War Rig driver",
+   "a": 19,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     19,
+     "Drives a War Rig for the Citadel."
+    ],
+    [
+     19,
+     "Recognizes Furiosa's abilities and becomes her mentor."
+    ],
+    [
+     20,
+     "Is captured with Furiosa after the Bullet Farm ambush."
+    ],
+    [
+     20,
+     "Is killed by Dementus's forces."
+    ]
+   ],
+   "main": true,
+   "dead": 20
+  },
+  {
+   "id": "history-man",
+   "n": "The History Man",
+   "r": "Horde storyteller",
+   "a": 17,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     17,
+     "Travels with Dementus and preserves knowledge through tattooed records."
+    ],
+    [
+     18,
+     "Witnesses the rise of Dementus's power."
+    ],
+    [
+     21,
+     "Narrates conflicting accounts of Dementus's fate."
+    ]
+   ]
+  },
+  {
+   "id": "octoboss",
+   "n": "The Octoboss",
+   "r": "Horde lieutenant",
+   "a": 17,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     17,
+     "Is associated with Dementus's horde."
+    ],
+    [
+     19,
+     "Leads an attack on the War Rig."
+    ],
+    [
+     19,
+     "Is killed during the confrontation."
+    ]
+   ],
+   "dead": 19
+  }
+ ],
+ "links": [
+  [
+   "max",
+   "goose",
+   0
+  ],
+  [
+   "max",
+   "nightrider",
+   0
+  ],
+  [
+   "toecutter",
+   "johnny",
+   1
+  ],
+  [
+   "toecutter",
+   "bubba",
+   1
+  ],
+  [
+   "goose",
+   "johnny",
+   1
+  ],
+  [
+   "max",
+   "jessie",
+   2
+  ],
+  [
+   "max",
+   "sprog",
+   2
+  ],
+  [
+   "jessie",
+   "sprog",
+   2
+  ],
+  [
+   "jessie",
+   "may",
+   2
+  ],
+  [
+   "sprog",
+   "may",
+   2
+  ],
+  [
+   "toecutter",
+   "goose",
+   2
+  ],
+  [
+   "max",
+   "toecutter",
+   3
+  ],
+  [
+   "max",
+   "johnny",
+   3
+  ],
+  [
+   "max",
+   "bubba",
+   3
+  ],
+  [
+   "max",
+   "gyro",
+   4
+  ],
+  [
+   "max",
+   "dog",
+   4
+  ],
+  [
+   "max",
+   "wez",
+   4
+  ],
+  [
+   "humungus",
+   "wez",
+   5
+  ],
+  [
+   "humungus",
+   "pappagallo",
+   5
+  ],
+  [
+   "max",
+   "pappagallo",
+   5
+  ],
+  [
+   "max",
+   "humungus",
+   5
+  ],
+  [
+   "max",
+   "feral-kid",
+   5
+  ],
+  [
+   "pappagallo",
+   "feral-kid",
+   5
+  ],
+  [
+   "gyro",
+   "pappagallo",
+   6
+  ],
+  [
+   "gyro",
+   "feral-kid",
+   7
+  ],
+  [
+   "max",
+   "aunty",
+   8
+  ],
+  [
+   "max",
+   "master",
+   8
+  ],
+  [
+   "max",
+   "blaster",
+   8
+  ],
+  [
+   "master",
+   "blaster",
+   8
+  ],
+  [
+   "aunty",
+   "master",
+   8
+  ],
+  [
+   "aunty",
+   "blaster",
+   8
+  ],
+  [
+   "max",
+   "jedediah",
+   8
+  ],
+  [
+   "max",
+   "savannah",
+   10
+  ],
+  [
+   "master",
+   "savannah",
+   11
+  ],
+  [
+   "jedediah",
+   "savannah",
+   11
+  ],
+  [
+   "aunty",
+   "savannah",
+   11
+  ],
+  [
+   "furiosa",
+   "joe",
+   12
+  ],
+  [
+   "joe",
+   "angharad",
+   12
+  ],
+  [
+   "joe",
+   "capable",
+   12
+  ],
+  [
+   "joe",
+   "toast",
+   12
+  ],
+  [
+   "joe",
+   "dag",
+   12
+  ],
+  [
+   "joe",
+   "cheedo",
+   12
+  ],
+  [
+   "furiosa",
+   "angharad",
+   12
+  ],
+  [
+   "furiosa",
+   "capable",
+   12
+  ],
+  [
+   "furiosa",
+   "toast",
+   12
+  ],
+  [
+   "furiosa",
+   "dag",
+   12
+  ],
+  [
+   "furiosa",
+   "cheedo",
+   12
+  ],
+  [
+   "max",
+   "furiosa",
+   13
+  ],
+  [
+   "max",
+   "nux",
+   13
+  ],
+  [
+   "nux",
+   "joe",
+   13
+  ],
+  [
+   "joe",
+   "rictus",
+   13
+  ],
+  [
+   "max",
+   "angharad",
+   13
+  ],
+  [
+   "max",
+   "capable",
+   13
+  ],
+  [
+   "max",
+   "toast",
+   13
+  ],
+  [
+   "max",
+   "dag",
+   13
+  ],
+  [
+   "max",
+   "cheedo",
+   13
+  ],
+  [
+   "nux",
+   "capable",
+   14
+  ],
+  [
+   "furiosa",
+   "nux",
+   14
+  ],
+  [
+   "furiosa",
+   "vuvalini",
+   15
+  ],
+  [
+   "dag",
+   "vuvalini",
+   15
+  ],
+  [
+   "max",
+   "vuvalini",
+   15
+  ],
+  [
+   "furiosa",
+   "mary",
+   17
+  ],
+  [
+   "furiosa",
+   "dementus",
+   17
+  ],
+  [
+   "mary",
+   "dementus",
+   17
+  ],
+  [
+   "mary",
+   "vuvalini",
+   17
+  ],
+  [
+   "dementus",
+   "history-man",
+   17
+  ],
+  [
+   "dementus",
+   "octoboss",
+   17
+  ],
+  [
+   "dementus",
+   "joe",
+   18
+  ],
+  [
+   "furiosa",
+   "rictus",
+   18
+  ],
+  [
+   "furiosa",
+   "jack",
+   19
+  ],
+  [
+   "jack",
+   "joe",
+   19
+  ],
+  [
+   "jack",
+   "octoboss",
+   19
+  ],
+  [
+   "dementus",
+   "jack",
+   20
+  ],
+  [
+   "furiosa",
+   "history-man",
+   21
+  ]
+ ],
+ "couples": [
+  [
+   "max",
+   "jessie",
+   2
+  ]
+ ],
+ "kids": [
+  [
+   "max",
+   "sprog",
+   2
+  ],
+  [
+   "jessie",
+   "sprog",
+   2
+  ],
+  [
+   "joe",
+   "rictus",
+   13
+  ],
+  [
+   "mary",
+   "furiosa",
+   17
+  ]
+ ]
+}

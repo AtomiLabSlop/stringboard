@@ -1,0 +1,3314 @@
+{
+ "id": "wot",
+ "title": "The Wheel of Time",
+ "type": "book",
+ "background": "assets/bg/wot.webp",
+ "parts": [
+  {
+   "n": "The Eye of the World",
+   "short": "The Eye of the World",
+   "chapters": 54
+  },
+  {
+   "n": "The Great Hunt",
+   "short": "The Great Hunt",
+   "chapters": 51
+  }
+ ],
+ "unit": "Chapter",
+ "partLabel": "Book",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1000,
+   "title": "Dragonmount",
+   "text": "Lews Therin regains clarity long enough to understand what he has done to his family. He flees the ruins of his home and draws enough of the One Power to kill himself and raise a mountain.",
+   "kw": [
+    "Lews Therin",
+    "Ilyena",
+    "Elan Morin",
+    "Dragon",
+    "One Power",
+    "Dragonmount"
+   ]
+  },
+  {
+   "ch": 1001,
+   "title": "An Empty Road",
+   "text": "Rand and Tam al’Thor head into Emond’s Field for Bel Tine. A cloaked rider watches them on the road, and Mat later tells Rand he has seen one too.",
+   "kw": [
+    "Rand",
+    "Tam",
+    "Mat",
+    "Emond’s Field",
+    "Bel Tine",
+    "Black Rider"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "Strangers",
+   "text": "Rand and Mat meet Moiraine, a visitor whose clothes and manners stand out in the village. She asks their names and gives each a silver coin.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Moiraine",
+    "Lan",
+    "Silver Coins",
+    "Emond’s Field"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "The Peddler",
+   "text": "Padan Fain arrives with news of a man in Ghealdan claiming to be the Dragon Reborn. Perrin tells Rand and Mat he has also seen the rider, but Egwene doubts their story.",
+   "kw": [
+    "Fain",
+    "Rand",
+    "Mat",
+    "Perrin",
+    "Egwene",
+    "Ghealdan",
+    "Dragon Reborn"
+   ]
+  },
+  {
+   "ch": 1004,
+   "title": "The Gleeman",
+   "text": "Thom Merrilin shows the village youths what a gleeman can do. Rand is unsettled by Egwene’s interest in life beyond the Two Rivers and leaves for the farm with Tam.",
+   "kw": [
+    "Thom",
+    "Egwene",
+    "Rand",
+    "Tam",
+    "Gleeman",
+    "Two Rivers"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "Winternight",
+   "text": "Trollocs break into the al’Thor farmhouse and wound Tam. Rand returns for supplies and kills a Trolloc with Tam’s heron-marked sword.",
+   "kw": [
+    "Rand",
+    "Tam",
+    "Trollocs",
+    "Narg",
+    "Heron Sword",
+    "Farm"
+   ]
+  },
+  {
+   "ch": 1006,
+   "title": "The Westwood",
+   "text": "Rand drags the wounded Tam toward Emond’s Field while avoiding the rider. In his fever, Tam speaks as though he found Rand as a baby on a mountain.",
+   "kw": [
+    "Rand",
+    "Tam",
+    "Westwood",
+    "Black Rider",
+    "Sword",
+    "Fever"
+   ]
+  },
+  {
+   "ch": 1007,
+   "title": "Out of the Woods",
+   "text": "Rand finds Emond’s Field damaged by the same kind of attack that hit the farm. When Nynaeve says she cannot save Tam, Rand turns to Moiraine for help.",
+   "kw": [
+    "Rand",
+    "Tam",
+    "Nynaeve",
+    "Moiraine",
+    "Emond’s Field",
+    "Trollocs"
+   ]
+  },
+  {
+   "ch": 1008,
+   "title": "A Place of Safety",
+   "text": "Moiraine Heals Tam and identifies the rider as a Myrddraal. She tells Rand that the attacks point to him, Mat, or Perrin and that the three must leave.",
+   "kw": [
+    "Moiraine",
+    "Lan",
+    "Tam",
+    "Rand",
+    "Mat",
+    "Perrin",
+    "Myrddraal"
+   ]
+  },
+  {
+   "ch": 1009,
+   "title": "Tellings of the Wheel",
+   "text": "Tam wakes and gives Rand his sword for the journey. When villagers confront Moiraine, she tells them how their ancestors defended Manetheren.",
+   "kw": [
+    "Rand",
+    "Tam",
+    "Moiraine",
+    "Heron Sword",
+    "Manetheren",
+    "Villagers"
+   ]
+  },
+  {
+   "ch": 1010,
+   "title": "Leavetaking",
+   "text": "Rand, Mat, and Perrin meet Moiraine and Lan to depart secretly. Egwene and Thom join them, and a flying creature forces the party to hurry.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Perrin",
+    "Egwene",
+    "Thom",
+    "Moiraine",
+    "Flying Creature"
+   ]
+  },
+  {
+   "ch": 1011,
+   "title": "The Road to Taren Ferry",
+   "text": "The party races away from the flying creature while Moiraine uses the Power to refresh the horses. Lan gets the ferryman out of bed to take them across the Taren.",
+   "kw": [
+    "Lan",
+    "Moiraine",
+    "Rand",
+    "Egwene",
+    "Bela",
+    "Taren Ferry",
+    "Draghkar"
+   ]
+  },
+  {
+   "ch": 1012,
+   "title": "Across the Taren",
+   "text": "The party crosses the river and the ferry sinks behind them. At a sheltered camp, Moiraine explains to Egwene that she can learn to channel.",
+   "kw": [
+    "Moiraine",
+    "Egwene",
+    "Taren",
+    "Ferry",
+    "Fog",
+    "One Power"
+   ]
+  },
+  {
+   "ch": 1013,
+   "title": "Choices",
+   "text": "Lan trains the young men in weapons as the group travels north. Egwene persists in learning from Moiraine, and the party reaches Baerlon despite the Whitecloak presence.",
+   "kw": [
+    "Lan",
+    "Rand",
+    "Egwene",
+    "Moiraine",
+    "Baerlon",
+    "Whitecloaks"
+   ]
+  },
+  {
+   "ch": 1014,
+   "title": "The Stag and Lion",
+   "text": "At the inn in Baerlon, the travelers hear news of the false Dragon Logain. In a dream, a figure calling himself Ba’alzamon warns Rand against trusting the Aes Sedai.",
+   "kw": [
+    "Rand",
+    "Ba’alzamon",
+    "Logain",
+    "Baerlon",
+    "Inn",
+    "Dream"
+   ]
+  },
+  {
+   "ch": 1015,
+   "title": "Strangers and Friends",
+   "text": "Min tells Rand that she sees images around people, and Rand runs into Fain in the city. Mat’s prank draws the attention of Whitecloaks, who notice Rand’s sword.",
+   "kw": [
+    "Rand",
+    "Min",
+    "Fain",
+    "Mat",
+    "Whitecloaks",
+    "Heron Sword"
+   ]
+  },
+  {
+   "ch": 1016,
+   "title": "The Wisdom",
+   "text": "Nynaeve catches up with the group and demands that the young people come home. When Rand asks about his birth, she tells him he was born outside the Two Rivers.",
+   "kw": [
+    "Nynaeve",
+    "Moiraine",
+    "Rand",
+    "Egwene",
+    "Baerlon",
+    "Two Rivers"
+   ]
+  },
+  {
+   "ch": 1017,
+   "title": "Watchers and Hunters",
+   "text": "A Myrddraal confronts Rand at the inn, sending the travelers back onto the road with Nynaeve. Moiraine uses the Power to get them past Whitecloaks at the gate.",
+   "kw": [
+    "Rand",
+    "Lan",
+    "Moiraine",
+    "Nynaeve",
+    "Myrddraal",
+    "Baerlon"
+   ]
+  },
+  {
+   "ch": 1018,
+   "title": "The Caemlyn Road",
+   "text": "Trollocs force the party off the road and surround them. As the travelers break through, Mat shouts in the Old Tongue and Moiraine buys time for them to reach Shadar Logoth.",
+   "kw": [
+    "Mat",
+    "Moiraine",
+    "Trollocs",
+    "Old Tongue",
+    "Shadar Logoth",
+    "Caemlyn Road"
+   ]
+  },
+  {
+   "ch": 1019,
+   "title": "Shadow’s Waiting",
+   "text": "Rand, Mat, and Perrin explore the ruined city and meet Mordeth, who offers them treasure. They escape him and return to Moiraine, who explains how the city destroyed itself.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Perrin",
+    "Mordeth",
+    "Shadar Logoth",
+    "Treasure"
+   ]
+  },
+  {
+   "ch": 1020,
+   "title": "Dust on the Wind",
+   "text": "A lethal mist separates the travelers as they try to escape the city. Rand, Mat, and Thom reach the river and board Bayle Domon’s ship.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Thom",
+    "Bayle Domon",
+    "Mashadar",
+    "Arinelle"
+   ]
+  },
+  {
+   "ch": 1021,
+   "title": "Listen to the Wind",
+   "text": "Nynaeve finds Moiraine and Lan after their escape. Moiraine explains that Nynaeve has been channeling without knowing it, which Nynaeve is reluctant to accept.",
+   "kw": [
+    "Nynaeve",
+    "Moiraine",
+    "Lan",
+    "One Power",
+    "Channeling",
+    "Riverbank"
+   ]
+  },
+  {
+   "ch": 1022,
+   "title": "A Path Chosen",
+   "text": "Perrin finds Egwene and Bela on the far side of the river. They decide to make for Caemlyn and hope to meet the others there.",
+   "kw": [
+    "Perrin",
+    "Egwene",
+    "Bela",
+    "Arinelle",
+    "Caemlyn",
+    "Wilderness"
+   ]
+  },
+  {
+   "ch": 1023,
+   "title": "Wolfbrother",
+   "text": "Perrin and Egwene encounter Elyas Machera and the wolves traveling with him. Elyas tells Perrin that he too can communicate with wolves.",
+   "kw": [
+    "Perrin",
+    "Egwene",
+    "Elyas",
+    "Wolves",
+    "Campfire",
+    "Caemlyn"
+   ]
+  },
+  {
+   "ch": 1024,
+   "title": "Flight Down the Arinelle",
+   "text": "Thom teaches Rand and Mat skills they can use to earn their keep as the ship heads toward Whitebridge. Rand discovers Mat brought a ruby-hilted dagger out of the ruins.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Thom",
+    "Bayle Domon",
+    "Ruby Dagger",
+    "Arinelle"
+   ]
+  },
+  {
+   "ch": 1025,
+   "title": "The Traveling People",
+   "text": "Elyas brings Perrin and Egwene to a camp of Traveling People. Raen explains their refusal to use violence, and Egwene meets his grandson Aram.",
+   "kw": [
+    "Elyas",
+    "Perrin",
+    "Egwene",
+    "Raen",
+    "Aram",
+    "Way of the Leaf"
+   ]
+  },
+  {
+   "ch": 1026,
+   "title": "Whitebridge",
+   "text": "Rand and Mat learn that Logain has been captured. A Myrddraal finds them in Whitebridge, and Thom confronts it so the two can escape.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Thom",
+    "Logain",
+    "Myrddraal",
+    "Whitebridge"
+   ]
+  },
+  {
+   "ch": 1027,
+   "title": "Shelter From the Storm",
+   "text": "Perrin and Egwene spend time among the Traveling People, and Egwene dances with Aram. After Perrin dreams of Ba’alzamon, Elyas decides it is time to move on.",
+   "kw": [
+    "Perrin",
+    "Egwene",
+    "Aram",
+    "Elyas",
+    "Ba’alzamon",
+    "Traveling People"
+   ]
+  },
+  {
+   "ch": 1028,
+   "title": "Footprints in Air",
+   "text": "Nynaeve, Moiraine, and Lan reach Whitebridge and investigate signs of violence. Moiraine concludes that some of the missing travelers are still ahead of them.",
+   "kw": [
+    "Nynaeve",
+    "Moiraine",
+    "Lan",
+    "Whitebridge",
+    "Myrddraal",
+    "Search"
+   ]
+  },
+  {
+   "ch": 1029,
+   "title": "Eyes Without Pity",
+   "text": "Elyas leads Perrin and Egwene away from a flock of deadly ravens. They take refuge in an abandoned stedding as Perrin becomes more aware of the wolves.",
+   "kw": [
+    "Perrin",
+    "Egwene",
+    "Elyas",
+    "Ravens",
+    "Stedding",
+    "Wolves"
+   ]
+  },
+  {
+   "ch": 1030,
+   "title": "Children of Shadow",
+   "text": "Whitecloaks enter the stedding and kill Hopper. Perrin kills two of them in the ensuing fight, and the patrol captures him and Egwene.",
+   "kw": [
+    "Perrin",
+    "Egwene",
+    "Hopper",
+    "Bornhald",
+    "Whitecloaks",
+    "Stedding"
+   ]
+  },
+  {
+   "ch": 1031,
+   "title": "Play for Your Supper",
+   "text": "Rand and Mat trade work for food and a place to sleep as they travel east. At the Grinwell farm, Rand’s flute playing gives them an idea for earning their keep at inns.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Grinwells",
+    "Flute",
+    "Juggling",
+    "Andor"
+   ]
+  },
+  {
+   "ch": 1032,
+   "title": "Four Kings in Shadow",
+   "text": "A merchant named Howal Gode corners Rand and Mat and offers to take them to the Shadow. Lightning breaks open the storeroom where they are trapped, and they escape while Mat struggles to see.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Howal Gode",
+    "Four Kings",
+    "Lightning",
+    "Storeroom"
+   ]
+  },
+  {
+   "ch": 1033,
+   "title": "The Dark Waits",
+   "text": "Darkfriends pursue Rand and Mat from one stop to the next. Rand falls ill along the road, and once he recovers they travel on among people bound for Caemlyn.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Darkfriends",
+    "Illness",
+    "Caemlyn",
+    "Road"
+   ]
+  },
+  {
+   "ch": 1034,
+   "title": "The Last Village",
+   "text": "Rand and Mat find that their pursuers have put out a story about a stolen sword. A farmer gives the two a ride and tells them about the Andoran royal family.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Almen Bunt",
+    "Carysford",
+    "Heron Sword",
+    "Andor"
+   ]
+  },
+  {
+   "ch": 1035,
+   "title": "Caemlyn",
+   "text": "Rand and Mat enter a crowded Caemlyn and find the inn Thom recommended. Its keeper, Basel Gill, tells them that Thom once served as a bard at the royal court.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Thom",
+    "Basel Gill",
+    "Caemlyn",
+    "Queen’s Blessing"
+   ]
+  },
+  {
+   "ch": 1036,
+   "title": "Web of the Pattern",
+   "text": "While Mat stays in their room, Rand meets Loial in the inn’s library. The Ogier mistakes him for an Aielman and explains that some people can draw the Pattern around them.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Loial",
+    "Ogier",
+    "Aiel",
+    "Ta’veren"
+   ]
+  },
+  {
+   "ch": 1037,
+   "title": "The Long Chase",
+   "text": "Nynaeve slips into the Whitecloak camp and cuts the horses loose. Lan goes after the prisoners while she searches for mounts to get them away.",
+   "kw": [
+    "Nynaeve",
+    "Lan",
+    "Moiraine",
+    "Whitecloaks",
+    "Picket Lines",
+    "Rescue"
+   ]
+  },
+  {
+   "ch": 1038,
+   "title": "Rescue",
+   "text": "Byar suggests a supposed escape that Perrin realizes would give the guards a reason to kill them. Lan frees Perrin and Egwene while Moiraine distracts the camp.",
+   "kw": [
+    "Perrin",
+    "Egwene",
+    "Lan",
+    "Moiraine",
+    "Byar",
+    "Whitecloak Camp"
+   ]
+  },
+  {
+   "ch": 1039,
+   "title": "Weaving of the Web",
+   "text": "Rand goes out to see Logain brought through Caemlyn and is driven off the street by a beggar. He climbs a wall to get a view and falls into the palace gardens.",
+   "kw": [
+    "Rand",
+    "Logain",
+    "Caemlyn",
+    "Beggar",
+    "Palace",
+    "Procession"
+   ]
+  },
+  {
+   "ch": 1040,
+   "title": "The Web Tightens",
+   "text": "Elayne and Gawyn help Rand after his fall, and Galad alerts the guards. Queen Morgase questions Rand and lets him go despite Elaida’s troubling Foretelling.",
+   "kw": [
+    "Rand",
+    "Elayne",
+    "Gawyn",
+    "Galad",
+    "Morgase",
+    "Elaida",
+    "Foretelling"
+   ]
+  },
+  {
+   "ch": 1041,
+   "title": "Old Friends and New Threats",
+   "text": "Moiraine’s group reaches the inn and reunites with Rand and Mat. When Mat tries to strike her with his dagger, she recognizes what he took from Shadar Logoth.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Moiraine",
+    "Loial",
+    "Basel Gill",
+    "Ruby Dagger"
+   ]
+  },
+  {
+   "ch": 1042,
+   "title": "Remembrance of Dreams",
+   "text": "Moiraine restrains the dagger’s effects on Mat, buying him time. Several accounts of a threat to the Eye lead her to ask Loial to guide them through the Ways.",
+   "kw": [
+    "Mat",
+    "Moiraine",
+    "Loial",
+    "Eye of the World",
+    "Ways",
+    "Dreams"
+   ]
+  },
+  {
+   "ch": 1043,
+   "title": "Decisions and Apparitions",
+   "text": "Loial warns that the Ways have become dangerous, but Moiraine decides to take the shortcut. Rand’s latest encounter with Ba’alzamon leaves him with a wound after he wakes.",
+   "kw": [
+    "Rand",
+    "Loial",
+    "Moiraine",
+    "Ba’alzamon",
+    "Ways",
+    "Dream"
+   ]
+  },
+  {
+   "ch": 1044,
+   "title": "The Dark Along the Ways",
+   "text": "Loial guides the party through a hidden Waygate and into the Ways. They follow old stone signposts and discover that the darkness has damaged parts of their route.",
+   "kw": [
+    "Loial",
+    "Moiraine",
+    "Waygate",
+    "Ways",
+    "Darkness",
+    "Guiding Stones"
+   ]
+  },
+  {
+   "ch": 1045,
+   "title": "What Follows in Shadow",
+   "text": "The travelers hear Machin Shin approaching in the Ways. They race to the Fal Dara gate and escape before the Black Wind can take them.",
+   "kw": [
+    "Loial",
+    "Moiraine",
+    "Lan",
+    "Fal Dara",
+    "Machin Shin",
+    "Waygate"
+   ]
+  },
+  {
+   "ch": 1046,
+   "title": "Fal Dara",
+   "text": "Lord Agelmar receives the group at Fal Dara as his soldiers prepare for battle. Padan Fain is caught trying to get into the stronghold, and Moiraine decides to question him.",
+   "kw": [
+    "Agelmar",
+    "Lan",
+    "Moiraine",
+    "Padan Fain",
+    "Fal Dara",
+    "Shienar"
+   ]
+  },
+  {
+   "ch": 1047,
+   "title": "More Tales of the Wheel",
+   "text": "The travelers learn about Lan’s claim to fallen Malkier. Fain admits the Shadow used him to track the boys and explains how far he followed them.",
+   "kw": [
+    "Lan",
+    "Agelmar",
+    "Moiraine",
+    "Padan Fain",
+    "Malkier",
+    "Fal Dara"
+   ]
+  },
+  {
+   "ch": 1048,
+   "title": "The Blight",
+   "text": "While the Shienarans march to Tarwin’s Gap, Moiraine’s party enters the Blight. Nynaeve tells Lan how she feels, and he explains why he will not ask her to marry him.",
+   "kw": [
+    "Nynaeve",
+    "Lan",
+    "Moiraine",
+    "Shienar",
+    "Blight",
+    "Tarwin’s Gap"
+   ]
+  },
+  {
+   "ch": 1049,
+   "title": "The Dark One Stirs",
+   "text": "Creatures in the Blight force the travelers to run for their lives. The landscape changes around them, and the Green Man welcomes them into his refuge.",
+   "kw": [
+    "Moiraine",
+    "Rand",
+    "Green Man",
+    "Blight",
+    "Eye of the World",
+    "Refuge"
+   ]
+  },
+  {
+   "ch": 1050,
+   "title": "Meetings at the Eye",
+   "text": "The travelers see the pool of untainted saidin that the Eye protects. Aginor and Balthamel arrive, and the Green Man dies after killing Balthamel.",
+   "kw": [
+    "Eye of the World",
+    "Green Man",
+    "Aginor",
+    "Balthamel",
+    "Saidin",
+    "Forsaken"
+   ]
+  },
+  {
+   "ch": 1051,
+   "title": "Against the Shadow",
+   "text": "Rand and Aginor contend for the Power from the Eye, and Aginor burns. Rand unleashes power at Tarwin’s Gap and then strikes at Ba’alzamon.",
+   "kw": [
+    "Rand",
+    "Aginor",
+    "Ba’alzamon",
+    "Eye of the World",
+    "Saidin",
+    "Tarwin’s Gap"
+   ]
+  },
+  {
+   "ch": 1052,
+   "title": "There Is Neither Beginning Nor End",
+   "text": "Rand returns to his friends and tries to explain what happened. Where the pool lay, the party finds a broken seal, the Horn of Valere, and the Dragon’s banner.",
+   "kw": [
+    "Rand",
+    "Moiraine",
+    "Loial",
+    "Horn of Valere",
+    "Dragon Banner",
+    "Broken Seal"
+   ]
+  },
+  {
+   "ch": 1053,
+   "title": "The Wheel Turns",
+   "text": "Back at Fal Dara, Rand tells Egwene he means to leave separately from the others. Moiraine listens from concealment and identifies him to herself as the Dragon Reborn.",
+   "kw": [
+    "Rand",
+    "Egwene",
+    "Moiraine",
+    "Fal Dara",
+    "Dragon Reborn",
+    "Tar Valon"
+   ]
+  },
+  {
+   "ch": 2000,
+   "title": "In the Shadow",
+   "text": "A man using the name Bors attends a gathering of masked Darkfriends. Ba’alzamon shows the gathering images of Rand, Mat, and Perrin and gives his followers orders.",
+   "kw": [
+    "Bors",
+    "Ba’alzamon",
+    "Darkfriends",
+    "Rand",
+    "Mat",
+    "Perrin",
+    "Masks"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "The Flame of Tar Valon",
+   "text": "Rand practices swordsmanship with Lan in Fal Dara while putting off his departure. Trumpets announce the arrival of the Amyrlin Seat and her party.",
+   "kw": [
+    "Rand",
+    "Lan",
+    "Fal Dara",
+    "Amyrlin Seat",
+    "Sword Practice",
+    "Trumpets"
+   ]
+  },
+  {
+   "ch": 2002,
+   "title": "The Welcome",
+   "text": "Rand finds that his old clothes have been replaced with finer ones and worries that the Amyrlin will have him gentled. He tries to leave Fal Dara, but the gates are closed to travelers.",
+   "kw": [
+    "Rand",
+    "Amyrlin Seat",
+    "Agelmar",
+    "Fal Dara",
+    "Gates",
+    "Dragon Embroidery"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "Friends and Enemies",
+   "text": "Rand speaks harshly to his friends in an effort to make them leave him behind. Egwene offers to help him hide, and their visit to the dungeon provokes an outburst from Fain.",
+   "kw": [
+    "Rand",
+    "Egwene",
+    "Fain",
+    "Mat",
+    "Perrin",
+    "Loial",
+    "Dungeon"
+   ]
+  },
+  {
+   "ch": 2004,
+   "title": "Summoned",
+   "text": "Moiraine is called to see the Amyrlin and learns what the other sisters have heard from the south. The Hunt has been called in Illian, and fighting has broken out on Almoth Plain.",
+   "kw": [
+    "Moiraine",
+    "Amyrlin Seat",
+    "Illian",
+    "Hunt",
+    "Almoth Plain",
+    "Aes Sedai"
+   ]
+  },
+  {
+   "ch": 2005,
+   "title": "The Shadow in Shienar",
+   "text": "Moiraine and Siuan speak in private about the Horn and the search they have hidden from the Tower for years. Elsewhere, Bornhald takes his Whitecloaks toward Almoth Plain, and Liandrin looks for the three boys.",
+   "kw": [
+    "Moiraine",
+    "Siuan",
+    "Bornhald",
+    "Liandrin",
+    "Horn of Valere",
+    "Almoth Plain"
+   ]
+  },
+  {
+   "ch": 2006,
+   "title": "Dark Prophecy",
+   "text": "An attack on Fal Dara’s dungeon leaves Egwene and Mat unconscious. Fain escapes, and the Horn of Valere and the Shadar Logoth dagger are taken.",
+   "kw": [
+    "Rand",
+    "Egwene",
+    "Mat",
+    "Fain",
+    "Fal Dara",
+    "Ruby Dagger",
+    "Horn of Valere"
+   ]
+  },
+  {
+   "ch": 2007,
+   "title": "Blood Calls Blood",
+   "text": "Verin studies the message left on the dungeon walls and suspects that Lanfear is free. She also tells Siuan and Moiraine she has worked out that one of the Emond’s Field boys can channel.",
+   "kw": [
+    "Verin",
+    "Moiraine",
+    "Siuan",
+    "Lanfear",
+    "Prophecy",
+    "Dungeon"
+   ]
+  },
+  {
+   "ch": 2008,
+   "title": "The Dragon Reborn",
+   "text": "Siuan tells Rand that he is the Dragon Reborn and explains what she and Moiraine have been looking for. Rand doubts their motives and decides to help recover Mat’s dagger.",
+   "kw": [
+    "Rand",
+    "Siuan",
+    "Moiraine",
+    "Lan",
+    "Dragon Reborn",
+    "Foretelling"
+   ]
+  },
+  {
+   "ch": 2009,
+   "title": "Leavetakings",
+   "text": "Lan gives Nynaeve a ring she can use to seek help in his name. Nynaeve and Egwene prepare to leave for Tar Valon while Rand prepares to ride with the hunters.",
+   "kw": [
+    "Lan",
+    "Nynaeve",
+    "Rand",
+    "Egwene",
+    "Signet Ring",
+    "Tar Valon"
+   ]
+  },
+  {
+   "ch": 2010,
+   "title": "The Hunt Begins",
+   "text": "Ingtar leads the hunt with Hurin, who can smell the trail left by violence. At an abandoned village, Rand uses saidin to break out of a repeating scene.",
+   "kw": [
+    "Rand",
+    "Ingtar",
+    "Hurin",
+    "Uno",
+    "Horn of Valere",
+    "Saidin"
+   ]
+  },
+  {
+   "ch": 2011,
+   "title": "Glimmers of the Pattern",
+   "text": "Ingtar tells Rand that he must take command if Ingtar falls and gives him a bundle from Moiraine. Rand unwraps the Dragon’s banner and admits to Mat and Perrin that he can channel.",
+   "kw": [
+    "Rand",
+    "Ingtar",
+    "Mat",
+    "Perrin",
+    "Moiraine",
+    "Dragon Banner"
+   ]
+  },
+  {
+   "ch": 2012,
+   "title": "Woven in the Pattern",
+   "text": "On the way to Tar Valon, Verin teaches Egwene and Nynaeve about the One Power and what a Dreamer might be. Moiraine departs before the group sails downriver.",
+   "kw": [
+    "Egwene",
+    "Nynaeve",
+    "Verin",
+    "Moiraine",
+    "One Power",
+    "Dreamer"
+   ]
+  },
+  {
+   "ch": 2013,
+   "title": "From Stone to Stone",
+   "text": "Rand, Loial, and Hurin wake beside a Portal Stone in an unfamiliar version of the countryside. Rand cannot get them back, but Hurin can still follow Fain’s trail.",
+   "kw": [
+    "Rand",
+    "Loial",
+    "Hurin",
+    "Fain",
+    "Portal Stone",
+    "Mirror World"
+   ]
+  },
+  {
+   "ch": 2014,
+   "title": "Wolfbrother",
+   "text": "With Hurin gone, Perrin asks wolves to help him find the trail the hunters have lost. He leads the party onward, and Verin joins them on the road.",
+   "kw": [
+    "Perrin",
+    "Ingtar",
+    "Verin",
+    "Wolves",
+    "Young Bull",
+    "Trail"
+   ]
+  },
+  {
+   "ch": 2015,
+   "title": "Kinslayer",
+   "text": "Rand travels through a nearly empty landscape with Loial and Hurin. Ba’alzamon confronts him in a vision, and Rand finds a heron burned into his palm.",
+   "kw": [
+    "Rand",
+    "Loial",
+    "Hurin",
+    "Ba’alzamon",
+    "Heron Mark",
+    "Mirror World"
+   ]
+  },
+  {
+   "ch": 2016,
+   "title": "In the Mirror of Darkness",
+   "text": "A monument suggests a battle ended differently in this world. Rand kills a creature hunting a woman called Selene, who then urges him to consider the glory the Horn could bring.",
+   "kw": [
+    "Rand",
+    "Selene",
+    "Loial",
+    "Hurin",
+    "Grolm",
+    "Monument"
+   ]
+  },
+  {
+   "ch": 2017,
+   "title": "Choices",
+   "text": "More grolm drive the travelers toward a Portal Stone Selene knows about. Rand deliberately seizes saidin and uses the stone to get them out.",
+   "kw": [
+    "Rand",
+    "Selene",
+    "Loial",
+    "Hurin",
+    "Portal Stone",
+    "Saidin"
+   ]
+  },
+  {
+   "ch": 2018,
+   "title": "To the White Tower",
+   "text": "Siuan tries to teach Egwene and Nynaeve to reach the Power, and Nynaeve’s anger turns the lesson into a struggle. The women reach Tar Valon with the Amyrlin’s party.",
+   "kw": [
+    "Siuan",
+    "Egwene",
+    "Nynaeve",
+    "White Tower",
+    "Tar Valon",
+    "One Power"
+   ]
+  },
+  {
+   "ch": 2019,
+   "title": "Beneath the Dagger",
+   "text": "Rand, Hurin, and Loial locate Fain’s camp and wait for an opening. The travelers recover the Horn and the dagger, then ride for Cairhien.",
+   "kw": [
+    "Rand",
+    "Loial",
+    "Hurin",
+    "Fain",
+    "Horn of Valere",
+    "Ruby Dagger"
+   ]
+  },
+  {
+   "ch": 2020,
+   "title": "Saidin",
+   "text": "The travelers pass an excavation where a giant statue is being uncovered. Rand feels it draw him toward saidin and struggles to ride away.",
+   "kw": [
+    "Rand",
+    "Selene",
+    "Loial",
+    "Hurin",
+    "Statue",
+    "Saidin"
+   ]
+  },
+  {
+   "ch": 2021,
+   "title": "The Nine Rings",
+   "text": "At an inn, a Cairhienin captain takes Rand for a lord, and Hurin warns him about the Game of Houses. Selene disappears and leaves a note.",
+   "kw": [
+    "Rand",
+    "Selene",
+    "Hurin",
+    "Caldevwin",
+    "Nine Rings",
+    "Game of Houses"
+   ]
+  },
+  {
+   "ch": 2022,
+   "title": "Watchers",
+   "text": "Moiraine studies old records with Adeleas and Vandene and tells Lan that she has arranged for his bond to pass to Myrelle if she dies. A Draghkar attacks her before she can sense it coming.",
+   "kw": [
+    "Moiraine",
+    "Lan",
+    "Adeleas",
+    "Vandene",
+    "Myrelle",
+    "Draghkar"
+   ]
+  },
+  {
+   "ch": 2023,
+   "title": "The Testing",
+   "text": "Nynaeve enters three arches as part of her test for Accepted. Each presents a life she must leave behind, including one in which she is married to Lan.",
+   "kw": [
+    "Nynaeve",
+    "Lan",
+    "Aginor",
+    "Three Arches",
+    "Accepted",
+    "White Tower"
+   ]
+  },
+  {
+   "ch": 2024,
+   "title": "New Friends and Old Enemies",
+   "text": "Egwene meets Elayne at the Tower and reconnects with Min. She sees Logain after his gentling and encounters Elaida as well as Elayne’s brothers.",
+   "kw": [
+    "Egwene",
+    "Elayne",
+    "Min",
+    "Logain",
+    "Elaida",
+    "White Tower"
+   ]
+  },
+  {
+   "ch": 2025,
+   "title": "Cairhien",
+   "text": "Rand burns invitations from noble houses, unaware of the attention that refusal brings him. In the Foregate, he finds Thom alive.",
+   "kw": [
+    "Rand",
+    "Thom",
+    "Hurin",
+    "Loial",
+    "Cairhien",
+    "Foregate"
+   ]
+  },
+  {
+   "ch": 2026,
+   "title": "Discord",
+   "text": "Rand returns Thom’s instruments and meets his apprentice Dena. Thom hears about the Horn but declines to join Rand’s plans for it.",
+   "kw": [
+    "Rand",
+    "Thom",
+    "Dena",
+    "Loial",
+    "Horn of Valere",
+    "Instruments"
+   ]
+  },
+  {
+   "ch": 2027,
+   "title": "The Shadow in the Night",
+   "text": "Trollocs pursue Rand and Loial into the Illuminators’ compound. Rand uses fireworks during their escape, starting a fire.",
+   "kw": [
+    "Rand",
+    "Loial",
+    "Selene",
+    "Trollocs",
+    "Illuminators",
+    "Fireworks"
+   ]
+  },
+  {
+   "ch": 2028,
+   "title": "A New Thread in the Pattern",
+   "text": "The hunters meet an Aielman looking for the one he calls He Who Comes With the Dawn. Perrin and Mat wonder how the search might connect to Rand.",
+   "kw": [
+    "Perrin",
+    "Mat",
+    "Ingtar",
+    "Urien",
+    "Aiel",
+    "Prophecy"
+   ]
+  },
+  {
+   "ch": 2029,
+   "title": "Seanchan",
+   "text": "Bornhald resents the way his orders distract the Whitecloaks from fighting the invaders. At sea, Egeanin captures Bayle Domon and takes him to Falme, where Turak claims his seal.",
+   "kw": [
+    "Bornhald",
+    "Bayle Domon",
+    "Egeanin",
+    "Turak",
+    "Seanchan",
+    "Falme"
+   ]
+  },
+  {
+   "ch": 2030,
+   "title": "Daes Dae’mar",
+   "text": "Rand receives invitations from both King Galldrian and Lord Barthanes. While he is out, the inn burns and the Horn and dagger disappear again.",
+   "kw": [
+    "Rand",
+    "Hurin",
+    "Galldrian",
+    "Barthanes",
+    "Horn of Valere",
+    "Cairhien"
+   ]
+  },
+  {
+   "ch": 2031,
+   "title": "On the Scent",
+   "text": "Verin Heals Hurin, who picks up Fain’s trail and follows it to Barthanes’s manor. Verin tells Rand the giant statue he passed can amplify saidin.",
+   "kw": [
+    "Verin",
+    "Hurin",
+    "Rand",
+    "Fain",
+    "Barthanes",
+    "Sa’angreal"
+   ]
+  },
+  {
+   "ch": 2032,
+   "title": "Dangerous Words",
+   "text": "Rand accepts Barthanes’s invitation and keeps his host occupied while Mat and Hurin search. Barthanes comments on Rand’s resemblance to the Andoran royal line, and Rand sees Thom among the entertainers.",
+   "kw": [
+    "Rand",
+    "Barthanes",
+    "Mat",
+    "Hurin",
+    "Thom",
+    "Manor"
+   ]
+  },
+  {
+   "ch": 2033,
+   "title": "A Message From the Dark",
+   "text": "Fain’s trail ends at a Waygate on Barthanes’s grounds, where Machin Shin blocks the party. Barthanes passes on a message telling Rand to come to Toman Head.",
+   "kw": [
+    "Rand",
+    "Loial",
+    "Hurin",
+    "Barthanes",
+    "Machin Shin",
+    "Waygate"
+   ]
+  },
+  {
+   "ch": 2034,
+   "title": "The Wheel Weaves",
+   "text": "Thom finds Dena murdered and discovers that her killers were working for the king. In Falme, Fain gives Turak the Horn but fails to get the dagger back.",
+   "kw": [
+    "Thom",
+    "Dena",
+    "Fain",
+    "Turak",
+    "Galldrian",
+    "Horn of Valere"
+   ]
+  },
+  {
+   "ch": 2035,
+   "title": "Stedding Tsofu",
+   "text": "The hunters seek a Waygate at an Ogier stedding, where they meet Erith and some Aiel visitors. Loial worries that the Elders will make him stay.",
+   "kw": [
+    "Loial",
+    "Erith",
+    "Rand",
+    "Ogier",
+    "Aiel",
+    "Stedding Tsofu"
+   ]
+  },
+  {
+   "ch": 2036,
+   "title": "Among the Elders",
+   "text": "The Ogier grant permission to enter the Ways despite evidence of what Machin Shin can do. When the Black Wind blocks the gate, the hunters decide to use a Portal Stone.",
+   "kw": [
+    "Rand",
+    "Loial",
+    "Verin",
+    "Ogier",
+    "Elders",
+    "Portal Stone"
+   ]
+  },
+  {
+   "ch": 2037,
+   "title": "What Might Be",
+   "text": "Rand channels through a Portal Stone and experiences many lives he might have lived. The travelers reach Toman Head months later than they meant to.",
+   "kw": [
+    "Rand",
+    "Mat",
+    "Perrin",
+    "Verin",
+    "Portal Stone",
+    "Toman Head"
+   ]
+  },
+  {
+   "ch": 2038,
+   "title": "Practice",
+   "text": "Liandrin tells Egwene and Nynaeve that their friends are in danger and asks them to meet her in the Ogier grove. Elayne and Min overhear and insist on going too.",
+   "kw": [
+    "Liandrin",
+    "Egwene",
+    "Nynaeve",
+    "Elayne",
+    "Min",
+    "Ogier Grove"
+   ]
+  },
+  {
+   "ch": 2039,
+   "title": "Flight From the White Tower",
+   "text": "The four women leave the Tower without permission to meet Liandrin in the grove. She takes them through a Waygate and leads them west.",
+   "kw": [
+    "Egwene",
+    "Nynaeve",
+    "Elayne",
+    "Min",
+    "Liandrin",
+    "Ways"
+   ]
+  },
+  {
+   "ch": 2040,
+   "title": "Damane",
+   "text": "Liandrin delivers the women to Suroth’s Seanchan party on Toman Head. Nynaeve and Elayne get away, but the Seanchan put an a’dam on Egwene and place her in Renna’s charge.",
+   "kw": [
+    "Egwene",
+    "Liandrin",
+    "Suroth",
+    "Renna",
+    "A’dam",
+    "Damane"
+   ]
+  },
+  {
+   "ch": 2041,
+   "title": "Disagreements",
+   "text": "The hunters debate what to do as Rand feels drawn toward Falme. Ba’alzamon visits Rand at night and offers to teach him to use the Power.",
+   "kw": [
+    "Rand",
+    "Ba’alzamon",
+    "Verin",
+    "Ingtar",
+    "Falme",
+    "Saidin"
+   ]
+  },
+  {
+   "ch": 2042,
+   "title": "Falme",
+   "text": "Nynaeve and Elayne look for a way into the place where the Seanchan hold channelers. Min visits Egwene, and Renna later punishes Egwene and calls her Tuli.",
+   "kw": [
+    "Nynaeve",
+    "Elayne",
+    "Min",
+    "Egwene",
+    "Renna",
+    "Tuli",
+    "Falme"
+   ]
+  },
+  {
+   "ch": 2043,
+   "title": "A Plan",
+   "text": "Min finds Nynaeve and Elayne and puts them in touch with Bayle Domon. Nynaeve arranges passage on his ship if they can free Egwene and reach the harbor.",
+   "kw": [
+    "Min",
+    "Nynaeve",
+    "Elayne",
+    "Bayle Domon",
+    "Egwene",
+    "Falme Harbor"
+   ]
+  },
+  {
+   "ch": 2044,
+   "title": "Five Will Ride Forth",
+   "text": "Bornhald prepares to attack Falme and sends Byar away to report what happens. Rand, Mat, Perrin, Ingtar, and Hurin go into the town to recover the Horn.",
+   "kw": [
+    "Bornhald",
+    "Byar",
+    "Rand",
+    "Mat",
+    "Perrin",
+    "Ingtar",
+    "Hurin"
+   ]
+  },
+  {
+   "ch": 2045,
+   "title": "Blademaster",
+   "text": "Nynaeve’s party captures a sul’dam and discovers she can be held by the collar. While retrieving the Horn and dagger, Rand faces Turak in a duel and kills him.",
+   "kw": [
+    "Nynaeve",
+    "Seta",
+    "Rand",
+    "Turak",
+    "A’dam",
+    "Horn of Valere",
+    "Ruby Dagger"
+   ]
+  },
+  {
+   "ch": 2046,
+   "title": "To Come Out of the Shadow",
+   "text": "Nynaeve and her companions free Egwene and leave two sul’dam collared. Ingtar confesses that he served the Shadow and stays behind to cover the hunters’ escape.",
+   "kw": [
+    "Nynaeve",
+    "Egwene",
+    "Renna",
+    "Ingtar",
+    "Rand",
+    "Confession",
+    "Falme"
+   ]
+  },
+  {
+   "ch": 2047,
+   "title": "The Grave Is No Bar to My Call",
+   "text": "Caught between opposing forces, Mat sounds the Horn of Valere and calls heroes from legend to battle. Perrin carries the Dragon’s banner as Rand confronts Ba’alzamon.",
+   "kw": [
+    "Mat",
+    "Rand",
+    "Ba’alzamon",
+    "Horn of Valere",
+    "Hawkwing",
+    "Dragon Banner",
+    "Falme"
+   ]
+  },
+  {
+   "ch": 2048,
+   "title": "First Claiming",
+   "text": "Min finds Rand badly wounded, and a woman who calls herself Lanfear comes to see him. Elsewhere, Byar rides to report that Bornhald and his legion were lost at Falme.",
+   "kw": [
+    "Min",
+    "Rand",
+    "Lanfear",
+    "Byar",
+    "Bornhald",
+    "Falme"
+   ]
+  },
+  {
+   "ch": 2049,
+   "title": "What Was Meant to Be",
+   "text": "Rand wakes and learns that people in Falme saw his fight in the sky. Moiraine shows him two more broken seals, and the Shienarans swear to follow him.",
+   "kw": [
+    "Rand",
+    "Moiraine",
+    "Heron Marks",
+    "Shienarans",
+    "Dragon Reborn",
+    "Broken Seal"
+   ]
+  },
+  {
+   "ch": 2050,
+   "title": "After",
+   "text": "Accounts of the fighting at Falme spread beyond Toman Head. As the story changes in the telling, news travels that the Dragon has been reborn.",
+   "kw": [
+    "Falme",
+    "Toman Head",
+    "Dragon Reborn",
+    "Rumors",
+    "Seanchan",
+    "Dragon Banner"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "lews-therin",
+   "n": "Lews Therin Telamon",
+   "r": "The Dragon",
+   "a": 0,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     0,
+     "Is known as the Dragon."
+    ],
+    [
+     0,
+     "Realizes he killed his family."
+    ],
+    [
+     0,
+     "Dies raising a mountain with the One Power."
+    ]
+   ],
+   "dead": 0
+  },
+  {
+   "id": "elan-morin",
+   "n": "Elan Morin Tedronai",
+   "r": "Dragon’s adversary",
+   "a": 0,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     0,
+     "Comes to the ruined home of Lews Therin."
+    ],
+    [
+     0,
+     "Temporarily restores his awareness."
+    ],
+    [
+     0,
+     "Watches the aftermath of his death."
+    ]
+   ]
+  },
+  {
+   "id": "rand",
+   "n": "Rand al’Thor",
+   "r": "Two Rivers farmer",
+   "a": 1,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     1,
+     "Sees a rider in black on the way to Emond’s Field."
+    ],
+    [
+     53,
+     "Is identified by Moiraine as the Dragon Reborn."
+    ],
+    [
+     62,
+     "Is told by Siuan that he is the Dragon Reborn."
+    ],
+    [
+     65,
+     "Admits to Mat and Perrin that he can channel."
+    ],
+    [
+     71,
+     "Deliberately channels to use a Portal Stone."
+    ],
+    [
+     99,
+     "Kills Turak in a duel."
+    ],
+    [
+     101,
+     "Is wounded fighting Ba’alzamon."
+    ],
+    [
+     103,
+     "Is accepted by the Shienarans as the Dragon Reborn."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tam",
+   "n": "Tam al’Thor",
+   "r": "Two Rivers farmer",
+   "a": 1,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     1,
+     "Raises Rand as his son."
+    ],
+    [
+     5,
+     "Is wounded during the attack on his farm."
+    ],
+    [
+     6,
+     "Speaks in a fever of finding Rand as a baby."
+    ],
+    [
+     8,
+     "Is Healed by Moiraine."
+    ],
+    [
+     9,
+     "Gives Rand his heron-marked sword."
+    ]
+   ]
+  },
+  {
+   "id": "mat",
+   "n": "Matrim Cauthon",
+   "r": "Two Rivers villager",
+   "a": 1,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     1,
+     "Has seen the black rider."
+    ],
+    [
+     10,
+     "Leaves Emond’s Field with Moiraine."
+    ],
+    [
+     18,
+     "Shouts in the Old Tongue during a fight."
+    ],
+    [
+     24,
+     "Is found to have taken a dagger from Shadar Logoth."
+    ],
+    [
+     42,
+     "Receives treatment that restrains the dagger’s effects."
+    ],
+    [
+     60,
+     "Loses the Shadar Logoth dagger in the raid on Fal Dara."
+    ],
+    [
+     99,
+     "Recovers the dagger in Falme."
+    ],
+    [
+     101,
+     "Sounds the Horn of Valere and summons the heroes."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "moiraine",
+   "n": "Moiraine",
+   "r": "Visitor",
+   "a": 2,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     2,
+     "Gives Rand and Mat silver coins."
+    ],
+    [
+     7,
+     "Is identified as Aes Sedai."
+    ],
+    [
+     8,
+     "Heals Tam and tells Rand he must leave."
+    ],
+    [
+     12,
+     "Begins instructing Egwene in channeling."
+    ],
+    [
+     21,
+     "Tells Nynaeve about her ability to channel."
+    ],
+    [
+     53,
+     "Identifies Rand as the Dragon Reborn."
+    ],
+    [
+     59,
+     "Is revealed to have searched for the Dragon with Siuan."
+    ],
+    [
+     76,
+     "Tells Lan his bond will pass to Myrelle if she dies."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "lan",
+   "n": "Lan",
+   "r": "Armed traveler",
+   "a": 2,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     8,
+     "Is Moiraine’s Warder."
+    ],
+    [
+     13,
+     "Teaches the young men to use their weapons."
+    ],
+    [
+     38,
+     "Leads Perrin and Egwene out of captivity."
+    ],
+    [
+     47,
+     "Is revealed to have a claim to Malkier’s throne."
+    ],
+    [
+     48,
+     "Tells Nynaeve why he will not ask her to marry him."
+    ],
+    [
+     63,
+     "Gives Nynaeve his signet ring."
+    ],
+    [
+     76,
+     "Learns that Moiraine has made arrangements for his bond."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "perrin",
+   "n": "Perrin Aybara",
+   "r": "Blacksmith’s apprentice",
+   "a": 3,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     3,
+     "Tells Rand and Mat he saw the black rider."
+    ],
+    [
+     22,
+     "Finds Egwene after fleeing Shadar Logoth."
+    ],
+    [
+     23,
+     "Learns from Elyas that he can communicate with wolves."
+    ],
+    [
+     30,
+     "Kills two Whitecloaks after Hopper is killed."
+    ],
+    [
+     38,
+     "Escapes from the Whitecloaks with Egwene."
+    ],
+    [
+     68,
+     "Uses wolves to track Fain after Hurin disappears."
+    ],
+    [
+     101,
+     "Carries the Dragon’s banner into battle."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     68,
+     "Young Bull"
+    ]
+   ]
+  },
+  {
+   "id": "egwene",
+   "n": "Egwene al’Vere",
+   "r": "Two Rivers villager",
+   "a": 3,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     3,
+     "Doubts the boys’ account of the rider."
+    ],
+    [
+     10,
+     "Joins the party leaving Emond’s Field."
+    ],
+    [
+     12,
+     "Learns she can be taught to channel."
+    ],
+    [
+     30,
+     "Is taken prisoner by Whitecloaks."
+    ],
+    [
+     38,
+     "Escapes with Perrin."
+    ],
+    [
+     72,
+     "Reaches the White Tower."
+    ],
+    [
+     94,
+     "Is collared by the Seanchan."
+    ],
+    [
+     100,
+     "Is freed by Nynaeve and her companions."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     96,
+     "Tuli"
+    ]
+   ]
+  },
+  {
+   "id": "nynaeve",
+   "n": "Nynaeve al’Meara",
+   "r": "Emond’s Field Wisdom",
+   "a": 3,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     7,
+     "Tells Rand she cannot save Tam with her medicines."
+    ],
+    [
+     16,
+     "Tracks the young villagers to Baerlon."
+    ],
+    [
+     21,
+     "Learns she has channeled without realizing it."
+    ],
+    [
+     37,
+     "Cuts the Whitecloaks’ horses loose."
+    ],
+    [
+     48,
+     "Tells Lan how she feels about him."
+    ],
+    [
+     77,
+     "Becomes Accepted after passing the test of the three arches."
+    ],
+    [
+     99,
+     "Discovers that a sul’dam can be held by the collar."
+    ],
+    [
+     100,
+     "Frees Egwene with help from Min and Elayne."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "fain",
+   "n": "Padan Fain",
+   "r": "Traveling peddler",
+   "a": 3,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     3,
+     "Brings news of a claimant in Ghealdan."
+    ],
+    [
+     15,
+     "Encounters Rand in Baerlon and acts frightened."
+    ],
+    [
+     46,
+     "Is detained at Fal Dara."
+    ],
+    [
+     47,
+     "Admits working for the Shadow to find the boys."
+    ],
+    [
+     60,
+     "Escapes from the dungeon at Fal Dara."
+    ],
+    [
+     88,
+     "Gives the Horn to Turak but is denied the dagger."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "thom",
+   "n": "Thom Merrilin",
+   "r": "Traveling gleeman",
+   "a": 4,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     4,
+     "Demonstrates his skills in Emond’s Field."
+    ],
+    [
+     10,
+     "Leaves the village with Moiraine’s party."
+    ],
+    [
+     24,
+     "Trains Rand and Mat as performers."
+    ],
+    [
+     26,
+     "Fights a Myrddraal to let Rand and Mat escape."
+    ],
+    [
+     35,
+     "Is identified by Basel Gill as a former court bard."
+    ],
+    [
+     79,
+     "Is found alive by Rand in Cairhien."
+    ],
+    [
+     88,
+     "Finds Dena murdered and learns the killers served Galldrian."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "baalzamon",
+   "n": "Ba’alzamon",
+   "r": "Figure in dreams",
+   "a": 14,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     14,
+     "Warns Rand against trusting the Aes Sedai."
+    ],
+    [
+     43,
+     "Wounds Rand in a dream."
+    ],
+    [
+     51,
+     "Is struck by Rand with a sword of light."
+    ],
+    [
+     54,
+     "Gives instructions to a gathering of Darkfriends."
+    ],
+    [
+     95,
+     "Offers to teach Rand to use the Power."
+    ],
+    [
+     101,
+     "Wounds Rand and is struck in their fight at Falme."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "min",
+   "n": "Min",
+   "r": "Baerlon resident",
+   "a": 15,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     15,
+     "Meets Rand at the inn."
+    ],
+    [
+     15,
+     "Sees images around people."
+    ],
+    [
+     15,
+     "Tells Rand that he and his companions are bound up in events she cannot fully explain."
+    ],
+    [
+     78,
+     "Meets Egwene at the White Tower."
+    ],
+    [
+     96,
+     "Visits Egwene in captivity."
+    ],
+    [
+     102,
+     "Finds the wounded Rand after the battle."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "mordeth",
+   "n": "Mordeth",
+   "r": "Figure in ruins",
+   "a": 19,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     19,
+     "Offers the boys treasure in Shadar Logoth."
+    ],
+    [
+     19,
+     "Is seen to cast no shadow."
+    ],
+    [
+     19,
+     "Tries to keep the boys from leaving."
+    ]
+   ]
+  },
+  {
+   "id": "domon",
+   "n": "Bayle Domon",
+   "r": "Riverboat captain",
+   "a": 20,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     20,
+     "Commands the Spray."
+    ],
+    [
+     20,
+     "Takes Rand, Mat, and Thom aboard."
+    ],
+    [
+     26,
+     "Tries to persuade Thom to stay with his ship."
+    ],
+    [
+     83,
+     "Is forced to sail to Falme after his ship is captured."
+    ],
+    [
+     97,
+     "Agrees to take Nynaeve and her friends on his ship."
+    ]
+   ]
+  },
+  {
+   "id": "elyas",
+   "n": "Elyas Machera",
+   "r": "Wilderness traveler",
+   "a": 23,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     23,
+     "Travels with wolves."
+    ],
+    [
+     23,
+     "Tells Perrin he can speak with wolves too."
+    ],
+    [
+     25,
+     "Takes Perrin and Egwene to a Traveling People camp."
+    ],
+    [
+     29,
+     "Helps them evade a flock of ravens."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "aram",
+   "n": "Aram",
+   "r": "Traveling People youth",
+   "a": 25,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     25,
+     "Is Raen’s grandson."
+    ],
+    [
+     25,
+     "Meets Perrin and Egwene at the camp."
+    ],
+    [
+     27,
+     "Dances with Egwene while the group is staying there."
+    ]
+   ]
+  },
+  {
+   "id": "bornhald",
+   "n": "Geofram Bornhald",
+   "r": "Whitecloak lord captain",
+   "a": 30,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     30,
+     "Commands the Whitecloak patrol at the stedding."
+    ],
+    [
+     30,
+     "Questions Perrin and Egwene after their capture."
+    ],
+    [
+     30,
+     "Holds Perrin responsible for the deaths of two of his men."
+    ],
+    [
+     98,
+     "Orders Byar to observe the battle and report what happens."
+    ],
+    [
+     102,
+     "Is confirmed dead after his legion is destroyed at Falme."
+    ]
+   ],
+   "dead": 102
+  },
+  {
+   "id": "byar",
+   "n": "Jaret Byar",
+   "r": "Whitecloak soldier",
+   "a": 30,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     30,
+     "Serves under Bornhald’s command."
+    ],
+    [
+     30,
+     "Presses the case against Perrin."
+    ],
+    [
+     38,
+     "Suggests that Perrin and Egwene escape under circumstances that would put their lives at risk."
+    ],
+    [
+     98,
+     "Is ordered to watch the battle from a distance."
+    ],
+    [
+     102,
+     "Rides to report Bornhald’s death."
+    ]
+   ]
+  },
+  {
+   "id": "gill",
+   "n": "Basel Gill",
+   "r": "Caemlyn innkeeper",
+   "a": 35,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     35,
+     "Keeps the Queen’s Blessing."
+    ],
+    [
+     35,
+     "Gives Rand and Mat lodgings because of Thom."
+    ],
+    [
+     35,
+     "Tells them Thom used to be a court bard."
+    ]
+   ]
+  },
+  {
+   "id": "loial",
+   "n": "Loial",
+   "r": "Ogier traveler",
+   "a": 36,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     36,
+     "Meets Rand in the inn’s library."
+    ],
+    [
+     36,
+     "Explains what it means to be ta’veren."
+    ],
+    [
+     42,
+     "Shares a warning he heard about the Eye of the World."
+    ],
+    [
+     44,
+     "Guides the group into the Ways."
+    ],
+    [
+     52,
+     "Reads the inscription on the Horn of Valere."
+    ],
+    [
+     67,
+     "Wakes with Rand and Hurin in another world."
+    ],
+    [
+     73,
+     "Helps Rand recover the Horn and dagger from Fain’s camp."
+    ],
+    [
+     89,
+     "Visits Stedding Tsofu while traveling with the hunters."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "logain",
+   "n": "Logain",
+   "r": "False Dragon claimant",
+   "a": 39,
+   "x": 831,
+   "y": -373,
+   "f": [
+    [
+     39,
+     "Is brought through Caemlyn as a captive."
+    ],
+    [
+     78,
+     "Is seen at the White Tower after being gentled."
+    ],
+    [
+     78,
+     "Watches the women from the Tower grounds."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "elayne",
+   "n": "Elayne Trakand",
+   "r": "Daughter-Heir of Andor",
+   "a": 40,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     40,
+     "Tends Rand after his fall."
+    ],
+    [
+     40,
+     "Is revealed to be Morgase’s daughter."
+    ],
+    [
+     40,
+     "Defends Rand when he is taken before the queen."
+    ],
+    [
+     78,
+     "Trains as a novice in the White Tower."
+    ],
+    [
+     94,
+     "Escapes the Seanchan with Nynaeve."
+    ],
+    [
+     100,
+     "Helps free Egwene in Falme."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "gawyn",
+   "n": "Gawyn Trakand",
+   "r": "Andoran prince",
+   "a": 40,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     40,
+     "Meets Rand in the palace gardens."
+    ],
+    [
+     40,
+     "Is Elayne’s brother."
+    ],
+    [
+     40,
+     "Accompanies Elayne and Rand before Morgase."
+    ]
+   ]
+  },
+  {
+   "id": "morgase",
+   "n": "Morgase Trakand",
+   "r": "Queen of Andor",
+   "a": 40,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     40,
+     "Questions Rand about entering the garden."
+    ],
+    [
+     40,
+     "Hears Elaida’s Foretelling about him."
+    ],
+    [
+     40,
+     "Allows Rand to leave the palace."
+    ]
+   ]
+  },
+  {
+   "id": "elaida",
+   "n": "Elaida",
+   "r": "Andoran royal adviser",
+   "a": 40,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     40,
+     "Serves as Morgase’s Aes Sedai adviser."
+    ],
+    [
+     40,
+     "Recognizes that Rand’s sword is heron-marked."
+    ],
+    [
+     40,
+     "Foretells that Rand is at the center of coming danger."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "galad",
+   "n": "Galad",
+   "r": "Andoran prince",
+   "a": 40,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     40,
+     "Finds Rand with Elayne and Gawyn in the palace gardens."
+    ],
+    [
+     40,
+     "Is Elayne and Gawyn’s older half brother."
+    ],
+    [
+     78,
+     "Is in Tar Valon to train with the Warders."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "agelmar",
+   "n": "Agelmar Jagad",
+   "r": "Lord of Fal Dara",
+   "a": 46,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     46,
+     "Receives Lan and Moiraine at Fal Dara."
+    ],
+    [
+     47,
+     "Tells the travelers how Malkier fell."
+    ],
+    [
+     48,
+     "Marches to Tarwin’s Gap."
+    ]
+   ]
+  },
+  {
+   "id": "ingtar",
+   "n": "Ingtar Shinowa",
+   "r": "Shienaran officer",
+   "a": 46,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     46,
+     "Meets the travelers at Fal Dara."
+    ],
+    [
+     64,
+     "Leads the party sent after the Horn."
+    ],
+    [
+     65,
+     "Tells Rand that he is second in command."
+    ],
+    [
+     68,
+     "Lets Perrin guide the hunt after Hurin disappears."
+    ],
+    [
+     100,
+     "Confesses that he served the Shadow."
+    ],
+    [
+     100,
+     "Stays behind to cover the others’ retreat."
+    ]
+   ],
+   "main": true,
+   "dead": 100
+  },
+  {
+   "id": "green-man",
+   "n": "The Green Man",
+   "r": "Guardian of the Eye",
+   "a": 49,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     49,
+     "Welcomes the travelers into the refuge."
+    ],
+    [
+     50,
+     "Leads them to the Eye."
+    ],
+    [
+     50,
+     "Dies after killing Balthamel."
+    ]
+   ],
+   "dead": 50
+  },
+  {
+   "id": "aginor",
+   "n": "Aginor",
+   "r": "Forsaken",
+   "a": 50,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     50,
+     "Comes to the refuge with Balthamel."
+    ],
+    [
+     51,
+     "Fights Rand for the Power from the Eye."
+    ],
+    [
+     51,
+     "Is consumed by fire."
+    ]
+   ],
+   "dead": 51
+  },
+  {
+   "id": "balthamel",
+   "n": "Balthamel",
+   "r": "Forsaken",
+   "a": 50,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     50,
+     "Comes to the Eye with Aginor."
+    ],
+    [
+     50,
+     "Attacks Nynaeve."
+    ],
+    [
+     50,
+     "Is killed by the Green Man."
+    ]
+   ],
+   "dead": 50
+  },
+  {
+   "id": "bors",
+   "n": "Bors",
+   "r": "Masked Darkfriend",
+   "a": 54,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     54,
+     "Uses a false name at a meeting of the Shadow’s followers."
+    ],
+    [
+     54,
+     "Recognizes that the gathering includes people from many ranks."
+    ],
+    [
+     54,
+     "Sees Ba’alzamon display images of three young men."
+    ]
+   ]
+  },
+  {
+   "id": "liandrin",
+   "n": "Liandrin",
+   "r": "Aes Sedai",
+   "a": 58,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     58,
+     "Accompanies Moiraine to an audience with the Amyrlin."
+    ],
+    [
+     59,
+     "Looks for Rand, Mat, and Perrin in Fal Dara."
+    ],
+    [
+     92,
+     "Tells Egwene and Nynaeve that their friends are in danger."
+    ],
+    [
+     93,
+     "Leads four women into the Ways."
+    ],
+    [
+     94,
+     "Hands them over to Suroth’s party."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "siuan",
+   "n": "Siuan Sanche",
+   "r": "Amyrlin Seat",
+   "a": 59,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     59,
+     "Is revealed to have searched for the Dragon with Moiraine."
+    ],
+    [
+     62,
+     "Tells Rand he is the Dragon Reborn."
+    ],
+    [
+     72,
+     "Teaches Egwene and Nynaeve on the way to Tar Valon."
+    ],
+    [
+     77,
+     "Receives Nynaeve after she passes the test for Accepted."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "verin",
+   "n": "Verin Mathwin",
+   "r": "Aes Sedai",
+   "a": 60,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     60,
+     "Examines the writing left in the dungeon."
+    ],
+    [
+     61,
+     "Tells Moiraine and Siuan she suspects one of the boys can channel."
+    ],
+    [
+     68,
+     "Joins the hunt."
+    ],
+    [
+     85,
+     "Heals Hurin and identifies the buried statue as a sa’angreal."
+    ],
+    [
+     91,
+     "Travels to Toman Head through a Portal Stone."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "hurin",
+   "n": "Hurin",
+   "r": "Shienaran tracker",
+   "a": 64,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     64,
+     "Can smell the trail left by violence."
+    ],
+    [
+     67,
+     "Wakes in another world with Rand and Loial."
+    ],
+    [
+     73,
+     "Follows Fain’s trail to the camp where Rand retrieves the Horn."
+    ],
+    [
+     85,
+     "Tracks Fain to Barthanes’s manor."
+    ],
+    [
+     98,
+     "Enters Falme with the party searching for the Horn."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "selene",
+   "n": "Selene",
+   "r": "Traveler",
+   "a": 70,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     70,
+     "Is rescued by Rand from a grolm."
+    ],
+    [
+     71,
+     "Guides the travelers toward a Portal Stone."
+    ],
+    [
+     75,
+     "Vanishes from the inn and leaves a note."
+    ],
+    [
+     81,
+     "Reappears briefly while Trollocs pursue Rand."
+    ],
+    [
+     102,
+     "Calls herself Lanfear when she visits the wounded Rand."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     102,
+     "Lanfear"
+    ]
+   ]
+  },
+  {
+   "id": "egeanin",
+   "n": "Egeanin",
+   "r": "Seanchan captain",
+   "a": 83,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     83,
+     "Captures Bayle Domon’s ship."
+    ],
+    [
+     83,
+     "Orders Domon to sail to Falme."
+    ],
+    [
+     83,
+     "Gives Domon’s cuendillar disk to Turak."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "turak",
+   "n": "Turak",
+   "r": "Seanchan High Lord",
+   "a": 83,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     83,
+     "Receives Domon’s cuendillar disk."
+    ],
+    [
+     88,
+     "Takes possession of the Horn and dagger."
+    ],
+    [
+     99,
+     "Fights Rand in his house in Falme."
+    ],
+    [
+     99,
+     "Is killed in the duel."
+    ]
+   ],
+   "main": true,
+   "dead": 99
+  },
+  {
+   "id": "suroth",
+   "n": "Suroth",
+   "r": "Seanchan High Lady",
+   "a": 94,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     94,
+     "Meets Liandrin’s party on Toman Head."
+    ],
+    [
+     94,
+     "Plans to take Egwene and Nynaeve into Seanchan custody."
+    ],
+    [
+     94,
+     "Orders a search after Nynaeve and Elayne escape."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "renna",
+   "n": "Renna",
+   "r": "Seanchan sul’dam",
+   "a": 94,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     94,
+     "Teaches Egwene what the collar does."
+    ],
+    [
+     96,
+     "Calls Egwene Tuli."
+    ],
+    [
+     100,
+     "Is left in a collar when Egwene is freed."
+    ]
+   ]
+  },
+  {
+   "id": "hawkwing",
+   "n": "Artur Hawkwing",
+   "r": "Hero of legend",
+   "a": 101,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     101,
+     "Rides with the heroes summoned by the Horn."
+    ],
+    [
+     101,
+     "Tells Rand the heroes need the Dragon’s banner."
+    ],
+    [
+     101,
+     "Leads the heroes against the Seanchan."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "birgitte",
+   "n": "Birgitte",
+   "r": "Hero of legend",
+   "a": 101,
+   "x": -390,
+   "y": 802,
+   "f": [
+    [
+     101,
+     "Rides with the heroes summoned by the Horn."
+    ],
+    [
+     101,
+     "Carries a bow into battle."
+    ],
+    [
+     102,
+     "Is seen by Min shooting at a Seanchan ship."
+    ]
+   ],
+   "main": true
+  }
+ ],
+ "links": [
+  [
+   "lews-therin",
+   "elan-morin",
+   0
+  ],
+  [
+   "rand",
+   "mat",
+   1
+  ],
+  [
+   "rand",
+   "tam",
+   1
+  ],
+  [
+   "moiraine",
+   "mat",
+   2
+  ],
+  [
+   "moiraine",
+   "rand",
+   2
+  ],
+  [
+   "rand",
+   "perrin",
+   3
+  ],
+  [
+   "mat",
+   "perrin",
+   3
+  ],
+  [
+   "rand",
+   "egwene",
+   3
+  ],
+  [
+   "thom",
+   "rand",
+   4
+  ],
+  [
+   "thom",
+   "mat",
+   4
+  ],
+  [
+   "thom",
+   "egwene",
+   4
+  ],
+  [
+   "nynaeve",
+   "egwene",
+   7
+  ],
+  [
+   "rand",
+   "nynaeve",
+   7
+  ],
+  [
+   "moiraine",
+   "tam",
+   8
+  ],
+  [
+   "moiraine",
+   "lan",
+   8
+  ],
+  [
+   "moiraine",
+   "perrin",
+   8
+  ],
+  [
+   "lan",
+   "rand",
+   8
+  ],
+  [
+   "moiraine",
+   "egwene",
+   12
+  ],
+  [
+   "rand",
+   "baalzamon",
+   14
+  ],
+  [
+   "rand",
+   "fain",
+   15
+  ],
+  [
+   "rand",
+   "min",
+   15
+  ],
+  [
+   "moiraine",
+   "nynaeve",
+   16
+  ],
+  [
+   "mat",
+   "mordeth",
+   19
+  ],
+  [
+   "perrin",
+   "mordeth",
+   19
+  ],
+  [
+   "rand",
+   "mordeth",
+   19
+  ],
+  [
+   "domon",
+   "rand",
+   20
+  ],
+  [
+   "domon",
+   "mat",
+   20
+  ],
+  [
+   "domon",
+   "thom",
+   20
+  ],
+  [
+   "lan",
+   "nynaeve",
+   21
+  ],
+  [
+   "perrin",
+   "egwene",
+   22
+  ],
+  [
+   "perrin",
+   "elyas",
+   23
+  ],
+  [
+   "egwene",
+   "elyas",
+   23
+  ],
+  [
+   "egwene",
+   "aram",
+   25
+  ],
+  [
+   "perrin",
+   "aram",
+   25
+  ],
+  [
+   "perrin",
+   "baalzamon",
+   27
+  ],
+  [
+   "perrin",
+   "bornhald",
+   30
+  ],
+  [
+   "egwene",
+   "bornhald",
+   30
+  ],
+  [
+   "bornhald",
+   "byar",
+   30
+  ],
+  [
+   "perrin",
+   "byar",
+   30
+  ],
+  [
+   "gill",
+   "rand",
+   35
+  ],
+  [
+   "gill",
+   "mat",
+   35
+  ],
+  [
+   "gill",
+   "thom",
+   35
+  ],
+  [
+   "rand",
+   "loial",
+   36
+  ],
+  [
+   "perrin",
+   "lan",
+   38
+  ],
+  [
+   "egwene",
+   "lan",
+   38
+  ],
+  [
+   "rand",
+   "elayne",
+   40
+  ],
+  [
+   "rand",
+   "gawyn",
+   40
+  ],
+  [
+   "rand",
+   "morgase",
+   40
+  ],
+  [
+   "rand",
+   "elaida",
+   40
+  ],
+  [
+   "elayne",
+   "gawyn",
+   40
+  ],
+  [
+   "elayne",
+   "morgase",
+   40
+  ],
+  [
+   "gawyn",
+   "morgase",
+   40
+  ],
+  [
+   "morgase",
+   "elaida",
+   40
+  ],
+  [
+   "elayne",
+   "galad",
+   40
+  ],
+  [
+   "galad",
+   "gawyn",
+   40
+  ],
+  [
+   "moiraine",
+   "loial",
+   42
+  ],
+  [
+   "lan",
+   "agelmar",
+   46
+  ],
+  [
+   "moiraine",
+   "agelmar",
+   46
+  ],
+  [
+   "lan",
+   "ingtar",
+   46
+  ],
+  [
+   "moiraine",
+   "ingtar",
+   46
+  ],
+  [
+   "agelmar",
+   "ingtar",
+   46
+  ],
+  [
+   "moiraine",
+   "fain",
+   47
+  ],
+  [
+   "moiraine",
+   "green-man",
+   49
+  ],
+  [
+   "aginor",
+   "balthamel",
+   50
+  ],
+  [
+   "balthamel",
+   "green-man",
+   50
+  ],
+  [
+   "balthamel",
+   "nynaeve",
+   50
+  ],
+  [
+   "rand",
+   "aginor",
+   51
+  ],
+  [
+   "baalzamon",
+   "bors",
+   54
+  ],
+  [
+   "baalzamon",
+   "mat",
+   54
+  ],
+  [
+   "moiraine",
+   "liandrin",
+   58
+  ],
+  [
+   "moiraine",
+   "siuan",
+   59
+  ],
+  [
+   "rand",
+   "liandrin",
+   60
+  ],
+  [
+   "verin",
+   "moiraine",
+   61
+  ],
+  [
+   "verin",
+   "siuan",
+   61
+  ],
+  [
+   "rand",
+   "siuan",
+   62
+  ],
+  [
+   "rand",
+   "ingtar",
+   64
+  ],
+  [
+   "rand",
+   "hurin",
+   64
+  ],
+  [
+   "ingtar",
+   "hurin",
+   64
+  ],
+  [
+   "loial",
+   "hurin",
+   67
+  ],
+  [
+   "verin",
+   "ingtar",
+   68
+  ],
+  [
+   "verin",
+   "perrin",
+   68
+  ],
+  [
+   "rand",
+   "selene",
+   70
+  ],
+  [
+   "loial",
+   "selene",
+   70
+  ],
+  [
+   "hurin",
+   "selene",
+   70
+  ],
+  [
+   "egwene",
+   "siuan",
+   72
+  ],
+  [
+   "nynaeve",
+   "siuan",
+   72
+  ],
+  [
+   "egwene",
+   "elayne",
+   78
+  ],
+  [
+   "min",
+   "elayne",
+   78
+  ],
+  [
+   "min",
+   "egwene",
+   78
+  ],
+  [
+   "domon",
+   "egeanin",
+   83
+  ],
+  [
+   "domon",
+   "turak",
+   83
+  ],
+  [
+   "egeanin",
+   "turak",
+   83
+  ],
+  [
+   "verin",
+   "hurin",
+   85
+  ],
+  [
+   "fain",
+   "turak",
+   88
+  ],
+  [
+   "egwene",
+   "liandrin",
+   92
+  ],
+  [
+   "nynaeve",
+   "liandrin",
+   92
+  ],
+  [
+   "min",
+   "liandrin",
+   93
+  ],
+  [
+   "elayne",
+   "liandrin",
+   93
+  ],
+  [
+   "liandrin",
+   "suroth",
+   94
+  ],
+  [
+   "egwene",
+   "renna",
+   94
+  ],
+  [
+   "egwene",
+   "suroth",
+   94
+  ],
+  [
+   "nynaeve",
+   "domon",
+   97
+  ],
+  [
+   "rand",
+   "turak",
+   99
+  ],
+  [
+   "nynaeve",
+   "renna",
+   100
+  ],
+  [
+   "rand",
+   "hawkwing",
+   101
+  ],
+  [
+   "mat",
+   "hawkwing",
+   101
+  ],
+  [
+   "hawkwing",
+   "birgitte",
+   101
+  ],
+  [
+   "min",
+   "selene",
+   102
+  ]
+ ],
+ "couples": [],
+ "kids": [
+  [
+   "tam",
+   "rand",
+   1
+  ],
+  [
+   "morgase",
+   "elayne",
+   40
+  ],
+  [
+   "morgase",
+   "gawyn",
+   40
+  ]
+ ]
+}

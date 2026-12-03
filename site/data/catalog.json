@@ -703,6 +703,34 @@
       "background": "assets/bg/thewire.webp"
     },
     {
+      "id": "alien",
+      "type": "movie",
+      "title": "Alien (seven films)",
+      "theme": {
+        "colors": [
+          "#151B19",
+          "#465950",
+          "#A1B3A0",
+          "#C7A47D"
+        ],
+        "motif": "stars"
+      }
+    },
+    {
+      "id": "bttf",
+      "type": "movie",
+      "title": "Back to the Future (trilogy)",
+      "theme": {
+        "colors": [
+          "#182638",
+          "#315C78",
+          "#E29048",
+          "#C8D1CD"
+        ],
+        "motif": "lines"
+      }
+    },
+    {
       "id": "bladerunner",
       "type": "movie",
       "title": "Blade Runner (both films)",
@@ -716,6 +744,20 @@
         "motif": "city"
       },
       "background": "assets/bg/bladerunner.webp"
+    },
+    {
+      "id": "darkknight",
+      "type": "movie",
+      "title": "The Dark Knight (trilogy)",
+      "theme": {
+        "colors": [
+          "#15191F",
+          "#36434E",
+          "#927B55",
+          "#B8BBC0"
+        ],
+        "motif": "city"
+      }
     },
     {
       "id": "dune1984",
@@ -747,6 +789,20 @@
       "background": "assets/bg/dune.webp"
     },
     {
+      "id": "godfather",
+      "type": "movie",
+      "title": "The Godfather (trilogy)",
+      "theme": {
+        "colors": [
+          "#201817",
+          "#47352C",
+          "#A68554",
+          "#D0C1A3"
+        ],
+        "motif": "rings"
+      }
+    },
+    {
       "id": "hobbit",
       "type": "movie",
       "title": "The Hobbit (trilogy)",
@@ -758,6 +814,20 @@
           "#C5BBA0"
         ],
         "motif": "forest"
+      }
+    },
+    {
+      "id": "hungergames",
+      "type": "movie",
+      "title": "The Hunger Games (six films)",
+      "theme": {
+        "colors": [
+          "#272924",
+          "#776b42",
+          "#b88e44",
+          "#9e4034"
+        ],
+        "motif": "embers"
       }
     },
     {
@@ -774,6 +844,34 @@
         "motif": "rings"
       },
       "background": "assets/bg/inception.webp"
+    },
+    {
+      "id": "indianajones",
+      "type": "movie",
+      "title": "Indiana Jones (five films)",
+      "theme": {
+        "colors": [
+          "#27231c",
+          "#987246",
+          "#c4a46b",
+          "#4a5142"
+        ],
+        "motif": "dunes"
+      }
+    },
+    {
+      "id": "johnwick",
+      "type": "movie",
+      "title": "John Wick (five films)",
+      "theme": {
+        "colors": [
+          "#151923",
+          "#364456",
+          "#745449",
+          "#b9ac96"
+        ],
+        "motif": "rain"
+      }
     },
     {
       "id": "knivesout",
@@ -805,6 +903,34 @@
       }
     },
     {
+      "id": "madmax",
+      "type": "movie",
+      "title": "Mad Max (five films)",
+      "theme": {
+        "colors": [
+          "#292321",
+          "#A6532E",
+          "#D5A76A",
+          "#686D62"
+        ],
+        "motif": "dunes"
+      }
+    },
+    {
+      "id": "matrix",
+      "type": "movie",
+      "title": "The Matrix (four films)",
+      "theme": {
+        "colors": [
+          "#071C17",
+          "#166443",
+          "#83C688",
+          "#111B20"
+        ],
+        "motif": "grid"
+      }
+    },
+    {
       "id": "memento",
       "type": "movie",
       "title": "Memento",
@@ -820,6 +946,20 @@
       "background": "assets/bg/memento.webp"
     },
     {
+      "id": "missionimpossible",
+      "type": "movie",
+      "title": "Mission: Impossible (eight films)",
+      "theme": {
+        "colors": [
+          "#171C23",
+          "#9D3027",
+          "#BCB9A8",
+          "#475A68"
+        ],
+        "motif": "lines"
+      }
+    },
+    {
       "id": "oppenheimer",
       "type": "movie",
       "title": "Oppenheimer",
@@ -833,6 +973,20 @@
         "motif": "embers"
       },
       "background": "assets/bg/oppenheimer.webp"
+    },
+    {
+      "id": "pirates",
+      "type": "movie",
+      "title": "Pirates of the Caribbean (five films)",
+      "theme": {
+        "colors": [
+          "#182b30",
+          "#466769",
+          "#b48d51",
+          "#e1d3ac"
+        ],
+        "motif": "waves"
+      }
     },
     {
       "id": "starwars",
@@ -879,6 +1033,21 @@
       "background": "assets/bg/usualsuspects.webp"
     },
     {
+      "id": "asoiaf",
+      "type": "book",
+      "title": "A Song of Ice and Fire (five books)",
+      "theme": {
+        "colors": [
+          "#0d1420",
+          "#3b4a5e",
+          "#1a0d0d",
+          "#dbe8f5"
+        ],
+        "motif": "snow"
+      },
+      "background": "assets/bg/asoiaf.webp"
+    },
+    {
       "id": "harrypotter",
       "type": "book",
       "title": "Harry Potter (all seven books)",
@@ -894,20 +1063,19 @@
       "background": "assets/bg/harrypotter.webp"
     },
     {
-      "id": "asoiaf",
+      "id": "wot",
       "type": "book",
-      "title": "A Song of Ice and Fire",
-      "status": "soon",
+      "title": "The Wheel of Time (books 1–2)",
       "theme": {
         "colors": [
-          "#0d1420",
-          "#3b4a5e",
-          "#1a0d0d",
-          "#dbe8f5"
+          "#14101e",
+          "#3a2f5a",
+          "#1e1a2e",
+          "#e6d29a"
         ],
-        "motif": "snow"
+        "motif": "rings"
       },
-      "background": "assets/bg/asoiaf.webp"
+      "background": "assets/bg/wot.webp"
     },
     {
       "id": "christie",
@@ -988,22 +1156,6 @@
         "motif": "snow"
       },
       "background": "assets/bg/warandpeace.webp"
-    },
-    {
-      "id": "wot",
-      "type": "book",
-      "title": "The Wheel of Time",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#14101e",
-          "#3a2f5a",
-          "#1e1a2e",
-          "#e6d29a"
-        ],
-        "motif": "rings"
-      },
-      "background": "assets/bg/wot.webp"
     }
   ]
 }

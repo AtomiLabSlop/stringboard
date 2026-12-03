@@ -1,0 +1,1634 @@
+{
+ "id": "indianajones",
+ "title": "Indiana Jones",
+ "type": "movie",
+ "parts": [
+  {
+   "n": "Raiders of the Lost Ark",
+   "short": "Raiders"
+  },
+  {
+   "n": "Indiana Jones and the Temple of Doom",
+   "short": "Temple of Doom"
+  },
+  {
+   "n": "Indiana Jones and the Last Crusade",
+   "short": "Last Crusade"
+  },
+  {
+   "n": "Indiana Jones and the Kingdom of the Crystal Skull",
+   "short": "Crystal Skull"
+  },
+  {
+   "n": "Indiana Jones and the Dial of Destiny",
+   "short": "Dial of Destiny"
+  }
+ ],
+ "unit": "Minute",
+ "partLabel": "Film",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1020,
+   "title": "The stolen idol",
+   "text": "Indiana Jones loses a recovered idol to a rival archaeologist. Back at his college, government representatives approach him about a search for the Ark of the Covenant.",
+   "kw": [
+    "Indiana Jones",
+    "Belloq",
+    "Idol",
+    "College",
+    "Ark"
+   ]
+  },
+  {
+   "ch": 1040,
+   "title": "The Ravenwood medallion",
+   "text": "Jones finds Marion Ravenwood in Nepal and seeks an artifact associated with her father. After a confrontation with German agents, Marion joins the expedition.",
+   "kw": [
+    "Marion",
+    "Toht",
+    "Nepal",
+    "Medallion",
+    "Abner"
+   ]
+  },
+  {
+   "ch": 1065,
+   "title": "The desert excavation",
+   "text": "Sallah helps Jones investigate the German excavation near Cairo. Jones discovers that Marion is alive and identifies the buried chamber containing the Ark.",
+   "kw": [
+    "Sallah",
+    "Cairo",
+    "Tanis",
+    "Belloq",
+    "Well of Souls",
+    "Ark"
+   ]
+  },
+  {
+   "ch": 1090,
+   "title": "The Ark recovered",
+   "text": "Jones and Marion escape the chamber and recover the Ark from the German expedition. They leave Egypt aboard a freighter with assistance from its captain.",
+   "kw": [
+    "Ark",
+    "Marion",
+    "Freighter",
+    "Katanga",
+    "Desert"
+   ]
+  },
+  {
+   "ch": 1112,
+   "title": "The opening of the Ark",
+   "text": "The Germans seize the Ark and take it to an isolated island. Its opening destroys the assembled antagonists, while Jones and Marion survive by refusing to look.",
+   "kw": [
+    "Ark",
+    "Belloq",
+    "Toht",
+    "Dietrich",
+    "Marion",
+    "Island"
+   ]
+  },
+  {
+   "ch": 1115,
+   "title": "Washington",
+   "text": "Government officials retain the Ark instead of allowing Jones to study it. He leaves with Marion as the artifact is placed in storage.",
+   "kw": [
+    "Washington",
+    "Warehouse",
+    "Ark",
+    "Marion",
+    "Government"
+   ]
+  },
+  {
+   "ch": 2025,
+   "title": "Escape from Shanghai",
+   "text": "A business meeting with Lao Che turns hostile, forcing Jones to escape with nightclub singer Willie Scott and his young companion Short Round. Their flight ends in India after they abandon the aircraft.",
+   "kw": [
+    "Shanghai",
+    "Lao Che",
+    "Willie",
+    "Short Round",
+    "India"
+   ]
+  },
+  {
+   "ch": 2050,
+   "title": "Pankot Palace",
+   "text": "A village asks Jones to recover a sacred stone and its missing children. At Pankot Palace the travelers encounter a young maharajah and a court that conceals the source of the village's suffering.",
+   "kw": [
+    "Village",
+    "Sankara stones",
+    "Pankot",
+    "Maharajah",
+    "Chattar Lal"
+   ]
+  },
+  {
+   "ch": 2075,
+   "title": "The underground temple",
+   "text": "Jones discovers a concealed cult led by Mola Ram and the enslaved children. The cult captures the travelers and temporarily subjects Jones to its influence.",
+   "kw": [
+    "Mola Ram",
+    "Thuggee",
+    "Children",
+    "Temple",
+    "Short Round"
+   ]
+  },
+  {
+   "ch": 2098,
+   "title": "The escape",
+   "text": "Short Round helps Jones recover his senses and the companions free the children. They escape the mines and confront the cult at a bridge.",
+   "kw": [
+    "Short Round",
+    "Willie",
+    "Mines",
+    "Bridge",
+    "Sankara stones"
+   ]
+  },
+  {
+   "ch": 2113,
+   "title": "The stone returned",
+   "text": "Mola Ram dies during the confrontation and Jones returns a sacred stone to the village. The missing children are reunited with their families.",
+   "kw": [
+    "Mola Ram",
+    "Village",
+    "Children",
+    "Stone",
+    "Willie"
+   ]
+  },
+  {
+   "ch": 3030,
+   "title": "The missing professor",
+   "text": "A childhood episode establishes Jones's interest in antiquities. In 1938 Walter Donovan recruits him to find the Holy Grail and reveals that the previous expedition leader was Jones's father.",
+   "kw": [
+    "Cross of Coronado",
+    "Donovan",
+    "Henry Jones",
+    "Grail",
+    "Marcus"
+   ]
+  },
+  {
+   "ch": 3055,
+   "title": "Venice and the diary",
+   "text": "Jones and Elsa Schneider search beneath a Venetian library for evidence of the Grail's location. A confrontation with Kazim's group leads Jones toward his imprisoned father.",
+   "kw": [
+    "Venice",
+    "Elsa",
+    "Kazim",
+    "Diary",
+    "Crusader"
+   ]
+  },
+  {
+   "ch": 3078,
+   "title": "Castle Brunwald",
+   "text": "Jones rescues his father but discovers that Elsa and Donovan are working with the Germans. The two professors escape and seek to recover the diary.",
+   "kw": [
+    "Henry Jones",
+    "Elsa",
+    "Donovan",
+    "Castle",
+    "Diary"
+   ]
+  },
+  {
+   "ch": 3103,
+   "title": "The desert pursuit",
+   "text": "Jones reunites with Sallah and pursues the expedition carrying Marcus and Henry. The competing groups eventually converge on the temple associated with the Grail.",
+   "kw": [
+    "Sallah",
+    "Marcus",
+    "Kazim",
+    "Desert",
+    "Grail"
+   ]
+  },
+  {
+   "ch": 3122,
+   "title": "The Grail chamber",
+   "text": "Donovan wounds Henry to force Jones through the temple's trials. Jones selects the genuine Grail and heals his father, but Elsa's attempt to remove it causes the chamber to collapse.",
+   "kw": [
+    "Grail Knight",
+    "Donovan",
+    "Elsa",
+    "Henry",
+    "Temple"
+   ]
+  },
+  {
+   "ch": 3125,
+   "title": "Leaving the temple",
+   "text": "Henry persuades his son to abandon the Grail. The surviving companions leave together, and Henry explains the origin of his son's nickname.",
+   "kw": [
+    "Henry",
+    "Indiana",
+    "Marcus",
+    "Sallah",
+    "Grail"
+   ]
+  },
+  {
+   "ch": 4030,
+   "title": "The warehouse",
+   "text": "Soviet agents led by Irina Spalko force Jones to locate an unusual object in a military warehouse. His companion Mac reveals divided loyalties, and Jones escapes the facility.",
+   "kw": [
+    "Spalko",
+    "Mac",
+    "Warehouse",
+    "Cold War",
+    "Indiana"
+   ]
+  },
+  {
+   "ch": 4055,
+   "title": "A message from Oxley",
+   "text": "A young man named Mutt Williams seeks Jones's help finding Harold Oxley. Their investigation in Peru leads to an unusual crystal skull buried with a conquistador.",
+   "kw": [
+    "Mutt",
+    "Oxley",
+    "Peru",
+    "Crystal skull",
+    "Orellana"
+   ]
+  },
+  {
+   "ch": 4080,
+   "title": "The jungle captives",
+   "text": "The Soviets capture Jones and reunite him with Marion and the confused Oxley. Marion reveals that Mutt is Jones's son as the group searches for a way to escape.",
+   "kw": [
+    "Marion",
+    "Mutt",
+    "Oxley",
+    "Spalko",
+    "Crystal skull"
+   ]
+  },
+  {
+   "ch": 4105,
+   "title": "The route to Akator",
+   "text": "Jones and his companions escape the Soviet convoy and follow clues toward a legendary city. Mac continues secretly assisting Spalko's expedition.",
+   "kw": [
+    "Akator",
+    "Mac",
+    "Marion",
+    "Oxley",
+    "Jungle"
+   ]
+  },
+  {
+   "ch": 4120,
+   "title": "The city of knowledge",
+   "text": "The skull is reunited with the beings from whom it was taken. Spalko is destroyed by the knowledge she demands, and Mac is lost as the chamber collapses.",
+   "kw": [
+    "Akator",
+    "Spalko",
+    "Mac",
+    "Skull",
+    "Interdimensional beings"
+   ]
+  },
+  {
+   "ch": 4122,
+   "title": "A new family",
+   "text": "Jones returns to academic life and marries Marion. Mutt joins the celebration, now aware of his relationship with his father.",
+   "kw": [
+    "Marion",
+    "Indiana",
+    "Mutt",
+    "Wedding",
+    "College"
+   ]
+  },
+  {
+   "ch": 5025,
+   "title": "The wartime dial",
+   "text": "In 1944 Jones and Basil Shaw recover part of an ancient device while escaping German forces. Scientist Jürgen Voller also seeks the artifact for his own purposes.",
+   "kw": [
+    "Basil",
+    "Voller",
+    "Antikythera",
+    "Train",
+    "1944"
+   ]
+  },
+  {
+   "ch": 5060,
+   "title": "A visitor in New York",
+   "text": "In 1969 the retiring Jones meets his goddaughter Helena Shaw, who seeks the device studied by her father. After Voller's associates intervene, Jones follows Helena abroad.",
+   "kw": [
+    "Helena",
+    "New York",
+    "Voller",
+    "Antikythera",
+    "Retirement"
+   ]
+  },
+  {
+   "ch": 5090,
+   "title": "Tangier and the sea",
+   "text": "Jones encounters Helena and her young associate Teddy in Tangier. They obtain further clues with help from Jones's old friend Renaldo, while Voller's pursuit leaves Renaldo dead.",
+   "kw": [
+    "Tangier",
+    "Teddy",
+    "Renaldo",
+    "Helena",
+    "Voller"
+   ]
+  },
+  {
+   "ch": 5120,
+   "title": "The tomb of Archimedes",
+   "text": "The companions locate evidence in Sicily that leads to the missing part of the dial. Voller captures Jones and prepares to use the assembled device to alter history.",
+   "kw": [
+    "Sicily",
+    "Archimedes",
+    "Dial",
+    "Voller",
+    "Helena"
+   ]
+  },
+  {
+   "ch": 5140,
+   "title": "The ancient siege",
+   "text": "The dial leads Voller's aircraft to the ancient siege of Syracuse instead of his intended destination. Voller's party perishes, and Helena prevents the wounded Jones from remaining in the past.",
+   "kw": [
+    "Syracuse",
+    "Archimedes",
+    "Voller",
+    "Helena",
+    "Time travel"
+   ]
+  },
+  {
+   "ch": 5143,
+   "title": "Returning home",
+   "text": "Jones awakens in his apartment in 1969. Marion returns, and the two begin to reconnect after their family tragedy.",
+   "kw": [
+    "Marion",
+    "Indiana",
+    "Helena",
+    "New York",
+    "Reconciliation"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "indy",
+   "n": "Indiana Jones",
+   "r": "Archaeologist",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Teaches archaeology and undertakes expeditions for antiquities."
+    ],
+    [
+     1,
+     "Reunites with Marion Ravenwood."
+    ],
+    [
+     4,
+     "Survives the opening of the Ark."
+    ],
+    [
+     10,
+     "Returns a sacred stone to an Indian village."
+    ],
+    [
+     16,
+     "Reconciles with his father."
+    ],
+    [
+     19,
+     "Learns that Mutt is his son."
+    ],
+    [
+     22,
+     "Marries Marion."
+    ],
+    [
+     28,
+     "Reunites with Marion after their separation."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     16,
+     "Henry Jones Jr."
+    ]
+   ]
+  },
+  {
+   "id": "marion",
+   "n": "Marion Ravenwood",
+   "r": "Nepal tavern owner",
+   "a": 1,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     1,
+     "Possesses a medallion inherited from her father Abner."
+    ],
+    [
+     1,
+     "Previously had a relationship with Jones."
+    ],
+    [
+     2,
+     "Survives an apparent death in Cairo."
+    ],
+    [
+     4,
+     "Survives the opening of the Ark alongside Jones."
+    ],
+    [
+     19,
+     "Reveals that Mutt is their son."
+    ],
+    [
+     22,
+     "Marries Jones."
+    ],
+    [
+     28,
+     "Returns to Jones after their separation."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "belloq",
+   "n": "René Belloq",
+   "r": "Rival archaeologist",
+   "a": 0,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     0,
+     "Takes a recovered idol from Jones."
+    ],
+    [
+     2,
+     "Works with the German expedition in Egypt."
+    ],
+    [
+     3,
+     "Seeks the Ark for his own archaeological ambitions."
+    ],
+    [
+     4,
+     "Dies when the Ark is opened."
+    ]
+   ],
+   "main": true,
+   "dead": 4
+  },
+  {
+   "id": "sallah",
+   "n": "Sallah",
+   "r": "Egyptian excavation specialist",
+   "a": 2,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     2,
+     "Assists in identifying the location of the Ark."
+    ],
+    [
+     2,
+     "Helps Jones investigate the German excavation."
+    ],
+    [
+     14,
+     "Helps Jones pursue the Grail expedition."
+    ],
+    [
+     24,
+     "Helps Jones leave New York."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "marcus",
+   "n": "Marcus Brody",
+   "r": "Museum colleague",
+   "a": 0,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     0,
+     "Works with Jones in the academic world."
+    ],
+    [
+     5,
+     "Is disappointed that the government retains the Ark."
+    ],
+    [
+     11,
+     "Joins the Grail investigation."
+    ],
+    [
+     14,
+     "Is captured by the German expedition."
+    ],
+    [
+     16,
+     "Leaves the temple with his friends."
+    ],
+    [
+     17,
+     "Has died before the events of 1957."
+    ]
+   ],
+   "main": true,
+   "dead": 17
+  },
+  {
+   "id": "toht",
+   "n": "Arnold Toht",
+   "r": "German intelligence agent",
+   "a": 1,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     1,
+     "Attempts to obtain Marion's medallion."
+    ],
+    [
+     2,
+     "Participates in the German search for the Ark."
+    ],
+    [
+     4,
+     "Dies when the Ark is opened."
+    ]
+   ],
+   "dead": 4
+  },
+  {
+   "id": "dietrich",
+   "n": "Colonel Dietrich",
+   "r": "German expedition officer",
+   "a": 2,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     2,
+     "Oversees military operations at the excavation."
+    ],
+    [
+     3,
+     "Attempts to retain the recovered Ark."
+    ],
+    [
+     4,
+     "Dies during the opening ceremony."
+    ]
+   ],
+   "dead": 4
+  },
+  {
+   "id": "katanga",
+   "n": "Captain Katanga",
+   "r": "Freighter captain",
+   "a": 3,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     3,
+     "Provides passage to Jones and Marion."
+    ],
+    [
+     3,
+     "Transports the Ark aboard his ship."
+    ],
+    [
+     4,
+     "Attempts to protect his passengers during the German interception."
+    ]
+   ]
+  },
+  {
+   "id": "short",
+   "n": "Short Round",
+   "r": "Young traveling companion",
+   "a": 6,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     6,
+     "Helps Jones escape Shanghai."
+    ],
+    [
+     7,
+     "Accompanies Jones and Willie to Pankot Palace."
+    ],
+    [
+     9,
+     "Breaks the cult's influence over Jones."
+    ],
+    [
+     10,
+     "Helps return the children to their village."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "willie",
+   "n": "Willie Scott",
+   "r": "Nightclub singer",
+   "a": 6,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     6,
+     "Escapes with Jones and Short Round."
+    ],
+    [
+     6,
+     "Performs at a nightclub in Shanghai."
+    ],
+    [
+     8,
+     "Is captured by Mola Ram's cult."
+    ],
+    [
+     10,
+     "Survives the expedition and kisses Jones."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "lao",
+   "n": "Lao Che",
+   "r": "Shanghai crime boss",
+   "a": 6,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     6,
+     "Attempts to poison Jones during their meeting."
+    ],
+    [
+     6,
+     "Controls the aircraft used in the companions' escape."
+    ],
+    [
+     6,
+     "Negotiates an exchange with Jones."
+    ]
+   ]
+  },
+  {
+   "id": "mola",
+   "n": "Mola Ram",
+   "r": "Cult high priest",
+   "a": 8,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     8,
+     "Leads the cult operating beneath Pankot Palace."
+    ],
+    [
+     8,
+     "Subjects Jones to a ritual that suppresses his free will."
+    ],
+    [
+     8,
+     "Uses enslaved children to search for sacred stones."
+    ],
+    [
+     10,
+     "Dies during the confrontation at the bridge."
+    ]
+   ],
+   "main": true,
+   "dead": 10
+  },
+  {
+   "id": "chattar",
+   "n": "Chattar Lal",
+   "r": "Palace prime minister",
+   "a": 7,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     7,
+     "Denies claims about the cult."
+    ],
+    [
+     7,
+     "Welcomes the travelers to Pankot Palace."
+    ],
+    [
+     8,
+     "Is revealed to participate in the concealed cult."
+    ]
+   ]
+  },
+  {
+   "id": "maharajah",
+   "n": "Zalim Singh",
+   "r": "Young maharajah",
+   "a": 7,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     7,
+     "Rules Pankot Palace as a child."
+    ],
+    [
+     8,
+     "Is under the cult's influence."
+    ],
+    [
+     9,
+     "Is freed from that influence by Short Round."
+    ]
+   ]
+  },
+  {
+   "id": "henry",
+   "n": "Henry Jones Sr.",
+   "r": "Grail scholar",
+   "a": 11,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     11,
+     "Is Jones's father and has disappeared while searching for the Grail."
+    ],
+    [
+     12,
+     "His diary contains clues to the Grail."
+    ],
+    [
+     13,
+     "Is rescued from German captivity."
+    ],
+    [
+     15,
+     "Is healed using the Grail."
+    ],
+    [
+     16,
+     "Persuades his son to abandon the artifact."
+    ],
+    [
+     17,
+     "Has died before the events of 1957."
+    ]
+   ],
+   "main": true,
+   "dead": 17
+  },
+  {
+   "id": "donovan",
+   "n": "Walter Donovan",
+   "r": "Wealthy antiquities patron",
+   "a": 11,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     11,
+     "Recruits Jones to find the Grail."
+    ],
+    [
+     13,
+     "Is revealed to be collaborating with the Germans."
+    ],
+    [
+     15,
+     "Dies after drinking from a false Grail."
+    ],
+    [
+     15,
+     "Wounds Henry to force Jones to find the Grail."
+    ]
+   ],
+   "main": true,
+   "dead": 15
+  },
+  {
+   "id": "elsa",
+   "n": "Elsa Schneider",
+   "r": "Austrian archaeologist",
+   "a": 12,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     12,
+     "Assists Jones in Venice."
+    ],
+    [
+     13,
+     "Is revealed to be working with Donovan and the Germans."
+    ],
+    [
+     15,
+     "Falls into a chasm while trying to recover the true Grail."
+    ],
+    [
+     15,
+     "Selects the false Grail for Donovan."
+    ]
+   ],
+   "main": true,
+   "dead": 15
+  },
+  {
+   "id": "kazim",
+   "n": "Kazim",
+   "r": "Grail protector",
+   "a": 12,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     12,
+     "Belongs to a brotherhood protecting the Grail."
+    ],
+    [
+     12,
+     "Leads men attempting to stop the Grail investigation."
+    ],
+    [
+     14,
+     "Is killed while opposing the German expedition."
+    ]
+   ],
+   "dead": 14
+  },
+  {
+   "id": "vogel",
+   "n": "Colonel Vogel",
+   "r": "German military officer",
+   "a": 13,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     13,
+     "Oversees the prisoners at Castle Brunwald."
+    ],
+    [
+     14,
+     "Dies during the tank confrontation."
+    ],
+    [
+     14,
+     "Pursues Jones and his companions in the desert."
+    ]
+   ],
+   "dead": 14
+  },
+  {
+   "id": "knight",
+   "n": "Grail Knight",
+   "r": "Ancient temple guardian",
+   "a": 15,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     15,
+     "Explains the danger of choosing the wrong vessel."
+    ],
+    [
+     15,
+     "Guards the chamber containing the Grail."
+    ],
+    [
+     15,
+     "Witnesses Jones selecting the genuine Grail."
+    ]
+   ]
+  },
+  {
+   "id": "spalko",
+   "n": "Irina Spalko",
+   "r": "Soviet expedition leader",
+   "a": 17,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     17,
+     "Commands the Soviet search for an unusual artifact."
+    ],
+    [
+     19,
+     "Seeks Oxley's knowledge of the skull."
+    ],
+    [
+     20,
+     "Pursues the companions to Akator."
+    ],
+    [
+     21,
+     "Dies after demanding knowledge from the beings."
+    ]
+   ],
+   "main": true,
+   "dead": 21
+  },
+  {
+   "id": "mac",
+   "n": "George McHale",
+   "r": "Jones's former colleague",
+   "a": 17,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     17,
+     "Accompanies Jones at the warehouse."
+    ],
+    [
+     17,
+     "Is revealed to be cooperating with Soviet agents."
+    ],
+    [
+     20,
+     "Secretly helps Spalko follow Jones."
+    ],
+    [
+     21,
+     "Is lost during the destruction of Akator."
+    ]
+   ],
+   "main": true,
+   "dead": 21
+  },
+  {
+   "id": "mutt",
+   "n": "Mutt Williams",
+   "r": "Young adventurer",
+   "a": 18,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     18,
+     "Accompanies Jones to Peru."
+    ],
+    [
+     18,
+     "Asks Jones to find Harold Oxley."
+    ],
+    [
+     19,
+     "Learns that Jones is his father."
+    ],
+    [
+     22,
+     "Attends his parents' wedding."
+    ],
+    [
+     24,
+     "Has died during military service in Vietnam."
+    ]
+   ],
+   "main": true,
+   "dead": 24,
+   "rs": [
+    [
+     19,
+     "Henry Jones III"
+    ]
+   ]
+  },
+  {
+   "id": "oxley",
+   "n": "Harold Oxley",
+   "r": "Missing archaeologist",
+   "a": 18,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     18,
+     "Has disappeared while researching a crystal skull."
+    ],
+    [
+     19,
+     "Is found in a confused state after prolonged contact with the skull."
+    ],
+    [
+     20,
+     "Provides clues to the route to Akator."
+    ],
+    [
+     21,
+     "Recovers his clarity after the skull is returned."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "stanforth",
+   "n": "Dean Charles Stanforth",
+   "r": "College administrator",
+   "a": 17,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     17,
+     "Is Jones's colleague at the college."
+    ],
+    [
+     18,
+     "Supports Jones during official scrutiny of his activities."
+    ],
+    [
+     22,
+     "Is present when Jones resumes his academic career."
+    ]
+   ]
+  },
+  {
+   "id": "basil",
+   "n": "Basil Shaw",
+   "r": "British archaeologist",
+   "a": 23,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     23,
+     "Helps Jones recover a portion of the ancient dial."
+    ],
+    [
+     23,
+     "Is fascinated by the device's potential significance."
+    ],
+    [
+     24,
+     "His research motivates Helena's pursuit of the artifact."
+    ],
+    [
+     24,
+     "Is Helena's father and has died before 1969."
+    ]
+   ],
+   "main": true,
+   "dead": 24
+  },
+  {
+   "id": "helena",
+   "n": "Helena Shaw",
+   "r": "Antiquities dealer",
+   "a": 24,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     24,
+     "Is Jones's goddaughter and Basil's daughter."
+    ],
+    [
+     24,
+     "Seeks the dial studied by her father."
+    ],
+    [
+     25,
+     "Works with Teddy in Tangier."
+    ],
+    [
+     26,
+     "Helps locate the missing part of the device."
+    ],
+    [
+     27,
+     "Returns the wounded Jones to the present against his wishes."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "voller",
+   "n": "Jürgen Voller",
+   "r": "Scientist",
+   "a": 23,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     23,
+     "Seeks the ancient dial."
+    ],
+    [
+     23,
+     "Works for Germany during the Second World War."
+    ],
+    [
+     24,
+     "Operates in the United States under an assumed identity."
+    ],
+    [
+     26,
+     "Intends to change the outcome of the war."
+    ],
+    [
+     27,
+     "Dies after traveling to the wrong historical period."
+    ]
+   ],
+   "main": true,
+   "dead": 27,
+   "rs": [
+    [
+     24,
+     "Dr. Schmidt"
+    ]
+   ]
+  },
+  {
+   "id": "teddy",
+   "n": "Teddy Kumar",
+   "r": "Helena's young associate",
+   "a": 25,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     25,
+     "Works with Helena in Tangier."
+    ],
+    [
+     26,
+     "Accompanies the group to Sicily."
+    ],
+    [
+     27,
+     "Helps return Helena and Jones to the present."
+    ]
+   ]
+  },
+  {
+   "id": "renaldo",
+   "n": "Renaldo",
+   "r": "Diver and old friend",
+   "a": 25,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     25,
+     "Helps investigate a submerged shipwreck."
+    ],
+    [
+     25,
+     "Is an old acquaintance of Jones."
+    ],
+    [
+     25,
+     "Is killed by Voller's associates."
+    ]
+   ],
+   "dead": 25
+  },
+  {
+   "id": "klaber",
+   "n": "Klaber",
+   "r": "Voller's associate",
+   "a": 24,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     24,
+     "Works for Voller in 1969."
+    ],
+    [
+     26,
+     "Helps capture Jones and obtain the dial."
+    ],
+    [
+     27,
+     "Dies during the expedition to ancient Syracuse."
+    ]
+   ],
+   "dead": 27
+  },
+  {
+   "id": "archimedes",
+   "n": "Archimedes",
+   "r": "Ancient inventor",
+   "a": 26,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     26,
+     "His tomb contains evidence connected to the dial."
+    ],
+    [
+     27,
+     "Meets Jones and Helena during the siege of Syracuse."
+    ],
+    [
+     27,
+     "Recognizes the device and its connection to the siege."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "indy",
+   "belloq",
+   0
+  ],
+  [
+   "indy",
+   "marcus",
+   0
+  ],
+  [
+   "indy",
+   "marion",
+   1
+  ],
+  [
+   "marion",
+   "toht",
+   1
+  ],
+  [
+   "indy",
+   "toht",
+   1
+  ],
+  [
+   "indy",
+   "sallah",
+   2
+  ],
+  [
+   "belloq",
+   "toht",
+   2
+  ],
+  [
+   "belloq",
+   "dietrich",
+   2
+  ],
+  [
+   "sallah",
+   "marion",
+   2
+  ],
+  [
+   "indy",
+   "katanga",
+   3
+  ],
+  [
+   "marion",
+   "katanga",
+   3
+  ],
+  [
+   "indy",
+   "short",
+   6
+  ],
+  [
+   "indy",
+   "willie",
+   6
+  ],
+  [
+   "indy",
+   "lao",
+   6
+  ],
+  [
+   "short",
+   "willie",
+   6
+  ],
+  [
+   "indy",
+   "chattar",
+   7
+  ],
+  [
+   "indy",
+   "maharajah",
+   7
+  ],
+  [
+   "chattar",
+   "maharajah",
+   7
+  ],
+  [
+   "indy",
+   "mola",
+   8
+  ],
+  [
+   "mola",
+   "chattar",
+   8
+  ],
+  [
+   "mola",
+   "maharajah",
+   8
+  ],
+  [
+   "mola",
+   "willie",
+   8
+  ],
+  [
+   "mola",
+   "short",
+   8
+  ],
+  [
+   "short",
+   "maharajah",
+   9
+  ],
+  [
+   "indy",
+   "henry",
+   11
+  ],
+  [
+   "indy",
+   "donovan",
+   11
+  ],
+  [
+   "marcus",
+   "donovan",
+   11
+  ],
+  [
+   "henry",
+   "donovan",
+   11
+  ],
+  [
+   "indy",
+   "elsa",
+   12
+  ],
+  [
+   "indy",
+   "kazim",
+   12
+  ],
+  [
+   "elsa",
+   "kazim",
+   12
+  ],
+  [
+   "elsa",
+   "donovan",
+   13
+  ],
+  [
+   "indy",
+   "vogel",
+   13
+  ],
+  [
+   "henry",
+   "vogel",
+   13
+  ],
+  [
+   "henry",
+   "elsa",
+   13
+  ],
+  [
+   "sallah",
+   "marcus",
+   14
+  ],
+  [
+   "kazim",
+   "vogel",
+   14
+  ],
+  [
+   "indy",
+   "knight",
+   15
+  ],
+  [
+   "knight",
+   "donovan",
+   15
+  ],
+  [
+   "knight",
+   "elsa",
+   15
+  ],
+  [
+   "indy",
+   "mac",
+   17
+  ],
+  [
+   "indy",
+   "spalko",
+   17
+  ],
+  [
+   "mac",
+   "spalko",
+   17
+  ],
+  [
+   "indy",
+   "stanforth",
+   17
+  ],
+  [
+   "indy",
+   "mutt",
+   18
+  ],
+  [
+   "indy",
+   "oxley",
+   18
+  ],
+  [
+   "mutt",
+   "oxley",
+   18
+  ],
+  [
+   "mutt",
+   "marion",
+   19
+  ],
+  [
+   "marion",
+   "oxley",
+   19
+  ],
+  [
+   "spalko",
+   "oxley",
+   19
+  ],
+  [
+   "spalko",
+   "marion",
+   19
+  ],
+  [
+   "indy",
+   "basil",
+   23
+  ],
+  [
+   "indy",
+   "voller",
+   23
+  ],
+  [
+   "basil",
+   "voller",
+   23
+  ],
+  [
+   "indy",
+   "helena",
+   24
+  ],
+  [
+   "helena",
+   "basil",
+   24
+  ],
+  [
+   "helena",
+   "voller",
+   24
+  ],
+  [
+   "voller",
+   "klaber",
+   24
+  ],
+  [
+   "indy",
+   "klaber",
+   24
+  ],
+  [
+   "indy",
+   "teddy",
+   25
+  ],
+  [
+   "helena",
+   "teddy",
+   25
+  ],
+  [
+   "indy",
+   "renaldo",
+   25
+  ],
+  [
+   "renaldo",
+   "helena",
+   25
+  ],
+  [
+   "indy",
+   "archimedes",
+   27
+  ],
+  [
+   "helena",
+   "archimedes",
+   27
+  ],
+  [
+   "voller",
+   "archimedes",
+   27
+  ]
+ ],
+ "couples": [
+  [
+   "indy",
+   "marion",
+   22
+  ]
+ ],
+ "kids": [
+  [
+   "henry",
+   "indy",
+   11
+  ],
+  [
+   "indy",
+   "mutt",
+   19
+  ],
+  [
+   "marion",
+   "mutt",
+   19
+  ],
+  [
+   "basil",
+   "helena",
+   24
+  ]
+ ]
+}

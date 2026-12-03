@@ -139,7 +139,7 @@ window.SB = (() => {
   }
   /* how a step's position reads in the chapter box: "Chapter 3", "S2E5", "Blade Runner 2049", "Goblet of Fire · Ch. 12" */
   function posLabel(S, ch) {
-    if (isSaga(S)) { const p = S.parts[Math.floor(ch / 1000) - 1]; return p ? p.short + (S.unit === 'Chapter' ? ' · Ch. ' + (ch % 1000) : '') : ''; }
+    if (isSaga(S)) { const p = S.parts[Math.floor(ch / 1000) - 1]; return p ? p.short + (S.unit === 'Chapter' ? (ch % 1000 ? ' · Ch. ' + (ch % 1000) : ' · Prologue') : '') : ''; }
     const ty = typeOf(S); return ty === 'series' ? fmtPos('series', ch) : ty === 'game' ? gameLabel(S, ch) : ty === 'book' ? 'Page ' + ch : 'Minute ' + ch;
   }
   /* "Mission 12", or "Mass Effect 2 · Mission 12" when one title covers several games (data.ranges = [[from, to, name]]) */

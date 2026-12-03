@@ -33,8 +33,10 @@ def part(x):
     short = re.sub(r'\s*\(\d{4}\)$', '', n)
     short = re.sub(r'^Star Wars: Episode [IVX]+ [–-] ', '', short)
     short = re.sub(r'^The (Lord of the Rings|Hobbit): ', '', short)
-    if given and not given.startswith('Part '): short = given   # "Part Two" alone says nothing
-    return {'n': n, 'short': short}
+    if given and not given.startswith('Part ') and not re.fullmatch(r'[A-Za-z]{2,6}', given): short = given   # "Part Two" or "AGOT" alone says little
+    out = {'n': n, 'short': short}
+    if isinstance(x, dict) and x.get('chapters'): out['chapters'] = x['chapters']
+    return out
 
 
 def convert(d, log):

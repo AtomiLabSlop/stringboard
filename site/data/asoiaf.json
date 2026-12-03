@@ -1,0 +1,7282 @@
+{
+ "id": "asoiaf",
+ "title": "A Song of Ice and Fire",
+ "type": "book",
+ "background": "assets/bg/asoiaf.webp",
+ "parts": [
+  {
+   "n": "A Game of Thrones",
+   "short": "A Game of Thrones",
+   "chapters": 73
+  },
+  {
+   "n": "A Clash of Kings",
+   "short": "A Clash of Kings",
+   "chapters": 70
+  },
+  {
+   "n": "A Storm of Swords",
+   "short": "A Storm of Swords",
+   "chapters": 82
+  },
+  {
+   "n": "A Feast for Crows",
+   "short": "A Feast for Crows",
+   "chapters": 46
+  },
+  {
+   "n": "A Dance with Dragons",
+   "short": "A Dance with Dragons",
+   "chapters": 73
+  }
+ ],
+ "unit": "Chapter",
+ "partLabel": "Book",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1000,
+   "title": "Prologue",
+   "text": "Three Night's Watch rangers investigate a disturbing discovery beyond the Wall. An encounter with the Others reveals a threat largely forgotten by the kingdoms.",
+   "kw": [
+    "Will",
+    "Waymar Royce",
+    "Gared",
+    "Others",
+    "Night's Watch",
+    "Haunted Forest"
+   ]
+  },
+  {
+   "ch": 1001,
+   "title": "Bran I",
+   "text": "Bran accompanies his father to the execution of a Night’s Watch deserter. On the way home, the party finds a litter of direwolf pups.",
+   "kw": [
+    "Bran",
+    "Eddard",
+    "Robb",
+    "Jon",
+    "Deserter",
+    "Direwolves"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "Catelyn I",
+   "text": "Catelyn brings Ned news of Jon Arryn's death. King Robert is travelling north to Winterfell.",
+   "kw": [
+    "Catelyn",
+    "Eddard",
+    "Jon Arryn",
+    "Robert",
+    "Winterfell",
+    "Godswood"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "Daenerys I",
+   "text": "Viserys arranges his sister's marriage to a powerful Dothraki leader. Daenerys contemplates her uncertain future in exile.",
+   "kw": [
+    "Daenerys",
+    "Viserys",
+    "Drogo",
+    "Illyrio",
+    "Pentos",
+    "Targaryen"
+   ]
+  },
+  {
+   "ch": 1004,
+   "title": "Eddard I",
+   "text": "Robert arrives at Winterfell and visits Lyanna's tomb. He asks Ned to become his new Hand.",
+   "kw": [
+    "Robert",
+    "Eddard",
+    "Lyanna",
+    "Winterfell",
+    "Hand",
+    "Crypts"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "Jon I",
+   "text": "Jon attends the royal feast away from the legitimate Stark children. Conversations with Benjen and Tyrion influence his thoughts about joining the Night's Watch.",
+   "kw": [
+    "Jon",
+    "Tyrion",
+    "Benjen",
+    "Feast",
+    "Bastardy",
+    "Night's Watch"
+   ]
+  },
+  {
+   "ch": 1006,
+   "title": "Catelyn II",
+   "text": "A secret message from Lysa accuses the Lannisters of murdering Jon Arryn. Ned decides that accepting Robert's appointment may allow him to investigate.",
+   "kw": [
+    "Catelyn",
+    "Lysa",
+    "Eddard",
+    "Jon Arryn",
+    "Lannisters",
+    "Letter"
+   ]
+  },
+  {
+   "ch": 1007,
+   "title": "Arya I",
+   "text": "Arya struggles with the expectations placed upon noble girls. She watches the boys practise swordsmanship and shares her frustrations with Jon.",
+   "kw": [
+    "Arya",
+    "Sansa",
+    "Jon",
+    "Joffrey",
+    "Robb",
+    "Swordsmanship"
+   ]
+  },
+  {
+   "ch": 1008,
+   "title": "Bran II",
+   "text": "Bran climbs an abandoned tower and discovers Jaime and Cersei together. Jaime pushes him from the window.",
+   "kw": [
+    "Bran",
+    "Jaime",
+    "Cersei",
+    "Tower",
+    "Secret",
+    "Winterfell"
+   ]
+  },
+  {
+   "ch": 1009,
+   "title": "Tyrion I",
+   "text": "Tyrion discusses Bran's condition with his family. The conversation exposes differing attitudes among the Lannister siblings.",
+   "kw": [
+    "Tyrion",
+    "Jaime",
+    "Cersei",
+    "Bran",
+    "Joffrey",
+    "Winterfell"
+   ]
+  },
+  {
+   "ch": 1010,
+   "title": "Jon II",
+   "text": "Jon prepares to leave Winterfell for the Wall. He visits Bran and gives Arya a small sword before departing.",
+   "kw": [
+    "Jon",
+    "Arya",
+    "Bran",
+    "Catelyn",
+    "Needle",
+    "Departure"
+   ]
+  },
+  {
+   "ch": 1011,
+   "title": "Daenerys II",
+   "text": "Daenerys marries Khal Drogo in a Dothraki ceremony. Among her wedding gifts are three ancient dragon eggs.",
+   "kw": [
+    "Daenerys",
+    "Drogo",
+    "Viserys",
+    "Illyrio",
+    "Dragon Eggs",
+    "Wedding"
+   ]
+  },
+  {
+   "ch": 1012,
+   "title": "Eddard II",
+   "text": "Robert and Ned discuss the surviving Targaryens while travelling south. Their disagreement exposes differences in how they regard threats to the throne.",
+   "kw": [
+    "Eddard",
+    "Robert",
+    "Daenerys",
+    "Viserys",
+    "Kingsroad",
+    "Targaryens"
+   ]
+  },
+  {
+   "ch": 1013,
+   "title": "Tyrion II",
+   "text": "Tyrion travels north with Jon and the Night's Watch recruits. Jon begins to understand the harsh reality of the brotherhood.",
+   "kw": [
+    "Tyrion",
+    "Jon",
+    "Benjen",
+    "Yoren",
+    "Ghost",
+    "Wall"
+   ]
+  },
+  {
+   "ch": 1014,
+   "title": "Catelyn III",
+   "text": "An intruder attempts to murder the unconscious Bran. Bran’s direwolf saves him, and Catelyn decides to investigate the weapon privately.",
+   "kw": [
+    "Catelyn",
+    "Bran",
+    "Direwolf",
+    "Dagger",
+    "Assassin",
+    "Winterfell"
+   ]
+  },
+  {
+   "ch": 1015,
+   "title": "Sansa I",
+   "text": "An encounter between Joffrey, Arya and a butcher's boy turns violent. Arya's direwolf intervenes before she escapes.",
+   "kw": [
+    "Sansa",
+    "Joffrey",
+    "Arya",
+    "Mycah",
+    "Nymeria",
+    "Trident"
+   ]
+  },
+  {
+   "ch": 1016,
+   "title": "Eddard III",
+   "text": "The royal party demands justice for the incident involving Joffrey. Ned is forced to kill Sansa's innocent direwolf.",
+   "kw": [
+    "Eddard",
+    "Robert",
+    "Cersei",
+    "Lady",
+    "Sansa",
+    "Mycah"
+   ]
+  },
+  {
+   "ch": 1017,
+   "title": "Bran III",
+   "text": "Bran experiences strange visions while unconscious. He awakens and names his direwolf Summer.",
+   "kw": [
+    "Bran",
+    "Summer",
+    "Three-Eyed Crow",
+    "Dream",
+    "Winterfell",
+    "Visions"
+   ]
+  },
+  {
+   "ch": 1018,
+   "title": "Catelyn IV",
+   "text": "Catelyn reaches King's Landing secretly and presents the assassin's dagger. Littlefinger claims that the weapon belonged to Tyrion.",
+   "kw": [
+    "Catelyn",
+    "Littlefinger",
+    "Varys",
+    "Tyrion",
+    "Dagger",
+    "King's Landing"
+   ]
+  },
+  {
+   "ch": 1019,
+   "title": "Jon III",
+   "text": "Jon discovers that his training gives him an advantage over the other recruits. Donal Noye helps him understand why they resent him.",
+   "kw": [
+    "Jon",
+    "Donal Noye",
+    "Alliser Thorne",
+    "Grenn",
+    "Castle Black",
+    "Training"
+   ]
+  },
+  {
+   "ch": 1020,
+   "title": "Eddard IV",
+   "text": "Ned encounters the financial and political problems of Robert's government. Littlefinger secretly reunites him with Catelyn.",
+   "kw": [
+    "Eddard",
+    "Catelyn",
+    "Littlefinger",
+    "Small Council",
+    "Royal Debt",
+    "King's Landing"
+   ]
+  },
+  {
+   "ch": 1021,
+   "title": "Tyrion III",
+   "text": "Tyrion learns about the Night's Watch's difficulties during his stay at Castle Black. He promises Jon that he will visit Bran on his journey south.",
+   "kw": [
+    "Tyrion",
+    "Jon",
+    "Jeor Mormont",
+    "Maester Aemon",
+    "Wall",
+    "Night's Watch"
+   ]
+  },
+  {
+   "ch": 1022,
+   "title": "Arya II",
+   "text": "Ned discovers Arya's hidden sword and listens to her account of recent events. He arranges private lessons with a Braavosi swordsman.",
+   "kw": [
+    "Arya",
+    "Eddard",
+    "Syrio Forel",
+    "Needle",
+    "Sansa",
+    "Water Dancing"
+   ]
+  },
+  {
+   "ch": 1023,
+   "title": "Daenerys III",
+   "text": "Daenerys gradually adapts to Dothraki life and begins resisting her brother's abuse. She discovers that she is pregnant.",
+   "kw": [
+    "Daenerys",
+    "Drogo",
+    "Viserys",
+    "Jorah",
+    "Dothraki Sea",
+    "Pregnancy"
+   ]
+  },
+  {
+   "ch": 1024,
+   "title": "Bran IV",
+   "text": "Tyrion visits Winterfell and provides plans for a saddle suited to Bran's disability. Robb remains suspicious of the visiting Lannister.",
+   "kw": [
+    "Bran",
+    "Tyrion",
+    "Robb",
+    "Hodor",
+    "Saddle",
+    "Winterfell"
+   ]
+  },
+  {
+   "ch": 1025,
+   "title": "Eddard V",
+   "text": "Ned questions Pycelle about Jon Arryn's final illness. He discovers that Arryn had been examining a book about noble family histories.",
+   "kw": [
+    "Eddard",
+    "Pycelle",
+    "Jon Arryn",
+    "Littlefinger",
+    "Lineages",
+    "Investigation"
+   ]
+  },
+  {
+   "ch": 1026,
+   "title": "Jon IV",
+   "text": "Samwell Tarly arrives at Castle Black and struggles with combat training. Jon persuades several recruits to protect him from further mistreatment.",
+   "kw": [
+    "Jon",
+    "Samwell",
+    "Alliser Thorne",
+    "Grenn",
+    "Recruits",
+    "Castle Black"
+   ]
+  },
+  {
+   "ch": 1027,
+   "title": "Eddard VI",
+   "text": "Ned follows Jon Arryn's investigation to a smithy. He meets Gendry and notices the apprentice's resemblance to Robert.",
+   "kw": [
+    "Eddard",
+    "Gendry",
+    "Tobho Mott",
+    "Robert",
+    "Stannis",
+    "Jon Arryn"
+   ]
+  },
+  {
+   "ch": 1028,
+   "title": "Catelyn V",
+   "text": "Catelyn unexpectedly encounters Tyrion at an inn. She calls upon nearby allies to take him prisoner.",
+   "kw": [
+    "Catelyn",
+    "Tyrion",
+    "Bronn",
+    "Rodrik Cassel",
+    "Crossroads Inn",
+    "Arrest"
+   ]
+  },
+  {
+   "ch": 1029,
+   "title": "Sansa II",
+   "text": "Sansa attends the tournament celebrating Ned's appointment. Sandor Clegane privately reveals the origin of his facial scars.",
+   "kw": [
+    "Sansa",
+    "Sandor",
+    "Gregor",
+    "Loras",
+    "Hugh",
+    "Tournament"
+   ]
+  },
+  {
+   "ch": 1030,
+   "title": "Eddard VII",
+   "text": "Ned and Barristan persuade Robert not to participate in the tournament's melee. Varys subsequently warns Ned that someone intended the king to die.",
+   "kw": [
+    "Eddard",
+    "Robert",
+    "Varys",
+    "Barristan",
+    "Sandor",
+    "Tournament"
+   ]
+  },
+  {
+   "ch": 1031,
+   "title": "Tyrion IV",
+   "text": "Catelyn's party is attacked while travelling through the mountains. Tyrion cooperates with his captors to survive.",
+   "kw": [
+    "Tyrion",
+    "Catelyn",
+    "Bronn",
+    "Mountains of the Moon",
+    "Clansmen",
+    "Captivity"
+   ]
+  },
+  {
+   "ch": 1032,
+   "title": "Arya III",
+   "text": "Arya becomes lost beneath the Red Keep while chasing cats. She overhears two men discussing political dangers and the future of the kingdom.",
+   "kw": [
+    "Arya",
+    "Cats",
+    "Red Keep",
+    "Dragon Skulls",
+    "Conspiracy",
+    "Tunnels"
+   ]
+  },
+  {
+   "ch": 1033,
+   "title": "Eddard VIII",
+   "text": "Robert demands the assassination of Daenerys after learning of her pregnancy. Ned resigns rather than endorse the killing.",
+   "kw": [
+    "Eddard",
+    "Robert",
+    "Daenerys",
+    "Small Council",
+    "Assassination",
+    "Resignation"
+   ]
+  },
+  {
+   "ch": 1034,
+   "title": "Catelyn VI",
+   "text": "Catelyn reaches the Eyrie and reunites with Lysa. Her sister's behaviour and the condition of her young son trouble her.",
+   "kw": [
+    "Catelyn",
+    "Lysa",
+    "Robert Arryn",
+    "Brynden Tully",
+    "Eyrie",
+    "Vale"
+   ]
+  },
+  {
+   "ch": 1035,
+   "title": "Eddard IX",
+   "text": "After Ned visits an infant believed to be Robert’s daughter, Jaime confronts him over Tyrion’s arrest. Ned is injured, and members of his escort are killed.",
+   "kw": [
+    "Eddard",
+    "Jaime",
+    "Jory Cassel",
+    "Barra",
+    "Littlefinger",
+    "Ambush"
+   ]
+  },
+  {
+   "ch": 1036,
+   "title": "Daenerys IV",
+   "text": "Daenerys reaches Vaes Dothrak and tries to make peace with her brother. Viserys responds with anger and refuses her gifts.",
+   "kw": [
+    "Daenerys",
+    "Viserys",
+    "Jorah",
+    "Drogo",
+    "Vaes Dothrak",
+    "Dothraki"
+   ]
+  },
+  {
+   "ch": 1037,
+   "title": "Bran V",
+   "text": "Bran ventures outside Winterfell using his specially designed saddle. A group of fugitives attacks him, but Robb and Theon intervene.",
+   "kw": [
+    "Bran",
+    "Robb",
+    "Theon",
+    "Osha",
+    "Summer",
+    "Wolfswood"
+   ]
+  },
+  {
+   "ch": 1038,
+   "title": "Tyrion V",
+   "text": "Tyrion uses the prospect of a confession to secure an audience with Lysa. He demands trial by combat and gains Bronn as his champion.",
+   "kw": [
+    "Tyrion",
+    "Lysa",
+    "Bronn",
+    "Mord",
+    "Sky Cells",
+    "Trial"
+   ]
+  },
+  {
+   "ch": 1039,
+   "title": "Eddard X",
+   "text": "Ned recalls a painful episode from Robert's rebellion while recovering from his injury. Robert reinstates him as Hand despite the conflict between their families.",
+   "kw": [
+    "Eddard",
+    "Robert",
+    "Cersei",
+    "Tower of Joy",
+    "Lyanna",
+    "Hand"
+   ]
+  },
+  {
+   "ch": 1040,
+   "title": "Catelyn VII",
+   "text": "Bronn defeats Lysa's champion in single combat. Tyrion is released from the Eyrie.",
+   "kw": [
+    "Catelyn",
+    "Tyrion",
+    "Bronn",
+    "Lysa",
+    "Vardis Egen",
+    "Trial by Combat"
+   ]
+  },
+  {
+   "ch": 1041,
+   "title": "Jon V",
+   "text": "Jon and several recruits complete their initial training. He appeals to Maester Aemon to find a suitable place for Sam within the brotherhood.",
+   "kw": [
+    "Jon",
+    "Samwell",
+    "Aemon",
+    "Alliser Thorne",
+    "Night's Watch",
+    "Training"
+   ]
+  },
+  {
+   "ch": 1042,
+   "title": "Tyrion VI",
+   "text": "Tyrion and Bronn encounter mountain clansmen after leaving the Eyrie. Tyrion promises rewards and weapons in exchange for their cooperation.",
+   "kw": [
+    "Tyrion",
+    "Bronn",
+    "Shagga",
+    "Mountain Clans",
+    "Vale",
+    "Alliance"
+   ]
+  },
+  {
+   "ch": 1043,
+   "title": "Eddard XI",
+   "text": "Riverlands refugees report attacks attributed to Gregor Clegane. Ned sends Beric Dondarrion to bring the knight to justice.",
+   "kw": [
+    "Eddard",
+    "Gregor",
+    "Beric",
+    "Riverlands",
+    "Iron Throne",
+    "Justice"
+   ]
+  },
+  {
+   "ch": 1044,
+   "title": "Sansa III",
+   "text": "Sansa remains fascinated by the royal court despite increasing political tension. Ned's decision to send his daughters home causes a serious disagreement.",
+   "kw": [
+    "Sansa",
+    "Arya",
+    "Eddard",
+    "Joffrey",
+    "King's Landing",
+    "Winterfell"
+   ]
+  },
+  {
+   "ch": 1045,
+   "title": "Eddard XII",
+   "text": "Ned confirms his suspicions about the royal children's parentage. He confronts Cersei and offers her an opportunity to escape before Robert returns.",
+   "kw": [
+    "Eddard",
+    "Cersei",
+    "Jaime",
+    "Joffrey",
+    "Parentage",
+    "Royal Succession"
+   ]
+  },
+  {
+   "ch": 1046,
+   "title": "Daenerys V",
+   "text": "Dothraki prophecy promises a powerful future for Daenerys's unborn child. Viserys threatens her during a feast, and Drogo kills him.",
+   "kw": [
+    "Daenerys",
+    "Viserys",
+    "Drogo",
+    "Rhaego",
+    "Prophecy",
+    "Gold"
+   ]
+  },
+  {
+   "ch": 1047,
+   "title": "Eddard XIII",
+   "text": "Robert returns from a hunt with a mortal injury. Ned receives instructions concerning the succession and refuses Renly's proposal to seize the royal children.",
+   "kw": [
+    "Eddard",
+    "Robert",
+    "Renly",
+    "Cersei",
+    "Succession",
+    "Royal Will"
+   ]
+  },
+  {
+   "ch": 1048,
+   "title": "Jon VI",
+   "text": "Jon is appointed steward to the Lord Commander instead of becoming a ranger. He and Sam swear their vows beyond the Wall.",
+   "kw": [
+    "Jon",
+    "Samwell",
+    "Jeor Mormont",
+    "Ghost",
+    "Vows",
+    "Weirwood"
+   ]
+  },
+  {
+   "ch": 1049,
+   "title": "Eddard XIV",
+   "text": "Following Robert's death, Ned attempts to enforce the succession. Littlefinger betrays him and the City Watch turns against his household.",
+   "kw": [
+    "Eddard",
+    "Cersei",
+    "Joffrey",
+    "Littlefinger",
+    "Janos Slynt",
+    "Betrayal"
+   ]
+  },
+  {
+   "ch": 1050,
+   "title": "Arya IV",
+   "text": "Lannister soldiers arrive during Arya's sword lesson. Syrio protects her while she escapes from the castle.",
+   "kw": [
+    "Arya",
+    "Syrio",
+    "Meryn Trant",
+    "Needle",
+    "Red Keep",
+    "Escape"
+   ]
+  },
+  {
+   "ch": 1051,
+   "title": "Sansa IV",
+   "text": "Sansa is taken into custody after her father's arrest. Cersei persuades her to write letters requesting her family's submission.",
+   "kw": [
+    "Sansa",
+    "Cersei",
+    "Joffrey",
+    "Eddard",
+    "Letters",
+    "Captivity"
+   ]
+  },
+  {
+   "ch": 1052,
+   "title": "Jon VII",
+   "text": "Members of the Watch find two bodies from Benjen’s party. One of them rises at Castle Black and attacks the Lord Commander, whom Jon saves.",
+   "kw": [
+    "Jon",
+    "Ghost",
+    "Jeor Mormont",
+    "Samwell",
+    "Wight",
+    "Castle Black"
+   ]
+  },
+  {
+   "ch": 1053,
+   "title": "Bran VI",
+   "text": "Robb assembles his father's bannermen for war. Osha warns Bran that the greater danger lies beyond the Wall.",
+   "kw": [
+    "Bran",
+    "Robb",
+    "Osha",
+    "Luwin",
+    "Bannermen",
+    "Winterfell"
+   ]
+  },
+  {
+   "ch": 1054,
+   "title": "Daenerys VI",
+   "text": "An attempt to poison Daenerys is prevented by Jorah. Drogo responds by promising to invade Westeros.",
+   "kw": [
+    "Daenerys",
+    "Drogo",
+    "Jorah",
+    "Poison",
+    "Wineseller",
+    "Iron Throne"
+   ]
+  },
+  {
+   "ch": 1055,
+   "title": "Catelyn VIII",
+   "text": "Catelyn reunites with Robb's army at Moat Cailin. She helps him consider how to divide his forces against the Lannisters.",
+   "kw": [
+    "Catelyn",
+    "Robb",
+    "Brynden",
+    "Tywin",
+    "Moat Cailin",
+    "War"
+   ]
+  },
+  {
+   "ch": 1056,
+   "title": "Tyrion VII",
+   "text": "Tyrion reaches his father's army with his new mountain allies. Tywin recruits the clansmen for the campaign against the Starks.",
+   "kw": [
+    "Tyrion",
+    "Tywin",
+    "Kevan",
+    "Bronn",
+    "Mountain Clans",
+    "Army"
+   ]
+  },
+  {
+   "ch": 1057,
+   "title": "Sansa V",
+   "text": "Joffrey presides over his new court and dismisses Barristan Selmy. Sansa publicly appeals for her father's life.",
+   "kw": [
+    "Sansa",
+    "Joffrey",
+    "Cersei",
+    "Barristan",
+    "Eddard",
+    "Royal Court"
+   ]
+  },
+  {
+   "ch": 1058,
+   "title": "Eddard XV",
+   "text": "Varys visits Ned in the dungeon and describes his deteriorating political situation. Ned considers sacrificing his honour to protect Sansa.",
+   "kw": [
+    "Eddard",
+    "Varys",
+    "Sansa",
+    "Cersei",
+    "Black Cells",
+    "Confession"
+   ]
+  },
+  {
+   "ch": 1059,
+   "title": "Catelyn IX",
+   "text": "Robb's army reaches the Twins and requires passage across the river. Catelyn negotiates an agreement with Walder Frey involving future marriages.",
+   "kw": [
+    "Catelyn",
+    "Robb",
+    "Walder Frey",
+    "Twins",
+    "Marriage Pact",
+    "Green Fork"
+   ]
+  },
+  {
+   "ch": 1060,
+   "title": "Jon VIII",
+   "text": "Jeor rewards Jon for saving his life with a Valyrian steel sword. Aemon reveals his Targaryen ancestry while advising Jon about duty.",
+   "kw": [
+    "Jon",
+    "Jeor",
+    "Aemon",
+    "Longclaw",
+    "Targaryen",
+    "Duty"
+   ]
+  },
+  {
+   "ch": 1061,
+   "title": "Daenerys VII",
+   "text": "Drogo's forces raid a settlement to obtain wealth for their campaign. Daenerys protects several captives and allows a healer to treat Drogo's wound.",
+   "kw": [
+    "Daenerys",
+    "Drogo",
+    "Mirri Maz Duur",
+    "Jorah",
+    "Lhazareen",
+    "Wound"
+   ]
+  },
+  {
+   "ch": 1062,
+   "title": "Tyrion VIII",
+   "text": "Tyrion meets Shae before fighting with his father's army. The Lannisters win their battle but discover that Robb has deployed his main cavalry elsewhere.",
+   "kw": [
+    "Tyrion",
+    "Shae",
+    "Tywin",
+    "Bronn",
+    "Green Fork",
+    "Battle"
+   ]
+  },
+  {
+   "ch": 1063,
+   "title": "Catelyn X",
+   "text": "Robb launches a successful surprise attack against Jaime's army. Catelyn receives news that Jaime has been captured.",
+   "kw": [
+    "Catelyn",
+    "Robb",
+    "Jaime",
+    "Grey Wind",
+    "Whispering Wood",
+    "Victory"
+   ]
+  },
+  {
+   "ch": 1064,
+   "title": "Daenerys VIII",
+   "text": "Drogo's condition deteriorates and Daenerys authorizes a dangerous magical treatment. She goes into labour amid the resulting conflict.",
+   "kw": [
+    "Daenerys",
+    "Drogo",
+    "Mirri Maz Duur",
+    "Jorah",
+    "Blood Magic",
+    "Labour"
+   ]
+  },
+  {
+   "ch": 1065,
+   "title": "Arya V",
+   "text": "Arya witnesses her father's public confession. Joffrey unexpectedly orders Ned's execution, and Yoren prevents Arya from intervening.",
+   "kw": [
+    "Arya",
+    "Eddard",
+    "Joffrey",
+    "Yoren",
+    "Great Sept",
+    "Execution"
+   ]
+  },
+  {
+   "ch": 1066,
+   "title": "Bran VII",
+   "text": "Bran and Rickon experience similar dreams involving their father. A raven confirms that Ned has been executed.",
+   "kw": [
+    "Bran",
+    "Rickon",
+    "Eddard",
+    "Luwin",
+    "Crypts",
+    "Dreams"
+   ]
+  },
+  {
+   "ch": 1067,
+   "title": "Sansa VI",
+   "text": "Joffrey forces Sansa to confront the consequences of her father's execution. His cruelty destroys much of her remaining faith in him.",
+   "kw": [
+    "Sansa",
+    "Joffrey",
+    "Sandor",
+    "Eddard",
+    "Red Keep",
+    "Captivity"
+   ]
+  },
+  {
+   "ch": 1068,
+   "title": "Daenerys IX",
+   "text": "Daenerys awakens to learn that her son is dead and Drogo has been left unresponsive. She ends Drogo's life.",
+   "kw": [
+    "Daenerys",
+    "Drogo",
+    "Rhaego",
+    "Mirri Maz Duur",
+    "Blood Magic",
+    "Loss"
+   ]
+  },
+  {
+   "ch": 1069,
+   "title": "Tyrion IX",
+   "text": "Tywin receives news of Jaime's defeat and considers the kingdom's competing threats. He appoints Tyrion to govern in King's Landing on his behalf.",
+   "kw": [
+    "Tyrion",
+    "Tywin",
+    "Jaime",
+    "Kevan",
+    "Joffrey",
+    "Acting Hand"
+   ]
+  },
+  {
+   "ch": 1070,
+   "title": "Jon IX",
+   "text": "Jon attempts to abandon the Night's Watch to support Robb. His friends bring him back, and Jeor prepares a major expedition beyond the Wall.",
+   "kw": [
+    "Jon",
+    "Samwell",
+    "Jeor",
+    "Ghost",
+    "Desertion",
+    "Great Ranging"
+   ]
+  },
+  {
+   "ch": 1071,
+   "title": "Catelyn XI",
+   "text": "The northern and riverland lords consider their allegiance following Ned's death. They proclaim Robb their king.",
+   "kw": [
+    "Catelyn",
+    "Robb",
+    "Greatjon Umber",
+    "Riverrun",
+    "Northern Independence",
+    "King in the North"
+   ]
+  },
+  {
+   "ch": 1072,
+   "title": "Daenerys X",
+   "text": "Daenerys builds a funeral pyre for Drogo and enters the flames with her dragon eggs. She survives the fire and emerges with three living dragons.",
+   "kw": [
+    "Daenerys",
+    "Drogo",
+    "Mirri Maz Duur",
+    "Jorah",
+    "Dragons",
+    "Funeral Pyre"
+   ]
+  },
+  {
+   "ch": 2000,
+   "title": "Prologue",
+   "text": "Cressen tries to stop Melisandre from gaining further influence over Stannis. She survives the poisoned wine he shares with her, but he dies.",
+   "kw": [
+    "Cressen",
+    "Melisandre",
+    "Stannis",
+    "Davos",
+    "Dragonstone",
+    "Poison"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "Arya I",
+   "text": "Yoren cuts Arya’s hair and takes her north disguised as a boy. She struggles to get along with the other recruits he is escorting to the Wall.",
+   "kw": [
+    "Arya",
+    "Yoren",
+    "Lommy",
+    "Hot Pie",
+    "Kingsroad",
+    "Disguise"
+   ]
+  },
+  {
+   "ch": 2002,
+   "title": "Sansa I",
+   "text": "Joffrey threatens to execute Ser Dontos for arriving drunk at the name-day tourney. Sansa helps persuade him to make Dontos a fool instead.",
+   "kw": [
+    "Sansa",
+    "Joffrey",
+    "Dontos",
+    "Sandor",
+    "Tourney",
+    "Name Day"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "Tyrion I",
+   "text": "Tyrion arrives at court with Tywin’s instructions to serve as acting Hand. He confronts Cersei over the damage done by Ned’s execution.",
+   "kw": [
+    "Tyrion",
+    "Cersei",
+    "Tywin",
+    "Small Council",
+    "Acting Hand",
+    "King’s Landing"
+   ]
+  },
+  {
+   "ch": 2004,
+   "title": "Bran I",
+   "text": "Bran struggles with his duties at Winterfell and dreams of moving freely again. The arrival of a red comet gives people around him something new to argue about.",
+   "kw": [
+    "Bran",
+    "Luwin",
+    "Osha",
+    "Winterfell",
+    "Red Comet",
+    "Dreams"
+   ]
+  },
+  {
+   "ch": 2005,
+   "title": "Arya II",
+   "text": "Gold cloaks catch up with Yoren’s party looking for Gendry. Yoren and his recruits force them to withdraw.",
+   "kw": [
+    "Arya",
+    "Gendry",
+    "Yoren",
+    "Gold Cloaks",
+    "Kingsroad",
+    "Recruits"
+   ]
+  },
+  {
+   "ch": 2006,
+   "title": "Jon I",
+   "text": "Sam finds maps in the Castle Black library to help the coming expedition. After they present the maps, Jeor tells Jon more about Maester Aemon’s past.",
+   "kw": [
+    "Jon",
+    "Samwell",
+    "Jeor",
+    "Aemon",
+    "Castle Black",
+    "Maps"
+   ]
+  },
+  {
+   "ch": 2007,
+   "title": "Catelyn I",
+   "text": "Robb dictates peace terms and chooses Catelyn to seek an alliance with Renly. He also sends Theon to Pyke despite her objections.",
+   "kw": [
+    "Catelyn",
+    "Robb",
+    "Theon",
+    "Renly",
+    "Riverrun",
+    "Peace Terms"
+   ]
+  },
+  {
+   "ch": 2008,
+   "title": "Tyrion II",
+   "text": "Tyrion questions Janos Slynt about what the City Watch did for the crown. He sends Slynt to the Wall and puts Jacelyn Bywater in command.",
+   "kw": [
+    "Tyrion",
+    "Janos Slynt",
+    "Jacelyn Bywater",
+    "Varys",
+    "City Watch",
+    "Night’s Watch"
+   ]
+  },
+  {
+   "ch": 2009,
+   "title": "Arya III",
+   "text": "Yoren leads the recruits away from the kingsroad, and they pass a burned village. Arya encounters wolves when she steps into the woods.",
+   "kw": [
+    "Arya",
+    "Yoren",
+    "Wolves",
+    "Recruits",
+    "Kingsroad",
+    "Burned Village"
+   ]
+  },
+  {
+   "ch": 2010,
+   "title": "Davos I",
+   "text": "Melisandre burns the images of the Seven and Stannis draws a sword from the fire. Stannis sends letters challenging the legitimacy of Cersei’s children.",
+   "kw": [
+    "Davos",
+    "Stannis",
+    "Melisandre",
+    "Dragonstone",
+    "Lightbringer",
+    "Royal Letters"
+   ]
+  },
+  {
+   "ch": 2011,
+   "title": "Theon I",
+   "text": "Theon returns to Pyke expecting to bargain on Robb’s behalf. Balon rejects the offer and makes clear that he has plans of his own.",
+   "kw": [
+    "Theon",
+    "Balon",
+    "Pyke",
+    "Iron Islands",
+    "Robb",
+    "Alliance"
+   ]
+  },
+  {
+   "ch": 2012,
+   "title": "Daenerys I",
+   "text": "Daenerys leads her followers into the Red Waste and finds shelter in an abandoned city. A scout returns with visitors from Qarth.",
+   "kw": [
+    "Daenerys",
+    "Jorah",
+    "Red Waste",
+    "Vaes Tolorro",
+    "Qarth",
+    "Dragons"
+   ]
+  },
+  {
+   "ch": 2013,
+   "title": "Jon II",
+   "text": "The Watch finds a deserted settlement at Whitetree. Jon and Jeor inspect its enormous weirwood, whose carved mouth holds bones.",
+   "kw": [
+    "Jon",
+    "Jeor",
+    "Whitetree",
+    "Weirwood",
+    "Night’s Watch",
+    "Ranging"
+   ]
+  },
+  {
+   "ch": 2014,
+   "title": "Arya IV",
+   "text": "Soldiers attack the holdfast where Yoren’s party has taken shelter. Arya helps the chained prisoners escape as the building burns.",
+   "kw": [
+    "Arya",
+    "Yoren",
+    "Jaqen",
+    "Holdfast",
+    "Fire",
+    "Prisoners"
+   ]
+  },
+  {
+   "ch": 2015,
+   "title": "Tyrion III",
+   "text": "The council debates its answer to Stannis’s accusations against Cersei. Tyrion commissions a massive chain from the city’s smiths and arranges to meet Varys in secret.",
+   "kw": [
+    "Tyrion",
+    "Cersei",
+    "Varys",
+    "Stannis",
+    "Small Council",
+    "Chain"
+   ]
+  },
+  {
+   "ch": 2016,
+   "title": "Bran II",
+   "text": "Bran receives northern lords in advance of the harvest feast. Lady Hornwood fears Ramsay Snow means to take her lands.",
+   "kw": [
+    "Bran",
+    "Luwin",
+    "Donella Hornwood",
+    "Ramsay Snow",
+    "Winterfell",
+    "Harvest Feast"
+   ]
+  },
+  {
+   "ch": 2017,
+   "title": "Tyrion IV",
+   "text": "Tyrion gives three council members different versions of his plans for Myrcella. Cersei’s response helps him trace which version reached her.",
+   "kw": [
+    "Tyrion",
+    "Myrcella",
+    "Cersei",
+    "Pycelle",
+    "Varys",
+    "Littlefinger"
+   ]
+  },
+  {
+   "ch": 2018,
+   "title": "Sansa II",
+   "text": "Dontos meets Sansa in the godswood and offers to help her escape. She has to decide whether she can trust the man she saved.",
+   "kw": [
+    "Sansa",
+    "Dontos",
+    "Godswood",
+    "Red Keep",
+    "Escape",
+    "Joffrey"
+   ]
+  },
+  {
+   "ch": 2019,
+   "title": "Arya V",
+   "text": "Arya and the surviving recruits are caught by soldiers foraging for the Lannisters. One of the captors kills the wounded Lommy.",
+   "kw": [
+    "Arya",
+    "Gendry",
+    "Hot Pie",
+    "Lommy",
+    "Polliver",
+    "Riverlands"
+   ]
+  },
+  {
+   "ch": 2020,
+   "title": "Tyrion V",
+   "text": "Tyrion inspects the alchemists’ stores of wildfire beneath the city. Their plans for making more give him a weapon to work into the capital’s defense.",
+   "kw": [
+    "Tyrion",
+    "Wildfire",
+    "Alchemists",
+    "King’s Landing",
+    "Defense",
+    "Rhaenys’s Hill"
+   ]
+  },
+  {
+   "ch": 2021,
+   "title": "Bran III",
+   "text": "Bran presides over the harvest feast and welcomes Jojen and Meera Reed on their father’s behalf. That night he dreams of the Reeds visiting the direwolves.",
+   "kw": [
+    "Bran",
+    "Jojen",
+    "Meera",
+    "Howland Reed",
+    "Direwolves",
+    "Harvest Feast"
+   ]
+  },
+  {
+   "ch": 2022,
+   "title": "Catelyn II",
+   "text": "Catelyn finds Renly’s army encamped near Bitterbridge. She watches Brienne win a melee and ask to join Renly’s guard.",
+   "kw": [
+    "Catelyn",
+    "Renly",
+    "Brienne",
+    "Loras",
+    "Bitterbridge",
+    "Rainbow Guard"
+   ]
+  },
+  {
+   "ch": 2023,
+   "title": "Jon III",
+   "text": "At Craster’s Keep, Gilly asks for help getting away from Craster. Jeor tells Jon that Mance Rayder is gathering wildlings in the Frostfangs.",
+   "kw": [
+    "Jon",
+    "Gilly",
+    "Craster",
+    "Jeor",
+    "Mance Rayder",
+    "Frostfangs"
+   ]
+  },
+  {
+   "ch": 2024,
+   "title": "Theon II",
+   "text": "Theon learns that the woman he met on his ride to Pyke is his sister Asha. Balon assigns his captains their roles in an attack on the North.",
+   "kw": [
+    "Theon",
+    "Asha",
+    "Balon",
+    "Victarion",
+    "Pyke",
+    "North"
+   ]
+  },
+  {
+   "ch": 2025,
+   "title": "Tyrion VI",
+   "text": "Tyrion learns that Stannis and Renly have brought their armies against each other. He has Pycelle arrested and questions him about Jon Arryn’s death.",
+   "kw": [
+    "Tyrion",
+    "Pycelle",
+    "Jon Arryn",
+    "Cersei",
+    "Stannis",
+    "Renly"
+   ]
+  },
+  {
+   "ch": 2026,
+   "title": "Arya VI",
+   "text": "The captives reach Harrenhal after a march that kills many of them. Arya is put to work in the castle and keeps track of the people she blames.",
+   "kw": [
+    "Arya",
+    "Harrenhal",
+    "Gregor",
+    "Weese",
+    "Gendry",
+    "Forced Labor"
+   ]
+  },
+  {
+   "ch": 2027,
+   "title": "Daenerys II",
+   "text": "Daenerys arrives in Qarth and stays in Xaro’s palace. Jorah brings her news of King Robert’s death and the fighting in Westeros.",
+   "kw": [
+    "Daenerys",
+    "Jorah",
+    "Xaro",
+    "Qarth",
+    "Dragons",
+    "Robert"
+   ]
+  },
+  {
+   "ch": 2028,
+   "title": "Bran IV",
+   "text": "Jojen tells Bran about his dreams and asks him about the wolf dreams. After Summer frightens the Reeds into a tree, Bran asks Luwin what he knows about greensight.",
+   "kw": [
+    "Bran",
+    "Jojen",
+    "Meera",
+    "Summer",
+    "Luwin",
+    "Greensight"
+   ]
+  },
+  {
+   "ch": 2029,
+   "title": "Tyrion VII",
+   "text": "Lancel visits Tyrion with a demand from Cersei to release Pycelle. Tyrion uses what he knows of Lancel’s relationship with Cersei to press him into spying on her.",
+   "kw": [
+    "Tyrion",
+    "Lancel",
+    "Cersei",
+    "Pycelle",
+    "Blackmail",
+    "Red Keep"
+   ]
+  },
+  {
+   "ch": 2030,
+   "title": "Arya VII",
+   "text": "Jaqen offers Arya three lives in return for the three prisoners she saved. After she names Chiswyck, he dies in a fall.",
+   "kw": [
+    "Arya",
+    "Jaqen",
+    "Chiswyck",
+    "Harrenhal",
+    "Debt",
+    "Names"
+   ]
+  },
+  {
+   "ch": 2031,
+   "title": "Catelyn III",
+   "text": "Catelyn attends a meeting between Stannis and Renly outside Storm’s End. Neither brother yields his claim, and the armies prepare to fight.",
+   "kw": [
+    "Catelyn",
+    "Stannis",
+    "Renly",
+    "Melisandre",
+    "Storm’s End",
+    "Parley"
+   ]
+  },
+  {
+   "ch": 2032,
+   "title": "Sansa III",
+   "text": "Joffrey has his guards beat Sansa after news of Robb’s victory at Oxcross. Tyrion stops them and sends her to be treated.",
+   "kw": [
+    "Sansa",
+    "Joffrey",
+    "Tyrion",
+    "Sandor",
+    "Red Keep",
+    "Oxcross"
+   ]
+  },
+  {
+   "ch": 2033,
+   "title": "Catelyn IV",
+   "text": "A shadow kills Renly as Brienne helps him arm for battle. Catelyn persuades Brienne to flee with her before the guards can take them.",
+   "kw": [
+    "Catelyn",
+    "Renly",
+    "Brienne",
+    "Shadow",
+    "Storm’s End",
+    "Flight"
+   ]
+  },
+  {
+   "ch": 2034,
+   "title": "Jon IV",
+   "text": "At the Fist of the First Men, the Watch prepares a defensible camp. Ghost leads Jon to a hidden bundle containing dragonglass weapons.",
+   "kw": [
+    "Jon",
+    "Ghost",
+    "Jeor",
+    "Fist",
+    "Dragonglass",
+    "Night’s Watch"
+   ]
+  },
+  {
+   "ch": 2035,
+   "title": "Bran V",
+   "text": "News of Robb’s victory at Oxcross makes Bran take Jojen’s dreams more seriously. Rodrik returns with a prisoner called Reek, and Jojen gives Bran another troubling warning.",
+   "kw": [
+    "Bran",
+    "Jojen",
+    "Rodrik Cassel",
+    "Reek",
+    "Winterfell",
+    "Oxcross"
+   ]
+  },
+  {
+   "ch": 2036,
+   "title": "Tyrion VIII",
+   "text": "The council learns of Renly’s death and debates what to do about his former supporters. Littlefinger volunteers to negotiate with the Tyrells.",
+   "kw": [
+    "Tyrion",
+    "Varys",
+    "Renly",
+    "Littlefinger",
+    "Tyrells",
+    "Small Council"
+   ]
+  },
+  {
+   "ch": 2037,
+   "title": "Theon III",
+   "text": "Theon resents being assigned raids while other ironborn take castles. He devises a plan to draw Winterfell’s defenders away and seize it himself.",
+   "kw": [
+    "Theon",
+    "Ironborn",
+    "Winterfell",
+    "Torrhen’s Square",
+    "Stony Shore",
+    "Raids"
+   ]
+  },
+  {
+   "ch": 2038,
+   "title": "Arya VIII",
+   "text": "Tywin’s army prepares to leave Harrenhal, where Weese still controls Arya’s work. Arya names Weese to Jaqen and finds him dead before she can withdraw the request.",
+   "kw": [
+    "Arya",
+    "Jaqen",
+    "Weese",
+    "Tywin",
+    "Harrenhal",
+    "Debt"
+   ]
+  },
+  {
+   "ch": 2039,
+   "title": "Catelyn V",
+   "text": "Catelyn returns to Riverrun and learns how Edmure means to defend the river crossings. Brienne offers Catelyn her service after their flight from Renly’s camp.",
+   "kw": [
+    "Catelyn",
+    "Edmure",
+    "Brienne",
+    "Riverrun",
+    "Red Fork",
+    "Tywin"
+   ]
+  },
+  {
+   "ch": 2040,
+   "title": "Daenerys III",
+   "text": "Daenerys appeals to the Pureborn for help and comes away empty-handed. Xaro proposes marriage, but she learns what Qartheen marriage customs could cost her.",
+   "kw": [
+    "Daenerys",
+    "Xaro",
+    "Jorah",
+    "Qarth",
+    "Pureborn",
+    "Dragons"
+   ]
+  },
+  {
+   "ch": 2041,
+   "title": "Tyrion IX",
+   "text": "The royal family sees Myrcella off on her voyage to Dorne. A riot scatters the party on its return, and Sandor rescues Sansa.",
+   "kw": [
+    "Tyrion",
+    "Myrcella",
+    "Sansa",
+    "Sandor",
+    "Harbor",
+    "Riot"
+   ]
+  },
+  {
+   "ch": 2042,
+   "title": "Davos II",
+   "text": "Stannis cannot persuade Cortnay Penrose to surrender Storm’s End. Davos takes Melisandre beneath the castle, where he witnesses her give birth to a shadow.",
+   "kw": [
+    "Davos",
+    "Melisandre",
+    "Stannis",
+    "Cortnay Penrose",
+    "Storm’s End",
+    "Shadow"
+   ]
+  },
+  {
+   "ch": 2043,
+   "title": "Jon V",
+   "text": "Qhorin Halfhand reaches the Fist and reports on the wildlings gathering in the mountains. Jon joins his party on a scouting mission.",
+   "kw": [
+    "Jon",
+    "Qhorin",
+    "Jeor",
+    "Fist",
+    "Frostfangs",
+    "Scouts"
+   ]
+  },
+  {
+   "ch": 2044,
+   "title": "Tyrion X",
+   "text": "Lancel tells Tyrion that Cersei plans to send Tommen to Rosby. Tyrion acts to keep control of Tommen’s escort and arranges for Shae to enter the castle as a maid.",
+   "kw": [
+    "Tyrion",
+    "Lancel",
+    "Tommen",
+    "Shae",
+    "Rosby",
+    "Red Keep"
+   ]
+  },
+  {
+   "ch": 2045,
+   "title": "Catelyn VI",
+   "text": "Edmure leaves Riverrun to defend the Red Fork. Catelyn stays with her dying father and receives reports as the fighting unfolds.",
+   "kw": [
+    "Catelyn",
+    "Edmure",
+    "Hoster Tully",
+    "Riverrun",
+    "Red Fork",
+    "Battle"
+   ]
+  },
+  {
+   "ch": 2046,
+   "title": "Bran VI",
+   "text": "Theon takes Winterfell while its defenders are away. Bran yields the castle as the ironborn take control of the household.",
+   "kw": [
+    "Bran",
+    "Theon",
+    "Rickon",
+    "Luwin",
+    "Ironborn",
+    "Winterfell"
+   ]
+  },
+  {
+   "ch": 2047,
+   "title": "Arya IX",
+   "text": "Arya names Jaqen himself to make him help free the northern prisoners. Afterward, he changes his face and leaves her a coin.",
+   "kw": [
+    "Arya",
+    "Jaqen",
+    "Harrenhal",
+    "Northern Prisoners",
+    "Coin",
+    "Roose Bolton"
+   ]
+  },
+  {
+   "ch": 2048,
+   "title": "Daenerys IV",
+   "text": "Daenerys enters the House of the Undying and sees disturbing visions. Drogon sets the chamber ablaze and helps her escape.",
+   "kw": [
+    "Daenerys",
+    "Drogon",
+    "Pyat Pree",
+    "Undying",
+    "Qarth",
+    "Visions"
+   ]
+  },
+  {
+   "ch": 2049,
+   "title": "Tyrion XI",
+   "text": "Tyrion sends his mountain clansmen into the kingswood to harass Stannis’s army. He considers how much of the City Watch he can trust to defend the walls.",
+   "kw": [
+    "Tyrion",
+    "Mountain Clans",
+    "Stannis",
+    "Kingswood",
+    "City Watch",
+    "King’s Landing"
+   ]
+  },
+  {
+   "ch": 2050,
+   "title": "Theon IV",
+   "text": "Theon pursues the missing Stark boys but loses their trail. Reek suggests a way to make Winterfell believe the chase succeeded.",
+   "kw": [
+    "Theon",
+    "Bran",
+    "Rickon",
+    "Reek",
+    "Winterfell",
+    "Pursuit"
+   ]
+  },
+  {
+   "ch": 2051,
+   "title": "Jon VI",
+   "text": "Jon captures a wildling scout named Ygritte. When the others leave him to kill her, he lets her go.",
+   "kw": [
+    "Jon",
+    "Ygritte",
+    "Qhorin",
+    "Frostfangs",
+    "Wildling",
+    "Prisoner"
+   ]
+  },
+  {
+   "ch": 2052,
+   "title": "Sansa IV",
+   "text": "Sansa wakes to find she has begun menstruating and tries to hide the evidence. Cersei uses the occasion to talk to her about marriage and motherhood.",
+   "kw": [
+    "Sansa",
+    "Cersei",
+    "Joffrey",
+    "Red Keep",
+    "Marriage",
+    "Succession"
+   ]
+  },
+  {
+   "ch": 2053,
+   "title": "Jon VII",
+   "text": "Jon dreams through Ghost’s eyes while scouting with Qhorin’s party. Qhorin spots signs they are being watched and decides they must turn back.",
+   "kw": [
+    "Jon",
+    "Qhorin",
+    "Ghost",
+    "Eagle",
+    "Frostfangs",
+    "Wolf Dream"
+   ]
+  },
+  {
+   "ch": 2054,
+   "title": "Tyrion XII",
+   "text": "Tyrion receives a report that Bran and Rickon have been killed. Cersei tries to control him by showing him Alayaya, whom she believes is his lover.",
+   "kw": [
+    "Tyrion",
+    "Cersei",
+    "Alayaya",
+    "Bran",
+    "Rickon",
+    "Red Keep"
+   ]
+  },
+  {
+   "ch": 2055,
+   "title": "Catelyn VII",
+   "text": "After hearing that Bran and Rickon are dead, Catelyn questions Jaime in his cell. He admits pushing Bran and contradicts Littlefinger’s story about the dagger.",
+   "kw": [
+    "Catelyn",
+    "Jaime",
+    "Bran",
+    "Rickon",
+    "Dagger",
+    "Riverrun"
+   ]
+  },
+  {
+   "ch": 2056,
+   "title": "Theon V",
+   "text": "Asha reproaches Theon for displaying what appear to be the heads of Bran and Rickon and urges him to leave. He insists on holding Winterfell and sends Reek to recruit men.",
+   "kw": [
+    "Theon",
+    "Asha",
+    "Reek",
+    "Winterfell",
+    "Ironborn",
+    "Reinforcements"
+   ]
+  },
+  {
+   "ch": 2057,
+   "title": "Sansa V",
+   "text": "As the battle nears, Sansa takes part in prayers at the sept. She then joins the women sheltering with Cersei inside the Red Keep.",
+   "kw": [
+    "Sansa",
+    "Cersei",
+    "Red Keep",
+    "Sept",
+    "Blackwater",
+    "Siege"
+   ]
+  },
+  {
+   "ch": 2058,
+   "title": "Davos III",
+   "text": "Davos sails with Stannis’s fleet into the Blackwater. The defenders ignite wildfire and raise the chain, trapping ships in the burning river.",
+   "kw": [
+    "Davos",
+    "Blackwater",
+    "Wildfire",
+    "Chain",
+    "Fleet",
+    "Stannis"
+   ]
+  },
+  {
+   "ch": 2059,
+   "title": "Tyrion XIII",
+   "text": "Tyrion watches the river battle from the walls. When Sandor refuses another sortie, Tyrion leads the defenders out himself.",
+   "kw": [
+    "Tyrion",
+    "Sandor",
+    "Blackwater",
+    "City Gate",
+    "Sortie",
+    "Wildfire"
+   ]
+  },
+  {
+   "ch": 2060,
+   "title": "Sansa VI",
+   "text": "Cersei drinks and talks openly about what may happen if the city falls. Sansa listens as the fighting continues outside the holdfast.",
+   "kw": [
+    "Sansa",
+    "Cersei",
+    "Maegor’s Holdfast",
+    "Ilyn Payne",
+    "Blackwater",
+    "Siege"
+   ]
+  },
+  {
+   "ch": 2061,
+   "title": "Tyrion XIV",
+   "text": "Tyrion fights on the wreckage choking the river. Ser Mandon Moore slashes him, and Podrick pulls him from danger.",
+   "kw": [
+    "Tyrion",
+    "Podrick",
+    "Mandon Moore",
+    "Blackwater",
+    "Wreckage",
+    "Ambush"
+   ]
+  },
+  {
+   "ch": 2062,
+   "title": "Sansa VII",
+   "text": "Sansa tries to calm those left in the holdfast after Cersei departs. She later finds Sandor in her room, and he leaves the city after she sings for him.",
+   "kw": [
+    "Sansa",
+    "Cersei",
+    "Sandor",
+    "Red Keep",
+    "Song",
+    "Blackwater"
+   ]
+  },
+  {
+   "ch": 2063,
+   "title": "Daenerys V",
+   "text": "A stranger saves Daenerys from an attempt on her life at the docks. He and his companion come with ships sent by Illyrio.",
+   "kw": [
+    "Daenerys",
+    "Arstan",
+    "Strong Belwas",
+    "Illyrio",
+    "Qarth",
+    "Docks"
+   ]
+  },
+  {
+   "ch": 2064,
+   "title": "Arya X",
+   "text": "Arya listens to Roose Bolton’s advisers and realizes she cannot rely on him to take her home. She escapes Harrenhal with Gendry and Hot Pie.",
+   "kw": [
+    "Arya",
+    "Roose Bolton",
+    "Gendry",
+    "Hot Pie",
+    "Harrenhal",
+    "Escape"
+   ]
+  },
+  {
+   "ch": 2065,
+   "title": "Sansa VIII",
+   "text": "Joffrey sets Sansa aside and agrees to marry Margaery Tyrell. Sansa hopes she is free, but Dontos tells her she still has to escape.",
+   "kw": [
+    "Sansa",
+    "Joffrey",
+    "Margaery",
+    "Dontos",
+    "Tyrells",
+    "Betrothal"
+   ]
+  },
+  {
+   "ch": 2066,
+   "title": "Theon VI",
+   "text": "Rodrik’s army surrounds Winterfell, and men from the Dreadfort attack it. The man Theon knew as Reek reveals he is Ramsay Snow and turns on the ironborn.",
+   "kw": [
+    "Theon",
+    "Rodrik Cassel",
+    "Ramsay Snow",
+    "Dreadfort",
+    "Winterfell",
+    "Siege"
+   ]
+  },
+  {
+   "ch": 2067,
+   "title": "Tyrion XV",
+   "text": "Tyrion wakes to learn Tywin has taken over as Hand and the attack on the city has failed. He tries to find out who remains loyal to him.",
+   "kw": [
+    "Tyrion",
+    "Tywin",
+    "Podrick",
+    "Blackwater",
+    "King’s Landing",
+    "Hand"
+   ]
+  },
+  {
+   "ch": 2068,
+   "title": "Jon VIII",
+   "text": "Wildlings capture Jon and Qhorin. Jon kills Qhorin in a fight and Ygritte speaks for him when he asks to join her people.",
+   "kw": [
+    "Jon",
+    "Qhorin",
+    "Ygritte",
+    "Rattleshirt",
+    "Ghost",
+    "Wildlings"
+   ]
+  },
+  {
+   "ch": 2069,
+   "title": "Bran VII",
+   "text": "Bran and his companions come out of the crypts after Winterfell burns. They find Luwin mortally wounded and leave the ruined castle in two groups.",
+   "kw": [
+    "Bran",
+    "Rickon",
+    "Luwin",
+    "Osha",
+    "Reeds",
+    "Winterfell"
+   ]
+  },
+  {
+   "ch": 3000,
+   "title": "Prologue",
+   "text": "Chett and several brothers plan to desert the Watch while it is camped at the Fist. Horn blasts interrupt them and announce the approach of the Others.",
+   "kw": [
+    "Chett",
+    "Fist",
+    "Night’s Watch",
+    "Desertion",
+    "Horns",
+    "Others"
+   ]
+  },
+  {
+   "ch": 3001,
+   "title": "Jaime I",
+   "text": "Brienne takes Jaime and Cleos downriver after Catelyn secretly frees Jaime. When men from Riverrun catch up, Brienne dislodges a rock to stop their boat.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Cleos",
+    "Catelyn",
+    "Riverrun",
+    "Boat"
+   ]
+  },
+  {
+   "ch": 3002,
+   "title": "Catelyn I",
+   "text": "Catelyn is confined to her father’s rooms for releasing Jaime. She waits for Robb and tries to understand what Hoster is saying in his delirium.",
+   "kw": [
+    "Catelyn",
+    "Hoster",
+    "Jaime",
+    "Edmure",
+    "Riverrun",
+    "Confinement"
+   ]
+  },
+  {
+   "ch": 3003,
+   "title": "Arya I",
+   "text": "Arya, Gendry and Hot Pie ride through war-damaged country after leaving Harrenhal. They look for the Trident so they can follow it toward Riverrun.",
+   "kw": [
+    "Arya",
+    "Gendry",
+    "Hot Pie",
+    "Trident",
+    "Riverlands",
+    "Horses"
+   ]
+  },
+  {
+   "ch": 3004,
+   "title": "Tyrion I",
+   "text": "Tyrion learns from Bronn how much his standing has changed since the battle. He asks Tywin for Casterly Rock, and Tywin refuses.",
+   "kw": [
+    "Tyrion",
+    "Bronn",
+    "Tywin",
+    "Casterly Rock",
+    "Blackwater",
+    "Inheritance"
+   ]
+  },
+  {
+   "ch": 3005,
+   "title": "Davos I",
+   "text": "Davos survives the battle and washes up on a bare rock in Blackwater Bay. After days with little food and water, he signals a passing ship.",
+   "kw": [
+    "Davos",
+    "Blackwater Bay",
+    "Merling King",
+    "Ship",
+    "Rescue",
+    "Survival"
+   ]
+  },
+  {
+   "ch": 3006,
+   "title": "Sansa I",
+   "text": "Margaery invites Sansa to dine with her and Olenna. They ask her about Joffrey, and Sansa tells them how he treats her.",
+   "kw": [
+    "Sansa",
+    "Margaery",
+    "Olenna",
+    "Joffrey",
+    "Tyrells",
+    "Supper"
+   ]
+  },
+  {
+   "ch": 3007,
+   "title": "Jon I",
+   "text": "Rattleshirt brings Jon to Mance Rayder’s camp. Jon explains why he wants to join the free folk, and Mance takes him into the host.",
+   "kw": [
+    "Jon",
+    "Rattleshirt",
+    "Ygritte",
+    "Mance Rayder",
+    "Milkwater",
+    "Free Folk"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "Daenerys I",
+   "text": "Daenerys sails from Qarth aboard Illyrio’s ships. Jorah urges her to change course for Astapor and acquire a force of Unsullied.",
+   "kw": [
+    "Daenerys",
+    "Jorah",
+    "Dragons",
+    "Illyrio",
+    "Astapor",
+    "Unsullied"
+   ]
+  },
+  {
+   "ch": 3009,
+   "title": "Bran I",
+   "text": "Bran hunts as Summer in a dream while his companions struggle to find enough to eat. Jojen warns him against spending too long inside the wolf.",
+   "kw": [
+    "Bran",
+    "Summer",
+    "Jojen",
+    "Meera",
+    "Hodor",
+    "Wolfswood"
+   ]
+  },
+  {
+   "ch": 3010,
+   "title": "Davos II",
+   "text": "Davos returns to Dragonstone and learns from Salladhor what happened after the battle. Axell Florent arrests him when he goes to the castle intending to kill Melisandre.",
+   "kw": [
+    "Davos",
+    "Salladhor",
+    "Axell Florent",
+    "Melisandre",
+    "Dragonstone",
+    "Arrest"
+   ]
+  },
+  {
+   "ch": 3011,
+   "title": "Jaime II",
+   "text": "Jaime, Brienne and Cleos stop at the Inn of the Kneeling Man. They seek a way south that will let them avoid both the fighting and the men still pursuing them.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Cleos",
+    "Kneeling Man",
+    "Trident",
+    "Inn"
+   ]
+  },
+  {
+   "ch": 3012,
+   "title": "Tyrion II",
+   "text": "Tyrion asks Varys to arrange a private meeting with Shae. When they meet, Tyrion considers sending her away for safety, but she wants to stay.",
+   "kw": [
+    "Tyrion",
+    "Varys",
+    "Shae",
+    "Tywin",
+    "King’s Landing",
+    "Secret Passage"
+   ]
+  },
+  {
+   "ch": 3013,
+   "title": "Arya II",
+   "text": "Three armed men find Arya and her companions and take them to an inn. There, Harwin recognizes Arya as Ned Stark’s daughter.",
+   "kw": [
+    "Arya",
+    "Gendry",
+    "Hot Pie",
+    "Harwin",
+    "Anguy",
+    "Kneeling Man"
+   ]
+  },
+  {
+   "ch": 3014,
+   "title": "Catelyn II",
+   "text": "Robb returns to Riverrun and forgives Catelyn for releasing Jaime. He introduces Jeyne Westerling as his wife, putting his alliance with the Freys in jeopardy.",
+   "kw": [
+    "Robb",
+    "Catelyn",
+    "Jeyne Westerling",
+    "Walder Frey",
+    "Riverrun",
+    "Marriage"
+   ]
+  },
+  {
+   "ch": 3015,
+   "title": "Jon II",
+   "text": "Jon and Mance see the remains of the Watch’s camp at the Fist. Mance sends Jon and Ygritte with a band meant to cross the Wall.",
+   "kw": [
+    "Jon",
+    "Ygritte",
+    "Mance",
+    "Tormund",
+    "Styr",
+    "Fist"
+   ]
+  },
+  {
+   "ch": 3016,
+   "title": "Sansa II",
+   "text": "As Sansa is fitted for a new gown, she considers the Tyrells’ plan to marry her to Willas. Dontos warns her against trusting the Tyrells.",
+   "kw": [
+    "Sansa",
+    "Cersei",
+    "Margaery",
+    "Willas Tyrell",
+    "Dontos",
+    "Gown"
+   ]
+  },
+  {
+   "ch": 3017,
+   "title": "Arya III",
+   "text": "Hot Pie stays behind at the inn as Arya and Gendry travel with the outlaws. Arya learns that Harwin means to take her to Beric Dondarrion before any reunion with her family.",
+   "kw": [
+    "Arya",
+    "Gendry",
+    "Hot Pie",
+    "Harwin",
+    "Beric Dondarrion",
+    "Outlaws"
+   ]
+  },
+  {
+   "ch": 3018,
+   "title": "Samwell I",
+   "text": "The survivors flee the Fist through deep snow. When an Other attacks, Sam kills it with the dragonglass dagger Jon gave him.",
+   "kw": [
+    "Samwell",
+    "Grenn",
+    "Small Paul",
+    "Other",
+    "Dragonglass",
+    "Snow"
+   ]
+  },
+  {
+   "ch": 3019,
+   "title": "Tyrion III",
+   "text": "The small council considers how to consolidate the crown’s gains after the Blackwater. Tywin decides that marrying Tyrion to Sansa will help the Lannisters claim the North.",
+   "kw": [
+    "Tyrion",
+    "Tywin",
+    "Sansa",
+    "Small Council",
+    "Blackwater",
+    "North"
+   ]
+  },
+  {
+   "ch": 3020,
+   "title": "Catelyn III",
+   "text": "Robb learns that Rickard Karstark has killed two young prisoners. He executes Karstark himself, risking the loss of the man’s remaining soldiers.",
+   "kw": [
+    "Robb",
+    "Catelyn",
+    "Rickard Karstark",
+    "Riverrun",
+    "Prisoners",
+    "Execution"
+   ]
+  },
+  {
+   "ch": 3021,
+   "title": "Jaime III",
+   "text": "Archers kill Cleos during the journey, and Jaime later seizes a chance to fight Brienne. The Bloody Mummers capture them, and Zollo brings down his blade on Jaime’s sword hand.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Cleos",
+    "Vargo Hoat",
+    "Bloody Mummers",
+    "Sword Hand"
+   ]
+  },
+  {
+   "ch": 3022,
+   "title": "Arya IV",
+   "text": "Arya’s escorts seek word of Beric while traveling through the Riverlands. At Acorn Hall, Lady Smallwood gives Arya a bath and clean clothes.",
+   "kw": [
+    "Arya",
+    "Beric",
+    "Harwin",
+    "Gendry",
+    "Lady Smallwood",
+    "Acorn Hall"
+   ]
+  },
+  {
+   "ch": 3023,
+   "title": "Daenerys II",
+   "text": "Daenerys meets a slave trader in Astapor who demonstrates the training of the Unsullied. She listens to his insults while pretending she needs everything translated.",
+   "kw": [
+    "Daenerys",
+    "Kraznys",
+    "Missandei",
+    "Astapor",
+    "Unsullied",
+    "Valyrian"
+   ]
+  },
+  {
+   "ch": 3024,
+   "title": "Bran II",
+   "text": "Bran’s company shelters with a man from the mountain clans who leaves them food. Meera tells Bran a story about a mystery knight at the tourney at Harrenhal.",
+   "kw": [
+    "Bran",
+    "Meera",
+    "Jojen",
+    "Hodor",
+    "Liddle",
+    "Harrenhal"
+   ]
+  },
+  {
+   "ch": 3025,
+   "title": "Davos III",
+   "text": "Davos recovers from illness in a dungeon beneath Dragonstone. Alester Florent is jailed with him after attempting to negotiate with the Lannisters.",
+   "kw": [
+    "Davos",
+    "Alester Florent",
+    "Stannis",
+    "Maester Pylos",
+    "Dragonstone",
+    "Dungeon"
+   ]
+  },
+  {
+   "ch": 3026,
+   "title": "Jon III",
+   "text": "Jon sends Ghost away before the wildlings attempt to scale the Wall. In a cave, he and Ygritte become lovers.",
+   "kw": [
+    "Jon",
+    "Ygritte",
+    "Ghost",
+    "Styr",
+    "Jarl",
+    "Greyguard"
+   ]
+  },
+  {
+   "ch": 3027,
+   "title": "Daenerys III",
+   "text": "Daenerys offers Drogon as payment for the Unsullied. Once they are under her command, she turns them against the masters and frees them.",
+   "kw": [
+    "Daenerys",
+    "Drogon",
+    "Missandei",
+    "Kraznys",
+    "Unsullied",
+    "Astapor"
+   ]
+  },
+  {
+   "ch": 3028,
+   "title": "Sansa III",
+   "text": "Sansa puts on the gown Cersei had made for her and learns she must marry Tyrion that day. Tyrion tells her he will wait for her consent before consummating the marriage.",
+   "kw": [
+    "Sansa",
+    "Tyrion",
+    "Cersei",
+    "Wedding",
+    "Gown",
+    "Red Keep"
+   ]
+  },
+  {
+   "ch": 3029,
+   "title": "Arya V",
+   "text": "Arya and the outlaws stop in Stoney Sept and find men caged in the square. A rider later brings in Sandor Clegane as a captive.",
+   "kw": [
+    "Arya",
+    "Harwin",
+    "Gendry",
+    "Sandor",
+    "Stoney Sept",
+    "Cages"
+   ]
+  },
+  {
+   "ch": 3030,
+   "title": "Jon IV",
+   "text": "Jarl falls and dies as the wildlings climb the Wall. Those who reach the top lower ladders for the rest, and Jon sees the lands where the raiders intend to strike.",
+   "kw": [
+    "Jon",
+    "Ygritte",
+    "Jarl",
+    "Styr",
+    "Wall",
+    "Ladders"
+   ]
+  },
+  {
+   "ch": 3031,
+   "title": "Jaime IV",
+   "text": "Jaime grows feverish on the way to Harrenhal and helps deter his captors from assaulting Brienne. At the castle, Qyburn treats the wound where Jaime lost his hand.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Qyburn",
+    "Vargo Hoat",
+    "Harrenhal",
+    "Wound"
+   ]
+  },
+  {
+   "ch": 3032,
+   "title": "Tyrion IV",
+   "text": "A singer threatens to expose Tyrion’s relationship with Shae unless Tyrion gets him into the wedding competition. Tyrion tells Bronn to kill him.",
+   "kw": [
+    "Tyrion",
+    "Shae",
+    "Bronn",
+    "Symon Silvertongue",
+    "Singer",
+    "Blackmail"
+   ]
+  },
+  {
+   "ch": 3033,
+   "title": "Samwell II",
+   "text": "The survivors shelter at Craster’s Keep, where a fight over food ends with Craster and Jeor Mormont dead. Sam flees with Gilly and her newborn.",
+   "kw": [
+    "Samwell",
+    "Jeor",
+    "Craster",
+    "Gilly",
+    "Mutiny",
+    "Craster’s Keep"
+   ]
+  },
+  {
+   "ch": 3034,
+   "title": "Arya VI",
+   "text": "At the brotherhood’s hideout, Beric hears accusations against Sandor. He agrees to settle the charges by facing Sandor in a trial by combat.",
+   "kw": [
+    "Arya",
+    "Sandor",
+    "Beric",
+    "Thoros",
+    "Brotherhood",
+    "Trial by Combat"
+   ]
+  },
+  {
+   "ch": 3035,
+   "title": "Catelyn IV",
+   "text": "Hoster Tully is laid to rest at Riverrun. Frey envoys offer to repair the alliance if Edmure marries Roslin and Robb makes amends to Walder.",
+   "kw": [
+    "Catelyn",
+    "Hoster",
+    "Edmure",
+    "Robb",
+    "Roslin Frey",
+    "Funeral"
+   ]
+  },
+  {
+   "ch": 3036,
+   "title": "Davos IV",
+   "text": "Stannis hears Axell Florent’s proposal to punish Claw Isle, and Davos speaks against it. Stannis chooses Davos as his Hand.",
+   "kw": [
+    "Davos",
+    "Stannis",
+    "Axell Florent",
+    "Claw Isle",
+    "Hand",
+    "Dragonstone"
+   ]
+  },
+  {
+   "ch": 3037,
+   "title": "Jaime V",
+   "text": "In the Harrenhal baths, Jaime tells Brienne that Aerys meant to burn King’s Landing with wildfire. He explains how that order led him to kill the king.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Aerys",
+    "Wildfire",
+    "Harrenhal",
+    "Kingslayer"
+   ]
+  },
+  {
+   "ch": 3038,
+   "title": "Tyrion V",
+   "text": "Tyrion rides out to meet the Dornish party and finds Oberyn leading it in Doran’s place. Oberyn makes clear that he wants justice for his sister Elia.",
+   "kw": [
+    "Tyrion",
+    "Oberyn",
+    "Doran",
+    "Elia",
+    "Dorne",
+    "King’s Landing"
+   ]
+  },
+  {
+   "ch": 3039,
+   "title": "Arya VII",
+   "text": "Sandor strikes Beric down in the trial, but Thoros restores Beric to life. The brotherhood lets Sandor go, and Arya is angry that he has escaped judgment.",
+   "kw": [
+    "Arya",
+    "Beric",
+    "Thoros",
+    "Sandor",
+    "Brotherhood",
+    "Trial by Combat"
+   ]
+  },
+  {
+   "ch": 3040,
+   "title": "Bran III",
+   "text": "Bran and his companions shelter in the tower at Queenscrown during a storm. Bran enters Summer as trouble breaks out among the riders below.",
+   "kw": [
+    "Bran",
+    "Hodor",
+    "Summer",
+    "Meera",
+    "Jojen",
+    "Queenscrown"
+   ]
+  },
+  {
+   "ch": 3041,
+   "title": "Jon V",
+   "text": "Styr orders Jon to kill a captive to prove his loyalty. Jon refuses and escapes the raiders when a direwolf attacks.",
+   "kw": [
+    "Jon",
+    "Ygritte",
+    "Styr",
+    "Summer",
+    "Queenscrown",
+    "Escape"
+   ]
+  },
+  {
+   "ch": 3042,
+   "title": "Daenerys IV",
+   "text": "Outside Yunkai, Daenerys bargains with the city and the sellswords in its pay. Daario defects to her, and her forces defeat the Yunkish army.",
+   "kw": [
+    "Daenerys",
+    "Daario",
+    "Stormcrows",
+    "Second Sons",
+    "Yunkai",
+    "Unsullied"
+   ]
+  },
+  {
+   "ch": 3043,
+   "title": "Arya VIII",
+   "text": "Gendry chooses to stay with Beric’s outlaws, and Arya runs away from them. Sandor catches her before she can get far.",
+   "kw": [
+    "Arya",
+    "Gendry",
+    "Beric",
+    "Sandor",
+    "Brotherhood",
+    "Capture"
+   ]
+  },
+  {
+   "ch": 3044,
+   "title": "Jaime VI",
+   "text": "Jaime leaves Harrenhal but turns back after a dream and a warning about Brienne’s fate. He jumps into a bear pit to help her escape.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Vargo Hoat",
+    "Harrenhal",
+    "Bear Pit",
+    "Rescue"
+   ]
+  },
+  {
+   "ch": 3045,
+   "title": "Catelyn V",
+   "text": "Catelyn travels with Robb toward the Twins as weather and news from the North weigh on them. Robb settles his succession despite Catelyn’s objections to his preferred heir.",
+   "kw": [
+    "Catelyn",
+    "Robb",
+    "Twins",
+    "Succession",
+    "North",
+    "Will"
+   ]
+  },
+  {
+   "ch": 3046,
+   "title": "Samwell III",
+   "text": "Sam and Gilly shelter in an abandoned village, where the dead rise against them. Ravens descend on the attackers, and a cloaked rider offers to lead them away.",
+   "kw": [
+    "Samwell",
+    "Gilly",
+    "Coldhands",
+    "Wights",
+    "Ravens",
+    "Whitetree"
+   ]
+  },
+  {
+   "ch": 3047,
+   "title": "Arya IX",
+   "text": "Sandor takes Arya across the swollen Trident. She learns that he means to deliver her to her family at the Twins and collect a ransom.",
+   "kw": [
+    "Arya",
+    "Sandor",
+    "Trident",
+    "Twins",
+    "Ransom",
+    "Ferry"
+   ]
+  },
+  {
+   "ch": 3048,
+   "title": "Jon VI",
+   "text": "Jon warns Mole’s Town and reaches Castle Black wounded. He reports the wildling raiders’ approach and learns how thinly the Watch is spread.",
+   "kw": [
+    "Jon",
+    "Castle Black",
+    "Mole’s Town",
+    "Wildlings",
+    "Night’s Watch",
+    "Warning"
+   ]
+  },
+  {
+   "ch": 3049,
+   "title": "Catelyn VI",
+   "text": "Robb’s party arrives at the Twins and asks for food and drink to secure guest right. Robb apologizes to Walder’s family, and Edmure meets Roslin.",
+   "kw": [
+    "Robb",
+    "Catelyn",
+    "Edmure",
+    "Roslin",
+    "Walder Frey",
+    "Guest Right"
+   ]
+  },
+  {
+   "ch": 3050,
+   "title": "Arya X",
+   "text": "Arya and Sandor approach the Twins disguised as farmers bringing food. Arya realizes she is close to her mother and brother as the wedding celebrations continue.",
+   "kw": [
+    "Arya",
+    "Sandor",
+    "Twins",
+    "Wedding",
+    "Wagon",
+    "Frey Guards"
+   ]
+  },
+  {
+   "ch": 3051,
+   "title": "Catelyn VII",
+   "text": "The Freys and their allies attack Robb and his followers during the wedding feast. Roose Bolton kills Robb, and Catelyn is killed after taking a hostage.",
+   "kw": [
+    "Catelyn",
+    "Robb",
+    "Roose Bolton",
+    "Twins",
+    "Frey",
+    "Wedding Feast"
+   ]
+  },
+  {
+   "ch": 3052,
+   "title": "Arya XI",
+   "text": "Arya sees mounted men attacking the Stark camps outside the Twins. Sandor strikes her with the flat of his axe to stop her rushing into the slaughter.",
+   "kw": [
+    "Arya",
+    "Sandor",
+    "Twins",
+    "Stark Camp",
+    "Riders",
+    "Axe"
+   ]
+  },
+  {
+   "ch": 3053,
+   "title": "Tyrion VI",
+   "text": "Tyrion and Sansa struggle through a tense marriage while Tywin weighs the crown’s alliances. Tywin discusses the Martells’ demands and tells Tyrion that Arya has been seen alive.",
+   "kw": [
+    "Tyrion",
+    "Sansa",
+    "Tywin",
+    "Arya",
+    "Martells",
+    "Gregor Clegane"
+   ]
+  },
+  {
+   "ch": 3054,
+   "title": "Davos V",
+   "text": "Davos hears what happened at the Twins. Melisandre presses Stannis to sacrifice Edric Storm, and Davos learns of the Watch’s appeal for help.",
+   "kw": [
+    "Davos",
+    "Stannis",
+    "Melisandre",
+    "Edric Storm",
+    "Red Wedding",
+    "Night’s Watch"
+   ]
+  },
+  {
+   "ch": 3055,
+   "title": "Jon VII",
+   "text": "Jon helps defend Castle Black when Styr’s raiders attack from the south. After the fighting, Jon finds Ygritte mortally wounded.",
+   "kw": [
+    "Jon",
+    "Ygritte",
+    "Styr",
+    "Castle Black",
+    "Raids",
+    "Night’s Watch"
+   ]
+  },
+  {
+   "ch": 3056,
+   "title": "Bran IV",
+   "text": "At the Nightfort, Bran meets Sam and Gilly after they emerge from a well. Sam opens a hidden gate beneath the Wall for Bran’s party.",
+   "kw": [
+    "Bran",
+    "Samwell",
+    "Gilly",
+    "Black Gate",
+    "Nightfort",
+    "Wall"
+   ]
+  },
+  {
+   "ch": 3057,
+   "title": "Daenerys V",
+   "text": "Daenerys looks for a way through Meereen’s defenses. Arstan reveals who he is after saving her from an attacker and tells her that Jorah once spied on her for the crown.",
+   "kw": [
+    "Daenerys",
+    "Belwas",
+    "Arstan",
+    "Jorah",
+    "Meereen",
+    "Sewers"
+   ]
+  },
+  {
+   "ch": 3058,
+   "title": "Tyrion VII",
+   "text": "Tyrion tries to shield Sansa from the worst accounts of the killings at the Twins. He meets Shae in secret as the court gets ready for Joffrey’s wedding.",
+   "kw": [
+    "Tyrion",
+    "Sansa",
+    "Shae",
+    "Red Wedding",
+    "Dragon Skulls",
+    "Royal Wedding"
+   ]
+  },
+  {
+   "ch": 3059,
+   "title": "Sansa IV",
+   "text": "Sansa attends the royal wedding celebrations with Tyrion after hearing what happened to her family at the Twins. Joffrey destroys Tyrion’s wedding gift with his new sword.",
+   "kw": [
+    "Sansa",
+    "Tyrion",
+    "Joffrey",
+    "Margaery",
+    "Royal Wedding",
+    "Valyrian Steel"
+   ]
+  },
+  {
+   "ch": 3060,
+   "title": "Tyrion VIII",
+   "text": "Joffrey humiliates Tyrion and orders him to serve as cupbearer during the feast. The king collapses and dies, and Cersei accuses Tyrion of poisoning him.",
+   "kw": [
+    "Tyrion",
+    "Joffrey",
+    "Cersei",
+    "Margaery",
+    "Wine",
+    "Royal Wedding"
+   ]
+  },
+  {
+   "ch": 3061,
+   "title": "Sansa V",
+   "text": "Dontos helps Sansa escape to a waiting ship, where Littlefinger has him killed. Littlefinger tells Sansa her hairnet carried the poison used at the feast.",
+   "kw": [
+    "Sansa",
+    "Dontos",
+    "Littlefinger",
+    "Hairnet",
+    "Ship",
+    "Poison"
+   ]
+  },
+  {
+   "ch": 3062,
+   "title": "Jaime VII",
+   "text": "Jaime reaches King’s Landing after Joffrey’s death and goes to see Cersei. He also faces Tywin, who wants him to give up the Kingsguard and inherit Casterly Rock.",
+   "kw": [
+    "Jaime",
+    "Cersei",
+    "Tywin",
+    "Joffrey",
+    "King’s Landing",
+    "Kingsguard"
+   ]
+  },
+  {
+   "ch": 3063,
+   "title": "Davos VI",
+   "text": "Davos secretly sends Edric away from Dragonstone. He then reads Stannis the Night’s Watch’s appeal for aid.",
+   "kw": [
+    "Davos",
+    "Edric Storm",
+    "Stannis",
+    "Melisandre",
+    "Dragonstone",
+    "Night’s Watch"
+   ]
+  },
+  {
+   "ch": 3064,
+   "title": "Jon VIII",
+   "text": "Mance’s host attacks the Wall from the north. Donal Noye goes down to defend the gate and leaves Jon in command above.",
+   "kw": [
+    "Jon",
+    "Donal Noye",
+    "Mance",
+    "Castle Black",
+    "Wall",
+    "Gate"
+   ]
+  },
+  {
+   "ch": 3065,
+   "title": "Arya XII",
+   "text": "Sandor decides to take Arya to the Vale after the killings at the Twins. In a wolf dream, Arya pulls her mother’s body from the river.",
+   "kw": [
+    "Arya",
+    "Sandor",
+    "Catelyn",
+    "Nymeria",
+    "Trident",
+    "Vale"
+   ]
+  },
+  {
+   "ch": 3066,
+   "title": "Tyrion IX",
+   "text": "Tyrion prepares to face charges of murdering Joffrey. Bronn refuses to fight for him, and the court begins hearing witnesses.",
+   "kw": [
+    "Tyrion",
+    "Bronn",
+    "Cersei",
+    "Kevan",
+    "Trial",
+    "Red Keep"
+   ]
+  },
+  {
+   "ch": 3067,
+   "title": "Jaime VIII",
+   "text": "Jaime takes up his duties as Lord Commander and considers the Kingsguard’s record. He questions Loras about Renly’s death and urges him to speak to Brienne.",
+   "kw": [
+    "Jaime",
+    "Loras",
+    "Brienne",
+    "Renly",
+    "White Book",
+    "Kingsguard"
+   ]
+  },
+  {
+   "ch": 3068,
+   "title": "Sansa VI",
+   "text": "Littlefinger brings Sansa to his family home in the Vale and gives her the name Alayne Stone. Lysa arrives to marry him and presses Sansa about her intentions.",
+   "kw": [
+    "Sansa",
+    "Littlefinger",
+    "Lysa",
+    "Alayne Stone",
+    "Vale",
+    "Marriage"
+   ]
+  },
+  {
+   "ch": 3069,
+   "title": "Jon IX",
+   "text": "The Watch destroys a covered ram attacking the main gate. Alliser Thorne and Janos Slynt accuse Jon of desertion and place him under guard.",
+   "kw": [
+    "Jon",
+    "Alliser Thorne",
+    "Janos Slynt",
+    "Rattleshirt",
+    "Wall",
+    "Arrest"
+   ]
+  },
+  {
+   "ch": 3070,
+   "title": "Tyrion X",
+   "text": "Tyrion demands trial by combat after Shae testifies against him. Oberyn fights for him and wounds Gregor, but Gregor kills him.",
+   "kw": [
+    "Tyrion",
+    "Shae",
+    "Oberyn",
+    "Gregor",
+    "Trial by Combat",
+    "Red Keep"
+   ]
+  },
+  {
+   "ch": 3071,
+   "title": "Daenerys VI",
+   "text": "After taking Meereen, Daenerys learns that a former butcher has seized power in Astapor. She sends Jorah away and decides to remain in Meereen and govern.",
+   "kw": [
+    "Daenerys",
+    "Jorah",
+    "Meereen",
+    "Astapor",
+    "Great Pyramid",
+    "Rule"
+   ]
+  },
+  {
+   "ch": 3072,
+   "title": "Jaime IX",
+   "text": "Jaime gives Brienne a Valyrian steel sword and asks her to find and protect Sansa. The crown rewards its allies and legitimizes Ramsay Snow.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Sansa",
+    "Oathkeeper",
+    "Ramsay Bolton",
+    "Tommen"
+   ]
+  },
+  {
+   "ch": 3073,
+   "title": "Jon X",
+   "text": "Janos sends Jon to treat with Mance while secretly ordering him to kill the wildling king. Stannis’s cavalry attacks before Jon can carry out the order.",
+   "kw": [
+    "Jon",
+    "Mance",
+    "Tormund",
+    "Stannis",
+    "Janos Slynt",
+    "Wall"
+   ]
+  },
+  {
+   "ch": 3074,
+   "title": "Arya XIII",
+   "text": "Arya recognizes men from Gregor’s company at the crossroads inn, and a fight leaves Sandor badly wounded. She leaves him behind and uses Jaqen’s coin to get passage to Braavos.",
+   "kw": [
+    "Arya",
+    "Sandor",
+    "Polliver",
+    "Tickler",
+    "Coin",
+    "Braavos"
+   ]
+  },
+  {
+   "ch": 3075,
+   "title": "Samwell IV",
+   "text": "Sam and Gilly reach Castle Black, where Gilly nurses two infants after Dalla’s death. Sam learns of the deadlocked election for Lord Commander.",
+   "kw": [
+    "Samwell",
+    "Gilly",
+    "Dalla",
+    "Castle Black",
+    "Night’s Watch",
+    "Election"
+   ]
+  },
+  {
+   "ch": 3076,
+   "title": "Jon XI",
+   "text": "Stannis offers to legitimize Jon and give him Winterfell. He also explains his terms for settling captured wildlings in the North.",
+   "kw": [
+    "Jon",
+    "Stannis",
+    "Melisandre",
+    "Winterfell",
+    "Wildlings",
+    "Legitimization"
+   ]
+  },
+  {
+   "ch": 3077,
+   "title": "Tyrion XI",
+   "text": "Jaime frees Tyrion and tells him the truth about Tysha. Tyrion finds Shae and Tywin in the Hand’s chambers, kills them, and flees with Varys’s help.",
+   "kw": [
+    "Tyrion",
+    "Jaime",
+    "Tysha",
+    "Shae",
+    "Tywin",
+    "Varys"
+   ]
+  },
+  {
+   "ch": 3078,
+   "title": "Samwell V",
+   "text": "Stannis pressures the Watch to settle its election. Sam separately approaches two rival candidates and tries to persuade them to support Jon.",
+   "kw": [
+    "Samwell",
+    "Stannis",
+    "Jon",
+    "Denys Mallister",
+    "Cotter Pyke",
+    "Election"
+   ]
+  },
+  {
+   "ch": 3079,
+   "title": "Jon XII",
+   "text": "Jon weighs Stannis’s offer until his reunion with Ghost helps him decide to remain with the Watch. The brothers elect him Lord Commander.",
+   "kw": [
+    "Jon",
+    "Ghost",
+    "Samwell",
+    "Stannis",
+    "Castle Black",
+    "Lord Commander"
+   ]
+  },
+  {
+   "ch": 3080,
+   "title": "Sansa VII",
+   "text": "At the Eyrie, Lysa threatens Sansa after seeing Littlefinger kiss her. Lysa admits to poisoning Jon Arryn at Littlefinger’s urging, and Littlefinger pushes her through the Moon Door.",
+   "kw": [
+    "Sansa",
+    "Lysa",
+    "Littlefinger",
+    "Jon Arryn",
+    "Eyrie",
+    "Moon Door"
+   ]
+  },
+  {
+   "ch": 3081,
+   "title": "Epilogue",
+   "text": "The brotherhood catches Merrett Frey when he comes to pay a ransom. Catelyn appears despite her death at the wedding and silently identifies him before the outlaws hang him.",
+   "kw": [
+    "Merrett Frey",
+    "Catelyn",
+    "Brotherhood",
+    "Thoros",
+    "Red Wedding",
+    "Ransom"
+   ]
+  },
+  {
+   "ch": 4000,
+   "title": "Prologue",
+   "text": "In Oldtown, a Citadel novice named Pate steals a key for a stranger who has offered him a gold coin. He collapses after handing it over.",
+   "kw": [
+    "Pate",
+    "Citadel",
+    "Oldtown",
+    "Key",
+    "Coin",
+    "Alchemist"
+   ]
+  },
+  {
+   "ch": 4001,
+   "title": "The Prophet",
+   "text": "Aeron Greyjoy receives word that Balon is dead and Euron has returned to claim the Seastone Chair. He calls a kingsmoot to settle the succession.",
+   "kw": [
+    "Aeron",
+    "Balon",
+    "Euron",
+    "Great Wyk",
+    "Drowned God",
+    "Kingsmoot"
+   ]
+  },
+  {
+   "ch": 4002,
+   "title": "The Captain of Guards",
+   "text": "Obara Sand demands vengeance for Oberyn, and her sisters bring their own proposals to Doran. The prince orders Areo Hotah to take the Sand Snakes into custody.",
+   "kw": [
+    "Doran",
+    "Areo Hotah",
+    "Obara",
+    "Water Gardens",
+    "Sand Snakes",
+    "Dorne"
+   ]
+  },
+  {
+   "ch": 4003,
+   "title": "Cersei I",
+   "text": "Cersei finds Tywin dead and discovers Shae’s body in his bed. She orders a search for Tyrion and turns to Qyburn for help.",
+   "kw": [
+    "Cersei",
+    "Tywin",
+    "Shae",
+    "Tyrion",
+    "Qyburn",
+    "Tower of the Hand"
+   ]
+  },
+  {
+   "ch": 4004,
+   "title": "Brienne I",
+   "text": "Brienne leaves the capital searching for Sansa and asks travelers what they have seen. She shares a camp with two hedge knights and continues toward Duskendale.",
+   "kw": [
+    "Brienne",
+    "Sansa",
+    "Duskendale",
+    "Rosby",
+    "Hedge Knights",
+    "Search"
+   ]
+  },
+  {
+   "ch": 4005,
+   "title": "Samwell I",
+   "text": "Jon sends Sam to Oldtown to train as a maester, with Aemon, Gilly, and a baby accompanying him. Sam protests but takes ship as ordered.",
+   "kw": [
+    "Samwell",
+    "Jon",
+    "Aemon",
+    "Gilly",
+    "Oldtown",
+    "Castle Black"
+   ]
+  },
+  {
+   "ch": 4006,
+   "title": "Arya I",
+   "text": "Arya arrives in Braavos and follows Jaqen’s directions to the House of Black and White. A priest there challenges the name she gives and allows her to stay.",
+   "kw": [
+    "Arya",
+    "Braavos",
+    "House of Black and White",
+    "Kindly Man",
+    "Coin",
+    "Temple"
+   ]
+  },
+  {
+   "ch": 4007,
+   "title": "Cersei II",
+   "text": "At Tywin’s funeral, Cersei considers who can help her rule through Tommen. Kevan refuses to act as Hand unless she gives him the regency.",
+   "kw": [
+    "Cersei",
+    "Kevan",
+    "Tommen",
+    "Tywin",
+    "Funeral",
+    "Regency"
+   ]
+  },
+  {
+   "ch": 4008,
+   "title": "Jaime I",
+   "text": "Jaime stands vigil over his father and thinks about his part in Tyrion’s escape. Cersei wants him to serve as Hand, but he refuses to leave the Kingsguard.",
+   "kw": [
+    "Jaime",
+    "Cersei",
+    "Tyrion",
+    "Tywin",
+    "Funeral",
+    "Kingsguard"
+   ]
+  },
+  {
+   "ch": 4009,
+   "title": "Brienne II",
+   "text": "In Duskendale, Brienne hears of a girl traveling with a fool and takes it for a lead. Podrick catches up with her and asks to join her search.",
+   "kw": [
+    "Brienne",
+    "Podrick",
+    "Sansa",
+    "Duskendale",
+    "Fool",
+    "Shield"
+   ]
+  },
+  {
+   "ch": 4010,
+   "title": "Sansa I",
+   "text": "Marillion confesses to pushing Lysa, and Littlefinger uses him to answer questions from the Vale lords. Sansa backs Littlefinger’s account while keeping her own identity hidden.",
+   "kw": [
+    "Sansa",
+    "Littlefinger",
+    "Marillion",
+    "Lysa",
+    "Eyrie",
+    "Vale Lords"
+   ]
+  },
+  {
+   "ch": 4011,
+   "title": "The Kraken's Daughter",
+   "text": "Asha seeks allies at Ten Towers before the kingsmoot. Her uncle Rodrik offers her a safer future at his castle if she gives up the contest, but she decides to press her claim.",
+   "kw": [
+    "Asha",
+    "Rodrik Harlaw",
+    "Ten Towers",
+    "Kingsmoot",
+    "Ironborn",
+    "Succession"
+   ]
+  },
+  {
+   "ch": 4012,
+   "title": "Cersei III",
+   "text": "Tommen marries Margaery, drawing the Tyrells closer to the crown. After the wedding, Cersei has the Tower of the Hand burned with wildfire.",
+   "kw": [
+    "Cersei",
+    "Tommen",
+    "Margaery",
+    "Jaime",
+    "Wildfire",
+    "Tower of the Hand"
+   ]
+  },
+  {
+   "ch": 4013,
+   "title": "The Soiled Knight",
+   "text": "Arys Oakheart meets Arianne in secret in Sunspear. She persuades him to help her crown Myrcella under Dornish inheritance law.",
+   "kw": [
+    "Arys",
+    "Arianne",
+    "Myrcella",
+    "Sunspear",
+    "Dorne",
+    "Succession"
+   ]
+  },
+  {
+   "ch": 4014,
+   "title": "Brienne III",
+   "text": "Brienne and Podrick reach Maidenpool, where Randyll Tarly warns Brienne away from her search. Nimble Dick offers to lead them to the fool she is seeking.",
+   "kw": [
+    "Brienne",
+    "Podrick",
+    "Randyll Tarly",
+    "Nimble Dick",
+    "Maidenpool",
+    "Fool"
+   ]
+  },
+  {
+   "ch": 4015,
+   "title": "Samwell II",
+   "text": "The voyage to Braavos is hard on Aemon and Gilly. Sam learns that Jon exchanged the babies before they sailed and that Gilly has been separated from her own son.",
+   "kw": [
+    "Samwell",
+    "Gilly",
+    "Aemon",
+    "Babies",
+    "Blackbird",
+    "Braavos"
+   ]
+  },
+  {
+   "ch": 4016,
+   "title": "Jaime II",
+   "text": "Jaime speaks with Kevan as the Lannisters prepare to carry Tywin’s body home. Kevan’s account of Lancel gives Jaime more reason to doubt Cersei.",
+   "kw": [
+    "Jaime",
+    "Kevan",
+    "Lancel",
+    "Cersei",
+    "Tywin",
+    "Kingsguard"
+   ]
+  },
+  {
+   "ch": 4017,
+   "title": "Cersei IV",
+   "text": "Cersei convenes the council she has chosen to govern for Tommen. She advances a plan to have Jon Snow removed from command by using a man sent to the Wall.",
+   "kw": [
+    "Cersei",
+    "Qyburn",
+    "Small Council",
+    "Jon Snow",
+    "Wall",
+    "Tommen"
+   ]
+  },
+  {
+   "ch": 4018,
+   "title": "The Iron Captain",
+   "text": "Victarion sails to the kingsmoot and finds Euron already there. Aeron backs him, and several captains pledge to support his claim.",
+   "kw": [
+    "Victarion",
+    "Aeron",
+    "Euron",
+    "Old Wyk",
+    "Iron Fleet",
+    "Kingsmoot"
+   ]
+  },
+  {
+   "ch": 4019,
+   "title": "The Drowned Man",
+   "text": "At the kingsmoot, Asha offers peace and Victarion promises conquest. Euron presents a horn said to bind dragons and wins the crown with a promise of greater spoils.",
+   "kw": [
+    "Aeron",
+    "Asha",
+    "Victarion",
+    "Euron",
+    "Dragon Horn",
+    "Kingsmoot"
+   ]
+  },
+  {
+   "ch": 4020,
+   "title": "Brienne IV",
+   "text": "Nimble Dick leads Brienne and Podrick to the ruins of the Whispers, where three former Bloody Mummers ambush them. Dick is killed, and Brienne defeats the attackers.",
+   "kw": [
+    "Brienne",
+    "Podrick",
+    "Nimble Dick",
+    "Whispers",
+    "Bloody Mummers",
+    "Crackclaw Point"
+   ]
+  },
+  {
+   "ch": 4021,
+   "title": "The Queenmaker",
+   "text": "Arianne tries to take Myrcella across the desert and proclaim her queen. Areo Hotah intercepts them, kills Arys, and fails to stop Darkstar from wounding Myrcella and escaping.",
+   "kw": [
+    "Arianne",
+    "Myrcella",
+    "Arys",
+    "Areo Hotah",
+    "Darkstar",
+    "Greenblood"
+   ]
+  },
+  {
+   "ch": 4022,
+   "title": "Arya II",
+   "text": "The kindly man tells Arya how the Faceless Men began and tests whether she can give up her former life. She discards her possessions but hides Needle instead of throwing it away.",
+   "kw": [
+    "Arya",
+    "Needle",
+    "Kindly Man",
+    "Faceless Men",
+    "Braavos",
+    "Temple"
+   ]
+  },
+  {
+   "ch": 4023,
+   "title": "Alayne I",
+   "text": "The Lords Declarant confront Littlefinger over the guardianship of Robert Arryn. After a dispute during the meeting, he negotiates a year to govern the Vale.",
+   "kw": [
+    "Sansa",
+    "Littlefinger",
+    "Robert Arryn",
+    "Lords Declarant",
+    "Eyrie",
+    "Lyn Corbray"
+   ]
+  },
+  {
+   "ch": 4024,
+   "title": "Cersei V",
+   "text": "Cersei seeks the High Septon’s blessing for Tommen and relief from the crown’s debt to the Faith. In return she agrees to restore the Faith’s armed orders.",
+   "kw": [
+    "Cersei",
+    "Tommen",
+    "High Septon",
+    "Faith Militant",
+    "Debt",
+    "Great Sept"
+   ]
+  },
+  {
+   "ch": 4025,
+   "title": "Brienne V",
+   "text": "Brienne continues her search with Podrick and Hyle Hunt. Septon Meribald guides them through the Riverlands and tells them how war turns common soldiers into outlaws.",
+   "kw": [
+    "Brienne",
+    "Podrick",
+    "Hyle Hunt",
+    "Meribald",
+    "Riverlands",
+    "Broken Men"
+   ]
+  },
+  {
+   "ch": 4026,
+   "title": "Samwell III",
+   "text": "Stranded in Braavos, Sam struggles to pay for Aemon’s care while Dareon abandons his duties. A sailor from the Cinnamon Wind brings news of dragons and offers help with passage.",
+   "kw": [
+    "Samwell",
+    "Aemon",
+    "Dareon",
+    "Xhondo",
+    "Braavos",
+    "Cinnamon Wind"
+   ]
+  },
+  {
+   "ch": 4027,
+   "title": "Jaime III",
+   "text": "Cersei sends Jaime to settle the siege of Riverrun. On the way through the Riverlands, he starts retraining with his left hand with Ilyn Payne’s help.",
+   "kw": [
+    "Jaime",
+    "Cersei",
+    "Ilyn Payne",
+    "Riverrun",
+    "Sow’s Horn",
+    "Sword Practice"
+   ]
+  },
+  {
+   "ch": 4028,
+   "title": "Cersei VI",
+   "text": "Cersei visits the Great Sept and learns how firmly the new High Septon intends to enforce his authority. She continues to look for evidence she can use against Margaery.",
+   "kw": [
+    "Cersei",
+    "Taena",
+    "Margaery",
+    "High Septon",
+    "Great Sept",
+    "Faith"
+   ]
+  },
+  {
+   "ch": 4029,
+   "title": "The Reaver",
+   "text": "The ironborn take the Shield Islands, and Euron gives the new holdings to several of his captains. He orders Victarion to sail east and bring him Daenerys and her dragons.",
+   "kw": [
+    "Victarion",
+    "Euron",
+    "Shield Islands",
+    "Iron Fleet",
+    "Daenerys",
+    "Conquest"
+   ]
+  },
+  {
+   "ch": 4030,
+   "title": "Jaime IV",
+   "text": "Jaime visits Lancel at Castle Darry and asks him about Cersei. Lancel acknowledges their affair and says he intends to give up his lands to join the Faith’s warriors.",
+   "kw": [
+    "Jaime",
+    "Lancel",
+    "Cersei",
+    "Darry",
+    "Faith",
+    "Confession"
+   ]
+  },
+  {
+   "ch": 4031,
+   "title": "Brienne VI",
+   "text": "On the Quiet Isle, the Elder Brother says he tended Sandor and that the Hound is at rest. Brienne learns that it was Arya who traveled with him, and that someone else wore his helmet at Saltpans.",
+   "kw": [
+    "Brienne",
+    "Elder Brother",
+    "Sandor",
+    "Arya",
+    "Sansa",
+    "Quiet Isle"
+   ]
+  },
+  {
+   "ch": 4032,
+   "title": "Cersei VII",
+   "text": "Margaery urges the crown to respond to the ironborn attack on the Shields. Loras volunteers to take Dragonstone so the royal fleet can be freed to help the Reach.",
+   "kw": [
+    "Cersei",
+    "Margaery",
+    "Loras",
+    "Dragonstone",
+    "Shield Islands",
+    "Royal Fleet"
+   ]
+  },
+  {
+   "ch": 4033,
+   "title": "Jaime V",
+   "text": "Jaime stops at Harrenhal and encounters Pia, who has suffered at the hands of the soldiers there. He takes her into his company and continues toward the siege of Riverrun.",
+   "kw": [
+    "Jaime",
+    "Pia",
+    "Harrenhal",
+    "Riverrun",
+    "Lannister Army",
+    "Riverlands"
+   ]
+  },
+  {
+   "ch": 4034,
+   "title": "Cat of the Canals",
+   "text": "Living as Cat, Arya sells shellfish and listens for news on the streets of Braavos. She kills Dareon for deserting the Watch and wakes unable to see after returning to the temple.",
+   "kw": [
+    "Arya",
+    "Cat",
+    "Dareon",
+    "Braavos",
+    "Faceless Men",
+    "Blindness"
+   ]
+  },
+  {
+   "ch": 4035,
+   "title": "Samwell IV",
+   "text": "Aemon dies aboard the Cinnamon Wind after speaking to Sam about Daenerys and her dragons. Gilly comforts Sam as the ship continues toward Oldtown.",
+   "kw": [
+    "Samwell",
+    "Gilly",
+    "Aemon",
+    "Daenerys",
+    "Cinnamon Wind",
+    "Funeral"
+   ]
+  },
+  {
+   "ch": 4036,
+   "title": "Cersei VIII",
+   "text": "Aurane Waters reports that Dragonstone has fallen and Loras was gravely wounded. Cersei recalls the prophecy that has made her fear for her children and her place as queen.",
+   "kw": [
+    "Cersei",
+    "Aurane Waters",
+    "Loras",
+    "Dragonstone",
+    "Maggy the Frog",
+    "Prophecy"
+   ]
+  },
+  {
+   "ch": 4037,
+   "title": "Brienne VII",
+   "text": "Brienne takes shelter at the crossroads inn, where she encounters Gendry. When Rorge and his companions arrive, she fights to protect the children, and Biter brings her down.",
+   "kw": [
+    "Brienne",
+    "Gendry",
+    "Rorge",
+    "Biter",
+    "Crossroads Inn",
+    "Orphans"
+   ]
+  },
+  {
+   "ch": 4038,
+   "title": "Jaime VI",
+   "text": "The Blackfish refuses Jaime’s terms for surrendering Riverrun. Jaime turns instead to Edmure and threatens his family unless he gives up the castle.",
+   "kw": [
+    "Jaime",
+    "Blackfish",
+    "Edmure",
+    "Riverrun",
+    "Siege",
+    "Frey"
+   ]
+  },
+  {
+   "ch": 4039,
+   "title": "Cersei IX",
+   "text": "Cersei uses Osney Kettleblack to make a case against Margaery. She sends him to confess to the High Septon, expecting his account to incriminate the queen.",
+   "kw": [
+    "Cersei",
+    "Osney",
+    "Margaery",
+    "High Septon",
+    "Faith",
+    "False Confession"
+   ]
+  },
+  {
+   "ch": 4040,
+   "title": "The Princess in the Tower",
+   "text": "Doran confines Arianne after her failed plan and later answers her accusations that he meant to disinherit her. He reveals the marriage pact he once made for her and the plan he now has for Quentyn.",
+   "kw": [
+    "Arianne",
+    "Doran",
+    "Quentyn",
+    "Viserys",
+    "Spear Tower",
+    "Marriage Pact"
+   ]
+  },
+  {
+   "ch": 4041,
+   "title": "Alayne II",
+   "text": "Sansa helps Robert Arryn make the dangerous descent from the Eyrie before winter closes the route. Littlefinger tells her he plans to marry her to the Vale’s heir and then reveal her identity.",
+   "kw": [
+    "Sansa",
+    "Robert Arryn",
+    "Littlefinger",
+    "Harry the Heir",
+    "Eyrie",
+    "Gates of the Moon"
+   ]
+  },
+  {
+   "ch": 4042,
+   "title": "Brienne VIII",
+   "text": "The brotherhood brings Brienne before Lady Stoneheart, whom she recognizes as Catelyn. Brienne refuses to kill Jaime and is already on the rope when she cries out a word.",
+   "kw": [
+    "Brienne",
+    "Catelyn",
+    "Lady Stoneheart",
+    "Jaime",
+    "Podrick",
+    "Brotherhood"
+   ]
+  },
+  {
+   "ch": 4043,
+   "title": "Cersei X",
+   "text": "Cersei visits Margaery in the Faith’s custody and then learns that Osney has confessed to his dealings with her. The Faith arrests Cersei, and she sends a plea for Jaime’s help.",
+   "kw": [
+    "Cersei",
+    "Margaery",
+    "Osney",
+    "High Septon",
+    "Faith",
+    "Arrest"
+   ]
+  },
+  {
+   "ch": 4044,
+   "title": "Jaime VII",
+   "text": "After Edmure yields Riverrun, Jaime discovers that the Blackfish has escaped. When Cersei’s letter reaches him, he orders it burned.",
+   "kw": [
+    "Jaime",
+    "Edmure",
+    "Blackfish",
+    "Riverrun",
+    "Cersei",
+    "Letter"
+   ]
+  },
+  {
+   "ch": 4045,
+   "title": "Samwell V",
+   "text": "Sam reaches Oldtown and tells Archmaester Marwyn about Aemon and the dragons. Marwyn leaves to find Daenerys, and Sam meets a novice who introduces himself as Pate.",
+   "kw": [
+    "Samwell",
+    "Marwyn",
+    "Aemon",
+    "Daenerys",
+    "Oldtown",
+    "Pate"
+   ]
+  },
+  {
+   "ch": 5000,
+   "title": "Prologue",
+   "text": "Varamyr lies dying after fleeing the defeat of Mance’s host and tries to take another human body. When his own body dies, he ends up in one of his wolves.",
+   "kw": [
+    "Varamyr",
+    "Thistle",
+    "One Eye",
+    "Free Folk",
+    "Skinchanging",
+    "Snow"
+   ]
+  },
+  {
+   "ch": 5001,
+   "title": "Tyrion I",
+   "text": "Tyrion crosses the narrow sea after killing Tywin and reaches Illyrio’s house in Pentos. Illyrio proposes that he support Daenerys instead of returning to the Lannisters.",
+   "kw": [
+    "Tyrion",
+    "Illyrio",
+    "Pentos",
+    "Tysha",
+    "Daenerys",
+    "Exile"
+   ]
+  },
+  {
+   "ch": 5002,
+   "title": "Daenerys I",
+   "text": "Daenerys confronts the killing of an Unsullied by the Sons of the Harpy. A father brings her the charred bones of a child he says was killed by a dragon.",
+   "kw": [
+    "Daenerys",
+    "Sons of the Harpy",
+    "Unsullied",
+    "Meereen",
+    "Dragons",
+    "Bones"
+   ]
+  },
+  {
+   "ch": 5003,
+   "title": "Jon I",
+   "text": "Jon begins leading the Watch while Stannis demands help with his northern campaign. Jon points him toward the mountain clans and an attack on Deepwood Motte.",
+   "kw": [
+    "Jon",
+    "Stannis",
+    "Mountain Clans",
+    "Deepwood Motte",
+    "Castle Black",
+    "Free Folk"
+   ]
+  },
+  {
+   "ch": 5004,
+   "title": "Bran I",
+   "text": "Coldhands leads Bran’s group through the haunted forest in search of the three-eyed crow. Bran spends increasing time in Summer and discovers he can also enter Hodor’s mind.",
+   "kw": [
+    "Bran",
+    "Summer",
+    "Hodor",
+    "Coldhands",
+    "Reeds",
+    "Haunted Forest"
+   ]
+  },
+  {
+   "ch": 5005,
+   "title": "Tyrion II",
+   "text": "Illyrio escorts Tyrion out of Pentos and explains how to reach a man called Griff. He tells Tyrion that the group is meant to meet Daenerys in Volantis.",
+   "kw": [
+    "Tyrion",
+    "Illyrio",
+    "Griff",
+    "Pentos",
+    "Volantis",
+    "Rhoyne"
+   ]
+  },
+  {
+   "ch": 5006,
+   "title": "The Merchant's Man",
+   "text": "Quentyn Martell and his surviving companions struggle to find a ship to Meereen from Volantis. They consider joining a sellsword company to reach Slaver’s Bay.",
+   "kw": [
+    "Quentyn",
+    "Volantis",
+    "Meereen",
+    "Gerris Drinkwater",
+    "Archibald Yronwood",
+    "Sellswords"
+   ]
+  },
+  {
+   "ch": 5007,
+   "title": "Jon II",
+   "text": "Jon orders Gilly to take Mance’s son away and leave her own at the Wall. He sends Sam and Aemon on the voyage with her despite their objections.",
+   "kw": [
+    "Jon",
+    "Gilly",
+    "Samwell",
+    "Aemon",
+    "Child Exchange",
+    "Oldtown"
+   ]
+  },
+  {
+   "ch": 5008,
+   "title": "Tyrion III",
+   "text": "Tyrion joins Haldon and Duck on their way to the Shy Maid under a false name. On board he meets Griff and the boy known as Young Griff.",
+   "kw": [
+    "Tyrion",
+    "Hugor Hill",
+    "Haldon",
+    "Duck",
+    "Griff",
+    "Shy Maid"
+   ]
+  },
+  {
+   "ch": 5009,
+   "title": "Davos I",
+   "text": "Davos is detained by Lord Godric Borrell on the Sisters. He learns about northern politics from Godric and receives permission to continue to White Harbor.",
+   "kw": [
+    "Davos",
+    "Godric Borrell",
+    "Sisterton",
+    "White Harbor",
+    "Stannis",
+    "Storm"
+   ]
+  },
+  {
+   "ch": 5010,
+   "title": "Jon III",
+   "text": "Melisandre burns a prisoner presented as Mance Rayder, and Jon orders archers to shorten his suffering. The surviving wildlings are offered passage through the Wall if they submit.",
+   "kw": [
+    "Jon",
+    "Melisandre",
+    "Mance",
+    "Stannis",
+    "Free Folk",
+    "Pyre"
+   ]
+  },
+  {
+   "ch": 5011,
+   "title": "Daenerys II",
+   "text": "More Unsullied are killed, including Missandei’s brother. Daenerys authorizes an investigation and tries to hold Meereen together as her enemies close in.",
+   "kw": [
+    "Daenerys",
+    "Missandei",
+    "Mossador",
+    "Skahaz",
+    "Sons of the Harpy",
+    "Meereen"
+   ]
+  },
+  {
+   "ch": 5012,
+   "title": "Reek I",
+   "text": "Two young Freys fetch Ramsay’s broken prisoner from a dungeon at the Dreadfort. The prisoner, Theon Greyjoy, struggles to hold on to the name Reek that Ramsay has forced on him.",
+   "kw": [
+    "Theon",
+    "Reek",
+    "Ramsay",
+    "Dreadfort",
+    "Frey",
+    "Prisoner"
+   ]
+  },
+  {
+   "ch": 5013,
+   "title": "Bran II",
+   "text": "Bran and his companions reach a hill where wights attack. Inside a cave, Bran meets the ancient greenseer he has been seeking.",
+   "kw": [
+    "Bran",
+    "Coldhands",
+    "Hodor",
+    "Wights",
+    "Greenseer",
+    "Cave"
+   ]
+  },
+  {
+   "ch": 5014,
+   "title": "Tyrion IV",
+   "text": "On the Rhoyne, Tyrion studies Young Griff and the unusual company traveling with him. Their training and secrecy lead him to suspect why the boy matters.",
+   "kw": [
+    "Tyrion",
+    "Young Griff",
+    "Griff",
+    "Septa Lemore",
+    "Shy Maid",
+    "Rhoyne"
+   ]
+  },
+  {
+   "ch": 5015,
+   "title": "Davos II",
+   "text": "Davos enters White Harbor hoping to recruit Wyman Manderly for Stannis. A royal ship in the harbor and talk of a Frey alliance make him doubt his chances.",
+   "kw": [
+    "Davos",
+    "Wyman Manderly",
+    "White Harbor",
+    "Frey",
+    "Stannis",
+    "Lionstar"
+   ]
+  },
+  {
+   "ch": 5016,
+   "title": "Daenerys III",
+   "text": "Xaro visits Daenerys and offers ships if she leaves Meereen. When she refuses, Qarth declares war.",
+   "kw": [
+    "Daenerys",
+    "Xaro",
+    "Qarth",
+    "Ships",
+    "Meereen",
+    "War"
+   ]
+  },
+  {
+   "ch": 5017,
+   "title": "Jon IV",
+   "text": "The Watch has too little food for the people it must support through winter. Jon cuts rations and tries to find uses for the free folk despite his stewards’ resistance.",
+   "kw": [
+    "Jon",
+    "Bowen Marsh",
+    "Winter",
+    "Rations",
+    "Free Folk",
+    "Castle Black"
+   ]
+  },
+  {
+   "ch": 5018,
+   "title": "Tyrion V",
+   "text": "Tyrion concludes that Griff is Jon Connington and that his ward is being raised as Aegon Targaryen. Stone men attack the boat in the fog, and Tyrion falls into the river.",
+   "kw": [
+    "Tyrion",
+    "Young Griff",
+    "Jon Connington",
+    "Stone Men",
+    "Sorrows",
+    "Shy Maid"
+   ]
+  },
+  {
+   "ch": 5019,
+   "title": "Davos III",
+   "text": "Davos argues Stannis’s case in Wyman Manderly’s hall while the Freys press their own claims. Manderly publicly rejects the appeal and orders Davos imprisoned.",
+   "kw": [
+    "Davos",
+    "Wyman Manderly",
+    "Frey",
+    "White Harbor",
+    "Stannis",
+    "Prison"
+   ]
+  },
+  {
+   "ch": 5020,
+   "title": "Reek II",
+   "text": "Ramsay sends Theon to convince the starving ironborn at Moat Cailin to surrender in exchange for safe passage. The garrison yields and is killed.",
+   "kw": [
+    "Theon",
+    "Ramsay",
+    "Moat Cailin",
+    "Ironborn",
+    "Surrender",
+    "Boltons"
+   ]
+  },
+  {
+   "ch": 5021,
+   "title": "Jon V",
+   "text": "Jon trains recruits and receives a challenge from Janos Slynt over an order to take command of Greyguard. When Slynt refuses to obey, Jon executes him.",
+   "kw": [
+    "Jon",
+    "Janos Slynt",
+    "Greyguard",
+    "Castle Black",
+    "Orders",
+    "Night’s Watch"
+   ]
+  },
+  {
+   "ch": 5022,
+   "title": "Tyrion VI",
+   "text": "Tyrion learns that Connington pulled him out of the river, and later urges Aegon to invade Westeros without waiting for Daenerys. At an inn, Tyrion is seized by a knight.",
+   "kw": [
+    "Tyrion",
+    "Young Griff",
+    "Griff",
+    "Volon Therys",
+    "Cyvasse",
+    "Abduction"
+   ]
+  },
+  {
+   "ch": 5023,
+   "title": "Daenerys IV",
+   "text": "The Green Grace proposes a marriage between Daenerys and Hizdahr. Daenerys agrees to marry him if he can bring her ninety days without killings by the Sons of the Harpy.",
+   "kw": [
+    "Daenerys",
+    "Hizdahr",
+    "Green Grace",
+    "Meereen",
+    "Sons of the Harpy",
+    "Marriage"
+   ]
+  },
+  {
+   "ch": 5024,
+   "title": "The Lost Lord",
+   "text": "Jon Connington brings Aegon to the Golden Company and learns why the original plan has fallen apart. Aegon convinces the captains to invade Westeros without waiting for Daenerys.",
+   "kw": [
+    "Jon Connington",
+    "Aegon",
+    "Golden Company",
+    "Volon Therys",
+    "Greyscale",
+    "Westeros"
+   ]
+  },
+  {
+   "ch": 5025,
+   "title": "The Windblown",
+   "text": "Quentyn and his companions join the Windblown under assumed names. The Tattered Prince assigns them to a party meant to approach Daenerys as defectors.",
+   "kw": [
+    "Quentyn",
+    "Tattered Prince",
+    "Windblown",
+    "Gerris",
+    "Archibald",
+    "Frog"
+   ]
+  },
+  {
+   "ch": 5026,
+   "title": "The Wayward Bride",
+   "text": "Asha weighs whether to hold Deepwood Motte after learning Moat Cailin has fallen. Stannis’s men attack, and the ironborn are defeated.",
+   "kw": [
+    "Asha",
+    "Stannis",
+    "Deepwood Motte",
+    "Ironborn",
+    "Moat Cailin",
+    "Battle"
+   ]
+  },
+  {
+   "ch": 5027,
+   "title": "Tyrion VII",
+   "text": "Tyrion identifies his captor as Jorah Mormont and learns that Jorah plans to deliver him to Daenerys. In Volantis they encounter Penny, who blames Tyrion for her brother’s death.",
+   "kw": [
+    "Tyrion",
+    "Jorah",
+    "Penny",
+    "Volantis",
+    "Meereen",
+    "Chains"
+   ]
+  },
+  {
+   "ch": 5028,
+   "title": "Jon VI",
+   "text": "Jon sends Alliser Thorne and other rangers beyond the Wall. He also faces resistance as he gives free folk places and responsibilities in the Watch’s defenses.",
+   "kw": [
+    "Jon",
+    "Alliser Thorne",
+    "Watch",
+    "Free Folk",
+    "Wall",
+    "Defenses"
+   ]
+  },
+  {
+   "ch": 5029,
+   "title": "Davos IV",
+   "text": "Wyman Manderly secretly tells Davos that he still means to avenge the Starks. He asks Davos to bring Rickon back from Skagos before he declares for Stannis.",
+   "kw": [
+    "Davos",
+    "Wyman Manderly",
+    "Rickon",
+    "Skagos",
+    "Wex",
+    "White Harbor"
+   ]
+  },
+  {
+   "ch": 5030,
+   "title": "Daenerys V",
+   "text": "Daenerys receives Quentyn Martell and the marriage pact he brings from Dorne. She declines his offer because her agreement with Hizdahr is already in place.",
+   "kw": [
+    "Daenerys",
+    "Quentyn",
+    "Hizdahr",
+    "Dorne",
+    "Marriage Pact",
+    "Meereen"
+   ]
+  },
+  {
+   "ch": 5031,
+   "title": "Melisandre I",
+   "text": "Melisandre reveals that the man burned in Mance’s place was Rattleshirt, hidden by a glamour. She tells Jon that Mance can go to Winterfell and try to save the girl Jon believes is Arya.",
+   "kw": [
+    "Melisandre",
+    "Jon",
+    "Mance",
+    "Rattleshirt",
+    "Glamour",
+    "Winterfell"
+   ]
+  },
+  {
+   "ch": 5032,
+   "title": "Reek III",
+   "text": "At Barrowton, Ramsay warns Theon to tell him everything he sees and say nothing about his treatment to Roose. Roose insists that the marriage go ahead at Winterfell to draw Stannis there.",
+   "kw": [
+    "Theon",
+    "Ramsay",
+    "Roose Bolton",
+    "Barrowton",
+    "Winterfell",
+    "Marriage"
+   ]
+  },
+  {
+   "ch": 5033,
+   "title": "Tyrion VIII",
+   "text": "Tyrion, Jorah, and Penny sail east on a trading cog. The red priest Moqorro speaks with Tyrion about what he sees in the flames.",
+   "kw": [
+    "Tyrion",
+    "Jorah",
+    "Penny",
+    "Moqorro",
+    "Selaesori Qhoran",
+    "Red Priest"
+   ]
+  },
+  {
+   "ch": 5034,
+   "title": "Bran III",
+   "text": "Bran learns to see through the weirwoods with the greenseer’s guidance. Through Winterfell’s heart tree, he glimpses his father and scenes from the castle’s past.",
+   "kw": [
+    "Bran",
+    "Greenseer",
+    "Weirwood",
+    "Ned",
+    "Winterfell",
+    "Visions"
+   ]
+  },
+  {
+   "ch": 5035,
+   "title": "Jon VII",
+   "text": "Jon takes recruits beyond the Wall to swear their vows. The party finds refugees sheltering near the weirwoods and brings them to safety.",
+   "kw": [
+    "Jon",
+    "Weirwoods",
+    "Recruits",
+    "Free Folk",
+    "Haunted Forest",
+    "Vows"
+   ]
+  },
+  {
+   "ch": 5036,
+   "title": "Daenerys VI",
+   "text": "Daenerys goes among sick Astapori refugees camped outside Meereen and sends for what aid she can provide. The city still faces encirclement as she prepares for marriage.",
+   "kw": [
+    "Daenerys",
+    "Astapori",
+    "Bloody Flux",
+    "Meereen",
+    "Refugees",
+    "Siege"
+   ]
+  },
+  {
+   "ch": 5037,
+   "title": "The Prince of Winterfell",
+   "text": "Theon presents Jeyne Poole as Arya Stark at Ramsay’s wedding. After the ceremony, he sees how little protection the marriage will give her.",
+   "kw": [
+    "Theon",
+    "Jeyne Poole",
+    "Ramsay",
+    "Winterfell",
+    "Wedding",
+    "Arya Stark"
+   ]
+  },
+  {
+   "ch": 5038,
+   "title": "The Watcher",
+   "text": "Balon Swann brings a skull said to be Gregor Clegane’s to Sunspear. Doran weighs the royal invitation to King’s Landing and shares his suspicions about it.",
+   "kw": [
+    "Areo Hotah",
+    "Doran",
+    "Balon Swann",
+    "Gregor",
+    "Sunspear",
+    "Skull"
+   ]
+  },
+  {
+   "ch": 5039,
+   "title": "Jon VIII",
+   "text": "Jon sends Val north to find Tormund and offer shelter to his people. Once she is gone, he has to explain her departure to Stannis’s supporters.",
+   "kw": [
+    "Jon",
+    "Val",
+    "Tormund",
+    "Free Folk",
+    "Castle Black",
+    "Negotiation"
+   ]
+  },
+  {
+   "ch": 5040,
+   "title": "Tyrion IX",
+   "text": "The cog lies becalmed while Tyrion and Penny perform for the crew. When the ship is wrecked, slavers seize survivors, including Tyrion, Jorah, and Penny.",
+   "kw": [
+    "Tyrion",
+    "Penny",
+    "Jorah",
+    "Selaesori Qhoran",
+    "Storm",
+    "Slavers"
+   ]
+  },
+  {
+   "ch": 5041,
+   "title": "The Turncloak",
+   "text": "Snow isolates Winterfell as the Boltons await Stannis. Theon watches tension grow between the families sharing the castle and speaks with Lady Dustin in the crypts.",
+   "kw": [
+    "Theon",
+    "Roose Bolton",
+    "Lady Dustin",
+    "Winterfell",
+    "Snow",
+    "Crypts"
+   ]
+  },
+  {
+   "ch": 5042,
+   "title": "The King's Prize",
+   "text": "Asha travels as Stannis’s prisoner while his army marches from Deepwood Motte. A snowstorm and poor supplies turn the march into a struggle to survive.",
+   "kw": [
+    "Asha",
+    "Stannis",
+    "Alysane Mormont",
+    "Winterfell",
+    "Snow",
+    "March"
+   ]
+  },
+  {
+   "ch": 5043,
+   "title": "Daenerys VII",
+   "text": "Daenerys spends time with Daario before the wedding and rejects his advice on how to deal with her enemies. She marries Hizdahr in the hope of bringing peace to Meereen.",
+   "kw": [
+    "Daenerys",
+    "Daario",
+    "Hizdahr",
+    "Meereen",
+    "Wedding",
+    "Peace"
+   ]
+  },
+  {
+   "ch": 5044,
+   "title": "Jon IX",
+   "text": "Selyse reaches Castle Black with an envoy from the Iron Bank. Jon hears Alys Karstark’s plea for protection from relatives seeking to control her inheritance.",
+   "kw": [
+    "Jon",
+    "Selyse",
+    "Tycho Nestoris",
+    "Alys Karstark",
+    "Castle Black",
+    "Iron Bank"
+   ]
+  },
+  {
+   "ch": 5045,
+   "title": "The Blind Girl",
+   "text": "Arya trains without her sight and learns to read people by sound and touch. She sees through a cat’s eyes and recognizes the man who has been striking her during the exercises.",
+   "kw": [
+    "Arya",
+    "Kindly Man",
+    "Cat",
+    "Braavos",
+    "Blindness",
+    "Training"
+   ]
+  },
+  {
+   "ch": 5046,
+   "title": "A Ghost in Winterfell",
+   "text": "More unexplained deaths deepen the distrust among the people trapped in Winterfell. One of the women traveling with a singer approaches Theon about helping the girl called Arya.",
+   "kw": [
+    "Theon",
+    "Winterfell",
+    "Jeyne Poole",
+    "Abel",
+    "Spearwives",
+    "Murders"
+   ]
+  },
+  {
+   "ch": 5047,
+   "title": "Tyrion X",
+   "text": "Tyrion and Penny are sold to Yezzan, who wants them to perform for his household. Tyrion arranges for their buyer to take Jorah as well.",
+   "kw": [
+    "Tyrion",
+    "Penny",
+    "Jorah",
+    "Yezzan",
+    "Slave Market",
+    "Yunkai"
+   ]
+  },
+  {
+   "ch": 5048,
+   "title": "Jaime I",
+   "text": "Jaime settles the surrender of Raventree Hall and leaves its rival lords with new terms. Brienne finds him and says he must come alone if he wants to reach Sansa in time.",
+   "kw": [
+    "Jaime",
+    "Brienne",
+    "Tytos Blackwood",
+    "Jonos Bracken",
+    "Raventree Hall",
+    "Sansa"
+   ]
+  },
+  {
+   "ch": 5049,
+   "title": "Jon X",
+   "text": "Jon secures Alys Karstark’s marriage to Sigorn and sends Stannis a warning about Arnolf Karstark. During the feast he learns that the relief fleet has left for Hardhome.",
+   "kw": [
+    "Jon",
+    "Alys Karstark",
+    "Sigorn",
+    "Melisandre",
+    "Hardhome",
+    "Wedding"
+   ]
+  },
+  {
+   "ch": 5050,
+   "title": "Daenerys VIII",
+   "text": "Hizdahr hosts a feast with the Yunkish coalition to mark their peace. Daenerys sees that an agreement with the besiegers still leaves many people in chains.",
+   "kw": [
+    "Daenerys",
+    "Hizdahr",
+    "Yunkai",
+    "Feast",
+    "Meereen",
+    "Peace"
+   ]
+  },
+  {
+   "ch": 5051,
+   "title": "Theon I",
+   "text": "Theon helps the spearwives get Jeyne out of Ramsay’s quarters. With pursuers closing in, he and Jeyne jump from the wall into the snow.",
+   "kw": [
+    "Theon",
+    "Jeyne Poole",
+    "Spearwives",
+    "Abel",
+    "Winterfell",
+    "Escape"
+   ]
+  },
+  {
+   "ch": 5052,
+   "title": "Daenerys IX",
+   "text": "Daenerys attends the reopened fighting pits, where Drogon descends on the arena. She climbs onto his back and flies away from Meereen.",
+   "kw": [
+    "Daenerys",
+    "Drogon",
+    "Daznak’s Pit",
+    "Hizdahr",
+    "Strong Belwas",
+    "Meereen"
+   ]
+  },
+  {
+   "ch": 5053,
+   "title": "Jon XI",
+   "text": "Tormund returns, and he and Jon agree on terms for bringing his people through the Wall. The free folk will provide hostages and valuables in exchange for passage and food.",
+   "kw": [
+    "Jon",
+    "Tormund",
+    "Val",
+    "Free Folk",
+    "Wall",
+    "Hostages"
+   ]
+  },
+  {
+   "ch": 5054,
+   "title": "Cersei I",
+   "text": "Cersei confesses to some of the charges against her to end her confinement in the sept. She is allowed to see Kevan and learns that she must perform a public penance.",
+   "kw": [
+    "Cersei",
+    "Kevan",
+    "High Septon",
+    "Faith",
+    "Confession",
+    "Penance"
+   ]
+  },
+  {
+   "ch": 5055,
+   "title": "The Queensguard",
+   "text": "With Daenerys missing, Barristan hears Skahaz’s suspicions about Hizdahr and the poisoned food at the pits. He weighs whether to move against the king to protect Meereen.",
+   "kw": [
+    "Barristan",
+    "Skahaz",
+    "Hizdahr",
+    "Daenerys",
+    "Poisoned Locusts",
+    "Meereen"
+   ]
+  },
+  {
+   "ch": 5056,
+   "title": "The Iron Suitor",
+   "text": "Victarion sails toward Slaver’s Bay, intent on claiming Daenerys for himself. His men rescue Moqorro from the sea, and the priest treats Victarion’s worsening wound.",
+   "kw": [
+    "Victarion",
+    "Moqorro",
+    "Euron",
+    "Iron Fleet",
+    "Slaver’s Bay",
+    "Wound"
+   ]
+  },
+  {
+   "ch": 5057,
+   "title": "Tyrion XI",
+   "text": "With Yezzan dying, Tyrion gets Penny and Jorah out of the slave camp. They seek refuge with Brown Ben Plumm and the Second Sons.",
+   "kw": [
+    "Tyrion",
+    "Penny",
+    "Jorah",
+    "Yezzan",
+    "Brown Ben Plumm",
+    "Second Sons"
+   ]
+  },
+  {
+   "ch": 5058,
+   "title": "Jon XII",
+   "text": "Tormund leads thousands of free folk through the Wall under the agreed terms. Jon receives a desperate report from the men trapped at Hardhome.",
+   "kw": [
+    "Jon",
+    "Tormund",
+    "Free Folk",
+    "Castle Black",
+    "Hardhome",
+    "Hostages"
+   ]
+  },
+  {
+   "ch": 5059,
+   "title": "The Discarded Knight",
+   "text": "Barristan watches Hizdahr govern while the peace with Yunkai frays. He learns that the hostages may be killed unless Meereen destroys its remaining dragons.",
+   "kw": [
+    "Barristan",
+    "Hizdahr",
+    "Yunkai",
+    "Hostages",
+    "Dragons",
+    "Meereen"
+   ]
+  },
+  {
+   "ch": 5060,
+   "title": "The Spurned Suitor",
+   "text": "Quentyn rejects his companions’ advice to leave Meereen. He approaches the Tattered Prince for help taking a dragon and promises him Pentos in return.",
+   "kw": [
+    "Quentyn",
+    "Tattered Prince",
+    "Windblown",
+    "Pentos",
+    "Dragons",
+    "Meereen"
+   ]
+  },
+  {
+   "ch": 5061,
+   "title": "The Griffin Reborn",
+   "text": "Jon Connington and the Golden Company capture Griffin’s Roost and other castles. Aegon insists on taking part in the attack on Storm’s End.",
+   "kw": [
+    "Jon Connington",
+    "Aegon",
+    "Golden Company",
+    "Griffin’s Roost",
+    "Cape Wrath",
+    "Storm’s End"
+   ]
+  },
+  {
+   "ch": 5062,
+   "title": "The Sacrifice",
+   "text": "Stannis’s army runs out of food in a snowbound village. Riders arrive with Theon and Jeyne, and Asha recognizes her brother despite what Ramsay has done to him.",
+   "kw": [
+    "Asha",
+    "Theon",
+    "Jeyne Poole",
+    "Stannis",
+    "Tycho Nestoris",
+    "Snow"
+   ]
+  },
+  {
+   "ch": 5063,
+   "title": "Victarion I",
+   "text": "Victarion questions men who know how Euron’s horn works and makes plans for it. With Moqorro advising him, he sails the Iron Fleet toward Meereen.",
+   "kw": [
+    "Victarion",
+    "Moqorro",
+    "Dragon Horn",
+    "Iron Fleet",
+    "Meereen",
+    "Slaver’s Bay"
+   ]
+  },
+  {
+   "ch": 5064,
+   "title": "The Ugly Little Girl",
+   "text": "The Faceless Men assign Arya a first killing and give her another face. She completes it and is taken on as an apprentice.",
+   "kw": [
+    "Arya",
+    "Faceless Men",
+    "Braavos",
+    "Insurer",
+    "Face",
+    "Apprentice"
+   ]
+  },
+  {
+   "ch": 5065,
+   "title": "Cersei II",
+   "text": "Cersei walks from the Great Sept to the Red Keep as a public penance. Qyburn presents a new Kingsguard knight who carries her inside.",
+   "kw": [
+    "Cersei",
+    "Qyburn",
+    "Robert Strong",
+    "Great Sept",
+    "Red Keep",
+    "Walk of Atonement"
+   ]
+  },
+  {
+   "ch": 5066,
+   "title": "Tyrion XII",
+   "text": "Tyrion signs promises of payment to enter the Second Sons. He urges Brown Ben Plumm to change sides before battle begins outside Meereen.",
+   "kw": [
+    "Tyrion",
+    "Brown Ben Plumm",
+    "Second Sons",
+    "Jorah",
+    "Penny",
+    "Contracts"
+   ]
+  },
+  {
+   "ch": 5067,
+   "title": "The Kingbreaker",
+   "text": "Barristan and Skahaz move against Hizdahr, and Barristan defeats the king’s champion. Hizdahr is taken into custody while a council takes charge of the city.",
+   "kw": [
+    "Barristan",
+    "Skahaz",
+    "Hizdahr",
+    "Khrazz",
+    "Meereen",
+    "Council"
+   ]
+  },
+  {
+   "ch": 5068,
+   "title": "The Dragontamer",
+   "text": "Quentyn enters the dragon pit with the Windblown’s help and tries to master a dragon. Fire catches him when he turns his attention away from the other dragon.",
+   "kw": [
+    "Quentyn",
+    "Windblown",
+    "Rhaegal",
+    "Viserion",
+    "Dragon Pit",
+    "Fire"
+   ]
+  },
+  {
+   "ch": 5069,
+   "title": "Jon XIII",
+   "text": "Jon receives a letter claiming that Ramsay defeated Stannis and demanding the return of several people. After Jon declares his intention to ride south, several brothers stab him.",
+   "kw": [
+    "Jon",
+    "Ramsay",
+    "Stannis",
+    "Pink Letter",
+    "Bowen Marsh",
+    "Castle Black"
+   ]
+  },
+  {
+   "ch": 5070,
+   "title": "The Queen's Hand",
+   "text": "Quentyn dies of his burns while the dragons fly loose around Meereen. Barristan prepares for battle as the Yunkish begin throwing bodies into the city.",
+   "kw": [
+    "Barristan",
+    "Quentyn",
+    "Yunkai",
+    "Dragons",
+    "Meereen",
+    "Siege"
+   ]
+  },
+  {
+   "ch": 5071,
+   "title": "Daenerys X",
+   "text": "Daenerys struggles to find her way back to Meereen after Drogon carries her into the Dothraki Sea. After days with little food, she and Drogon encounter Khal Jhaqo’s riders.",
+   "kw": [
+    "Daenerys",
+    "Drogon",
+    "Jhaqo",
+    "Dothraki Sea",
+    "Hunger",
+    "Riders"
+   ]
+  },
+  {
+   "ch": 5072,
+   "title": "Epilogue",
+   "text": "Kevan tries to steady the crown while reports arrive of the landing in the stormlands. Varys kills Pycelle and mortally wounds Kevan to undermine the regime before Aegon’s advance.",
+   "kw": [
+    "Kevan",
+    "Pycelle",
+    "Varys",
+    "Aegon",
+    "Small Council",
+    "Red Keep"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "ned",
+   "n": "Eddard Stark",
+   "r": "Lord of Winterfell",
+   "a": 1,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     1,
+     "Executes a deserter from the Watch."
+    ],
+    [
+     4,
+     "Is offered the position of Hand."
+    ],
+    [
+     6,
+     "Agrees to serve as Hand."
+    ],
+    [
+     33,
+     "Opposes the assassination of Daenerys."
+    ],
+    [
+     45,
+     "Confronts Cersei about her children's father."
+    ],
+    [
+     49,
+     "Is betrayed by Littlefinger."
+    ],
+    [
+     65,
+     "Is executed on Joffrey's orders."
+    ]
+   ],
+   "main": true,
+   "dead": 65
+  },
+  {
+   "id": "bran",
+   "n": "Bran Stark",
+   "r": "Stark son",
+   "a": 1,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     1,
+     "Witnesses a deserter's execution."
+    ],
+    [
+     8,
+     "Sees Jaime and Cersei together."
+    ],
+    [
+     17,
+     "Wakes from a coma."
+    ],
+    [
+     37,
+     "Rides with a specially designed saddle."
+    ],
+    [
+     119,
+     "Yields Winterfell to Theon."
+    ],
+    [
+     199,
+     "Passes beyond the Wall through the Black Gate."
+    ],
+    [
+     284,
+     "Meets the greenseer in his cave."
+    ],
+    [
+     305,
+     "Uses Winterfell's heart tree to glimpse the past."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "robb",
+   "n": "Robb Stark",
+   "r": "Stark heir",
+   "a": 1,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     1,
+     "Takes one of the direwolf pups."
+    ],
+    [
+     24,
+     "Receives Tyrion at Winterfell."
+    ],
+    [
+     59,
+     "Agrees to a marriage pact with House Frey."
+    ],
+    [
+     63,
+     "Captures Jaime Lannister."
+    ],
+    [
+     71,
+     "Is proclaimed King in the North."
+    ],
+    [
+     157,
+     "Returns to Riverrun married to Jeyne Westerling."
+    ],
+    [
+     163,
+     "Executes Rickard Karstark."
+    ],
+    [
+     194,
+     "Is killed by Roose Bolton at the Twins."
+    ]
+   ],
+   "main": true,
+   "dead": 194
+  },
+  {
+   "id": "jon",
+   "n": "Jon Snow",
+   "r": "Stark household member",
+   "a": 1,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     1,
+     "Is regarded as Eddard's bastard son."
+    ],
+    [
+     141,
+     "Kills Qhorin and asks to join the wildlings."
+    ],
+    [
+     184,
+     "Escapes from the wildling raiders."
+    ],
+    [
+     222,
+     "Is elected Lord Commander."
+    ],
+    [
+     278,
+     "Orders Gilly to exchange the babies."
+    ],
+    [
+     302,
+     "Learns that Melisandre saved Mance using a glamour."
+    ],
+    [
+     324,
+     "Agrees to admit Tormund's people through the Wall."
+    ],
+    [
+     340,
+     "Is stabbed by several brothers of the Watch."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "theon",
+   "n": "Theon Greyjoy",
+   "r": "Stark household ward",
+   "a": 1,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     1,
+     "Rides with Eddard's party to the execution."
+    ],
+    [
+     80,
+     "Leaves to seek an alliance with his father."
+    ],
+    [
+     119,
+     "Seizes Winterfell."
+    ],
+    [
+     139,
+     "Is overpowered when Ramsay turns on him."
+    ],
+    [
+     283,
+     "Is revealed alive in Ramsay's custody and called Reek."
+    ],
+    [
+     291,
+     "Secures the surrender of Moat Cailin on Ramsay's orders."
+    ],
+    [
+     322,
+     "Escapes Winterfell with Jeyne Poole."
+    ],
+    [
+     333,
+     "Is brought to Stannis's camp."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     283,
+     "Reek"
+    ],
+    [
+     322,
+     "Theon Greyjoy"
+    ]
+   ]
+  },
+  {
+   "id": "catelyn",
+   "n": "Catelyn Stark",
+   "r": "Lady of Winterfell",
+   "a": 2,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     2,
+     "Tells Ned of Jon Arryn's death."
+    ],
+    [
+     28,
+     "Seizes Tyrion at the crossroads inn."
+    ],
+    [
+     106,
+     "Flees Renly's camp with Brienne."
+    ],
+    [
+     128,
+     "Questions Jaime about Bran's fall."
+    ],
+    [
+     145,
+     "Is confined at Riverrun for freeing Jaime."
+    ],
+    [
+     194,
+     "Is killed during the wedding feast at the Twins."
+    ],
+    [
+     224,
+     "Appears with the brotherhood after her death."
+    ],
+    [
+     267,
+     "Is addressed as Lady Stoneheart when Brienne is brought before her."
+    ]
+   ],
+   "main": true,
+   "dead": 194,
+   "rs": [
+    [
+     267,
+     "Lady Stoneheart"
+    ]
+   ]
+  },
+  {
+   "id": "dany",
+   "n": "Daenerys Targaryen",
+   "r": "Exiled princess",
+   "a": 3,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     3,
+     "Is promised in marriage to Khal Drogo."
+    ],
+    [
+     72,
+     "Hatches three dragons."
+    ],
+    [
+     170,
+     "Frees the Unsullied at Astapor."
+    ],
+    [
+     214,
+     "Chooses to govern Meereen."
+    ],
+    [
+     294,
+     "Makes a conditional marriage agreement with Hizdahr."
+    ],
+    [
+     314,
+     "Marries Hizdahr."
+    ],
+    [
+     323,
+     "Flies away from Meereen on Drogon."
+    ],
+    [
+     342,
+     "Encounters Jhaqo's riders in the Dothraki Sea."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "viserys",
+   "n": "Viserys Targaryen",
+   "r": "Exiled claimant",
+   "a": 3,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     3,
+     "Promises Daenerys to Drogo for military support."
+    ],
+    [
+     36,
+     "Refuses his sister's attempt at reconciliation."
+    ],
+    [
+     46,
+     "Threatens Daenerys and is killed by Drogo."
+    ]
+   ],
+   "dead": 46
+  },
+  {
+   "id": "drogo",
+   "n": "Khal Drogo",
+   "r": "Dothraki khal",
+   "a": 3,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     11,
+     "Marries Daenerys."
+    ],
+    [
+     46,
+     "Kills Viserys."
+    ],
+    [
+     54,
+     "Promises to invade Westeros."
+    ],
+    [
+     64,
+     "Is treated with blood magic."
+    ],
+    [
+     68,
+     "Dies when Daenerys smothers him."
+    ]
+   ],
+   "dead": 68
+  },
+  {
+   "id": "robert",
+   "n": "Robert Baratheon",
+   "r": "King of Westeros",
+   "a": 4,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     4,
+     "Offers Ned the position of Hand."
+    ],
+    [
+     33,
+     "Demands Daenerys's assassination."
+    ],
+    [
+     47,
+     "Is brought back mortally wounded from a hunt."
+    ],
+    [
+     49,
+     "Is confirmed dead."
+    ]
+   ],
+   "main": true,
+   "dead": 49
+  },
+  {
+   "id": "tyrion",
+   "n": "Tyrion Lannister",
+   "r": "Lannister nobleman",
+   "a": 5,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     5,
+     "Speaks with Jon at Winterfell's feast."
+    ],
+    [
+     40,
+     "Gains his freedom through Bronn's victory."
+    ],
+    [
+     203,
+     "Is accused of killing Joffrey."
+    ],
+    [
+     220,
+     "Escapes custody and kills Shae and Tywin."
+    ],
+    [
+     272,
+     "Takes refuge with Illyrio in Pentos."
+    ],
+    [
+     289,
+     "Identifies Young Griff as a Targaryen claimant."
+    ],
+    [
+     318,
+     "Is sold into slavery near Meereen."
+    ],
+    [
+     337,
+     "Joins the Second Sons."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     279,
+     "Hugor Hill"
+    ]
+   ]
+  },
+  {
+   "id": "jeyne-poole",
+   "n": "Jeyne Poole",
+   "r": "Sansa's companion",
+   "a": 5,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     29,
+     "Attends the Hand's tourney with Sansa."
+    ],
+    [
+     51,
+     "Is taken away from Sansa after Ned's arrest."
+    ],
+    [
+     308,
+     "Is made to marry Ramsay under Arya's name."
+    ],
+    [
+     322,
+     "Escapes Winterfell with Theon."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "arya",
+   "n": "Arya Stark",
+   "r": "Stark daughter",
+   "a": 7,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     7,
+     "Watches the boys practice swordsmanship."
+    ],
+    [
+     65,
+     "Sees Joffrey order her father's execution."
+    ],
+    [
+     177,
+     "Accuses Sandor of killing Mycah."
+    ],
+    [
+     217,
+     "Uses Jaqen’s coin to get passage to Braavos."
+    ],
+    [
+     231,
+     "Enters the House of Black and White."
+    ],
+    [
+     259,
+     "Kills Dareon and wakes unable to see."
+    ],
+    [
+     316,
+     "Sees through a cat's eyes while blind."
+    ],
+    [
+     335,
+     "Becomes an apprentice of the Faceless Men."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     74,
+     "Arry"
+    ],
+    [
+     259,
+     "Cat of the Canals"
+    ]
+   ]
+  },
+  {
+   "id": "sansa",
+   "n": "Sansa Stark",
+   "r": "Stark daughter",
+   "a": 7,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     16,
+     "Loses her direwolf Lady."
+    ],
+    [
+     57,
+     "Pleads publicly for her father's life."
+    ],
+    [
+     135,
+     "Turns down Sandor's offer to leave with him."
+    ],
+    [
+     171,
+     "Is made to marry Tyrion."
+    ],
+    [
+     211,
+     "Takes the name Alayne Stone."
+    ],
+    [
+     223,
+     "Hears Lysa admit to poisoning Jon Arryn."
+    ],
+    [
+     235,
+     "Supports Littlefinger's account of Lysa's death."
+    ],
+    [
+     266,
+     "Helps Robert Arryn descend from the Eyrie."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     211,
+     "Alayne Stone"
+    ]
+   ]
+  },
+  {
+   "id": "joffrey",
+   "n": "Joffrey Baratheon",
+   "r": "Crown prince",
+   "a": 7,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     15,
+     "Attacks Mycah by the Trident."
+    ],
+    [
+     45,
+     "Is confirmed to be Jaime and Cersei's child."
+    ],
+    [
+     65,
+     "Orders Ned's execution."
+    ],
+    [
+     75,
+     "Makes Dontos a fool."
+    ],
+    [
+     105,
+     "Punishes Sansa for Robb's victory."
+    ],
+    [
+     138,
+     "Agrees to marry Margaery."
+    ],
+    [
+     203,
+     "Dies during his wedding feast."
+    ]
+   ],
+   "main": true,
+   "dead": 203
+  },
+  {
+   "id": "jaime",
+   "n": "Jaime Lannister",
+   "r": "Kingsguard knight",
+   "a": 8,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     8,
+     "Pushes Bran out of a tower."
+    ],
+    [
+     45,
+     "Is confirmed as the father of Cersei's children."
+    ],
+    [
+     128,
+     "Acknowledges to Catelyn that he pushed Bran."
+    ],
+    [
+     164,
+     "Loses his sword hand."
+    ],
+    [
+     187,
+     "Rescues Brienne from the bear pit."
+    ],
+    [
+     220,
+     "Frees Tyrion from custody."
+    ],
+    [
+     269,
+     "Orders Cersei's plea for help burned."
+    ],
+    [
+     319,
+     "Meets Brienne after the surrender of Raventree Hall."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "cersei",
+   "n": "Cersei Lannister",
+   "r": "Queen",
+   "a": 8,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     8,
+     "Is discovered with Jaime in the tower."
+    ],
+    [
+     49,
+     "Rejects Ned's claim to authority after Robert's death."
+    ],
+    [
+     76,
+     "Accepts Tyrion as acting Hand."
+    ],
+    [
+     127,
+     "Takes Alayaya hostage."
+    ],
+    [
+     203,
+     "Accuses Tyrion of poisoning Joffrey."
+    ],
+    [
+     249,
+     "Agrees to restore the Faith's armed orders."
+    ],
+    [
+     268,
+     "Is arrested by the Faith."
+    ],
+    [
+     336,
+     "Performs a public walk of atonement."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jorah",
+   "n": "Jorah Mormont",
+   "r": "Exiled knight",
+   "a": 11,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     23,
+     "Advises Daenerys during the journey into the Dothraki sea."
+    ],
+    [
+     64,
+     "Carries Daenerys into the tent during the rite."
+    ],
+    [
+     100,
+     "Brings news of Robert's death."
+    ],
+    [
+     200,
+     "Is exposed as a former informer for the crown."
+    ],
+    [
+     214,
+     "Is banished by Daenerys."
+    ],
+    [
+     214,
+     "Is banished from Meereen."
+    ],
+    [
+     298,
+     "Holds Tyrion captive to bring him to Daenerys."
+    ],
+    [
+     328,
+     "Escapes slavery with Tyrion and Penny."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sandor",
+   "n": "Sandor Clegane",
+   "r": "Joffrey's sworn shield",
+   "a": 16,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     16,
+     "Returns with Mycah's body."
+    ],
+    [
+     29,
+     "Tells Sansa how he was burned."
+    ],
+    [
+     114,
+     "Rescues Sansa during the riot."
+    ],
+    [
+     132,
+     "Refuses another sortie during the battle."
+    ],
+    [
+     177,
+     "Wins his trial by combat against Beric."
+    ],
+    [
+     186,
+     "Takes Arya captive."
+    ],
+    [
+     217,
+     "Is left badly wounded after the fight at the inn."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "petyr",
+   "n": "Petyr Baelish",
+   "r": "Master of coin",
+   "a": 18,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     18,
+     "Claims the assassin's dagger belonged to Tyrion."
+    ],
+    [
+     20,
+     "Reunites Ned and Catelyn."
+    ],
+    [
+     49,
+     "Betrays Ned in the throne room."
+    ],
+    [
+     204,
+     "Arranges Sansa’s escape and has Dontos killed."
+    ],
+    [
+     211,
+     "Marries Lysa Arryn."
+    ],
+    [
+     223,
+     "Pushes Lysa through the Moon Door."
+    ],
+    [
+     248,
+     "Secures a year to govern the Vale."
+    ],
+    [
+     266,
+     "Tells Sansa about his plan for her to marry Harrold Hardyng."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     18,
+     "Littlefinger"
+    ]
+   ]
+  },
+  {
+   "id": "varys",
+   "n": "Varys",
+   "r": "Master of whisperers",
+   "a": 18,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     18,
+     "Meets Catelyn secretly in King's Landing."
+    ],
+    [
+     30,
+     "Warns Ned that the king may have been marked for death."
+    ],
+    [
+     58,
+     "Visits Ned in the black cells."
+    ],
+    [
+     76,
+     "Finds Shae soon after Tyrion arrives."
+    ],
+    [
+     343,
+     "Kills Pycelle and mortally wounds Kevan."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "renly",
+   "n": "Renly Baratheon",
+   "r": "Robert's youngest brother",
+   "a": 20,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     47,
+     "Urges Ned to seize the royal children."
+    ],
+    [
+     95,
+     "Holds court with his army at Bitterbridge."
+    ],
+    [
+     104,
+     "Refuses to yield to Stannis."
+    ],
+    [
+     106,
+     "Is killed by a shadow."
+    ]
+   ],
+   "main": true,
+   "dead": 106
+  },
+  {
+   "id": "jeor",
+   "n": "Jeor Mormont",
+   "r": "Lord Commander",
+   "a": 21,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     21,
+     "Discusses the Watch's condition with Tyrion."
+    ],
+    [
+     52,
+     "Survives a wight's attack."
+    ],
+    [
+     60,
+     "Gives Jon Longclaw."
+    ],
+    [
+     70,
+     "Plans to lead a ranging beyond the Wall."
+    ],
+    [
+     107,
+     "Establishes a camp at the Fist."
+    ],
+    [
+     176,
+     "Is killed in the mutiny at Craster’s Keep."
+    ]
+   ],
+   "main": true,
+   "dead": 176
+  },
+  {
+   "id": "aemon",
+   "n": "Maester Aemon",
+   "r": "Night's Watch maester",
+   "a": 21,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     41,
+     "Hears Jon's appeal on behalf of Sam."
+    ],
+    [
+     48,
+     "Takes Sam as his steward."
+    ],
+    [
+     60,
+     "Tells Jon he was born a Targaryen."
+    ],
+    [
+     230,
+     "Leaves the Wall for Oldtown."
+    ],
+    [
+     260,
+     "Dies aboard the Cinnamon Wind."
+    ]
+   ],
+   "dead": 260
+  },
+  {
+   "id": "sam",
+   "n": "Samwell Tarly",
+   "r": "Night's Watch recruit",
+   "a": 26,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     26,
+     "Arrives at Castle Black and struggles in training."
+    ],
+    [
+     70,
+     "Helps bring Jon back after he tries to leave."
+    ],
+    [
+     79,
+     "Finds maps for the ranging."
+    ],
+    [
+     161,
+     "Kills an Other with dragonglass."
+    ],
+    [
+     221,
+     "Urges rival candidates to support Jon."
+    ],
+    [
+     230,
+     "Is sent to Oldtown to train as a maester."
+    ],
+    [
+     260,
+     "Mourns Aemon on the way to Oldtown."
+    ],
+    [
+     270,
+     "Reaches the Citadel and tells Marwyn about the dragons."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "gendry",
+   "n": "Gendry",
+   "r": "Smith's apprentice",
+   "a": 27,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     27,
+     "Shows Ned the bull's-head helm he made."
+    ],
+    [
+     78,
+     "Is sought by the gold cloaks."
+    ],
+    [
+     99,
+     "Is put to work at Harrenhal."
+    ],
+    [
+     137,
+     "Leaves Harrenhal with Arya and Hot Pie."
+    ],
+    [
+     182,
+     "Joins Beric’s brotherhood."
+    ],
+    [
+     262,
+     "Is working at the crossroads inn."
+    ],
+    [
+     267,
+     "Is reported to have killed Biter."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "thoros",
+   "n": "Thoros of Myr",
+   "r": "Red priest",
+   "a": 29,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     29,
+     "Takes part in the Hand's tourney."
+    ],
+    [
+     177,
+     "Serves with Beric's brotherhood, judging Sandor."
+    ],
+    [
+     182,
+     "Restores Beric after the trial."
+    ],
+    [
+     186,
+     "Tells Arya about the first time Beric died."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "barristan",
+   "n": "Barristan Selmy",
+   "r": "Kingsguard knight",
+   "a": 30,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     30,
+     "Helps persuade Robert to stay out of the melee."
+    ],
+    [
+     57,
+     "Is dismissed from the Kingsguard."
+    ],
+    [
+     200,
+     "Reveals he has been traveling as Arstan Whitebeard."
+    ],
+    [
+     214,
+     "Swears to serve Daenerys."
+    ],
+    [
+     338,
+     "Takes Hizdahr into custody."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bronn",
+   "n": "Bronn",
+   "r": "Sellsword",
+   "a": 31,
+   "x": 1350,
+   "y": 942,
+   "f": [
+    [
+     31,
+     "Fights alongside Tyrion during the attack in the mountains."
+    ],
+    [
+     38,
+     "Volunteers to champion Tyrion."
+    ],
+    [
+     40,
+     "Kills Ser Vardis in single combat."
+    ],
+    [
+     62,
+     "Brings Shae to Tyrion."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "osha",
+   "n": "Osha",
+   "r": "Wildling fugitive",
+   "a": 37,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     37,
+     "Is taken captive after the attack on Bran."
+    ],
+    [
+     53,
+     "Warns Bran about what lies beyond the Wall."
+    ],
+    [
+     142,
+     "Leaves Winterfell with Rickon."
+    ]
+   ]
+  },
+  {
+   "id": "beric",
+   "n": "Beric Dondarrion",
+   "r": "Riverlands knight",
+   "a": 43,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     43,
+     "Is sent to bring Gregor to justice."
+    ],
+    [
+     177,
+     "Judges the accusations against Sandor."
+    ],
+    [
+     182,
+     "Returns to life after fighting Sandor."
+    ],
+    [
+     186,
+     "Keeps Arya with the brotherhood while seeking a ransom."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tywin",
+   "n": "Tywin Lannister",
+   "r": "Lord of Casterly Rock",
+   "a": 56,
+   "x": -578,
+   "y": 533,
+   "f": [
+    [
+     56,
+     "Enlists Tyrion's mountain clansmen."
+    ],
+    [
+     69,
+     "Sends Tyrion to act as Hand."
+    ],
+    [
+     111,
+     "Takes his army from Harrenhal."
+    ],
+    [
+     138,
+     "Accepts the office of Hand in open court."
+    ],
+    [
+     220,
+     "Is killed by Tyrion."
+    ]
+   ],
+   "main": true,
+   "dead": 220
+  },
+  {
+   "id": "shae",
+   "n": "Shae",
+   "r": "Camp follower",
+   "a": 62,
+   "x": 1186,
+   "y": -280,
+   "f": [
+    [
+     62,
+     "Is brought to Tyrion's camp by Bronn."
+    ],
+    [
+     76,
+     "Is found by Varys in King's Landing."
+    ],
+    [
+     117,
+     "Is brought into the Red Keep as a maid."
+    ],
+    [
+     213,
+     "Testifies against Tyrion."
+    ],
+    [
+     220,
+     "Is killed by Tyrion."
+    ]
+   ],
+   "dead": 220
+  },
+  {
+   "id": "stannis",
+   "n": "Stannis Baratheon",
+   "r": "Lord of Dragonstone",
+   "a": 73,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     73,
+     "Holds court at Dragonstone after Robert's death."
+    ],
+    [
+     83,
+     "Circulates letters disputing Joffrey's parentage."
+    ],
+    [
+     104,
+     "Meets Renly outside Storm's End."
+    ],
+    [
+     135,
+     "Is reported defeated at the Blackwater."
+    ],
+    [
+     216,
+     "Attacks Mance Rayder’s host at the Wall."
+    ],
+    [
+     297,
+     "Takes Deepwood Motte."
+    ],
+    [
+     333,
+     "Is stranded with his army in the snow."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "melisandre",
+   "n": "Melisandre",
+   "r": "Red priestess",
+   "a": 73,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     73,
+     "Survives drinking from Cressen's poisoned cup."
+    ],
+    [
+     83,
+     "Presides over the burning of the images of the Seven."
+    ],
+    [
+     115,
+     "Gives birth to a shadow beneath Storm's End."
+    ],
+    [
+     302,
+     "Reveals she disguised Mance and Rattleshirt using a glamour."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "davos",
+   "n": "Davos Seaworth",
+   "r": "Knight of Dragonstone",
+   "a": 73,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     73,
+     "Speaks with Cressen at Dragonstone."
+    ],
+    [
+     83,
+     "Questions Stannis about supporting Melisandre."
+    ],
+    [
+     115,
+     "Rows Melisandre beneath Storm's End."
+    ],
+    [
+     148,
+     "Survives the Blackwater and is rescued at sea."
+    ],
+    [
+     179,
+     "Becomes Stannis’s Hand."
+    ],
+    [
+     206,
+     "Sends Edric Storm away to save him."
+    ],
+    [
+     290,
+     "Is imprisoned after speaking for Stannis in White Harbor."
+    ],
+    [
+     300,
+     "Is asked to retrieve Rickon from Skagos."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jaqen",
+   "n": "Jaqen H'ghar",
+   "r": "Yoren's prisoner",
+   "a": 74,
+   "x": 525,
+   "y": 1348,
+   "f": [
+    [
+     78,
+     "Speaks to Arya from the prison wagon."
+    ],
+    [
+     87,
+     "Escapes the fire with Arya's help."
+    ],
+    [
+     103,
+     "Offers to kill three people for Arya."
+    ],
+    [
+     120,
+     "Helps free the northern captives and gives Arya a coin."
+    ]
+   ]
+  },
+  {
+   "id": "jojen",
+   "n": "Jojen Reed",
+   "r": "Reed envoy",
+   "a": 94,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     94,
+     "Arrives at Winterfell for the harvest feast."
+    ],
+    [
+     101,
+     "Describes his greensight to Bran."
+    ],
+    [
+     108,
+     "Warns of the sea coming to Winterfell."
+    ],
+    [
+     142,
+     "Leaves Winterfell with Bran."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "meera",
+   "n": "Meera Reed",
+   "r": "Reed envoy",
+   "a": 94,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     94,
+     "Comes to Winterfell with her brother."
+    ],
+    [
+     101,
+     "Snares Summer in a net during their game."
+    ],
+    [
+     142,
+     "Leaves with Bran's group."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "brienne",
+   "n": "Brienne of Tarth",
+   "r": "Melee competitor",
+   "a": 95,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     95,
+     "Wins the melee and joins Renly's guard."
+    ],
+    [
+     106,
+     "Escapes with Catelyn after Renly is killed."
+    ],
+    [
+     112,
+     "Swears to serve Catelyn."
+    ],
+    [
+     187,
+     "Escapes the bear pit with Jaime’s help."
+    ],
+    [
+     215,
+     "Accepts Oathkeeper and a mission to find Sansa."
+    ],
+    [
+     234,
+     "Takes Podrick along on her search."
+    ],
+    [
+     267,
+     "Is placed on the rope by the brotherhood."
+    ],
+    [
+     319,
+     "Asks Jaime to come alone to find Sansa."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "gilly",
+   "n": "Gilly",
+   "r": "Craster’s wife",
+   "a": 96,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     96,
+     "Asks Jon for help escaping Craster."
+    ],
+    [
+     176,
+     "Leaves Craster's Keep with Sam and her baby."
+    ],
+    [
+     189,
+     "Escapes an attack by wights."
+    ],
+    [
+     218,
+     "Nurses her son and Dalla's child at Castle Black."
+    ],
+    [
+     240,
+     "Tells Sam that Jon exchanged the babies before they sailed."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "asha",
+   "n": "Asha Greyjoy",
+   "r": "Ironborn captain",
+   "a": 97,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     97,
+     "Reveals to Theon that she is his sister."
+    ],
+    [
+     97,
+     "Is assigned a part in Balon's invasion."
+    ],
+    [
+     129,
+     "Urges Theon to give up Winterfell."
+    ],
+    [
+     244,
+     "Loses the kingsmoot to Euron."
+    ],
+    [
+     297,
+     "Is taken when Stannis captures Deepwood Motte."
+    ],
+    [
+     333,
+     "Recognizes Theon in Stannis's camp."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "podrick",
+   "n": "Podrick Payne",
+   "r": "Tyrion's squire",
+   "a": 102,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     102,
+     "Tells Tyrion that Lancel has arrived."
+    ],
+    [
+     134,
+     "Saves Tyrion from Mandon Moore."
+    ],
+    [
+     140,
+     "Is still attending Tyrion after the battle."
+    ],
+    [
+     234,
+     "Joins Brienne's search."
+    ],
+    [
+     267,
+     "Is put on the rope by the brotherhood."
+    ]
+   ]
+  },
+  {
+   "id": "reek",
+   "n": "Reek",
+   "r": "Rodrik's captive",
+   "a": 108,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     108,
+     "Is brought back to Winterfell as a prisoner."
+    ],
+    [
+     123,
+     "Proposes a deception to Theon after the hunt fails."
+    ],
+    [
+     129,
+     "Leaves to recruit defenders."
+    ],
+    [
+     139,
+     "Reveals he is Ramsay Snow and turns on Theon."
+    ],
+    [
+     308,
+     "Marries Jeyne Poole while she is presented as Arya Stark."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     139,
+     "Ramsay Snow"
+    ],
+    [
+     215,
+     "Ramsay Bolton"
+    ]
+   ]
+  },
+  {
+   "id": "ygritte",
+   "n": "Ygritte",
+   "r": "Wildling scout",
+   "a": 124,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     124,
+     "Is captured and released by Jon."
+    ],
+    [
+     124,
+     "Tells Jon the story of Bael the Bard."
+    ],
+    [
+     141,
+     "Speaks for Jon after Qhorin dies."
+    ],
+    [
+     169,
+     "Becomes Jon’s lover."
+    ],
+    [
+     198,
+     "Dies after the attack on Castle Black."
+    ]
+   ],
+   "main": true,
+   "dead": 198
+  },
+  {
+   "id": "margaery",
+   "n": "Margaery Tyrell",
+   "r": "Tyrell noblewoman",
+   "a": 138,
+   "x": -638,
+   "y": 201,
+   "f": [
+    [
+     138,
+     "Is betrothed to Joffrey in open court."
+    ],
+    [
+     149,
+     "Invites Sansa to dine with Olenna."
+    ],
+    [
+     202,
+     "Marries Joffrey."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "olenna",
+   "n": "Olenna Tyrell",
+   "r": "Tyrell matriarch",
+   "a": 149,
+   "x": -289,
+   "y": -247,
+   "f": [
+    [
+     149,
+     "Questions Sansa privately about Joffrey."
+    ],
+    [
+     159,
+     "Supports a match between Sansa and Willas."
+    ],
+    [
+     202,
+     "Adjusts Sansa's hairnet during the wedding festivities."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "mance",
+   "n": "Mance Rayder",
+   "r": "Free folk leader",
+   "a": 150,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     150,
+     "Hears Jon's reasons for leaving the Watch."
+    ],
+    [
+     158,
+     "Sends Jon's party to cross the Wall."
+    ],
+    [
+     216,
+     "Offers terms to the Watch before Stannis attacks."
+    ],
+    [
+     302,
+     "Is revealed to have survived the burning using a glamour."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "missandei",
+   "n": "Missandei",
+   "r": "Astapori interpreter",
+   "a": 166,
+   "x": 1596,
+   "y": 468,
+   "f": [
+    [
+     166,
+     "Interprets for Kraznys in Astapor."
+    ],
+    [
+     170,
+     "Is freed by Daenerys."
+    ],
+    [
+     200,
+     "Accompanies Daenerys near Meereen when she is attacked."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "oberyn",
+   "n": "Oberyn Martell",
+   "r": "Dornish prince",
+   "a": 181,
+   "x": -380,
+   "y": 1028,
+   "f": [
+    [
+     181,
+     "Comes to King’s Landing in Doran's place."
+    ],
+    [
+     181,
+     "Wants justice for Elia."
+    ],
+    [
+     209,
+     "Sits as one of Tyrion’s judges."
+    ],
+    [
+     213,
+     "Champions Tyrion and is killed by Gregor."
+    ]
+   ],
+   "main": true,
+   "dead": 213
+  },
+  {
+   "id": "daario",
+   "n": "Daario Naharis",
+   "r": "Stormcrows captain",
+   "a": 185,
+   "x": 641,
+   "y": -533,
+   "f": [
+    [
+     185,
+     "Kills the other Stormcrows captains and defects to Daenerys."
+    ],
+    [
+     200,
+     "Draws Daenerys’s interest during the siege of Meereen."
+    ],
+    [
+     214,
+     "Brings Daenerys the latest news from the Yunkish front."
+    ],
+    [
+     314,
+     "Asks Daenerys to marry him before she weds Hizdahr."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "doran",
+   "n": "Doran Martell",
+   "r": "Prince of Dorne",
+   "a": 227,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     227,
+     "Orders the Sand Snakes taken into custody."
+    ],
+    [
+     265,
+     "Tells Arianne about his old pact with the Targaryens."
+    ],
+    [
+     309,
+     "Receives Balon Swann in Sunspear."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "arianne",
+   "n": "Arianne Martell",
+   "r": "Dornish princess",
+   "a": 238,
+   "x": 1133,
+   "y": 1220,
+   "f": [
+    [
+     238,
+     "Enlists Arys in her plan to crown Myrcella."
+    ],
+    [
+     246,
+     "Is captured while taking Myrcella across Dorne."
+    ],
+    [
+     265,
+     "Learns that Doran once pledged her to Viserys."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "euron",
+   "n": "Euron Greyjoy",
+   "r": "Ironborn claimant",
+   "a": 243,
+   "x": -390,
+   "y": 802,
+   "f": [
+    [
+     244,
+     "Wins the kingsmoot after promising dragons and conquest."
+    ],
+    [
+     254,
+     "Takes the Shield Islands with the Iron Fleet."
+    ],
+    [
+     254,
+     "Sends Victarion to seek Daenerys."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "victarion",
+   "n": "Victarion Greyjoy",
+   "r": "Iron Fleet commander",
+   "a": 243,
+   "x": 831,
+   "y": -373,
+   "f": [
+    [
+     243,
+     "Returns to Old Wyk to press his claim."
+    ],
+    [
+     244,
+     "Loses the kingsmoot to Euron."
+    ],
+    [
+     254,
+     "Is ordered to bring Daenerys to Euron."
+    ],
+    [
+     327,
+     "Has his wound treated by Moqorro."
+    ],
+    [
+     334,
+     "Makes his own plans for the dragon horn."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "quentyn",
+   "n": "Quentyn Martell",
+   "r": "Dornish prince",
+   "a": 277,
+   "x": 865,
+   "y": 1212,
+   "f": [
+    [
+     277,
+     "Searches Volantis for passage east."
+    ],
+    [
+     296,
+     "Joins the Windblown under a false name."
+    ],
+    [
+     301,
+     "Offers to marry Daenerys under the Dornish pact."
+    ],
+    [
+     331,
+     "Enlists the Tattered Prince for his dragon plan."
+    ],
+    [
+     339,
+     "Is burned in the dragon pit."
+    ],
+    [
+     341,
+     "Dies of his burns."
+    ]
+   ],
+   "main": true,
+   "dead": 341,
+   "rs": [
+    [
+     296,
+     "Frog"
+    ]
+   ]
+  },
+  {
+   "id": "young-griff",
+   "n": "Young Griff",
+   "r": "Griff's ward",
+   "a": 279,
+   "x": -434,
+   "y": 50,
+   "f": [
+    [
+     279,
+     "Travels aboard the Shy Maid with Griff."
+    ],
+    [
+     289,
+     "Is presented as Aegon Targaryen."
+    ],
+    [
+     295,
+     "Persuades the Golden Company to invade Westeros."
+    ],
+    [
+     332,
+     "Insists on taking part in the attack on Storm's End."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     289,
+     "Aegon Targaryen"
+    ]
+   ]
+  },
+  {
+   "id": "griff",
+   "n": "Griff",
+   "r": "Sellsword escort",
+   "a": 279,
+   "x": 1468,
+   "y": 162,
+   "f": [
+    [
+     279,
+     "Commands the party aboard the Shy Maid."
+    ],
+    [
+     289,
+     "Is identified as Jon Connington."
+    ],
+    [
+     293,
+     "Is revealed to have pulled Tyrion from the river."
+    ],
+    [
+     295,
+     "Conceals his greyscale."
+    ],
+    [
+     332,
+     "Captures Griffin's Roost."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     289,
+     "Jon Connington"
+    ]
+   ]
+  },
+  {
+   "id": "hizdahr",
+   "n": "Hizdahr zo Loraq",
+   "r": "Meereenese noble",
+   "a": 294,
+   "x": -40,
+   "y": 1182,
+   "f": [
+    [
+     294,
+     "Is proposed as a husband for Daenerys."
+    ],
+    [
+     314,
+     "Marries Daenerys."
+    ],
+    [
+     321,
+     "Hosts a feast to mark the peace with Yunkai."
+    ],
+    [
+     338,
+     "Is taken into custody by Barristan."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "penny",
+   "n": "Penny",
+   "r": "Traveling performer",
+   "a": 298,
+   "x": 264,
+   "y": -453,
+   "f": [
+    [
+     298,
+     "Confronts Tyrion in Volantis over her brother's death."
+    ],
+    [
+     311,
+     "Performs with Tyrion aboard the trading ship."
+    ],
+    [
+     318,
+     "Is sold alongside Tyrion."
+    ],
+    [
+     328,
+     "Escapes with Tyrion and Jorah."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "ned",
+   "bran",
+   1
+  ],
+  [
+   "ned",
+   "robb",
+   1
+  ],
+  [
+   "ned",
+   "jon",
+   1
+  ],
+  [
+   "robb",
+   "bran",
+   1
+  ],
+  [
+   "jon",
+   "robb",
+   1
+  ],
+  [
+   "jon",
+   "bran",
+   1
+  ],
+  [
+   "theon",
+   "ned",
+   1
+  ],
+  [
+   "catelyn",
+   "ned",
+   2
+  ],
+  [
+   "catelyn",
+   "bran",
+   2
+  ],
+  [
+   "dany",
+   "viserys",
+   3
+  ],
+  [
+   "drogo",
+   "dany",
+   3
+  ],
+  [
+   "viserys",
+   "drogo",
+   3
+  ],
+  [
+   "ned",
+   "robert",
+   4
+  ],
+  [
+   "tyrion",
+   "jon",
+   5
+  ],
+  [
+   "catelyn",
+   "robb",
+   6
+  ],
+  [
+   "jon",
+   "arya",
+   7
+  ],
+  [
+   "arya",
+   "sansa",
+   7
+  ],
+  [
+   "ned",
+   "arya",
+   7
+  ],
+  [
+   "bran",
+   "cersei",
+   8
+  ],
+  [
+   "bran",
+   "jaime",
+   8
+  ],
+  [
+   "cersei",
+   "jaime",
+   8
+  ],
+  [
+   "robert",
+   "cersei",
+   8
+  ],
+  [
+   "tyrion",
+   "jaime",
+   9
+  ],
+  [
+   "tyrion",
+   "cersei",
+   9
+  ],
+  [
+   "tyrion",
+   "joffrey",
+   9
+  ],
+  [
+   "cersei",
+   "joffrey",
+   9
+  ],
+  [
+   "catelyn",
+   "jon",
+   10
+  ],
+  [
+   "dany",
+   "jorah",
+   11
+  ],
+  [
+   "sansa",
+   "joffrey",
+   15
+  ],
+  [
+   "joffrey",
+   "arya",
+   15
+  ],
+  [
+   "ned",
+   "sansa",
+   16
+  ],
+  [
+   "sandor",
+   "joffrey",
+   16
+  ],
+  [
+   "catelyn",
+   "petyr",
+   18
+  ],
+  [
+   "catelyn",
+   "varys",
+   18
+  ],
+  [
+   "ned",
+   "petyr",
+   20
+  ],
+  [
+   "tyrion",
+   "jeor",
+   21
+  ],
+  [
+   "jeor",
+   "aemon",
+   21
+  ],
+  [
+   "jon",
+   "sam",
+   26
+  ],
+  [
+   "gendry",
+   "ned",
+   27
+  ],
+  [
+   "catelyn",
+   "tyrion",
+   28
+  ],
+  [
+   "sansa",
+   "sandor",
+   29
+  ],
+  [
+   "sansa",
+   "jeyne-poole",
+   29
+  ],
+  [
+   "ned",
+   "varys",
+   30
+  ],
+  [
+   "tyrion",
+   "bronn",
+   31
+  ],
+  [
+   "theon",
+   "bran",
+   37
+  ],
+  [
+   "theon",
+   "robb",
+   37
+  ],
+  [
+   "bran",
+   "osha",
+   37
+  ],
+  [
+   "osha",
+   "robb",
+   37
+  ],
+  [
+   "jon",
+   "aemon",
+   41
+  ],
+  [
+   "ned",
+   "cersei",
+   45
+  ],
+  [
+   "robert",
+   "renly",
+   47
+  ],
+  [
+   "ned",
+   "renly",
+   47
+  ],
+  [
+   "jon",
+   "jeor",
+   48
+  ],
+  [
+   "sam",
+   "aemon",
+   48
+  ],
+  [
+   "ned",
+   "joffrey",
+   49
+  ],
+  [
+   "sansa",
+   "cersei",
+   51
+  ],
+  [
+   "tyrion",
+   "tywin",
+   56
+  ],
+  [
+   "jorah",
+   "drogo",
+   61
+  ],
+  [
+   "tyrion",
+   "shae",
+   62
+  ],
+  [
+   "stannis",
+   "davos",
+   73
+  ],
+  [
+   "stannis",
+   "melisandre",
+   73
+  ],
+  [
+   "tyrion",
+   "varys",
+   76
+  ],
+  [
+   "arya",
+   "jaqen",
+   78
+  ],
+  [
+   "arya",
+   "gendry",
+   78
+  ],
+  [
+   "davos",
+   "melisandre",
+   83
+  ],
+  [
+   "bran",
+   "jojen",
+   94
+  ],
+  [
+   "bran",
+   "meera",
+   94
+  ],
+  [
+   "jojen",
+   "meera",
+   94
+  ],
+  [
+   "renly",
+   "catelyn",
+   95
+  ],
+  [
+   "renly",
+   "brienne",
+   95
+  ],
+  [
+   "catelyn",
+   "brienne",
+   95
+  ],
+  [
+   "gilly",
+   "jon",
+   96
+  ],
+  [
+   "theon",
+   "asha",
+   97
+  ],
+  [
+   "tyrion",
+   "podrick",
+   102
+  ],
+  [
+   "stannis",
+   "renly",
+   104
+  ],
+  [
+   "tyrion",
+   "sansa",
+   105
+  ],
+  [
+   "theon",
+   "reek",
+   119
+  ],
+  [
+   "jon",
+   "ygritte",
+   124
+  ],
+  [
+   "catelyn",
+   "jaime",
+   144
+  ],
+  [
+   "brienne",
+   "jaime",
+   144
+  ],
+  [
+   "sansa",
+   "olenna",
+   149
+  ],
+  [
+   "mance",
+   "jon",
+   150
+  ],
+  [
+   "mance",
+   "ygritte",
+   150
+  ],
+  [
+   "dany",
+   "missandei",
+   166
+  ],
+  [
+   "sam",
+   "gilly",
+   176
+  ],
+  [
+   "arya",
+   "sandor",
+   177
+  ],
+  [
+   "arya",
+   "beric",
+   177
+  ],
+  [
+   "arya",
+   "thoros",
+   177
+  ],
+  [
+   "beric",
+   "thoros",
+   177
+  ],
+  [
+   "sandor",
+   "beric",
+   177
+  ],
+  [
+   "tyrion",
+   "oberyn",
+   181
+  ],
+  [
+   "gendry",
+   "beric",
+   182
+  ],
+  [
+   "dany",
+   "daario",
+   185
+  ],
+  [
+   "dany",
+   "barristan",
+   200
+  ],
+  [
+   "jorah",
+   "barristan",
+   200
+  ],
+  [
+   "petyr",
+   "sansa",
+   204
+  ],
+  [
+   "brienne",
+   "sansa",
+   215
+  ],
+  [
+   "stannis",
+   "mance",
+   216
+  ],
+  [
+   "stannis",
+   "jon",
+   219
+  ],
+  [
+   "brienne",
+   "podrick",
+   234
+  ],
+  [
+   "euron",
+   "victarion",
+   243
+  ],
+  [
+   "euron",
+   "asha",
+   244
+  ],
+  [
+   "asha",
+   "victarion",
+   244
+  ],
+  [
+   "arianne",
+   "doran",
+   265
+  ],
+  [
+   "doran",
+   "quentyn",
+   277
+  ],
+  [
+   "tyrion",
+   "griff",
+   279
+  ],
+  [
+   "tyrion",
+   "young-griff",
+   279
+  ],
+  [
+   "griff",
+   "young-griff",
+   279
+  ],
+  [
+   "jon",
+   "melisandre",
+   281
+  ],
+  [
+   "dany",
+   "hizdahr",
+   294
+  ],
+  [
+   "stannis",
+   "asha",
+   297
+  ],
+  [
+   "tyrion",
+   "penny",
+   298
+  ],
+  [
+   "tyrion",
+   "jorah",
+   298
+  ],
+  [
+   "dany",
+   "quentyn",
+   301
+  ],
+  [
+   "mance",
+   "melisandre",
+   302
+  ],
+  [
+   "reek",
+   "jeyne-poole",
+   308
+  ],
+  [
+   "theon",
+   "jeyne-poole",
+   308
+  ],
+  [
+   "jorah",
+   "penny",
+   311
+  ],
+  [
+   "barristan",
+   "hizdahr",
+   326
+  ],
+  [
+   "stannis",
+   "theon",
+   333
+  ]
+ ],
+ "couples": [
+  [
+   "ned",
+   "catelyn",
+   2,
+   65
+  ],
+  [
+   "robert",
+   "cersei",
+   8,
+   49
+  ],
+  [
+   "jaime",
+   "cersei",
+   8
+  ],
+  [
+   "dany",
+   "drogo",
+   11,
+   68
+  ],
+  [
+   "jon",
+   "ygritte",
+   169,
+   184
+  ],
+  [
+   "dany",
+   "daario",
+   314
+  ]
+ ],
+ "kids": [
+  [
+   "ned",
+   "bran",
+   1
+  ],
+  [
+   "ned",
+   "robb",
+   1
+  ],
+  [
+   "catelyn",
+   "bran",
+   2
+  ],
+  [
+   "catelyn",
+   "robb",
+   6
+  ],
+  [
+   "catelyn",
+   "arya",
+   7
+  ],
+  [
+   "catelyn",
+   "sansa",
+   7
+  ],
+  [
+   "cersei",
+   "joffrey",
+   9
+  ],
+  [
+   "ned",
+   "sansa",
+   16
+  ],
+  [
+   "ned",
+   "arya",
+   22
+  ],
+  [
+   "jaime",
+   "joffrey",
+   45
+  ],
+  [
+   "tywin",
+   "tyrion",
+   56
+  ],
+  [
+   "tywin",
+   "jaime",
+   56
+  ],
+  [
+   "tywin",
+   "cersei",
+   56
+  ],
+  [
+   "doran",
+   "arianne",
+   238
+  ],
+  [
+   "doran",
+   "quentyn",
+   277
+  ]
+ ]
+}

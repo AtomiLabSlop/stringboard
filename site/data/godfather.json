@@ -1,0 +1,1827 @@
+{
+ "id": "godfather",
+ "title": "The Godfather Trilogy",
+ "type": "movie",
+ "parts": [
+  {
+   "n": "The Godfather",
+   "short": "The Godfather"
+  },
+  {
+   "n": "The Godfather Part II",
+   "short": "The Godfather Part II"
+  },
+  {
+   "n": "The Godfather Part III",
+   "short": "The Godfather Part III"
+  }
+ ],
+ "unit": "Minute",
+ "partLabel": "Film",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1030,
+   "title": "The wedding and Hollywood",
+   "text": "Vito Corleone receives petitioners during Connie's wedding while Michael introduces Kay to his family. Tom Hagen travels west to help Johnny Fontane obtain a film role.",
+   "kw": [
+    "Vito",
+    "Michael",
+    "Kay",
+    "Connie",
+    "Tom Hagen",
+    "Johnny Fontane"
+   ]
+  },
+  {
+   "ch": 1055,
+   "title": "Sollozzo's proposal",
+   "text": "Vito refuses to support Sollozzo's narcotics enterprise. The resulting attack leaves him hospitalized and exposes the family to a dangerous struggle for power.",
+   "kw": [
+    "Sollozzo",
+    "Vito",
+    "Luca Brasi",
+    "Fredo",
+    "Sonny",
+    "Tom"
+   ]
+  },
+  {
+   "ch": 1078,
+   "title": "The hospital and restaurant",
+   "text": "Michael intervenes when his father's hospital protection disappears. He subsequently kills Sollozzo and the corrupt police captain McCluskey, forcing him to flee the country.",
+   "kw": [
+    "Michael",
+    "Vito",
+    "Sollozzo",
+    "McCluskey",
+    "Enzo",
+    "Hospital"
+   ]
+  },
+  {
+   "ch": 1107,
+   "title": "Exile and escalation",
+   "text": "Michael takes refuge in Sicily and marries Apollonia. In America, Sonny clashes with Carlo while the conflict between the families intensifies.",
+   "kw": [
+    "Michael",
+    "Apollonia",
+    "Sonny",
+    "Carlo",
+    "Connie",
+    "Sicily"
+   ]
+  },
+  {
+   "ch": 1130,
+   "title": "Two losses and a settlement",
+   "text": "Sonny is murdered after leaving to defend Connie, and Michael loses Apollonia in Sicily. Vito negotiates a peace settlement that permits his surviving son to return.",
+   "kw": [
+    "Sonny",
+    "Carlo",
+    "Apollonia",
+    "Barzini",
+    "Tattaglia",
+    "Vito"
+   ]
+  },
+  {
+   "ch": 1150,
+   "title": "The successor",
+   "text": "Michael resumes his relationship with Kay and assumes increasing responsibility for the family's affairs. Vito warns him about the danger of betrayal, and later dies while playing with his grandson.",
+   "kw": [
+    "Michael",
+    "Kay",
+    "Vito",
+    "Anthony",
+    "Las Vegas",
+    "Moe Greene"
+   ]
+  },
+  {
+   "ch": 1171,
+   "title": "The baptism and the new Don",
+   "text": "Michael eliminates rival leaders and orders punishment for members of his own circle who betrayed the family. Connie confronts him over Carlo's death, while Kay witnesses the deference shown to her husband as the new Don.",
+   "kw": [
+    "Michael",
+    "Carlo",
+    "Tessio",
+    "Clemenza",
+    "Connie",
+    "Kay",
+    "Baptism"
+   ]
+  },
+  {
+   "ch": 2020,
+   "title": "The boy from Corleone",
+   "text": "A flashback shows young Vito escaping persecution in Sicily and reaching America. Decades later, Michael presides over a celebration for Anthony at the family's Nevada estate.",
+   "kw": [
+    "Vito",
+    "Don Ciccio",
+    "Michael",
+    "Anthony",
+    "Nevada",
+    "Ellis Island"
+   ]
+  },
+  {
+   "ch": 2048,
+   "title": "The Nevada attack",
+   "text": "Michael survives an attack at his home and suspects someone close to him. He travels to meet Hyman Roth and attempts to manage a territorial dispute involving Frank Pentangeli.",
+   "kw": [
+    "Michael",
+    "Kay",
+    "Roth",
+    "Pentangeli",
+    "Tom Hagen",
+    "Nevada"
+   ]
+  },
+  {
+   "ch": 2075,
+   "title": "Little Italy and the Rosatos",
+   "text": "Young Vito loses his job and enters into dealings with Clemenza. In the later timeline, Pentangeli survives an attack arranged during a supposed reconciliation.",
+   "kw": [
+    "Vito",
+    "Clemenza",
+    "Fanucci",
+    "Pentangeli",
+    "Rosato brothers",
+    "New York"
+   ]
+  },
+  {
+   "ch": 2107,
+   "title": "Havana and the revolution",
+   "text": "Michael travels to Cuba to discuss investments with Roth's associates. As the political situation collapses, Fredo inadvertently exposes his earlier dealings with Johnny Ola.",
+   "kw": [
+    "Michael",
+    "Fredo",
+    "Roth",
+    "Johnny Ola",
+    "Havana",
+    "Revolution"
+   ]
+  },
+  {
+   "ch": 2137,
+   "title": "Fanucci and the hearing",
+   "text": "Vito challenges Fanucci's control of the neighborhood, establishing his own influence. Michael faces a Senate investigation while Pentangeli is prepared to testify against him.",
+   "kw": [
+    "Vito",
+    "Fanucci",
+    "Michael",
+    "Pentangeli",
+    "Senate",
+    "Tom Hagen"
+   ]
+  },
+  {
+   "ch": 2170,
+   "title": "Testimony and separation",
+   "text": "Pentangeli changes his testimony after seeing his brother in the hearing room. Kay reveals that she deliberately ended her pregnancy and wants to escape Michael's control.",
+   "kw": [
+    "Pentangeli",
+    "Vincenzo",
+    "Michael",
+    "Kay",
+    "Tom",
+    "Senate"
+   ]
+  },
+  {
+   "ch": 2190,
+   "title": "A return to Sicily",
+   "text": "The earlier timeline follows Vito as he returns to Sicily and takes revenge on Don Ciccio. In Nevada, Michael reveals his knowledge of Fredo's betrayal and later permits a public reconciliation.",
+   "kw": [
+    "Vito",
+    "Ciccio",
+    "Fredo",
+    "Michael",
+    "Connie",
+    "Sicily"
+   ]
+  },
+  {
+   "ch": 2200,
+   "title": "The price of power",
+   "text": "After their mother's death, Michael authorizes the deaths of Fredo and Roth; Pentangeli also dies after a visit from Tom. A flashback to a family gathering recalls Michael's earlier decision to join the Marines.",
+   "kw": [
+    "Fredo",
+    "Roth",
+    "Pentangeli",
+    "Al Neri",
+    "Michael",
+    "Family"
+   ]
+  },
+  {
+   "ch": 3028,
+   "title": "A new public image",
+   "text": "An older Michael seeks respectability through a charitable foundation and church connections. He meets Vincent Mancini, Sonny's son, whose rivalry with Joey Zasa threatens the family's plans.",
+   "kw": [
+    "Michael",
+    "Mary",
+    "Vincent",
+    "Connie",
+    "Zasa",
+    "Foundation"
+   ]
+  },
+  {
+   "ch": 3055,
+   "title": "Immobiliare",
+   "text": "Michael pursues a major investment tied to Vatican finances while attempting to settle obligations with other criminal leaders. A violent attack on a meeting convinces him that powerful enemies oppose his plans.",
+   "kw": [
+    "Michael",
+    "Archbishop Gilday",
+    "Vincent",
+    "Zasa",
+    "Immobiliare",
+    "Vatican"
+   ]
+  },
+  {
+   "ch": 3080,
+   "title": "Retaliation and illness",
+   "text": "Michael suffers a medical crisis, and Vincent takes action against Zasa without his approval. Michael also confronts the growing attraction between Vincent and Mary.",
+   "kw": [
+    "Michael",
+    "Vincent",
+    "Mary",
+    "Zasa",
+    "Connie",
+    "Diabetes"
+   ]
+  },
+  {
+   "ch": 3108,
+   "title": "Return to Sicily",
+   "text": "Michael travels to Sicily for Anthony's opera debut and encounters Don Altobello and Licio Lucchesi's network of interests. Cardinal Lamberto hears Michael acknowledge the consequences of his past choices.",
+   "kw": [
+    "Michael",
+    "Anthony",
+    "Altobello",
+    "Lamberto",
+    "Lucchesi",
+    "Sicily"
+   ]
+  },
+  {
+   "ch": 3132,
+   "title": "A new Don",
+   "text": "Michael recognizes that the financial conspiracy reaches beyond his immediate rivals. Vincent accepts leadership of the family on the condition that he end his relationship with Mary.",
+   "kw": [
+    "Vincent",
+    "Michael",
+    "Mary",
+    "Altobello",
+    "Vatican",
+    "Corleone"
+   ]
+  },
+  {
+   "ch": 3155,
+   "title": "The opera and its aftermath",
+   "text": "The family attends Anthony's performance as Vincent's associates act against their enemies. Mary is fatally wounded outside the opera house, and the original theatrical ending shows Michael dying alone years later.",
+   "kw": [
+    "Anthony",
+    "Mary",
+    "Michael",
+    "Vincent",
+    "Mosca",
+    "Opera",
+    "Kay"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "vito",
+   "n": "Vito Corleone",
+   "r": "Family patriarch",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Presides over the Corleone household and its criminal business."
+    ],
+    [
+     1,
+     "Refuses Sollozzo's proposed partnership and survives an attack."
+    ],
+    [
+     4,
+     "Negotiates a settlement with competing families."
+    ],
+    [
+     5,
+     "Dies in his garden with Anthony nearby."
+    ],
+    [
+     7,
+     "His childhood escape from Sicily is shown."
+    ],
+    [
+     11,
+     "His rise in Little Italy is linked to Fanucci's death."
+    ],
+    [
+     13,
+     "Returns to Sicily to settle his family's old grievance."
+    ]
+   ],
+   "main": true,
+   "dead": 5
+  },
+  {
+   "id": "michael",
+   "n": "Michael Corleone",
+   "r": "Vito's youngest son",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Returned from military service and attends Connie's wedding with Kay."
+    ],
+    [
+     2,
+     "Kills Sollozzo and McCluskey after protecting his father."
+    ],
+    [
+     3,
+     "Marries Apollonia in Sicily."
+    ],
+    [
+     6,
+     "Assumes control of the Corleone family."
+    ],
+    [
+     10,
+     "Discovers Fredo's connection to Johnny Ola."
+    ],
+    [
+     14,
+     "Orders Fredo's death after their mother's death."
+    ],
+    [
+     19,
+     "Transfers authority to Vincent."
+    ],
+    [
+     20,
+     "Loses Mary and is shown dying alone in old age."
+    ]
+   ],
+   "main": true,
+   "dead": 20
+  },
+  {
+   "id": "kay",
+   "n": "Kay Adams",
+   "r": "Michael's girlfriend",
+   "a": 0,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     0,
+     "Attends Connie's wedding with Michael."
+    ],
+    [
+     5,
+     "Reunites with Michael and becomes his wife."
+    ],
+    [
+     6,
+     "Receives a false denial of Michael's role in Carlo's death."
+    ],
+    [
+     12,
+     "Reveals that she ended her pregnancy and wants to leave."
+    ],
+    [
+     18,
+     "Travels to Sicily for Anthony's opera debut."
+    ],
+    [
+     20,
+     "Witnesses the tragedy outside the opera house."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sonny",
+   "n": "Santino Corleone",
+   "r": "Vito's eldest son",
+   "a": 0,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     0,
+     "Is Vito's eldest son and has a volatile temperament."
+    ],
+    [
+     1,
+     "Assumes leadership after the attack on his father."
+    ],
+    [
+     3,
+     "Confronts Carlo over his treatment of Connie."
+    ],
+    [
+     4,
+     "Is murdered during the conflict between families."
+    ],
+    [
+     15,
+     "Is revealed to have fathered Vincent."
+    ]
+   ],
+   "main": true,
+   "dead": 4
+  },
+  {
+   "id": "fredo",
+   "n": "Fredo Corleone",
+   "r": "Vito's son",
+   "a": 0,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     0,
+     "Is Michael's older brother."
+    ],
+    [
+     1,
+     "Is present when Vito is attacked and cannot protect him."
+    ],
+    [
+     5,
+     "Works in Las Vegas under Moe Greene's influence."
+    ],
+    [
+     10,
+     "Reveals that he already knew Johnny Ola."
+    ],
+    [
+     13,
+     "Admits his involvement with Roth's associates to Michael."
+    ],
+    [
+     14,
+     "Is killed on Michael's orders."
+    ]
+   ],
+   "main": true,
+   "dead": 14
+  },
+  {
+   "id": "tom",
+   "n": "Tom Hagen",
+   "r": "Family adviser",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Was taken in by the Corleones and acts as Vito's lawyer and adviser."
+    ],
+    [
+     1,
+     "Acts as an intermediary during Sollozzo's proposal and its aftermath."
+    ],
+    [
+     4,
+     "Informs Vito about Sonny's death."
+    ],
+    [
+     8,
+     "Temporarily takes responsibility for the family during Michael's absence."
+    ],
+    [
+     14,
+     "Visits Pentangeli before the latter's death."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "connie",
+   "n": "Connie Corleone",
+   "r": "Vito's daughter",
+   "a": 0,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     0,
+     "Marries Carlo Rizzi at the family estate."
+    ],
+    [
+     3,
+     "Endures violence from Carlo."
+    ],
+    [
+     6,
+     "Accuses Michael of killing her husband."
+    ],
+    [
+     13,
+     "Asks Michael to forgive Fredo."
+    ],
+    [
+     17,
+     "Supports Vincent's actions against Zasa."
+    ],
+    [
+     20,
+     "Uses her position to help protect the family's interests during the final conflict."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "carlo",
+   "n": "Carlo Rizzi",
+   "r": "Connie's husband",
+   "a": 0,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     0,
+     "Marries Connie."
+    ],
+    [
+     3,
+     "Abuses his wife and draws Sonny into their conflict."
+    ],
+    [
+     6,
+     "Admits his involvement in Sonny's murder after Michael questions him."
+    ],
+    [
+     6,
+     "Is killed on Michael's orders."
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "carmela",
+   "n": "Carmela Corleone",
+   "r": "Vito's wife",
+   "a": 0,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     0,
+     "Is the mother of Sonny, Fredo, Michael and Connie."
+    ],
+    [
+     5,
+     "Remains at the family estate during Vito's final years."
+    ],
+    [
+     12,
+     "Discusses family relationships with Michael."
+    ],
+    [
+     14,
+     "Her death precedes Michael's final decision concerning Fredo."
+    ]
+   ],
+   "dead": 14
+  },
+  {
+   "id": "clemenza",
+   "n": "Peter Clemenza",
+   "r": "Corleone lieutenant",
+   "a": 0,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     0,
+     "Is an established member of Vito's inner circle."
+    ],
+    [
+     2,
+     "Helps prepare Michael for his confrontation with Sollozzo."
+    ],
+    [
+     6,
+     "Remains loyal to Michael during the transition of power."
+    ],
+    [
+     9,
+     "Appears as Vito's neighbor and early criminal associate in flashbacks."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tessio",
+   "n": "Salvatore Tessio",
+   "r": "Corleone lieutenant",
+   "a": 0,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     0,
+     "Serves as a senior member of Vito's organization."
+    ],
+    [
+     5,
+     "Participates in discussions about Michael's succession."
+    ],
+    [
+     6,
+     "His proposed meeting with Barzini reveals his betrayal."
+    ],
+    [
+     6,
+     "Is taken away on Michael's orders; his death is not shown."
+    ]
+   ]
+  },
+  {
+   "id": "luca",
+   "n": "Luca Brasi",
+   "r": "Corleone enforcer",
+   "a": 0,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     0,
+     "Expresses loyalty to Vito at Connie's wedding."
+    ],
+    [
+     1,
+     "Is murdered by Sollozzo's associates."
+    ],
+    [
+     1,
+     "Is sent to investigate Sollozzo's intentions."
+    ]
+   ],
+   "dead": 1
+  },
+  {
+   "id": "johnny",
+   "n": "Johnny Fontane",
+   "r": "Singer and actor",
+   "a": 0,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     0,
+     "Benefits from Tom's intervention with producer Jack Woltz."
+    ],
+    [
+     0,
+     "Is Vito's godson."
+    ],
+    [
+     0,
+     "Requests help obtaining a film role."
+    ]
+   ]
+  },
+  {
+   "id": "woltz",
+   "n": "Jack Woltz",
+   "r": "Hollywood producer",
+   "a": 0,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     0,
+     "Opposes casting Johnny Fontane in his production."
+    ],
+    [
+     0,
+     "Receives a visit from Tom Hagen."
+    ],
+    [
+     0,
+     "Reverses his resistance after a threat from the Corleones."
+    ]
+   ]
+  },
+  {
+   "id": "sollozzo",
+   "n": "Virgil Sollozzo",
+   "r": "Narcotics entrepreneur",
+   "a": 1,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     1,
+     "Seeks the Corleones' financing and political influence."
+    ],
+    [
+     1,
+     "Works with the Tattaglia family against Vito."
+    ],
+    [
+     2,
+     "Is killed by Michael during their meeting."
+    ],
+    [
+     2,
+     "Is protected by Captain McCluskey."
+    ]
+   ],
+   "main": true,
+   "dead": 2
+  },
+  {
+   "id": "mccluskey",
+   "n": "Captain McCluskey",
+   "r": "Police captain",
+   "a": 2,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     2,
+     "Interferes with Michael's efforts to protect Vito."
+    ],
+    [
+     2,
+     "Is killed by Michael during the restaurant meeting."
+    ],
+    [
+     2,
+     "Provides protection to Sollozzo."
+    ]
+   ],
+   "dead": 2
+  },
+  {
+   "id": "apollonia",
+   "n": "Apollonia Vitelli",
+   "r": "Sicilian woman",
+   "a": 3,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     3,
+     "Marries Michael with her family's approval."
+    ],
+    [
+     3,
+     "Meets Michael during his exile in Sicily."
+    ],
+    [
+     4,
+     "Dies in an attack intended for Michael."
+    ]
+   ],
+   "dead": 4
+  },
+  {
+   "id": "barzini",
+   "n": "Emilio Barzini",
+   "r": "Rival family leader",
+   "a": 4,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     4,
+     "Participates in the peace negotiations among the families."
+    ],
+    [
+     5,
+     "Vito identifies him as the principal force behind the conflict."
+    ],
+    [
+     6,
+     "Is killed during Michael's coordinated purge."
+    ]
+   ],
+   "main": true,
+   "dead": 6
+  },
+  {
+   "id": "tattaglia",
+   "n": "Philip Tattaglia",
+   "r": "Rival family leader",
+   "a": 1,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     1,
+     "His family supports Sollozzo's proposed business."
+    ],
+    [
+     4,
+     "Participates in negotiations with Vito."
+    ],
+    [
+     6,
+     "Is killed during Michael's purge of rival leaders."
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "moe",
+   "n": "Moe Greene",
+   "r": "Casino operator",
+   "a": 5,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     5,
+     "Operates a casino in Las Vegas and works with Fredo."
+    ],
+    [
+     5,
+     "Rejects Michael's plan to purchase his interests."
+    ],
+    [
+     6,
+     "Is killed during Michael's consolidation of power."
+    ]
+   ],
+   "dead": 6
+  },
+  {
+   "id": "anthony",
+   "n": "Anthony Corleone",
+   "r": "Michael's son",
+   "a": 5,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     5,
+     "Is the son of Michael and Kay and plays with Vito in the garden."
+    ],
+    [
+     7,
+     "Celebrates his First Communion in Nevada."
+    ],
+    [
+     15,
+     "Wishes to pursue music rather than his father's preferred career."
+    ],
+    [
+     20,
+     "Performs in an opera in Sicily."
+    ]
+   ]
+  },
+  {
+   "id": "mary",
+   "n": "Mary Corleone",
+   "r": "Michael's daughter",
+   "a": 12,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     12,
+     "Is one of Michael and Kay's children."
+    ],
+    [
+     15,
+     "Works with Michael's charitable foundation."
+    ],
+    [
+     17,
+     "Develops a romantic relationship with Vincent."
+    ],
+    [
+     19,
+     "Loses that relationship when Vincent accepts family leadership."
+    ],
+    [
+     20,
+     "Is fatally wounded outside the opera house."
+    ]
+   ],
+   "main": true,
+   "dead": 20
+  },
+  {
+   "id": "neri",
+   "n": "Al Neri",
+   "r": "Corleone enforcer",
+   "a": 6,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     6,
+     "Serves Michael during the elimination of his rivals."
+    ],
+    [
+     8,
+     "Remains in Michael's close circle in Nevada."
+    ],
+    [
+     14,
+     "Carries out Michael's order to kill Fredo."
+    ],
+    [
+     20,
+     "Participates in Vincent's operation against the family's enemies."
+    ]
+   ]
+  },
+  {
+   "id": "ciccio",
+   "n": "Don Ciccio",
+   "r": "Sicilian crime boss",
+   "a": 7,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     7,
+     "Kills Vito's mother when she attempts to protect him."
+    ],
+    [
+     7,
+     "Persecutes Vito's family in Sicily."
+    ],
+    [
+     13,
+     "Is killed by Vito during his return to Sicily."
+    ]
+   ],
+   "dead": 13
+  },
+  {
+   "id": "fanucci",
+   "n": "Don Fanucci",
+   "r": "Neighborhood extortionist",
+   "a": 9,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     9,
+     "Causes Vito to lose his grocery store job."
+    ],
+    [
+     9,
+     "Extorts local businesses in Little Italy."
+    ],
+    [
+     11,
+     "Is killed by Vito, who subsequently gains local influence."
+    ]
+   ],
+   "dead": 11
+  },
+  {
+   "id": "roth",
+   "n": "Hyman Roth",
+   "r": "Business associate",
+   "a": 8,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     8,
+     "Negotiates with Michael over investments and criminal interests."
+    ],
+    [
+     10,
+     "His associate Johnny Ola has established contact with Fredo."
+    ],
+    [
+     10,
+     "Promotes investment in Havana."
+    ],
+    [
+     14,
+     "Is killed on Michael's orders while returning to the United States."
+    ]
+   ],
+   "main": true,
+   "dead": 14
+  },
+  {
+   "id": "ola",
+   "n": "Johnny Ola",
+   "r": "Roth's intermediary",
+   "a": 8,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     8,
+     "Acts as Roth's representative in dealings with Michael."
+    ],
+    [
+     10,
+     "Is killed by Michael's bodyguard in Havana."
+    ],
+    [
+     10,
+     "Is revealed to have previously met Fredo."
+    ]
+   ],
+   "dead": 10
+  },
+  {
+   "id": "pentangeli",
+   "n": "Frank Pentangeli",
+   "r": "Corleone lieutenant",
+   "a": 8,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     8,
+     "Seeks Michael's help against the Rosato brothers."
+    ],
+    [
+     9,
+     "Survives an apparent assassination attempt."
+    ],
+    [
+     11,
+     "Agrees to testify against Michael in a Senate investigation."
+    ],
+    [
+     12,
+     "Withdraws his accusations after seeing his brother."
+    ],
+    [
+     14,
+     "Dies by suicide after discussing his family's future with Tom."
+    ]
+   ],
+   "main": true,
+   "dead": 14
+  },
+  {
+   "id": "rosatos",
+   "n": "The Rosato Brothers",
+   "r": "Rival gang leaders",
+   "a": 8,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     8,
+     "Are involved in a territorial dispute with Pentangeli."
+    ],
+    [
+     9,
+     "Arrange a meeting intended to settle the dispute."
+    ],
+    [
+     9,
+     "Their meeting becomes an attack on Pentangeli."
+    ]
+   ]
+  },
+  {
+   "id": "vincenzo",
+   "n": "Vincenzo Pentangeli",
+   "r": "Frank's brother",
+   "a": 12,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     12,
+     "Appears in the audience before Frank testifies."
+    ],
+    [
+     12,
+     "Arrives from Sicily during the Senate hearings."
+    ],
+    [
+     12,
+     "His presence influences Frank's decision to withdraw his accusations."
+    ]
+   ]
+  },
+  {
+   "id": "geary",
+   "n": "Senator Pat Geary",
+   "r": "Nevada politician",
+   "a": 7,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     7,
+     "Attends Anthony's celebration and discusses casino licensing with Michael."
+    ],
+    [
+     9,
+     "Becomes indebted to the Corleones after an incident at a brothel."
+    ],
+    [
+     11,
+     "Participates in the Senate proceedings concerning organized crime."
+    ]
+   ]
+  },
+  {
+   "id": "vincent",
+   "n": "Vincent Mancini",
+   "r": "Young Corleone associate",
+   "a": 15,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     15,
+     "Is identified as Sonny's son and clashes with Joey Zasa."
+    ],
+    [
+     17,
+     "Develops a relationship with Mary."
+    ],
+    [
+     17,
+     "Retaliates against Zasa without Michael's authorization."
+    ],
+    [
+     19,
+     "Agrees to end the relationship in exchange for leadership."
+    ],
+    [
+     20,
+     "Coordinates the elimination of enemies during the opera."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     19,
+     "Vincent Corleone"
+    ]
+   ]
+  },
+  {
+   "id": "zasa",
+   "n": "Joey Zasa",
+   "r": "New York crime boss",
+   "a": 15,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     15,
+     "Has a hostile relationship with Vincent."
+    ],
+    [
+     16,
+     "Clashes with Michael over criminal business interests."
+    ],
+    [
+     17,
+     "Is killed during Vincent's retaliation."
+    ]
+   ],
+   "dead": 17
+  },
+  {
+   "id": "altobello",
+   "n": "Don Altobello",
+   "r": "Elderly family ally",
+   "a": 15,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     15,
+     "Maintains close ties to Connie and the Corleone family."
+    ],
+    [
+     18,
+     "Is involved with the opposing interests in Sicily."
+    ],
+    [
+     19,
+     "Is revealed as part of the conspiracy against Michael."
+    ],
+    [
+     20,
+     "Dies after eating poisoned sweets provided by Connie."
+    ]
+   ],
+   "main": true,
+   "dead": 20
+  },
+  {
+   "id": "gilday",
+   "n": "Archbishop Gilday",
+   "r": "Vatican official",
+   "a": 16,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     16,
+     "Negotiates with Michael over a large investment connected to Vatican finances."
+    ],
+    [
+     18,
+     "Is involved in the difficulties surrounding the deal."
+    ],
+    [
+     20,
+     "Is killed during the final operation against Michael's opponents."
+    ]
+   ],
+   "dead": 20
+  },
+  {
+   "id": "lamberto",
+   "n": "Cardinal Lamberto",
+   "r": "Church reformer",
+   "a": 18,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     18,
+     "Hears Michael's confession in Sicily."
+    ],
+    [
+     19,
+     "Becomes Pope John Paul I and is positioned to address corruption."
+    ],
+    [
+     20,
+     "Dies after opponents move to protect their interests."
+    ]
+   ],
+   "dead": 20,
+   "rs": [
+    [
+     19,
+     "Pope John Paul I"
+    ]
+   ]
+  },
+  {
+   "id": "lucchesi",
+   "n": "Licio Lucchesi",
+   "r": "Influential politician",
+   "a": 18,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     18,
+     "Is connected to the interests opposing the Immobiliare deal."
+    ],
+    [
+     19,
+     "Is identified as a powerful figure behind the conspiracy."
+    ],
+    [
+     20,
+     "Is killed during Vincent's operation."
+    ]
+   ],
+   "dead": 20
+  },
+  {
+   "id": "mosca",
+   "n": "Mosca",
+   "r": "Sicilian assassin",
+   "a": 19,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     19,
+     "Is recruited to kill Michael in Sicily."
+    ],
+    [
+     20,
+     "Attacks Michael outside the opera house and fatally wounds Mary."
+    ],
+    [
+     20,
+     "Is killed by Vincent."
+    ]
+   ],
+   "dead": 20
+  }
+ ],
+ "links": [
+  [
+   "vito",
+   "michael",
+   0
+  ],
+  [
+   "vito",
+   "sonny",
+   0
+  ],
+  [
+   "vito",
+   "fredo",
+   0
+  ],
+  [
+   "vito",
+   "connie",
+   0
+  ],
+  [
+   "vito",
+   "carmela",
+   0
+  ],
+  [
+   "vito",
+   "tom",
+   0
+  ],
+  [
+   "vito",
+   "clemenza",
+   0
+  ],
+  [
+   "vito",
+   "tessio",
+   0
+  ],
+  [
+   "vito",
+   "luca",
+   0
+  ],
+  [
+   "vito",
+   "johnny",
+   0
+  ],
+  [
+   "michael",
+   "kay",
+   0
+  ],
+  [
+   "michael",
+   "tom",
+   0
+  ],
+  [
+   "michael",
+   "sonny",
+   0
+  ],
+  [
+   "michael",
+   "fredo",
+   0
+  ],
+  [
+   "michael",
+   "connie",
+   0
+  ],
+  [
+   "connie",
+   "carlo",
+   0
+  ],
+  [
+   "tom",
+   "johnny",
+   0
+  ],
+  [
+   "tom",
+   "woltz",
+   0
+  ],
+  [
+   "johnny",
+   "woltz",
+   0
+  ],
+  [
+   "vito",
+   "sollozzo",
+   1
+  ],
+  [
+   "luca",
+   "sollozzo",
+   1
+  ],
+  [
+   "sollozzo",
+   "tattaglia",
+   1
+  ],
+  [
+   "sonny",
+   "tom",
+   1
+  ],
+  [
+   "michael",
+   "sollozzo",
+   2
+  ],
+  [
+   "michael",
+   "mccluskey",
+   2
+  ],
+  [
+   "sollozzo",
+   "mccluskey",
+   2
+  ],
+  [
+   "michael",
+   "clemenza",
+   2
+  ],
+  [
+   "sonny",
+   "carlo",
+   3
+  ],
+  [
+   "michael",
+   "apollonia",
+   3
+  ],
+  [
+   "vito",
+   "barzini",
+   4
+  ],
+  [
+   "vito",
+   "tattaglia",
+   4
+  ],
+  [
+   "barzini",
+   "tattaglia",
+   4
+  ],
+  [
+   "michael",
+   "anthony",
+   5
+  ],
+  [
+   "kay",
+   "anthony",
+   5
+  ],
+  [
+   "vito",
+   "anthony",
+   5
+  ],
+  [
+   "fredo",
+   "moe",
+   5
+  ],
+  [
+   "michael",
+   "moe",
+   5
+  ],
+  [
+   "michael",
+   "barzini",
+   6
+  ],
+  [
+   "michael",
+   "tessio",
+   6
+  ],
+  [
+   "michael",
+   "carlo",
+   6
+  ],
+  [
+   "michael",
+   "neri",
+   6
+  ],
+  [
+   "vito",
+   "ciccio",
+   7
+  ],
+  [
+   "michael",
+   "geary",
+   7
+  ],
+  [
+   "michael",
+   "roth",
+   8
+  ],
+  [
+   "michael",
+   "pentangeli",
+   8
+  ],
+  [
+   "roth",
+   "ola",
+   8
+  ],
+  [
+   "michael",
+   "ola",
+   8
+  ],
+  [
+   "pentangeli",
+   "rosatos",
+   8
+  ],
+  [
+   "vito",
+   "fanucci",
+   9
+  ],
+  [
+   "roth",
+   "rosatos",
+   9
+  ],
+  [
+   "fredo",
+   "ola",
+   10
+  ],
+  [
+   "fredo",
+   "roth",
+   10
+  ],
+  [
+   "michael",
+   "mary",
+   12
+  ],
+  [
+   "kay",
+   "mary",
+   12
+  ],
+  [
+   "pentangeli",
+   "vincenzo",
+   12
+  ],
+  [
+   "michael",
+   "vincenzo",
+   12
+  ],
+  [
+   "michael",
+   "carmela",
+   13
+  ],
+  [
+   "connie",
+   "fredo",
+   13
+  ],
+  [
+   "neri",
+   "fredo",
+   14
+  ],
+  [
+   "tom",
+   "pentangeli",
+   14
+  ],
+  [
+   "sonny",
+   "vincent",
+   15
+  ],
+  [
+   "michael",
+   "vincent",
+   15
+  ],
+  [
+   "connie",
+   "vincent",
+   15
+  ],
+  [
+   "vincent",
+   "zasa",
+   15
+  ],
+  [
+   "michael",
+   "zasa",
+   15
+  ],
+  [
+   "connie",
+   "altobello",
+   15
+  ],
+  [
+   "michael",
+   "altobello",
+   15
+  ],
+  [
+   "michael",
+   "gilday",
+   16
+  ],
+  [
+   "vincent",
+   "mary",
+   17
+  ],
+  [
+   "michael",
+   "lamberto",
+   18
+  ],
+  [
+   "michael",
+   "lucchesi",
+   18
+  ],
+  [
+   "altobello",
+   "lucchesi",
+   19
+  ],
+  [
+   "gilday",
+   "lucchesi",
+   19
+  ],
+  [
+   "altobello",
+   "mosca",
+   19
+  ],
+  [
+   "vincent",
+   "mosca",
+   20
+  ],
+  [
+   "michael",
+   "mosca",
+   20
+  ],
+  [
+   "mary",
+   "mosca",
+   20
+  ]
+ ],
+ "couples": [
+  [
+   "vito",
+   "carmela",
+   0,
+   5
+  ],
+  [
+   "connie",
+   "carlo",
+   0,
+   6
+  ],
+  [
+   "michael",
+   "apollonia",
+   3,
+   4
+  ],
+  [
+   "michael",
+   "kay",
+   5,
+   12
+  ],
+  [
+   "vincent",
+   "mary",
+   17,
+   19
+  ]
+ ],
+ "kids": [
+  [
+   "vito",
+   "sonny",
+   0
+  ],
+  [
+   "vito",
+   "fredo",
+   0
+  ],
+  [
+   "vito",
+   "michael",
+   0
+  ],
+  [
+   "vito",
+   "connie",
+   0
+  ],
+  [
+   "carmela",
+   "sonny",
+   0
+  ],
+  [
+   "carmela",
+   "fredo",
+   0
+  ],
+  [
+   "carmela",
+   "michael",
+   0
+  ],
+  [
+   "carmela",
+   "connie",
+   0
+  ],
+  [
+   "michael",
+   "anthony",
+   5
+  ],
+  [
+   "kay",
+   "anthony",
+   5
+  ],
+  [
+   "michael",
+   "mary",
+   12
+  ],
+  [
+   "kay",
+   "mary",
+   12
+  ],
+  [
+   "sonny",
+   "vincent",
+   15
+  ]
+ ]
+}
