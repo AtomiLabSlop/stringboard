@@ -1063,9 +1063,24 @@
       "background": "assets/bg/harrypotter.webp"
     },
     {
+      "id": "stormlight",
+      "type": "book",
+      "title": "The Stormlight Archive (book 1)",
+      "theme": {
+        "colors": [
+          "#081420",
+          "#1f3e5a",
+          "#0d1a26",
+          "#bfe3ff"
+        ],
+        "motif": "rain"
+      },
+      "background": "assets/bg/stormlight.webp"
+    },
+    {
       "id": "wot",
       "type": "book",
-      "title": "The Wheel of Time (books 1–2)",
+      "title": "The Wheel of Time (all 14 books)",
       "theme": {
         "colors": [
           "#14101e",
@@ -1108,22 +1123,6 @@
         "motif": "mountains"
       },
       "background": "assets/bg/malazan.webp"
-    },
-    {
-      "id": "stormlight",
-      "type": "book",
-      "title": "The Stormlight Archive",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#081420",
-          "#1f3e5a",
-          "#0d1a26",
-          "#bfe3ff"
-        ],
-        "motif": "rain"
-      },
-      "background": "assets/bg/stormlight.webp"
     },
     {
       "id": "threebody",
