@@ -1,0 +1,2637 @@
+{
+ "id": "lotrbooks",
+ "title": "The Lord of the Rings",
+ "type": "book",
+ "parts": [
+  {
+   "n": "The Fellowship of the Ring — Book I",
+   "short": "Book I",
+   "chapters": 12
+  },
+  {
+   "n": "The Fellowship of the Ring — Book II",
+   "short": "Book II",
+   "chapters": 10
+  },
+  {
+   "n": "The Two Towers — Book III",
+   "short": "Book III",
+   "chapters": 11
+  },
+  {
+   "n": "The Two Towers — Book IV",
+   "short": "Book IV",
+   "chapters": 10
+  },
+  {
+   "n": "The Return of the King — Book V",
+   "short": "Book V",
+   "chapters": 10
+  },
+  {
+   "n": "The Return of the King — Book VI",
+   "short": "Book VI",
+   "chapters": 9
+  }
+ ],
+ "unit": "Chapter",
+ "partLabel": "Book",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1000,
+   "title": "Prologue: Concerning Hobbits, and Other Matters",
+   "text": "The narrator describes hobbits, their settlement in the Shire and the customs that shape their lives. An account of Bilbo’s encounter with Gollum explains how he came home with a mysterious ring.",
+   "kw": [
+    "hobbits",
+    "Shire",
+    "Bilbo",
+    "Gollum",
+    "ring",
+    "Hobbiton"
+   ]
+  },
+  {
+   "ch": 1001,
+   "title": "A Long-expected Party",
+   "text": "Bilbo celebrates his birthday with a gathering in Hobbiton and stuns the guests by vanishing. He leaves the Shire after agreeing to leave his ring behind for Frodo.",
+   "kw": [
+    "Bilbo",
+    "Frodo",
+    "Gandalf",
+    "birthday",
+    "Hobbiton",
+    "ring"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "The Shadow of the Past",
+   "text": "Gandalf returns to Bag End and confirms that Bilbo’s ring is the One Ring made by Sauron. Frodo decides to leave the Shire with it, and Gandalf sends the eavesdropping Sam along with him.",
+   "kw": [
+    "Frodo",
+    "Gandalf",
+    "Sam",
+    "Sauron",
+    "One Ring",
+    "Shire"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "Three is Company",
+   "text": "Frodo leaves Hobbiton with Sam and Pippin, using his move to Buckland as cover. A black-clad rider searches for him along the road, and the travelers find shelter with Gildor’s company.",
+   "kw": [
+    "Frodo",
+    "Sam",
+    "Pippin",
+    "Black Rider",
+    "Gildor",
+    "Woody End"
+   ]
+  },
+  {
+   "ch": 1004,
+   "title": "A Short Cut to Mushrooms",
+   "text": "The hobbits cut across country and reach Farmer Maggot’s farm, where they learn that a rider has been asking for Frodo. Maggot takes them to the ferry landing, where they meet Merry.",
+   "kw": [
+    "Frodo",
+    "Farmer Maggot",
+    "Merry",
+    "Buckland",
+    "ferry",
+    "Black Rider"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "A Conspiracy Unmasked",
+   "text": "At Crickhollow, Frodo discovers that his friends already know much of his secret and intend to help him. They plan to leave by the Old Forest while Fatty Bolger stays behind to preserve appearances.",
+   "kw": [
+    "Frodo",
+    "Merry",
+    "Sam",
+    "Pippin",
+    "Fatty Bolger",
+    "Crickhollow"
+   ]
+  },
+  {
+   "ch": 1006,
+   "title": "The Old Forest",
+   "text": "The forest funnels the hobbits toward the Withywindle, where an enchanted willow traps Merry and Pippin. Tom Bombadil frees them and invites the company to his house.",
+   "kw": [
+    "Old Forest",
+    "Withywindle",
+    "Old Man Willow",
+    "Tom Bombadil",
+    "Merry",
+    "Pippin"
+   ]
+  },
+  {
+   "ch": 1007,
+   "title": "In the House of Tom Bombadil",
+   "text": "The hobbits rest with Tom and Goldberry and hear stories of the land around them. Tom handles the Ring without vanishing and gives the travelers a rhyme to call him in danger.",
+   "kw": [
+    "Tom Bombadil",
+    "Goldberry",
+    "Frodo",
+    "One Ring",
+    "Withywindle"
+   ]
+  },
+  {
+   "ch": 1008,
+   "title": "Fog on the Barrow-downs",
+   "text": "Fog separates the hobbits, and a Barrow-wight traps them in its mound. Frodo summons Tom, who breaks the spell and gives them blades from the barrow treasure.",
+   "kw": [
+    "Barrow-downs",
+    "Barrow-wight",
+    "Frodo",
+    "Tom Bombadil",
+    "blades"
+   ]
+  },
+  {
+   "ch": 1009,
+   "title": "At the Sign of The Prancing Pony",
+   "text": "Using the name Underhill, Frodo joins the company in the common room of a Bree inn. He vanishes in front of the guests when the Ring slips onto his finger, drawing the attention of a Ranger called Strider.",
+   "kw": [
+    "Bree",
+    "Prancing Pony",
+    "Frodo",
+    "Underhill",
+    "Strider",
+    "Butterbur"
+   ]
+  },
+  {
+   "ch": 1010,
+   "title": "Strider",
+   "text": "Strider offers to guide the hobbits, and Butterbur delivers a letter Gandalf left for Frodo. The letter gives them a way to identify the Ranger and urges them onward.",
+   "kw": [
+    "Strider",
+    "Gandalf",
+    "Frodo",
+    "Butterbur",
+    "letter",
+    "Prancing Pony"
+   ]
+  },
+  {
+   "ch": 1011,
+   "title": "A Knife in the Dark",
+   "text": "After attacks at Crickhollow and Bree, Strider leads the hobbits into the wild toward Weathertop. Black Riders surround their camp, and their leader wounds Frodo with a blade after Frodo puts on the Ring.",
+   "kw": [
+    "Weathertop",
+    "Strider",
+    "Frodo",
+    "Black Riders",
+    "blade",
+    "Crickhollow"
+   ]
+  },
+  {
+   "ch": 1012,
+   "title": "Flight to the Ford",
+   "text": "Frodo’s wound worsens as the company approaches Rivendell, where Glorfindel has ridden out to find them. Frodo crosses the ford on Glorfindel’s horse, and a flood sweeps away his pursuers.",
+   "kw": [
+    "Frodo",
+    "Glorfindel",
+    "Black Riders",
+    "Bruinen",
+    "Rivendell",
+    "ford"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "Many Meetings",
+   "text": "Frodo wakes in Rivendell and learns how Elrond treated his wound and how the Riders were driven off. At the feast he sees Arwen and meets Glóin before rejoining Bilbo.",
+   "kw": [
+    "Frodo",
+    "Gandalf",
+    "Elrond",
+    "Arwen",
+    "Glóin",
+    "Bilbo"
+   ]
+  },
+  {
+   "ch": 2002,
+   "title": "The Council of Elrond",
+   "text": "Visitors to Rivendell pool their news, and Gandalf recounts Saruman’s betrayal and his own escape. The council decides to destroy the Ring in Mordor, and Frodo volunteers to carry it with Sam beside him.",
+   "kw": [
+    "Elrond",
+    "Frodo",
+    "Sam",
+    "Saruman",
+    "Boromir",
+    "Mordor"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "The Ring Goes South",
+   "text": "Elrond selects nine companions, while Bilbo gives Frodo his sword and a coat of mithril. The company leaves Rivendell, but a snowstorm prevents it from crossing Caradhras.",
+   "kw": [
+    "Fellowship",
+    "Frodo",
+    "Sting",
+    "mithril",
+    "Caradhras",
+    "Rivendell"
+   ]
+  },
+  {
+   "ch": 2004,
+   "title": "A Journey in the Dark",
+   "text": "The company reaches Moria, opens its western gate and escapes a creature in the water. In the mines, the travelers search for a way east and find Balin’s tomb.",
+   "kw": [
+    "Moria",
+    "Balin",
+    "Doors of Durin",
+    "Watcher",
+    "Gandalf",
+    "Fellowship"
+   ]
+  },
+  {
+   "ch": 2005,
+   "title": "The Bridge of Khazad-dûm",
+   "text": "Orcs attack the company in the chamber of Balin’s tomb, and a Balrog pursues them to the bridge. Gandalf breaks the bridge beneath it and is dragged into the abyss as the others escape.",
+   "kw": [
+    "Gandalf",
+    "Balrog",
+    "Khazad-dûm",
+    "Moria",
+    "Orcs",
+    "bridge"
+   ]
+  },
+  {
+   "ch": 2006,
+   "title": "Lothlórien",
+   "text": "Aragorn leads the grieving company toward Lothlórien and tends the travelers who were injured in Moria. Haldir and his fellow Elves escort them into the protected woodland.",
+   "kw": [
+    "Aragorn",
+    "Frodo",
+    "Sam",
+    "Haldir",
+    "Lothlórien",
+    "Nimrodel"
+   ]
+  },
+  {
+   "ch": 2007,
+   "title": "The Mirror of Galadriel",
+   "text": "Celeborn and Galadriel receive the company in Caras Galadhon. Galadriel shows Sam and Frodo possible sights in her Mirror and refuses the Ring when Frodo offers it.",
+   "kw": [
+    "Galadriel",
+    "Celeborn",
+    "Frodo",
+    "Sam",
+    "Mirror",
+    "Caras Galadhon"
+   ]
+  },
+  {
+   "ch": 2008,
+   "title": "Farewell to Lórien",
+   "text": "The Fellowship sets out down the Anduin in boats provided by the Elves. Galadriel gives each companion a parting gift, including a phial for Frodo and soil from her garden for Sam.",
+   "kw": [
+    "Galadriel",
+    "Frodo",
+    "Sam",
+    "Gimli",
+    "Anduin",
+    "phial"
+   ]
+  },
+  {
+   "ch": 2009,
+   "title": "The Great River",
+   "text": "The Fellowship travels downstream and takes evasive action after an attack from the riverbank. They pass between the Argonath and reach the shores near Rauros, where their next route must be chosen.",
+   "kw": [
+    "Anduin",
+    "Argonath",
+    "Rauros",
+    "Legolas",
+    "boats",
+    "Parth Galen"
+   ]
+  },
+  {
+   "ch": 2010,
+   "title": "The Breaking of the Fellowship",
+   "text": "Boromir tries to take the Ring, and Frodo escapes him by putting it on. Frodo decides to go to Mordor without the company, but Sam realizes what he is doing and joins him.",
+   "kw": [
+    "Frodo",
+    "Boromir",
+    "Sam",
+    "One Ring",
+    "Amon Hen",
+    "Mordor"
+   ]
+  },
+  {
+   "ch": 3001,
+   "title": "The Departure of Boromir",
+   "text": "Aragorn finds Boromir mortally wounded after defending Merry and Pippin from Orcs. After sending Boromir downriver in a boat, Aragorn, Legolas and Gimli pursue the captives.",
+   "kw": [
+    "Aragorn",
+    "Boromir",
+    "Merry",
+    "Pippin",
+    "Orcs",
+    "Anduin"
+   ]
+  },
+  {
+   "ch": 3002,
+   "title": "The Riders of Rohan",
+   "text": "Aragorn, Legolas and Gimli follow the Orc trail across Rohan and meet Éomer’s riders. Éomer says they destroyed the raiding party and lends the three hunters horses to continue the search.",
+   "kw": [
+    "Aragorn",
+    "Legolas",
+    "Gimli",
+    "Éomer",
+    "Rohan",
+    "Orc trail"
+   ]
+  },
+  {
+   "ch": 3003,
+   "title": "The Uruk-hai",
+   "text": "The story returns to Merry and Pippin in captivity, caught between Orc bands with competing orders. The hobbits escape during the fighting with the Riders of Rohan and reach Fangorn.",
+   "kw": [
+    "Merry",
+    "Pippin",
+    "Uglúk",
+    "Grishnákh",
+    "Fangorn",
+    "Rohirrim"
+   ]
+  },
+  {
+   "ch": 3004,
+   "title": "Treebeard",
+   "text": "In Fangorn, Merry and Pippin meet an Ent who tells them what Saruman’s forces have done to the forest. After an Entmoot, the Ents decide to march on Isengard.",
+   "kw": [
+    "Treebeard",
+    "Merry",
+    "Pippin",
+    "Fangorn",
+    "Entmoot",
+    "Isengard"
+   ]
+  },
+  {
+   "ch": 3005,
+   "title": "The White Rider",
+   "text": "The three hunters encounter a white-clad figure in Fangorn and discover that Gandalf has returned after his fight with the Balrog. He brings news of the hobbits and rides with the hunters toward Edoras.",
+   "kw": [
+    "Gandalf",
+    "Aragorn",
+    "Legolas",
+    "Gimli",
+    "Fangorn",
+    "Shadowfax"
+   ]
+  },
+  {
+   "ch": 3006,
+   "title": "The King of the Golden Hall",
+   "text": "Gandalf confronts Wormtongue at Edoras and helps Théoden recover the will to act. Théoden rides out to meet the threat from Isengard, leaving Éowyn in charge of his people.",
+   "kw": [
+    "Théoden",
+    "Éowyn",
+    "Gandalf",
+    "Wormtongue",
+    "Edoras",
+    "Meduseld"
+   ]
+  },
+  {
+   "ch": 3007,
+   "title": "Helm’s Deep",
+   "text": "Théoden’s forces defend the Hornburg through a night of attacks by Saruman’s army. At dawn they ride out as Gandalf arrives with Erkenbrand and reinforcements.",
+   "kw": [
+    "Théoden",
+    "Aragorn",
+    "Erkenbrand",
+    "Gandalf",
+    "Hornburg",
+    "Helm’s Deep"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "The Road to Isengard",
+   "text": "After the battle, Théoden and his companions ride toward Isengard and see the strange wood left in the valley. At the flooded stronghold they find Merry and Pippin waiting for them.",
+   "kw": [
+    "Théoden",
+    "Gandalf",
+    "Merry",
+    "Pippin",
+    "Huorns",
+    "Isengard"
+   ]
+  },
+  {
+   "ch": 3009,
+   "title": "Flotsam and Jetsam",
+   "text": "Merry and Pippin share supplies with the hunters and recount the Ents’ attack on Isengard. Their story explains the flooded grounds and Saruman’s retreat into Orthanc.",
+   "kw": [
+    "Merry",
+    "Pippin",
+    "Treebeard",
+    "Saruman",
+    "Orthanc",
+    "pipe-weed"
+   ]
+  },
+  {
+   "ch": 3010,
+   "title": "The Voice of Saruman",
+   "text": "Saruman tries to sway his visitors from the tower, but Théoden resists and Gandalf breaks Saruman’s staff. Wormtongue throws a stone from above and Pippin retrieves it.",
+   "kw": [
+    "Saruman",
+    "Gandalf",
+    "Théoden",
+    "Wormtongue",
+    "Pippin",
+    "Orthanc"
+   ]
+  },
+  {
+   "ch": 3011,
+   "title": "The Palantír",
+   "text": "Pippin looks into the stone and is confronted by Sauron. Gandalf learns what happened and takes Pippin with him on a hurried ride to Gondor.",
+   "kw": [
+    "Pippin",
+    "Gandalf",
+    "Sauron",
+    "palantír",
+    "Shadowfax",
+    "Gondor"
+   ]
+  },
+  {
+   "ch": 4001,
+   "title": "The Taming of Sméagol",
+   "text": "Frodo and Sam climb down from the Emyn Muil and capture Gollum when he comes after them. Frodo spares him and accepts his promise to guide them toward Mordor.",
+   "kw": [
+    "Frodo",
+    "Sam",
+    "Gollum",
+    "Emyn Muil",
+    "rope",
+    "Mordor"
+   ]
+  },
+  {
+   "ch": 4002,
+   "title": "The Passage of the Marshes",
+   "text": "Gollum leads the hobbits through the Dead Marshes, where lights and faces draw them toward the pools. A winged rider passes overhead as they move into the wastes outside Mordor.",
+   "kw": [
+    "Gollum",
+    "Frodo",
+    "Sam",
+    "Dead Marshes",
+    "Nazgûl",
+    "Mordor"
+   ]
+  },
+  {
+   "ch": 4003,
+   "title": "The Black Gate is Closed",
+   "text": "Frodo finds the entrance to Mordor heavily guarded. Gollum persuades him to turn south by describing another route into the land.",
+   "kw": [
+    "Frodo",
+    "Sam",
+    "Gollum",
+    "Black Gate",
+    "Morannon",
+    "Ithilien"
+   ]
+  },
+  {
+   "ch": 4004,
+   "title": "Of Herbs and Stewed Rabbit",
+   "text": "Sam cooks rabbits in Ithilien, and smoke from the fire draws the attention of Gondor’s Rangers. Faramir questions the travelers while his men prepare an ambush, and Sam sees an oliphaunt in the fighting.",
+   "kw": [
+    "Sam",
+    "Frodo",
+    "Gollum",
+    "Faramir",
+    "Ithilien",
+    "oliphaunt"
+   ]
+  },
+  {
+   "ch": 4005,
+   "title": "The Window on the West",
+   "text": "Faramir brings the two hobbits to a hidden refuge and tells Frodo that Boromir was his brother. Sam lets slip what Frodo is carrying, and Faramir honors his promise to leave it untouched.",
+   "kw": [
+    "Faramir",
+    "Frodo",
+    "Sam",
+    "Boromir",
+    "Henneth Annûn",
+    "One Ring"
+   ]
+  },
+  {
+   "ch": 4006,
+   "title": "The Forbidden Pool",
+   "text": "Faramir discovers Gollum fishing below the refuge, where trespass is punishable by death. Frodo helps bring him in alive, and Faramir warns the hobbits about the route Gollum proposes.",
+   "kw": [
+    "Faramir",
+    "Frodo",
+    "Gollum",
+    "Sam",
+    "Forbidden Pool",
+    "Cirith Ungol"
+   ]
+  },
+  {
+   "ch": 4007,
+   "title": "Journey to the Cross-roads",
+   "text": "The travelers leave Faramir’s refuge and cross Ithilien beneath a darkening sky. At an old crossroads they find a defaced statue whose fallen head is encircled by flowers.",
+   "kw": [
+    "Frodo",
+    "Sam",
+    "Gollum",
+    "Ithilien",
+    "Cross-roads",
+    "stone king"
+   ]
+  },
+  {
+   "ch": 4008,
+   "title": "The Stairs of Cirith Ungol",
+   "text": "The hobbits watch an army march out of Minas Morgul before following Gollum up the stairs. While Frodo sleeps, Gollum approaches him quietly, then pulls back after Sam wakes and rebukes him.",
+   "kw": [
+    "Frodo",
+    "Sam",
+    "Gollum",
+    "Minas Morgul",
+    "Morgul army",
+    "stairs"
+   ]
+  },
+  {
+   "ch": 4009,
+   "title": "Shelob’s Lair",
+   "text": "Gollum leads Frodo and Sam into the tunnels of a giant spider and slips away. The hobbits use the phial to get past Shelob, but Gollum attacks Sam as the spider closes on Frodo outside.",
+   "kw": [
+    "Frodo",
+    "Sam",
+    "Gollum",
+    "Shelob",
+    "phial",
+    "tunnels"
+   ]
+  },
+  {
+   "ch": 4010,
+   "title": "The Choices of Master Samwise",
+   "text": "Sam drives Shelob off and takes the Ring because he believes Frodo is dead. He overhears Orcs carrying Frodo away and learns that the spider’s sting has only paralyzed him.",
+   "kw": [
+    "Sam",
+    "Frodo",
+    "Shelob",
+    "One Ring",
+    "Shagrat",
+    "Gorbag"
+   ]
+  },
+  {
+   "ch": 5001,
+   "title": "Minas Tirith",
+   "text": "Gandalf and Pippin arrive in Minas Tirith and bring Denethor news of Boromir. Pippin enters the Steward’s service and learns about the city from Beregond and his son.",
+   "kw": [
+    "Gandalf",
+    "Pippin",
+    "Denethor",
+    "Beregond",
+    "Bergil",
+    "Minas Tirith"
+   ]
+  },
+  {
+   "ch": 5002,
+   "title": "The Passing of the Grey Company",
+   "text": "Aragorn is joined by Rangers from the North and the sons of Elrond. He looks into the palantír and sets out through the Paths of the Dead to call the oathbreakers to his aid.",
+   "kw": [
+    "Aragorn",
+    "Halbarad",
+    "Grey Company",
+    "palantír",
+    "Éowyn",
+    "Paths of the Dead"
+   ]
+  },
+  {
+   "ch": 5003,
+   "title": "The Muster of Rohan",
+   "text": "Théoden gathers his riders at Dunharrow and receives Gondor’s appeal for help. Though ordered to stay behind, Merry rides with a warrior who calls himself Dernhelm.",
+   "kw": [
+    "Théoden",
+    "Merry",
+    "Dernhelm",
+    "Dunharrow",
+    "Red Arrow",
+    "Rohirrim"
+   ]
+  },
+  {
+   "ch": 5004,
+   "title": "The Siege of Gondor",
+   "text": "Faramir returns from Ithilien and is sent out again by Denethor as the enemy advances. He is brought back badly wounded, and Gandalf faces the Black Captain after the city gate falls.",
+   "kw": [
+    "Faramir",
+    "Denethor",
+    "Gandalf",
+    "Black Captain",
+    "Minas Tirith",
+    "siege"
+   ]
+  },
+  {
+   "ch": 5005,
+   "title": "The Ride of the Rohirrim",
+   "text": "Ghân-buri-Ghân offers to lead Théoden’s riders around the enemy blocking the road. They reach the fields outside Minas Tirith and charge as morning breaks.",
+   "kw": [
+    "Théoden",
+    "Merry",
+    "Ghân-buri-Ghân",
+    "Drúadan Forest",
+    "Rohirrim",
+    "Pelennor"
+   ]
+  },
+  {
+   "ch": 5006,
+   "title": "The Battle of the Pelennor Fields",
+   "text": "Théoden falls, and Dernhelm reveals herself as Éowyn and brings down the Witch-king with Merry’s help. Aragorn arrives in ships taken from the Corsairs and joins the battle.",
+   "kw": [
+    "Éowyn",
+    "Merry",
+    "Théoden",
+    "Witch-king",
+    "Aragorn",
+    "Pelennor"
+   ]
+  },
+  {
+   "ch": 5007,
+   "title": "The Pyre of Denethor",
+   "text": "Pippin brings Gandalf to the tombs, where Denethor intends to burn himself and Faramir. Gandalf rescues Faramir with Beregond’s help, but Denethor dies on the pyre holding his seeing-stone.",
+   "kw": [
+    "Denethor",
+    "Faramir",
+    "Pippin",
+    "Gandalf",
+    "Beregond",
+    "pyre"
+   ]
+  },
+  {
+   "ch": 5008,
+   "title": "The Houses of Healing",
+   "text": "Aragorn uses athelas to bring Faramir, Éowyn and Merry back from the effects of their wounds. News of his healing spreads through the city while he remains outside as a claimant to the throne.",
+   "kw": [
+    "Aragorn",
+    "Faramir",
+    "Éowyn",
+    "Merry",
+    "athelas",
+    "Minas Tirith"
+   ]
+  },
+  {
+   "ch": 5009,
+   "title": "The Last Debate",
+   "text": "Legolas and Gimli tell Merry and Pippin how Aragorn brought relief to Gondor. The captains decide to march against the Black Gate to draw Sauron’s attention away from the Ring-bearer.",
+   "kw": [
+    "Aragorn",
+    "Gandalf",
+    "Legolas",
+    "Gimli",
+    "Black Gate",
+    "captains"
+   ]
+  },
+  {
+   "ch": 5010,
+   "title": "The Black Gate Opens",
+   "text": "At the Black Gate, Sauron’s emissary presents objects taken from Frodo and demands surrender. Gandalf rejects the terms, and Mordor’s forces surround the army as Pippin fights among Gondor’s soldiers.",
+   "kw": [
+    "Gandalf",
+    "Pippin",
+    "Aragorn",
+    "Mouth of Sauron",
+    "Black Gate",
+    "Mordor"
+   ]
+  },
+  {
+   "ch": 6001,
+   "title": "The Tower of Cirith Ungol",
+   "text": "Sam enters the tower after the Orc garrison turns on itself and finds Frodo alive. He returns the Ring, and the two escape wearing Orc gear.",
+   "kw": [
+    "Sam",
+    "Frodo",
+    "One Ring",
+    "Cirith Ungol",
+    "Shagrat",
+    "Orc gear"
+   ]
+  },
+  {
+   "ch": 6002,
+   "title": "The Land of Shadow",
+   "text": "Frodo and Sam struggle across Mordor toward Mount Doom as their supplies run low. Orcs mistake them for deserters and force them into a marching column, from which the hobbits slip away.",
+   "kw": [
+    "Frodo",
+    "Sam",
+    "Mordor",
+    "Mount Doom",
+    "Orcs",
+    "Gorgoroth"
+   ]
+  },
+  {
+   "ch": 6003,
+   "title": "Mount Doom",
+   "text": "Sam carries Frodo up the mountain, where Gollum attacks them again. Frodo claims the Ring at the fire, but Gollum bites it from his hand and falls into the fire with it.",
+   "kw": [
+    "Frodo",
+    "Sam",
+    "Gollum",
+    "One Ring",
+    "Mount Doom",
+    "Cracks of Doom"
+   ]
+  },
+  {
+   "ch": 6004,
+   "title": "The Field of Cormallen",
+   "text": "Gandalf and the Eagles rescue Frodo and Sam from the eruption. The hobbits recover and are honored before the assembled host at Cormallen.",
+   "kw": [
+    "Frodo",
+    "Sam",
+    "Gandalf",
+    "Eagles",
+    "Cormallen",
+    "Aragorn"
+   ]
+  },
+  {
+   "ch": 6005,
+   "title": "The Steward and the King",
+   "text": "Faramir and Éowyn grow close in the Houses of Healing, and Faramir yields authority to Aragorn at his coronation. Arwen arrives in Minas Tirith and marries Aragorn.",
+   "kw": [
+    "Faramir",
+    "Éowyn",
+    "Aragorn",
+    "Arwen",
+    "coronation",
+    "Minas Tirith"
+   ]
+  },
+  {
+   "ch": 6006,
+   "title": "Many Partings",
+   "text": "The travelers accompany Théoden’s body to Rohan and then take leave of friends along the northward road. They encounter Saruman and Wormtongue on the way and visit Bilbo in Rivendell.",
+   "kw": [
+    "Théoden",
+    "Éomer",
+    "Saruman",
+    "Wormtongue",
+    "Bilbo",
+    "Rivendell"
+   ]
+  },
+  {
+   "ch": 6007,
+   "title": "Homeward Bound",
+   "text": "The hobbits return to Bree and hear from Butterbur about the troubles the region has endured. Gandalf leaves to visit Bombadil while the four hobbits continue to the Shire.",
+   "kw": [
+    "Frodo",
+    "Sam",
+    "Merry",
+    "Pippin",
+    "Butterbur",
+    "Bree"
+   ]
+  },
+  {
+   "ch": 6008,
+   "title": "The Scouring of the Shire",
+   "text": "The four hobbits find the Shire under the control of armed men and rally their neighbors against them. They discover Saruman at Bag End, where Wormtongue kills him and is then shot.",
+   "kw": [
+    "Shire",
+    "Merry",
+    "Pippin",
+    "Frodo",
+    "Saruman",
+    "Wormtongue"
+   ]
+  },
+  {
+   "ch": 6009,
+   "title": "The Grey Havens",
+   "text": "Sam helps restore the Shire and starts a family with Rosie, while Frodo continues to suffer from what happened on the journey. Frodo sails from the Grey Havens with Bilbo, Gandalf and the Elven Ring-bearers, and Sam returns home.",
+   "kw": [
+    "Frodo",
+    "Sam",
+    "Rosie",
+    "Bilbo",
+    "Gandalf",
+    "Grey Havens"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "bilbo",
+   "n": "Bilbo Baggins",
+   "r": "Hobbit adventurer",
+   "a": 0,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     0,
+     "Finds a ring under the Misty Mountains during his adventure."
+    ],
+    [
+     1,
+     "Leaves his home and ring to Frodo."
+    ],
+    [
+     13,
+     "Has settled in Rivendell."
+    ],
+    [
+     15,
+     "Gives Frodo Sting and a mithril coat."
+    ],
+    [
+     62,
+     "Sails from the Grey Havens."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "gollum",
+   "n": "Gollum",
+   "r": "Cave dweller",
+   "a": 0,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     0,
+     "Challenges Bilbo to a contest of riddles."
+    ],
+    [
+     2,
+     "Was once called Sméagol and killed Déagol for the Ring."
+    ],
+    [
+     34,
+     "Promises to guide Frodo and Sam to Mordor."
+    ],
+    [
+     42,
+     "Leads the hobbits into Shelob’s tunnels."
+    ],
+    [
+     56,
+     "Takes the Ring from Frodo and falls into the fire."
+    ]
+   ],
+   "main": true,
+   "dead": 56,
+   "rs": [
+    [
+     2,
+     "Sméagol"
+    ]
+   ]
+  },
+  {
+   "id": "frodo",
+   "n": "Frodo Baggins",
+   "r": "Bilbo’s heir",
+   "a": 1,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     1,
+     "Inherits Bag End and Bilbo’s ring."
+    ],
+    [
+     2,
+     "Agrees to take the Ring away from the Shire."
+    ],
+    [
+     11,
+     "Is wounded by a Black Rider at Weathertop."
+    ],
+    [
+     14,
+     "Volunteers to carry the Ring to Mordor."
+    ],
+    [
+     22,
+     "Sets out toward Mordor with Sam."
+    ],
+    [
+     56,
+     "Claims the Ring at the fire and loses it to Gollum."
+    ],
+    [
+     62,
+     "Sails from the Grey Havens."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     9,
+     "Mr. Underhill"
+    ]
+   ]
+  },
+  {
+   "id": "gandalf",
+   "n": "Gandalf",
+   "r": "Wandering wizard",
+   "a": 1,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     1,
+     "Persuades Bilbo to leave his ring behind."
+    ],
+    [
+     2,
+     "Identifies the Ring by the writing revealed in the fire."
+    ],
+    [
+     14,
+     "Explains that Saruman imprisoned him at Orthanc."
+    ],
+    [
+     17,
+     "Falls from the bridge in Moria fighting a Balrog."
+    ],
+    [
+     27,
+     "Returns and tells the hunters what happened after his fall."
+    ],
+    [
+     32,
+     "Breaks Saruman’s staff."
+    ],
+    [
+     50,
+     "Rescues Faramir from the pyre."
+    ],
+    [
+     62,
+     "Sails from the Grey Havens."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sam",
+   "n": "Samwise Gamgee",
+   "r": "Bag End gardener",
+   "a": 2,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     2,
+     "Is caught listening to Gandalf and told to travel with Frodo."
+    ],
+    [
+     22,
+     "Follows Frodo when he tries to leave the Fellowship alone."
+    ],
+    [
+     43,
+     "Takes the Ring after believing Frodo dead."
+    ],
+    [
+     54,
+     "Frees Frodo in the tower and returns the Ring."
+    ],
+    [
+     56,
+     "Carries Frodo up Mount Doom."
+    ],
+    [
+     62,
+     "Marries Rosie and helps restore the Shire."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "merry",
+   "n": "Meriadoc Brandybuck",
+   "r": "Frodo’s friend",
+   "a": 1,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     1,
+     "Helps Frodo deal with visitors at Bag End."
+    ],
+    [
+     5,
+     "Explains the hobbits’ plan to go with Frodo."
+    ],
+    [
+     25,
+     "Escapes from the Orcs with Pippin."
+    ],
+    [
+     46,
+     "Rides secretly in Théoden’s muster."
+    ],
+    [
+     49,
+     "Wounds the Witch-king before Éowyn strikes."
+    ],
+    [
+     61,
+     "Helps rally the Shire against the armed men."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "pippin",
+   "n": "Peregrin Took",
+   "r": "Frodo’s companion",
+   "a": 3,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     3,
+     "Leaves Hobbiton with Frodo and Sam."
+    ],
+    [
+     25,
+     "Escapes from the Orcs with Merry."
+    ],
+    [
+     33,
+     "Looks into the palantír and sees Sauron."
+    ],
+    [
+     44,
+     "Swears service to Denethor."
+    ],
+    [
+     50,
+     "Alerts Gandalf to Denethor’s plan."
+    ],
+    [
+     61,
+     "Returns with reinforcements from Tookland."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sauron",
+   "n": "Sauron",
+   "r": "Dark Lord",
+   "a": 2,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     2,
+     "Made the One Ring and is searching for it."
+    ],
+    [
+     14,
+     "Has returned to Mordor and threatens Gondor."
+    ],
+    [
+     33,
+     "Questions Pippin through the palantír."
+    ],
+    [
+     56,
+     "Loses his power when the Ring is destroyed."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tom",
+   "n": "Tom Bombadil",
+   "r": "Forest dweller",
+   "a": 6,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     6,
+     "Rescues Merry and Pippin from Old Man Willow."
+    ],
+    [
+     7,
+     "Handles the Ring without vanishing."
+    ],
+    [
+     8,
+     "Frees the hobbits from the barrow."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "goldberry",
+   "n": "Goldberry",
+   "r": "Bombadil’s household companion",
+   "a": 7,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     7,
+     "Is known as the River-woman’s daughter."
+    ],
+    [
+     7,
+     "Welcomes the hobbits to Tom’s house."
+    ],
+    [
+     8,
+     "Speaks to the hobbits before their departure."
+    ]
+   ]
+  },
+  {
+   "id": "butterbur",
+   "n": "Barliman Butterbur",
+   "r": "Bree innkeeper",
+   "a": 9,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     9,
+     "Runs the Prancing Pony."
+    ],
+    [
+     10,
+     "Passes Gandalf’s letter to Frodo."
+    ],
+    [
+     60,
+     "Tells the returning travelers about trouble in Bree."
+    ]
+   ]
+  },
+  {
+   "id": "aragorn",
+   "n": "Strider",
+   "r": "Ranger in Bree",
+   "a": 9,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     9,
+     "Watches the hobbits in the inn’s common room."
+    ],
+    [
+     10,
+     "Gandalf’s letter identifies him as Aragorn."
+    ],
+    [
+     11,
+     "Guides the hobbits to Weathertop and defends them there."
+    ],
+    [
+     14,
+     "Shows the broken sword of Elendil."
+    ],
+    [
+     23,
+     "Sets out after the Orcs with Legolas and Gimli."
+    ],
+    [
+     45,
+     "Takes the Paths of the Dead."
+    ],
+    [
+     51,
+     "Heals Faramir, Éowyn and Merry."
+    ],
+    [
+     58,
+     "Is crowned and marries Arwen."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     10,
+     "Aragorn"
+    ],
+    [
+     58,
+     "King Elessar"
+    ]
+   ]
+  },
+  {
+   "id": "glorfindel",
+   "n": "Glorfindel",
+   "r": "Elf of Rivendell",
+   "a": 12,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     12,
+     "Finds Strider and the hobbits on the road."
+    ],
+    [
+     12,
+     "Lends Frodo his horse to reach the ford."
+    ],
+    [
+     14,
+     "Warns against trying to hide the Ring indefinitely."
+    ]
+   ]
+  },
+  {
+   "id": "elrond",
+   "n": "Elrond",
+   "r": "Master of Rivendell",
+   "a": 13,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     13,
+     "Removes a fragment of the blade from Frodo’s wound."
+    ],
+    [
+     14,
+     "Hosts the council that decides the Ring must be destroyed."
+    ],
+    [
+     15,
+     "Chooses the companions who will travel with Frodo."
+    ],
+    [
+     58,
+     "Comes to Minas Tirith with Arwen."
+    ],
+    [
+     62,
+     "Sails from the Grey Havens."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "arwen",
+   "n": "Arwen Undómiel",
+   "r": "Elf of Rivendell",
+   "a": 13,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     13,
+     "Is Elrond’s daughter and sits at the feast in Rivendell."
+    ],
+    [
+     45,
+     "Sends Aragorn a banner carried by Halbarad."
+    ],
+    [
+     58,
+     "Marries Aragorn in Minas Tirith."
+    ],
+    [
+     59,
+     "Offers Frodo her place on the westward journey if he needs it."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "gimli",
+   "n": "Gimli",
+   "r": "Dwarf of Erebor",
+   "a": 14,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     14,
+     "Is Glóin’s son and attends the council at Rivendell."
+    ],
+    [
+     15,
+     "Joins the Fellowship as its Dwarf companion."
+    ],
+    [
+     20,
+     "Asks Galadriel for a strand of her hair."
+    ],
+    [
+     29,
+     "Fights alongside the defenders of the Hornburg."
+    ],
+    [
+     52,
+     "Tells the hobbits about the journey with Aragorn."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "legolas",
+   "n": "Legolas",
+   "r": "Woodland Elf messenger",
+   "a": 14,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     14,
+     "Reports that Gollum escaped the Elves’ custody."
+    ],
+    [
+     15,
+     "Joins the Fellowship as its Elf companion."
+    ],
+    [
+     21,
+     "Shoots down a winged creature above the river."
+    ],
+    [
+     23,
+     "Joins Aragorn and Gimli in pursuit of the Orcs."
+    ],
+    [
+     52,
+     "Recounts how Aragorn brought aid from the south."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "boromir",
+   "n": "Boromir",
+   "r": "Man of Gondor",
+   "a": 14,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     14,
+     "Comes to Rivendell after a prophetic dream."
+    ],
+    [
+     15,
+     "Travels south with the Fellowship."
+    ],
+    [
+     22,
+     "Tries to take the Ring from Frodo."
+    ],
+    [
+     23,
+     "Dies after trying to save the captive hobbits."
+    ],
+    [
+     38,
+     "Is revealed to be Faramir’s brother."
+    ]
+   ],
+   "main": true,
+   "dead": 23
+  },
+  {
+   "id": "saruman",
+   "n": "Saruman",
+   "r": "Senior wizard",
+   "a": 14,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     14,
+     "Imprisons Gandalf after seeking his support."
+    ],
+    [
+     26,
+     "His forces have cut trees in Fangorn."
+    ],
+    [
+     31,
+     "Retreats into Orthanc when the Ents attack."
+    ],
+    [
+     32,
+     "Loses his staff and authority when Gandalf confronts him."
+    ],
+    [
+     61,
+     "Is revealed as Sharkey and is killed by Wormtongue."
+    ]
+   ],
+   "main": true,
+   "dead": 61,
+   "rs": [
+    [
+     61,
+     "Sharkey"
+    ]
+   ]
+  },
+  {
+   "id": "haldir",
+   "n": "Haldir",
+   "r": "Lórien border guard",
+   "a": 18,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     18,
+     "Intercepts the Fellowship in Lothlórien."
+    ],
+    [
+     18,
+     "Guides the company into the guarded forest."
+    ],
+    [
+     20,
+     "Helps the travelers prepare for the next leg of the journey."
+    ]
+   ]
+  },
+  {
+   "id": "galadriel",
+   "n": "Galadriel",
+   "r": "Lady of Lórien",
+   "a": 19,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     19,
+     "Shows Frodo and Sam her Mirror."
+    ],
+    [
+     19,
+     "Refuses the Ring when Frodo offers it."
+    ],
+    [
+     20,
+     "Gives Frodo a phial and Sam a box of soil."
+    ],
+    [
+     62,
+     "Sails west from the Grey Havens."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "celeborn",
+   "n": "Celeborn",
+   "r": "Lord of Lórien",
+   "a": 19,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     19,
+     "Receives the company in Caras Galadhon."
+    ],
+    [
+     20,
+     "Advises the company about travel on the Anduin."
+    ],
+    [
+     59,
+     "Parts from the travelers and returns toward Lórien."
+    ]
+   ]
+  },
+  {
+   "id": "eomer",
+   "n": "Éomer",
+   "r": "Rider of Rohan",
+   "a": 24,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     24,
+     "Reports that his riders destroyed the Orc band and lends the hunters horses."
+    ],
+    [
+     28,
+     "Joins Théoden when the king rides from Edoras."
+    ],
+    [
+     49,
+     "Succeeds Théoden on the battlefield."
+    ],
+    [
+     59,
+     "Hosts Théoden’s funeral in Rohan."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "ugluk",
+   "n": "Uglúk",
+   "r": "Orc captain",
+   "a": 25,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     25,
+     "Leads the Orcs sent from Isengard."
+    ],
+    [
+     25,
+     "Argues with Grishnákh over the captive hobbits."
+    ],
+    [
+     25,
+     "Is killed by Éomer in the fighting."
+    ]
+   ],
+   "dead": 25
+  },
+  {
+   "id": "grishnakh",
+   "n": "Grishnákh",
+   "r": "Orc of Mordor",
+   "a": 25,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     25,
+     "Quarrels with Uglúk over the captives."
+    ],
+    [
+     25,
+     "Carries Merry and Pippin away from the Orc camp."
+    ],
+    [
+     25,
+     "Is killed during the fighting."
+    ]
+   ],
+   "dead": 25
+  },
+  {
+   "id": "treebeard",
+   "n": "Treebeard",
+   "r": "Ent of Fangorn",
+   "a": 26,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     26,
+     "Takes Merry and Pippin to his home and convenes the Entmoot."
+    ],
+    [
+     31,
+     "Leads the Ents in the attack on Isengard."
+    ],
+    [
+     32,
+     "Keeps watch over Saruman at Orthanc."
+    ],
+    [
+     59,
+     "Tells the travelers that he released Saruman."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "theoden",
+   "n": "Théoden",
+   "r": "King of Rohan",
+   "a": 24,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     24,
+     "Is Éomer’s king and kinsman."
+    ],
+    [
+     28,
+     "Heeds Gandalf and rides out against Saruman."
+    ],
+    [
+     29,
+     "Leads the defense at Helm’s Deep."
+    ],
+    [
+     46,
+     "Musters Rohan to answer Gondor’s call."
+    ],
+    [
+     49,
+     "Dies after his horse falls on him in battle."
+    ]
+   ],
+   "main": true,
+   "dead": 49
+  },
+  {
+   "id": "eowyn",
+   "n": "Éowyn",
+   "r": "Théoden’s niece",
+   "a": 28,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     28,
+     "Is chosen to lead the people while Théoden rides out."
+    ],
+    [
+     45,
+     "Asks to ride with Aragorn and is refused."
+    ],
+    [
+     49,
+     "Is revealed as Dernhelm and strikes down the Witch-king."
+    ],
+    [
+     51,
+     "Recovers consciousness after Aragorn treats her."
+    ],
+    [
+     58,
+     "Agrees to marry Faramir."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     49,
+     "Dernhelm"
+    ]
+   ]
+  },
+  {
+   "id": "wormtongue",
+   "n": "Gríma Wormtongue",
+   "r": "Théoden’s adviser",
+   "a": 28,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     28,
+     "Loses his influence at Edoras when Gandalf intervenes."
+    ],
+    [
+     32,
+     "Throws a stone from Orthanc."
+    ],
+    [
+     59,
+     "Travels north with Saruman."
+    ],
+    [
+     61,
+     "Kills Saruman and is shot by hobbit archers."
+    ]
+   ],
+   "main": true,
+   "dead": 61
+  },
+  {
+   "id": "faramir",
+   "n": "Faramir",
+   "r": "Gondorian captain",
+   "a": 37,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     37,
+     "Questions Frodo and Sam in Ithilien."
+    ],
+    [
+     38,
+     "Reveals that Boromir was his brother and respects Frodo’s charge."
+    ],
+    [
+     39,
+     "Lets Gollum leave the Forbidden Pool alive."
+    ],
+    [
+     47,
+     "Is brought back gravely wounded."
+    ],
+    [
+     50,
+     "Is rescued from Denethor’s pyre."
+    ],
+    [
+     58,
+     "Welcomes Aragorn as king and pledges to marry Éowyn."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "shelob",
+   "n": "Shelob",
+   "r": "Spider of Cirith Ungol",
+   "a": 42,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     42,
+     "Waits for prey in the tunnels above Minas Morgul."
+    ],
+    [
+     42,
+     "Has allowed Gollum to bring prey to her lair."
+    ],
+    [
+     43,
+     "Is wounded by Sam and retreats."
+    ]
+   ]
+  },
+  {
+   "id": "shagrat",
+   "n": "Shagrat",
+   "r": "Orc tower captain",
+   "a": 43,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     43,
+     "Orders Frodo taken to the tower alive."
+    ],
+    [
+     54,
+     "Survives the fighting in the tower and carries away the captured gear."
+    ],
+    [
+     54,
+     "Fights Gorbag in the tower."
+    ]
+   ]
+  },
+  {
+   "id": "witch-king",
+   "n": "Leader of the Black Riders",
+   "r": "Black Rider",
+   "a": 11,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     11,
+     "Wounds Frodo on Weathertop."
+    ],
+    [
+     12,
+     "Pursues Frodo to the ford."
+    ],
+    [
+     47,
+     "Confronts Gandalf at the broken gate of Minas Tirith."
+    ],
+    [
+     49,
+     "Is destroyed after Merry and Éowyn strike him."
+    ]
+   ],
+   "main": true,
+   "dead": 49,
+   "rs": [
+    [
+     49,
+     "Witch-king"
+    ]
+   ]
+  },
+  {
+   "id": "denethor",
+   "n": "Denethor",
+   "r": "Steward of Gondor",
+   "a": 14,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     14,
+     "Is named as Boromir’s father and Gondor’s Steward."
+    ],
+    [
+     44,
+     "Accepts Pippin into his service."
+    ],
+    [
+     47,
+     "Sends Faramir back to defend the river approaches."
+    ],
+    [
+     50,
+     "Dies on the pyre and is revealed to have used a palantír."
+    ]
+   ],
+   "main": true,
+   "dead": 50
+  },
+  {
+   "id": "beregond",
+   "n": "Beregond",
+   "r": "Guard of the Citadel",
+   "a": 44,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     44,
+     "Shows Pippin the ways of Minas Tirith."
+    ],
+    [
+     50,
+     "Defends Faramir against Denethor’s servants."
+    ],
+    [
+     58,
+     "Is appointed to serve Faramir in Ithilien."
+    ]
+   ]
+  },
+  {
+   "id": "bergil",
+   "n": "Bergil",
+   "r": "Boy of Minas Tirith",
+   "a": 44,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     44,
+     "Is Beregond’s son."
+    ],
+    [
+     44,
+     "Watches troops enter the city with Pippin."
+    ],
+    [
+     51,
+     "Fetches athelas for Aragorn in the Houses of Healing."
+    ]
+   ]
+  },
+  {
+   "id": "halbarad",
+   "n": "Halbarad",
+   "r": "Ranger of the North",
+   "a": 45,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     45,
+     "Brings the Rangers of the North to Aragorn."
+    ],
+    [
+     45,
+     "Carries a banner made by Arwen."
+    ],
+    [
+     49,
+     "Falls in the Battle of the Pelennor Fields."
+    ]
+   ],
+   "dead": 49
+  },
+  {
+   "id": "rosie",
+   "n": "Rose Cotton",
+   "r": "Shire hobbit",
+   "a": 61,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     61,
+     "Greets Sam when he reaches the Cotton household."
+    ],
+    [
+     62,
+     "Marries Sam and moves to Bag End."
+    ],
+    [
+     62,
+     "Has a daughter named Elanor."
+    ]
+   ]
+  },
+  {
+   "id": "elanor",
+   "n": "Elanor Gamgee",
+   "r": "Sam and Rosie’s daughter",
+   "a": 62,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     62,
+     "Is born to Sam and Rosie Gamgee."
+    ],
+    [
+     62,
+     "Frodo suggests her name after a flower of Lórien."
+    ],
+    [
+     62,
+     "Is at Bag End when Sam returns from the Grey Havens."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "bilbo",
+   "gollum",
+   0
+  ],
+  [
+   "bilbo",
+   "frodo",
+   1
+  ],
+  [
+   "bilbo",
+   "gandalf",
+   1
+  ],
+  [
+   "frodo",
+   "gandalf",
+   1
+  ],
+  [
+   "frodo",
+   "merry",
+   1
+  ],
+  [
+   "frodo",
+   "sam",
+   2
+  ],
+  [
+   "sam",
+   "gandalf",
+   2
+  ],
+  [
+   "gandalf",
+   "sauron",
+   2
+  ],
+  [
+   "gollum",
+   "sauron",
+   2
+  ],
+  [
+   "frodo",
+   "pippin",
+   3
+  ],
+  [
+   "sam",
+   "pippin",
+   3
+  ],
+  [
+   "merry",
+   "pippin",
+   4
+  ],
+  [
+   "merry",
+   "sam",
+   4
+  ],
+  [
+   "merry",
+   "tom",
+   6
+  ],
+  [
+   "pippin",
+   "tom",
+   6
+  ],
+  [
+   "frodo",
+   "tom",
+   6
+  ],
+  [
+   "sam",
+   "tom",
+   6
+  ],
+  [
+   "tom",
+   "goldberry",
+   7
+  ],
+  [
+   "frodo",
+   "goldberry",
+   7
+  ],
+  [
+   "frodo",
+   "butterbur",
+   9
+  ],
+  [
+   "frodo",
+   "aragorn",
+   9
+  ],
+  [
+   "aragorn",
+   "gandalf",
+   10
+  ],
+  [
+   "aragorn",
+   "butterbur",
+   10
+  ],
+  [
+   "gandalf",
+   "butterbur",
+   10
+  ],
+  [
+   "aragorn",
+   "sam",
+   10
+  ],
+  [
+   "aragorn",
+   "merry",
+   10
+  ],
+  [
+   "aragorn",
+   "pippin",
+   10
+  ],
+  [
+   "witch-king",
+   "frodo",
+   11
+  ],
+  [
+   "witch-king",
+   "aragorn",
+   11
+  ],
+  [
+   "glorfindel",
+   "frodo",
+   12
+  ],
+  [
+   "glorfindel",
+   "aragorn",
+   12
+  ],
+  [
+   "elrond",
+   "frodo",
+   13
+  ],
+  [
+   "arwen",
+   "elrond",
+   13
+  ],
+  [
+   "arwen",
+   "aragorn",
+   13
+  ],
+  [
+   "bilbo",
+   "elrond",
+   13
+  ],
+  [
+   "gandalf",
+   "elrond",
+   13
+  ],
+  [
+   "gandalf",
+   "saruman",
+   14
+  ],
+  [
+   "boromir",
+   "denethor",
+   14
+  ],
+  [
+   "boromir",
+   "aragorn",
+   14
+  ],
+  [
+   "frodo",
+   "boromir",
+   14
+  ],
+  [
+   "frodo",
+   "legolas",
+   14
+  ],
+  [
+   "gollum",
+   "legolas",
+   14
+  ],
+  [
+   "elrond",
+   "glorfindel",
+   14
+  ],
+  [
+   "aragorn",
+   "legolas",
+   15
+  ],
+  [
+   "aragorn",
+   "gimli",
+   15
+  ],
+  [
+   "legolas",
+   "gimli",
+   15
+  ],
+  [
+   "frodo",
+   "gimli",
+   15
+  ],
+  [
+   "gandalf",
+   "boromir",
+   15
+  ],
+  [
+   "gandalf",
+   "legolas",
+   15
+  ],
+  [
+   "gandalf",
+   "gimli",
+   15
+  ],
+  [
+   "haldir",
+   "aragorn",
+   18
+  ],
+  [
+   "haldir",
+   "legolas",
+   18
+  ],
+  [
+   "haldir",
+   "gimli",
+   18
+  ],
+  [
+   "galadriel",
+   "celeborn",
+   19
+  ],
+  [
+   "galadriel",
+   "frodo",
+   19
+  ],
+  [
+   "galadriel",
+   "sam",
+   19
+  ],
+  [
+   "galadriel",
+   "aragorn",
+   19
+  ],
+  [
+   "galadriel",
+   "gimli",
+   20
+  ],
+  [
+   "boromir",
+   "merry",
+   23
+  ],
+  [
+   "boromir",
+   "pippin",
+   23
+  ],
+  [
+   "aragorn",
+   "eomer",
+   24
+  ],
+  [
+   "gimli",
+   "eomer",
+   24
+  ],
+  [
+   "legolas",
+   "eomer",
+   24
+  ],
+  [
+   "eomer",
+   "theoden",
+   24
+  ],
+  [
+   "ugluk",
+   "grishnakh",
+   25
+  ],
+  [
+   "ugluk",
+   "merry",
+   25
+  ],
+  [
+   "ugluk",
+   "pippin",
+   25
+  ],
+  [
+   "grishnakh",
+   "merry",
+   25
+  ],
+  [
+   "grishnakh",
+   "pippin",
+   25
+  ],
+  [
+   "eomer",
+   "ugluk",
+   25
+  ],
+  [
+   "merry",
+   "treebeard",
+   26
+  ],
+  [
+   "pippin",
+   "treebeard",
+   26
+  ],
+  [
+   "treebeard",
+   "saruman",
+   26
+  ],
+  [
+   "gandalf",
+   "theoden",
+   28
+  ],
+  [
+   "gandalf",
+   "wormtongue",
+   28
+  ],
+  [
+   "theoden",
+   "wormtongue",
+   28
+  ],
+  [
+   "theoden",
+   "eowyn",
+   28
+  ],
+  [
+   "eomer",
+   "eowyn",
+   28
+  ],
+  [
+   "aragorn",
+   "theoden",
+   28
+  ],
+  [
+   "aragorn",
+   "eowyn",
+   28
+  ],
+  [
+   "saruman",
+   "theoden",
+   32
+  ],
+  [
+   "saruman",
+   "wormtongue",
+   32
+  ],
+  [
+   "pippin",
+   "sauron",
+   33
+  ],
+  [
+   "frodo",
+   "gollum",
+   34
+  ],
+  [
+   "sam",
+   "gollum",
+   34
+  ],
+  [
+   "faramir",
+   "frodo",
+   37
+  ],
+  [
+   "faramir",
+   "sam",
+   37
+  ],
+  [
+   "faramir",
+   "boromir",
+   38
+  ],
+  [
+   "faramir",
+   "gollum",
+   39
+  ],
+  [
+   "shelob",
+   "gollum",
+   42
+  ],
+  [
+   "shelob",
+   "frodo",
+   42
+  ],
+  [
+   "shelob",
+   "sam",
+   43
+  ],
+  [
+   "shagrat",
+   "frodo",
+   43
+  ],
+  [
+   "gandalf",
+   "denethor",
+   44
+  ],
+  [
+   "pippin",
+   "denethor",
+   44
+  ],
+  [
+   "pippin",
+   "beregond",
+   44
+  ],
+  [
+   "beregond",
+   "bergil",
+   44
+  ],
+  [
+   "pippin",
+   "bergil",
+   44
+  ],
+  [
+   "denethor",
+   "faramir",
+   44
+  ],
+  [
+   "merry",
+   "theoden",
+   45
+  ],
+  [
+   "aragorn",
+   "halbarad",
+   45
+  ],
+  [
+   "arwen",
+   "halbarad",
+   45
+  ],
+  [
+   "gandalf",
+   "witch-king",
+   47
+  ],
+  [
+   "eowyn",
+   "witch-king",
+   49
+  ],
+  [
+   "merry",
+   "witch-king",
+   49
+  ],
+  [
+   "merry",
+   "eowyn",
+   49
+  ],
+  [
+   "beregond",
+   "faramir",
+   50
+  ],
+  [
+   "gandalf",
+   "faramir",
+   50
+  ],
+  [
+   "aragorn",
+   "faramir",
+   51
+  ],
+  [
+   "aragorn",
+   "bergil",
+   51
+  ],
+  [
+   "faramir",
+   "eowyn",
+   58
+  ],
+  [
+   "sam",
+   "rosie",
+   61
+  ],
+  [
+   "sam",
+   "elanor",
+   62
+  ],
+  [
+   "rosie",
+   "elanor",
+   62
+  ]
+ ],
+ "couples": [
+  [
+   "tom",
+   "goldberry",
+   7
+  ],
+  [
+   "galadriel",
+   "celeborn",
+   19
+  ],
+  [
+   "aragorn",
+   "arwen",
+   58
+  ],
+  [
+   "faramir",
+   "eowyn",
+   58
+  ],
+  [
+   "sam",
+   "rosie",
+   62
+  ]
+ ],
+ "kids": [
+  [
+   "elrond",
+   "arwen",
+   13
+  ],
+  [
+   "denethor",
+   "boromir",
+   14
+  ],
+  [
+   "denethor",
+   "faramir",
+   44
+  ],
+  [
+   "beregond",
+   "bergil",
+   44
+  ],
+  [
+   "sam",
+   "elanor",
+   62
+  ],
+  [
+   "rosie",
+   "elanor",
+   62
+  ]
+ ]
+}

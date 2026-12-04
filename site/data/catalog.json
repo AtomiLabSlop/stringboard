@@ -1050,7 +1050,7 @@
     {
       "id": "christie",
       "type": "book",
-      "title": "Agatha Christie: Poirot (three novels)",
+      "title": "Agatha Christie: Poirot (ten novels)",
       "theme": {
         "colors": [
           "#101418",
@@ -1061,6 +1061,48 @@
         "motif": "lines"
       },
       "background": "assets/bg/christie.webp"
+    },
+    {
+      "id": "dunebooks",
+      "type": "book",
+      "title": "Dune (all six Frank Herbert books)",
+      "theme": {
+        "colors": [
+          "#a85e39",
+          "#d2ad79",
+          "#382a2a",
+          "#627b88"
+        ],
+        "motif": "dunes"
+      }
+    },
+    {
+      "id": "expansebooks",
+      "type": "book",
+      "title": "The Expanse (all nine books)",
+      "theme": {
+        "colors": [
+          "#142538",
+          "#345972",
+          "#65C2CC",
+          "#D98B55"
+        ],
+        "motif": "stars"
+      }
+    },
+    {
+      "id": "foundation",
+      "type": "book",
+      "title": "Foundation (trilogy)",
+      "theme": {
+        "colors": [
+          "#171F38",
+          "#596F92",
+          "#BF9456",
+          "#D7E3EB"
+        ],
+        "motif": "stars"
+      }
     },
     {
       "id": "harrypotter",
@@ -1078,6 +1120,48 @@
       "background": "assets/bg/harrypotter.webp"
     },
     {
+      "id": "hisdarkmaterials",
+      "type": "book",
+      "title": "His Dark Materials",
+      "theme": {
+        "colors": [
+          "#172a43",
+          "#5f8c91",
+          "#bb8544",
+          "#d2dad6"
+        ],
+        "motif": "lights"
+      }
+    },
+    {
+      "id": "hungergamesbooks",
+      "type": "book",
+      "title": "The Hunger Games (books)",
+      "theme": {
+        "colors": [
+          "#1e2021",
+          "#c58231",
+          "#822d2b",
+          "#a8afb1"
+        ],
+        "motif": "embers"
+      }
+    },
+    {
+      "id": "lotrbooks",
+      "type": "book",
+      "title": "The Lord of the Rings (books)",
+      "theme": {
+        "colors": [
+          "#293a2b",
+          "#a58346",
+          "#7d8d85",
+          "#262329"
+        ],
+        "motif": "mountains"
+      }
+    },
+    {
       "id": "malazan",
       "type": "book",
       "title": "Malazan Book of the Fallen (all ten books)",
@@ -1091,6 +1175,48 @@
         "motif": "mountains"
       },
       "background": "assets/bg/malazan.webp"
+    },
+    {
+      "id": "millennium",
+      "type": "book",
+      "title": "Millennium (Stieg Larsson trilogy)",
+      "theme": {
+        "colors": [
+          "#20252a",
+          "#8e3c3a",
+          "#a8a798",
+          "#e3ded1"
+        ],
+        "motif": "snow"
+      }
+    },
+    {
+      "id": "mistborn",
+      "type": "book",
+      "title": "Mistborn (first trilogy)",
+      "theme": {
+        "colors": [
+          "#1C242C",
+          "#727C85",
+          "#AD513B",
+          "#D7CAC3"
+        ],
+        "motif": "embers"
+      }
+    },
+    {
+      "id": "sherlock",
+      "type": "book",
+      "title": "Sherlock Holmes (four novels)",
+      "theme": {
+        "colors": [
+          "#242828",
+          "#566865",
+          "#9B7750",
+          "#DCD0AF"
+        ],
+        "motif": "rain"
+      }
     },
     {
       "id": "stormlight",
@@ -1151,6 +1277,34 @@
         "motif": "rings"
       },
       "background": "assets/bg/wot.webp"
+    },
+    {
+      "id": "witcherbooks",
+      "type": "book",
+      "title": "The Witcher (saga novels)",
+      "theme": {
+        "colors": [
+          "#202626",
+          "#596954",
+          "#893E35",
+          "#CAB99A"
+        ],
+        "motif": "forest"
+      }
+    },
+    {
+      "id": "wolfhall",
+      "type": "book",
+      "title": "Wolf Hall (trilogy)",
+      "theme": {
+        "colors": [
+          "#241A21",
+          "#6B2231",
+          "#AB8957",
+          "#DBD0B7"
+        ],
+        "motif": "strokes"
+      }
     }
   ]
 }

@@ -1,0 +1,7198 @@
+{
+ "id": "dunebooks",
+ "title": "Dune",
+ "type": "book",
+ "parts": [
+  {
+   "n": "Dune",
+   "short": "Dune",
+   "chapters": 48
+  },
+  {
+   "n": "Dune Messiah",
+   "short": "Messiah",
+   "chapters": 25
+  },
+  {
+   "n": "Children of Dune",
+   "short": "Children",
+   "chapters": 64
+  },
+  {
+   "n": "God Emperor of Dune",
+   "short": "God Emperor",
+   "chapters": 52
+  },
+  {
+   "n": "Heretics of Dune",
+   "short": "Heretics",
+   "chapters": 47
+  },
+  {
+   "n": "Chapterhouse: Dune",
+   "short": "Chapterhouse",
+   "chapters": 48
+  }
+ ],
+ "unit": "Chapter",
+ "partLabel": "Book",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1001,
+   "title": "Chapter 1",
+   "text": "On Caladan, Reverend Mother Mohiam tests Paul Atreides with a box that inflicts pain and a poisoned needle held at his neck. Paul endures the test and hears about a person the Bene Gesserit have long sought.",
+   "kw": [
+    "Paul Atreides",
+    "Jessica",
+    "Mohiam",
+    "Caladan",
+    "gom jabbar",
+    "Bene Gesserit"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "Chapter 2",
+   "text": "Baron Harkonnen and his Mentat, Piter de Vries, explain to Feyd-Rautha how they intend to destroy House Atreides. Their plan relies on Dr Yueh and soldiers the Emperor can deny having sent.",
+   "kw": [
+    "Baron Harkonnen",
+    "Piter",
+    "Feyd-Rautha",
+    "Yueh",
+    "Arrakis",
+    "Sardaukar"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "Chapter 3",
+   "text": "Mohiam reproaches Jessica for giving Duke Leto a son when the Bene Gesserit wanted a daughter. Paul describes a recurring dream, and Mohiam warns that his father is in great danger.",
+   "kw": [
+    "Jessica",
+    "Mohiam",
+    "Paul",
+    "Leto",
+    "dreams",
+    "Bene Gesserit"
+   ]
+  },
+  {
+   "ch": 1004,
+   "title": "Chapter 4",
+   "text": "Thufir Hawat reminds Paul of the dangers of Arrakis as House Atreides prepares to move. Gurney Halleck makes a weapons lesson unexpectedly serious to show Paul how quickly a mistake can cost him his life.",
+   "kw": [
+    "Paul",
+    "Hawat",
+    "Gurney",
+    "Arrakis",
+    "training",
+    "shield"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "Chapter 5",
+   "text": "Dr Yueh tells Paul about the Fremen and the sandworms while the Atreides prepare to leave Caladan. He gives Paul a small Orange Catholic Bible, and a passage brings back memories of his wife.",
+   "kw": [
+    "Yueh",
+    "Paul",
+    "Wanna",
+    "Fremen",
+    "sandworms",
+    "Orange Catholic Bible"
+   ]
+  },
+  {
+   "ch": 1006,
+   "title": "Chapter 6",
+   "text": "Duke Leto explains why he expects an attack and hopes to make allies of the Fremen. He tells Paul he has been trained to develop the abilities of a Mentat and gives him a choice about continuing.",
+   "kw": [
+    "Leto",
+    "Paul",
+    "Mentat",
+    "Fremen",
+    "Arrakis",
+    "Sardaukar"
+   ]
+  },
+  {
+   "ch": 1007,
+   "title": "Chapter 7",
+   "text": "Jessica settles into the residency at Arrakeen and interviews the Fremen housekeeper, Shadout Mapes. Mapes tests her with a crysknife and takes Jessica’s response as a sign that local prophecy applies to her.",
+   "kw": [
+    "Jessica",
+    "Shadout Mapes",
+    "crysknife",
+    "Arrakeen",
+    "residency",
+    "prophecy"
+   ]
+  },
+  {
+   "ch": 1008,
+   "title": "Chapter 8",
+   "text": "Jessica finds Yueh watching the people below the residency and talks to him about water and life on Arrakis. Her concern for him almost draws out a confidence about his wife and the Harkonnens.",
+   "kw": [
+    "Jessica",
+    "Yueh",
+    "Paul",
+    "Arrakeen",
+    "water",
+    "Harkonnens"
+   ]
+  },
+  {
+   "ch": 1009,
+   "title": "Chapter 9",
+   "text": "Paul spots a hunter-seeker in his room and stays still until it shifts toward someone else. He saves Mapes and destroys the device, confirming that the residency is already compromised.",
+   "kw": [
+    "Paul",
+    "Shadout Mapes",
+    "hunter-seeker",
+    "assassination",
+    "residency",
+    "shield"
+   ]
+  },
+  {
+   "ch": 1010,
+   "title": "Chapter 10",
+   "text": "In the conservatory, Jessica finds a message Lady Fenring left for her about threats inside the household. Paul arrives with news of the attack, and Jessica observes signals coming from across the basin.",
+   "kw": [
+    "Jessica",
+    "Paul",
+    "Lady Fenring",
+    "conservatory",
+    "warning",
+    "Arrakeen"
+   ]
+  },
+  {
+   "ch": 1011,
+   "title": "Chapter 11",
+   "text": "At the landing field, Leto considers what the attack on Paul means for the security of his household. When Gurney arrives, the Duke assigns him to find experienced workers for the spice operation.",
+   "kw": [
+    "Leto",
+    "Paul",
+    "Gurney",
+    "Arrakeen",
+    "landing field",
+    "spice"
+   ]
+  },
+  {
+   "ch": 1012,
+   "title": "Chapter 12",
+   "text": "The Atreides staff report how much equipment the Harkonnens left damaged or unusable. Duncan brings Stilgar to meet Leto, opening talks with the Fremen and revealing a custom that outsiders can easily misunderstand.",
+   "kw": [
+    "Leto",
+    "Stilgar",
+    "Duncan",
+    "Paul",
+    "Hawat",
+    "water"
+   ]
+  },
+  {
+   "ch": 1013,
+   "title": "Chapter 13",
+   "text": "Hawat shows Leto an intercepted message that appears to implicate Jessica in a betrayal. Leto doubts the accusation but recognizes that the Harkonnens can use rumors to divide his household.",
+   "kw": [
+    "Leto",
+    "Hawat",
+    "Jessica",
+    "Harkonnens",
+    "intercepted message",
+    "suspicion"
+   ]
+  },
+  {
+   "ch": 1014,
+   "title": "Chapter 14",
+   "text": "Leto tells Paul he is allowing others to think that he suspects Jessica. He asks Paul to make sure she knows the truth if Leto himself is unable to tell her.",
+   "kw": [
+    "Leto",
+    "Paul",
+    "Jessica",
+    "traitor",
+    "Atreides",
+    "Arrakeen"
+   ]
+  },
+  {
+   "ch": 1015,
+   "title": "Chapter 15",
+   "text": "Planetologist Liet-Kynes takes the Duke and Paul to see spice harvesting in the desert. When the carryall fails to arrive ahead of a worm, Leto chooses to evacuate the crew and abandon the harvester.",
+   "kw": [
+    "Liet-Kynes",
+    "Leto",
+    "Paul",
+    "spice harvester",
+    "carryall",
+    "sandworm"
+   ]
+  },
+  {
+   "ch": 1016,
+   "title": "Chapter 16",
+   "text": "A dinner at the residency brings the Atreides together with merchants and officials whose loyalties are uncertain. Jessica and Paul use the conversation to sound out the guests, and Kynes lets them glimpse a different future for Arrakis.",
+   "kw": [
+    "Jessica",
+    "Paul",
+    "Leto",
+    "Liet-Kynes",
+    "dinner",
+    "water"
+   ]
+  },
+  {
+   "ch": 1017,
+   "title": "Chapter 17",
+   "text": "Jessica finds Duncan Idaho drunk and learns he has been told to watch her. She calls in Hawat and confronts him over his suspicions, showing him some of what her training allows her to do.",
+   "kw": [
+    "Jessica",
+    "Duncan Idaho",
+    "Hawat",
+    "residency",
+    "Bene Gesserit",
+    "Voice"
+   ]
+  },
+  {
+   "ch": 1018,
+   "title": "Chapter 18",
+   "text": "The household defenses fail, and Leto discovers that Mapes and the smuggler Tuek have been attacked. Yueh paralyzes the Duke and gives him a concealed chance to strike back at the Baron.",
+   "kw": [
+    "Leto",
+    "Yueh",
+    "Shadout Mapes",
+    "Esmar Tuek",
+    "poison tooth",
+    "Arrakeen"
+   ]
+  },
+  {
+   "ch": 1019,
+   "title": "Chapter 19",
+   "text": "The Harkonnens send Jessica and Paul into the desert under guard. The two turn their captors against each other and get away in the ornithopter.",
+   "kw": [
+    "Jessica",
+    "Paul",
+    "Piter",
+    "Harkonnens",
+    "ornithopter",
+    "Voice"
+   ]
+  },
+  {
+   "ch": 1020,
+   "title": "Chapter 20",
+   "text": "As Sardaukar take control of the residency, Yueh prepares the escape craft for Jessica and Paul. He leaves the Duke’s signet ring with the supplies, hoping that part of his bargain can still be honored.",
+   "kw": [
+    "Yueh",
+    "Leto",
+    "Sardaukar",
+    "Paul",
+    "Jessica",
+    "signet ring"
+   ]
+  },
+  {
+   "ch": 1021,
+   "title": "Chapter 21",
+   "text": "The Baron has Yueh killed after the doctor delivers Leto. Leto uses the poison tooth before dying, killing Piter and others but missing his intended target.",
+   "kw": [
+    "Leto",
+    "Yueh",
+    "Baron Harkonnen",
+    "Piter",
+    "poison tooth",
+    "Arrakeen"
+   ]
+  },
+  {
+   "ch": 1022,
+   "title": "Chapter 22",
+   "text": "In their desert shelter, Paul and Jessica take stock of the defeat. Paul’s awareness expands under the influence of spice, and he tells Jessica that she is the Baron’s daughter and that her unborn child is a girl.",
+   "kw": [
+    "Paul",
+    "Jessica",
+    "Baron Harkonnen",
+    "spice",
+    "prescience",
+    "stilltent"
+   ]
+  },
+  {
+   "ch": 1023,
+   "title": "Chapter 23",
+   "text": "Paul and Jessica dig their way out after a storm buries their stilltent. As they decide where to go, Paul considers relying on the Fremen and threatening the spice supply.",
+   "kw": [
+    "Paul",
+    "Jessica",
+    "Leto",
+    "stilltent",
+    "sandstorm",
+    "spice"
+   ]
+  },
+  {
+   "ch": 1024,
+   "title": "Chapter 24",
+   "text": "Hawat and surviving Atreides soldiers meet a Fremen guide after the assault on Arrakeen. The treatment of a dying soldier and a fight with the Sardaukar teach Hawat how the Fremen live and fight.",
+   "kw": [
+    "Hawat",
+    "Fremen",
+    "Sardaukar",
+    "Atreides soldiers",
+    "water",
+    "desert"
+   ]
+  },
+  {
+   "ch": 1025,
+   "title": "Chapter 25",
+   "text": "Duncan Idaho and Kynes help Paul and Jessica reach an ecological station. After Kynes accepts Paul’s offer of alliance, Sardaukar attack and Duncan dies covering the escape.",
+   "kw": [
+    "Duncan Idaho",
+    "Liet-Kynes",
+    "Paul",
+    "Jessica",
+    "Sardaukar",
+    "ecological station"
+   ]
+  },
+  {
+   "ch": 1026,
+   "title": "Chapter 26",
+   "text": "The Baron assumes that Paul and Jessica have died and considers how he can put the captive Hawat to work. He gives Rabban control of Arrakis with orders to extract as much wealth as possible.",
+   "kw": [
+    "Baron Harkonnen",
+    "Rabban",
+    "Hawat",
+    "Arrakis",
+    "spice",
+    "captive"
+   ]
+  },
+  {
+   "ch": 1027,
+   "title": "Chapter 27",
+   "text": "Paul pilots the ornithopter through the storm, but it comes down in the desert. After a sandworm pursues them, he and Jessica struggle to recover their equipment and find shelter.",
+   "kw": [
+    "Paul",
+    "Jessica",
+    "ornithopter",
+    "sandstorm",
+    "sandworm",
+    "desert"
+   ]
+  },
+  {
+   "ch": 1028,
+   "title": "Chapter 28",
+   "text": "Gurney Halleck and other survivors reach a smuggler base run by Staban Tuek. Believing the Atreides leaders dead, Gurney accepts shelter and bides his time.",
+   "kw": [
+    "Gurney",
+    "Staban Tuek",
+    "smugglers",
+    "Atreides survivors",
+    "baliset",
+    "refuge"
+   ]
+  },
+  {
+   "ch": 1029,
+   "title": "Chapter 29",
+   "text": "Paul and Jessica cross the sand without a steady rhythm, but a worm still comes after them. They reach a protected basin and discover signs that someone lives nearby.",
+   "kw": [
+    "Paul",
+    "Jessica",
+    "Fremen",
+    "sandworm",
+    "basin",
+    "desert crossing"
+   ]
+  },
+  {
+   "ch": 1030,
+   "title": "Chapter 30",
+   "text": "Left in the desert without water, Kynes hears his father’s teachings about the ecology of Arrakis in his delirium. The ground gives way beneath him as a buried mass erupts, killing him.",
+   "kw": [
+    "Liet-Kynes",
+    "Pardot Kynes",
+    "Arrakis",
+    "ecology",
+    "spice blow",
+    "desert"
+   ]
+  },
+  {
+   "ch": 1031,
+   "title": "Chapter 31",
+   "text": "Stilgar’s troop surrounds Paul and Jessica, and Jessica proves her value by getting the better of Stilgar. Paul meets Chani and recognizes her as the girl he has seen in his dreams.",
+   "kw": [
+    "Paul",
+    "Jessica",
+    "Stilgar",
+    "Chani",
+    "Fremen",
+    "dreams"
+   ]
+  },
+  {
+   "ch": 1032,
+   "title": "Chapter 32",
+   "text": "The group shelters in a cave where Jessica learns more about the Fremen’s plans for Arrakis. As the Fremen consider a religious place for her among them, she recognizes how their legends help protect her and Paul.",
+   "kw": [
+    "Jessica",
+    "Paul",
+    "Stilgar",
+    "Sayyadina",
+    "Fremen",
+    "cave"
+   ]
+  },
+  {
+   "ch": 1033,
+   "title": "Chapter 33",
+   "text": "Jamis challenges Paul to a duel that Jessica cannot prevent. Paul wins, earns the private name Usul and chooses Muad’Dib as the name by which others will know him.",
+   "kw": [
+    "Paul",
+    "Jamis",
+    "Jessica",
+    "Chani",
+    "Usul",
+    "Muad’Dib"
+   ]
+  },
+  {
+   "ch": 1034,
+   "title": "Chapter 34",
+   "text": "At Jamis’s funeral, Paul surprises the Fremen by shedding tears for the man he killed. He sees water the Fremen have saved for their plan to change the planet.",
+   "kw": [
+    "Paul",
+    "Jamis",
+    "Stilgar",
+    "funeral",
+    "water",
+    "Arrakis"
+   ]
+  },
+  {
+   "ch": 1035,
+   "title": "Chapter 35",
+   "text": "Count and Lady Fenring visit the Baron for Feyd-Rautha’s birthday and watch him fight in the arena. Feyd turns the spectacle into an opportunity to display his skill, and the Fenrings consider his value to the Bene Gesserit.",
+   "kw": [
+    "Feyd-Rautha",
+    "Baron Harkonnen",
+    "Count Fenring",
+    "Lady Fenring",
+    "arena",
+    "Giedi Prime"
+   ]
+  },
+  {
+   "ch": 1036,
+   "title": "Chapter 36",
+   "text": "In the sietch, Paul learns that Liet-Kynes has been killed and that Fremen custom makes him responsible for Jamis’s household. Harah shows him how the community lives and introduces him to her sons.",
+   "kw": [
+    "Paul",
+    "Harah",
+    "Jamis",
+    "Liet-Kynes",
+    "sietch",
+    "Fremen"
+   ]
+  },
+  {
+   "ch": 1037,
+   "title": "Chapter 37",
+   "text": "Jessica transforms the Water of Life and receives the memories of the dying Reverend Mother. The rite also awakens the child Jessica is carrying, and Chani helps Paul through the evening that follows.",
+   "kw": [
+    "Jessica",
+    "Reverend Mother Ramallo",
+    "Paul",
+    "Chani",
+    "Water of Life",
+    "sietch"
+   ]
+  },
+  {
+   "ch": 1038,
+   "title": "Chapter 38",
+   "text": "The Baron confronts Feyd-Rautha after an attempt on his life and offers him a path to succession if the attacks stop. He gives Hawat a role in keeping watch on Feyd.",
+   "kw": [
+    "Baron Harkonnen",
+    "Feyd-Rautha",
+    "Hawat",
+    "assassination",
+    "succession",
+    "Giedi Prime"
+   ]
+  },
+  {
+   "ch": 1039,
+   "title": "Chapter 39",
+   "text": "Hawat argues that the Fremen may be far more numerous and capable than the Baron assumes. He suggests that Feyd replace Rabban after Rabban’s rule has made the people desperate for relief.",
+   "kw": [
+    "Hawat",
+    "Baron Harkonnen",
+    "Rabban",
+    "Feyd-Rautha",
+    "Fremen",
+    "Sardaukar"
+   ]
+  },
+  {
+   "ch": 1040,
+   "title": "Chapter 40",
+   "text": "Paul thinks about his family with Chani and the violence he fears his followers will carry out in his name. At dawn he prepares for the test that will make him a sandrider.",
+   "kw": [
+    "Paul",
+    "Chani",
+    "Jessica",
+    "Stilgar",
+    "sandrider",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 1041,
+   "title": "Chapter 41",
+   "text": "Jessica waits for news of Paul’s test and speaks with Harah about Alia. Alia describes the moment she became conscious, and Harah offers to help the sietch understand her.",
+   "kw": [
+    "Jessica",
+    "Harah",
+    "Alia",
+    "Paul",
+    "Fremen",
+    "sietch"
+   ]
+  },
+  {
+   "ch": 1042,
+   "title": "Chapter 42",
+   "text": "Paul summons a sandworm and rides it, passing the test. He leads the troop south and considers how to approach smugglers operating nearby.",
+   "kw": [
+    "Paul",
+    "Stilgar",
+    "sandworm",
+    "sandrider",
+    "smugglers",
+    "desert"
+   ]
+  },
+  {
+   "ch": 1043,
+   "title": "Chapter 43",
+   "text": "A Fremen ambush brings Gurney Halleck face to face with Paul, whom he believed dead. Inside the cave refuge, the encounter with the smugglers also brings a clash with Sardaukar.",
+   "kw": [
+    "Gurney",
+    "Paul",
+    "Fremen",
+    "Sardaukar",
+    "Cave of Birds",
+    "smugglers"
+   ]
+  },
+  {
+   "ch": 1044,
+   "title": "Chapter 44",
+   "text": "Paul asserts his claim as Duke without forcing Stilgar to fight him for command. When Gurney threatens Jessica because he believes she betrayed Leto, Paul tells him what Yueh did.",
+   "kw": [
+    "Paul",
+    "Stilgar",
+    "Gurney",
+    "Jessica",
+    "Yueh",
+    "Duke Atreides"
+   ]
+  },
+  {
+   "ch": 1045,
+   "title": "Chapter 45",
+   "text": "Chani is summoned to a comatose Paul and works out that he drank the Water of Life. After she helps revive him, he reveals what he can now see and the threat he believes is gathering above Arrakis.",
+   "kw": [
+    "Chani",
+    "Paul",
+    "Jessica",
+    "Water of Life",
+    "prescience",
+    "Arrakis"
+   ]
+  },
+  {
+   "ch": 1046,
+   "title": "Chapter 46",
+   "text": "Paul and his commanders prepare to attack the Imperial forces once a storm reaches the Shield Wall. News arrives that the Sardaukar raided the south, killed Paul’s young son and captured Alia.",
+   "kw": [
+    "Paul",
+    "Gurney",
+    "Stilgar",
+    "Alia",
+    "Shield Wall",
+    "Sardaukar"
+   ]
+  },
+  {
+   "ch": 1047,
+   "title": "Chapter 47",
+   "text": "Alia confronts the Emperor and the Baron after being brought into the Imperial camp. She kills the Baron with a poisoned needle as Paul’s forces attack.",
+   "kw": [
+    "Alia",
+    "Baron Harkonnen",
+    "Shaddam IV",
+    "gom jabbar",
+    "Arrakeen",
+    "Fremen"
+   ]
+  },
+  {
+   "ch": 1048,
+   "title": "Chapter 48",
+   "text": "Paul uses his control of spice to force the Guild and the Emperor to yield, then defeats Feyd-Rautha in single combat. He claims the throne through a marriage to Irulan while keeping Chani as his partner.",
+   "kw": [
+    "Paul",
+    "Feyd-Rautha",
+    "Shaddam IV",
+    "Irulan",
+    "Chani",
+    "Spacing Guild"
+   ]
+  },
+  {
+   "ch": 2000,
+   "title": "Prologue: Bronso of Ix",
+   "text": "A commentary attributed to Bronso of Ix looks back at Paul Atreides’s ascent and conquest of the Imperium. It asks whether his ability to see the future helps explain his downfall more than the plots against him do.",
+   "kw": [
+    "Bronso of Ix",
+    "Paul Atreides",
+    "Muad’Dib",
+    "Imperium",
+    "history",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "Chapter 1",
+   "text": "Scytale, Irulan, Edric and Reverend Mother Mohiam discuss a conspiracy against Paul. They intend to use Edric’s prescience to hide their activities and the ghola Hayt to put pressure on the Emperor.",
+   "kw": [
+    "Scytale",
+    "Irulan",
+    "Edric",
+    "Mohiam",
+    "Hayt",
+    "conspiracy"
+   ]
+  },
+  {
+   "ch": 2002,
+   "title": "Chapter 2",
+   "text": "Paul returns to his room after walking in Arrakeen and talks with Chani about the absence of an heir. She asks him to consider having a child with Irulan, but he refuses and keeps his fears about the future to himself.",
+   "kw": [
+    "Paul",
+    "Chani",
+    "Irulan",
+    "Arrakeen",
+    "heir",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "Chapter 3",
+   "text": "Disguised as a visitor, Scytale questions the former Fremen commander Farok about his service in the jihad. He kills Farok and his son and takes Otheym’s daughter with him.",
+   "kw": [
+    "Scytale",
+    "Farok",
+    "Otheym’s daughter",
+    "Fremen",
+    "jihad",
+    "Face Dancer"
+   ]
+  },
+  {
+   "ch": 2004,
+   "title": "Chapter 4",
+   "text": "Paul’s council discusses the Tupile Treaty, the political powers of the throne and the question of an heir. Irulan realizes that the Guild’s Steersmen can remain hidden from Paul’s prescient sight.",
+   "kw": [
+    "Paul",
+    "Irulan",
+    "Alia",
+    "Stilgar",
+    "Tupile Treaty",
+    "Spacing Guild"
+   ]
+  },
+  {
+   "ch": 2005,
+   "title": "Chapter 5",
+   "text": "Edric presents Hayt to the court, and Paul and Alia recognize the face of Duncan Idaho. Paul accepts the ghola despite the likelihood that he has been sent to undermine him.",
+   "kw": [
+    "Paul",
+    "Alia",
+    "Edric",
+    "Hayt",
+    "Duncan Idaho",
+    "court"
+   ]
+  },
+  {
+   "ch": 2006,
+   "title": "Chapter 6",
+   "text": "Irulan visits Mohiam in confinement and exchanges messages with her under the eyes of guards. Mohiam presses Irulan to keep Chani from bearing Paul an heir, and Irulan sees that the Sisterhood’s aims may come at her expense.",
+   "kw": [
+    "Irulan",
+    "Mohiam",
+    "Chani",
+    "Bene Gesserit",
+    "heir",
+    "prison"
+   ]
+  },
+  {
+   "ch": 2007,
+   "title": "Chapter 7",
+   "text": "Alia tests herself against a training machine until Paul and Stilgar intervene. The siblings discuss signs that the Guild may be trying to get a sandworm off Arrakis and what prescience cannot tell them.",
+   "kw": [
+    "Alia",
+    "Paul",
+    "Stilgar",
+    "Spacing Guild",
+    "sandworm",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 2008,
+   "title": "Chapter 8",
+   "text": "Edric debates power and religious authority with Paul in front of the court. In private, Paul makes Stilgar confront the scale of the killing carried out in his name.",
+   "kw": [
+    "Paul",
+    "Edric",
+    "Stilgar",
+    "Korba",
+    "jihad",
+    "religion"
+   ]
+  },
+  {
+   "ch": 2009,
+   "title": "Chapter 9",
+   "text": "Alia finds the poisoned body of a young woman in the desert, then travels with Hayt past Leto’s tomb. Hayt shows traces of recognition, and Alia considers whether the death is linked to a Face Dancer.",
+   "kw": [
+    "Alia",
+    "Hayt",
+    "Leto’s tomb",
+    "Face Dancer",
+    "desert",
+    "poison"
+   ]
+  },
+  {
+   "ch": 2010,
+   "title": "Chapter 10",
+   "text": "Paul sees a moon fall in a vision and fears what it might mean for Chani. In a conversation with Hayt, he considers whether losing his authority could help end the jihad.",
+   "kw": [
+    "Paul",
+    "Chani",
+    "Hayt",
+    "moon",
+    "prescience",
+    "jihad"
+   ]
+  },
+  {
+   "ch": 2011,
+   "title": "Chapter 11",
+   "text": "Paul offers Mohiam a compromise that would allow the Bene Gesserit access to his bloodline without putting Irulan’s child on the throne. He hopes the bargain will protect Chani and their chance to have an heir.",
+   "kw": [
+    "Paul",
+    "Mohiam",
+    "Chani",
+    "Irulan",
+    "Alia",
+    "Bene Gesserit"
+   ]
+  },
+  {
+   "ch": 2012,
+   "title": "Chapter 12",
+   "text": "Scytale urges Edric to find out what Hayt can remember of his former life. Their discussion exposes how differently the conspirators understand Paul’s rule and the risks of waiting.",
+   "kw": [
+    "Scytale",
+    "Edric",
+    "Hayt",
+    "Spacing Guild",
+    "Tleilaxu",
+    "memories"
+   ]
+  },
+  {
+   "ch": 2013,
+   "title": "Chapter 13",
+   "text": "Chani learns that Irulan has been giving her contraceptives and that her pregnancy is now progressing dangerously fast. She asks why Paul will not let her take revenge, unaware of what he has foreseen.",
+   "kw": [
+    "Chani",
+    "Paul",
+    "Irulan",
+    "Hayt",
+    "pregnancy",
+    "heir"
+   ]
+  },
+  {
+   "ch": 2014,
+   "title": "Chapter 14",
+   "text": "A visitor claiming to be Otheym’s daughter Lichna asks Paul to come to Otheym’s house to hear about a plot. Paul recognizes Scytale in disguise and takes precautions without exposing him immediately.",
+   "kw": [
+    "Paul",
+    "Scytale",
+    "Lichna",
+    "Otheym",
+    "Harah",
+    "disguise"
+   ]
+  },
+  {
+   "ch": 2015,
+   "title": "Chapter 15",
+   "text": "Paul goes through Arrakeen disguised as a Fremen and attends Alia’s public rite. He sees how pilgrims and officials use her oracles and worries that she has glimpsed the future he fears.",
+   "kw": [
+    "Paul",
+    "Alia",
+    "Arrakeen",
+    "temple",
+    "pilgrims",
+    "oracle"
+   ]
+  },
+  {
+   "ch": 2016,
+   "title": "Chapter 16",
+   "text": "In a neglected part of Arrakeen, Otheym tells Paul about a conspiracy involving Fremen veterans. Otheym puts Bijaz in Paul’s care, offering him a witness with a remarkable memory.",
+   "kw": [
+    "Paul",
+    "Otheym",
+    "Dhuri",
+    "Bijaz",
+    "Arrakeen",
+    "conspiracy"
+   ]
+  },
+  {
+   "ch": 2017,
+   "title": "Chapter 17",
+   "text": "A stone burner goes off near Otheym’s house and blinds Paul and others in the street. Paul can still act as if he sees, using the future he has already foreseen to guide him.",
+   "kw": [
+    "Paul",
+    "Otheym",
+    "Stilgar",
+    "stone burner",
+    "blindness",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 2018,
+   "title": "Chapter 18",
+   "text": "Chani tries to reach Paul as he adjusts to blindness and depends on his visions. At a hearing, Paul and Alia question Korba about the people behind the stone burner.",
+   "kw": [
+    "Paul",
+    "Chani",
+    "Alia",
+    "Korba",
+    "Stilgar",
+    "hearing"
+   ]
+  },
+  {
+   "ch": 2019,
+   "title": "Chapter 19",
+   "text": "Hayt questions Bijaz and discovers that the dwarf was made to serve the Tleilaxu plan. Bijaz uses a song to set a command in motion that is tied to Paul’s grief and the possibility of restoring Chani as a ghola.",
+   "kw": [
+    "Hayt",
+    "Bijaz",
+    "Paul",
+    "Chani",
+    "Tleilaxu",
+    "conditioning"
+   ]
+  },
+  {
+   "ch": 2020,
+   "title": "Chapter 20",
+   "text": "Hayt finds Alia overwhelmed after taking a dangerous quantity of spice. He stays with her while she struggles with her visions and tells him something of what she has seen.",
+   "kw": [
+    "Hayt",
+    "Alia",
+    "Paul",
+    "spice",
+    "visions",
+    "Atreides Keep"
+   ]
+  },
+  {
+   "ch": 2021,
+   "title": "Chapter 21",
+   "text": "At Sietch Tabr, Chani goes into labor as a desert storm closes in. Hayt helps her reach shelter and begins to understand the command Bijaz planted in him.",
+   "kw": [
+    "Chani",
+    "Hayt",
+    "Bijaz",
+    "Sietch Tabr",
+    "childbirth",
+    "storm"
+   ]
+  },
+  {
+   "ch": 2022,
+   "title": "Chapter 22",
+   "text": "Chani dies after giving birth to twins, and Hayt breaks his conditioning and recovers Duncan Idaho’s memories. Paul kills Scytale after rejecting his offer to restore Chani, then names his children Leto and Ghanima.",
+   "kw": [
+    "Paul",
+    "Chani",
+    "Duncan Idaho",
+    "Scytale",
+    "Leto",
+    "Ghanima"
+   ]
+  },
+  {
+   "ch": 2023,
+   "title": "Chapter 23",
+   "text": "Paul has walked into the desert in keeping with Fremen custom for the blind. Duncan and Alia mourn him, while Stilgar tells Duncan that the surviving conspirators have been dealt with.",
+   "kw": [
+    "Paul",
+    "Duncan Idaho",
+    "Alia",
+    "Stilgar",
+    "Sietch Tabr",
+    "desert"
+   ]
+  },
+  {
+   "ch": 2024,
+   "title": "Epilogue: The Ghola’s Hymn",
+   "text": "A hymn attributed to the ghola reflects on Muad’Dib’s disappearance. Its closing image treats Paul as someone who can be physically absent and still remain present to his followers.",
+   "kw": [
+    "Duncan Idaho",
+    "Paul",
+    "Muad’Dib",
+    "ghola",
+    "hymn",
+    "remembrance"
+   ]
+  },
+  {
+   "ch": 3001,
+   "title": "Chapter 1",
+   "text": "Stilgar watches the sleeping Atreides twins and weighs the danger posed by the ancestral memories they have carried since before birth. He decides to remain their protector despite the risk he sees in their inheritance.",
+   "kw": [
+    "Stilgar",
+    "Leto II",
+    "Ghanima",
+    "Sietch Tabr",
+    "ancestral memory",
+    "Atreides"
+   ]
+  },
+  {
+   "ch": 3002,
+   "title": "Chapter 2",
+   "text": "Leto and Ghanima use languages inherited from their ancestors to speak privately. They discuss the reports of a Preacher and worry that Alia has lost control of her own inner voices.",
+   "kw": [
+    "Leto II",
+    "Ghanima",
+    "Alia",
+    "Preacher",
+    "ancestral memory",
+    "Jessica"
+   ]
+  },
+  {
+   "ch": 3003,
+   "title": "Chapter 3",
+   "text": "Alia watches Arrakis grow greener and thinks about her mother’s imminent return. Unable to see the future as Paul did, she considers whether she can use Leto’s prescience to help protect her rule.",
+   "kw": [
+    "Alia",
+    "Leto II",
+    "Jessica",
+    "Gurney",
+    "Arrakis",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 3004,
+   "title": "Chapter 4",
+   "text": "On Salusa Secundus, a Sardaukar officer oversees the conditioning of two Laza tigers. A demonstration shows that the animals will attack children dressed in Atreides clothing.",
+   "kw": [
+    "Salusa Secundus",
+    "Sardaukar",
+    "Laza tigers",
+    "Atreides",
+    "clothing",
+    "training"
+   ]
+  },
+  {
+   "ch": 3005,
+   "title": "Chapter 5",
+   "text": "Jessica arrives on Arrakis with Gurney Halleck and is greeted by a crowd. The change in Alia’s behavior convinces Jessica that her daughter is in danger from an ancestral presence.",
+   "kw": [
+    "Jessica",
+    "Gurney",
+    "Alia",
+    "Arrakeen",
+    "Abomination",
+    "spaceport"
+   ]
+  },
+  {
+   "ch": 3006,
+   "title": "Chapter 6",
+   "text": "Leto and Ghanima discuss why the sandtrout and sandworms are threatened by the changes to Arrakis. Leto tells his sister about visions in which he sees himself enclosed in armour.",
+   "kw": [
+    "Leto II",
+    "Ghanima",
+    "sandtrout",
+    "sandworms",
+    "Arrakis",
+    "visions"
+   ]
+  },
+  {
+   "ch": 3007,
+   "title": "Chapter 7",
+   "text": "Under surveillance, Gurney signals to Jessica what he learned from people detained at the spaceport. The name Jacurutu gives them a lead to pursue through Gurney’s old smuggler contacts.",
+   "kw": [
+    "Jessica",
+    "Gurney",
+    "Jacurutu",
+    "Javid",
+    "smugglers",
+    "spaceport"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "Chapter 8",
+   "text": "Led by a young guide, the blind Preacher speaks outside Alia’s temple. In front of pilgrims and vendors, he denounces what the priesthood has made of Muad’Dib’s religion.",
+   "kw": [
+    "Preacher",
+    "Assan Tariq",
+    "Muad’Dib",
+    "temple",
+    "pilgrims",
+    "Arrakeen"
+   ]
+  },
+  {
+   "ch": 3009,
+   "title": "Chapter 9",
+   "text": "Wensicia and Tyekanik watch the work being done with the tigers and discuss Farad’n’s prospects. Wensicia wants the children eliminated and prepares to send clothing the tigers have been trained to recognize.",
+   "kw": [
+    "Wensicia",
+    "Tyekanik",
+    "Farad’n",
+    "Corrino",
+    "Laza tigers",
+    "robes"
+   ]
+  },
+  {
+   "ch": 3010,
+   "title": "Chapter 10",
+   "text": "Jessica speaks privately with Ghanima about the memories she shares with Leto and what they know about Alia. Concern over Leto’s visions leads Jessica to consider whether the twins must be separated for his training.",
+   "kw": [
+    "Jessica",
+    "Ghanima",
+    "Leto II",
+    "Alia",
+    "ancestral memory",
+    "Bene Gesserit"
+   ]
+  },
+  {
+   "ch": 3011,
+   "title": "Chapter 11",
+   "text": "Overwhelmed by her inner voices, Alia hears the Baron Harkonnen offer to silence the others. She lets him help, giving him a way to exert influence through her.",
+   "kw": [
+    "Alia",
+    "Baron Harkonnen",
+    "Javid",
+    "ancestral voices",
+    "priesthood",
+    "Abomination"
+   ]
+  },
+  {
+   "ch": 3012,
+   "title": "Chapter 12",
+   "text": "Muriz and his son Assan Tariq oversee the fate of prisoners held by the Cast Out. Their conversation reveals how much the people of Jacurutu still resent the Fremen who drove them away.",
+   "kw": [
+    "Muriz",
+    "Assan Tariq",
+    "Cast Out",
+    "Jacurutu",
+    "Fremen",
+    "prisoners"
+   ]
+  },
+  {
+   "ch": 3013,
+   "title": "Chapter 13",
+   "text": "The twins consult the versions of Paul and Chani preserved in their memories. Leto hears about the Golden Path and has to intervene when the memory of Chani threatens to overwhelm Ghanima.",
+   "kw": [
+    "Leto II",
+    "Ghanima",
+    "Paul",
+    "Chani",
+    "Golden Path",
+    "ancestral memory"
+   ]
+  },
+  {
+   "ch": 3014,
+   "title": "Chapter 14",
+   "text": "Tyekanik brings the Preacher to Farad’n, who wants his dream interpreted. The Preacher challenges the prince about his ambitions instead of giving him the certainty he seeks.",
+   "kw": [
+    "Farad’n",
+    "Tyekanik",
+    "Preacher",
+    "Salusa Secundus",
+    "dream",
+    "rule"
+   ]
+  },
+  {
+   "ch": 3015,
+   "title": "Chapter 15",
+   "text": "Leto warns Jessica that Alia may arrange her abduction and try to blame House Corrino. He unnerves his grandmother with what he knows about her and with the long future he says may lie ahead of him.",
+   "kw": [
+    "Leto II",
+    "Jessica",
+    "Alia",
+    "Corrino",
+    "abduction",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 3016,
+   "title": "Chapter 16",
+   "text": "The Preacher returns to the temple square to give warnings to several people close to the throne. An encounter with him convinces Alia that he could be Paul and makes her reluctant to have him seized in public.",
+   "kw": [
+    "Preacher",
+    "Alia",
+    "Paul",
+    "Stilgar",
+    "Irulan",
+    "temple"
+   ]
+  },
+  {
+   "ch": 3017,
+   "title": "Chapter 17",
+   "text": "At the rock called the Attendant, Leto tells Stilgar what he foresees and asks him to protect Ghanima if he disappears. He points out a place in the rocks that may prove important.",
+   "kw": [
+    "Leto II",
+    "Stilgar",
+    "Ghanima",
+    "Attendant",
+    "desert",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 3018,
+   "title": "Chapter 18",
+   "text": "Stilgar reflects on how the availability of water has changed everyday Fremen life. He recognizes that younger people are more at home in the new Arrakis than he is.",
+   "kw": [
+    "Stilgar",
+    "Leto II",
+    "Fremen",
+    "water",
+    "sietch",
+    "Arrakis"
+   ]
+  },
+  {
+   "ch": 3019,
+   "title": "Chapter 19",
+   "text": "Alia asks Duncan to abduct Jessica and claims the move will protect the twins. Duncan recognizes that she has other motives and decides to carry out the assignment on his own terms.",
+   "kw": [
+    "Alia",
+    "Duncan Idaho",
+    "Jessica",
+    "twins",
+    "abduction",
+    "regency"
+   ]
+  },
+  {
+   "ch": 3020,
+   "title": "Chapter 20",
+   "text": "Ghanima explains why Leto used inherited memories to provoke Jessica during their talk. Jessica recognizes how much she now has to learn from her grandchildren.",
+   "kw": [
+    "Ghanima",
+    "Jessica",
+    "Leto II",
+    "Paul",
+    "ancestral memory",
+    "Convocation"
+   ]
+  },
+  {
+   "ch": 3021,
+   "title": "Chapter 21",
+   "text": "Alia, Irulan and Duncan weigh economic and political threats to the regency. The tribes want Jessica back on the council, and Duncan’s Mentat analysis forces him to reckon with the danger to the twins.",
+   "kw": [
+    "Alia",
+    "Irulan",
+    "Duncan Idaho",
+    "Jessica",
+    "CHOAM",
+    "regency"
+   ]
+  },
+  {
+   "ch": 3022,
+   "title": "Chapter 22",
+   "text": "Javid approaches Jessica while she waits to see Alia and asks her to denounce the Preacher. Jessica refuses, giving the priest no public endorsement of the regency’s position.",
+   "kw": [
+    "Jessica",
+    "Javid",
+    "Alia",
+    "Preacher",
+    "priesthood",
+    "anteroom"
+   ]
+  },
+  {
+   "ch": 3023,
+   "title": "Chapter 23",
+   "text": "Jessica joins Alia for a public audience at which a troubadour mocks the regent. When the audience turns into an attempt on Jessica’s life, she reacts in time to escape.",
+   "kw": [
+    "Jessica",
+    "Alia",
+    "Ghadhean al-Fali",
+    "troubadour",
+    "assassination",
+    "Great Hall"
+   ]
+  },
+  {
+   "ch": 3024,
+   "title": "Chapter 24",
+   "text": "The twins leave their guards behind and head into the desert carrying the robes sent from Salusa Secundus. They reach the rocks near the Attendant and prepare for the enemy they expect to follow.",
+   "kw": [
+    "Leto II",
+    "Ghanima",
+    "Farad’n",
+    "robes",
+    "Attendant",
+    "desert"
+   ]
+  },
+  {
+   "ch": 3025,
+   "title": "Chapter 25",
+   "text": "Duncan finds Jessica in the Red Chasm Sietch and tells her what Alia ordered him to do. He gets her away from the sietch, taking her toward Salusa Secundus rather than returning her to Alia.",
+   "kw": [
+    "Duncan Idaho",
+    "Jessica",
+    "Alia",
+    "al-Fali",
+    "Red Chasm Sietch",
+    "Salusa Secundus"
+   ]
+  },
+  {
+   "ch": 3026,
+   "title": "Chapter 26",
+   "text": "Wensicia brings Farad’n into her plans, but he resents her efforts to determine his future. He shows an interest in the fate of Arrakis and warns her against continuing without his consent.",
+   "kw": [
+    "Farad’n",
+    "Wensicia",
+    "Tyekanik",
+    "Javid",
+    "Laza tigers",
+    "Corrino"
+   ]
+  },
+  {
+   "ch": 3027,
+   "title": "Chapter 27",
+   "text": "Two Laza tigers attack the twins at the cleft, and both are killed in the struggle. They separate, and Ghanima uses her control of memory to make herself believe that Leto died.",
+   "kw": [
+    "Leto II",
+    "Ghanima",
+    "Laza tigers",
+    "Jacurutu",
+    "Sietch Tabr",
+    "cleft"
+   ]
+  },
+  {
+   "ch": 3028,
+   "title": "Chapter 28",
+   "text": "Farad’n and Tyekanik consider why Duncan Idaho is offering to bring them Lady Jessica. The prince sees political value in having her at his court but cannot yet tell what Duncan hopes to gain.",
+   "kw": [
+    "Farad’n",
+    "Tyekanik",
+    "Duncan Idaho",
+    "Jessica",
+    "Salusa Secundus",
+    "Corrino"
+   ]
+  },
+  {
+   "ch": 3029,
+   "title": "Chapter 29",
+   "text": "Ghanima reaches Tabr and catches sight of a man involved in the attack. She stops the man and finds evidence linking him to the tigers.",
+   "kw": [
+    "Ghanima",
+    "Palimbasha",
+    "Leto II",
+    "Sietch Tabr",
+    "memory",
+    "ambush"
+   ]
+  },
+  {
+   "ch": 3030,
+   "title": "Chapter 30",
+   "text": "Farad’n tells Jessica and Duncan that Arrakis believes Leto is dead. Jessica offers to train him in the Bene Gesserit disciplines and sees how he might be turned away from his mother’s plans.",
+   "kw": [
+    "Jessica",
+    "Duncan Idaho",
+    "Farad’n",
+    "Leto II",
+    "Wensicia",
+    "Salusa Secundus"
+   ]
+  },
+  {
+   "ch": 3031,
+   "title": "Chapter 31",
+   "text": "Leto crosses the desert and recalls Stilgar’s accounts of Jacurutu. He summons a worm to travel toward the place the Fremen also call Fondak.",
+   "kw": [
+    "Leto II",
+    "Stilgar",
+    "Jacurutu",
+    "Fondak",
+    "sandworm",
+    "desert"
+   ]
+  },
+  {
+   "ch": 3032,
+   "title": "Chapter 32",
+   "text": "Farad’n watches Duncan and studies reports on Fremen life. He sees how completely Duncan’s conduct still revolves around loyalty to the Atreides, even in Corrino custody.",
+   "kw": [
+    "Farad’n",
+    "Duncan Idaho",
+    "Fremen",
+    "Atreides",
+    "Salusa Secundus",
+    "observation"
+   ]
+  },
+  {
+   "ch": 3033,
+   "title": "Chapter 33",
+   "text": "On a holy day, the Preacher returns to Arrakeen and attacks the conduct of the priesthood in front of a crowd. Alia hears him challenge her directly from below her window.",
+   "kw": [
+    "Preacher",
+    "Alia",
+    "Arrakeen",
+    "Ayil",
+    "temple",
+    "priesthood"
+   ]
+  },
+  {
+   "ch": 3034,
+   "title": "Chapter 34",
+   "text": "Duncan speaks to Jessica at Castle Corrino and declares that he is renouncing service to House Atreides. Jessica accepts his departure even though his motives remain difficult to read.",
+   "kw": [
+    "Duncan Idaho",
+    "Jessica",
+    "Atreides",
+    "Castle Corrino",
+    "loyalty",
+    "Maquis"
+   ]
+  },
+  {
+   "ch": 3035,
+   "title": "Chapter 35",
+   "text": "Leto reaches Jacurutu and is caught before he can find his way inside. His captor recognizes him, takes his weapons and renders him unconscious.",
+   "kw": [
+    "Leto II",
+    "Jacurutu",
+    "Fondak",
+    "captor",
+    "trap",
+    "desert"
+   ]
+  },
+  {
+   "ch": 3036,
+   "title": "Chapter 36",
+   "text": "Alia berates her guards after the Preacher escapes their grasp. Fearing what a living Paul would mean for her rule, she orders them to kill the man if they discover that he is her brother.",
+   "kw": [
+    "Alia",
+    "Preacher",
+    "Paul",
+    "Baron Harkonnen",
+    "temple guards",
+    "regency"
+   ]
+  },
+  {
+   "ch": 3037,
+   "title": "Chapter 37",
+   "text": "Leto wakes in captivity and meets Namri, who identifies himself as Javid’s father. Namri questions Leto through a Fremen riddle game and makes clear that he is willing to kill him.",
+   "kw": [
+    "Leto II",
+    "Namri",
+    "Javid",
+    "Jacurutu",
+    "riddles",
+    "crysknife"
+   ]
+  },
+  {
+   "ch": 3038,
+   "title": "Chapter 38",
+   "text": "Jessica begins training Farad’n by making him study and change his perception of his own hands. The exercise gives him a first idea of how much control he can learn over his responses.",
+   "kw": [
+    "Jessica",
+    "Farad’n",
+    "Bene Gesserit",
+    "training",
+    "perception",
+    "patience"
+   ]
+  },
+  {
+   "ch": 3039,
+   "title": "Chapter 39",
+   "text": "Gurney tells Leto that the ordeal has been arranged to test whether he is possessed. Under the influence of concentrated spice, Leto struggles to keep command of his memories and senses a possible way forward.",
+   "kw": [
+    "Leto II",
+    "Gurney",
+    "Jessica",
+    "Harum",
+    "spice",
+    "ancestral memories"
+   ]
+  },
+  {
+   "ch": 3040,
+   "title": "Chapter 40",
+   "text": "Alia proposes that Ghanima marry Farad’n to resolve the conflict with House Corrino. Ghanima agrees only if she can be alone with the man she believes responsible for her brother’s death.",
+   "kw": [
+    "Alia",
+    "Ghanima",
+    "Farad’n",
+    "Leto II",
+    "betrothal",
+    "Corrino"
+   ]
+  },
+  {
+   "ch": 3041,
+   "title": "Chapter 41",
+   "text": "In a spice trance, Leto considers the social patterns that govern life across Arrakis and beyond. He rejects the future his inner image of Paul would choose and accepts that his own course may be feared.",
+   "kw": [
+    "Leto II",
+    "Paul",
+    "spice trance",
+    "prescience",
+    "Arrakis",
+    "Golden Path"
+   ]
+  },
+  {
+   "ch": 3042,
+   "title": "Chapter 42",
+   "text": "Farad’n surprises Jessica by reproducing an exercise and recovering memories he could not previously reach. She uses that progress to begin teaching him finer control of his muscles.",
+   "kw": [
+    "Farad’n",
+    "Jessica",
+    "training",
+    "prana-bindu",
+    "memory",
+    "Bene Gesserit"
+   ]
+  },
+  {
+   "ch": 3043,
+   "title": "Chapter 43",
+   "text": "Under continued pressure to take spice, Leto sees a green Arrakis without sandworms and understands what such a future would do to the Imperium. He encounters Sabiha and recognizes her from his visions.",
+   "kw": [
+    "Leto II",
+    "Sabiha",
+    "spice",
+    "sandworms",
+    "Namri",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 3044,
+   "title": "Chapter 44",
+   "text": "Ghanima speaks with Irulan about the danger of becoming like Alia. She explains how she keeps her inner voices from taking control and reiterates what she intends to do to Farad’n.",
+   "kw": [
+    "Ghanima",
+    "Irulan",
+    "Alia",
+    "Farad’n",
+    "ancestral memory",
+    "betrothal"
+   ]
+  },
+  {
+   "ch": 3045,
+   "title": "Chapter 45",
+   "text": "Leto escapes from the people holding him at Jacurutu as a storm approaches. Namri’s tampering with his stillsuit makes the open desert an especially dangerous refuge.",
+   "kw": [
+    "Leto II",
+    "Sabiha",
+    "Namri",
+    "Jacurutu",
+    "stillsuit",
+    "Coriolis storm"
+   ]
+  },
+  {
+   "ch": 3046,
+   "title": "Chapter 46",
+   "text": "Duncan reports to Alia and becomes convinced that she is no longer in control of herself. She assigns him to Tabr, and he leaves without the escort he suspects would prevent him from arriving safely.",
+   "kw": [
+    "Duncan Idaho",
+    "Alia",
+    "Irulan",
+    "Sietch Tabr",
+    "Zia",
+    "regency"
+   ]
+  },
+  {
+   "ch": 3047,
+   "title": "Chapter 47",
+   "text": "Leto rides into the storm to evade pursuit and takes shelter beneath the sand. He commits to the Golden Path instead of submitting to the futures through which others would control him.",
+   "kw": [
+    "Leto II",
+    "Golden Path",
+    "sandworm",
+    "storm",
+    "stilltent",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 3048,
+   "title": "Chapter 48",
+   "text": "Jessica concludes Farad’n’s formal training with a lesson about how Paul understood the future. Tyekanik arrives too late to stop the change in Farad’n’s allegiances.",
+   "kw": [
+    "Jessica",
+    "Farad’n",
+    "Tyekanik",
+    "Paul",
+    "Bene Gesserit",
+    "Salusa Secundus"
+   ]
+  },
+  {
+   "ch": 3049,
+   "title": "Chapter 49",
+   "text": "Leto emerges after the storm, repairs his stillsuit and rides toward territory used by smugglers. He encounters Muriz and uses what he knows about the hidden settlement of Shuloch to gain entry.",
+   "kw": [
+    "Leto II",
+    "Muriz",
+    "Shuloch",
+    "smugglers",
+    "sandworm",
+    "stillsuit"
+   ]
+  },
+  {
+   "ch": 3050,
+   "title": "Chapter 50",
+   "text": "At Shuloch, Leto sees worms being readied for offworld buyers and warns that they will not survive away from Arrakis. He finds Sabiha again and speaks to the settlers of the struggle called Kralizec.",
+   "kw": [
+    "Leto II",
+    "Muriz",
+    "Sabiha",
+    "Shuloch",
+    "sandworms",
+    "Kralizec"
+   ]
+  },
+  {
+   "ch": 3051,
+   "title": "Chapter 51",
+   "text": "Gurney presses Namri for information about Leto and learns that Alia was behind instructions he attributed to Jessica. Namri attacks him, and Gurney kills him in the fight.",
+   "kw": [
+    "Gurney",
+    "Namri",
+    "Leto II",
+    "Alia",
+    "Jessica",
+    "Jacurutu"
+   ]
+  },
+  {
+   "ch": 3052,
+   "title": "Chapter 52",
+   "text": "Leto refuses more spice and goes to the qanat at Shuloch, where he lets sandtrout cover his body. The living membrane changes his abilities and commits him physically to the course he has chosen.",
+   "kw": [
+    "Leto II",
+    "Sabiha",
+    "sandtrout",
+    "Shuloch",
+    "qanat",
+    "Golden Path"
+   ]
+  },
+  {
+   "ch": 3053,
+   "title": "Chapter 53",
+   "text": "Alia receives reports of damaged qanats and of a child performing impossible feats in the desert. She debates using Farad’n’s troops while the Baron’s voice presses her to take harsher action.",
+   "kw": [
+    "Alia",
+    "Baron Harkonnen",
+    "Leto II",
+    "Farad’n",
+    "qanats",
+    "Arrakis"
+   ]
+  },
+  {
+   "ch": 3054,
+   "title": "Chapter 54",
+   "text": "Leto meets the Preacher in the desert and confirms that he is Paul. Father and son confront the future Paul refused to bring about and the price Leto has already accepted to bring it about.",
+   "kw": [
+    "Leto II",
+    "Paul",
+    "Preacher",
+    "Assan Tariq",
+    "Golden Path",
+    "desert"
+   ]
+  },
+  {
+   "ch": 3055,
+   "title": "Chapter 55",
+   "text": "Duncan tries to persuade Stilgar to act against Alia before it is too late. After Duncan kills Javid and provokes Stilgar into killing him, Stilgar can no longer remain neutral and prepares to flee with the others.",
+   "kw": [
+    "Duncan Idaho",
+    "Stilgar",
+    "Javid",
+    "Alia",
+    "Ghanima",
+    "Sietch Tabr"
+   ]
+  },
+  {
+   "ch": 3056,
+   "title": "Chapter 56",
+   "text": "Gurney seeks sanctuary with the smugglers and sees the damage that a broken qanat has done nearby. A lone tree makes him reflect on how precarious the new settlements have become.",
+   "kw": [
+    "Gurney",
+    "smugglers",
+    "Shuloch",
+    "qanat",
+    "willow",
+    "Arrakis"
+   ]
+  },
+  {
+   "ch": 3057,
+   "title": "Chapter 57",
+   "text": "Buer Agarves tells Alia that Duncan and Javid are dead and Stilgar has fled. Alia orders pursuit, then privately breaks down at a reminder of Duncan.",
+   "kw": [
+    "Alia",
+    "Buer Agarves",
+    "Duncan Idaho",
+    "Javid",
+    "Stilgar",
+    "buckle"
+   ]
+  },
+  {
+   "ch": 3058,
+   "title": "Chapter 58",
+   "text": "Stilgar’s fugitives shelter in an abandoned settlement and move on as their pursuers close in. Ghanima notices the damage to the land attributed to the figure people are calling the Desert Demon.",
+   "kw": [
+    "Stilgar",
+    "Ghanima",
+    "Irulan",
+    "Desert Demon",
+    "qanats",
+    "desert"
+   ]
+  },
+  {
+   "ch": 3059,
+   "title": "Chapter 59",
+   "text": "Gurney watches the Cast Out labor under Leto’s authority at Shuloch. The power Leto wields and the reverence it inspires make him uneasy despite his continuing loyalty to House Atreides.",
+   "kw": [
+    "Gurney",
+    "Leto II",
+    "Shuloch",
+    "Cast Out",
+    "spice",
+    "Atreides"
+   ]
+  },
+  {
+   "ch": 3060,
+   "title": "Chapter 60",
+   "text": "Agarves approaches Stilgar with terms for his return and demands that Ghanima be handed over. The refugees distrust the offer but must decide how to respond while Alia’s forces search for them.",
+   "kw": [
+    "Buer Agarves",
+    "Stilgar",
+    "Ghanima",
+    "Irulan",
+    "Alia",
+    "parley"
+   ]
+  },
+  {
+   "ch": 3061,
+   "title": "Chapter 61",
+   "text": "Leto prepares for the confrontation in Arrakeen and reflects on the distance his transformation has put between him and ordinary human life. He presses on with the plan that will bring him and the Preacher back to the city.",
+   "kw": [
+    "Leto II",
+    "Paul",
+    "Preacher",
+    "Arrakeen",
+    "Golden Path",
+    "palmyrie"
+   ]
+  },
+  {
+   "ch": 3062,
+   "title": "Chapter 62",
+   "text": "Alia’s agents find Stilgar and take Ghanima back to the Keep. In Arrakeen, a priest kills the Preacher after he denounces Alia, and Leto confronts the regent, who throws herself from a window.",
+   "kw": [
+    "Ghanima",
+    "Stilgar",
+    "Alia",
+    "Leto II",
+    "Paul",
+    "Arrakeen"
+   ]
+  },
+  {
+   "ch": 3063,
+   "title": "Chapter 63",
+   "text": "Farad’n speaks to Ghanima as they wait outside the hall after Alia’s fall. She describes what the sandtrout transformation will mean for Leto’s life and for the future he intends to impose.",
+   "kw": [
+    "Farad’n",
+    "Ghanima",
+    "Leto II",
+    "sandtrout",
+    "Golden Path",
+    "Great Hall"
+   ]
+  },
+  {
+   "ch": 3064,
+   "title": "Chapter 64",
+   "text": "Leto takes the throne and announces that Ghanima will marry him for dynastic purposes. Farad’n accepts a new name and a role as royal scribe, and he is to father Ghanima’s children.",
+   "kw": [
+    "Leto II",
+    "Ghanima",
+    "Farad’n",
+    "Harq al-Ada",
+    "Lion Throne",
+    "Golden Path"
+   ]
+  },
+  {
+   "ch": 4000,
+   "title": "Prologue: The Discoveries at Dar-es-Balat",
+   "text": "Archaeologist Hadi Benotto announces the discovery of records kept by the God Emperor. The find gives later readers access to Leto’s own account of his reign and his inherited memories.",
+   "kw": [
+    "Hadi Benotto",
+    "Dar-es-Balat",
+    "Leto II",
+    "Stolen Journals",
+    "archaeology"
+   ]
+  },
+  {
+   "ch": 4001,
+   "title": "Chapter 1",
+   "text": "Siona and her companions flee after taking records from Leto’s Citadel. The pursuit through the Forbidden Forest costs the lives of the people who ran with her.",
+   "kw": [
+    "Siona",
+    "Citadel",
+    "Forbidden Forest",
+    "D-wolves",
+    "Stolen Journals"
+   ]
+  },
+  {
+   "ch": 4002,
+   "title": "Chapter 2",
+   "text": "Leto discusses the rebellion with his guard commander, a ghola of Duncan Idaho. When Duncan turns against him, Leto kills him and is left to await another replacement.",
+   "kw": [
+    "Leto II",
+    "Duncan Idaho",
+    "ghola",
+    "Royal Guard",
+    "rebellion"
+   ]
+  },
+  {
+   "ch": 4003,
+   "title": "Chapter 3",
+   "text": "Nayla sends a confidential report to Leto about Siona’s activities in Onn. Siona examines what her group stole and considers what Leto’s private possessions might reveal about him.",
+   "kw": [
+    "Nayla",
+    "Siona",
+    "Leto II",
+    "Onn",
+    "records"
+   ]
+  },
+  {
+   "ch": 4004,
+   "title": "Chapter 4",
+   "text": "Moneo sees to the disposal of the dead Duncan and discusses Siona with Leto. Leto explains that her absence from his prescient sight makes her indispensable to his plans.",
+   "kw": [
+    "Moneo",
+    "Siona",
+    "Leto II",
+    "Duncan Idaho",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 4005,
+   "title": "Chapter 5",
+   "text": "The Tleilaxu revive a new Duncan Idaho who remembers the life of the original man. The Fish Speakers receive him, and he begins to learn how much Arrakis has changed.",
+   "kw": [
+    "Duncan Idaho",
+    "ghola",
+    "Tleilaxu",
+    "Fish Speakers",
+    "Arrakis"
+   ]
+  },
+  {
+   "ch": 4006,
+   "title": "Chapter 6",
+   "text": "Siona gathers her rebels in a hidden meeting place and confronts a suspected informer. The former Ixian ambassador tells the group why Leto banished him and what he knows about Ix’s plans.",
+   "kw": [
+    "Siona",
+    "Topri",
+    "Iyo Kobat",
+    "Ix",
+    "rebels"
+   ]
+  },
+  {
+   "ch": 4007,
+   "title": "Chapter 7",
+   "text": "The Ixian inquisitors interview Hwi Noree for the position of ambassador. Her responses about Malky and Leto show why her sympathy for the God Emperor matters to the people selecting her.",
+   "kw": [
+    "Hwi Noree",
+    "Malky",
+    "Leto II",
+    "Ix",
+    "inquisitors"
+   ]
+  },
+  {
+   "ch": 4008,
+   "title": "Chapter 8",
+   "text": "Leto tells Moneo that he hopes to pair the new Duncan with Siona. Moneo fears for his daughter when Leto also talks about testing her in the desert.",
+   "kw": [
+    "Leto II",
+    "Moneo",
+    "Siona",
+    "Duncan Idaho",
+    "breeding program"
+   ]
+  },
+  {
+   "ch": 4009,
+   "title": "Chapter 9",
+   "text": "A Bene Gesserit assessment describes the balance of power after more than three millennia of Leto’s reign. It examines the effects of his control over spice, travel and political life.",
+   "kw": [
+    "Bene Gesserit",
+    "Sister Chenoeh",
+    "Leto II",
+    "spice",
+    "Imperium"
+   ]
+  },
+  {
+   "ch": 4010,
+   "title": "Chapter 10",
+   "text": "Nayla reports directly to Leto at the Citadel. He instructs her to keep serving Siona and to obey her even if her orders appear to run against his own interests.",
+   "kw": [
+    "Nayla",
+    "Leto II",
+    "Siona",
+    "Citadel",
+    "Sareer"
+   ]
+  },
+  {
+   "ch": 4011,
+   "title": "Chapter 11",
+   "text": "Leto meets the newly awakened Duncan in a dark room that conceals the full extent of his transformation. Duncan asks about the Fish Speakers and begins to reckon with the man he is expected to serve.",
+   "kw": [
+    "Leto II",
+    "Duncan Idaho",
+    "Fish Speakers",
+    "ghola",
+    "Citadel"
+   ]
+  },
+  {
+   "ch": 4012,
+   "title": "Chapter 12",
+   "text": "Moneo briefs Duncan on his new responsibilities and explains why Leto’s army is made up of women. Duncan also learns how Leto has used successive gholas in his breeding program.",
+   "kw": [
+    "Moneo",
+    "Duncan Idaho",
+    "Leto II",
+    "Fish Speakers",
+    "breeding program"
+   ]
+  },
+  {
+   "ch": 4013,
+   "title": "Chapter 13",
+   "text": "The royal party sets out for the festival in Onn. As the procession crosses country Duncan remembers as desert, Moneo thinks back to his own rebellion against Leto.",
+   "kw": [
+    "Leto II",
+    "Duncan Idaho",
+    "Moneo",
+    "Onn",
+    "Royal Cart"
+   ]
+  },
+  {
+   "ch": 4014,
+   "title": "Chapter 14",
+   "text": "Reverend Mothers Anteac and Luyseyal arrive for the festival and worry that their delayed audience threatens the Sisterhood’s spice allotment. They decide to warn a Fish Speaker about an attack they have heard is planned.",
+   "kw": [
+    "Anteac",
+    "Luyseyal",
+    "Fish Speakers",
+    "Onn",
+    "spice"
+   ]
+  },
+  {
+   "ch": 4015,
+   "title": "Chapter 15",
+   "text": "On the way to Onn, Leto discusses how religions use guilt and how Arrakis might change once the worms return. He agrees that Moneo can bring Siona to the Citadel and tells him that her test will come sooner than planned.",
+   "kw": [
+    "Leto II",
+    "Moneo",
+    "Siona",
+    "sandtrout",
+    "Onn"
+   ]
+  },
+  {
+   "ch": 4016,
+   "title": "Chapter 16",
+   "text": "Sister Chenoeh’s papers preserve an account of a conversation with Leto about the memories he and Ghanima had before birth. He discusses a compromise they made and his hope that the journals will help later readers understand his reign.",
+   "kw": [
+    "Sister Chenoeh",
+    "Leto II",
+    "Ghanima",
+    "ancestral memory",
+    "journals"
+   ]
+  },
+  {
+   "ch": 4017,
+   "title": "Chapter 17",
+   "text": "Tleilaxu Face Dancers attack the royal party using borrowed appearances, including Duncan’s. Leto survives and orders the attack concealed, preparing a public punishment under a different pretext.",
+   "kw": [
+    "Leto II",
+    "Duncan Idaho",
+    "Moneo",
+    "Tleilaxu",
+    "Face Dancers"
+   ]
+  },
+  {
+   "ch": 4018,
+   "title": "Chapter 18",
+   "text": "The party arrives in Onn and prepares for the Siaynoq ceremony. Leto explains the ritual to his companions, while Duncan is unsettled by the way the city and festival have been designed around him.",
+   "kw": [
+    "Leto II",
+    "Duncan Idaho",
+    "Moneo",
+    "Onn",
+    "Siaynoq"
+   ]
+  },
+  {
+   "ch": 4019,
+   "title": "Chapter 19",
+   "text": "Leto receives Hwi Noree as the new Ixian ambassador and is moved by her understanding of him. He suspects the Ixians prepared her to influence him and considers whether she was hidden from his prescience until now.",
+   "kw": [
+    "Leto II",
+    "Hwi Noree",
+    "Ix",
+    "Malky",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 4020,
+   "title": "Chapter 20",
+   "text": "Leto has Ambassador Duro Nunepi punished in public and withholds spice from the Tleilaxu. His invented explanation keeps the attack from becoming public knowledge but encourages further anger in the city.",
+   "kw": [
+    "Leto II",
+    "Duro Nunepi",
+    "Tleilaxu",
+    "Onn",
+    "spice allotment"
+   ]
+  },
+  {
+   "ch": 4021,
+   "title": "Chapter 21",
+   "text": "At a reconstruction of a Fremen sietch, Anteac and Luyseyal speak to Leto about an Ixian invention. The meeting also makes clear how precarious the Sisterhood’s position has become under his rule.",
+   "kw": [
+    "Leto II",
+    "Anteac",
+    "Luyseyal",
+    "Ix",
+    "False Sietch"
+   ]
+  },
+  {
+   "ch": 4022,
+   "title": "Chapter 22",
+   "text": "Leto imagines what it would be like to abandon the Golden Path and share a human life with Hwi. Knowing that his transformation cannot be reversed, he is left to grieve what he has given up.",
+   "kw": [
+    "Leto II",
+    "Hwi Noree",
+    "Golden Path",
+    "transformation",
+    "loneliness"
+   ]
+  },
+  {
+   "ch": 4023,
+   "title": "Chapter 23",
+   "text": "Duncan and Siona travel away from Onn together and stop in Goygoa. Siona brings Duncan face to face with his predecessor’s family and then regrets how she used their meeting to hurt him.",
+   "kw": [
+    "Duncan Idaho",
+    "Siona",
+    "Goygoa",
+    "ghola",
+    "family"
+   ]
+  },
+  {
+   "ch": 4024,
+   "title": "Chapter 24",
+   "text": "Duncan returns to Onn and takes part in Siaynoq with the Fish Speakers. Their devotion to Leto disturbs him, and he questions what the ceremony is intended to do to his loyalties.",
+   "kw": [
+    "Duncan Idaho",
+    "Leto II",
+    "Fish Speakers",
+    "Siaynoq",
+    "Onn"
+   ]
+  },
+  {
+   "ch": 4025,
+   "title": "Chapter 25",
+   "text": "Leto tells Hwi that the sandtrout which will emerge after his death will carry fragments of his awareness. He asks her to marry him despite the life his altered body makes impossible for them.",
+   "kw": [
+    "Leto II",
+    "Hwi Noree",
+    "sandtrout",
+    "marriage",
+    "awareness"
+   ]
+  },
+  {
+   "ch": 4026,
+   "title": "Chapter 26",
+   "text": "Duncan confronts Leto about the ceremony and questions whether his rule lives up to the Atreides name. Leto answers by recalling what the original Duncan meant to Paul.",
+   "kw": [
+    "Duncan Idaho",
+    "Leto II",
+    "Paul Atreides",
+    "Siaynoq",
+    "Atreides"
+   ]
+  },
+  {
+   "ch": 4027,
+   "title": "Chapter 27",
+   "text": "Moneo reports what he has learned about the Ixians’ means of producing and hiding Hwi. Their conversation also shows why Moneo avoids spice despite what it could do for his lifespan.",
+   "kw": [
+    "Moneo",
+    "Leto II",
+    "Hwi Noree",
+    "Malky",
+    "Ix"
+   ]
+  },
+  {
+   "ch": 4028,
+   "title": "Chapter 28",
+   "text": "Leto tells Hwi what he believes about her origins and asks her to share her memories of Ix with Anteac. Hwi chooses to marry him after hearing what he expects to follow his death.",
+   "kw": [
+    "Leto II",
+    "Hwi Noree",
+    "Anteac",
+    "Ix",
+    "Golden Path"
+   ]
+  },
+  {
+   "ch": 4029,
+   "title": "Chapter 29",
+   "text": "Anteac interviews Hwi about her upbringing and learns that she intends to marry Leto. Hwi chooses to share what she remembers, while Anteac considers how the engagement may affect Leto’s standing.",
+   "kw": [
+    "Anteac",
+    "Hwi Noree",
+    "Leto II",
+    "Ix",
+    "engagement"
+   ]
+  },
+  {
+   "ch": 4030,
+   "title": "Chapter 30",
+   "text": "Explosions strike Onn, and Leto personally intervenes when attackers threaten the Ixian embassy. After finding Hwi safe, he gives her another chance to decline the marriage, and she refuses to leave him.",
+   "kw": [
+    "Leto II",
+    "Hwi Noree",
+    "Onn",
+    "Ixian embassy",
+    "Tleilaxu"
+   ]
+  },
+  {
+   "ch": 4031,
+   "title": "Chapter 31",
+   "text": "Leto turns the captured Tleilaxu into part of a public spectacle. The announcement of his engagement unsettles the Fish Speakers, and he tells Moneo to prepare a wedding in Tabur.",
+   "kw": [
+    "Leto II",
+    "Hwi Noree",
+    "Moneo",
+    "Fish Speakers",
+    "Tabur"
+   ]
+  },
+  {
+   "ch": 4032,
+   "title": "Chapter 32",
+   "text": "Duncan questions what his repeated rebirths mean and is distressed by the news of Leto’s engagement. Though he challenges Leto over the empire he built, he still feels the weight of his oath to the Atreides.",
+   "kw": [
+    "Duncan Idaho",
+    "Leto II",
+    "Hwi Noree",
+    "ghola",
+    "oath"
+   ]
+  },
+  {
+   "ch": 4033,
+   "title": "Chapter 33",
+   "text": "Leto learns that Duncan has gone to see Hwi against his instructions. He orders Moneo to move faster with the wedding and considers whether he can afford to replace Duncan again.",
+   "kw": [
+    "Leto II",
+    "Duncan Idaho",
+    "Hwi Noree",
+    "Moneo",
+    "wedding"
+   ]
+  },
+  {
+   "ch": 4034,
+   "title": "Chapter 34",
+   "text": "Leto crosses the Sareer without his cart and talks with Siona about the life he chose. She can feel sympathy for him while still rejecting his claim that his purpose entitles him to rule.",
+   "kw": [
+    "Leto II",
+    "Siona",
+    "Sareer",
+    "transformation",
+    "Golden Path"
+   ]
+  },
+  {
+   "ch": 4035,
+   "title": "Chapter 35",
+   "text": "After Moneo tells Duncan to stay away from Hwi, Duncan finds her waiting for him. They spend time together, but Hwi makes clear that she has chosen to marry Leto.",
+   "kw": [
+    "Duncan Idaho",
+    "Hwi Noree",
+    "Moneo",
+    "Leto II",
+    "engagement"
+   ]
+  },
+  {
+   "ch": 4036,
+   "title": "Chapter 36",
+   "text": "Leto learns that Duncan has been asking the Fish Speakers about their lives. The exchange with Moneo agitates him until his worm instincts take over, and he orders preparations for Siona’s test.",
+   "kw": [
+    "Leto II",
+    "Moneo",
+    "Duncan Idaho",
+    "Siona",
+    "Fish Speakers"
+   ]
+  },
+  {
+   "ch": 4037,
+   "title": "Chapter 37",
+   "text": "Moneo helps Siona prepare for the desert before Leto takes her deep into the Sareer. Leto tells her that she must find her own way back if she is to survive the test.",
+   "kw": [
+    "Siona",
+    "Leto II",
+    "Moneo",
+    "Sareer",
+    "stillsuit"
+   ]
+  },
+  {
+   "ch": 4038,
+   "title": "Chapter 38",
+   "text": "Duncan demands to know where Leto has gone, and Moneo tells him about Siona’s test. When Duncan loses his temper and attacks, Moneo overpowers him.",
+   "kw": [
+    "Duncan Idaho",
+    "Moneo",
+    "Siona",
+    "Leto II",
+    "confrontation"
+   ]
+  },
+  {
+   "ch": 4039,
+   "title": "Chapter 39",
+   "text": "Leto teaches Siona what he remembers of Fremen desert life while they cross the Sareer. He sees that she is losing too much water, but struggles against the impulse to end the test for her.",
+   "kw": [
+    "Leto II",
+    "Siona",
+    "Sareer",
+    "Fremen",
+    "water"
+   ]
+  },
+  {
+   "ch": 4040,
+   "title": "Chapter 40",
+   "text": "Moneo and Duncan make peace after their fight. With Hwi present, Moneo explains how he came to believe in Leto’s purpose, leaving Duncan frustrated by their loyalty to him.",
+   "kw": [
+    "Moneo",
+    "Duncan Idaho",
+    "Hwi Noree",
+    "Leto II",
+    "Golden Path"
+   ]
+  },
+  {
+   "ch": 4041,
+   "title": "Chapter 41",
+   "text": "As Siona nears death in the desert, she drinks potent spice essence supplied by Leto. She sees a future in which humanity cannot escape its pursuers and understands why her absence from prescient sight matters.",
+   "kw": [
+    "Siona",
+    "Leto II",
+    "spice essence",
+    "Golden Path",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 4042,
+   "title": "Chapter 42",
+   "text": "Moneo learns that Siona has survived and agreed to serve as a commander. He sends her and Duncan to Tuono, hoping to keep them away from the approaching wedding.",
+   "kw": [
+    "Moneo",
+    "Siona",
+    "Duncan Idaho",
+    "Tuono",
+    "wedding"
+   ]
+  },
+  {
+   "ch": 4043,
+   "title": "Chapter 43",
+   "text": "Leto takes Moneo’s independent decision as a sign of confidence rather than disloyalty. He changes the wedding destination to Tuono, where Moneo has just sent Siona and Duncan.",
+   "kw": [
+    "Leto II",
+    "Moneo",
+    "Siona",
+    "Duncan Idaho",
+    "Tuono"
+   ]
+  },
+  {
+   "ch": 4044,
+   "title": "Chapter 44",
+   "text": "Duncan encounters Museum Fremen in Tuono and is disappointed by how little their lives resemble the old desert culture. His harsh first reaction gives way to an offer to teach them what he remembers.",
+   "kw": [
+    "Duncan Idaho",
+    "Siona",
+    "Garun",
+    "Tuono",
+    "Museum Fremen"
+   ]
+  },
+  {
+   "ch": 4045,
+   "title": "Chapter 45",
+   "text": "The Fish Speakers capture Malky, and Leto questions him about Hwi and the Ixian project. He lets the wedding preparations continue while telling Moneo to keep what they learned about her private.",
+   "kw": [
+    "Malky",
+    "Leto II",
+    "Hwi Noree",
+    "Moneo",
+    "Ix"
+   ]
+  },
+  {
+   "ch": 4046,
+   "title": "Chapter 46",
+   "text": "Siona shows Duncan the stolen journals and explains why accepting the Golden Path has not reconciled her to Leto’s rule. When they hear that the wedding is coming to Tuono, they decide to act against him.",
+   "kw": [
+    "Siona",
+    "Duncan Idaho",
+    "Leto II",
+    "Stolen Journals",
+    "Tuono"
+   ]
+  },
+  {
+   "ch": 4047,
+   "title": "Chapter 47",
+   "text": "Leto sets out for Tuono with Hwi beside him on the Royal Cart. They discuss Malky’s ideas and the depths of Leto’s isolation, and Hwi offers him the closeness he has long been denied.",
+   "kw": [
+    "Leto II",
+    "Hwi Noree",
+    "Malky",
+    "Royal Cart",
+    "Tuono"
+   ]
+  },
+  {
+   "ch": 4048,
+   "title": "Chapter 48",
+   "text": "Duncan climbs the wall around the Sareer and helps the others reach the Royal Road. After reaffirming his allegiance to Siona, he identifies a bridge where they can intercept Leto.",
+   "kw": [
+    "Duncan Idaho",
+    "Siona",
+    "Nayla",
+    "Royal Road",
+    "Idaho River"
+   ]
+  },
+  {
+   "ch": 4049,
+   "title": "Chapter 49",
+   "text": "Leto asks Moneo what it means to call a ruler good when that ruler has inflicted so much harm. Hwi assures Leto that she still stands by her decision as they continue toward the wedding.",
+   "kw": [
+    "Leto II",
+    "Moneo",
+    "Hwi Noree",
+    "Royal Cart",
+    "wedding"
+   ]
+  },
+  {
+   "ch": 4050,
+   "title": "Chapter 50",
+   "text": "Nayla destroys the bridge at Siona’s command, sending Leto, Hwi and Moneo into the river. Hwi and Moneo die, Duncan kills Nayla, and a dying Leto tells Siona and Duncan what he hopes will come after him.",
+   "kw": [
+    "Leto II",
+    "Siona",
+    "Duncan Idaho",
+    "Hwi Noree",
+    "Moneo",
+    "Nayla",
+    "Idaho River"
+   ]
+  },
+  {
+   "ch": 4051,
+   "title": "Epilogue: Hadi Benotto’s Secret Summation",
+   "text": "Hadi Benotto returns to the discoveries at Dar-es-Balat and presents her view of Leto’s legacy. The surviving records give her grounds to argue that the genetic protection represented by Siona endured.",
+   "kw": [
+    "Hadi Benotto",
+    "Leto II",
+    "Siona",
+    "Dar-es-Balat",
+    "Rakis",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 5001,
+   "title": "Chapter 1",
+   "text": "On Gammu, Schwangyu oversees a project to raise another ghola of Duncan Idaho. Lucilla joins the project, whose sponsors hope to connect Duncan with a girl on Rakis who can command sandworms.",
+   "kw": [
+    "Schwangyu",
+    "Lucilla",
+    "Duncan Idaho",
+    "Gammu",
+    "Sheeana",
+    "Bene Gesserit"
+   ]
+  },
+  {
+   "ch": 5002,
+   "title": "Chapter 2",
+   "text": "Mother Superior Taraza assigns Darwi Odrade a mission to Rakis as arms sales and political tensions rise. They discuss Odrade’s unusual intuition and the personal attachment the Sisterhood has never persuaded her to abandon.",
+   "kw": [
+    "Taraza",
+    "Odrade",
+    "Chapterhouse",
+    "Rakis",
+    "Bene Gesserit"
+   ]
+  },
+  {
+   "ch": 5003,
+   "title": "Chapter 3",
+   "text": "Duncan turns thirteen inside the Gammu Keep and chafes at its restrictions. He trusts his teachers Teg and Patrin more than Schwangyu and resolves to recover the memories of the man he was made from.",
+   "kw": [
+    "Duncan Idaho",
+    "Miles Teg",
+    "Patrin",
+    "Schwangyu",
+    "Gammu Keep"
+   ]
+  },
+  {
+   "ch": 5004,
+   "title": "Chapter 4",
+   "text": "The story looks back on Taraza’s visit to the retired Miles Teg. He agrees to become Duncan’s weapons master but declines to retake the rank that his successor has earned.",
+   "kw": [
+    "Taraza",
+    "Miles Teg",
+    "Duncan Idaho",
+    "Weapons Master",
+    "Supreme Bashar"
+   ]
+  },
+  {
+   "ch": 5005,
+   "title": "Chapter 5",
+   "text": "On Tleilax, Waff convenes the secret council to discuss the return of people from the Scattering. He reviews what their advanced Face Dancers can do and the secret by which the council has kept its own members alive.",
+   "kw": [
+    "Tylwyth Waff",
+    "Bandalong",
+    "Tleilaxu",
+    "Face Dancers",
+    "Scattering"
+   ]
+  },
+  {
+   "ch": 5006,
+   "title": "Chapter 6",
+   "text": "Sheeana confronts a sandworm on Rakis and shows the watching priests that she can survive when others cannot. As they begin to interpret her ability as a sign from their god, word reaches the Bene Gesserit.",
+   "kw": [
+    "Sheeana",
+    "Rakis",
+    "Keen",
+    "sandworm",
+    "priesthood"
+   ]
+  },
+  {
+   "ch": 5007,
+   "title": "Chapter 7",
+   "text": "Teg recalls how his mother taught him to recognize Face Dancers and how the Sisterhood made him a Warrior Mentat. Those memories inform his judgment of Schwangyu and of the assignment at the Keep.",
+   "kw": [
+    "Miles Teg",
+    "Janet Roxbrough-Teg",
+    "Schwangyu",
+    "Face Dancers",
+    "Warrior Mentat"
+   ]
+  },
+  {
+   "ch": 5008,
+   "title": "Chapter 8",
+   "text": "Waff meets an Honored Matre aboard an Ixian no-ship where his people have secretly infiltrated the crew. He looks for information about the faction while she presses him to explain the Duncan project.",
+   "kw": [
+    "Waff",
+    "Honored Matre",
+    "Face Dancers",
+    "Ix",
+    "no-ship"
+   ]
+  },
+  {
+   "ch": 5009,
+   "title": "Chapter 9",
+   "text": "The Rakian priesthood grants Sheeana privileges and argues over how to interpret her power. When Dromind questions the accepted account by recalling the history of Siona, High Priest Tuek silences him.",
+   "kw": [
+    "Sheeana",
+    "Hedley Tuek",
+    "Dromind",
+    "Siona",
+    "Rakis",
+    "priesthood"
+   ]
+  },
+  {
+   "ch": 5010,
+   "title": "Chapter 10",
+   "text": "Duncan grows frustrated with his confinement and glimpses memories that do not seem to belong to his present life. A breach at the Keep leads to discussion of shere and of what the Tleilaxu may have done to him.",
+   "kw": [
+    "Duncan Idaho",
+    "Teg",
+    "Patrin",
+    "Schwangyu",
+    "Lucilla",
+    "shere"
+   ]
+  },
+  {
+   "ch": 5011,
+   "title": "Chapter 11",
+   "text": "Sheeana stops people from being offered to the sandworms and continues calling the creatures Shaitan. Her actions make the priests wonder whether her influence will preserve their rule or take it away from them.",
+   "kw": [
+    "Sheeana",
+    "Tuek",
+    "Stiros",
+    "Shaitan",
+    "sandworms",
+    "Rakis"
+   ]
+  },
+  {
+   "ch": 5012,
+   "title": "Chapter 12",
+   "text": "Taraza summons Teg to a Guild transport where they are being watched. Teg exposes a man working for the Honored Matres and forces their release.",
+   "kw": [
+    "Taraza",
+    "Miles Teg",
+    "Spacing Guild",
+    "Honored Matres",
+    "transport",
+    "shere"
+   ]
+  },
+  {
+   "ch": 5013,
+   "title": "Chapter 13",
+   "text": "Odrade thinks back to experiences the Sisterhood treated as lessons in controlling attachment. Her discussion with Taraza sets the Honored Matres’ use of intimacy as a means of control against their own traditions.",
+   "kw": [
+    "Odrade",
+    "Taraza",
+    "Honored Matres",
+    "Bene Gesserit",
+    "Gammu",
+    "Scattering"
+   ]
+  },
+  {
+   "ch": 5014,
+   "title": "Chapter 14",
+   "text": "At the Keep, Odrade tells Teg that he is her father and that Lucilla was bred from a parallel line. He takes the information as evidence of the Sisterhood’s long management of his descendants.",
+   "kw": [
+    "Odrade",
+    "Miles Teg",
+    "Lucilla",
+    "Taraza",
+    "Schwangyu",
+    "Atreides"
+   ]
+  },
+  {
+   "ch": 5015,
+   "title": "Chapter 15",
+   "text": "Tuek fears a move against him within the Rakian priesthood as Sheeana reaches adolescence. An attack forces him to lead the girl to safety, and Odrade arrives with a Bene Gesserit party to protect her.",
+   "kw": [
+    "Hedley Tuek",
+    "Sheeana",
+    "Stiros",
+    "Odrade",
+    "Rakis",
+    "attack"
+   ]
+  },
+  {
+   "ch": 5016,
+   "title": "Chapter 16",
+   "text": "Teg reflects on Odrade’s revelation and on the limits of what Taraza has told him. He remembers a conversation in which Taraza questioned what even Paul and Leto had been able to foresee.",
+   "kw": [
+    "Miles Teg",
+    "Odrade",
+    "Taraza",
+    "Paul Atreides",
+    "Leto II",
+    "prescience"
+   ]
+  },
+  {
+   "ch": 5017,
+   "title": "Chapter 17",
+   "text": "Odrade begins working with Sheeana and finds an observant girl who has already developed some of the skills the Sisterhood teaches. Sheeana sees a way out of her isolation and welcomes the attention.",
+   "kw": [
+    "Odrade",
+    "Sheeana",
+    "Rakis",
+    "Voice",
+    "training",
+    "priesthood"
+   ]
+  },
+  {
+   "ch": 5018,
+   "title": "Chapter 18",
+   "text": "A Face Dancer impersonating Teg tries to kill Duncan inside the Keep. The real Teg intervenes, then takes Duncan and Lucilla out before the attackers can make another attempt.",
+   "kw": [
+    "Duncan Idaho",
+    "Miles Teg",
+    "Lucilla",
+    "Schwangyu",
+    "Face Dancer",
+    "Gammu Keep"
+   ]
+  },
+  {
+   "ch": 5019,
+   "title": "Chapter 19",
+   "text": "Taraza confronts Waff over the attacks on Rakis and Gammu. She turns what the Sisterhood has learned into leverage and offers terms that appeal to the Tleilaxu interest in Atreides bloodlines.",
+   "kw": [
+    "Taraza",
+    "Waff",
+    "Schwangyu",
+    "Tleilaxu",
+    "Atreides",
+    "negotiation"
+   ]
+  },
+  {
+   "ch": 5020,
+   "title": "Chapter 20",
+   "text": "From the embassy, Odrade watches a public ritual through which the people of Rakis express their devotion. Sheeana makes her way through the crowd as Odrade considers what the girl will have to learn about using that devotion.",
+   "kw": [
+    "Odrade",
+    "Sheeana",
+    "Keen",
+    "Great Square",
+    "sandwalking",
+    "ritual"
+   ]
+  },
+  {
+   "ch": 5021,
+   "title": "Chapter 21",
+   "text": "Teg follows a route Patrin prepared through the forest while Patrin draws the pursuers away. Duncan overhears that Teg intends to awaken his memories once they reach a hidden Harkonnen refuge.",
+   "kw": [
+    "Miles Teg",
+    "Duncan Idaho",
+    "Lucilla",
+    "Patrin",
+    "Gammu",
+    "no-globe"
+   ]
+  },
+  {
+   "ch": 5022,
+   "title": "Chapter 22",
+   "text": "Odrade discusses Sheeana with Tuek while Waff listens in secret. After turning the encounter to her advantage, she proposes a religious and political alliance against the Honored Matres.",
+   "kw": [
+    "Odrade",
+    "Tuek",
+    "Waff",
+    "Sheeana",
+    "Honored Matres",
+    "alliance"
+   ]
+  },
+  {
+   "ch": 5023,
+   "title": "Chapter 23",
+   "text": "Taraza has lost contact with Teg and worries that Chapterhouse itself could be vulnerable. She sends Burzmali to Gammu to look for evidence of what happened.",
+   "kw": [
+    "Taraza",
+    "Burzmali",
+    "Miles Teg",
+    "Patrin",
+    "Chapterhouse",
+    "Gammu"
+   ]
+  },
+  {
+   "ch": 5024,
+   "title": "Chapter 24",
+   "text": "Teg, Duncan and Lucilla reach the no-globe and take refuge inside. Teg provokes Duncan into a confrontation that breaks through to his original memories.",
+   "kw": [
+    "Miles Teg",
+    "Duncan Idaho",
+    "Lucilla",
+    "no-globe",
+    "Harkonnens",
+    "memories"
+   ]
+  },
+  {
+   "ch": 5025,
+   "title": "Chapter 25",
+   "text": "Waff joins Odrade and Sheeana in the desert to see what the girl can do with the worms. As Sheeana summons one, Odrade weighs what the ride may reveal about the surviving influence of Leto II.",
+   "kw": [
+    "Waff",
+    "Odrade",
+    "Sheeana",
+    "Rakis",
+    "sandworm",
+    "Leto II"
+   ]
+  },
+  {
+   "ch": 5026,
+   "title": "Chapter 26",
+   "text": "Duncan adapts the skills he remembers to his younger body and questions what Taraza intends for him. Teg and Lucilla have to consider how much they are willing to do simply because they have been ordered to do it.",
+   "kw": [
+    "Duncan Idaho",
+    "Miles Teg",
+    "Lucilla",
+    "Taraza",
+    "no-globe",
+    "training"
+   ]
+  },
+  {
+   "ch": 5027,
+   "title": "Chapter 27",
+   "text": "Burzmali reports that he has found no trace of Teg’s group, and Taraza considers what their disappearance means for the project. She prepares an attempt to contact them while trying to keep the search from exposing more of the Sisterhood’s plans.",
+   "kw": [
+    "Taraza",
+    "Burzmali",
+    "Teg",
+    "Patrin",
+    "Gammu",
+    "Chapterhouse"
+   ]
+  },
+  {
+   "ch": 5028,
+   "title": "Chapter 28",
+   "text": "Odrade, Waff and Sheeana continue riding the worm across Rakis. The meeting with a Rakian priest during their journey gives Odrade another chance to assert Sheeana’s authority over the priesthood.",
+   "kw": [
+    "Odrade",
+    "Waff",
+    "Sheeana",
+    "Albertus",
+    "sandworm",
+    "priesthood"
+   ]
+  },
+  {
+   "ch": 5029,
+   "title": "Chapter 29",
+   "text": "Lucilla tells Duncan more about the task she was assigned after he repeatedly frustrates her attempts to influence him. Teg explains what he believes the Sisterhood wants from Duncan’s unusually old genetic material.",
+   "kw": [
+    "Lucilla",
+    "Duncan Idaho",
+    "Miles Teg",
+    "imprinting",
+    "Taraza",
+    "no-globe"
+   ]
+  },
+  {
+   "ch": 5030,
+   "title": "Chapter 30",
+   "text": "The worm takes its riders to a place that contains a store of spice and a message left by Leto II. Odrade reads his warning to the Sisterhood and considers whether the worms still hold part of his power over the future.",
+   "kw": [
+    "Sheeana",
+    "Odrade",
+    "Waff",
+    "Leto II",
+    "spice hoard",
+    "Rakis"
+   ]
+  },
+  {
+   "ch": 5031,
+   "title": "Chapter 31",
+   "text": "Teg leads Duncan and Lucilla out of hiding through snow-covered country. Face Dancers close in and Teg orders his companions toward Burzmali while he remains behind to meet the threat.",
+   "kw": [
+    "Miles Teg",
+    "Duncan Idaho",
+    "Lucilla",
+    "Burzmali",
+    "Face Dancers",
+    "Gammu"
+   ]
+  },
+  {
+   "ch": 5032,
+   "title": "Chapter 32",
+   "text": "Waff worries that his alliance with the Sisterhood will make the Tleilaxu subordinate to it. Odrade allays those fears by offering religious and political cooperation beyond what Taraza originally authorized.",
+   "kw": [
+    "Odrade",
+    "Waff",
+    "Taraza",
+    "Tleilaxu",
+    "Keen",
+    "alliance"
+   ]
+  },
+  {
+   "ch": 5033,
+   "title": "Chapter 33",
+   "text": "Burzmali takes Duncan and Lucilla to a command post hidden inside a tree. He plans separate routes into Ysai under false identities so the two groups do not have to risk the same checkpoints.",
+   "kw": [
+    "Burzmali",
+    "Duncan Idaho",
+    "Lucilla",
+    "Ysai",
+    "Gammu",
+    "disguises"
+   ]
+  },
+  {
+   "ch": 5034,
+   "title": "Chapter 34",
+   "text": "On Chapterhouse, Bellonda challenges the concessions Odrade made to Waff. Taraza considers how an alliance might still give the Sisterhood a source of spice independent of the worms.",
+   "kw": [
+    "Taraza",
+    "Bellonda",
+    "Odrade",
+    "Waff",
+    "axolotl tanks",
+    "Chapterhouse"
+   ]
+  },
+  {
+   "ch": 5035,
+   "title": "Chapter 35",
+   "text": "Captured by interrogators, Teg is subjected to a device that takes over parts of his body while probing his responses. Under the strain his perception changes, giving him abilities his captors did not anticipate.",
+   "kw": [
+    "Miles Teg",
+    "T-probe",
+    "interrogators",
+    "Mentat",
+    "Gammu",
+    "Scattering"
+   ]
+  },
+  {
+   "ch": 5036,
+   "title": "Chapter 36",
+   "text": "Taraza and Odrade debate the terms of the alliance on Rakis. They also consider what the Tleilaxu might have used as axolotl tanks and why the Honored Matres are pursuing Duncan.",
+   "kw": [
+    "Taraza",
+    "Odrade",
+    "Duncan Idaho",
+    "Tleilaxu",
+    "Honored Matres",
+    "axolotl tanks"
+   ]
+  },
+  {
+   "ch": 5037,
+   "title": "Chapter 37",
+   "text": "Disguised as a Tleilaxu Master, Duncan approaches Ysai with Tormsa. The city’s buildings bring back his memories of Giedi Prime under Harkonnen rule.",
+   "kw": [
+    "Duncan Idaho",
+    "Tormsa",
+    "Wose",
+    "Ysai",
+    "Giedi Prime",
+    "disguise"
+   ]
+  },
+  {
+   "ch": 5038,
+   "title": "Chapter 38",
+   "text": "Teg reaches Ysai, still working out the consequences of the change brought on by the probe. People willing to help him find a place for him to recover before he comes into contact with the Honored Matres again.",
+   "kw": [
+    "Miles Teg",
+    "Ysai",
+    "T-probe",
+    "Honored Matres",
+    "Gammu",
+    "resistance"
+   ]
+  },
+  {
+   "ch": 5039,
+   "title": "Chapter 39",
+   "text": "Lucilla and Burzmali enter Ysai using their invented roles. As they look for the meeting place, Lucilla is disturbed by the dependence and exploitation she sees around them.",
+   "kw": [
+    "Lucilla",
+    "Burzmali",
+    "Ysai",
+    "Gammu",
+    "disguise",
+    "Honored Matres"
+   ]
+  },
+  {
+   "ch": 5040,
+   "title": "Chapter 40",
+   "text": "Taraza puts the factions on Rakis together in one room, where the man presented as Tuek openly clashes with Waff. She agrees to an alliance while setting limits on what the Sisters will let the Tleilaxu do in exchange.",
+   "kw": [
+    "Taraza",
+    "Odrade",
+    "Sheeana",
+    "Waff",
+    "Tuek",
+    "alliance"
+   ]
+  },
+  {
+   "ch": 5041,
+   "title": "Chapter 41",
+   "text": "Lucilla and Burzmali learn that the safe house has been compromised. They encounter the Honored Matre Murbella, who mistakes Lucilla for one of her own faction.",
+   "kw": [
+    "Lucilla",
+    "Burzmali",
+    "Murbella",
+    "Duncan Idaho",
+    "Ysai",
+    "safe house"
+   ]
+  },
+  {
+   "ch": 5042,
+   "title": "Chapter 42",
+   "text": "Duncan recalls what the Tleilaxu used to make him and realizes they gave him abilities modeled on those of the Honored Matres. His memories of earlier ghola lives return when Murbella tries to bind him to herself, and the conditioning works in both directions.",
+   "kw": [
+    "Duncan Idaho",
+    "Murbella",
+    "Tormsa",
+    "Tleilaxu",
+    "Honored Matres",
+    "axolotl tank"
+   ]
+  },
+  {
+   "ch": 5043,
+   "title": "Chapter 43",
+   "text": "An Honored Matre offers Teg a choice between serving her faction and dying. He recognizes the building as a former Bene Gesserit refuge and listens while she describes how she intends to secure his obedience.",
+   "kw": [
+    "Miles Teg",
+    "Honored Matre",
+    "Muzzafar",
+    "Ysai",
+    "safe house",
+    "ultimatum"
+   ]
+  },
+  {
+   "ch": 5044,
+   "title": "Chapter 44",
+   "text": "Taraza watches preparations for a public demonstration of Sheeana’s relationship with the worms. An attack from the air fatally wounds her, and Odrade receives what Taraza is able to pass on.",
+   "kw": [
+    "Taraza",
+    "Odrade",
+    "Sheeana",
+    "Rakis",
+    "sandworms",
+    "attack"
+   ]
+  },
+  {
+   "ch": 5045,
+   "title": "Chapter 45",
+   "text": "Teg uses his new speed to escape from the Honored Matres. He seeks out soldiers from his former command and finds people still willing to follow him.",
+   "kw": [
+    "Miles Teg",
+    "Honored Matres",
+    "Ysai",
+    "former soldiers",
+    "Gammu",
+    "escape"
+   ]
+  },
+  {
+   "ch": 5046,
+   "title": "Chapter 46",
+   "text": "Teg reaches Rakis with Duncan and the other survivors, including the captured Murbella. He puts Odrade, Sheeana and a sandworm aboard the no-ship and stays behind to cover their departure.",
+   "kw": [
+    "Miles Teg",
+    "Duncan Idaho",
+    "Murbella",
+    "Odrade",
+    "Sheeana",
+    "no-ship"
+   ]
+  },
+  {
+   "ch": 5047,
+   "title": "Chapter 47",
+   "text": "On Chapterhouse, Odrade understands that Taraza drew the Honored Matres into destroying Rakis and most of its worms. A single rescued worm offers a future source of spice while Duncan remains confined with Murbella aboard the grounded no-ship.",
+   "kw": [
+    "Odrade",
+    "Taraza",
+    "Duncan Idaho",
+    "Murbella",
+    "Chapterhouse",
+    "Rakis",
+    "sandworm"
+   ]
+  },
+  {
+   "ch": 6001,
+   "title": "Chapter 1",
+   "text": "On Chapterhouse, Mother Superior Odrade sees the Sisterhood’s first ghola born from one of its own axolotl tanks. As the Honored Matres destroy more Bene Gesserit worlds, she prepares her order to fight for its survival.",
+   "kw": [
+    "Odrade",
+    "Miles Teg",
+    "ghola",
+    "axolotl tank",
+    "Chapterhouse",
+    "Honored Matres"
+   ]
+  },
+  {
+   "ch": 6002,
+   "title": "Chapter 2",
+   "text": "The Great Honored Matre questions the captive Reverend Mother Sabanda about the Sisterhood. Sabanda refuses to help her and is killed.",
+   "kw": [
+    "Dama",
+    "Sabanda",
+    "Honored Matres",
+    "Bene Gesserit",
+    "prisoner"
+   ]
+  },
+  {
+   "ch": 6003,
+   "title": "Chapter 3",
+   "text": "Odrade takes the young Miles Teg to see how the Sisters manage Chapterhouse’s land. He learns how sandtrout brought from the rescued worm are changing the planet and briefly speaks as the Bashar he once was.",
+   "kw": [
+    "Odrade",
+    "Miles Teg",
+    "Chapterhouse",
+    "sandtrout",
+    "desert",
+    "Bashar"
+   ]
+  },
+  {
+   "ch": 6004,
+   "title": "Chapter 4",
+   "text": "Logno reports to the Great Honored Matre about negotiations with the Ixians. Their conversation reveals how much the Matres depend on weapons they cannot easily replace and how worried they are about the forces pursuing them.",
+   "kw": [
+    "Logno",
+    "Dama",
+    "Ix",
+    "Weapon",
+    "Buzzell",
+    "Honored Matres"
+   ]
+  },
+  {
+   "ch": 6005,
+   "title": "Chapter 5",
+   "text": "Odrade recalls the childhood that shaped her attachment to the sea and wonders whether her recurring dreams are warnings. She considers what the enemy might discover if it captures Duncan or the young Teg.",
+   "kw": [
+    "Odrade",
+    "Duncan Idaho",
+    "Miles Teg",
+    "sea child",
+    "dreams",
+    "no-ships"
+   ]
+  },
+  {
+   "ch": 6006,
+   "title": "Chapter 6",
+   "text": "After surviving an attack, Lucilla takes shelter with a secret Jewish community on Gammu. She needs a way to preserve the memories she carried out of Lampadas without exposing those who have taken her in.",
+   "kw": [
+    "Lucilla",
+    "Lampadas",
+    "Gammu",
+    "Jewish community",
+    "Other Memory",
+    "no-ship"
+   ]
+  },
+  {
+   "ch": 6007,
+   "title": "Chapter 7",
+   "text": "Sheeana watches the new desert for signs of the worms and wonders what the Sisterhood will become if they return. She thinks about escape with Duncan and the difficulty of finding a place beyond their pursuers’ reach.",
+   "kw": [
+    "Sheeana",
+    "Duncan Idaho",
+    "Chapterhouse",
+    "desert",
+    "sandworms",
+    "escape"
+   ]
+  },
+  {
+   "ch": 6008,
+   "title": "Chapter 8",
+   "text": "Bellonda and Odrade discuss who should flee if Chapterhouse is attacked. While considering what Murbella can teach the Sisterhood, they also notice signs that Duncan has been concealing his Mentat abilities.",
+   "kw": [
+    "Bellonda",
+    "Odrade",
+    "Duncan Idaho",
+    "Murbella",
+    "Mentat",
+    "evacuation"
+   ]
+  },
+  {
+   "ch": 6009,
+   "title": "Chapter 9",
+   "text": "Rebecca is questioned by Dama about her husband and what she knows of the Bene Gesserit. She takes care to keep the past concealed and uses the questioning to learn what the Matres suspect.",
+   "kw": [
+    "Rebecca",
+    "Dama",
+    "Rabbi",
+    "Truthsay",
+    "Honored Matres",
+    "Gammu"
+   ]
+  },
+  {
+   "ch": 6010,
+   "title": "Chapter 10",
+   "text": "Duncan explores the limits of his confinement on the no-ship and observes Bellonda’s interest in his work. When Odrade visits him there, he tells her that Murbella is pregnant again.",
+   "kw": [
+    "Duncan Idaho",
+    "Odrade",
+    "Murbella",
+    "Bellonda",
+    "no-ship",
+    "Mentat"
+   ]
+  },
+  {
+   "ch": 6011,
+   "title": "Chapter 11",
+   "text": "Scytale reviews his position as a prisoner and the leverage he still has over the Sisters. He carries concealed cell samples, including those of Paul and Chani, and considers whether Duncan might help him gain more freedom.",
+   "kw": [
+    "Scytale",
+    "Duncan Idaho",
+    "nullentropy capsule",
+    "Paul Atreides",
+    "Chani",
+    "no-ship"
+   ]
+  },
+  {
+   "ch": 6012,
+   "title": "Chapter 12",
+   "text": "Lucilla is held in a cage while Dama questions her about the Sisterhood and the Scattering. Lucilla uses the conversation to measure her captor’s curiosity without surrendering what she knows.",
+   "kw": [
+    "Lucilla",
+    "Dama",
+    "Scattering",
+    "Leto II",
+    "Honored Matres",
+    "captivity"
+   ]
+  },
+  {
+   "ch": 6013,
+   "title": "Chapter 13",
+   "text": "Odrade eats with the acolytes to gauge how they are handling the danger. She considers which responsibilities Sheeana may be ready to take on and how different Murbella’s loyalties remain from the Sisterhood’s.",
+   "kw": [
+    "Odrade",
+    "Sheeana",
+    "Murbella",
+    "Tamalane",
+    "acolytes",
+    "Chapterhouse"
+   ]
+  },
+  {
+   "ch": 6014,
+   "title": "Chapter 14",
+   "text": "Murbella struggles with the demands of her training and falls ill aboard the no-ship. Duncan comes to her aid, and a physician attributes the collapse to how hard she has been pushing herself.",
+   "kw": [
+    "Murbella",
+    "Duncan Idaho",
+    "Suk doctor",
+    "no-ship",
+    "training",
+    "illness"
+   ]
+  },
+  {
+   "ch": 6015,
+   "title": "Chapter 15",
+   "text": "Bellonda presses Odrade about the risk of letting Duncan work as a Mentat, but Odrade insists his abilities are needed. They also consider whether the young Teg can safely have his original memories restored.",
+   "kw": [
+    "Odrade",
+    "Bellonda",
+    "Duncan Idaho",
+    "Miles Teg",
+    "Streggi",
+    "Mentat"
+   ]
+  },
+  {
+   "ch": 6016,
+   "title": "Chapter 16",
+   "text": "Scytale studies his confinement and recalls Odrade’s intention to keep him alive under guard. He thinks through the effects of another Scattering and what he understands about the no-ship that his captors overlook.",
+   "kw": [
+    "Scytale",
+    "Odrade",
+    "no-ship",
+    "Scattering",
+    "Tleilaxu",
+    "prisoner"
+   ]
+  },
+  {
+   "ch": 6017,
+   "title": "Chapter 17",
+   "text": "Dortujla arrives with news from Buzzell, where she and other Sisters encountered Futars and their handlers. Odrade considers whether enemies capable of hunting the Honored Matres might be approached as allies.",
+   "kw": [
+    "Dortujla",
+    "Odrade",
+    "Buzzell",
+    "Futars",
+    "Handlers",
+    "Honored Matres"
+   ]
+  },
+  {
+   "ch": 6018,
+   "title": "Chapter 18",
+   "text": "After days in captivity, Lucilla speaks with a caged Futar and observes its hostility toward Dama. When Dama returns to question her, Lucilla provokes her and Dama kills her.",
+   "kw": [
+    "Lucilla",
+    "Dama",
+    "Futar",
+    "Handlers",
+    "captivity",
+    "Honored Matres"
+   ]
+  },
+  {
+   "ch": 6019,
+   "title": "Chapter 19",
+   "text": "Odrade watches Duncan and Murbella try to help the child Teg recall his first life. She and Bellonda also weigh the threat on Gammu and what they know about the enemy’s base on Junction.",
+   "kw": [
+    "Odrade",
+    "Bellonda",
+    "Miles Teg",
+    "Duncan Idaho",
+    "Gammu",
+    "Junction"
+   ]
+  },
+  {
+   "ch": 6020,
+   "title": "Chapter 20",
+   "text": "Duncan tells the young Teg what recovering earlier memories may feel like and why his case is unusual. Murbella recognizes how much she has changed since giving up the drug used by the Honored Matres.",
+   "kw": [
+    "Duncan Idaho",
+    "Miles Teg",
+    "Murbella",
+    "Odrade",
+    "ghola",
+    "memories"
+   ]
+  },
+  {
+   "ch": 6021,
+   "title": "Chapter 21",
+   "text": "While working at his console, Duncan sees an elderly couple he senses across several of his lives. He tells Murbella what he saw and wonders what the Tleilaxu did to make such visions possible.",
+   "kw": [
+    "Duncan Idaho",
+    "Murbella",
+    "no-ship",
+    "elderly couple",
+    "vision",
+    "Tleilaxu"
+   ]
+  },
+  {
+   "ch": 6022,
+   "title": "Chapter 22",
+   "text": "Odrade reviews the Sisterhood’s preparations for scattering and questions how the records have been selected. She also worries about what Duncan and Sheeana intend to do to awaken Teg.",
+   "kw": [
+    "Odrade",
+    "Bellonda",
+    "Tamalane",
+    "Sheeana",
+    "Miles Teg",
+    "Scattering"
+   ]
+  },
+  {
+   "ch": 6023,
+   "title": "Chapter 23",
+   "text": "Rebecca and the Rabbi stay hidden in a no-chamber under an ash pit on Gammu. An approaching storm makes them consider how difficult it could become to get out.",
+   "kw": [
+    "Rebecca",
+    "Rabbi",
+    "Gammu",
+    "no-chamber",
+    "ash pit",
+    "storm"
+   ]
+  },
+  {
+   "ch": 6024,
+   "title": "Chapter 24",
+   "text": "Duncan considers how Teg’s childhood is being recreated as part of his education. He understands enough about the ship to imagine an escape, but remains because he cannot take Murbella with him.",
+   "kw": [
+    "Duncan Idaho",
+    "Murbella",
+    "Miles Teg",
+    "no-ship",
+    "escape",
+    "training"
+   ]
+  },
+  {
+   "ch": 6025,
+   "title": "Chapter 25",
+   "text": "Odrade travels into the growing desert with Tamalane and Streggi. At Pondrille Tsimpay, she tells the Sisters responsible for the area to speed up the loss of the sea for the sake of the worms.",
+   "kw": [
+    "Odrade",
+    "Tamalane",
+    "Streggi",
+    "Pondrille Tsimpay",
+    "sea",
+    "desertification"
+   ]
+  },
+  {
+   "ch": 6026,
+   "title": "Chapter 26",
+   "text": "On Junction, Dama and Logno discuss the search for Chapterhouse and plans for Dortujla. Dama grows increasingly impatient with the attempts to understand or reproduce the enemy’s weapons.",
+   "kw": [
+    "Dama",
+    "Logno",
+    "Dortujla",
+    "Junction",
+    "Buzzell",
+    "Weapon"
+   ]
+  },
+  {
+   "ch": 6027,
+   "title": "Chapter 27",
+   "text": "Bellonda goes to confront Duncan and finds Teg standing with him. Duncan challenges her judgments about him and presses her to consider that the Honored Matres may be refugees from something larger.",
+   "kw": [
+    "Bellonda",
+    "Duncan Idaho",
+    "Miles Teg",
+    "no-ship",
+    "Honored Matres",
+    "Scattering"
+   ]
+  },
+  {
+   "ch": 6028,
+   "title": "Chapter 28",
+   "text": "Dunes block Odrade’s planned route, and she continues by air after receiving word of the capture of Sisters on Buzzell. At the Desert Watch Center, Sheeana admits that she and Duncan have been working together.",
+   "kw": [
+    "Odrade",
+    "Sheeana",
+    "Tamalane",
+    "Duncan Idaho",
+    "Buzzell",
+    "Desert Watch Center"
+   ]
+  },
+  {
+   "ch": 6029,
+   "title": "Chapter 29",
+   "text": "Murbella wakes from a nightmare and talks with Duncan about her life before the Sisterhood took her prisoner. Their conversation brings out the price she would demand if the Sisters want her to use what the Matres taught her.",
+   "kw": [
+    "Murbella",
+    "Duncan Idaho",
+    "Miles Teg",
+    "Honored Matres",
+    "no-ship",
+    "imprinting"
+   ]
+  },
+  {
+   "ch": 6030,
+   "title": "Chapter 30",
+   "text": "Odrade weighs Sheeana’s future responsibilities and the risks of awakening the young Teg. She takes Scytale outside the ship to discuss what he can offer and what he wants in return.",
+   "kw": [
+    "Odrade",
+    "Sheeana",
+    "Miles Teg",
+    "Scytale",
+    "Face Dancers",
+    "negotiation"
+   ]
+  },
+  {
+   "ch": 6031,
+   "title": "Chapter 31",
+   "text": "Odrade visits Murbella during her training and finds her still committed to remaining with Duncan. Murbella argues that her situation resembles a choice once made by Lady Jessica, while Odrade points to the consequences of that choice.",
+   "kw": [
+    "Odrade",
+    "Murbella",
+    "Duncan Idaho",
+    "Lady Jessica",
+    "no-ship",
+    "training"
+   ]
+  },
+  {
+   "ch": 6032,
+   "title": "Chapter 32",
+   "text": "As Murbella prepares to give birth, Odrade brings Sheeana and the others together to awaken the young Teg. Under emotional strain his earlier memories return, and he reaffirms his loyalty to the Sisterhood.",
+   "kw": [
+    "Murbella",
+    "Miles Teg",
+    "Sheeana",
+    "Odrade",
+    "Duncan Idaho",
+    "ghola"
+   ]
+  },
+  {
+   "ch": 6033,
+   "title": "Chapter 33",
+   "text": "Dortujla returns after interrogation and reports that the Honored Matres killed her companions. Odrade and Teg begin discussing a move against Junction, using Gammu to draw the enemy’s attention first.",
+   "kw": [
+    "Dortujla",
+    "Odrade",
+    "Miles Teg",
+    "Junction",
+    "Gammu",
+    "Honored Matres"
+   ]
+  },
+  {
+   "ch": 6034,
+   "title": "Chapter 34",
+   "text": "Odrade explains to Duncan that his guards have been removed and discusses the coming Convocation. Before the mission to Junction, the senior Sisters arrange to share memories so their knowledge can survive them.",
+   "kw": [
+    "Odrade",
+    "Duncan Idaho",
+    "Murbella",
+    "Sheeana",
+    "Tamalane",
+    "Convocation"
+   ]
+  },
+  {
+   "ch": 6035,
+   "title": "Chapter 35",
+   "text": "Murbella undergoes the Spice Agony and is nearly overwhelmed by the ancestral memories it opens to her. By surviving, she becomes a Reverend Mother with experience on both sides of the conflict.",
+   "kw": [
+    "Murbella",
+    "Odrade",
+    "Sheeana",
+    "Bellonda",
+    "Spice Agony",
+    "Other Memory"
+   ]
+  },
+  {
+   "ch": 6036,
+   "title": "Chapter 36",
+   "text": "Duncan watches Murbella become more absorbed in her new life as a Reverend Mother. Combining the information he has, he sees what Odrade is planning and fears it will separate him from her.",
+   "kw": [
+    "Duncan Idaho",
+    "Murbella",
+    "Odrade",
+    "Mentat",
+    "Other Memory",
+    "Honored Matres"
+   ]
+  },
+  {
+   "ch": 6037,
+   "title": "Chapter 37",
+   "text": "At the Convocation, Odrade explains how the Sisterhood will draw the enemy away from Gammu and strike Junction. Teg outlines his part in the operation, and Odrade prepares to leave people behind who can replace her.",
+   "kw": [
+    "Odrade",
+    "Miles Teg",
+    "Murbella",
+    "Sheeana",
+    "Gammu",
+    "Junction"
+   ]
+  },
+  {
+   "ch": 6038,
+   "title": "Chapter 38",
+   "text": "In hiding, the Rabbi questions what Rebecca’s contact with Lucilla has made her owe the Sisterhood. When armed men dig above their shelter, the people inside wait to see whether it will be found.",
+   "kw": [
+    "Rebecca",
+    "Rabbi",
+    "Lucilla",
+    "Joshua",
+    "Gammu",
+    "no-chamber"
+   ]
+  },
+  {
+   "ch": 6039,
+   "title": "Chapter 39",
+   "text": "Odrade leaves for Junction with a small delegation and hands authority on Chapterhouse to Bellonda, Sheeana and Murbella. As the ship approaches, its scans give the delegation a first look at the enemy’s defenses.",
+   "kw": [
+    "Odrade",
+    "Bellonda",
+    "Sheeana",
+    "Murbella",
+    "Junction",
+    "delegation"
+   ]
+  },
+  {
+   "ch": 6040,
+   "title": "Chapter 40",
+   "text": "Teg launches the operation on Gammu and uses his unusual perception to direct the fleet. During the attack, the Rabbi asks for asylum and Teg learns that Rebecca has the memories Lucilla carried.",
+   "kw": [
+    "Miles Teg",
+    "Streggi",
+    "Rebecca",
+    "Rabbi",
+    "Gammu",
+    "asylum"
+   ]
+  },
+  {
+   "ch": 6041,
+   "title": "Chapter 41",
+   "text": "Odrade meets Dama and discovers how little room she sees for a negotiated settlement. Logno poisons Dama, takes power and insists that Odrade now address her as the Great Honored Matre.",
+   "kw": [
+    "Odrade",
+    "Dama",
+    "Logno",
+    "Junction",
+    "poison",
+    "negotiation"
+   ]
+  },
+  {
+   "ch": 6042,
+   "title": "Chapter 42",
+   "text": "Teg’s forces advance on the Citadel at Junction while Odrade remains in Logno’s hands. The Sisters appear to have won, but the Honored Matres have kept a weapon in reserve.",
+   "kw": [
+    "Miles Teg",
+    "Odrade",
+    "Logno",
+    "Murbella",
+    "Junction",
+    "Citadel"
+   ]
+  },
+  {
+   "ch": 6043,
+   "title": "Chapter 43",
+   "text": "Sheeana senses worms growing in the new desert and considers what has come of the religion built around her. She considers whether the religion can endure and concludes that she will have to lead a migration.",
+   "kw": [
+    "Sheeana",
+    "Chapterhouse",
+    "sandworms",
+    "desert",
+    "religion"
+   ]
+  },
+  {
+   "ch": 6044,
+   "title": "Chapter 44",
+   "text": "The Honored Matres turn the battle around, and Murbella reaches their headquarters and challenges Logno. She kills Logno and wins the place of Great Honored Matre, but Odrade is killed in the fighting.",
+   "kw": [
+    "Murbella",
+    "Logno",
+    "Odrade",
+    "Miles Teg",
+    "Junction",
+    "Honored Matres"
+   ]
+  },
+  {
+   "ch": 6045,
+   "title": "Chapter 45",
+   "text": "Murbella returns as both Mother Superior and Great Honored Matre. She and Bellonda face the practical problem of combining two orders whose habits and loyalties are still far apart.",
+   "kw": [
+    "Murbella",
+    "Bellonda",
+    "Sheeana",
+    "Chapterhouse",
+    "Bene Gesserit",
+    "Honored Matres"
+   ]
+  },
+  {
+   "ch": 6046,
+   "title": "Chapter 46",
+   "text": "Duncan and Sheeana prepare the no-ship to leave while the Matres arrive on Chapterhouse. As they escape into foldspace, Duncan again sees the elderly pair and erases the ship’s stored data before it vanishes.",
+   "kw": [
+    "Duncan Idaho",
+    "Sheeana",
+    "no-ship",
+    "foldspace",
+    "elderly couple",
+    "escape"
+   ]
+  },
+  {
+   "ch": 6047,
+   "title": "Chapter 47",
+   "text": "Bellonda tells Murbella that Duncan is gone. Murbella faces the loss and turns her attention back to the precarious future of the combined order.",
+   "kw": [
+    "Murbella",
+    "Bellonda",
+    "Duncan Idaho",
+    "Chapterhouse",
+    "no-ship",
+    "unification"
+   ]
+  },
+  {
+   "ch": 6048,
+   "title": "Chapter 48",
+   "text": "Daniel and Marty discuss how the fugitives escaped them and why Duncan was able to see them. Their conversation identifies them as Face Dancers who have outgrown the limits their makers imposed on them.",
+   "kw": [
+    "Daniel",
+    "Marty",
+    "Duncan Idaho",
+    "Face Dancers",
+    "no-ship",
+    "escape"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "paul",
+   "n": "Paul Atreides",
+   "r": "Atreides heir",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Endures Mohiam’s test with the gom jabbar."
+    ],
+    [
+     21,
+     "Experiences expanded prescience and tells Jessica about her father."
+    ],
+    [
+     32,
+     "Takes the private name Usul and the public name Muad’Dib."
+    ],
+    [
+     47,
+     "Forces Shaddam to yield and claims the throne through Irulan."
+    ],
+    [
+     65,
+     "Loses his physical sight to a stone burner."
+    ],
+    [
+     71,
+     "Walks into the desert after Chani’s death."
+    ],
+    [
+     126,
+     "Is confirmed alive as the Preacher when Leto meets him."
+    ],
+    [
+     134,
+     "Is killed on the temple steps after denouncing Alia."
+    ]
+   ],
+   "main": true,
+   "dead": 134,
+   "rs": [
+    [
+     32,
+     "Usul"
+    ],
+    [
+     32,
+     "Muad’Dib"
+    ],
+    [
+     126,
+     "The Preacher"
+    ]
+   ]
+  },
+  {
+   "id": "jessica",
+   "n": "Lady Jessica",
+   "r": "Bene Gesserit adept",
+   "a": 0,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     0,
+     "Is Paul’s mother and waits outside during his test."
+    ],
+    [
+     2,
+     "Has given Leto a son despite the Sisterhood’s instructions."
+    ],
+    [
+     21,
+     "Learns that she is the Baron’s daughter."
+    ],
+    [
+     36,
+     "Becomes a Fremen Reverend Mother through the Water of Life."
+    ],
+    [
+     47,
+     "Stands with Chani when Paul agrees to marry Irulan."
+    ],
+    [
+     77,
+     "Returns to Arrakis and suspects Alia has lost control of her inner voices."
+    ],
+    [
+     120,
+     "Completes Farad’n’s Bene Gesserit training."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "mohiam",
+   "n": "Gaius Helen Mohiam",
+   "r": "Bene Gesserit Reverend Mother",
+   "a": 0,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     0,
+     "Tests Paul’s ability to endure pain."
+    ],
+    [
+     2,
+     "Warns Jessica and Paul about the danger facing Leto."
+    ],
+    [
+     46,
+     "Advises the Emperor after Alia is brought in."
+    ],
+    [
+     49,
+     "Joins the conspiracy against Paul."
+    ],
+    [
+     54,
+     "Presses Irulan to prevent Chani from bearing an heir."
+    ],
+    [
+     71,
+     "Is among the conspirators Alia has had executed."
+    ]
+   ],
+   "main": true,
+   "dead": 71
+  },
+  {
+   "id": "leto",
+   "n": "Duke Leto Atreides",
+   "r": "Duke of House Atreides",
+   "a": 0,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     5,
+     "Explains the danger on Arrakis and his interest in working with the Fremen."
+    ],
+    [
+     11,
+     "Welcomes Stilgar with Duncan as intermediary."
+    ],
+    [
+     14,
+     "Puts the spice crew’s lives ahead of the harvester."
+    ],
+    [
+     17,
+     "Is betrayed and paralyzed by Yueh."
+    ],
+    [
+     20,
+     "Dies using Yueh’s poisoned tooth in an attempt to kill the Baron."
+    ]
+   ],
+   "main": true,
+   "dead": 20
+  },
+  {
+   "id": "baron",
+   "n": "Vladimir Harkonnen",
+   "r": "Baron of House Harkonnen",
+   "a": 1,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     1,
+     "Plans to destroy House Atreides with Piter and Feyd-Rautha."
+    ],
+    [
+     20,
+     "Survives Leto’s attempt on his life."
+    ],
+    [
+     21,
+     "Is revealed to be Jessica’s father."
+    ],
+    [
+     25,
+     "Orders Rabban to squeeze wealth from Arrakis."
+    ],
+    [
+     37,
+     "Confronts Feyd over a plot against him."
+    ],
+    [
+     46,
+     "Is killed by Alia."
+    ]
+   ],
+   "main": true,
+   "dead": 46
+  },
+  {
+   "id": "piter",
+   "n": "Piter de Vries",
+   "r": "Harkonnen Mentat",
+   "a": 1,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     1,
+     "Explains the plan to use Yueh and Imperial soldiers against the Atreides."
+    ],
+    [
+     18,
+     "Chooses a duchy over claiming Jessica and sends her into the desert."
+    ],
+    [
+     20,
+     "Is killed by the poison released by Leto’s tooth."
+    ]
+   ],
+   "dead": 20
+  },
+  {
+   "id": "feyd",
+   "n": "Feyd-Rautha Harkonnen",
+   "r": "Baron’s nephew",
+   "a": 1,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     1,
+     "Listens while the Baron and Piter lay out the trap for Leto."
+    ],
+    [
+     34,
+     "Fights in the arena on his birthday."
+    ],
+    [
+     37,
+     "Is confronted by the Baron over an assassination attempt."
+    ],
+    [
+     47,
+     "Is killed in single combat with Paul."
+    ]
+   ],
+   "main": true,
+   "dead": 47
+  },
+  {
+   "id": "yueh",
+   "n": "Wellington Yueh",
+   "r": "Atreides physician",
+   "a": 1,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     1,
+     "The Harkonnens count on him despite his Imperial conditioning."
+    ],
+    [
+     4,
+     "Gives Paul a small Orange Catholic Bible."
+    ],
+    [
+     17,
+     "Paralyzes Leto and gives him a hidden weapon against the Baron."
+    ],
+    [
+     19,
+     "Leaves a signet ring and supplies for Paul and Jessica."
+    ],
+    [
+     20,
+     "Is killed after delivering Leto to the Harkonnens."
+    ]
+   ],
+   "main": true,
+   "dead": 20
+  },
+  {
+   "id": "hawat",
+   "n": "Thufir Hawat",
+   "r": "Atreides Mentat",
+   "a": 3,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     3,
+     "Briefs Paul on Arrakis and its dangers."
+    ],
+    [
+     12,
+     "Shows Leto a message apparently implicating Jessica."
+    ],
+    [
+     23,
+     "Learns about Fremen customs while fleeing the attack."
+    ],
+    [
+     25,
+     "Is taken into the Baron’s service under duress."
+    ],
+    [
+     38,
+     "Warns the Baron that the Fremen are far more numerous than assumed."
+    ],
+    [
+     47,
+     "Dies before carrying out the Baron’s instructions against Paul."
+    ]
+   ],
+   "main": true,
+   "dead": 47
+  },
+  {
+   "id": "gurney",
+   "n": "Gurney Halleck",
+   "r": "Atreides weapons instructor",
+   "a": 3,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     3,
+     "Forces Paul to take a weapons lesson seriously."
+    ],
+    [
+     27,
+     "Finds shelter with Staban Tuek and his smugglers."
+    ],
+    [
+     42,
+     "Is reunited with Paul during a Fremen ambush."
+    ],
+    [
+     43,
+     "Learns that his suspicion of Jessica was wrong."
+    ],
+    [
+     111,
+     "Oversees Leto’s ordeal with spice at Jacurutu."
+    ],
+    [
+     123,
+     "Learns that Alia directed the ordeal and kills Namri."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "mapes",
+   "n": "Shadout Mapes",
+   "r": "Arrakeen housekeeper",
+   "a": 6,
+   "x": -434,
+   "y": 50,
+   "f": [
+    [
+     6,
+     "Tests Jessica with a crysknife."
+    ],
+    [
+     8,
+     "Is saved when Paul stops a hunter-seeker."
+    ],
+    [
+     17,
+     "Is fatally wounded during the attack on the residency."
+    ]
+   ],
+   "dead": 17
+  },
+  {
+   "id": "margot",
+   "n": "Lady Margot Fenring",
+   "r": "Bene Gesserit noblewoman",
+   "a": 9,
+   "x": 1468,
+   "y": 162,
+   "f": [
+    [
+     9,
+     "Leaves a warning for Jessica in the Arrakeen conservatory."
+    ],
+    [
+     34,
+     "Visits the Baron’s court with her husband."
+    ],
+    [
+     34,
+     "Considers how to preserve Feyd’s bloodline for the Sisterhood."
+    ]
+   ]
+  },
+  {
+   "id": "duncan",
+   "n": "Duncan Idaho",
+   "r": "Atreides swordmaster",
+   "a": 11,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     11,
+     "Brings Stilgar to meet Leto."
+    ],
+    [
+     16,
+     "Confesses that he has been watching Jessica under orders."
+    ],
+    [
+     24,
+     "Dies defending the ecological station."
+    ]
+   ],
+   "main": true,
+   "dead": 24
+  },
+  {
+   "id": "hayt",
+   "n": "Hayt",
+   "r": "Ghola prepared for Paul",
+   "a": 49,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     49,
+     "Is described as a ghola made from the remains of Duncan Idaho."
+    ],
+    [
+     53,
+     "Is presented to Paul at court by Edric."
+    ],
+    [
+     67,
+     "Bijaz gives him a concealed order."
+    ],
+    [
+     70,
+     "Recovers Duncan Idaho’s memories."
+    ],
+    [
+     71,
+     "Mourns Paul with Alia."
+    ],
+    [
+     97,
+     "Takes Jessica away from the reach of Alia’s agents."
+    ],
+    [
+     127,
+     "Kills Javid and provokes Stilgar into killing him."
+    ]
+   ],
+   "main": true,
+   "dead": 127,
+   "rs": [
+    [
+     70,
+     "Duncan Idaho"
+    ]
+   ]
+  },
+  {
+   "id": "stilgar",
+   "n": "Stilgar",
+   "r": "Fremen leader",
+   "a": 11,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     11,
+     "Meets Leto at the Arrakeen command post."
+    ],
+    [
+     30,
+     "Agrees to take in Jessica and Paul."
+    ],
+    [
+     41,
+     "Supervises Paul’s sandrider test."
+    ],
+    [
+     43,
+     "Accepts Paul’s confirmation of his command."
+    ],
+    [
+     71,
+     "Tells Duncan what became of the conspirators."
+    ],
+    [
+     73,
+     "Chooses to remain the twins’ protector."
+    ],
+    [
+     127,
+     "Kills Duncan after being provoked and thereafter flees with Ghanima and Irulan."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "kynes",
+   "n": "Liet-Kynes",
+   "r": "Imperial planetologist",
+   "a": 14,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     14,
+     "Shows Leto and Paul a spice-harvesting operation."
+    ],
+    [
+     15,
+     "Lets the Atreides glimpse his plans for Arrakis."
+    ],
+    [
+     24,
+     "Offers refuge and recognizes Paul as Duke."
+    ],
+    [
+     29,
+     "Dies in the desert during a spice blow."
+    ]
+   ],
+   "main": true,
+   "dead": 29
+  },
+  {
+   "id": "rabban",
+   "n": "Glossu Rabban",
+   "r": "Harkonnen nephew",
+   "a": 25,
+   "x": -638,
+   "y": 201,
+   "f": [
+    [
+     25,
+     "Is charged with restoring Harkonnen profits on Arrakis."
+    ],
+    [
+     38,
+     "Is treated by the Baron and Hawat as an expendable ruler."
+    ],
+    [
+     47,
+     "His death is reported after the defeat of the Emperor’s forces."
+    ]
+   ],
+   "dead": 47
+  },
+  {
+   "id": "chani",
+   "n": "Chani",
+   "r": "Fremen scout",
+   "a": 30,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     30,
+     "Meets Paul as part of Stilgar’s troop."
+    ],
+    [
+     32,
+     "Advises Paul before his fight with Jamis."
+    ],
+    [
+     36,
+     "Guides Paul after Jessica drinks the Water of Life."
+    ],
+    [
+     44,
+     "Recognizes what Paul drank and helps wake him."
+    ],
+    [
+     45,
+     "Her young son with Paul is reported killed."
+    ],
+    [
+     47,
+     "Remains Paul’s partner even though he marries Irulan."
+    ],
+    [
+     61,
+     "Learns why she has been unable to conceive and that her pregnancy is dangerous."
+    ],
+    [
+     70,
+     "Dies after giving birth to twins."
+    ]
+   ],
+   "main": true,
+   "dead": 70
+  },
+  {
+   "id": "jamis",
+   "n": "Jamis",
+   "r": "Fremen fighter",
+   "a": 30,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     30,
+     "Is with Stilgar’s band when it encounters Paul and Jessica."
+    ],
+    [
+     32,
+     "Challenges Paul and is killed in their duel."
+    ],
+    [
+     33,
+     "His water is returned to the tribe at his funeral."
+    ]
+   ],
+   "dead": 32
+  },
+  {
+   "id": "harah",
+   "n": "Harah",
+   "r": "Jamis’s widow",
+   "a": 35,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     35,
+     "Shows Paul how their sietch is organized."
+    ],
+    [
+     40,
+     "Offers to help the Fremen understand Alia."
+    ],
+    [
+     62,
+     "Is sent in Chani’s place after the message presented in Lichna’s likeness."
+    ]
+   ]
+  },
+  {
+   "id": "alia",
+   "n": "Alia Atreides",
+   "r": "Child of House Atreides",
+   "a": 40,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     40,
+     "Explains that she became conscious during Jessica’s Water of Life rite."
+    ],
+    [
+     45,
+     "Is captured by Imperial forces during a raid."
+    ],
+    [
+     46,
+     "Kills the Baron with a poisoned needle."
+    ],
+    [
+     71,
+     "Mourns Paul with Duncan after Paul walks into the desert."
+    ],
+    [
+     83,
+     "Gives the Baron’s ancestral voice influence over her."
+    ],
+    [
+     108,
+     "Orders her guards to kill the Preacher if he is Paul."
+    ],
+    [
+     134,
+     "Dies after jumping from a window during Leto’s confrontation."
+    ]
+   ],
+   "main": true,
+   "dead": 134
+  },
+  {
+   "id": "shaddam",
+   "n": "Shaddam IV",
+   "r": "Padishah Emperor",
+   "a": 46,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     46,
+     "Receives Alia as a prisoner in the Imperial camp."
+    ],
+    [
+     47,
+     "Is forced to yield the throne after Paul defeats his forces."
+    ],
+    [
+     47,
+     "Accepts the marriage between Paul and his daughter Irulan."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "irulan",
+   "n": "Princess Irulan",
+   "r": "Imperial princess",
+   "a": 47,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     47,
+     "Is promised to Paul in a political marriage."
+    ],
+    [
+     49,
+     "Meets with the other conspirators who want an Atreides heir on their terms."
+    ],
+    [
+     61,
+     "Chani learns that she has been giving her contraceptives."
+    ],
+    [
+     71,
+     "Asks to help raise Paul’s children."
+    ],
+    [
+     93,
+     "Joins Alia and Duncan in assessing threats to the regency."
+    ],
+    [
+     130,
+     "Travels with Stilgar and Ghanima after they flee."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "scytale",
+   "n": "Scytale",
+   "r": "Tleilaxu Face Dancer",
+   "a": 49,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     49,
+     "Helps organize the conspiracy against Paul."
+    ],
+    [
+     51,
+     "Infiltrates Farok’s household and takes Otheym’s daughter."
+    ],
+    [
+     62,
+     "Approaches Paul in Lichna’s likeness."
+    ],
+    [
+     70,
+     "Offers to restore Chani as a ghola and is killed by Paul."
+    ]
+   ],
+   "main": true,
+   "dead": 70
+  },
+  {
+   "id": "edric",
+   "n": "Edric",
+   "r": "Guild Steersman",
+   "a": 49,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     49,
+     "His prescience conceals the conspirators from Paul’s sight."
+    ],
+    [
+     53,
+     "Presents the ghola Hayt to Paul."
+    ],
+    [
+     56,
+     "Debates Paul’s religious authority at court."
+    ],
+    [
+     71,
+     "Is among the conspirators Alia has had executed."
+    ]
+   ],
+   "main": true,
+   "dead": 71
+  },
+  {
+   "id": "korba",
+   "n": "Korba",
+   "r": "Qizarate official",
+   "a": 56,
+   "x": 1496,
+   "y": -67,
+   "f": [
+    [
+     56,
+     "Receives instructions about people suspected of working in the Imperial gardens."
+    ],
+    [
+     66,
+     "Faces a hearing on his role in the plot against Paul."
+    ],
+    [
+     71,
+     "Alia reports dealing with the plotters who remained after Paul left."
+    ]
+   ]
+  },
+  {
+   "id": "otheym",
+   "n": "Otheym",
+   "r": "Fremen veteran",
+   "a": 62,
+   "x": 124,
+   "y": 1367,
+   "f": [
+    [
+     62,
+     "A messenger in his daughter’s likeness invites Paul to see him."
+    ],
+    [
+     64,
+     "Tells Paul about a plot by Fremen veterans."
+    ],
+    [
+     64,
+     "Entrusts Bijaz to Paul."
+    ]
+   ]
+  },
+  {
+   "id": "bijaz",
+   "n": "Bijaz",
+   "r": "Otheym’s attendant",
+   "a": 64,
+   "x": -40,
+   "y": 1182,
+   "f": [
+    [
+     64,
+     "Is sent with Paul after Otheym discloses a plot."
+    ],
+    [
+     67,
+     "Triggers a command in Hayt on behalf of the Tleilaxu."
+    ],
+    [
+     70,
+     "Offers Paul a bargain involving Chani, and Paul orders Duncan to kill him."
+    ]
+   ],
+   "main": true,
+   "dead": 70
+  },
+  {
+   "id": "leto-ii",
+   "n": "Leto Atreides",
+   "r": "Paul and Chani’s son",
+   "a": 70,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     78,
+     "Warns that a greener Arrakis threatens the worms."
+    ],
+    [
+     124,
+     "Lets sandtrout form a living membrane over his body."
+    ],
+    [
+     136,
+     "Takes the throne and announces a dynastic marriage to Ghanima."
+    ],
+    [
+     137,
+     "His journals are discovered long after his reign."
+    ],
+    [
+     141,
+     "Knows that Siona cannot be seen by prescience."
+    ],
+    [
+     187,
+     "Dies after the fall into the Idaho River, dispersing the sandtrout from his body."
+    ]
+   ],
+   "main": true,
+   "dead": 187,
+   "rs": [
+    [
+     137,
+     "God Emperor Leto II"
+    ]
+   ]
+  },
+  {
+   "id": "ghanima",
+   "n": "Ghanima Atreides",
+   "r": "Paul and Chani’s daughter",
+   "a": 70,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     70,
+     "Is born as Leto’s twin."
+    ],
+    [
+     70,
+     "Paul gives her the name Ghanima."
+    ],
+    [
+     71,
+     "Becomes one of the heirs left behind when Paul walks into the desert."
+    ],
+    [
+     74,
+     "Discusses how she and Leto deal with ancestral memories."
+    ],
+    [
+     99,
+     "Survives the tiger attack and parts ways with Leto."
+    ],
+    [
+     99,
+     "Makes herself believe the account of Leto’s death she intends to give."
+    ],
+    [
+     135,
+     "Tells Farad’n what Leto’s transformation will mean."
+    ],
+    [
+     136,
+     "Is to marry Leto and have children fathered by Farad’n."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "faradn",
+   "n": "Farad’n Corrino",
+   "r": "Corrino prince",
+   "a": 81,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     81,
+     "Is the prince Wensicia wants to put on the throne."
+    ],
+    [
+     86,
+     "Asks the Preacher to interpret his dream."
+    ],
+    [
+     98,
+     "Rejects his mother’s direction of his affairs."
+    ],
+    [
+     110,
+     "Begins learning Bene Gesserit disciplines from Jessica."
+    ],
+    [
+     120,
+     "Completes Jessica’s training."
+    ],
+    [
+     136,
+     "Accepts the name Harq al-Ada and is to father Ghanima’s children."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     136,
+     "Harq al-Ada"
+    ]
+   ]
+  },
+  {
+   "id": "wensicia",
+   "n": "Princess Wensicia",
+   "r": "Corrino princess",
+   "a": 81,
+   "x": -5,
+   "y": -493,
+   "f": [
+    [
+     81,
+     "Plans to remove the Atreides twins and advance Farad’n’s claim."
+    ],
+    [
+     98,
+     "Tells Farad’n about the scheme against the twins."
+    ],
+    [
+     102,
+     "Jessica identifies her as the person behind the attempt."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tyekanik",
+   "n": "Tyekanik",
+   "r": "Corrino Sardaukar officer",
+   "a": 81,
+   "x": 1581,
+   "y": 815,
+   "f": [
+    [
+     81,
+     "Discusses the tigers and Farad’n’s prospects with Wensicia."
+    ],
+    [
+     86,
+     "Brings the Preacher to meet Farad’n."
+    ],
+    [
+     100,
+     "Discusses Duncan’s offer to deliver Jessica."
+    ],
+    [
+     120,
+     "Finds that Jessica has finished Farad’n’s training."
+    ]
+   ]
+  },
+  {
+   "id": "javid",
+   "n": "Javid",
+   "r": "Priest of Muad’Dib",
+   "a": 79,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     79,
+     "Comes under suspicion in Jessica’s inquiries."
+    ],
+    [
+     94,
+     "Asks Jessica to denounce the Preacher."
+    ],
+    [
+     109,
+     "Is revealed to be Namri’s son."
+    ],
+    [
+     127,
+     "Is killed by Duncan before Duncan provokes Stilgar."
+    ]
+   ],
+   "main": true,
+   "dead": 127
+  },
+  {
+   "id": "assan",
+   "n": "Assan Tariq",
+   "r": "Preacher’s guide",
+   "a": 80,
+   "x": 264,
+   "y": -453,
+   "f": [
+    [
+     80,
+     "Guides the blind Preacher in Arrakeen."
+    ],
+    [
+     84,
+     "Is revealed to be Muriz’s son and one of the Cast Out."
+    ],
+    [
+     126,
+     "Travels into the desert with the Preacher and is killed after trying to trap him and Leto."
+    ]
+   ],
+   "dead": 126
+  },
+  {
+   "id": "muriz",
+   "n": "Muriz",
+   "r": "Man of Jacurutu",
+   "a": 84,
+   "x": -646,
+   "y": 761,
+   "f": [
+    [
+     84,
+     "Oversees his son Assan’s initiation among the Cast Out."
+    ],
+    [
+     121,
+     "Meets Leto after he escapes from Jacurutu."
+    ],
+    [
+     122,
+     "Brings Leto into contact with the people at Shuloch."
+    ]
+   ]
+  },
+  {
+   "id": "namri",
+   "n": "Namri",
+   "r": "Leto’s interrogator",
+   "a": 109,
+   "x": 1350,
+   "y": 942,
+   "f": [
+    [
+     109,
+     "Questions Leto while holding him captive at Jacurutu."
+    ],
+    [
+     109,
+     "Is Javid’s father."
+    ],
+    [
+     117,
+     "Reveals that he tampered with Leto’s stillsuit."
+    ],
+    [
+     123,
+     "Is killed after he turns on Gurney."
+    ]
+   ],
+   "dead": 123
+  },
+  {
+   "id": "sabiha",
+   "n": "Sabiha",
+   "r": "Woman at Jacurutu",
+   "a": 115,
+   "x": -788,
+   "y": 410,
+   "f": [
+    [
+     115,
+     "Leto encounters her while he is being given spice."
+    ],
+    [
+     117,
+     "Is present when Leto escapes from confinement."
+    ],
+    [
+     122,
+     "Appears again after Leto reaches Shuloch."
+    ]
+   ]
+  },
+  {
+   "id": "agarves",
+   "n": "Buer Agarves",
+   "r": "Fremen serving Alia",
+   "a": 129,
+   "x": 1053,
+   "y": -488,
+   "f": [
+    [
+     129,
+     "Tells Alia that Duncan and Javid are dead."
+    ],
+    [
+     132,
+     "Offers terms to Stilgar on Alia’s instructions."
+    ],
+    [
+     134,
+     "Is killed by Stilgar after Alia’s forces locate the fugitives."
+    ]
+   ],
+   "dead": 134
+  },
+  {
+   "id": "hadi",
+   "n": "Hadi Benotto",
+   "r": "Archaeologist",
+   "a": 137,
+   "x": -578,
+   "y": 533,
+   "f": [
+    [
+     137,
+     "Announces the discovery of Leto’s journals and recordings at Dar-es-Balat."
+    ],
+    [
+     188,
+     "Is descended from Siona and Duncan."
+    ],
+    [
+     188,
+     "Argues that the records support Leto’s account of his legacy."
+    ]
+   ]
+  },
+  {
+   "id": "siona",
+   "n": "Siona Atreides",
+   "r": "Rebel organizer",
+   "a": 138,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     138,
+     "Steals records from the Citadel and survives the pursuit."
+    ],
+    [
+     141,
+     "Leto says that he cannot detect her with prescience."
+    ],
+    [
+     160,
+     "Meets Duncan and regrets hurting him by showing him his predecessor’s family."
+    ],
+    [
+     178,
+     "Experiences the Golden Path in a spice trance."
+    ],
+    [
+     183,
+     "Plans to kill Leto with Duncan’s help."
+    ],
+    [
+     187,
+     "Orders Nayla to destroy the bridge."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "duncan-previous",
+   "n": "Duncan Idaho",
+   "r": "Leto’s guard commander",
+   "a": 139,
+   "x": 1186,
+   "y": -280,
+   "f": [
+    [
+     139,
+     "Is a ghola in Leto’s service."
+    ],
+    [
+     139,
+     "Tries to kill Leto after arguing with him about the rebellion."
+    ],
+    [
+     139,
+     "Is killed by Leto."
+    ]
+   ],
+   "dead": 139
+  },
+  {
+   "id": "nayla",
+   "n": "Nayla",
+   "r": "Member of Siona’s circle",
+   "a": 140,
+   "x": 525,
+   "y": 1348,
+   "f": [
+    [
+     140,
+     "Secretly reports to Leto about Siona."
+    ],
+    [
+     147,
+     "Is ordered to obey Siona even when her commands appear to contradict Leto’s interests."
+    ],
+    [
+     185,
+     "Helps Siona and Duncan prepare to intercept the wedding party."
+    ],
+    [
+     187,
+     "Destroys the bridge and is killed by Duncan."
+    ]
+   ],
+   "main": true,
+   "dead": 187
+  },
+  {
+   "id": "moneo",
+   "n": "Moneo Atreides",
+   "r": "Leto’s majordomo",
+   "a": 141,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     141,
+     "Is Siona’s father and serves Leto at the Citadel."
+    ],
+    [
+     145,
+     "Fears the consequences of the test Leto intends for Siona."
+    ],
+    [
+     150,
+     "Remembers having rebelled against Leto himself."
+    ],
+    [
+     179,
+     "Sends Siona and Duncan to Tuono."
+    ],
+    [
+     187,
+     "Falls to his death when the bridge collapses."
+    ]
+   ],
+   "main": true,
+   "dead": 187
+  },
+  {
+   "id": "duncan-god-emperor",
+   "n": "Duncan Idaho",
+   "r": "Newly awakened ghola",
+   "a": 142,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     142,
+     "Wakes with the memories of the original Duncan but without knowledge of his intervening lives."
+    ],
+    [
+     148,
+     "Meets Leto after his revival."
+    ],
+    [
+     160,
+     "Is confronted with a family belonging to his predecessor."
+    ],
+    [
+     161,
+     "Takes part in Siaynoq and is disturbed by it."
+    ],
+    [
+     172,
+     "Spends time with Hwi, who confirms that she will marry Leto."
+    ],
+    [
+     185,
+     "Decides to support Siona against Leto."
+    ],
+    [
+     187,
+     "Kills Nayla and hears Leto’s final instructions."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "hwi",
+   "n": "Hwi Noree",
+   "r": "Ixian ambassador candidate",
+   "a": 144,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     144,
+     "Is interviewed by Ixian inquisitors about what she thinks of Leto."
+    ],
+    [
+     156,
+     "Meets Leto as the new ambassador from Ix."
+    ],
+    [
+     165,
+     "Agrees to marry Leto after hearing what he expects to follow his death."
+    ],
+    [
+     166,
+     "Tells Anteac what she remembers of her upbringing."
+    ],
+    [
+     172,
+     "Chooses Leto after spending time with Duncan."
+    ],
+    [
+     187,
+     "Dies in the fall from the bridge."
+    ]
+   ],
+   "main": true,
+   "dead": 187
+  },
+  {
+   "id": "malky",
+   "n": "Malky",
+   "r": "Former Ixian ambassador",
+   "a": 144,
+   "x": 790,
+   "y": 1423,
+   "f": [
+    [
+     144,
+     "Hwi describes him to the inquisitors as her uncle and a former ambassador."
+    ],
+    [
+     156,
+     "Leto suspects his connection to Hwi goes beyond what she was told."
+    ],
+    [
+     182,
+     "Is captured and questioned by Leto about Hwi and the Ixian project."
+    ]
+   ]
+  },
+  {
+   "id": "chenoeh",
+   "n": "Sister Chenoeh",
+   "r": "Bene Gesserit observer",
+   "a": 146,
+   "x": 1438,
+   "y": -308,
+   "f": [
+    [
+     146,
+     "Her visit to Arrakis figures in a report on Leto’s reign."
+    ],
+    [
+     153,
+     "Her papers preserve Leto’s account of his and Ghanima’s inherited memories."
+    ],
+    [
+     153,
+     "The papers are described as having been discovered after her death."
+    ]
+   ],
+   "dead": 153
+  },
+  {
+   "id": "anteac",
+   "n": "Reverend Mother Anteac",
+   "r": "Bene Gesserit envoy",
+   "a": 151,
+   "x": -289,
+   "y": -247,
+   "f": [
+    [
+     151,
+     "Warns the Fish Speakers of an attack along with Luyseyal."
+    ],
+    [
+     158,
+     "Discusses an Ixian invention with Leto."
+    ],
+    [
+     166,
+     "Receives Hwi’s account of her early life."
+    ]
+   ]
+  },
+  {
+   "id": "luyseyal",
+   "n": "Reverend Mother Luyseyal",
+   "r": "Bene Gesserit envoy",
+   "a": 151,
+   "x": -545,
+   "y": -149,
+   "f": [
+    [
+     151,
+     "Arrives in Onn with Anteac and worries about the delayed audience."
+    ],
+    [
+     151,
+     "Joins Anteac in reporting a possible attack."
+    ],
+    [
+     158,
+     "Discusses Ixian technology with Leto at the False Sietch."
+    ]
+   ]
+  },
+  {
+   "id": "duncan-heretics",
+   "n": "Duncan Idaho",
+   "r": "Ghola at Gammu Keep",
+   "a": 189,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     189,
+     "Is being raised for a Bene Gesserit project on Gammu."
+    ],
+    [
+     191,
+     "Wants to recover the memories of his original life."
+    ],
+    [
+     212,
+     "Recovers his memories after Teg provokes him in the no-globe."
+    ],
+    [
+     230,
+     "Recovers memories of earlier ghola lives and discovers abilities modeled on those of the Honored Matres."
+    ],
+    [
+     235,
+     "Is confined to the no-ship on Chapterhouse with Murbella."
+    ],
+    [
+     256,
+     "Sees a vision of two elderly strangers."
+    ],
+    [
+     267,
+     "Helps the Sisterhood restore the young Teg’s memories."
+    ],
+    [
+     281,
+     "Leaves Chapterhouse aboard the no-ship with Sheeana."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "schwangyu",
+   "n": "Reverend Mother Schwangyu",
+   "r": "Gammu Keep administrator",
+   "a": 189,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     189,
+     "Oversees the Duncan project at the Keep but doubts it should proceed."
+    ],
+    [
+     206,
+     "Goes to inspect the attack scene before Teg flees with Duncan."
+    ],
+    [
+     207,
+     "Taraza recounts what she disclosed before her death."
+    ]
+   ],
+   "dead": 207
+  },
+  {
+   "id": "lucilla",
+   "n": "Reverend Mother Lucilla",
+   "r": "Bene Gesserit imprinter",
+   "a": 189,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     189,
+     "Joins the ghola project on Gammu under Taraza’s orders."
+    ],
+    [
+     206,
+     "Helps defend Duncan against a Face Dancer."
+    ],
+    [
+     217,
+     "Tells Duncan what she was assigned to do to him."
+    ],
+    [
+     229,
+     "Encounters Murbella in the compromised safe house."
+    ],
+    [
+     241,
+     "Carries memories from Lampadas to Gammu."
+    ],
+    [
+     247,
+     "Is interrogated by Dama."
+    ],
+    [
+     253,
+     "Is killed by Dama in captivity."
+    ]
+   ],
+   "main": true,
+   "dead": 253
+  },
+  {
+   "id": "sheeana",
+   "n": "Sheeana Brugh",
+   "r": "Girl on Rakis",
+   "a": 189,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     189,
+     "Is reported to have an unusual power over sandworms."
+    ],
+    [
+     194,
+     "Survives an encounter with a worm in front of priests."
+    ],
+    [
+     199,
+     "Stops the priesthood from sacrificing people to the worms."
+    ],
+    [
+     205,
+     "Begins training with Odrade."
+    ],
+    [
+     234,
+     "Leaves Rakis with Odrade and a worm."
+    ],
+    [
+     263,
+     "Admits to working with Duncan in secret."
+    ],
+    [
+     267,
+     "Helps awaken the young Teg’s original memories."
+    ],
+    [
+     281,
+     "Leaves Chapterhouse on the no-ship."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "taraza",
+   "n": "Alma Mavis Taraza",
+   "r": "Bene Gesserit Mother Superior",
+   "a": 189,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     189,
+     "Sponsors the Duncan ghola project."
+    ],
+    [
+     190,
+     "Sends Odrade on a mission to Rakis."
+    ],
+    [
+     192,
+     "Brings Teg out of retirement to train Duncan."
+    ],
+    [
+     207,
+     "Pressures Waff into negotiations."
+    ],
+    [
+     232,
+     "Transfers memories to Odrade after being fatally wounded."
+    ],
+    [
+     235,
+     "Odrade learns that Taraza drew the Matres into destroying Rakis."
+    ]
+   ],
+   "main": true,
+   "dead": 232
+  },
+  {
+   "id": "odrade",
+   "n": "Darwi Odrade",
+   "r": "Bene Gesserit Reverend Mother",
+   "a": 190,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     190,
+     "Receives a mission to Rakis from Taraza."
+    ],
+    [
+     202,
+     "Tells Miles Teg she is his daughter."
+    ],
+    [
+     205,
+     "Takes Sheeana under her instruction."
+    ],
+    [
+     218,
+     "Finds Leto’s message in a hidden spice store."
+    ],
+    [
+     235,
+     "Understands Taraza’s plan and takes charge on Chapterhouse."
+    ],
+    [
+     272,
+     "Explains the plan to strike Junction at the Convocation."
+    ],
+    [
+     276,
+     "Witnesses Logno take control from Dama."
+    ],
+    [
+     279,
+     "Is killed during the fighting on Junction."
+    ]
+   ],
+   "main": true,
+   "dead": 279
+  },
+  {
+   "id": "teg",
+   "n": "Miles Teg",
+   "r": "Retired Bene Gesserit Bashar",
+   "a": 191,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     191,
+     "Trains Duncan at the Gammu Keep."
+    ],
+    [
+     192,
+     "In the account of his recruitment he declines to take back his former rank."
+    ],
+    [
+     202,
+     "Learns that Odrade is his daughter."
+    ],
+    [
+     212,
+     "Restores Duncan’s original memories."
+    ],
+    [
+     223,
+     "Develops new abilities during interrogation by a T-probe."
+    ],
+    [
+     233,
+     "Rallies soldiers from his former command."
+    ],
+    [
+     234,
+     "Stays on Rakis to cover the no-ship’s departure."
+    ],
+    [
+     235,
+     "Is reported dead after the destruction of Rakis."
+    ]
+   ],
+   "main": true,
+   "dead": 235
+  },
+  {
+   "id": "patrin",
+   "n": "Patrin",
+   "r": "Teg’s aide on Gammu",
+   "a": 191,
+   "x": 1596,
+   "y": 468,
+   "f": [
+    [
+     191,
+     "Is trusted by the young Duncan at the Keep."
+    ],
+    [
+     209,
+     "Prepares the route into the forest and draws pursuers away."
+    ],
+    [
+     212,
+     "The no-globe shelter is revealed to have been his childhood refuge."
+    ]
+   ]
+  },
+  {
+   "id": "waff",
+   "n": "Tylwyth Waff",
+   "r": "Tleilaxu Master of Masters",
+   "a": 193,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     193,
+     "Leads the secret council at Bandalong."
+    ],
+    [
+     196,
+     "Meets an Honored Matre aboard an Ixian no-ship."
+    ],
+    [
+     210,
+     "Agrees in principle to an alliance with the Bene Gesserit."
+    ],
+    [
+     220,
+     "Receives further assurances from Odrade."
+    ],
+    [
+     235,
+     "Is reported dead after the destruction of Rakis."
+    ]
+   ],
+   "main": true,
+   "dead": 235
+  },
+  {
+   "id": "tuek",
+   "n": "Hedley Tuek",
+   "r": "Rakian high priest",
+   "a": 197,
+   "x": -380,
+   "y": 1028,
+   "f": [
+    [
+     197,
+     "Grants Sheeana protection and privileges with the priesthood."
+    ],
+    [
+     203,
+     "Helps Sheeana reach safety during an attack."
+    ],
+    [
+     222,
+     "Odrade reports that a Face Dancer copy has taken his place."
+    ]
+   ]
+  },
+  {
+   "id": "burzmali",
+   "n": "Burzmali",
+   "r": "Bene Gesserit Supreme Bashar",
+   "a": 211,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     211,
+     "Is sent to Gammu to look for Teg."
+    ],
+    [
+     221,
+     "Arranges passage into Ysai under false identities."
+    ],
+    [
+     229,
+     "Accompanies Lucilla to the compromised safe house."
+    ],
+    [
+     234,
+     "Leaves Gammu with the people Teg rescues."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bellonda",
+   "n": "Reverend Mother Bellonda",
+   "r": "Bene Gesserit councillor",
+   "a": 222,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     222,
+     "Challenges Odrade’s terms with the Tleilaxu."
+    ],
+    [
+     243,
+     "Helps decide who might escape if Chapterhouse is attacked."
+    ],
+    [
+     262,
+     "Confronts Duncan about his place in the Sisterhood’s plans."
+    ],
+    [
+     274,
+     "Shares command of Chapterhouse while Odrade is on Junction."
+    ],
+    [
+     282,
+     "Tells Murbella that Duncan’s ship has gone."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "murbella",
+   "n": "Murbella",
+   "r": "Honored Matre",
+   "a": 229,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     229,
+     "Encounters Lucilla and Burzmali at a compromised safe house."
+    ],
+    [
+     230,
+     "Becomes bound to Duncan after her effort to control him works both ways."
+    ],
+    [
+     234,
+     "Is taken into Bene Gesserit custody."
+    ],
+    [
+     235,
+     "Is carrying Duncan’s child."
+    ],
+    [
+     270,
+     "Survives the Spice Agony and becomes a Reverend Mother."
+    ],
+    [
+     279,
+     "Kills Logno and takes her position."
+    ],
+    [
+     280,
+     "Returns as leader of both orders."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     280,
+     "Mother Superior and Great Honored Matre"
+    ]
+   ]
+  },
+  {
+   "id": "teg-chapterhouse",
+   "n": "Miles Teg",
+   "r": "Bene Gesserit ghola child",
+   "a": 236,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     236,
+     "Is born from the Sisterhood’s first axolotl tank."
+    ],
+    [
+     238,
+     "Shows traces of the first Teg’s memories while touring Chapterhouse."
+    ],
+    [
+     255,
+     "Discusses the coming ordeal of memory restoration with Duncan."
+    ],
+    [
+     267,
+     "Recovers his earlier memories with Sheeana’s help."
+    ],
+    [
+     272,
+     "Explains his part in the planned strike on Junction."
+    ],
+    [
+     275,
+     "Uses his ability to see no-ships during the attack on Gammu."
+    ],
+    [
+     277,
+     "Directs the attack on the Citadel of Junction."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     267,
+     "Bashar Teg"
+    ]
+   ]
+  },
+  {
+   "id": "dama",
+   "n": "Dama",
+   "r": "Great Honored Matre",
+   "a": 237,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     237,
+     "Questions and kills Reverend Mother Sabanda."
+    ],
+    [
+     239,
+     "Presses Logno about replacing the weapons the Matres rely on."
+    ],
+    [
+     247,
+     "Questions Lucilla about Leto and the Scattering."
+    ],
+    [
+     253,
+     "Kills Lucilla in captivity."
+    ],
+    [
+     276,
+     "Is poisoned by Logno during her meeting with Odrade."
+    ]
+   ],
+   "main": true,
+   "dead": 276
+  },
+  {
+   "id": "logno",
+   "n": "Logno",
+   "r": "Honored Matre lieutenant",
+   "a": 239,
+   "x": 641,
+   "y": -533,
+   "f": [
+    [
+     239,
+     "Reports to Dama about Ix and the weapons of the Honored Matres."
+    ],
+    [
+     261,
+     "Works with Dama at the new center on Junction."
+    ],
+    [
+     276,
+     "Kills Dama and takes her position."
+    ],
+    [
+     279,
+     "Is killed by Murbella."
+    ]
+   ],
+   "main": true,
+   "dead": 279
+  },
+  {
+   "id": "rabbi",
+   "n": "The Rabbi",
+   "r": "Jewish community leader",
+   "a": 241,
+   "x": 1133,
+   "y": 1220,
+   "f": [
+    [
+     241,
+     "His community shelters Lucilla on Gammu."
+    ],
+    [
+     258,
+     "Hides with Rebecca beneath an ash pit."
+    ],
+    [
+     273,
+     "Questions what Rebecca’s contact with Lucilla means for the community."
+    ],
+    [
+     275,
+     "Asks for asylum during the assault on Gammu."
+    ]
+   ]
+  },
+  {
+   "id": "rebecca",
+   "n": "Rebecca",
+   "r": "Secret Jewish Reverend Mother",
+   "a": 244,
+   "x": -390,
+   "y": 802,
+   "f": [
+    [
+     244,
+     "Keeps her past and abilities from Dama while being interrogated."
+    ],
+    [
+     258,
+     "Hides from the Matres with the Rabbi."
+    ],
+    [
+     273,
+     "Carries the memories received from Lucilla."
+    ],
+    [
+     275,
+     "Discloses what she carries when meeting Teg."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "scytale-master",
+   "n": "Scytale",
+   "r": "Tleilaxu Master in custody",
+   "a": 246,
+   "x": 1705,
+   "y": 247,
+   "f": [
+    [
+     246,
+     "Carries genetic samples inside a capsule hidden in his body."
+    ],
+    [
+     251,
+     "Studies the no-ship and considers how the Sisterhood’s plans affect him."
+    ],
+    [
+     265,
+     "Negotiates with Odrade for companions and other concessions."
+    ],
+    [
+     280,
+     "Remains aboard the no-ship before its departure."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tamalane",
+   "n": "Reverend Mother Tamalane",
+   "r": "Bene Gesserit councillor",
+   "a": 236,
+   "x": 831,
+   "y": -373,
+   "f": [
+    [
+     236,
+     "Serves on Odrade’s council on Chapterhouse."
+    ],
+    [
+     260,
+     "Accompanies Odrade into the growing desert."
+    ],
+    [
+     274,
+     "Joins Odrade’s delegation to Junction."
+    ],
+    [
+     277,
+     "Logno says Odrade’s companions have been killed."
+    ]
+   ],
+   "main": true,
+   "dead": 277
+  },
+  {
+   "id": "streggi",
+   "n": "Streggi",
+   "r": "Assistant to Odrade",
+   "a": 250,
+   "x": 865,
+   "y": 1212,
+   "f": [
+    [
+     250,
+     "Reports on Murbella’s recovery and return to lessons."
+    ],
+    [
+     260,
+     "Travels into the desert with Odrade and Tamalane."
+    ],
+    [
+     267,
+     "Brings the young Miles Teg to have his memories restored."
+    ],
+    [
+     275,
+     "Accompanies Teg during the attack on Gammu."
+    ]
+   ]
+  },
+  {
+   "id": "dortujla",
+   "n": "Reverend Mother Dortujla",
+   "r": "Bene Gesserit emissary",
+   "a": 252,
+   "x": -283,
+   "y": 1254,
+   "f": [
+    [
+     252,
+     "Reports contact with Futars and Handlers on Buzzell."
+    ],
+    [
+     268,
+     "Returns after captivity and reports the deaths of the Sisters with her."
+    ],
+    [
+     274,
+     "Joins Odrade’s delegation to Junction."
+    ],
+    [
+     277,
+     "Logno says Odrade’s companions have been killed."
+    ]
+   ],
+   "main": true,
+   "dead": 277
+  },
+  {
+   "id": "daniel",
+   "n": "Daniel",
+   "r": "Man in Duncan’s vision",
+   "a": 283,
+   "x": 387,
+   "y": -643,
+   "f": [
+    [
+     283,
+     "Is identified as one of the people Duncan saw in his visions."
+    ],
+    [
+     283,
+     "Discusses how the fugitives escaped their reach."
+    ],
+    [
+     283,
+     "Is a Face Dancer who has outgrown the limits imposed by his makers."
+    ]
+   ]
+  },
+  {
+   "id": "marty",
+   "n": "Marty",
+   "r": "Woman in Duncan’s vision",
+   "a": 283,
+   "x": 1409,
+   "y": 1153,
+   "f": [
+    [
+     283,
+     "Is identified as the woman Duncan saw beside Daniel."
+    ],
+    [
+     283,
+     "Reflects on why she could not steer the no-ship as intended."
+    ],
+    [
+     283,
+     "Is a Face Dancer who has outgrown the limits imposed by her makers."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "paul",
+   "jessica",
+   0
+  ],
+  [
+   "paul",
+   "mohiam",
+   0
+  ],
+  [
+   "jessica",
+   "mohiam",
+   0
+  ],
+  [
+   "paul",
+   "leto",
+   0
+  ],
+  [
+   "jessica",
+   "leto",
+   0
+  ],
+  [
+   "baron",
+   "feyd",
+   1
+  ],
+  [
+   "baron",
+   "piter",
+   1
+  ],
+  [
+   "piter",
+   "feyd",
+   1
+  ],
+  [
+   "piter",
+   "yueh",
+   1
+  ],
+  [
+   "baron",
+   "yueh",
+   1
+  ],
+  [
+   "paul",
+   "hawat",
+   3
+  ],
+  [
+   "paul",
+   "gurney",
+   3
+  ],
+  [
+   "paul",
+   "yueh",
+   4
+  ],
+  [
+   "jessica",
+   "mapes",
+   6
+  ],
+  [
+   "jessica",
+   "yueh",
+   7
+  ],
+  [
+   "paul",
+   "mapes",
+   8
+  ],
+  [
+   "jessica",
+   "margot",
+   9
+  ],
+  [
+   "leto",
+   "gurney",
+   10
+  ],
+  [
+   "leto",
+   "hawat",
+   11
+  ],
+  [
+   "leto",
+   "duncan",
+   11
+  ],
+  [
+   "leto",
+   "stilgar",
+   11
+  ],
+  [
+   "duncan",
+   "stilgar",
+   11
+  ],
+  [
+   "jessica",
+   "hawat",
+   12
+  ],
+  [
+   "leto",
+   "kynes",
+   14
+  ],
+  [
+   "paul",
+   "kynes",
+   14
+  ],
+  [
+   "jessica",
+   "kynes",
+   15
+  ],
+  [
+   "jessica",
+   "duncan",
+   16
+  ],
+  [
+   "leto",
+   "yueh",
+   17
+  ],
+  [
+   "leto",
+   "mapes",
+   17
+  ],
+  [
+   "jessica",
+   "piter",
+   18
+  ],
+  [
+   "paul",
+   "piter",
+   18
+  ],
+  [
+   "leto",
+   "baron",
+   20
+  ],
+  [
+   "leto",
+   "piter",
+   20
+  ],
+  [
+   "baron",
+   "jessica",
+   21
+  ],
+  [
+   "baron",
+   "paul",
+   21
+  ],
+  [
+   "paul",
+   "duncan",
+   24
+  ],
+  [
+   "duncan",
+   "kynes",
+   24
+  ],
+  [
+   "baron",
+   "hawat",
+   25
+  ],
+  [
+   "baron",
+   "rabban",
+   25
+  ],
+  [
+   "paul",
+   "stilgar",
+   30
+  ],
+  [
+   "jessica",
+   "stilgar",
+   30
+  ],
+  [
+   "paul",
+   "chani",
+   30
+  ],
+  [
+   "stilgar",
+   "chani",
+   30
+  ],
+  [
+   "stilgar",
+   "jamis",
+   30
+  ],
+  [
+   "paul",
+   "jamis",
+   32
+  ],
+  [
+   "chani",
+   "jamis",
+   32
+  ],
+  [
+   "feyd",
+   "margot",
+   34
+  ],
+  [
+   "baron",
+   "margot",
+   34
+  ],
+  [
+   "paul",
+   "harah",
+   35
+  ],
+  [
+   "harah",
+   "jamis",
+   35
+  ],
+  [
+   "jessica",
+   "chani",
+   36
+  ],
+  [
+   "hawat",
+   "feyd",
+   37
+  ],
+  [
+   "hawat",
+   "rabban",
+   38
+  ],
+  [
+   "jessica",
+   "alia",
+   40
+  ],
+  [
+   "paul",
+   "alia",
+   40
+  ],
+  [
+   "harah",
+   "alia",
+   40
+  ],
+  [
+   "jessica",
+   "harah",
+   40
+  ],
+  [
+   "gurney",
+   "jessica",
+   43
+  ],
+  [
+   "gurney",
+   "stilgar",
+   43
+  ],
+  [
+   "shaddam",
+   "alia",
+   46
+  ],
+  [
+   "shaddam",
+   "baron",
+   46
+  ],
+  [
+   "mohiam",
+   "shaddam",
+   46
+  ],
+  [
+   "alia",
+   "baron",
+   46
+  ],
+  [
+   "paul",
+   "feyd",
+   47
+  ],
+  [
+   "paul",
+   "shaddam",
+   47
+  ],
+  [
+   "paul",
+   "irulan",
+   47
+  ],
+  [
+   "shaddam",
+   "irulan",
+   47
+  ],
+  [
+   "irulan",
+   "chani",
+   47
+  ],
+  [
+   "scytale",
+   "irulan",
+   49
+  ],
+  [
+   "scytale",
+   "mohiam",
+   49
+  ],
+  [
+   "scytale",
+   "edric",
+   49
+  ],
+  [
+   "edric",
+   "irulan",
+   49
+  ],
+  [
+   "edric",
+   "mohiam",
+   49
+  ],
+  [
+   "mohiam",
+   "irulan",
+   49
+  ],
+  [
+   "hayt",
+   "duncan",
+   49
+  ],
+  [
+   "scytale",
+   "hayt",
+   49
+  ],
+  [
+   "alia",
+   "irulan",
+   52
+  ],
+  [
+   "edric",
+   "hayt",
+   53
+  ],
+  [
+   "paul",
+   "edric",
+   53
+  ],
+  [
+   "paul",
+   "hayt",
+   53
+  ],
+  [
+   "alia",
+   "hayt",
+   53
+  ],
+  [
+   "alia",
+   "stilgar",
+   55
+  ],
+  [
+   "paul",
+   "korba",
+   56
+  ],
+  [
+   "paul",
+   "scytale",
+   62
+  ],
+  [
+   "paul",
+   "otheym",
+   62
+  ],
+  [
+   "paul",
+   "bijaz",
+   64
+  ],
+  [
+   "otheym",
+   "bijaz",
+   64
+  ],
+  [
+   "alia",
+   "korba",
+   66
+  ],
+  [
+   "hayt",
+   "bijaz",
+   67
+  ],
+  [
+   "hayt",
+   "chani",
+   69
+  ],
+  [
+   "paul",
+   "leto-ii",
+   70
+  ],
+  [
+   "paul",
+   "ghanima",
+   70
+  ],
+  [
+   "leto-ii",
+   "ghanima",
+   70
+  ],
+  [
+   "chani",
+   "leto-ii",
+   70
+  ],
+  [
+   "chani",
+   "ghanima",
+   70
+  ],
+  [
+   "scytale",
+   "chani",
+   70
+  ],
+  [
+   "alia",
+   "ghanima",
+   71
+  ],
+  [
+   "alia",
+   "leto-ii",
+   71
+  ],
+  [
+   "hayt",
+   "stilgar",
+   71
+  ],
+  [
+   "javid",
+   "jessica",
+   79
+  ],
+  [
+   "wensicia",
+   "faradn",
+   81
+  ],
+  [
+   "wensicia",
+   "tyekanik",
+   81
+  ],
+  [
+   "faradn",
+   "tyekanik",
+   81
+  ],
+  [
+   "alia",
+   "javid",
+   83
+  ],
+  [
+   "muriz",
+   "assan",
+   84
+  ],
+  [
+   "baron",
+   "leto-ii",
+   85
+  ],
+  [
+   "faradn",
+   "paul",
+   86
+  ],
+  [
+   "hayt",
+   "jessica",
+   97
+  ],
+  [
+   "hayt",
+   "faradn",
+   100
+  ],
+  [
+   "jessica",
+   "faradn",
+   102
+  ],
+  [
+   "leto-ii",
+   "namri",
+   109
+  ],
+  [
+   "namri",
+   "javid",
+   109
+  ],
+  [
+   "leto-ii",
+   "gurney",
+   111
+  ],
+  [
+   "alia",
+   "faradn",
+   112
+  ],
+  [
+   "ghanima",
+   "faradn",
+   112
+  ],
+  [
+   "leto-ii",
+   "sabiha",
+   115
+  ],
+  [
+   "ghanima",
+   "irulan",
+   116
+  ],
+  [
+   "leto-ii",
+   "muriz",
+   121
+  ],
+  [
+   "gurney",
+   "namri",
+   123
+  ],
+  [
+   "paul",
+   "assan",
+   126
+  ],
+  [
+   "leto-ii",
+   "assan",
+   126
+  ],
+  [
+   "hayt",
+   "javid",
+   127
+  ],
+  [
+   "agarves",
+   "alia",
+   129
+  ],
+  [
+   "agarves",
+   "stilgar",
+   129
+  ],
+  [
+   "stilgar",
+   "ghanima",
+   130
+  ],
+  [
+   "stilgar",
+   "irulan",
+   130
+  ],
+  [
+   "hadi",
+   "leto-ii",
+   137
+  ],
+  [
+   "siona",
+   "leto-ii",
+   138
+  ],
+  [
+   "duncan-previous",
+   "leto-ii",
+   139
+  ],
+  [
+   "duncan",
+   "duncan-previous",
+   139
+  ],
+  [
+   "nayla",
+   "siona",
+   140
+  ],
+  [
+   "nayla",
+   "leto-ii",
+   140
+  ],
+  [
+   "moneo",
+   "siona",
+   141
+  ],
+  [
+   "moneo",
+   "leto-ii",
+   141
+  ],
+  [
+   "duncan",
+   "duncan-god-emperor",
+   142
+  ],
+  [
+   "duncan-previous",
+   "duncan-god-emperor",
+   142
+  ],
+  [
+   "hwi",
+   "malky",
+   144
+  ],
+  [
+   "siona",
+   "duncan-god-emperor",
+   145
+  ],
+  [
+   "chenoeh",
+   "leto-ii",
+   146
+  ],
+  [
+   "duncan-god-emperor",
+   "leto-ii",
+   148
+  ],
+  [
+   "duncan-god-emperor",
+   "moneo",
+   149
+  ],
+  [
+   "anteac",
+   "luyseyal",
+   151
+  ],
+  [
+   "leto-ii",
+   "hwi",
+   156
+  ],
+  [
+   "leto-ii",
+   "malky",
+   156
+  ],
+  [
+   "leto-ii",
+   "anteac",
+   158
+  ],
+  [
+   "leto-ii",
+   "luyseyal",
+   158
+  ],
+  [
+   "moneo",
+   "hwi",
+   165
+  ],
+  [
+   "anteac",
+   "hwi",
+   166
+  ],
+  [
+   "duncan-god-emperor",
+   "hwi",
+   169
+  ],
+  [
+   "nayla",
+   "duncan-god-emperor",
+   185
+  ],
+  [
+   "hadi",
+   "siona",
+   188
+  ],
+  [
+   "hadi",
+   "duncan-god-emperor",
+   188
+  ],
+  [
+   "duncan-heretics",
+   "duncan",
+   189
+  ],
+  [
+   "duncan-heretics",
+   "schwangyu",
+   189
+  ],
+  [
+   "duncan-heretics",
+   "taraza",
+   189
+  ],
+  [
+   "duncan-heretics",
+   "lucilla",
+   189
+  ],
+  [
+   "schwangyu",
+   "lucilla",
+   189
+  ],
+  [
+   "schwangyu",
+   "taraza",
+   189
+  ],
+  [
+   "taraza",
+   "lucilla",
+   189
+  ],
+  [
+   "taraza",
+   "odrade",
+   190
+  ],
+  [
+   "teg",
+   "duncan-heretics",
+   191
+  ],
+  [
+   "teg",
+   "patrin",
+   191
+  ],
+  [
+   "teg",
+   "schwangyu",
+   191
+  ],
+  [
+   "duncan-heretics",
+   "patrin",
+   191
+  ],
+  [
+   "teg",
+   "taraza",
+   192
+  ],
+  [
+   "sheeana",
+   "tuek",
+   197
+  ],
+  [
+   "siona",
+   "sheeana",
+   197
+  ],
+  [
+   "teg",
+   "odrade",
+   202
+  ],
+  [
+   "odrade",
+   "lucilla",
+   202
+  ],
+  [
+   "teg",
+   "lucilla",
+   202
+  ],
+  [
+   "odrade",
+   "sheeana",
+   203
+  ],
+  [
+   "odrade",
+   "tuek",
+   203
+  ],
+  [
+   "taraza",
+   "waff",
+   207
+  ],
+  [
+   "lucilla",
+   "patrin",
+   209
+  ],
+  [
+   "odrade",
+   "waff",
+   210
+  ],
+  [
+   "waff",
+   "tuek",
+   210
+  ],
+  [
+   "taraza",
+   "burzmali",
+   211
+  ],
+  [
+   "waff",
+   "sheeana",
+   213
+  ],
+  [
+   "odrade",
+   "leto-ii",
+   218
+  ],
+  [
+   "burzmali",
+   "duncan-heretics",
+   221
+  ],
+  [
+   "burzmali",
+   "lucilla",
+   221
+  ],
+  [
+   "bellonda",
+   "odrade",
+   222
+  ],
+  [
+   "bellonda",
+   "taraza",
+   222
+  ],
+  [
+   "bellonda",
+   "waff",
+   222
+  ],
+  [
+   "taraza",
+   "sheeana",
+   228
+  ],
+  [
+   "murbella",
+   "lucilla",
+   229
+  ],
+  [
+   "murbella",
+   "burzmali",
+   229
+  ],
+  [
+   "murbella",
+   "duncan-heretics",
+   230
+  ],
+  [
+   "duncan-heretics",
+   "duncan-god-emperor",
+   230
+  ],
+  [
+   "teg",
+   "murbella",
+   234
+  ],
+  [
+   "sheeana",
+   "duncan-heretics",
+   234
+  ],
+  [
+   "burzmali",
+   "teg",
+   234
+  ],
+  [
+   "murbella",
+   "odrade",
+   235
+  ],
+  [
+   "duncan-heretics",
+   "odrade",
+   235
+  ],
+  [
+   "teg",
+   "teg-chapterhouse",
+   236
+  ],
+  [
+   "teg-chapterhouse",
+   "odrade",
+   236
+  ],
+  [
+   "odrade",
+   "tamalane",
+   236
+  ],
+  [
+   "bellonda",
+   "tamalane",
+   236
+  ],
+  [
+   "dama",
+   "logno",
+   239
+  ],
+  [
+   "lucilla",
+   "rabbi",
+   241
+  ],
+  [
+   "bellonda",
+   "duncan-heretics",
+   243
+  ],
+  [
+   "bellonda",
+   "murbella",
+   243
+  ],
+  [
+   "rebecca",
+   "dama",
+   244
+  ],
+  [
+   "scytale-master",
+   "duncan-heretics",
+   246
+  ],
+  [
+   "scytale-master",
+   "odrade",
+   246
+  ],
+  [
+   "dama",
+   "lucilla",
+   247
+  ],
+  [
+   "streggi",
+   "odrade",
+   250
+  ],
+  [
+   "streggi",
+   "murbella",
+   250
+  ],
+  [
+   "dortujla",
+   "odrade",
+   252
+  ],
+  [
+   "teg-chapterhouse",
+   "duncan-heretics",
+   254
+  ],
+  [
+   "teg-chapterhouse",
+   "murbella",
+   254
+  ],
+  [
+   "rebecca",
+   "rabbi",
+   258
+  ],
+  [
+   "streggi",
+   "tamalane",
+   260
+  ],
+  [
+   "bellonda",
+   "teg-chapterhouse",
+   262
+  ],
+  [
+   "teg-chapterhouse",
+   "sheeana",
+   267
+  ],
+  [
+   "streggi",
+   "teg-chapterhouse",
+   267
+  ],
+  [
+   "rebecca",
+   "lucilla",
+   273
+  ],
+  [
+   "dortujla",
+   "tamalane",
+   274
+  ],
+  [
+   "rebecca",
+   "teg-chapterhouse",
+   275
+  ],
+  [
+   "rabbi",
+   "teg-chapterhouse",
+   275
+  ],
+  [
+   "dama",
+   "odrade",
+   276
+  ],
+  [
+   "logno",
+   "odrade",
+   276
+  ],
+  [
+   "murbella",
+   "logno",
+   279
+  ],
+  [
+   "bellonda",
+   "sheeana",
+   280
+  ],
+  [
+   "daniel",
+   "marty",
+   283
+  ],
+  [
+   "daniel",
+   "duncan-heretics",
+   283
+  ],
+  [
+   "marty",
+   "duncan-heretics",
+   283
+  ]
+ ],
+ "couples": [
+  [
+   "leto",
+   "jessica",
+   2,
+   20
+  ],
+  [
+   "paul",
+   "chani",
+   36,
+   70
+  ],
+  [
+   "paul",
+   "irulan",
+   47,
+   134
+  ],
+  [
+   "hayt",
+   "alia",
+   73,
+   127
+  ],
+  [
+   "leto-ii",
+   "ghanima",
+   136
+  ],
+  [
+   "leto-ii",
+   "hwi",
+   165,
+   187
+  ],
+  [
+   "duncan-heretics",
+   "murbella",
+   230,
+   281
+  ]
+ ],
+ "kids": [
+  [
+   "leto",
+   "paul",
+   0
+  ],
+  [
+   "jessica",
+   "paul",
+   0
+  ],
+  [
+   "baron",
+   "jessica",
+   21
+  ],
+  [
+   "leto",
+   "alia",
+   40
+  ],
+  [
+   "jessica",
+   "alia",
+   40
+  ],
+  [
+   "shaddam",
+   "irulan",
+   47
+  ],
+  [
+   "paul",
+   "leto-ii",
+   70
+  ],
+  [
+   "paul",
+   "ghanima",
+   70
+  ],
+  [
+   "chani",
+   "leto-ii",
+   70
+  ],
+  [
+   "chani",
+   "ghanima",
+   70
+  ],
+  [
+   "wensicia",
+   "faradn",
+   81
+  ],
+  [
+   "muriz",
+   "assan",
+   84
+  ],
+  [
+   "namri",
+   "javid",
+   109
+  ],
+  [
+   "moneo",
+   "siona",
+   141
+  ],
+  [
+   "teg",
+   "odrade",
+   202
+  ]
+ ]
+}

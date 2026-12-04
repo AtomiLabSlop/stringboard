@@ -1,0 +1,1885 @@
+{
+ "id": "witcherbooks",
+ "title": "The Witcher Saga",
+ "type": "book",
+ "parts": [
+  {
+   "n": "Blood of Elves",
+   "short": "Blood of Elves",
+   "chapters": 7
+  },
+  {
+   "n": "The Time of Contempt",
+   "short": "The Time of Contempt",
+   "chapters": 7
+  },
+  {
+   "n": "Baptism of Fire",
+   "short": "Baptism of Fire",
+   "chapters": 7
+  },
+  {
+   "n": "The Tower of Swallows",
+   "short": "The Tower of Swallows",
+   "chapters": 11
+  },
+  {
+   "n": "The Lady of the Lake",
+   "short": "The Lady of the Lake",
+   "chapters": 12
+  }
+ ],
+ "unit": "Chapter",
+ "partLabel": "Book",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1001,
+   "title": "Chapter 1",
+   "text": "Ciri wakes from a nightmare about the fall of Cintra while traveling with Geralt. Later, Dandelion’s song about them draws questions from a crowd and the attention of Rience, who seizes him before Yennefer intervenes.",
+   "kw": [
+    "Ciri",
+    "Geralt",
+    "Dandelion",
+    "Yennefer",
+    "Rience",
+    "Bleobheris"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "Chapter 2",
+   "text": "Triss comes to Kaer Morhen and sees Ciri go into a trance before she has even joined the witchers. She learns what their training has demanded of Ciri and persuades them to change how they care for her.",
+   "kw": [
+    "Triss",
+    "Ciri",
+    "Geralt",
+    "Vesemir",
+    "Kaer Morhen",
+    "training"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "Chapter 3",
+   "text": "Triss makes contact with Ciri during another trance and sees images connected to Sodden and to Ciri’s nightmares. She urges Geralt to ask Yennefer for help while preparing Ciri for the journey to Ellander.",
+   "kw": [
+    "Triss",
+    "Ciri",
+    "Geralt",
+    "Yennefer",
+    "Sodden",
+    "Elder Blood"
+   ]
+  },
+  {
+   "ch": 1004,
+   "title": "Chapter 4",
+   "text": "Geralt, Ciri and the ill Triss travel with a caravan that includes Yarpen Zigrin. A Scoia’tael attack puts their debate over neutrality to the test and forces Ciri to try to protect Triss herself.",
+   "kw": [
+    "Geralt",
+    "Ciri",
+    "Triss",
+    "Yarpen Zigrin",
+    "Scoia’tael",
+    "caravan"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "Chapter 5",
+   "text": "Geralt takes work aboard a vessel and saves a boy when a monster attacks. In Oxenfurt, Dijkstra and Philippa question Dandelion as Geralt and the medical student Shani become involved in the search for Rience.",
+   "kw": [
+    "Geralt",
+    "Dandelion",
+    "Shani",
+    "Dijkstra",
+    "Philippa",
+    "Oxenfurt"
+   ]
+  },
+  {
+   "ch": 1006,
+   "title": "Chapter 6",
+   "text": "Northern rulers discuss provoking another war while Emhyr hears of their plans. In Oxenfurt, the trail through Myhrman leads Geralt into a fight with Rience’s allies, and Philippa lets Rience get away.",
+   "kw": [
+    "Geralt",
+    "Rience",
+    "Philippa",
+    "Emhyr",
+    "Myhrman",
+    "Oxenfurt"
+   ]
+  },
+  {
+   "ch": 1007,
+   "title": "Chapter 7",
+   "text": "At the Temple of Melitele, Ciri remembers Yennefer’s arrival and the first lessons that taught her to draw on magic. The two grow close while Ciri learns that handling power also requires knowing when to stop.",
+   "kw": [
+    "Ciri",
+    "Yennefer",
+    "Nenneke",
+    "Jarre",
+    "Temple of Melitele",
+    "magic"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "Chapter 1",
+   "text": "Aplegatt carries messages between Northern rulers whose plans depend on secrecy. Geralt asks Codringher and Fenn to investigate Ciri’s pursuers and hears that her descent is tied to a prophecy.",
+   "kw": [
+    "Aplegatt",
+    "Geralt",
+    "Codringher",
+    "Fenn",
+    "Ciri",
+    "Elder Blood"
+   ]
+  },
+  {
+   "ch": 2002,
+   "title": "Chapter 2",
+   "text": "Yennefer takes Ciri to Gors Velen, where she makes arrangements connected to Aretuza. Ciri has a dangerous encounter with a wyvern and slips away toward the place where she hopes to find Geralt.",
+   "kw": [
+    "Yennefer",
+    "Ciri",
+    "Gors Velen",
+    "Aretuza",
+    "wyvern"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "Chapter 3",
+   "text": "At the gathering on Thanedd, Geralt and Yennefer go to a reception attended by mages whose loyalties are hard to read. Vilgefortz tries to enlist Geralt by showing how much he already knows about Ciri.",
+   "kw": [
+    "Geralt",
+    "Yennefer",
+    "Vilgefortz",
+    "Ciri",
+    "Thanedd",
+    "Aretuza"
+   ]
+  },
+  {
+   "ch": 2004,
+   "title": "Chapter 4",
+   "text": "The attempt to arrest mages on Thanedd turns into open fighting when Tissaia removes restrictions on magic. Ciri escapes into Tor Lara after confronting the black-armored knight, and Vilgefortz leaves Geralt badly injured.",
+   "kw": [
+    "Ciri",
+    "Geralt",
+    "Vilgefortz",
+    "Tissaia",
+    "Dijkstra",
+    "Tor Lara"
+   ]
+  },
+  {
+   "ch": 2005,
+   "title": "Chapter 5",
+   "text": "Dandelion visits Geralt as he recovers in Brokilon and reports what has happened since the coup. With Nilfgaard advancing, a girl is presented as Ciri, while Tissaia responds to the collapse of the Brotherhood by taking her own life.",
+   "kw": [
+    "Geralt",
+    "Dandelion",
+    "Brokilon",
+    "Tissaia",
+    "Emhyr",
+    "Ciri"
+   ]
+  },
+  {
+   "ch": 2006,
+   "title": "Chapter 6",
+   "text": "Ciri wakes alone in the Korath Desert and survives with help from a young unicorn. When she draws on fire to heal her companion, the visions that follow make her renounce the power she has been using.",
+   "kw": [
+    "Ciri",
+    "Korath",
+    "unicorn",
+    "fire",
+    "Falka",
+    "magic"
+   ]
+  },
+  {
+   "ch": 2007,
+   "title": "Chapter 7",
+   "text": "Ciri is taken to Glyswen, where Kayleigh is being held. She helps him escape when his companions attack and gives herself the name Falka as she joins the Rats.",
+   "kw": [
+    "Ciri",
+    "Falka",
+    "Kayleigh",
+    "Mistle",
+    "Rats",
+    "Glyswen"
+   ]
+  },
+  {
+   "ch": 3001,
+   "title": "Chapter 1",
+   "text": "In Brokilon, Milva brings information to Geralt as he recovers from his injuries. A report that Ciri is being taken to Emhyr gives him a reason to leave before he is well, while Philippa begins organizing a new group of sorceresses.",
+   "kw": [
+    "Geralt",
+    "Milva",
+    "Dandelion",
+    "Brokilon",
+    "Emhyr",
+    "Philippa"
+   ]
+  },
+  {
+   "ch": 3002,
+   "title": "Chapter 2",
+   "text": "On the road south, the travelers open a coffin seized from soldiers and find Cahir alive inside. Geralt frees him but refuses his company, and the group turns east with Zoltan’s dwarves and the people they are protecting.",
+   "kw": [
+    "Geralt",
+    "Milva",
+    "Cahir",
+    "Zoltan",
+    "refugees",
+    "coffin"
+   ]
+  },
+  {
+   "ch": 3003,
+   "title": "Chapter 3",
+   "text": "Geralt defends a girl in a village hit by disease and looting. At Fen Carn, a stranger named Regis offers the group shelter, and Geralt tells the others about his troubling dreams of Ciri.",
+   "kw": [
+    "Geralt",
+    "Regis",
+    "Zoltan",
+    "Cahir",
+    "Ciri",
+    "Fen Carn"
+   ]
+  },
+  {
+   "ch": 3004,
+   "title": "Chapter 4",
+   "text": "At a refugee camp near the Chotla, Regis stops an ordeal meant to condemn a girl for witchcraft. Soldiers then take Geralt and Dandelion away, and Marshal Vissegerd accuses Geralt of giving Ciri to Nilfgaard.",
+   "kw": [
+    "Regis",
+    "Geralt",
+    "Dandelion",
+    "Vissegerd",
+    "Chotla",
+    "refugees"
+   ]
+  },
+  {
+   "ch": 3005,
+   "title": "Chapter 5",
+   "text": "Regis frees Geralt and Dandelion from the Temerians while Cahir helps Milva recover the horses. After the escape, Geralt has to decide whether he can travel with Cahir and with a man whose abilities point to what he really is.",
+   "kw": [
+    "Geralt",
+    "Regis",
+    "Cahir",
+    "Milva",
+    "Dandelion",
+    "Chotla"
+   ]
+  },
+  {
+   "ch": 3006,
+   "title": "Chapter 6",
+   "text": "Francesca and Ida free Yennefer from the form in which she has been held. At Montecalvo, Yennefer learns what the Lodge wants for Ciri and escapes to Skellige before it can bind her to its plans.",
+   "kw": [
+    "Yennefer",
+    "Francesca",
+    "Ida",
+    "Philippa",
+    "Lodge",
+    "Montecalvo",
+    "Skellige"
+   ]
+  },
+  {
+   "ch": 3007,
+   "title": "Chapter 7",
+   "text": "The company is caught in fighting at the Yaruga crossing, and Milva loses the child she was carrying. Geralt and Cahir help Queen Meve’s troops at the bridge, and Meve knights Geralt for what he did there.",
+   "kw": [
+    "Geralt",
+    "Cahir",
+    "Milva",
+    "Meve",
+    "Yaruga",
+    "bridge"
+   ]
+  },
+  {
+   "ch": 4001,
+   "title": "Chapter 1",
+   "text": "During an ominous autumn, the hermit Vysogota finds Ciri badly wounded near his home. He treats her injuries while she decides how much to tell him about the people seeking her and the friends she has lost.",
+   "kw": [
+    "Ciri",
+    "Vysogota",
+    "Kenna",
+    "Bonhart",
+    "swamp",
+    "equinox"
+   ]
+  },
+  {
+   "ch": 4002,
+   "title": "Chapter 2",
+   "text": "Ciri recounts how Hotspurn brought news of the girl passing herself off as Cintra’s princess and of a bounty hunter waiting in Jealousy. She reaches the Rats too late to prevent Bonhart from killing them and falls into his hands.",
+   "kw": [
+    "Ciri",
+    "Hotspurn",
+    "Kelpie",
+    "Bonhart",
+    "Rats",
+    "Jealousy"
+   ]
+  },
+  {
+   "ch": 4003,
+   "title": "Chapter 3",
+   "text": "Geralt’s companions leave Meve’s forces behind and look for druids who might help them find Ciri. Dandelion’s recollection of the journey sits alongside the competing searches for Ciri by Nilfgaardian officials and their informants.",
+   "kw": [
+    "Geralt",
+    "Dandelion",
+    "Milva",
+    "Cahir",
+    "Regis",
+    "Meve",
+    "druids"
+   ]
+  },
+  {
+   "ch": 4004,
+   "title": "Chapter 4",
+   "text": "Accounts from several witnesses trace what Bonhart did after taking Ciri. She is shown a sword called Zireael and forced to fight for spectators while the people trying to find her piece together reports from Jealousy.",
+   "kw": [
+    "Ciri",
+    "Bonhart",
+    "Kenna",
+    "Skellen",
+    "Zireael",
+    "Claremont"
+   ]
+  },
+  {
+   "ch": 4005,
+   "title": "Chapter 5",
+   "text": "A Nilfgaardian prefect offers Geralt and his companions safe passage if they deal with an ambush being planned for him. Angoulême joins them as an informant, while Geralt’s belief that Ciri is dead puts his trust in Cahir under strain.",
+   "kw": [
+    "Geralt",
+    "Angoulême",
+    "Cahir",
+    "Milva",
+    "Fulko Artevelde",
+    "Nightingale"
+   ]
+  },
+  {
+   "ch": 4006,
+   "title": "Chapter 6",
+   "text": "Angoulême leads Geralt and Cahir toward the people behind the ambush, and the meeting at a mine ends violently. After Geralt tends to Cahir’s wounds, Cahir explains why he took Ciri from Cintra and why he kept following her trail.",
+   "kw": [
+    "Geralt",
+    "Cahir",
+    "Angoulême",
+    "Schirrú",
+    "Rialto",
+    "Regis"
+   ]
+  },
+  {
+   "ch": 4007,
+   "title": "Chapter 7",
+   "text": "Geralt meets the elven sage Avallac’h, who tells him how Ciri’s lineage fits a prophecy. The meeting leaves him with visions of what may come and little confidence that the sage wants the same future for Ciri as he does.",
+   "kw": [
+    "Geralt",
+    "Avallac’h",
+    "Ciri",
+    "Elder Blood",
+    "druids",
+    "prophecy"
+   ]
+  },
+  {
+   "ch": 4008,
+   "title": "Chapter 8",
+   "text": "Dijkstra goes to Kovir to appeal to King Esterad for money and support against Nilfgaard. The king refuses to abandon neutrality publicly, but finds a way to help that leaves his formal position intact.",
+   "kw": [
+    "Dijkstra",
+    "Esterad",
+    "Zuleyka",
+    "Kovir",
+    "Lan Exeter",
+    "war"
+   ]
+  },
+  {
+   "ch": 4009,
+   "title": "Chapter 9",
+   "text": "Yennefer seeks Ciri from Skellige with Crach’s help and approaches the place where Ciri’s parents disappeared. Ciri and Vysogota, meanwhile, look for a way to connect what they know with accounts of the Tower of the Swallow.",
+   "kw": [
+    "Yennefer",
+    "Crach",
+    "Ciri",
+    "Vysogota",
+    "Sedna Abyss",
+    "Tower of the Swallow"
+   ]
+  },
+  {
+   "ch": 4010,
+   "title": "Chapter 10",
+   "text": "Ciri and Kenna recount the confusion that allowed Ciri to get away from her captors and how she was wounded in the escape. As the present catches up with her account, Ciri sets out to find the tower, and Vysogota dies after she leaves.",
+   "kw": [
+    "Ciri",
+    "Kenna",
+    "Vysogota",
+    "Skellen",
+    "Bonhart",
+    "Dun Dare"
+   ]
+  },
+  {
+   "ch": 4011,
+   "title": "Chapter 11",
+   "text": "Bonhart and the other pursuers follow Ciri onto a frozen lake, where she uses her skates and the poor visibility to turn the chase against them. Rience dies on the ice, and Ciri finds the tower and crosses into another world.",
+   "kw": [
+    "Ciri",
+    "Bonhart",
+    "Rience",
+    "Skellen",
+    "Tor Zireael",
+    "ice"
+   ]
+  },
+  {
+   "ch": 5001,
+   "title": "Chapter 1",
+   "text": "Galahad finds Ciri beside a lake in Gwynedd and takes her for the figure from a local legend. She tells him who she is and begins to explain the events that brought her there.",
+   "kw": [
+    "Ciri",
+    "Galahad",
+    "Gwynedd",
+    "lake",
+    "Round Table"
+   ]
+  },
+  {
+   "ch": 5002,
+   "title": "Chapter 2",
+   "text": "The apprentice Condwiramurs reaches Nimue’s island to study accounts of Geralt and Ciri through dreams and images. Their work returns to the gaps in the story while Emhyr sends the girl at his court to Darn Rowan.",
+   "kw": [
+    "Condwiramurs",
+    "Nimue",
+    "Ciri",
+    "Emhyr",
+    "Inis Vitre",
+    "Darn Rowan"
+   ]
+  },
+  {
+   "ch": 5003,
+   "title": "Chapter 3",
+   "text": "Geralt and his companions spend the winter in Toussaint, where Fringilla Vigo tries to keep him occupied on the Lodge’s behalf. He overhears conspirators discussing Yennefer’s imprisonment and finally learns where Vilgefortz is holding her.",
+   "kw": [
+    "Geralt",
+    "Fringilla",
+    "Yennefer",
+    "Stefan Skellen",
+    "Toussaint",
+    "Stygga Castle"
+   ]
+  },
+  {
+   "ch": 5004,
+   "title": "Chapter 4",
+   "text": "Fringilla repeats the location Geralt gave her and the Lodge acts on information he meant to be false. Geralt leaves Toussaint with his companions and rides toward Stygga while Dandelion remains behind.",
+   "kw": [
+    "Fringilla",
+    "Lodge",
+    "Geralt",
+    "Dandelion",
+    "Toussaint",
+    "Stygga Castle"
+   ]
+  },
+  {
+   "ch": 5005,
+   "title": "Chapter 5",
+   "text": "The Aen Elle demand that Ciri have a child with King Auberon before she can go free. After Auberon dies, Ciri turns to the unicorn Ihuarraquax and gets away from Eredin with Kelpie.",
+   "kw": [
+    "Ciri",
+    "Avallac’h",
+    "Auberon",
+    "Eredin",
+    "Ihuarraquax",
+    "Tir ná Lia"
+   ]
+  },
+  {
+   "ch": 5006,
+   "title": "Chapter 6",
+   "text": "Ciri jumps between places and times but cannot yet choose where she lands. In her own world, Jarre leaves the temple to join the infantry and finds out what marching to war demands.",
+   "kw": [
+    "Ciri",
+    "Ihuarraquax",
+    "Jarre",
+    "Ellander",
+    "Temeria",
+    "infantry"
+   ]
+  },
+  {
+   "ch": 5007,
+   "title": "Chapter 7",
+   "text": "Ciri continues moving through worlds that give her no clear route home. At their lake, Nimue and Condwiramurs use their knowledge of the story to help direct her toward Stygga.",
+   "kw": [
+    "Ciri",
+    "Nimue",
+    "Condwiramurs",
+    "Stygga Castle",
+    "lake",
+    "dreams"
+   ]
+  },
+  {
+   "ch": 5008,
+   "title": "Chapter 8",
+   "text": "At Brenna, the Northern armies fight Nilfgaard while healers struggle to keep up with casualties. The defeat of the imperial force and the death of Menno Coehoorn leave the sides facing a different future than they expected.",
+   "kw": [
+    "Menno Coehoorn",
+    "Brenna",
+    "Jarre",
+    "Nilfgaard",
+    "field hospital"
+   ]
+  },
+  {
+   "ch": 5009,
+   "title": "Chapter 9",
+   "text": "At Stygga, Geralt’s company takes heavy losses, Ciri kills Bonhart, and Geralt defeats Vilgefortz. Emhyr arrives and is revealed as Ciri’s father Duny, but leaves without taking her or killing Geralt and Yennefer.",
+   "kw": [
+    "Ciri",
+    "Geralt",
+    "Yennefer",
+    "Bonhart",
+    "Vilgefortz",
+    "Emhyr",
+    "Stygga Castle"
+   ]
+  },
+  {
+   "ch": 5010,
+   "title": "Chapter 10",
+   "text": "The war ends in a settlement, and Emhyr marries the young woman who has been presented as Ciri. Other arrangements prove less durable as Dandelion is banished from Toussaint and Dijkstra has to flee Redania.",
+   "kw": [
+    "Emhyr",
+    "false Ciri",
+    "Dandelion",
+    "Dijkstra",
+    "Peace of Cintra",
+    "Toussaint"
+   ]
+  },
+  {
+   "ch": 5011,
+   "title": "Chapter 11",
+   "text": "Ciri visits the Rats’ graves before she and Yennefer meet the Lodge. Philippa’s plans for Ciri’s marriage meet a demand that she first be allowed to see Geralt in Rivia.",
+   "kw": [
+    "Ciri",
+    "Yennefer",
+    "Philippa",
+    "Geralt",
+    "Rivia",
+    "Lodge"
+   ]
+  },
+  {
+   "ch": 5012,
+   "title": "Chapter 12",
+   "text": "Geralt is grievously wounded while defending people in a pogrom in Rivia, and Yennefer collapses trying to save him. Ciri takes them away across the water, then finishes her account and rides on with Galahad.",
+   "kw": [
+    "Geralt",
+    "Yennefer",
+    "Ciri",
+    "Triss",
+    "Galahad",
+    "Rivia",
+    "Loch Eskalott"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "ciri",
+   "n": "Cirilla of Cintra",
+   "r": "Geralt’s young ward",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Has nightmares about the fall of Cintra."
+    ],
+    [
+     1,
+     "Trains with the witchers at Kaer Morhen."
+    ],
+    [
+     6,
+     "Begins learning magic from Yennefer at the temple."
+    ],
+    [
+     12,
+     "Renounces her power after drawing on fire in the desert."
+    ],
+    [
+     13,
+     "Joins the Rats under the name Falka."
+    ],
+    [
+     31,
+     "Enters the Tower of the Swallow after evading her pursuers."
+    ],
+    [
+     40,
+     "Kills Bonhart at Stygga and learns that Emhyr is her father."
+    ],
+    [
+     43,
+     "Takes Geralt and Yennefer away from Rivia before continuing her own journey."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     13,
+     "Falka"
+    ],
+    [
+     30,
+     "Ciri of Kaer Morhen"
+    ]
+   ]
+  },
+  {
+   "id": "geralt",
+   "n": "Geralt of Rivia",
+   "r": "Witcher",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Travels with Ciri after the fall of Cintra."
+    ],
+    [
+     2,
+     "Agrees to seek Yennefer’s help with Ciri’s trances."
+    ],
+    [
+     10,
+     "Is badly wounded by Vilgefortz at Thanedd."
+    ],
+    [
+     20,
+     "Is knighted by Queen Meve for helping at the bridge."
+    ],
+    [
+     27,
+     "Learns how Avallac’h connects Ciri’s lineage with the prophecy."
+    ],
+    [
+     40,
+     "Defeats Vilgefortz and helps free Yennefer."
+    ],
+    [
+     43,
+     "Is gravely wounded during the pogrom in Rivia."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     20,
+     "Sir Geralt of Rivia"
+    ]
+   ]
+  },
+  {
+   "id": "yennefer",
+   "n": "Yennefer of Vengerberg",
+   "r": "Sorceress",
+   "a": 0,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     0,
+     "Saves Dandelion from Rience and warns him to stop singing about Ciri."
+    ],
+    [
+     6,
+     "Teaches Ciri about magic at the Temple of Melitele."
+    ],
+    [
+     8,
+     "Takes Ciri to Gors Velen."
+    ],
+    [
+     19,
+     "Is released from a jade statuette and breaks away from the Lodge."
+    ],
+    [
+     29,
+     "Searches for Ciri from Skellige and sails toward the Sedna Abyss."
+    ],
+    [
+     34,
+     "Geralt learns she is being held at Stygga."
+    ],
+    [
+     43,
+     "Collapses after attempting to save Geralt in Rivia."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "dandelion",
+   "n": "Dandelion",
+   "r": "Traveling bard",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Sings of Geralt and Ciri and is taken captive by Rience."
+    ],
+    [
+     4,
+     "Is questioned by Dijkstra and Philippa in Oxenfurt."
+    ],
+    [
+     11,
+     "Brings Geralt news of the war and its aftermath."
+    ],
+    [
+     18,
+     "Escapes from the Temerians with Geralt and Regis’s help."
+    ],
+    [
+     23,
+     "Recounts the company’s departure from Meve’s army in his memoir."
+    ],
+    [
+     41,
+     "Is banished from Toussaint."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "rience",
+   "n": "Rience",
+   "r": "Mage searching for Ciri",
+   "a": 0,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     0,
+     "Tries to force Dandelion to reveal where Geralt and Ciri are."
+    ],
+    [
+     5,
+     "Escapes from Geralt after a confrontation in Oxenfurt."
+    ],
+    [
+     30,
+     "Is identified as Vilgefortz’s agent in the hunt for Ciri."
+    ],
+    [
+     31,
+     "Dies on the frozen lake."
+    ]
+   ],
+   "dead": 31
+  },
+  {
+   "id": "triss",
+   "n": "Triss Merigold",
+   "r": "Sorceress visiting Kaer Morhen",
+   "a": 1,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     1,
+     "Persuades the witchers to reconsider the way they train Ciri."
+    ],
+    [
+     2,
+     "Shares one of Ciri’s visions and urges Geralt to seek help."
+    ],
+    [
+     11,
+     "Took the injured Geralt to Brokilon after Thanedd."
+    ],
+    [
+     29,
+     "Visits Skellige looking into Yennefer’s movements."
+    ],
+    [
+     43,
+     "Uses magic to scatter rioters in Rivia."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "vesemir",
+   "n": "Vesemir",
+   "r": "Kaer Morhen witcher",
+   "a": 1,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     1,
+     "Helps oversee Ciri’s training."
+    ],
+    [
+     1,
+     "Agrees to an arrangement that gives Ciri a way to signal she should not train."
+    ],
+    [
+     2,
+     "Tells Triss one of the ways Ciri fell into a trance at the keep."
+    ]
+   ]
+  },
+  {
+   "id": "yarpen",
+   "n": "Yarpen Zigrin",
+   "r": "Dwarven caravan guard",
+   "a": 3,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     3,
+     "Gets permission for Geralt’s group to travel with the caravan."
+    ],
+    [
+     3,
+     "Argues with Geralt about what neutrality means."
+    ],
+    [
+     37,
+     "Is among the dwarven veterans Jarre meets on campaign."
+    ]
+   ]
+  },
+  {
+   "id": "shani",
+   "n": "Shani",
+   "r": "Oxenfurt medical student",
+   "a": 4,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     4,
+     "Meets Dandelion at the Academy."
+    ],
+    [
+     5,
+     "Helps locate Myhrman in the search for Rience."
+    ],
+    [
+     39,
+     "Works in the medical effort at Brenna."
+    ]
+   ]
+  },
+  {
+   "id": "dijkstra",
+   "n": "Sigismund Dijkstra",
+   "r": "Redanian intelligence chief",
+   "a": 4,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     4,
+     "Questions Dandelion about Geralt and Ciri."
+    ],
+    [
+     10,
+     "Takes part in the arrests on Thanedd."
+    ],
+    [
+     28,
+     "Asks Esterad of Kovir for aid against Nilfgaard."
+    ],
+    [
+     41,
+     "Leaves Redania after attempts on his life."
+    ]
+   ],
+   "rs": [
+    [
+     41,
+     "Sigi Reuven"
+    ]
+   ]
+  },
+  {
+   "id": "philippa",
+   "n": "Philippa Eilhart",
+   "r": "Redanian sorceress",
+   "a": 4,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     4,
+     "Questions Dandelion in Oxenfurt."
+    ],
+    [
+     5,
+     "Lets Rience escape during the confrontation with Geralt."
+    ],
+    [
+     10,
+     "Helps organize the arrests on Thanedd."
+    ],
+    [
+     14,
+     "Begins gathering sorceresses into a new organization."
+    ],
+    [
+     19,
+     "Puts forward a plan for Ciri’s marriage."
+    ],
+    [
+     42,
+     "Presses the Lodge’s claims when Ciri comes to Montecalvo."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "emhyr",
+   "n": "Emhyr var Emreis",
+   "r": "Emperor of Nilfgaard",
+   "a": 5,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     5,
+     "Receives intelligence about the Northern rulers’ plans."
+    ],
+    [
+     11,
+     "A girl presented as Ciri is delivered to his court."
+    ],
+    [
+     23,
+     "Presses his intelligence chief for results in the search for Ciri."
+    ],
+    [
+     40,
+     "Is revealed to be Duny, Ciri’s father, and lets her go."
+    ],
+    [
+     41,
+     "Marries the girl who was presented to him as Ciri."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     40,
+     "Duny"
+    ]
+   ]
+  },
+  {
+   "id": "vilgefortz",
+   "n": "Vilgefortz of Roggeveen",
+   "r": "Brotherhood sorcerer",
+   "a": 5,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     5,
+     "Discusses the Northern rulers’ plans with other mages."
+    ],
+    [
+     9,
+     "Tries to recruit Geralt on Thanedd."
+    ],
+    [
+     10,
+     "Defeats Geralt in a fight on the island."
+    ],
+    [
+     34,
+     "Is keeping Yennefer at Stygga Castle."
+    ],
+    [
+     40,
+     "Is killed by Geralt at Stygga."
+    ]
+   ],
+   "main": true,
+   "dead": 40
+  },
+  {
+   "id": "tissaia",
+   "n": "Tissaia de Vries",
+   "r": "Senior Brotherhood sorceress",
+   "a": 5,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     5,
+     "Discusses the prospect of war with other mages."
+    ],
+    [
+     10,
+     "Removes the magical restrictions on Thanedd."
+    ],
+    [
+     11,
+     "Takes her own life after the destruction of the Brotherhood."
+    ]
+   ],
+   "dead": 11
+  },
+  {
+   "id": "nenneke",
+   "n": "Nenneke",
+   "r": "Priestess of Melitele",
+   "a": 5,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     5,
+     "Is at the temple where Ciri is studying."
+    ],
+    [
+     6,
+     "Intervenes when Yennefer’s approach to Ciri causes conflict."
+    ],
+    [
+     31,
+     "Sends novices out to serve as medics."
+    ]
+   ]
+  },
+  {
+   "id": "jarre",
+   "n": "Jarre",
+   "r": "Temple scribe",
+   "a": 6,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     6,
+     "Talks to Ciri at the Temple of Melitele."
+    ],
+    [
+     31,
+     "Wants to be able to fight in the war."
+    ],
+    [
+     37,
+     "Leaves Ellander to serve in the Temerian infantry."
+    ]
+   ]
+  },
+  {
+   "id": "cahir",
+   "n": "Cahir",
+   "r": "Nilfgaardian fugitive",
+   "a": 11,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     11,
+     "Is wanted by Emhyr in connection with the girl delivered to court."
+    ],
+    [
+     15,
+     "Geralt frees him from a coffin carried by soldiers."
+    ],
+    [
+     18,
+     "Wins a place among Geralt’s companions."
+    ],
+    [
+     26,
+     "Tells Geralt about carrying Ciri away from the fall of Cintra."
+    ],
+    [
+     40,
+     "Dies fighting Bonhart at Stygga."
+    ]
+   ],
+   "main": true,
+   "dead": 40
+  },
+  {
+   "id": "mistle",
+   "n": "Mistle",
+   "r": "Member of the Rats",
+   "a": 13,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     13,
+     "Is with the Rats when Ciri joins them."
+    ],
+    [
+     19,
+     "Is close to Ciri while the two travel with the gang."
+    ],
+    [
+     22,
+     "Is killed by Bonhart at Jealousy."
+    ]
+   ],
+   "dead": 22
+  },
+  {
+   "id": "milva",
+   "n": "Milva",
+   "r": "Archer in Brokilon",
+   "a": 14,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     14,
+     "Brings news to Geralt and accompanies him when he leaves Brokilon."
+    ],
+    [
+     18,
+     "Recovers the horses with Cahir during the attempt to free the captives."
+    ],
+    [
+     20,
+     "Loses her pregnancy after the fighting at the Yaruga crossing."
+    ],
+    [
+     40,
+     "Dies during the fighting at Stygga."
+    ]
+   ],
+   "main": true,
+   "dead": 40
+  },
+  {
+   "id": "zoltan",
+   "n": "Zoltan Chivay",
+   "r": "Dwarven refugee escort",
+   "a": 15,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     15,
+     "Joins routes with Geralt’s party while escorting refugees."
+    ],
+    [
+     16,
+     "Lends Geralt the sword he uses to defend a girl."
+    ],
+    [
+     37,
+     "Meets Jarre as part of the forces heading toward Brenna."
+    ]
+   ]
+  },
+  {
+   "id": "regis",
+   "n": "Emiel Regis",
+   "r": "Traveler at Fen Carn",
+   "a": 16,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     16,
+     "Gives the company shelter at Fen Carn."
+    ],
+    [
+     17,
+     "Stops the ordeal of an accused girl at the refugee camp."
+    ],
+    [
+     18,
+     "Helps free Geralt and Dandelion, and is recognized as a vampire."
+    ],
+    [
+     20,
+     "Tells Dandelion why he gave up drinking blood."
+    ],
+    [
+     40,
+     "Is struck down by Vilgefortz at Stygga."
+    ]
+   ],
+   "main": true,
+   "dead": 40
+  },
+  {
+   "id": "meve",
+   "n": "Queen Meve",
+   "r": "Queen leading Lyrian forces",
+   "a": 20,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     20,
+     "Commands troops fighting near the Yaruga crossing."
+    ],
+    [
+     20,
+     "Knights Geralt after the action at the bridge."
+    ],
+    [
+     23,
+     "Her army continues its campaign after Geralt and his companions leave it."
+    ]
+   ]
+  },
+  {
+   "id": "vysogota",
+   "n": "Vysogota of Corvo",
+   "r": "Hermit and former physician",
+   "a": 21,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     21,
+     "Finds Ciri badly wounded and treats her."
+    ],
+    [
+     21,
+     "Tells Ciri of his life as a doctor and scholar."
+    ],
+    [
+     29,
+     "Looks into the Tower of the Swallow with Ciri."
+    ],
+    [
+     30,
+     "Tries to dissuade Ciri from leaving to take revenge."
+    ],
+    [
+     30,
+     "Dies in the swamp after Ciri leaves."
+    ]
+   ],
+   "main": true,
+   "dead": 30
+  },
+  {
+   "id": "bonhart",
+   "n": "Leo Bonhart",
+   "r": "Bounty hunter",
+   "a": 21,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     21,
+     "Ciri names him as the man who killed her friends."
+    ],
+    [
+     22,
+     "Kills the Rats at Jealousy and takes Ciri captive."
+    ],
+    [
+     24,
+     "Forces Ciri to fight in an arena."
+    ],
+    [
+     31,
+     "Pursues Ciri to the frozen lake."
+    ],
+    [
+     40,
+     "Is killed by Ciri at Stygga."
+    ]
+   ],
+   "main": true,
+   "dead": 40
+  },
+  {
+   "id": "skellen",
+   "n": "Stefan Skellen",
+   "r": "Nilfgaardian operative",
+   "a": 24,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     24,
+     "Assembles a group that includes Kenna to track down a person of interest."
+    ],
+    [
+     30,
+     "Was involved in the capture from which Ciri escaped injured."
+    ],
+    [
+     34,
+     "Discusses Vilgefortz’s whereabouts at a secret meeting."
+    ],
+    [
+     41,
+     "Faces punishment for his conspiracy."
+    ]
+   ],
+   "rs": [
+    [
+     24,
+     "Tawny Owl"
+    ]
+   ]
+  },
+  {
+   "id": "kenna",
+   "n": "Joanna Selborne",
+   "r": "Nilfgaardian psychic",
+   "a": 24,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     24,
+     "Recounts being recruited by Skellen and hearing what happened to the Rats."
+    ],
+    [
+     30,
+     "Makes psychic contact with the captive Ciri before she escapes."
+    ],
+    [
+     31,
+     "Breaks away from the force pursuing Ciri onto the ice."
+    ]
+   ],
+   "rs": [
+    [
+     24,
+     "Kenna"
+    ]
+   ]
+  },
+  {
+   "id": "angouleme",
+   "n": "Angoulême",
+   "r": "Young informant",
+   "a": 25,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     25,
+     "Is released into Geralt’s care as part of a deal with Fulko Artevelde."
+    ],
+    [
+     26,
+     "Helps lead Geralt and Cahir toward the people behind the ambush."
+    ],
+    [
+     40,
+     "Dies during the fighting at Stygga."
+    ]
+   ],
+   "dead": 40
+  },
+  {
+   "id": "avallach",
+   "n": "Avallac’h",
+   "r": "Elven sage",
+   "a": 27,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     27,
+     "Explains to Geralt how Ciri’s ancestry fits the prophecy."
+    ],
+    [
+     27,
+     "Shows Geralt glimpses of a possible future."
+    ],
+    [
+     36,
+     "Takes part in keeping Ciri in Tir ná Lia until she bears Auberon’s child."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "fringilla",
+   "n": "Fringilla Vigo",
+   "r": "Nilfgaardian sorceress",
+   "a": 18,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     18,
+     "Discusses the girl at Emhyr’s court with Assire."
+    ],
+    [
+     34,
+     "Has a relationship with Geralt while the Lodge wants him to remain in Toussaint."
+    ],
+    [
+     35,
+     "Repeats a false location Geralt gave her for Vilgefortz."
+    ]
+   ]
+  },
+  {
+   "id": "galahad",
+   "n": "Galahad",
+   "r": "Round Table knight",
+   "a": 32,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     32,
+     "Encounters Ciri beside a lake in Gwynedd."
+    ],
+    [
+     32,
+     "Listens as she begins to tell him her story."
+    ],
+    [
+     43,
+     "Rides away with her after she finishes the account."
+    ]
+   ]
+  },
+  {
+   "id": "nimue",
+   "n": "Nimue",
+   "r": "Sorceress studying Ciri’s story",
+   "a": 33,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     33,
+     "Brings Condwiramurs to Inis Vitre to investigate the accounts of Ciri and Geralt."
+    ],
+    [
+     33,
+     "Tries to resolve uncertainties in what the surviving stories record."
+    ],
+    [
+     38,
+     "Helps Ciri find her way to the moment at Stygga."
+    ]
+   ]
+  },
+  {
+   "id": "condwiramurs",
+   "n": "Condwiramurs Tilly",
+   "r": "Apprentice dream-reader",
+   "a": 33,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     33,
+     "Comes to Inis Vitre to work with Nimue."
+    ],
+    [
+     33,
+     "Uses dreams and images as evidence about Ciri’s story."
+    ],
+    [
+     38,
+     "Helps Nimue guide Ciri to Stygga."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "geralt",
+   "ciri",
+   0
+  ],
+  [
+   "geralt",
+   "dandelion",
+   0
+  ],
+  [
+   "dandelion",
+   "ciri",
+   0
+  ],
+  [
+   "dandelion",
+   "rience",
+   0
+  ],
+  [
+   "dandelion",
+   "yennefer",
+   0
+  ],
+  [
+   "yennefer",
+   "rience",
+   0
+  ],
+  [
+   "triss",
+   "ciri",
+   1
+  ],
+  [
+   "triss",
+   "vesemir",
+   1
+  ],
+  [
+   "geralt",
+   "triss",
+   1
+  ],
+  [
+   "geralt",
+   "vesemir",
+   1
+  ],
+  [
+   "vesemir",
+   "ciri",
+   1
+  ],
+  [
+   "geralt",
+   "yarpen",
+   3
+  ],
+  [
+   "ciri",
+   "yarpen",
+   3
+  ],
+  [
+   "dandelion",
+   "shani",
+   4
+  ],
+  [
+   "geralt",
+   "shani",
+   4
+  ],
+  [
+   "dandelion",
+   "dijkstra",
+   4
+  ],
+  [
+   "dandelion",
+   "philippa",
+   4
+  ],
+  [
+   "geralt",
+   "rience",
+   5
+  ],
+  [
+   "geralt",
+   "philippa",
+   5
+  ],
+  [
+   "philippa",
+   "rience",
+   5
+  ],
+  [
+   "vilgefortz",
+   "tissaia",
+   5
+  ],
+  [
+   "ciri",
+   "nenneke",
+   5
+  ],
+  [
+   "yennefer",
+   "nenneke",
+   5
+  ],
+  [
+   "ciri",
+   "yennefer",
+   6
+  ],
+  [
+   "ciri",
+   "jarre",
+   6
+  ],
+  [
+   "geralt",
+   "yennefer",
+   9
+  ],
+  [
+   "geralt",
+   "vilgefortz",
+   9
+  ],
+  [
+   "philippa",
+   "dijkstra",
+   10
+  ],
+  [
+   "emhyr",
+   "cahir",
+   11
+  ],
+  [
+   "ciri",
+   "mistle",
+   13
+  ],
+  [
+   "geralt",
+   "milva",
+   14
+  ],
+  [
+   "dandelion",
+   "milva",
+   14
+  ],
+  [
+   "geralt",
+   "cahir",
+   15
+  ],
+  [
+   "geralt",
+   "zoltan",
+   15
+  ],
+  [
+   "geralt",
+   "regis",
+   16
+  ],
+  [
+   "milva",
+   "cahir",
+   18
+  ],
+  [
+   "regis",
+   "cahir",
+   18
+  ],
+  [
+   "yennefer",
+   "philippa",
+   19
+  ],
+  [
+   "geralt",
+   "meve",
+   20
+  ],
+  [
+   "ciri",
+   "vysogota",
+   21
+  ],
+  [
+   "ciri",
+   "bonhart",
+   21
+  ],
+  [
+   "mistle",
+   "bonhart",
+   22
+  ],
+  [
+   "skellen",
+   "kenna",
+   24
+  ],
+  [
+   "bonhart",
+   "kenna",
+   24
+  ],
+  [
+   "geralt",
+   "angouleme",
+   25
+  ],
+  [
+   "cahir",
+   "angouleme",
+   26
+  ],
+  [
+   "ciri",
+   "cahir",
+   26
+  ],
+  [
+   "geralt",
+   "avallach",
+   27
+  ],
+  [
+   "avallach",
+   "ciri",
+   27
+  ],
+  [
+   "triss",
+   "yennefer",
+   29
+  ],
+  [
+   "ciri",
+   "skellen",
+   30
+  ],
+  [
+   "kenna",
+   "ciri",
+   30
+  ],
+  [
+   "rience",
+   "vilgefortz",
+   30
+  ],
+  [
+   "skellen",
+   "bonhart",
+   30
+  ],
+  [
+   "rience",
+   "bonhart",
+   31
+  ],
+  [
+   "ciri",
+   "galahad",
+   32
+  ],
+  [
+   "nimue",
+   "condwiramurs",
+   33
+  ],
+  [
+   "geralt",
+   "fringilla",
+   34
+  ],
+  [
+   "vilgefortz",
+   "yennefer",
+   34
+  ],
+  [
+   "jarre",
+   "zoltan",
+   37
+  ],
+  [
+   "ciri",
+   "nimue",
+   38
+  ],
+  [
+   "ciri",
+   "condwiramurs",
+   38
+  ],
+  [
+   "bonhart",
+   "cahir",
+   40
+  ],
+  [
+   "vilgefortz",
+   "regis",
+   40
+  ],
+  [
+   "emhyr",
+   "ciri",
+   40
+  ],
+  [
+   "ciri",
+   "philippa",
+   42
+  ]
+ ],
+ "couples": [
+  [
+   "ciri",
+   "mistle",
+   19,
+   22
+  ],
+  [
+   "geralt",
+   "fringilla",
+   34,
+   35
+  ]
+ ],
+ "kids": [
+  [
+   "emhyr",
+   "ciri",
+   40
+  ]
+ ]
+}

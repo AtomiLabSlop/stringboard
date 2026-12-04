@@ -1,6 +1,7 @@
 """Merge an update package (new episodes only) into a series package and rebuild its board.
 
 Usage: python3 tools/merge_update.py update.json [more.json ...]
+       python3 tools/merge_update.py --supplement extra.json   (more characters/facts for parts the board already covers)
 
 Update package (what the TVmaze check's prompt asks for):
   id, steps [[pos, title, summary, keywords]], chars [new characters, full shape],
@@ -15,15 +16,17 @@ import json, os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
-def merge(u):
+def merge(u, supplement=False):
     path = os.path.join(HERE, 'imports', u['id'] + '.json')
     d = json.load(open(path))
     old_last = max(s[0] for s in d['steps'])
     new_steps = sorted((s for s in u.get('steps', []) if s[0] > old_last), key=lambda s: s[0])
     skipped = [s[0] for s in u.get('steps', []) if s[0] <= old_last]
     if skipped: print('  steps already on the board, ignored:', skipped)
-    if not new_steps: print('  no new episodes, nothing merged'); return False
-    first = new_steps[0][0]
+    if supplement:      # filling in what the board already covers: positions are taken as given
+        first = min(s[0] for s in d['steps'])
+    elif not new_steps: print('  no new episodes, nothing merged'); return False
+    else: first = new_steps[0][0]
     log = []
 
     def P(p, what):
@@ -59,13 +62,14 @@ def merge(u):
         d['notes'].setdefault('sources', []).extend(x for x in u['sources'] if x not in d['notes']['sources'])
     for l in log: print('  ', l)
     json.dump(d, open(path, 'w'), ensure_ascii=False, indent=1)
-    print(f'  {u["id"]}: +{len(new_steps)} episodes ({new_steps[0][0]}–{new_steps[-1][0]})')
+    print(f'  {u["id"]}: +{len(new_steps)} steps, +{len(u.get("chars", []))} cards, +{len(u.get("facts", []))} facts')
     return True
 
 
 if __name__ == '__main__':
     done = []
-    for f in sys.argv[1:]:
+    sup = '--supplement' in sys.argv
+    for f in [a for a in sys.argv[1:] if not a.startswith('--')]:
         u = json.load(open(f)); print(u['id'])
-        if merge(u): done.append(u['id'])
+        if merge(u, sup): done.append(u['id'])
     if done: subprocess.run([sys.executable, os.path.join(HERE, 'import_json.py'), *done], check=True)

@@ -1,0 +1,1857 @@
+{
+ "id": "sherlock",
+ "title": "Sherlock Holmes",
+ "type": "book",
+ "parts": [
+  {
+   "n": "A Study in Scarlet",
+   "short": "A Study in Scarlet",
+   "chapters": 14
+  },
+  {
+   "n": "The Sign of the Four",
+   "short": "The Sign of the Four",
+   "chapters": 12
+  },
+  {
+   "n": "The Hound of the Baskervilles",
+   "short": "The Hound of the Baskervilles",
+   "chapters": 15
+  },
+  {
+   "n": "The Valley of Fear",
+   "short": "The Valley of Fear",
+   "chapters": 15
+  }
+ ],
+ "unit": "Chapter",
+ "partLabel": "Book",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1001,
+   "title": "Mr. Sherlock Holmes",
+   "text": "Dr. Watson returns to London after military service and needs cheaper lodgings. Stamford introduces him to Sherlock Holmes in a hospital laboratory, and the two agree to share rooms in Baker Street.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Stamford",
+    "Baker Street",
+    "laboratory"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "The Science of Deduction",
+   "text": "Watson tries to work out why his new flatmate has such uneven interests. Holmes explains his consulting practice and shows how he inferred that Watson had come from Afghanistan just before a request arrives from Gregson.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Gregson",
+    "Afghanistan",
+    "deduction"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "The Lauriston Garden Mystery",
+   "text": "Holmes and Watson examine a dead man found in an empty house with no obvious wound. A ring, traces in the road and writing on the wall give Holmes more to investigate than the police theories alone.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Drebber",
+    "Gregson",
+    "Lestrade",
+    "Lauriston Gardens"
+   ]
+  },
+  {
+   "ch": 1004,
+   "title": "What John Rance Had to Tell",
+   "text": "Holmes asks Constable John Rance to go over the night he discovered the body. The story of a man who looked drunk makes Holmes realize that the police let someone important to the case walk away.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "John Rance",
+    "ring",
+    "crime scene"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "Our Advertisement Brings a Visitor",
+   "text": "Holmes advertises the ring, expecting someone connected to the death to ask for it. A visitor claims it and gives him the slip, leaving him to reconsider whom he was following.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "ring",
+    "advertisement",
+    "visitor"
+   ]
+  },
+  {
+   "ch": 1006,
+   "title": "Tobias Gregson Shows What He Can Do",
+   "text": "Gregson describes how a dispute in Drebber’s lodgings led him to arrest Arthur Charpentier. Lestrade then brings news that Drebber’s secretary has been killed, making a single arrest much less persuasive.",
+   "kw": [
+    "Gregson",
+    "Lestrade",
+    "Arthur Charpentier",
+    "Drebber",
+    "Stangerson"
+   ]
+  },
+  {
+   "ch": 1007,
+   "title": "Light in the Darkness",
+   "text": "Lestrade describes the scene of Stangerson’s death, and Holmes tests pills found there to confirm a suspicion. A cab summoned to Baker Street brings Jefferson Hope within reach, and Holmes arrests him.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Lestrade",
+    "Jefferson Hope",
+    "pills",
+    "cab"
+   ]
+  },
+  {
+   "ch": 1008,
+   "title": "On the Great Alkali Plain",
+   "text": "Years earlier, John Ferrier and a little girl named Lucy are close to dying on a salt plain. A party traveling west saves them on the condition that they join its community.",
+   "kw": [
+    "John Ferrier",
+    "Lucy Ferrier",
+    "Brigham Young",
+    "salt plain",
+    "settlers"
+   ]
+  },
+  {
+   "ch": 1009,
+   "title": "The Flower of Utah",
+   "text": "Lucy grows up in Utah and meets Jefferson Hope after he helps her out of danger. They plan a future together, but his work takes him away before they can marry.",
+   "kw": [
+    "Lucy Ferrier",
+    "John Ferrier",
+    "Jefferson Hope",
+    "Utah",
+    "marriage"
+   ]
+  },
+  {
+   "ch": 1010,
+   "title": "John Ferrier Talks with the Prophet",
+   "text": "Brigham Young insists that Lucy marry within the settlement and names two eligible men. Ferrier refuses to choose for her and tries to get word to Hope while a deadline closes in.",
+   "kw": [
+    "John Ferrier",
+    "Lucy Ferrier",
+    "Brigham Young",
+    "Drebber",
+    "Stangerson"
+   ]
+  },
+  {
+   "ch": 1011,
+   "title": "A Flight for Life",
+   "text": "As the warnings to Ferrier continue, Hope reaches the house and helps him and Lucy escape. The three head into the mountains, trying to get clear of people looking for them.",
+   "kw": [
+    "Jefferson Hope",
+    "John Ferrier",
+    "Lucy Ferrier",
+    "mountains",
+    "escape"
+   ]
+  },
+  {
+   "ch": 1012,
+   "title": "The Avenging Angels",
+   "text": "Hope returns from hunting to find Ferrier dead and Lucy taken back to the settlement. After Lucy is forced to marry Drebber and dies, Hope takes her ring and begins pursuing both men.",
+   "kw": [
+    "Jefferson Hope",
+    "Lucy Ferrier",
+    "John Ferrier",
+    "Drebber",
+    "Stangerson",
+    "ring"
+   ]
+  },
+  {
+   "ch": 1013,
+   "title": "A Continuation of the Reminiscences of John Watson, M.D.",
+   "text": "In police custody, Hope explains how he found Drebber in London, and what happened when he caught up with him and Stangerson. The story ties the London deaths to the ring and to the loss of Lucy.",
+   "kw": [
+    "Jefferson Hope",
+    "Watson",
+    "Drebber",
+    "Stangerson",
+    "Lucy Ferrier",
+    "confession"
+   ]
+  },
+  {
+   "ch": 1014,
+   "title": "The Conclusion",
+   "text": "Hope dies in custody before a trial can take place. Holmes explains how he identified the cabman and found evidence the police overlooked, while the newspapers give the detectives most of the credit.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Jefferson Hope",
+    "Gregson",
+    "Lestrade",
+    "investigation"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "The Science of Deduction",
+   "text": "Watson challenges Holmes about the habits he falls into when work is scarce. Holmes answers a different challenge by examining Watson’s inherited watch and drawing conclusions about its former owner.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Baker Street",
+    "watch",
+    "deduction"
+   ]
+  },
+  {
+   "ch": 2002,
+   "title": "The Statement of the Case",
+   "text": "Mary Morstan tells Holmes that her father vanished and that someone has been sending her pearls. A letter asking her to come to a meeting gives her a chance to demand an explanation.",
+   "kw": [
+    "Mary Morstan",
+    "Holmes",
+    "Watson",
+    "Captain Morstan",
+    "pearls",
+    "letter"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "In Quest of a Solution",
+   "text": "Holmes connects the beginning of the pearl deliveries to Major Sholto’s death. He and Watson go with Mary to the appointed meeting and are taken to the person who summoned her.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Mary Morstan",
+    "Major Sholto",
+    "pearls"
+   ]
+  },
+  {
+   "ch": 2004,
+   "title": "The Story of the Bald-Headed Man",
+   "text": "Thaddeus Sholto tells the visitors what his father confessed about Captain Morstan and a treasure. Believing his brother has now found it, he takes them to Pondicherry Lodge to claim Mary’s share.",
+   "kw": [
+    "Thaddeus Sholto",
+    "Major Sholto",
+    "Mary Morstan",
+    "Bartholomew Sholto",
+    "treasure"
+   ]
+  },
+  {
+   "ch": 2005,
+   "title": "The Tragedy of Pondicherry Lodge",
+   "text": "At Pondicherry Lodge, the group finds Bartholomew Sholto dead and the treasure gone. From the room and the traces left there, Holmes sees reasons to look for people who entered by an unusual route.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Thaddeus Sholto",
+    "Bartholomew Sholto",
+    "Pondicherry Lodge"
+   ]
+  },
+  {
+   "ch": 2006,
+   "title": "Sherlock Holmes Gives a Demonstration",
+   "text": "Holmes shows how the traces in the house fit a man with a wooden leg and an accomplice. Inspector Athelney Jones has his own theory and arrests Thaddeus while Holmes follows the evidence outside the house.",
+   "kw": [
+    "Holmes",
+    "Athelney Jones",
+    "Thaddeus Sholto",
+    "Jonathan Small",
+    "wooden leg"
+   ]
+  },
+  {
+   "ch": 2007,
+   "title": "The Episode of the Barrel",
+   "text": "Watson obtains a dog named Toby to follow a scent from Pondicherry Lodge. The trail first takes them to a barrel with the same smell, forcing them to go back and find the other route.",
+   "kw": [
+    "Watson",
+    "Holmes",
+    "Toby",
+    "creosote",
+    "barrel"
+   ]
+  },
+  {
+   "ch": 2008,
+   "title": "The Baker Street Irregulars",
+   "text": "The correct trail takes Holmes and Watson to the Thames, where they learn that a launch named the Aurora was hired. Holmes calls in Wiggins and the other boys to track down the boat.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Wiggins",
+    "Toby",
+    "Aurora",
+    "Thames"
+   ]
+  },
+  {
+   "ch": 2009,
+   "title": "A Break in the Chain",
+   "text": "News of arrests does little to explain why the launch cannot be found. Holmes goes out to investigate in disguise, then returns with a plan that requires Jones’s help.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Athelney Jones",
+    "Aurora",
+    "disguise"
+   ]
+  },
+  {
+   "ch": 2010,
+   "title": "The End of the Islander",
+   "text": "Holmes explains where the Aurora has been concealed, and the party follows it down the Thames. Tonga is killed during the chase, and the police take Jonathan Small and recover the chest.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Jonathan Small",
+    "Tonga",
+    "Aurora",
+    "Thames"
+   ]
+  },
+  {
+   "ch": 2011,
+   "title": "The Great Agra Treasure",
+   "text": "Watson brings the chest to Mary, only to learn it is empty when they open it. With the fortune out of the picture, he tells her what he feels, and she accepts him.",
+   "kw": [
+    "Watson",
+    "Mary Morstan",
+    "Agra treasure",
+    "chest",
+    "proposal"
+   ]
+  },
+  {
+   "ch": 2012,
+   "title": "The Strange Story of Jonathan Small",
+   "text": "Small tells how four men obtained the Agra treasure, how he came to know the Sholtos’ secret and why Tonga accompanied him. He explains what he did with the jewels and leaves Holmes with a completed account of the case.",
+   "kw": [
+    "Jonathan Small",
+    "Tonga",
+    "Agra treasure",
+    "Andaman Islands",
+    "Major Sholto"
+   ]
+  },
+  {
+   "ch": 3001,
+   "title": "Mr. Sherlock Holmes",
+   "text": "Watson tries to infer the owner of a walking stick left in Baker Street. Holmes revises his deductions just before Dr. James Mortimer returns to collect it and explain why he came.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "James Mortimer",
+    "walking stick",
+    "Baker Street"
+   ]
+  },
+  {
+   "ch": 3002,
+   "title": "The Curse of the Baskervilles",
+   "text": "Mortimer reads an account of the legend attached to the Baskerville family. He describes Sir Charles’s death and tells Holmes what he saw near the body that he withheld from the public account.",
+   "kw": [
+    "James Mortimer",
+    "Holmes",
+    "Sir Charles",
+    "Hugo Baskerville",
+    "hound"
+   ]
+  },
+  {
+   "ch": 3003,
+   "title": "The Problem",
+   "text": "Holmes questions Mortimer about the grounds and the circumstances of Sir Charles’s death. Their talk turns to the arriving heir, Sir Henry, and to whether anyone can safely advise him to go to Baskerville Hall.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "James Mortimer",
+    "Sir Charles",
+    "Sir Henry"
+   ]
+  },
+  {
+   "ch": 3004,
+   "title": "Sir Henry Baskerville",
+   "text": "Sir Henry receives an anonymous warning about the moor and reports that a new boot has gone missing. Holmes notices someone following him in London but cannot find out who the watcher is.",
+   "kw": [
+    "Sir Henry",
+    "Holmes",
+    "Watson",
+    "anonymous letter",
+    "boot",
+    "London"
+   ]
+  },
+  {
+   "ch": 3005,
+   "title": "Three Broken Threads",
+   "text": "The missing boots, the watcher and an inquiry about Barrymore give Holmes several incomplete leads. Watson agrees to accompany Sir Henry to Devonshire while Holmes remains in London.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Sir Henry",
+    "Barrymore",
+    "boots"
+   ]
+  },
+  {
+   "ch": 3006,
+   "title": "Baskerville Hall",
+   "text": "Watson and Sir Henry travel through country made uneasy by an escaped prisoner. They meet the Barrymores at the hall, and a sound in the night suggests someone in the household is distressed.",
+   "kw": [
+    "Watson",
+    "Sir Henry",
+    "Barrymore",
+    "Baskerville Hall",
+    "escaped prisoner"
+   ]
+  },
+  {
+   "ch": 3007,
+   "title": "The Stapletons of Merripit House",
+   "text": "Watson meets Jack Stapleton, who introduces him to the moor and the dangers of the mire. A woman introduced as Stapleton’s sister warns Watson to leave before realizing he is not Sir Henry.",
+   "kw": [
+    "Watson",
+    "Jack Stapleton",
+    "Beryl Stapleton",
+    "Merripit House",
+    "Grimpen Mire"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "First Report of Dr. Watson",
+   "text": "Watson writes to Holmes about the neighbors, Sir Henry’s interest in Beryl and the danger said to be abroad on the moor. He also reports seeing Barrymore signal from a window at night.",
+   "kw": [
+    "Watson",
+    "Holmes",
+    "Sir Henry",
+    "Beryl Stapleton",
+    "Barrymore",
+    "moor"
+   ]
+  },
+  {
+   "ch": 3009,
+   "title": "The Light upon the Moor",
+   "text": "Watson and Sir Henry discover why the Barrymores have been signaling to the escaped prisoner. On the moor, Watson also sees an unidentified man against the sky who is separate from the fugitive.",
+   "kw": [
+    "Watson",
+    "Sir Henry",
+    "Barrymore",
+    "Selden",
+    "signal",
+    "moor"
+   ]
+  },
+  {
+   "ch": 3010,
+   "title": "Extract from the Diary of Dr. Watson",
+   "text": "Barrymore tells Watson about a letter signed with the initials L.L. that Sir Charles received before his death. Dr. Mortimer’s information gives Watson a name to pursue, Laura Lyons.",
+   "kw": [
+    "Watson",
+    "Barrymore",
+    "Sir Charles",
+    "Laura Lyons",
+    "James Mortimer",
+    "letter"
+   ]
+  },
+  {
+   "ch": 3011,
+   "title": "The Man on the Tor",
+   "text": "Laura Lyons acknowledges arranging a meeting with Sir Charles but says she did not go. Watson follows another lead to a hut on the moor and discovers that its hidden occupant is Holmes.",
+   "kw": [
+    "Watson",
+    "Laura Lyons",
+    "Holmes",
+    "moor",
+    "hut"
+   ]
+  },
+  {
+   "ch": 3012,
+   "title": "Death on the Moor",
+   "text": "Holmes explains part of what he has learned while hiding near the hall. A cry on the moor leads him and Watson to a dead man in Sir Henry’s clothes, whom they recognize as Selden.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Sir Henry",
+    "Selden",
+    "Jack Stapleton",
+    "moor"
+   ]
+  },
+  {
+   "ch": 3013,
+   "title": "Fixing the Nets",
+   "text": "A portrait gives Holmes a reason to consider Stapleton’s interest in the Baskerville estate. He and Watson get more of the truth from Laura Lyons and enlist Lestrade for the next step.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Laura Lyons",
+    "Jack Stapleton",
+    "Lestrade",
+    "portrait"
+   ]
+  },
+  {
+   "ch": 3014,
+   "title": "The Hound of the Baskervilles",
+   "text": "Holmes, Watson and Lestrade wait as Sir Henry leaves Merripit House, then shoot the hound that attacks him. They find Beryl bound in the house and search the mire for Stapleton, who has fled.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Lestrade",
+    "Sir Henry",
+    "Beryl Stapleton",
+    "hound"
+   ]
+  },
+  {
+   "ch": 3015,
+   "title": "A Retrospection",
+   "text": "Back in Baker Street, Holmes explains Stapleton’s connection to the Baskervilles and how the evidence from London fits the attacks on the moor. He also explains Beryl’s attempts to warn Sir Henry while under her husband’s control.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Jack Stapleton",
+    "Beryl Stapleton",
+    "Sir Henry",
+    "inheritance"
+   ]
+  },
+  {
+   "ch": 4001,
+   "title": "The Warning",
+   "text": "Holmes deciphers a warning sent by a source calling himself Porlock. Inspector MacDonald arrives with news from Birlstone that makes the warning urgent.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Porlock",
+    "MacDonald",
+    "Birlstone",
+    "cipher"
+   ]
+  },
+  {
+   "ch": 4002,
+   "title": "Sherlock Holmes Discourses",
+   "text": "Holmes tells MacDonald what he suspects about Professor Moriarty and the source of the professor’s influence. The investigators leave for Birlstone to learn what happened at the manor.",
+   "kw": [
+    "Holmes",
+    "MacDonald",
+    "Watson",
+    "Moriarty",
+    "Birlstone"
+   ]
+  },
+  {
+   "ch": 4003,
+   "title": "The Tragedy of Birlstone",
+   "text": "The account from Birlstone describes a body believed to be John Douglas and the unusual layout of the moated manor. A gun, a card and an open window leave the investigators with several possible explanations.",
+   "kw": [
+    "John Douglas",
+    "Cecil Barker",
+    "Birlstone Manor",
+    "moat",
+    "card"
+   ]
+  },
+  {
+   "ch": 4004,
+   "title": "Darkness",
+   "text": "The household is questioned about Douglas’s behavior before the killing and the people he may have feared. Holmes presses into contradictions that the apparently obvious route through the window does not explain.",
+   "kw": [
+    "Holmes",
+    "MacDonald",
+    "Cecil Barker",
+    "Mrs. Douglas",
+    "Birlstone Manor"
+   ]
+  },
+  {
+   "ch": 4005,
+   "title": "The People of the Drama",
+   "text": "Watson observes Barker and Mrs. Douglas together and wonders how much they are holding back. Holmes considers what a missing dumbbell and a ring can tell him about their account of the crime.",
+   "kw": [
+    "Watson",
+    "Holmes",
+    "Cecil Barker",
+    "Mrs. Douglas",
+    "dumbbell",
+    "ring"
+   ]
+  },
+  {
+   "ch": 4006,
+   "title": "A Dawning Light",
+   "text": "Holmes makes sure the household expects the moat to be searched. A watch at the manor reveals someone retrieving a bundle and gives him a way to challenge the story the police were told.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "Cecil Barker",
+    "MacDonald",
+    "moat",
+    "bundle"
+   ]
+  },
+  {
+   "ch": 4007,
+   "title": "The Solution",
+   "text": "The bundle helps Holmes identify the dead man as Baldwin, and Douglas comes out of hiding to explain the fight that killed him. He gives Watson an account of his past that explains why someone followed him to England.",
+   "kw": [
+    "Holmes",
+    "Watson",
+    "John Douglas",
+    "Ted Baldwin",
+    "Cecil Barker",
+    "Birlstone Manor"
+   ]
+  },
+  {
+   "ch": 4008,
+   "title": "The Man",
+   "text": "In an earlier American mining valley, John McMurdo arrives with a letter to a local lodge. He takes lodgings at Jacob Shafter’s house and meets Ettie despite a warning about the man who claims her attention.",
+   "kw": [
+    "John McMurdo",
+    "Ettie Shafter",
+    "Jacob Shafter",
+    "Vermissa",
+    "lodge"
+   ]
+  },
+  {
+   "ch": 4009,
+   "title": "The Bodymaster",
+   "text": "McMurdo goes to meet Bodymaster McGinty and presents himself as a man the lodge can use. His interest in Ettie puts him in conflict with Ted Baldwin, whose standing in the valley makes the rivalry dangerous.",
+   "kw": [
+    "John McMurdo",
+    "McGinty",
+    "Ted Baldwin",
+    "Ettie Shafter",
+    "Vermissa"
+   ]
+  },
+  {
+   "ch": 4010,
+   "title": "Lodge 341, Vermissa",
+   "text": "The lodge tests McMurdo and admits him to its inner business. Sent with members to punish a newspaper editor, he shows enough willingness to keep his place while limiting what happens in front of him.",
+   "kw": [
+    "John McMurdo",
+    "McGinty",
+    "Lodge 341",
+    "Vermissa",
+    "newspaper"
+   ]
+  },
+  {
+   "ch": 4011,
+   "title": "The Valley of Fear",
+   "text": "McMurdo sees how the Scowrers use the lodge to enforce their power through the mining district. He builds a reputation among them while keeping his plans with Ettie unsettled.",
+   "kw": [
+    "John McMurdo",
+    "Scowrers",
+    "McGinty",
+    "Ettie Shafter",
+    "mining valley"
+   ]
+  },
+  {
+   "ch": 4012,
+   "title": "The Darkest Hour",
+   "text": "The lodge’s violence continues, and McMurdo learns what it costs people who try to oppose it. His position among the men responsible becomes more secure just as leaving with Ettie becomes harder.",
+   "kw": [
+    "John McMurdo",
+    "Scowrers",
+    "McGinty",
+    "Ettie Shafter",
+    "Vermissa"
+   ]
+  },
+  {
+   "ch": 4013,
+   "title": "Danger",
+   "text": "McMurdo learns that an investigator named Birdy Edwards is looking into the lodge. He convinces its leaders he can identify the man and bring him to a meeting they can control.",
+   "kw": [
+    "John McMurdo",
+    "Birdy Edwards",
+    "McGinty",
+    "Ted Baldwin",
+    "lodge"
+   ]
+  },
+  {
+   "ch": 4014,
+   "title": "The Trapping of Birdy Edwards",
+   "text": "The Scowrers come to McMurdo’s house expecting to take Edwards. McMurdo reveals that he is Edwards himself and that the men inside have walked into an arrest.",
+   "kw": [
+    "John McMurdo",
+    "Birdy Edwards",
+    "McGinty",
+    "Ted Baldwin",
+    "Scowrers"
+   ]
+  },
+  {
+   "ch": 4015,
+   "title": "Epilogue",
+   "text": "Hunted even after the valley case, Douglas leaves England under advice to stay out of reach. News that he was lost at sea makes Holmes suspect the people behind the renewed pursuit have succeeded.",
+   "kw": [
+    "John Douglas",
+    "Cecil Barker",
+    "Holmes",
+    "Moriarty",
+    "sea voyage"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "holmes",
+   "n": "Sherlock Holmes",
+   "r": "Baker Street detective",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Agrees to share lodgings with Watson after Stamford introduces them."
+    ],
+    [
+     1,
+     "Works as a consulting detective."
+    ],
+    [
+     6,
+     "Arrests Jefferson Hope at Baker Street."
+    ],
+    [
+     23,
+     "Tracks down the Aurora and joins the pursuit of Jonathan Small."
+    ],
+    [
+     36,
+     "Has been investigating from a hiding place on the moor."
+    ],
+    [
+     40,
+     "Explains how Stapleton used the Baskerville legend."
+    ],
+    [
+     47,
+     "Shows that the man thought to have been killed at Birlstone is alive."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "watson",
+   "n": "Dr. John Watson",
+   "r": "Former army doctor",
+   "a": 0,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     0,
+     "Returns to England after being wounded in Afghanistan and becomes Holmes’s flatmate."
+    ],
+    [
+     2,
+     "Goes with Holmes to Lauriston Gardens."
+    ],
+    [
+     15,
+     "Meets Mary Morstan when she asks for Holmes’s help."
+    ],
+    [
+     24,
+     "Proposes to Mary after opening the Agra treasure chest with her."
+    ],
+    [
+     30,
+     "Agrees to go to Devonshire with Sir Henry."
+    ],
+    [
+     36,
+     "Finds Holmes’s hiding place on the moor."
+    ],
+    [
+     47,
+     "Receives Douglas’s account of his past."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "gregson",
+   "n": "Tobias Gregson",
+   "r": "Scotland Yard detective",
+   "a": 1,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     1,
+     "Sends Holmes a request to help with a death in Lauriston Gardens."
+    ],
+    [
+     2,
+     "Meets Holmes at the house where the body was found."
+    ],
+    [
+     5,
+     "Arrests Arthur Charpentier after investigating Drebber’s lodgings."
+    ]
+   ]
+  },
+  {
+   "id": "lestrade",
+   "n": "Inspector Lestrade",
+   "r": "Scotland Yard detective",
+   "a": 2,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     2,
+     "Examines the scene at Lauriston Gardens alongside Gregson."
+    ],
+    [
+     5,
+     "Brings word that Stangerson has been found dead."
+    ],
+    [
+     6,
+     "Reports what was found in Stangerson’s room."
+    ],
+    [
+     38,
+     "Comes to Devonshire to help Holmes and Watson."
+    ],
+    [
+     39,
+     "Takes part in the watch at Merripit House."
+    ]
+   ]
+  },
+  {
+   "id": "drebber",
+   "n": "Enoch Drebber",
+   "r": "Lauriston Gardens victim",
+   "a": 2,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     2,
+     "Is identified by papers found on him after his death."
+    ],
+    [
+     5,
+     "Had quarreled with people at his London lodgings."
+    ],
+    [
+     11,
+     "Forced Lucy Ferrier to marry him."
+    ],
+    [
+     12,
+     "Died after Hope made him take one of two pills."
+    ]
+   ],
+   "dead": 2
+  },
+  {
+   "id": "stangerson",
+   "n": "Joseph Stangerson",
+   "r": "Drebber’s secretary",
+   "a": 2,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     2,
+     "Is identified as Drebber’s secretary in the papers at Lauriston Gardens."
+    ],
+    [
+     5,
+     "Is found dead in his hotel room."
+    ],
+    [
+     9,
+     "Had been named as a possible husband for Lucy Ferrier."
+    ],
+    [
+     12,
+     "Hope explains their confrontation at the hotel."
+    ]
+   ],
+   "dead": 5
+  },
+  {
+   "id": "hope",
+   "n": "Jefferson Hope",
+   "r": "London cabman",
+   "a": 6,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     6,
+     "Is arrested at Baker Street by Holmes."
+    ],
+    [
+     8,
+     "Rescues Lucy Ferrier from danger and plans to marry her."
+    ],
+    [
+     10,
+     "Helps Lucy and John Ferrier escape from the settlement."
+    ],
+    [
+     11,
+     "Takes Lucy’s ring and pursues Drebber and Stangerson."
+    ],
+    [
+     12,
+     "Confesses how the two men died."
+    ],
+    [
+     13,
+     "Dies while awaiting trial."
+    ]
+   ],
+   "main": true,
+   "dead": 13
+  },
+  {
+   "id": "john-ferrier",
+   "n": "John Ferrier",
+   "r": "Traveler on the plains",
+   "a": 7,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     7,
+     "Is found close to death while caring for Lucy."
+    ],
+    [
+     9,
+     "Rejects the pressure to marry Lucy to a man from the settlement."
+    ],
+    [
+     10,
+     "Flees into the mountains with Lucy and Hope."
+    ],
+    [
+     11,
+     "Is killed while Hope is away looking for food."
+    ]
+   ],
+   "dead": 11
+  },
+  {
+   "id": "lucy",
+   "n": "Lucy Ferrier",
+   "r": "John Ferrier’s daughter",
+   "a": 7,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     7,
+     "Is rescued on the salt plain with John Ferrier."
+    ],
+    [
+     8,
+     "Plans to marry Jefferson Hope."
+    ],
+    [
+     9,
+     "Faces pressure to marry one of two men chosen by the settlement."
+    ],
+    [
+     11,
+     "Is taken back, made to marry Drebber and dies soon afterward."
+    ]
+   ],
+   "dead": 11
+  },
+  {
+   "id": "mary",
+   "n": "Mary Morstan",
+   "r": "Holmes’s client",
+   "a": 15,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     15,
+     "Asks Holmes to investigate her father’s disappearance and the pearls sent to her."
+    ],
+    [
+     17,
+     "Learns what Major Sholto told his sons about her father and the treasure."
+    ],
+    [
+     24,
+     "Accepts Watson’s proposal after they open the empty chest."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "thaddeus",
+   "n": "Thaddeus Sholto",
+   "r": "Mary’s correspondent",
+   "a": 17,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     17,
+     "Explains why he has been sending Mary pearls."
+    ],
+    [
+     17,
+     "Believes Mary is entitled to part of the treasure his brother found."
+    ],
+    [
+     18,
+     "Takes her and the others to Pondicherry Lodge."
+    ],
+    [
+     19,
+     "Is arrested by Jones."
+    ]
+   ]
+  },
+  {
+   "id": "bartholomew",
+   "n": "Bartholomew Sholto",
+   "r": "Thaddeus’s brother",
+   "a": 17,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     17,
+     "Has found the treasure hidden by his father."
+    ],
+    [
+     18,
+     "Is found dead at Pondicherry Lodge."
+    ],
+    [
+     18,
+     "The chest his brother expected to find is gone."
+    ]
+   ],
+   "dead": 18
+  },
+  {
+   "id": "jones",
+   "n": "Athelney Jones",
+   "r": "Police detective",
+   "a": 19,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     19,
+     "Takes charge at Pondicherry Lodge and arrests Thaddeus."
+    ],
+    [
+     22,
+     "Agrees to help Holmes follow a different lead."
+    ],
+    [
+     23,
+     "Takes part in the chase that ends with Small’s arrest."
+    ]
+   ]
+  },
+  {
+   "id": "small",
+   "n": "Jonathan Small",
+   "r": "Wooden-legged suspect",
+   "a": 19,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     19,
+     "Holmes identifies him as a likely suspect from evidence at the lodge and Mary’s document."
+    ],
+    [
+     23,
+     "Is captured as the Aurora is overtaken."
+    ],
+    [
+     25,
+     "Explains his part in the original agreement over the Agra treasure."
+    ],
+    [
+     25,
+     "Says he scattered the jewels during the chase."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tonga",
+   "n": "Tonga",
+   "r": "Small’s companion",
+   "a": 23,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     23,
+     "Is aboard the Aurora when Holmes’s party pursues it."
+    ],
+    [
+     23,
+     "Dies during the pursuit on the Thames."
+    ],
+    [
+     25,
+     "Small describes how Tonga helped him leave the Andaman Islands."
+    ]
+   ],
+   "dead": 23
+  },
+  {
+   "id": "mortimer",
+   "n": "Dr. James Mortimer",
+   "r": "Devonshire doctor",
+   "a": 26,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     26,
+     "Leaves a walking stick at Holmes’s rooms before returning in person."
+    ],
+    [
+     27,
+     "Relates the Baskerville legend and what he saw near Sir Charles’s body."
+    ],
+    [
+     35,
+     "Helps Watson identify the woman whose initials were in the letter."
+    ]
+   ]
+  },
+  {
+   "id": "charles",
+   "n": "Sir Charles Baskerville",
+   "r": "Late Baskerville estate owner",
+   "a": 27,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     27,
+     "Died near the gate leading onto the moor."
+    ],
+    [
+     27,
+     "Took his family’s legend seriously."
+    ],
+    [
+     36,
+     "Laura Lyons says she had asked to meet him on the night he died."
+    ]
+   ],
+   "dead": 27
+  },
+  {
+   "id": "henry",
+   "n": "Sir Henry Baskerville",
+   "r": "Baskerville heir",
+   "a": 28,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     28,
+     "Is the heir expected to come to England."
+    ],
+    [
+     29,
+     "Receives a warning in London and discovers a boot missing."
+    ],
+    [
+     31,
+     "Takes up residence at Baskerville Hall."
+    ],
+    [
+     39,
+     "Is attacked by a hound after leaving Merripit House."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "barrymore",
+   "n": "John Barrymore",
+   "r": "Baskerville Hall butler",
+   "a": 30,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     30,
+     "Is the subject of an inquiry about his whereabouts."
+    ],
+    [
+     31,
+     "Receives Sir Henry and Watson at the hall."
+    ],
+    [
+     34,
+     "Explains the signals intended for his wife’s brother, Selden."
+    ],
+    [
+     35,
+     "Tells Watson about the letter Sir Charles received."
+    ]
+   ]
+  },
+  {
+   "id": "stapleton",
+   "n": "Jack Stapleton",
+   "r": "Naturalist on the moor",
+   "a": 32,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     32,
+     "Shows Watson the moor and warns him about the Grimpen Mire."
+    ],
+    [
+     36,
+     "Holmes identifies him as Beryl’s husband."
+    ],
+    [
+     38,
+     "A family portrait suggests he has a claim to the Baskerville inheritance."
+    ],
+    [
+     39,
+     "Flees and is presumed lost in the mire."
+    ],
+    [
+     40,
+     "Holmes explains his descent from the Baskervilles and how he used the hound."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "beryl",
+   "n": "Beryl Stapleton",
+   "r": "Merripit House resident",
+   "a": 32,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     32,
+     "Is introduced as Stapleton’s sister and warns Watson when she thinks he is Sir Henry."
+    ],
+    [
+     36,
+     "Holmes tells Watson she is really Stapleton’s wife."
+    ],
+    [
+     39,
+     "Is found bound in Merripit House and helps the rescuers look for her husband."
+    ],
+    [
+     40,
+     "Holmes explains her efforts to save Sir Henry."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "selden",
+   "n": "Selden",
+   "r": "Escaped prisoner",
+   "a": 31,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     31,
+     "His escape puts the district on alert."
+    ],
+    [
+     34,
+     "Receives food from his sister and Barrymore."
+    ],
+    [
+     37,
+     "Is found dead in a suit that belonged to Sir Henry."
+    ]
+   ],
+   "dead": 37
+  },
+  {
+   "id": "laura",
+   "n": "Laura Lyons",
+   "r": "Coombes Tracey resident",
+   "a": 35,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     35,
+     "Is identified as the likely author of Sir Charles’s letter."
+    ],
+    [
+     36,
+     "Acknowledges arranging to meet Sir Charles but says she did not go."
+    ],
+    [
+     38,
+     "Explains why she dropped the meeting after learning Stapleton was already married."
+    ]
+   ]
+  },
+  {
+   "id": "moriarty",
+   "n": "Professor James Moriarty",
+   "r": "Mathematician known to Holmes",
+   "a": 41,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     41,
+     "Holmes says Porlock is associated with him."
+    ],
+    [
+     42,
+     "Holmes describes a suspected criminal organization built around him."
+    ],
+    [
+     55,
+     "Holmes suspects his involvement in Douglas’s disappearance at sea."
+    ]
+   ]
+  },
+  {
+   "id": "macdonald",
+   "n": "Inspector Alec MacDonald",
+   "r": "Scotland Yard inspector",
+   "a": 41,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     41,
+     "Brings word of the killing at Birlstone."
+    ],
+    [
+     42,
+     "Asks Holmes about his suspicions of Moriarty."
+    ],
+    [
+     47,
+     "Hears Douglas explain the death of Baldwin."
+    ]
+   ]
+  },
+  {
+   "id": "douglas",
+   "n": "John Douglas",
+   "r": "Birlstone Manor resident",
+   "a": 41,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     41,
+     "Is named in the message Holmes deciphers and in MacDonald’s news."
+    ],
+    [
+     43,
+     "Is believed to be the victim of the killing at Birlstone."
+    ],
+    [
+     47,
+     "Comes out of hiding and says he killed Baldwin during a struggle."
+    ],
+    [
+     54,
+     "His account reveals the former identities John McMurdo and Birdy Edwards."
+    ],
+    [
+     55,
+     "Is reported lost at sea."
+    ]
+   ],
+   "main": true,
+   "dead": 55
+  },
+  {
+   "id": "barker",
+   "n": "Cecil Barker",
+   "r": "Friend of John Douglas",
+   "a": 43,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     43,
+     "Reports discovering the scene after hearing a gunshot."
+    ],
+    [
+     46,
+     "Is caught retrieving a bundle from the moat."
+    ],
+    [
+     47,
+     "Has helped Douglas conceal what really happened."
+    ],
+    [
+     55,
+     "Brings news of Douglas’s disappearance at sea."
+    ]
+   ]
+  },
+  {
+   "id": "mrs-douglas",
+   "n": "Mrs. Douglas",
+   "r": "John Douglas’s wife",
+   "a": 43,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     43,
+     "Is at the manor when the body is discovered."
+    ],
+    [
+     45,
+     "Watson observes her speaking privately with Barker."
+    ],
+    [
+     47,
+     "Knows Douglas survived and has helped keep him hidden."
+    ]
+   ]
+  },
+  {
+   "id": "baldwin",
+   "n": "Ted Baldwin",
+   "r": "Birlstone victim",
+   "a": 47,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     47,
+     "Is identified as the man Douglas killed in the struggle at Birlstone."
+    ],
+    [
+     48,
+     "Earlier threatened McMurdo over Ettie Shafter."
+    ],
+    [
+     54,
+     "Is among the lodge members arrested when McMurdo reveals his identity."
+    ]
+   ],
+   "dead": 47
+  },
+  {
+   "id": "mcmurdo",
+   "n": "John McMurdo",
+   "r": "Newcomer to Vermissa",
+   "a": 48,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     48,
+     "Arrives in the valley with a letter for the lodge and takes rooms with the Shafters."
+    ],
+    [
+     49,
+     "Seeks McGinty’s approval and clashes with Baldwin over Ettie."
+    ],
+    [
+     50,
+     "Joins Lodge 341."
+    ],
+    [
+     54,
+     "Reveals that he is the investigator the lodge has been hunting."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     54,
+     "Birdy Edwards"
+    ]
+   ]
+  },
+  {
+   "id": "mcginty",
+   "n": "Jack McGinty",
+   "r": "Vermissa lodge leader",
+   "a": 49,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     49,
+     "Meets McMurdo as the Bodymaster of the local lodge."
+    ],
+    [
+     53,
+     "Agrees to McMurdo’s plan to trap Birdy Edwards."
+    ],
+    [
+     54,
+     "Is arrested and subsequently executed for the lodge’s crimes."
+    ]
+   ],
+   "dead": 54
+  },
+  {
+   "id": "ettie",
+   "n": "Ettie Shafter",
+   "r": "Vermissa boardinghouse resident",
+   "a": 48,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     48,
+     "Meets McMurdo at her father’s house, where he comes to board."
+    ],
+    [
+     48,
+     "Is under pressure from Baldwin, who expects her to marry him."
+    ],
+    [
+     54,
+     "Leaves with Edwards after the arrests and marries him."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "holmes",
+   "watson",
+   0
+  ],
+  [
+   "holmes",
+   "gregson",
+   1
+  ],
+  [
+   "holmes",
+   "lestrade",
+   2
+  ],
+  [
+   "gregson",
+   "lestrade",
+   2
+  ],
+  [
+   "holmes",
+   "drebber",
+   2
+  ],
+  [
+   "drebber",
+   "stangerson",
+   2
+  ],
+  [
+   "holmes",
+   "hope",
+   6
+  ],
+  [
+   "john-ferrier",
+   "lucy",
+   7
+  ],
+  [
+   "lucy",
+   "hope",
+   8
+  ],
+  [
+   "lucy",
+   "drebber",
+   11
+  ],
+  [
+   "hope",
+   "drebber",
+   12
+  ],
+  [
+   "hope",
+   "stangerson",
+   12
+  ],
+  [
+   "watson",
+   "mary",
+   15
+  ],
+  [
+   "holmes",
+   "mary",
+   15
+  ],
+  [
+   "mary",
+   "thaddeus",
+   17
+  ],
+  [
+   "thaddeus",
+   "bartholomew",
+   17
+  ],
+  [
+   "holmes",
+   "jones",
+   19
+  ],
+  [
+   "jones",
+   "thaddeus",
+   19
+  ],
+  [
+   "holmes",
+   "small",
+   19
+  ],
+  [
+   "small",
+   "tonga",
+   23
+  ],
+  [
+   "holmes",
+   "mortimer",
+   26
+  ],
+  [
+   "mortimer",
+   "charles",
+   27
+  ],
+  [
+   "charles",
+   "henry",
+   28
+  ],
+  [
+   "holmes",
+   "henry",
+   29
+  ],
+  [
+   "watson",
+   "henry",
+   29
+  ],
+  [
+   "watson",
+   "barrymore",
+   31
+  ],
+  [
+   "watson",
+   "stapleton",
+   32
+  ],
+  [
+   "watson",
+   "beryl",
+   32
+  ],
+  [
+   "stapleton",
+   "beryl",
+   32
+  ],
+  [
+   "barrymore",
+   "selden",
+   34
+  ],
+  [
+   "charles",
+   "laura",
+   36
+  ],
+  [
+   "watson",
+   "laura",
+   36
+  ],
+  [
+   "holmes",
+   "stapleton",
+   37
+  ],
+  [
+   "holmes",
+   "laura",
+   38
+  ],
+  [
+   "laura",
+   "stapleton",
+   38
+  ],
+  [
+   "stapleton",
+   "charles",
+   40
+  ],
+  [
+   "holmes",
+   "moriarty",
+   41
+  ],
+  [
+   "holmes",
+   "macdonald",
+   41
+  ],
+  [
+   "watson",
+   "macdonald",
+   41
+  ],
+  [
+   "barker",
+   "douglas",
+   43
+  ],
+  [
+   "mrs-douglas",
+   "douglas",
+   43
+  ],
+  [
+   "barker",
+   "mrs-douglas",
+   45
+  ],
+  [
+   "holmes",
+   "douglas",
+   47
+  ],
+  [
+   "douglas",
+   "baldwin",
+   47
+  ],
+  [
+   "mcmurdo",
+   "ettie",
+   48
+  ],
+  [
+   "ettie",
+   "baldwin",
+   48
+  ],
+  [
+   "mcmurdo",
+   "baldwin",
+   48
+  ],
+  [
+   "mcmurdo",
+   "mcginty",
+   49
+  ],
+  [
+   "mcmurdo",
+   "douglas",
+   54
+  ]
+ ],
+ "couples": [
+  [
+   "hope",
+   "lucy",
+   8,
+   11
+  ],
+  [
+   "watson",
+   "mary",
+   24
+  ],
+  [
+   "stapleton",
+   "beryl",
+   36
+  ],
+  [
+   "douglas",
+   "mrs-douglas",
+   43,
+   55
+  ],
+  [
+   "mcmurdo",
+   "ettie",
+   54
+  ]
+ ],
+ "kids": [
+  [
+   "john-ferrier",
+   "lucy",
+   7
+  ]
+ ]
+}

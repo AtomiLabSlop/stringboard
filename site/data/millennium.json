@@ -1,0 +1,3063 @@
+{
+ "id": "millennium",
+ "title": "Millennium",
+ "type": "book",
+ "parts": [
+  {
+   "n": "The Girl with the Dragon Tattoo",
+   "short": "Dragon Tattoo",
+   "chapters": 31
+  },
+  {
+   "n": "The Girl Who Played with Fire",
+   "short": "Played with Fire",
+   "chapters": 33
+  },
+  {
+   "n": "The Girl Who Kicked the Hornet’s Nest",
+   "short": "Hornet’s Nest",
+   "chapters": 29
+  }
+ ],
+ "unit": "Chapter",
+ "partLabel": "Book",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1000,
+   "title": "Prologue",
+   "text": "An elderly man receives a pressed flower on his birthday from an unknown sender, as he has for years. He calls a retired detective, who understands why the routine delivery troubles him.",
+   "kw": [
+    "pressed flower",
+    "birthday",
+    "anonymous sender",
+    "retired detective",
+    "parcel"
+   ]
+  },
+  {
+   "ch": 1001,
+   "title": "Chapter 1",
+   "text": "Mikael Blomkvist leaves court after being convicted of libeling financier Hans-Erik Wennerström. He recalls the source who set him on the story and wonders where his reporting went wrong.",
+   "kw": [
+    "Blomkvist",
+    "Wennerström",
+    "Lindberg",
+    "Millennium",
+    "libel"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "Chapter 2",
+   "text": "Milton Security’s Dragan Armansky and lawyer Dirch Frode meet with investigator Lisbeth Salander. Salander gives Frode her assessment of Blomkvist and doubts that he knowingly published a false story.",
+   "kw": [
+    "Salander",
+    "Armansky",
+    "Frode",
+    "Blomkvist",
+    "Milton Security",
+    "report"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "Chapter 3",
+   "text": "Blomkvist discusses the fallout with Erika Berger, his colleague and longtime lover. They decide that a temporary departure from Millennium gives the magazine a better chance of weathering the verdict.",
+   "kw": [
+    "Blomkvist",
+    "Berger",
+    "Millennium",
+    "Beckman",
+    "advertisers"
+   ]
+  },
+  {
+   "ch": 1004,
+   "title": "Chapter 4",
+   "text": "Frode contacts Blomkvist with a commission from retired industrialist Henrik Vanger. In Hedeby, Henrik explains the family history and introduces the story of his missing great-niece, Harriet.",
+   "kw": [
+    "Frode",
+    "Henrik Vanger",
+    "Harriet",
+    "Blomkvist",
+    "Hedeby",
+    "family"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "Chapter 5",
+   "text": "Henrik describes the day Harriet vanished during a parade and an accident that blocked the island’s bridge. He asks Blomkvist to find out what happened under cover of writing a family history.",
+   "kw": [
+    "Henrik Vanger",
+    "Harriet",
+    "Blomkvist",
+    "bridge",
+    "parade",
+    "Vanger family"
+   ]
+  },
+  {
+   "ch": 1006,
+   "title": "Chapter 6",
+   "text": "Henrik shows Blomkvist a photograph from the day of the disappearance and explains the birthday flowers he still receives. He offers information about Wennerström as an incentive, while Salander separately seeks help from Plague.",
+   "kw": [
+    "Henrik Vanger",
+    "Blomkvist",
+    "Harriet",
+    "pressed flowers",
+    "Wennerström",
+    "Plague"
+   ]
+  },
+  {
+   "ch": 1007,
+   "title": "Chapter 7",
+   "text": "Blomkvist tells Berger he plans to take Henrik’s commission. They argue about the future of Millennium before reaching a decision about how the magazine will manage his absence.",
+   "kw": [
+    "Blomkvist",
+    "Berger",
+    "Dahlmann",
+    "Millennium",
+    "Vanger commission"
+   ]
+  },
+  {
+   "ch": 1008,
+   "title": "Chapter 8",
+   "text": "Blomkvist moves into a guesthouse in Hedeby and receives the records Henrik has collected. The retired detective’s investigation gives him a detailed account of the disappearance, but few leads to pursue.",
+   "kw": [
+    "Blomkvist",
+    "Henrik Vanger",
+    "Frode",
+    "Morell",
+    "Hedeby",
+    "case files"
+   ]
+  },
+  {
+   "ch": 1009,
+   "title": "Chapter 9",
+   "text": "Martin Vanger visits Blomkvist, who continues interviewing Henrik about the family’s past. Salander adjusts to a new guardian, Nils Bjurman, after Holger Palmgren falls ill.",
+   "kw": [
+    "Martin Vanger",
+    "Henrik Vanger",
+    "Blomkvist",
+    "Salander",
+    "Bjurman",
+    "Palmgren"
+   ]
+  },
+  {
+   "ch": 1010,
+   "title": "Chapter 10",
+   "text": "Blomkvist dines with Martin and meets the open hostility of Harriet’s mother, Isabella. Salander’s dealings with Bjurman make clear that he intends to exercise control over her finances.",
+   "kw": [
+    "Blomkvist",
+    "Martin Vanger",
+    "Isabella",
+    "Salander",
+    "Bjurman",
+    "Hedeby"
+   ]
+  },
+  {
+   "ch": 1011,
+   "title": "Chapter 11",
+   "text": "Berger visits Hedeby and discusses Millennium’s financial problems with Henrik. Blomkvist notices a puzzling list in Harriet’s datebook, while Bjurman uses Salander’s need for money to abuse her.",
+   "kw": [
+    "Berger",
+    "Henrik Vanger",
+    "Harriet",
+    "datebook",
+    "Salander",
+    "Bjurman"
+   ]
+  },
+  {
+   "ch": 1012,
+   "title": "Chapter 12",
+   "text": "Salander weighs the risk of reporting Bjurman and concludes that she cannot rely on the authorities to protect her. She decides to obtain evidence that she can use against him.",
+   "kw": [
+    "Salander",
+    "Bjurman",
+    "guardianship",
+    "evidence",
+    "police"
+   ]
+  },
+  {
+   "ch": 1013,
+   "title": "Chapter 13",
+   "text": "Salander investigates Bjurman’s background and arranges to record an encounter with him. The meeting becomes a serious assault, leaving her injured but in possession of the recording.",
+   "kw": [
+    "Salander",
+    "Bjurman",
+    "recording",
+    "assault",
+    "guardianship"
+   ]
+  },
+  {
+   "ch": 1014,
+   "title": "Chapter 14",
+   "text": "As word of the Vangers’ financial backing for Millennium spreads, Blomkvist resents the leverage it gives Henrik. Salander confronts Bjurman with her recording and lays down terms for regaining control of her affairs.",
+   "kw": [
+    "Blomkvist",
+    "Millennium",
+    "Henrik Vanger",
+    "Salander",
+    "Bjurman",
+    "recording"
+   ]
+  },
+  {
+   "ch": 1015,
+   "title": "Chapter 15",
+   "text": "Blomkvist returns to Hedeby after serving his prison sentence and again studies the photographs. His relationship with Cecilia resumes briefly, but an unexpected encounter with Berger complicates it.",
+   "kw": [
+    "Blomkvist",
+    "Cecilia",
+    "Berger",
+    "Henrik Vanger",
+    "Hedeby",
+    "photographs"
+   ]
+  },
+  {
+   "ch": 1016,
+   "title": "Chapter 16",
+   "text": "A photograph from the parade shows Harriet reacting to someone outside the frame. Blomkvist studies the crowd for a second photographer whose pictures might reveal what Harriet saw.",
+   "kw": [
+    "Blomkvist",
+    "Harriet",
+    "parade",
+    "photographs",
+    "photographer"
+   ]
+  },
+  {
+   "ch": 1017,
+   "title": "Chapter 17",
+   "text": "Pernilla recognizes that the numbers in Harriet’s notes refer to Bible verses. After Henrik has a heart attack, Blomkvist tells Frode that he needs another researcher to follow the leads.",
+   "kw": [
+    "Pernilla",
+    "Blomkvist",
+    "Harriet",
+    "Bible verses",
+    "Henrik Vanger",
+    "Frode"
+   ]
+  },
+  {
+   "ch": 1018,
+   "title": "Chapter 18",
+   "text": "Blomkvist goes to Salander’s home and tells her he knows she investigated him. After checking his story, she agrees to help him work through the evidence about Harriet.",
+   "kw": [
+    "Blomkvist",
+    "Salander",
+    "Armansky",
+    "Frode",
+    "Harriet",
+    "Hedeby"
+   ]
+  },
+  {
+   "ch": 1019,
+   "title": "Chapter 19",
+   "text": "Salander starts matching Harriet’s notes to old murders, while Blomkvist pursues photographs from the parade. The Vanger family grows more hostile as he continues investigating during Henrik’s hospital stay.",
+   "kw": [
+    "Salander",
+    "Blomkvist",
+    "Harriet",
+    "Henrik Vanger",
+    "Bible verses",
+    "parade"
+   ]
+  },
+  {
+   "ch": 1020,
+   "title": "Chapter 20",
+   "text": "Salander explains what she has found in the records and chooses to stay on the case after completing the original assignment. Blomkvist and Frode discuss the pressure from Isabella and the trouble at Millennium.",
+   "kw": [
+    "Salander",
+    "Blomkvist",
+    "Frode",
+    "Isabella",
+    "Millennium",
+    "murder records"
+   ]
+  },
+  {
+   "ch": 1021,
+   "title": "Chapter 21",
+   "text": "A newspaper article threatens Blomkvist’s cover, and Martin presses him to return to Millennium. Blomkvist continues the investigation, and his partnership with Salander becomes personal.",
+   "kw": [
+    "Blomkvist",
+    "Martin Vanger",
+    "Salander",
+    "Hedeby Courier",
+    "Millennium"
+   ]
+  },
+  {
+   "ch": 1022,
+   "title": "Chapter 22",
+   "text": "Blomkvist questions Harriet’s old pastor, Otto Falk, then narrowly escapes a shooting. Salander gets him treated and takes steps to warn them of anyone approaching the guesthouse.",
+   "kw": [
+    "Blomkvist",
+    "Salander",
+    "Otto Falk",
+    "Harriet",
+    "shooting",
+    "guesthouse"
+   ]
+  },
+  {
+   "ch": 1023,
+   "title": "Chapter 23",
+   "text": "Blomkvist identifies Anita in a photograph and pieces together a lead that takes him to Martin. Martin captures him, while Salander follows her own line of research.",
+   "kw": [
+    "Blomkvist",
+    "Salander",
+    "Martin Vanger",
+    "Anita Vanger",
+    "photographs",
+    "cellar"
+   ]
+  },
+  {
+   "ch": 1024,
+   "title": "Chapter 24",
+   "text": "Martin admits his part in the murders and implicates his father, Gottfried. Salander rescues Blomkvist, and Martin dies in a road crash while trying to flee.",
+   "kw": [
+    "Martin Vanger",
+    "Gottfried",
+    "Blomkvist",
+    "Salander",
+    "cellar",
+    "crash"
+   ]
+  },
+  {
+   "ch": 1025,
+   "title": "Chapter 25",
+   "text": "Salander and Blomkvist examine what Martin left behind and reconsider whether Harriet died. In London, a conversation with Anita leads them to a phone number in Australia.",
+   "kw": [
+    "Salander",
+    "Blomkvist",
+    "Martin Vanger",
+    "Anita Vanger",
+    "Harriet",
+    "Australia"
+   ]
+  },
+  {
+   "ch": 1026,
+   "title": "Chapter 26",
+   "text": "Blomkvist finds Harriet alive on an Australian farm, where she is known as Anita Cochran. She tells him how she escaped with Anita’s help and what happened between her, Gottfried and Martin.",
+   "kw": [
+    "Blomkvist",
+    "Harriet",
+    "Anita Cochran",
+    "Anita Vanger",
+    "Gottfried",
+    "Australia"
+   ]
+  },
+  {
+   "ch": 1027,
+   "title": "Chapter 27",
+   "text": "Blomkvist arranges for Harriet to see Henrik again and learns that Henrik’s information about Wennerström is out of date. Salander then offers evidence she gathered independently.",
+   "kw": [
+    "Blomkvist",
+    "Harriet",
+    "Henrik Vanger",
+    "Salander",
+    "Frode",
+    "Wennerström"
+   ]
+  },
+  {
+   "ch": 1028,
+   "title": "Chapter 28",
+   "text": "Salander identifies who has been passing information from Millennium, and Blomkvist brings Berger into the new investigation. They agree to pursue the Wennerström story while protecting Salander as the source.",
+   "kw": [
+    "Salander",
+    "Blomkvist",
+    "Berger",
+    "Dahlmann",
+    "Millennium",
+    "Wennerström"
+   ]
+  },
+  {
+   "ch": 1029,
+   "title": "Chapter 29",
+   "text": "As Millennium prepares to publish, Salander travels to Zurich under the name Irene Nesser. She uses the financial information she obtained to take money from Wennerström’s hidden accounts.",
+   "kw": [
+    "Salander",
+    "Irene Nesser",
+    "Zurich",
+    "Wennerström",
+    "Millennium",
+    "accounts"
+   ]
+  },
+  {
+   "ch": 1030,
+   "title": "Epilogue: Final Audit",
+   "text": "Millennium’s exposé restores Blomkvist’s standing, and Wennerström is later found dead in Spain. Salander considers telling Blomkvist how she feels, but turns away after seeing him with Berger.",
+   "kw": [
+    "Millennium",
+    "Blomkvist",
+    "Berger",
+    "Salander",
+    "Wennerström",
+    "Christmas"
+   ]
+  },
+  {
+   "ch": 2000,
+   "title": "Prologue",
+   "text": "A girl spends her thirteenth birthday strapped to a bed in a room she cannot leave. A man comes in to tighten the restraints, and she retreats into a memory that helps her endure his presence.",
+   "kw": [
+    "girl",
+    "thirteenth birthday",
+    "restraints",
+    "room",
+    "memory"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "Chapter 1",
+   "text": "In Grenada, Salander grows concerned about how a man at her hotel treats his wife. Back in Stockholm, Blomkvist keeps trying to contact her and begins to accept that she has chosen to stay away.",
+   "kw": [
+    "Salander",
+    "Blomkvist",
+    "Forbes",
+    "Grenada",
+    "hotel",
+    "mathematics"
+   ]
+  },
+  {
+   "ch": 2002,
+   "title": "Chapter 2",
+   "text": "Bjurman revisits the files on Salander’s childhood and seeks someone who might help him retaliate. A large blond man arrives at a café in response to his letter.",
+   "kw": [
+    "Bjurman",
+    "Salander",
+    "Palmgren",
+    "blond man",
+    "café",
+    "files"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "Chapter 3",
+   "text": "As a hurricane hits Grenada, Salander realizes that Forbes means to use it as cover to kill his wife. She intervenes and brings the injured woman back to shelter.",
+   "kw": [
+    "Salander",
+    "Forbes",
+    "Geraldine",
+    "Grenada",
+    "hurricane",
+    "hotel"
+   ]
+  },
+  {
+   "ch": 2004,
+   "title": "Chapter 4",
+   "text": "Salander comes back to Stockholm and settles into a new apartment while keeping it separate from her old address. At Millennium, journalist Dag Svensson proposes publishing his and Mia Johansson’s work on sex trafficking.",
+   "kw": [
+    "Salander",
+    "Stockholm",
+    "Dag Svensson",
+    "Mia Johansson",
+    "Berger",
+    "Millennium"
+   ]
+  },
+  {
+   "ch": 2005,
+   "title": "Chapter 5",
+   "text": "Salander visits the home where her mother died and sorts through some of the belongings she left. The Millennium team meets Dag and Mia to learn more about their research and the cases it documents.",
+   "kw": [
+    "Salander",
+    "Agneta",
+    "Dag Svensson",
+    "Mia Johansson",
+    "Millennium",
+    "thesis"
+   ]
+  },
+  {
+   "ch": 2006,
+   "title": "Chapter 6",
+   "text": "Salander visits Milton Security after hours and later reconnects with Miriam Wu. Meanwhile, the Millennium board meets and Blomkvist sees Harriet while she is in Stockholm.",
+   "kw": [
+    "Salander",
+    "Armansky",
+    "Miriam Wu",
+    "Harriet",
+    "Blomkvist",
+    "Millennium"
+   ]
+  },
+  {
+   "ch": 2007,
+   "title": "Chapter 7",
+   "text": "The blond man does business with Magge Lundin of the Svavelsjö motorcycle club. Salander arranges for Miriam to use her old apartment on Lundagatan.",
+   "kw": [
+    "blond man",
+    "Magge Lundin",
+    "Svavelsjö",
+    "Salander",
+    "Miriam Wu",
+    "Lundagatan"
+   ]
+  },
+  {
+   "ch": 2008,
+   "title": "Chapter 8",
+   "text": "Salander sees Armansky and visits Palmgren, who has made progress after his stroke. Dag and Mia struggle to find Gunnar Björck and consider what they know about someone called Zala.",
+   "kw": [
+    "Salander",
+    "Palmgren",
+    "Armansky",
+    "Dag Svensson",
+    "Björck",
+    "Zala"
+   ]
+  },
+  {
+   "ch": 2009,
+   "title": "Chapter 9",
+   "text": "Salander arranges funding for Palmgren’s care and learns more about Dag’s investigation through his correspondence with Blomkvist. Dag tries to find Björck, while Bjurman learns that Salander is back in Sweden.",
+   "kw": [
+    "Salander",
+    "Palmgren",
+    "Dag Svensson",
+    "Blomkvist",
+    "Björck",
+    "Bjurman"
+   ]
+  },
+  {
+   "ch": 2010,
+   "title": "Chapter 10",
+   "text": "Salander observes Bjurman meeting the blond man and follows the connection to the motorcycle club. Later, Blomkvist sees a man attack Salander outside her old building and is left with her bag after she escapes.",
+   "kw": [
+    "Salander",
+    "Bjurman",
+    "blond man",
+    "Magge Lundin",
+    "Blomkvist",
+    "Lundagatan"
+   ]
+  },
+  {
+   "ch": 2011,
+   "title": "Chapter 11",
+   "text": "Salander visits Dag and Mia to ask what their research revealed about Zala. Later that evening, Blomkvist goes to collect material from them and finds both of them shot dead.",
+   "kw": [
+    "Salander",
+    "Dag Svensson",
+    "Mia Johansson",
+    "Zala",
+    "Blomkvist",
+    "Annika"
+   ]
+  },
+  {
+   "ch": 2012,
+   "title": "Chapter 12",
+   "text": "Blomkvist tells Berger that Dag and Mia have been killed. As the news reaches Millennium’s staff, they consider whether the investigation they were about to publish made the couple targets.",
+   "kw": [
+    "Blomkvist",
+    "Berger",
+    "Dag Svensson",
+    "Mia Johansson",
+    "Millennium",
+    "manuscript"
+   ]
+  },
+  {
+   "ch": 2013,
+   "title": "Chapter 13",
+   "text": "Jan Bublanski takes charge of the murder investigation and assigns work to his team. The gun at the scene is traced to Bjurman, prompting Bublanski and Sonja Modig to look for him.",
+   "kw": [
+    "Bublanski",
+    "Modig",
+    "Ekström",
+    "Bjurman",
+    "forensics",
+    "weapon"
+   ]
+  },
+  {
+   "ch": 2014,
+   "title": "Chapter 14",
+   "text": "Modig finds Bjurman dead in his apartment, and the police turn their attention to Salander. While officers search her old address, Blomkvist and Berger decide they still want to publish Dag’s findings.",
+   "kw": [
+    "Modig",
+    "Bjurman",
+    "Salander",
+    "Blomkvist",
+    "Berger",
+    "search"
+   ]
+  },
+  {
+   "ch": 2015,
+   "title": "Chapter 15",
+   "text": "Ekström names Salander as the prime suspect in all three murders. Bublanski and Modig review conflicting information about her as Millennium debates how to respond.",
+   "kw": [
+    "Ekström",
+    "Salander",
+    "Bublanski",
+    "Modig",
+    "Millennium",
+    "press conference"
+   ]
+  },
+  {
+   "ch": 2016,
+   "title": "Chapter 16",
+   "text": "Blomkvist and Malin Eriksson examine Dag’s notes as Salander’s photograph appears in the news. Armansky tries to reconcile the accusations with the investigator he employed.",
+   "kw": [
+    "Blomkvist",
+    "Eriksson",
+    "Salander",
+    "Armansky",
+    "Dag Svensson",
+    "news"
+   ]
+  },
+  {
+   "ch": 2017,
+   "title": "Chapter 17",
+   "text": "Blomkvist leaves Salander a message asking her to make contact, and Armansky assigns employees to help the police. Peter Teleborian tells the investigation team his version of Salander’s childhood treatment.",
+   "kw": [
+    "Blomkvist",
+    "Salander",
+    "Armansky",
+    "Teleborian",
+    "Faste",
+    "Milton Security"
+   ]
+  },
+  {
+   "ch": 2018,
+   "title": "Chapter 18",
+   "text": "The police and Milton Security compare what they know while Blomkvist and Eriksson list people threatened by Dag’s work. Berger learns that the newspaper recruiting her wants her to start earlier than expected.",
+   "kw": [
+    "Blomkvist",
+    "Eriksson",
+    "Berger",
+    "Hedström",
+    "Harriet",
+    "investigation"
+   ]
+  },
+  {
+   "ch": 2019,
+   "title": "Chapter 19",
+   "text": "Blomkvist tracks down one of Dag’s contacts and confronts Björck. The police question Miriam, and Salander sends Blomkvist another message pointing him toward an old report.",
+   "kw": [
+    "Blomkvist",
+    "Björck",
+    "Salander",
+    "Miriam Wu",
+    "Bublanski",
+    "police report"
+   ]
+  },
+  {
+   "ch": 2020,
+   "title": "Chapter 20",
+   "text": "Bublanski asks Modig to follow leads beyond the search for Salander. A story based on information Hedström gives reporter Tony Scala brings the press to Miriam’s door.",
+   "kw": [
+    "Bublanski",
+    "Modig",
+    "Hedström",
+    "Tony Scala",
+    "Miriam Wu",
+    "press"
+   ]
+  },
+  {
+   "ch": 2021,
+   "title": "Chapter 21",
+   "text": "Salander follows the coverage from her new apartment and recalls why she stopped trusting the authorities. She begins assembling her own record of what the police and press are saying about her.",
+   "kw": [
+    "Salander",
+    "Teleborian",
+    "guardianship",
+    "Fiskargatan",
+    "police",
+    "news"
+   ]
+  },
+  {
+   "ch": 2022,
+   "title": "Chapter 22",
+   "text": "Salander searches Bjurman’s apartment and finds a lead to his cabin. Boxer Paolo Roberto tells Blomkvist that he knows Salander from the gym and doubts she committed the murders.",
+   "kw": [
+    "Salander",
+    "Bjurman",
+    "Plague",
+    "Paolo Roberto",
+    "Blomkvist",
+    "cabin"
+   ]
+  },
+  {
+   "ch": 2023,
+   "title": "Chapter 23",
+   "text": "Salander tells Blomkvist she saw Dag and Mia on the night they died and urges him to follow Zala and the blond man. Modig finds a reason to question the police theory after looking more closely at Dag’s work.",
+   "kw": [
+    "Salander",
+    "Blomkvist",
+    "Modig",
+    "Zala",
+    "blond man",
+    "manuscript"
+   ]
+  },
+  {
+   "ch": 2024,
+   "title": "Chapter 24",
+   "text": "Salander questions journalist Per-Åke Sandström about his involvement with people named in Dag’s work. Blomkvist presses Björck to tell him about Zala, while Paolo tries to contact Miriam.",
+   "kw": [
+    "Salander",
+    "Sandström",
+    "Blomkvist",
+    "Björck",
+    "Paolo Roberto",
+    "Zala"
+   ]
+  },
+  {
+   "ch": 2025,
+   "title": "Chapter 25",
+   "text": "A large blond man kidnaps Miriam from outside her building, and Paolo follows the van to a warehouse. He fights the kidnapper, and he and Miriam manage to get away injured.",
+   "kw": [
+    "Miriam Wu",
+    "Paolo Roberto",
+    "blond man",
+    "van",
+    "warehouse",
+    "Lundagatan"
+   ]
+  },
+  {
+   "ch": 2026,
+   "title": "Chapter 26",
+   "text": "Salander finds records in Bjurman’s cabin linking Björck to Teleborian and escapes when two bikers arrive. The blond man’s recollections reveal to the reader that he killed Bjurman, Dag and Mia.",
+   "kw": [
+    "Salander",
+    "Bjurman",
+    "Björck",
+    "Teleborian",
+    "blond man",
+    "cabin"
+   ]
+  },
+  {
+   "ch": 2027,
+   "title": "Chapter 27",
+   "text": "Björck tells Blomkvist that Zala is Alexander Zalachenko, a former Soviet agent protected after his defection. Police responding to the attack at Bjurman’s cabin connect it to Salander and the motorcycle club.",
+   "kw": [
+    "Blomkvist",
+    "Björck",
+    "Zala",
+    "Zalachenko",
+    "Bjurman",
+    "cabin"
+   ]
+  },
+  {
+   "ch": 2028,
+   "title": "Chapter 28",
+   "text": "Palmgren tells Blomkvist that Zalachenko is Salander’s father and explains what happened when she tried to protect her mother. Salander pieces together why the authorities arranged her confinement.",
+   "kw": [
+    "Palmgren",
+    "Blomkvist",
+    "Salander",
+    "Agneta",
+    "Zalachenko",
+    "confinement"
+   ]
+  },
+  {
+   "ch": 2029,
+   "title": "Chapter 29",
+   "text": "Salander learns that Miriam and Paolo have been injured and sets out to find Zalachenko herself. Blomkvist reads her message and uses the keys in her bag to look for her.",
+   "kw": [
+    "Salander",
+    "Miriam Wu",
+    "Paolo Roberto",
+    "Zalachenko",
+    "Blomkvist",
+    "keys"
+   ]
+  },
+  {
+   "ch": 2030,
+   "title": "Chapter 30",
+   "text": "Paolo identifies the blond man as Ronald Niedermann, and Blomkvist learns of his link to a company in Gosseberga. Salander follows a lead from a post-office box as their searches converge on the same farm.",
+   "kw": [
+    "Paolo Roberto",
+    "Ronald Niedermann",
+    "Blomkvist",
+    "Salander",
+    "Gosseberga",
+    "post-office box"
+   ]
+  },
+  {
+   "ch": 2031,
+   "title": "Chapter 31",
+   "text": "At the farm, Zalachenko confirms Niedermann’s role in the murders and the family connection between him and Salander. Zalachenko shoots Salander, and Niedermann buries her in the woods.",
+   "kw": [
+    "Salander",
+    "Zalachenko",
+    "Niedermann",
+    "Gosseberga",
+    "farm",
+    "grave"
+   ]
+  },
+  {
+   "ch": 2032,
+   "title": "Chapter 32",
+   "text": "Salander digs herself out, wounds Zalachenko and drives Niedermann away. Blomkvist stops Niedermann on the road and finds Salander alive in the farmhouse, where he calls for help.",
+   "kw": [
+    "Salander",
+    "Zalachenko",
+    "Niedermann",
+    "Blomkvist",
+    "Gosseberga",
+    "ambulance"
+   ]
+  },
+  {
+   "ch": 3001,
+   "title": "Chapter 1",
+   "text": "At Sahlgrenska hospital, Anders Jonasson operates on Salander after she is brought in with serious gunshot wounds. At Gosseberga, a local officer detains Blomkvist and fails to act on his warning in time to prevent Niedermann’s escape.",
+   "kw": [
+    "Jonasson",
+    "Salander",
+    "Blomkvist",
+    "Niedermann",
+    "Paulsson",
+    "Sahlgrenska"
+   ]
+  },
+  {
+   "ch": 3002,
+   "title": "Chapter 2",
+   "text": "Blomkvist tells investigators how the shooting connects to Björck and the Security Police. In Stockholm, Berger tells Millennium’s staff that she is leaving for Svenska Morgon-Posten.",
+   "kw": [
+    "Blomkvist",
+    "Björck",
+    "Bublanski",
+    "Ekström",
+    "Berger",
+    "Millennium"
+   ]
+  },
+  {
+   "ch": 3003,
+   "title": "Chapter 3",
+   "text": "Zalachenko gives police his version of the events at the farm and lays blame on Niedermann. Salander briefly regains consciousness, and Blomkvist begins putting together the account he intends to publish.",
+   "kw": [
+    "Zalachenko",
+    "Niedermann",
+    "Salander",
+    "Jonasson",
+    "Blomkvist",
+    "exposé"
+   ]
+  },
+  {
+   "ch": 3004,
+   "title": "Chapter 4",
+   "text": "Lundin faces charges connected to Miriam’s kidnapping. Nieminen learns Niedermann has turned on the motorcycle club, prompting him to pursue Niedermann himself.",
+   "kw": [
+    "Lundin",
+    "Nieminen",
+    "Niedermann",
+    "Miriam Wu",
+    "Svavelsjö",
+    "police"
+   ]
+  },
+  {
+   "ch": 3005,
+   "title": "Chapter 5",
+   "text": "Blomkvist asks his sister, lawyer Annika Giannini, to represent Salander. Evert Gullberg returns to Stockholm, and his recollections reveal how the covert Section acquired and protected Zalachenko.",
+   "kw": [
+    "Blomkvist",
+    "Giannini",
+    "Salander",
+    "Gullberg",
+    "Zalachenko",
+    "Section"
+   ]
+  },
+  {
+   "ch": 3006,
+   "title": "Chapter 6",
+   "text": "Gullberg and the Section devise a response to the risk of exposure and target the copies of Björck’s report. In hospital, Salander learns that her father is recovering close by and worries that he may come after her.",
+   "kw": [
+    "Gullberg",
+    "Clinton",
+    "Björck",
+    "Salander",
+    "Zalachenko",
+    "Section"
+   ]
+  },
+  {
+   "ch": 3007,
+   "title": "Chapter 7",
+   "text": "Blomkvist organizes protection with Milton Security as the Section moves to contain the case. Gullberg shoots Zalachenko in the hospital and then shoots himself.",
+   "kw": [
+    "Blomkvist",
+    "Armansky",
+    "Gullberg",
+    "Zalachenko",
+    "Sahlgrenska",
+    "Section"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "Chapter 8",
+   "text": "Berger begins running the newsroom at Svenska Morgon-Posten. Blomkvist takes precautions after identifying a man following him and arranges to learn more about the hospital ward.",
+   "kw": [
+    "Berger",
+    "Svenska Morgon-Posten",
+    "Blomkvist",
+    "Milton Security",
+    "surveillance",
+    "Sahlgrenska"
+   ]
+  },
+  {
+   "ch": 3009,
+   "title": "Chapter 9",
+   "text": "Berger takes charge when Håkan Morander dies in the newsroom. Björck is found hanged at his cabin, and Jonasson resists Teleborian’s attempt to gain access to Salander.",
+   "kw": [
+    "Berger",
+    "Morander",
+    "Björck",
+    "Jonasson",
+    "Teleborian",
+    "Salander"
+   ]
+  },
+  {
+   "ch": 3010,
+   "title": "Chapter 10",
+   "text": "Blomkvist decides how to present his findings in a book about the Section and seeks help from a hospital employee. Berger stops the newspaper from running a misleading story about Salander and puts a reporter on the campaign against her.",
+   "kw": [
+    "Blomkvist",
+    "Berger",
+    "Salander",
+    "Idris Ghidi",
+    "Section",
+    "newsroom"
+   ]
+  },
+  {
+   "ch": 3011,
+   "title": "Chapter 11",
+   "text": "Blomkvist meets Idris Ghidi and arranges a way to restore Salander’s access to the outside world. Georg Nyström gives Ekström a doctored report, and Bublanski is taken off the case.",
+   "kw": [
+    "Blomkvist",
+    "Idris Ghidi",
+    "Nyström",
+    "Ekström",
+    "Bublanski",
+    "report"
+   ]
+  },
+  {
+   "ch": 3012,
+   "title": "Chapter 12",
+   "text": "Armansky brings the case to Torsten Edklinth, who assigns Monica Figuerola to investigate. In the meantime, Berger receives the first of a series of abusive anonymous messages.",
+   "kw": [
+    "Armansky",
+    "Edklinth",
+    "Figuerola",
+    "Berger",
+    "Section",
+    "anonymous email"
+   ]
+  },
+  {
+   "ch": 3013,
+   "title": "Chapter 13",
+   "text": "Figuerola reports what she has learned about the surveillance operation. Jonasson gets a handheld computer to Salander, who works out how to get online from her hospital room.",
+   "kw": [
+    "Figuerola",
+    "Edklinth",
+    "Jonasson",
+    "Salander",
+    "handheld computer",
+    "Sahlgrenska"
+   ]
+  },
+  {
+   "ch": 3014,
+   "title": "Chapter 14",
+   "text": "Figuerola sees a man break into Blomkvist’s apartment, unaware that Milton Security is also recording the intrusion. Blomkvist finds that a copy of Björck’s report is gone, while Berger’s harassment escalates.",
+   "kw": [
+    "Figuerola",
+    "Blomkvist",
+    "Björck",
+    "Berger",
+    "Susanne Linder",
+    "break-in"
+   ]
+  },
+  {
+   "ch": 3015,
+   "title": "Chapter 15",
+   "text": "Salander reads Blomkvist’s draft account of the conspiracy from her hospital room. She contacts old allies from Hacker Republic and decides what help she wants from them.",
+   "kw": [
+    "Salander",
+    "Blomkvist",
+    "Plague",
+    "Trinity",
+    "Hacker Republic",
+    "manuscript"
+   ]
+  },
+  {
+   "ch": 3016,
+   "title": "Chapter 16",
+   "text": "Blomkvist works from Salander’s apartment and sees gaps in the prosecution material. Salander and Plague uncover incriminating material belonging to Teleborian.",
+   "kw": [
+    "Blomkvist",
+    "Salander",
+    "Plague",
+    "Teleborian",
+    "Ekström",
+    "evidence"
+   ]
+  },
+  {
+   "ch": 3017,
+   "title": "Chapter 17",
+   "text": "Figuerola and Edklinth take Blomkvist’s findings to government leaders, and the prime minister authorizes an internal investigation. Blomkvist and Figuerola also grow closer outside the case.",
+   "kw": [
+    "Figuerola",
+    "Edklinth",
+    "Blomkvist",
+    "prime minister",
+    "justice minister",
+    "inquiry"
+   ]
+  },
+  {
+   "ch": 3018,
+   "title": "Chapter 18",
+   "text": "Milton Security assigns Susanne Linder to protect Berger as the campaign against her escalates. Berger discovers that someone has taken private material from her home.",
+   "kw": [
+    "Berger",
+    "Linder",
+    "Milton Security",
+    "stalker",
+    "diaries",
+    "home"
+   ]
+  },
+  {
+   "ch": 3019,
+   "title": "Chapter 19",
+   "text": "Salander completes her account of what was done to her and makes it available to Blomkvist. On learning that Berger is being harassed, she starts investigating who sent the anonymous messages.",
+   "kw": [
+    "Salander",
+    "Blomkvist",
+    "Berger",
+    "autobiography",
+    "newsroom",
+    "stalker"
+   ]
+  },
+  {
+   "ch": 3020,
+   "title": "Chapter 20",
+   "text": "Blomkvist reads Salander’s account, while she finds a message connecting Teleborian to a man named Jonas. Blomkvist and Figuerola trace Jonas Sandberg to the Section’s premises.",
+   "kw": [
+    "Blomkvist",
+    "Salander",
+    "Teleborian",
+    "Figuerola",
+    "Jonas Sandberg",
+    "Artillerigatan"
+   ]
+  },
+  {
+   "ch": 3021,
+   "title": "Chapter 21",
+   "text": "Salander identifies the person harassing Berger as Peter Fredriksson. Linder intercepts him at Berger’s home, while Salander is moved from hospital to Kronoberg prison.",
+   "kw": [
+    "Salander",
+    "Fredriksson",
+    "Linder",
+    "Berger",
+    "Kronoberg",
+    "stalker"
+   ]
+  },
+  {
+   "ch": 3022,
+   "title": "Chapter 22",
+   "text": "Berger confronts publisher Magnus Borgsjö over a child-labor story that would affect his business interests. When he pressures her to suppress the reporting, she leaves the newspaper and returns to Millennium.",
+   "kw": [
+    "Berger",
+    "Borgsjö",
+    "child labor",
+    "Svenska Morgon-Posten",
+    "Millennium"
+   ]
+  },
+  {
+   "ch": 3023,
+   "title": "Chapter 23",
+   "text": "Millennium has Blomkvist’s book printed in secret as the trial draws near. Blomkvist and Figuerola spend time on Sandhamn, while Clinton learns that Gullberg has died and the Section prepares to frame Blomkvist.",
+   "kw": [
+    "Blomkvist",
+    "Figuerola",
+    "Sandhamn",
+    "Millennium",
+    "Section",
+    "book"
+   ]
+  },
+  {
+   "ch": 3024,
+   "title": "Chapter 24",
+   "text": "A recording captures Sandberg planting evidence in Blomkvist’s apartment. An attack at a restaurant brings the danger facing Blomkvist and the people around him into the open.",
+   "kw": [
+    "Sandberg",
+    "Blomkvist",
+    "Milton Security",
+    "recording",
+    "restaurant",
+    "Section"
+   ]
+  },
+  {
+   "ch": 3025,
+   "title": "Chapter 25",
+   "text": "Salander’s trial begins, and Ekström lays out the charges and calls Teleborian to testify. Giannini contests the prosecution’s account as Salander prepares to answer the court’s questions.",
+   "kw": [
+    "Salander",
+    "Giannini",
+    "Ekström",
+    "Teleborian",
+    "Iversen",
+    "trial"
+   ]
+  },
+  {
+   "ch": 3026,
+   "title": "Chapter 26",
+   "text": "Edklinth’s team moves against the Section in coordinated raids. Figuerola leads an operation at its headquarters, and investigators begin taking its members into custody.",
+   "kw": [
+    "Edklinth",
+    "Figuerola",
+    "Section",
+    "Sandberg",
+    "Clinton",
+    "raids"
+   ]
+  },
+  {
+   "ch": 3027,
+   "title": "Chapter 27",
+   "text": "Giannini challenges Teleborian’s testimony using Salander’s medical records and the recording of Bjurman’s assault. Teleborian is arrested in court after the evidence against him is brought forward.",
+   "kw": [
+    "Giannini",
+    "Salander",
+    "Teleborian",
+    "Bjurman",
+    "medical records",
+    "trial"
+   ]
+  },
+  {
+   "ch": 3028,
+   "title": "Chapter 28",
+   "text": "Ekström withdraws the charges, and Salander is freed and regains control over her affairs. Millennium and television reporters publish evidence of the conspiracy and the attempt to frame Blomkvist.",
+   "kw": [
+    "Salander",
+    "Ekström",
+    "Giannini",
+    "Blomkvist",
+    "Millennium",
+    "verdict"
+   ]
+  },
+  {
+   "ch": 3029,
+   "title": "Chapter 29",
+   "text": "After traveling abroad, Salander investigates a property she inherited and finds Niedermann hiding there. He dies after the police and the motorcycle club converge on the brickworks, and Salander later opens her door to Blomkvist.",
+   "kw": [
+    "Salander",
+    "Niedermann",
+    "Blomkvist",
+    "brickworks",
+    "Svavelsjö",
+    "Stockholm"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "blomkvist",
+   "n": "Mikael Blomkvist",
+   "r": "Investigative journalist",
+   "a": 1,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     1,
+     "Is convicted of libeling Hans-Erik Wennerström."
+    ],
+    [
+     8,
+     "Moves to Hedeby to investigate Harriet’s disappearance."
+    ],
+    [
+     18,
+     "Recruits Salander to research the Vanger case."
+    ],
+    [
+     26,
+     "Finds Harriet living in Australia."
+    ],
+    [
+     42,
+     "Finds Dag Svensson and Mia Johansson dead."
+    ],
+    [
+     63,
+     "Finds Salander alive at Gosseberga and calls for help."
+    ],
+    [
+     73,
+     "Plans a book about the Section."
+    ],
+    [
+     92,
+     "Visits Salander after the trial."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "salander",
+   "n": "Lisbeth Salander",
+   "r": "Milton Security researcher",
+   "a": 2,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     2,
+     "Investigates Blomkvist for an assignment commissioned by Frode."
+    ],
+    [
+     14,
+     "Uses evidence of Bjurman’s assault to force him to relinquish control of her money."
+    ],
+    [
+     24,
+     "Rescues Blomkvist from Martin Vanger."
+    ],
+    [
+     29,
+     "Uses the name Irene Nesser in Zurich."
+    ],
+    [
+     46,
+     "Is publicly named as the main suspect in three murders."
+    ],
+    [
+     63,
+     "Survives after Zalachenko shoots her and Niedermann buries her."
+    ],
+    [
+     91,
+     "Is cleared in court and regains legal control of her affairs."
+    ],
+    [
+     92,
+     "Encounters Niedermann at the brickworks and later welcomes Blomkvist."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     29,
+     "Irene Nesser"
+    ],
+    [
+     35,
+     "V. Kulla"
+    ]
+   ]
+  },
+  {
+   "id": "berger",
+   "n": "Erika Berger",
+   "r": "Millennium editor-in-chief",
+   "a": 3,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     3,
+     "Is Blomkvist’s longtime colleague and lover and is married to Greger Beckman."
+    ],
+    [
+     11,
+     "Discusses the magazine’s finances with Henrik Vanger."
+    ],
+    [
+     28,
+     "Works with Blomkvist and Salander on the Wennerström story."
+    ],
+    [
+     65,
+     "Tells the staff she is leaving for Svenska Morgon-Posten."
+    ],
+    [
+     81,
+     "Discovers that private material was stolen from her home."
+    ],
+    [
+     85,
+     "Stands by the child-labor story and leaves the newspaper."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "armansky",
+   "n": "Dragan Armansky",
+   "r": "Milton Security chief",
+   "a": 2,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     2,
+     "Gives Salander investigative assignments for Milton Security."
+    ],
+    [
+     18,
+     "Confirms Blomkvist’s account of the offer to Salander."
+    ],
+    [
+     48,
+     "Offers the police support from his firm."
+    ],
+    [
+     70,
+     "Helps Blomkvist assemble support for the investigation."
+    ],
+    [
+     75,
+     "Brings the case to Torsten Edklinth."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "frode",
+   "n": "Dirch Frode",
+   "r": "Lawyer commissioning inquiries",
+   "a": 2,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     2,
+     "Receives Salander’s background report on Blomkvist."
+    ],
+    [
+     4,
+     "Arranges for Blomkvist to meet Henrik Vanger."
+    ],
+    [
+     17,
+     "Recommends Salander when Blomkvist needs an assistant."
+    ],
+    [
+     27,
+     "Explains that Henrik’s information about Wennerström is out of date."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "henrik",
+   "n": "Henrik Vanger",
+   "r": "Retired industrialist",
+   "a": 4,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     4,
+     "Meets Blomkvist in Hedeby to discuss a commission."
+    ],
+    [
+     5,
+     "Believes Harriet was killed after the island bridge was blocked."
+    ],
+    [
+     6,
+     "Explains why he connects his birthday flowers to Harriet."
+    ],
+    [
+     17,
+     "Has a heart attack."
+    ],
+    [
+     27,
+     "Reunites with Harriet."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "harriet",
+   "n": "Harriet Vanger",
+   "r": "Henrik’s missing great-niece",
+   "a": 4,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     4,
+     "Has been missing since 1966."
+    ],
+    [
+     5,
+     "Disappeared while an accident was blocking the bridge."
+    ],
+    [
+     17,
+     "Her notes contain references to Bible verses."
+    ],
+    [
+     26,
+     "Is found alive in Australia and tells Blomkvist that Anita helped her escape."
+    ],
+    [
+     27,
+     "Returns to see Henrik."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     26,
+     "Anita Cochran"
+    ]
+   ]
+  },
+  {
+   "id": "martin",
+   "n": "Martin Vanger",
+   "r": "Harriet’s brother",
+   "a": 4,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     4,
+     "Is introduced in Henrik’s account of the family."
+    ],
+    [
+     10,
+     "Has dinner with Blomkvist and discusses the family."
+    ],
+    [
+     23,
+     "Takes Blomkvist prisoner beneath his home."
+    ],
+    [
+     24,
+     "Admits his involvement in the murders and dies while fleeing Salander."
+    ]
+   ],
+   "main": true,
+   "dead": 24
+  },
+  {
+   "id": "gottfried",
+   "n": "Gottfried Vanger",
+   "r": "Harriet and Martin’s father",
+   "a": 4,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     4,
+     "Died before Harriet disappeared."
+    ],
+    [
+     24,
+     "Martin implicates him in the murders."
+    ],
+    [
+     26,
+     "Harriet explains how he actually died."
+    ]
+   ],
+   "dead": 4
+  },
+  {
+   "id": "cecilia",
+   "n": "Cecilia Vanger",
+   "r": "Vanger family member",
+   "a": 8,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     8,
+     "Lives in Hedeby near the guesthouse."
+    ],
+    [
+     15,
+     "Resumes her relationship with Blomkvist after his release."
+    ],
+    [
+     23,
+     "Blomkvist realizes the person in the window photograph was her sister Anita."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "anita",
+   "n": "Anita Vanger",
+   "r": "Cecilia’s sister",
+   "a": 23,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     23,
+     "Is identified as the person in the window photograph."
+    ],
+    [
+     25,
+     "Speaks with Blomkvist in London and calls a number in Australia afterward."
+    ],
+    [
+     26,
+     "Harriet explains how Anita helped her get away."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "wennerstrom",
+   "n": "Hans-Erik Wennerström",
+   "r": "Swedish financier",
+   "a": 1,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     1,
+     "Wins his libel case against Blomkvist."
+    ],
+    [
+     27,
+     "Salander offers evidence about his activities."
+    ],
+    [
+     29,
+     "Salander drains funds from his hidden accounts."
+    ],
+    [
+     30,
+     "Is found dead in Spain after Millennium’s exposé."
+    ]
+   ],
+   "main": true,
+   "dead": 30
+  },
+  {
+   "id": "bjurman",
+   "n": "Nils Erik Bjurman",
+   "r": "Salander’s guardian",
+   "a": 9,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     9,
+     "Replaces Palmgren as Salander’s court-appointed guardian."
+    ],
+    [
+     11,
+     "Abuses his position to coerce Salander."
+    ],
+    [
+     14,
+     "Salander confronts him with a recording of an assault."
+    ],
+    [
+     33,
+     "Contacts a possible ally against Salander."
+    ],
+    [
+     45,
+     "Is found dead in his apartment."
+    ],
+    [
+     57,
+     "The blond man recalls killing him."
+    ]
+   ],
+   "main": true,
+   "dead": 45
+  },
+  {
+   "id": "palmgren",
+   "n": "Holger Palmgren",
+   "r": "Salander’s previous guardian",
+   "a": 9,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     9,
+     "Falls seriously ill and is replaced by Bjurman."
+    ],
+    [
+     39,
+     "Is recovering from a stroke when Salander visits him."
+    ],
+    [
+     40,
+     "Salander sets aside money for his rehabilitation."
+    ],
+    [
+     59,
+     "Tells Blomkvist how Salander’s childhood case was handled."
+    ],
+    [
+     91,
+     "Speaks about her treatment by the institutions responsible for her."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "plague",
+   "n": "Plague",
+   "r": "Salander’s technical contact",
+   "a": 6,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     6,
+     "Helps Salander with equipment for her investigations."
+    ],
+    [
+     32,
+     "Looks into Forbes at Salander’s request."
+    ],
+    [
+     53,
+     "Helps her obtain access to information about the investigation."
+    ],
+    [
+     79,
+     "Helps uncover evidence against Teleborian."
+    ]
+   ]
+  },
+  {
+   "id": "agneta",
+   "n": "Salander’s mother",
+   "r": "Lisbeth Salander’s mother",
+   "a": 25,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     25,
+     "Salander learns that she has died."
+    ],
+    [
+     27,
+     "Her funeral brings together Salander, Armansky and Blomkvist."
+    ],
+    [
+     36,
+     "Is named as Agneta Salander and left belongings at the nursing home."
+    ],
+    [
+     59,
+     "Palmgren describes how Zalachenko abused her."
+    ]
+   ],
+   "dead": 25,
+   "rs": [
+    [
+     36,
+     "Agneta Salander"
+    ]
+   ]
+  },
+  {
+   "id": "miriam",
+   "n": "Miriam Wu",
+   "r": "Salander’s friend",
+   "a": 37,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     37,
+     "Reunites with Salander after her travels."
+    ],
+    [
+     38,
+     "Arranges to use Salander’s old apartment on Lundagatan."
+    ],
+    [
+     50,
+     "Is questioned by police investigating the murders."
+    ],
+    [
+     56,
+     "Is kidnapped and escapes with Paolo’s help."
+    ],
+    [
+     92,
+     "Sees Salander again in Paris."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "dag",
+   "n": "Dag Svensson",
+   "r": "Freelance journalist",
+   "a": 35,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     35,
+     "Brings his trafficking investigation to Millennium."
+    ],
+    [
+     39,
+     "Tries to find a source with information about Zala."
+    ],
+    [
+     42,
+     "Is found shot dead in his apartment."
+    ],
+    [
+     57,
+     "The blond man recalls killing him to protect Zala."
+    ]
+   ],
+   "main": true,
+   "dead": 42
+  },
+  {
+   "id": "mia",
+   "n": "Mia Johansson",
+   "r": "Doctoral researcher",
+   "a": 35,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     35,
+     "Is researching sex trafficking and works with Dag."
+    ],
+    [
+     36,
+     "Discusses her research with Millennium’s staff."
+    ],
+    [
+     42,
+     "Is found shot dead with Dag."
+    ],
+    [
+     57,
+     "The blond man recalls killing her after going to the apartment."
+    ]
+   ],
+   "main": true,
+   "dead": 42
+  },
+  {
+   "id": "niedermann",
+   "n": "Blond man",
+   "r": "Bjurman’s contact",
+   "a": 33,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     33,
+     "Meets Bjurman in a café in response to a letter."
+    ],
+    [
+     38,
+     "Deals with Magge Lundin and his motorcycle club."
+    ],
+    [
+     56,
+     "Kidnaps Miriam and fights Paolo at the warehouse."
+    ],
+    [
+     57,
+     "His recollections show that he killed Bjurman, Dag and Mia."
+    ],
+    [
+     61,
+     "Paolo names him as Ronald Niedermann."
+    ],
+    [
+     62,
+     "Is revealed as Zalachenko’s son and buries Salander after she is shot."
+    ],
+    [
+     92,
+     "Is killed after Salander finds him at the brickworks."
+    ]
+   ],
+   "main": true,
+   "dead": 92,
+   "rs": [
+    [
+     61,
+     "Ronald Niedermann"
+    ]
+   ]
+  },
+  {
+   "id": "lundin",
+   "n": "Carl-Magnus Lundin",
+   "r": "Motorcycle club leader",
+   "a": 38,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     38,
+     "Deals with the blond man through the Svavelsjö club."
+    ],
+    [
+     41,
+     "Tries to abduct Salander outside her building."
+    ],
+    [
+     57,
+     "Confronts Salander at Bjurman’s cabin and is wounded."
+    ],
+    [
+     67,
+     "Faces charges connected to Miriam’s kidnapping."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "nieminen",
+   "n": "Sonny Nieminen",
+   "r": "Motorcycle club member",
+   "a": 41,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     41,
+     "Appears in Salander’s research on Lundin and the club."
+    ],
+    [
+     57,
+     "Approaches Salander with Lundin at the cabin."
+    ],
+    [
+     67,
+     "Begins hunting Niedermann after learning about his actions against the club."
+    ]
+   ]
+  },
+  {
+   "id": "bjorck",
+   "n": "Gunnar Björck",
+   "r": "Subject of Dag’s inquiries",
+   "a": 39,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     39,
+     "Is someone Dag hopes to question about Zala."
+    ],
+    [
+     50,
+     "Is confronted by Blomkvist."
+    ],
+    [
+     57,
+     "Records show he worked with Teleborian to have Salander confined."
+    ],
+    [
+     58,
+     "Tells Blomkvist about Zalachenko’s defection and protection."
+    ],
+    [
+     72,
+     "Is found hanged at his cabin."
+    ]
+   ],
+   "main": true,
+   "dead": 72
+  },
+  {
+   "id": "zala",
+   "n": "Zala",
+   "r": "Name in trafficking inquiry",
+   "a": 39,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     39,
+     "Appears in Dag and Mia’s investigation under the name Zala."
+    ],
+    [
+     58,
+     "Is identified as Alexander Zalachenko, a Soviet defector."
+    ],
+    [
+     59,
+     "Is revealed as Salander’s father."
+    ],
+    [
+     61,
+     "Is linked to the name Karl Axel Bodin."
+    ],
+    [
+     62,
+     "Shoots Salander at the farm."
+    ],
+    [
+     70,
+     "Is shot by Gullberg at the hospital."
+    ]
+   ],
+   "main": true,
+   "dead": 70,
+   "rs": [
+    [
+     58,
+     "Alexander Zalachenko"
+    ],
+    [
+     61,
+     "Karl Axel Bodin"
+    ]
+   ]
+  },
+  {
+   "id": "bublanski",
+   "n": "Jan Bublanski",
+   "r": "Criminal inspector",
+   "a": 44,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     44,
+     "Is assigned to lead the investigation of Dag and Mia’s murders."
+    ],
+    [
+     51,
+     "Assigns Modig to pursue other leads."
+    ],
+    [
+     57,
+     "Identifies Hedström’s leaks to the press."
+    ],
+    [
+     74,
+     "Is taken off the Salander case."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "modig",
+   "n": "Sonja Modig",
+   "r": "Police investigator",
+   "a": 44,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     44,
+     "Works on Bublanski’s investigation team."
+    ],
+    [
+     45,
+     "Finds Bjurman’s body."
+    ],
+    [
+     54,
+     "Questions whether the police theory fits the timeline."
+    ],
+    [
+     63,
+     "Reviews the old report with Bublanski."
+    ],
+    [
+     90,
+     "Returns to court as Teleborian is arrested."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "ekstrom",
+   "n": "Richard Ekström",
+   "r": "Prosecutor",
+   "a": 44,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     44,
+     "Is assigned the murder case and puts Bublanski in charge of the police work."
+    ],
+    [
+     46,
+     "Publicly names Salander as the prime suspect."
+    ],
+    [
+     74,
+     "Receives a doctored report from Nyström."
+    ],
+    [
+     88,
+     "Presents charges at Salander’s trial."
+    ],
+    [
+     91,
+     "Withdraws the charges."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "faste",
+   "n": "Hans Faste",
+   "r": "Police investigator",
+   "a": 44,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     44,
+     "Is assigned to look into Dag and Mia’s background."
+    ],
+    [
+     48,
+     "Brings Teleborian to speak with the team."
+    ],
+    [
+     54,
+     "Defends the theory that Salander committed all three murders."
+    ]
+   ]
+  },
+  {
+   "id": "teleborian",
+   "n": "Peter Teleborian",
+   "r": "Psychiatrist",
+   "a": 48,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     48,
+     "Tells police how he assessed Salander when she was a child."
+    ],
+    [
+     52,
+     "Salander recalls his use of restraints against her."
+    ],
+    [
+     57,
+     "Records link him to Björck’s effort to keep Salander confined."
+    ],
+    [
+     72,
+     "Is refused access to Salander by Jonasson."
+    ],
+    [
+     90,
+     "His testimony is challenged and he is arrested in court."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "hedstrom",
+   "n": "Niklas Hedström",
+   "r": "Milton Security employee",
+   "a": 48,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     48,
+     "Is assigned by Armansky to assist the murder investigation."
+    ],
+    [
+     51,
+     "Passes information about Miriam and Salander to Tony Scala."
+    ],
+    [
+     57,
+     "Is confronted about the leaks and arrested."
+    ]
+   ]
+  },
+  {
+   "id": "paolo",
+   "n": "Paolo Roberto",
+   "r": "Boxer",
+   "a": 50,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     50,
+     "Returns to Sweden and reads that Salander is wanted for murder."
+    ],
+    [
+     53,
+     "Tells Blomkvist that he trained with Salander."
+    ],
+    [
+     56,
+     "Follows the van carrying Miriam and helps her escape."
+    ],
+    [
+     61,
+     "Identifies the blond man as Ronald Niedermann."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "annika",
+   "n": "Annika Giannini",
+   "r": "Blomkvist’s lawyer sister",
+   "a": 42,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     42,
+     "Drives Blomkvist to Dag and Mia’s apartment and helps him during questioning."
+    ],
+    [
+     68,
+     "Agrees to represent Salander."
+    ],
+    [
+     88,
+     "Defends Salander at her trial."
+    ],
+    [
+     90,
+     "Challenges Teleborian’s testimony and plays Salander’s recording."
+    ],
+    [
+     91,
+     "Leaves court with Salander after the charges are withdrawn."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "malin",
+   "n": "Malin Eriksson",
+   "r": "Millennium staff member",
+   "a": 37,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     37,
+     "Represents the magazine’s staff at a board meeting."
+    ],
+    [
+     49,
+     "Works with Blomkvist to identify people threatened by Dag’s investigation."
+    ],
+    [
+     61,
+     "Connects Niedermann to the firm registered in Gosseberga."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "jonasson",
+   "n": "Anders Jonasson",
+   "r": "Hospital physician",
+   "a": 64,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     64,
+     "Operates on Salander’s head wound at Sahlgrenska."
+    ],
+    [
+     72,
+     "Refuses Teleborian’s request to examine Salander."
+    ],
+    [
+     76,
+     "Brings her a handheld computer so she can communicate from hospital."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "gullberg",
+   "n": "Evert Gullberg",
+   "r": "Retired security officer",
+   "a": 68,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     68,
+     "Returns to Stockholm and recalls creating the Section."
+    ],
+    [
+     69,
+     "Organizes the Section’s response to the risk of exposure."
+    ],
+    [
+     70,
+     "Shoots Zalachenko and survives after shooting himself."
+    ],
+    [
+     86,
+     "Dies from his injuries months later."
+    ]
+   ],
+   "main": true,
+   "dead": 86
+  },
+  {
+   "id": "clinton",
+   "n": "Fredrik Clinton",
+   "r": "Former Section officer",
+   "a": 69,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     69,
+     "Returns to run operations for the Section during the crisis."
+    ],
+    [
+     86,
+     "The Section under his leadership prepares to frame Blomkvist."
+    ],
+    [
+     89,
+     "Is taken into custody."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "nystrom",
+   "n": "Georg Nyström",
+   "r": "Security officer",
+   "a": 69,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     69,
+     "Discusses how the Section can influence the case."
+    ],
+    [
+     74,
+     "Gives Ekström a doctored copy of Björck’s report."
+    ],
+    [
+     89,
+     "Is among the officers targeted in the coordinated operation."
+    ]
+   ]
+  },
+  {
+   "id": "sandberg",
+   "n": "Jonas Sandberg",
+   "r": "Section officer",
+   "a": 69,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     69,
+     "Is assigned operational work for the Section."
+    ],
+    [
+     83,
+     "Is followed to the Section’s headquarters."
+    ],
+    [
+     87,
+     "Is recorded planting evidence in Blomkvist’s apartment."
+    ],
+    [
+     89,
+     "Is arrested when the authorities move against the Section."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "edklinth",
+   "n": "Torsten Edklinth",
+   "r": "Security oversight investigator",
+   "a": 75,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     75,
+     "Appoints Figuerola to look into the Section."
+    ],
+    [
+     80,
+     "Brings the evidence to government leaders."
+    ],
+    [
+     89,
+     "Oversees action against the Section."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "figuerola",
+   "n": "Monica Figuerola",
+   "r": "Constitutional Protection investigator",
+   "a": 75,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     75,
+     "Is assigned to investigate the unauthorized surveillance of Blomkvist."
+    ],
+    [
+     77,
+     "Watches an intruder enter Blomkvist’s apartment."
+    ],
+    [
+     80,
+     "Helps bring the case to ministers and becomes involved with Blomkvist."
+    ],
+    [
+     83,
+     "Traces Sandberg with Blomkvist."
+    ],
+    [
+     89,
+     "Leads the raid at Artillerigatan."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "linder",
+   "n": "Susanne Linder",
+   "r": "Milton Security operative",
+   "a": 77,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     77,
+     "Records a break-in at Blomkvist’s apartment."
+    ],
+    [
+     81,
+     "Helps protect Berger at her home."
+    ],
+    [
+     84,
+     "Confronts Fredriksson and recovers material stolen from Berger."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "borgsjo",
+   "n": "Magnus Borgsjö",
+   "r": "Newspaper company executive",
+   "a": 49,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     49,
+     "Asks Berger to take up the editor’s job sooner than expected."
+    ],
+    [
+     85,
+     "Pressures Berger to suppress the child-labor story."
+    ],
+    [
+     85,
+     "Loses Berger as editor when she refuses to back down."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "fredriksson",
+   "n": "Peter Fredriksson",
+   "r": "Newspaper employee",
+   "a": 84,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     84,
+     "Is identified by Salander as the person harassing Berger."
+    ],
+    [
+     84,
+     "Is intercepted by Susanne Linder in Berger’s garden."
+    ],
+    [
+     84,
+     "Has taken private material from Berger’s house."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "blomkvist",
+   "wennerstrom",
+   1
+  ],
+  [
+   "salander",
+   "armansky",
+   2
+  ],
+  [
+   "salander",
+   "frode",
+   2
+  ],
+  [
+   "salander",
+   "blomkvist",
+   2
+  ],
+  [
+   "armansky",
+   "frode",
+   2
+  ],
+  [
+   "blomkvist",
+   "berger",
+   3
+  ],
+  [
+   "blomkvist",
+   "frode",
+   4
+  ],
+  [
+   "blomkvist",
+   "henrik",
+   4
+  ],
+  [
+   "henrik",
+   "frode",
+   4
+  ],
+  [
+   "henrik",
+   "harriet",
+   4
+  ],
+  [
+   "henrik",
+   "martin",
+   4
+  ],
+  [
+   "martin",
+   "harriet",
+   4
+  ],
+  [
+   "gottfried",
+   "harriet",
+   4
+  ],
+  [
+   "gottfried",
+   "martin",
+   4
+  ],
+  [
+   "salander",
+   "plague",
+   6
+  ],
+  [
+   "blomkvist",
+   "cecilia",
+   8
+  ],
+  [
+   "blomkvist",
+   "martin",
+   9
+  ],
+  [
+   "salander",
+   "bjurman",
+   9
+  ],
+  [
+   "salander",
+   "palmgren",
+   9
+  ],
+  [
+   "bjurman",
+   "palmgren",
+   9
+  ],
+  [
+   "berger",
+   "henrik",
+   11
+  ],
+  [
+   "anita",
+   "cecilia",
+   23
+  ],
+  [
+   "blomkvist",
+   "anita",
+   23
+  ],
+  [
+   "salander",
+   "martin",
+   24
+  ],
+  [
+   "blomkvist",
+   "harriet",
+   25
+  ],
+  [
+   "salander",
+   "agneta",
+   25
+  ],
+  [
+   "salander",
+   "anita",
+   25
+  ],
+  [
+   "harriet",
+   "anita",
+   26
+  ],
+  [
+   "salander",
+   "berger",
+   28
+  ],
+  [
+   "berger",
+   "wennerstrom",
+   28
+  ],
+  [
+   "salander",
+   "wennerstrom",
+   29
+  ],
+  [
+   "niedermann",
+   "bjurman",
+   33
+  ],
+  [
+   "berger",
+   "dag",
+   35
+  ],
+  [
+   "blomkvist",
+   "dag",
+   35
+  ],
+  [
+   "dag",
+   "mia",
+   35
+  ],
+  [
+   "blomkvist",
+   "mia",
+   35
+  ],
+  [
+   "salander",
+   "miriam",
+   37
+  ],
+  [
+   "niedermann",
+   "lundin",
+   38
+  ],
+  [
+   "dag",
+   "bjorck",
+   39
+  ],
+  [
+   "dag",
+   "zala",
+   39
+  ],
+  [
+   "mia",
+   "zala",
+   39
+  ],
+  [
+   "lundin",
+   "nieminen",
+   41
+  ],
+  [
+   "salander",
+   "lundin",
+   41
+  ],
+  [
+   "blomkvist",
+   "lundin",
+   41
+  ],
+  [
+   "blomkvist",
+   "annika",
+   42
+  ],
+  [
+   "salander",
+   "dag",
+   42
+  ],
+  [
+   "salander",
+   "mia",
+   42
+  ],
+  [
+   "salander",
+   "zala",
+   42
+  ],
+  [
+   "bublanski",
+   "ekstrom",
+   44
+  ],
+  [
+   "bublanski",
+   "modig",
+   44
+  ],
+  [
+   "bublanski",
+   "faste",
+   44
+  ],
+  [
+   "modig",
+   "bjurman",
+   45
+  ],
+  [
+   "armansky",
+   "hedstrom",
+   48
+  ],
+  [
+   "teleborian",
+   "salander",
+   48
+  ],
+  [
+   "teleborian",
+   "faste",
+   48
+  ],
+  [
+   "blomkvist",
+   "malin",
+   49
+  ],
+  [
+   "berger",
+   "borgsjo",
+   49
+  ],
+  [
+   "blomkvist",
+   "bjorck",
+   50
+  ],
+  [
+   "bublanski",
+   "miriam",
+   50
+  ],
+  [
+   "faste",
+   "miriam",
+   50
+  ],
+  [
+   "salander",
+   "paolo",
+   50
+  ],
+  [
+   "blomkvist",
+   "paolo",
+   53
+  ],
+  [
+   "miriam",
+   "paolo",
+   56
+  ],
+  [
+   "miriam",
+   "niedermann",
+   56
+  ],
+  [
+   "paolo",
+   "niedermann",
+   56
+  ],
+  [
+   "salander",
+   "nieminen",
+   57
+  ],
+  [
+   "niedermann",
+   "dag",
+   57
+  ],
+  [
+   "niedermann",
+   "mia",
+   57
+  ],
+  [
+   "niedermann",
+   "zala",
+   57
+  ],
+  [
+   "bublanski",
+   "hedstrom",
+   57
+  ],
+  [
+   "teleborian",
+   "bjorck",
+   57
+  ],
+  [
+   "bjorck",
+   "zala",
+   58
+  ],
+  [
+   "bjurman",
+   "zala",
+   58
+  ],
+  [
+   "agneta",
+   "zala",
+   59
+  ],
+  [
+   "palmgren",
+   "blomkvist",
+   59
+  ],
+  [
+   "salander",
+   "niedermann",
+   62
+  ],
+  [
+   "palmgren",
+   "armansky",
+   63
+  ],
+  [
+   "blomkvist",
+   "niedermann",
+   63
+  ],
+  [
+   "salander",
+   "jonasson",
+   64
+  ],
+  [
+   "salander",
+   "annika",
+   68
+  ],
+  [
+   "gullberg",
+   "zala",
+   68
+  ],
+  [
+   "gullberg",
+   "clinton",
+   69
+  ],
+  [
+   "gullberg",
+   "nystrom",
+   69
+  ],
+  [
+   "gullberg",
+   "sandberg",
+   69
+  ],
+  [
+   "clinton",
+   "sandberg",
+   69
+  ],
+  [
+   "nystrom",
+   "sandberg",
+   69
+  ],
+  [
+   "nystrom",
+   "ekstrom",
+   74
+  ],
+  [
+   "edklinth",
+   "armansky",
+   75
+  ],
+  [
+   "figuerola",
+   "edklinth",
+   75
+  ],
+  [
+   "figuerola",
+   "blomkvist",
+   75
+  ],
+  [
+   "linder",
+   "blomkvist",
+   77
+  ],
+  [
+   "salander",
+   "malin",
+   78
+  ],
+  [
+   "plague",
+   "teleborian",
+   79
+  ],
+  [
+   "linder",
+   "berger",
+   81
+  ],
+  [
+   "sandberg",
+   "teleborian",
+   83
+  ],
+  [
+   "blomkvist",
+   "sandberg",
+   83
+  ],
+  [
+   "fredriksson",
+   "berger",
+   84
+  ],
+  [
+   "fredriksson",
+   "salander",
+   84
+  ],
+  [
+   "fredriksson",
+   "linder",
+   84
+  ],
+  [
+   "annika",
+   "ekstrom",
+   88
+  ],
+  [
+   "figuerola",
+   "sandberg",
+   89
+  ],
+  [
+   "annika",
+   "teleborian",
+   90
+  ]
+ ],
+ "couples": [
+  [
+   "blomkvist",
+   "berger",
+   3
+  ],
+  [
+   "blomkvist",
+   "cecilia",
+   15
+  ],
+  [
+   "blomkvist",
+   "salander",
+   21,
+   30
+  ],
+  [
+   "dag",
+   "mia",
+   35,
+   42
+  ],
+  [
+   "salander",
+   "miriam",
+   37
+  ],
+  [
+   "blomkvist",
+   "figuerola",
+   80
+  ]
+ ],
+ "kids": [
+  [
+   "gottfried",
+   "harriet",
+   4
+  ],
+  [
+   "gottfried",
+   "martin",
+   4
+  ],
+  [
+   "agneta",
+   "salander",
+   25
+  ],
+  [
+   "zala",
+   "salander",
+   59
+  ],
+  [
+   "zala",
+   "niedermann",
+   62
+  ]
+ ]
+}
