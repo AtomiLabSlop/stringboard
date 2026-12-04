@@ -1,0 +1,2296 @@
+{
+ "id": "threebody",
+ "title": "Remembrance of Earth's Past",
+ "type": "book",
+ "background": "assets/bg/threebody.webp",
+ "parts": [
+  {
+   "n": "The Three-Body Problem",
+   "short": "The Three-Body Problem",
+   "chapters": 35
+  },
+  {
+   "n": "The Dark Forest",
+   "short": "The Dark Forest",
+   "chapters": 4
+  },
+  {
+   "n": "Death's End",
+   "short": "Death's End",
+   "chapters": 74
+  }
+ ],
+ "unit": "Chapter",
+ "partLabel": "Book",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1001,
+   "title": "The Madness Years",
+   "text": "Ye Wenjie watches a struggle session against her father, a physicist. He is beaten to death after refusing to recant.",
+   "kw": [
+    "Ye Wenjie",
+    "Ye Zhetai",
+    "Cultural Revolution",
+    "Red Guards",
+    "physics"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "Silent Spring",
+   "text": "At a logging camp, Ye reads a book about environmental destruction. A journalist's letter leads to her arrest when he pins responsibility on her.",
+   "kw": [
+    "Ye Wenjie",
+    "Bai Mulin",
+    "Silent Spring",
+    "logging camp",
+    "letter"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "Red Coast I",
+   "text": "Yang Weining and Lei Zhicheng offer Ye work at a remote installation. She accepts knowing she may have to remain there indefinitely.",
+   "kw": [
+    "Ye Wenjie",
+    "Yang Weining",
+    "Lei Zhicheng",
+    "Red Coast",
+    "Radar Peak"
+   ]
+  },
+  {
+   "ch": 1004,
+   "title": "The Frontiers of Science",
+   "text": "Investigators ask Wang Miao to join a scientific group linked to a string of suicides. He learns that the dead include the physicist Yang Dong.",
+   "kw": [
+    "Wang Miao",
+    "Shi Qiang",
+    "Chang Weisi",
+    "Yang Dong",
+    "Frontiers of Science"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "A Game of Pool",
+   "text": "Ding Yi uses a pool table to illustrate what a repeatable experiment should look like. Recent particle collisions have produced inconsistent results under identical conditions.",
+   "kw": [
+    "Ding Yi",
+    "Wang Miao",
+    "pool",
+    "particle accelerators",
+    "Yang Dong"
+   ]
+  },
+  {
+   "ch": 1006,
+   "title": "The Shooter and the Farmer",
+   "text": "A countdown appears in Wang's photographs and then in his vision. It disappears when he stops his nanomaterials experiment, and Shen predicts a disturbance in the cosmic background.",
+   "kw": [
+    "Wang Miao",
+    "Shen Yufei",
+    "countdown",
+    "Flying Blade",
+    "cosmic background"
+   ]
+  },
+  {
+   "ch": 1007,
+   "title": "Three Body: King Wen of Zhou and the Long Night",
+   "text": "Wang enters a game where people dehydrate to survive eras of extreme temperatures. King Wen's forecast fails and a long night destroys the civilization.",
+   "kw": [
+    "Three Body",
+    "King Wen",
+    "King Zhou",
+    "Chaotic Era",
+    "dehydration"
+   ]
+  },
+  {
+   "ch": 1008,
+   "title": "Ye Wenjie",
+   "text": "Wang visits Yang Dong's mother, Ye Wenjie, who is now retired. She directs him to an observatory where he can watch the cosmic background.",
+   "kw": [
+    "Wang Miao",
+    "Ye Wenjie",
+    "Yang Dong",
+    "observatory",
+    "cosmic background"
+   ]
+  },
+  {
+   "ch": 1009,
+   "title": "The Universe Flickers",
+   "text": "Wang watches the cosmic background vary as Shen predicted. The pattern encodes the countdown that has been tormenting him.",
+   "kw": [
+    "Wang Miao",
+    "Shen Yufei",
+    "cosmic background",
+    "Morse code",
+    "countdown"
+   ]
+  },
+  {
+   "ch": 1010,
+   "title": "Da Shi",
+   "text": "Shi Qiang finds Wang shaken by what he has seen. He urges Wang to look for someone directing the events and helps him think through the attack on his work.",
+   "kw": [
+    "Shi Qiang",
+    "Wang Miao",
+    "investigation",
+    "countdown",
+    "nanomaterials"
+   ]
+  },
+  {
+   "ch": 1011,
+   "title": "Three Body: Mozi and Fiery Flames",
+   "text": "Wang returns to the game and meets Mozi, who tries to explain the sun with a mechanical model. The world burns when the model fails to predict an extreme event.",
+   "kw": [
+    "Wang Miao",
+    "Mozi",
+    "Three Body",
+    "solar model",
+    "fire"
+   ]
+  },
+  {
+   "ch": 1012,
+   "title": "Red Coast II",
+   "text": "Ye describes the work she did after arriving at Red Coast. The installation was designed to search for and contact extraterrestrial intelligence.",
+   "kw": [
+    "Ye Wenjie",
+    "Red Coast",
+    "radio telescope",
+    "transmission",
+    "extraterrestrial intelligence"
+   ]
+  },
+  {
+   "ch": 1013,
+   "title": "Red Coast III",
+   "text": "Documents lay out the political reasoning that led to the Red Coast program. The project treats contact with another civilization as a strategic concern.",
+   "kw": [
+    "Red Coast",
+    "documents",
+    "first contact",
+    "government",
+    "radio astronomy"
+   ]
+  },
+  {
+   "ch": 1014,
+   "title": "Red Coast IV",
+   "text": "Ye recounts the base's search procedures and the limits of its early efforts. The facility turns away from its original mission as the years pass.",
+   "kw": [
+    "Ye Wenjie",
+    "Red Coast",
+    "radio signals",
+    "search program",
+    "base"
+   ]
+  },
+  {
+   "ch": 1015,
+   "title": "Three Body: Copernicus, Universal Football, and Tri-Solar Day",
+   "text": "Wang enters as Copernicus and argues that three suns explain the world's irregular eras. A day with all three suns visible destroys the civilization and the game advances.",
+   "kw": [
+    "Wang Miao",
+    "Copernicus",
+    "Three Body",
+    "three suns",
+    "tri-solar day"
+   ]
+  },
+  {
+   "ch": 1016,
+   "title": "The Three-Body Problem",
+   "text": "Wei Cheng tells investigators about his model and the threats surrounding his work. Police find Shen Yufei shot dead at home.",
+   "kw": [
+    "Wei Cheng",
+    "Shen Yufei",
+    "Shi Qiang",
+    "mathematical model",
+    "shooting"
+   ]
+  },
+  {
+   "ch": 1017,
+   "title": "Three Body: Newton, Von Neumann, the First Emperor, and Tri-Solar Syzygy",
+   "text": "The First Emperor's army becomes a vast computer to calculate the paths of the suns. The new civilization is destroyed when those suns align.",
+   "kw": [
+    "Three Body",
+    "Newton",
+    "Von Neumann",
+    "First Emperor",
+    "human computer"
+   ]
+  },
+  {
+   "ch": 1018,
+   "title": "Meet-Up",
+   "text": "Pan Han tells selected players that Trisolaris is real and asks whether they would welcome its arrival. Wang follows Shi's advice and poses as a supporter.",
+   "kw": [
+    "Pan Han",
+    "Wang Miao",
+    "Shi Qiang",
+    "Trisolaris",
+    "recruitment"
+   ]
+  },
+  {
+   "ch": 1019,
+   "title": "Three Body: Einstein, the Pendulum Monument, and the Great Rip",
+   "text": "The game recounts how tidal forces once tore the planet apart. Its inhabitants abandon the attempt to predict their suns and decide to seek another home.",
+   "kw": [
+    "Three Body",
+    "Einstein",
+    "pendulum",
+    "Great Rip",
+    "migration"
+   ]
+  },
+  {
+   "ch": 1020,
+   "title": "Three Body: Expedition",
+   "text": "Wang witnesses the departure of the Trisolaran expedition in the game. Its destination is Earth, a voyage that will take centuries.",
+   "kw": [
+    "Wang Miao",
+    "Three Body",
+    "Trisolaran fleet",
+    "expedition",
+    "Earth"
+   ]
+  },
+  {
+   "ch": 1021,
+   "title": "Rebels of Earth",
+   "text": "Wang attends a gathering of people who support Trisolaris. Ye appears as their commander, and Pan is killed after being called to account for Shen's murder.",
+   "kw": [
+    "Wang Miao",
+    "Ye Wenjie",
+    "Pan Han",
+    "Shen Yufei",
+    "ETO"
+   ]
+  },
+  {
+   "ch": 1022,
+   "title": "Red Coast V",
+   "text": "Ye works out that the sun can amplify a radio transmission. At Red Coast, she secretly sends a message using that discovery.",
+   "kw": [
+    "Ye Wenjie",
+    "Red Coast",
+    "Sun",
+    "radio amplification",
+    "transmission"
+   ]
+  },
+  {
+   "ch": 1023,
+   "title": "Red Coast VI",
+   "text": "A listener replies and warns Ye that answering will expose Earth's location to conquest. She answers anyway and invites the sender's civilization to Earth.",
+   "kw": [
+    "Ye Wenjie",
+    "Red Coast",
+    "listener",
+    "warning",
+    "reply"
+   ]
+  },
+  {
+   "ch": 1024,
+   "title": "Rebellion",
+   "text": "Shi Qiang and his team raid the gathering. He prevents a bomb from destroying the site, and the authorities take Ye into custody.",
+   "kw": [
+    "Shi Qiang",
+    "Ye Wenjie",
+    "ETO",
+    "raid",
+    "bomb"
+   ]
+  },
+  {
+   "ch": 1025,
+   "title": "The Deaths of Lei Zhicheng and Yang Weining",
+   "text": "Ye recounts how Lei found evidence of her contact with Trisolaris. She cut a rope carrying him and Yang Weining, killing them both.",
+   "kw": [
+    "Ye Wenjie",
+    "Lei Zhicheng",
+    "Yang Weining",
+    "Red Coast",
+    "rope"
+   ]
+  },
+  {
+   "ch": 1026,
+   "title": "No One Repents",
+   "text": "Ye remembers finding kindness in a village near Red Coast. Later she seeks answers from the women involved in her father's death and finds no remorse.",
+   "kw": [
+    "Ye Wenjie",
+    "Ye Zhetai",
+    "villagers",
+    "Red Guards",
+    "remorse"
+   ]
+  },
+  {
+   "ch": 1027,
+   "title": "Evans",
+   "text": "Ye meets Mike Evans, who is planting trees to protect a threatened bird. Their later conversation gives him a cause to which he can devote his fortune.",
+   "kw": [
+    "Ye Wenjie",
+    "Mike Evans",
+    "birds",
+    "forest",
+    "Trisolaris"
+   ]
+  },
+  {
+   "ch": 1028,
+   "title": "The Second Red Coast Base",
+   "text": "Evans builds a communications operation aboard Judgment Day. He makes contact with Trisolaris and brings Ye aboard to show her what he has done.",
+   "kw": [
+    "Mike Evans",
+    "Ye Wenjie",
+    "Judgment Day",
+    "radio",
+    "Trisolaris"
+   ]
+  },
+  {
+   "ch": 1029,
+   "title": "The Earth-Trisolaris Movement",
+   "text": "The organization divides over what its members want from the visitors. Some want humanity destroyed, while others seek to help Trisolaris or hope to save themselves.",
+   "kw": [
+    "ETO",
+    "Adventists",
+    "Redemptionists",
+    "Survivors",
+    "Trisolaris"
+   ]
+  },
+  {
+   "ch": 1030,
+   "title": "Two Protons",
+   "text": "Investigators learn that Trisolaris intends to block progress in Earth's fundamental sciences. Ye tells them about two protons sent ahead of the fleet.",
+   "kw": [
+    "Ye Wenjie",
+    "protons",
+    "Trisolaris",
+    "fundamental physics",
+    "fleet"
+   ]
+  },
+  {
+   "ch": 1031,
+   "title": "Operation Guzheng",
+   "text": "The coalition uses Wang's nanomaterial to cut through Judgment Day in the Panama Canal. The operation recovers records of the ship's communications with Trisolaris.",
+   "kw": [
+    "Wang Miao",
+    "Judgment Day",
+    "Panama Canal",
+    "Flying Blade",
+    "communications"
+   ]
+  },
+  {
+   "ch": 1032,
+   "title": "Trisolaris: The Listener",
+   "text": "On Trisolaris, a solitary listener receives Earth's signal and sends a warning. The regime investigates his actions and uses the reply to pursue Earth.",
+   "kw": [
+    "Trisolaris",
+    "listener",
+    "Princeps",
+    "warning",
+    "Earth"
+   ]
+  },
+  {
+   "ch": 1033,
+   "title": "Trisolaris: Sophon",
+   "text": "Trisolaran engineers fabricate computers inside protons and send them to Earth. The recovered account explains how they spy and corrupt accelerator results.",
+   "kw": [
+    "Trisolaris",
+    "sophons",
+    "protons",
+    "accelerators",
+    "surveillance"
+   ]
+  },
+  {
+   "ch": 1034,
+   "title": "Bugs",
+   "text": "Shi takes the dispirited scientists to see locusts in the fields. Their persistence gives him a way to challenge the enemy's contempt for humanity.",
+   "kw": [
+    "Shi Qiang",
+    "Wang Miao",
+    "Ding Yi",
+    "locusts",
+    "sophons"
+   ]
+  },
+  {
+   "ch": 1035,
+   "title": "The Ruins",
+   "text": "Ye returns to the site of Red Coast. She watches the sunset where her contact with Trisolaris began.",
+   "kw": [
+    "Ye Wenjie",
+    "Red Coast",
+    "ruins",
+    "sunset",
+    "Radar Peak"
+   ]
+  },
+  {
+   "ch": 2000,
+   "title": "Prologue",
+   "text": "At Yang Dong's grave, Ye Wenjie suggests that Luo Ji work out the rules of cosmic sociology. Trisolaris learns how human speech can conceal thought.",
+   "kw": [
+    "Ye Wenjie",
+    "Luo Ji",
+    "Yang Dong",
+    "cosmic sociology",
+    "Trisolaris"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "The Wallfacers",
+   "text": "The United Nations chooses four people to plan in secret, including an unwilling Luo Ji. While the others pursue projects and face opponents trying to expose them, Luo Ji uses his authority to secure a private retreat.",
+   "kw": [
+    "Luo Ji",
+    "Wallfacers",
+    "Frederick Tyler",
+    "Manuel Rey Diaz",
+    "Bill Hines"
+   ]
+  },
+  {
+   "ch": 2002,
+   "title": "The Spell",
+   "text": "Luo Ji tests an idea by broadcasting the coordinates of a distant star and later enters hibernation. Other Wallfacer plans unravel as their methods and aims become clearer.",
+   "kw": [
+    "Luo Ji",
+    "187J3X1",
+    "hibernation",
+    "Wallbreakers",
+    "Mental Seal"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "The Dark Forest",
+   "text": "A Trisolaran probe destroys the fleet and surviving ships turn on one another. Luo Ji uses the fate of the star he marked to explain how broadcasting coordinates can invite destruction, then turns that threat into deterrence.",
+   "kw": [
+    "Luo Ji",
+    "droplet",
+    "Doomsday Battle",
+    "dark forest",
+    "deterrence"
+   ]
+  },
+  {
+   "ch": 3001,
+   "title": "May 1453, C.E. — The Death of the Magician",
+   "text": "During the siege of Constantinople, Helena can reach inside sealed places. Her power vanishes before she can carry out the bargain she made with the emperor.",
+   "kw": [
+    "Constantinople",
+    "Helena",
+    "siege",
+    "emperor",
+    "sealed rooms"
+   ]
+  },
+  {
+   "ch": 3002,
+   "title": "Crisis Era, Year 1 — The Option for Life",
+   "text": "Yang Dong sees a simulation showing how differently Earth would have developed without life. She wonders what else living beings may have changed.",
+   "kw": [
+    "Yang Dong",
+    "Earth",
+    "simulation",
+    "physics",
+    "evolution"
+   ]
+  },
+  {
+   "ch": 3003,
+   "title": "Crisis Era, Year 4 — Yun Tianming",
+   "text": "A dying man named Yun Tianming is considering euthanasia. An old classmate unexpectedly gives him enough money to make one last choice.",
+   "kw": [
+    "Yun Tianming",
+    "Hu Wen",
+    "cancer",
+    "hospital",
+    "euthanasia"
+   ]
+  },
+  {
+   "ch": 3004,
+   "title": "Infantilism at the Start of the Crisis",
+   "text": "A retrospective describes the UN's effort to sell distant star systems to raise money. The project draws almost no buyers.",
+   "kw": [
+    "United Nations",
+    "stars",
+    "fundraising",
+    "planetary defense",
+    "retrospective"
+   ]
+  },
+  {
+   "ch": 3005,
+   "title": "Crisis Era, Year 4 — Yun Tianming",
+   "text": "Tianming buys a star anonymously for Cheng Xin. As he is about to die, she arrives to ask him for something.",
+   "kw": [
+    "Yun Tianming",
+    "Cheng Xin",
+    "DX3906",
+    "star",
+    "euthanasia"
+   ]
+  },
+  {
+   "ch": 3006,
+   "title": "Crisis Era, Years 1–4 — Cheng Xin",
+   "text": "Thomas Wade recruits Cheng Xin to work in planetary defense intelligence. She proposes using successive nuclear blasts to propel a probe toward the alien fleet.",
+   "kw": [
+    "Cheng Xin",
+    "Thomas Wade",
+    "intelligence",
+    "probe",
+    "Staircase"
+   ]
+  },
+  {
+   "ch": 3007,
+   "title": "Hibernation: Man Walks for the First Time Through Time",
+   "text": "A historical excerpt traces public fears about hibernation. The crisis gives governments and researchers reasons to preserve people for a future they will never reach awake.",
+   "kw": [
+    "hibernation",
+    "governments",
+    "wealth",
+    "Crisis Era",
+    "future"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "Crisis Era, Years 1–4 — Cheng Xin",
+   "text": "Cheng Xin determines that a live passenger cannot be supported on the probe. As the payload shrinks further, the team considers sending only a brain.",
+   "kw": [
+    "Cheng Xin",
+    "Staircase",
+    "probe",
+    "payload",
+    "brain"
+   ]
+  },
+  {
+   "ch": 3009,
+   "title": "The Staircase Program",
+   "text": "A history of the program describes how a sail is meant to ride a series of explosions. The project relies on exact timing and an exceptionally light connection to its payload.",
+   "kw": [
+    "Staircase",
+    "sail",
+    "probe",
+    "nanomaterials",
+    "acceleration"
+   ]
+  },
+  {
+   "ch": 3010,
+   "title": "Crisis Era, Years 1–4 — Cheng Xin",
+   "text": "Cheng Xin receives notice of the anonymous star gift. With the search for a volunteer still open, she goes to China to ask Tianming.",
+   "kw": [
+    "Cheng Xin",
+    "Yun Tianming",
+    "DX3906",
+    "Staircase",
+    "volunteer"
+   ]
+  },
+  {
+   "ch": 3011,
+   "title": "Crisis Era, Years 5–7 — The Staircase Program",
+   "text": "Wade selects Tianming and his brain is launched with seeds Cheng Xin added. A cable breaks and the probe veers off course.",
+   "kw": [
+    "Wade",
+    "Yun Tianming",
+    "Cheng Xin",
+    "Staircase",
+    "seeds"
+   ]
+  },
+  {
+   "ch": 3012,
+   "title": "Deterrence Era, Year 12 — Bronze Age",
+   "text": "After years in flight the crew of Bronze Age nears Earth. The prospect of home forces them to look back on what happened after the fleet's destruction.",
+   "kw": [
+    "Bronze Age",
+    "Earth",
+    "fleet",
+    "return",
+    "crew"
+   ]
+  },
+  {
+   "ch": 3013,
+   "title": "Nyctohylophobia",
+   "text": "Earth's fear of advertising its location leads to restrictions on radio. The historical account distinguishes ordinary emissions from signals powerful enough to be heard across interstellar distances.",
+   "kw": [
+    "radio",
+    "Earth",
+    "deterrence",
+    "transmissions",
+    "dark forest"
+   ]
+  },
+  {
+   "ch": 3014,
+   "title": "Deterrence Era, Year 12 — Bronze Age",
+   "text": "Gravity escorts Bronze Age into port under the promise of a hero's welcome. The celebration ends as police arrest the crew.",
+   "kw": [
+    "Gravity",
+    "Bronze Age",
+    "port",
+    "arrest",
+    "crew"
+   ]
+  },
+  {
+   "ch": 3015,
+   "title": "Deterrence Era, Year 13 — Trial",
+   "text": "Testimony lays bare why Bronze Age attacked another ship and how its crew survived. A warning reaches Blue Space, which flees with Gravity in pursuit.",
+   "kw": [
+    "Bronze Age",
+    "trial",
+    "Blue Space",
+    "Gravity",
+    "testimony"
+   ]
+  },
+  {
+   "ch": 3016,
+   "title": "Deterrence Era, Year 61 — The Swordholder",
+   "text": "Cheng Xin awakens after astronomers find planets around her star and hires AA to manage the proceeds. Wade shoots her as the question of the next Swordholder looms.",
+   "kw": [
+    "Cheng Xin",
+    "AA",
+    "DX3906",
+    "Wade",
+    "Swordholder"
+   ]
+  },
+  {
+   "ch": 3017,
+   "title": "The Ghost of the Wallfacers: The Swordholder",
+   "text": "The retrospective explains why the decision to broadcast rests with one person. Luo Ji's willingness to act has made the threat credible for decades.",
+   "kw": [
+    "Luo Ji",
+    "Swordholder",
+    "deterrence",
+    "broadcast",
+    "Wallfacers"
+   ]
+  },
+  {
+   "ch": 3018,
+   "title": "Deterrence Era, Year 61 — The Swordholder",
+   "text": "Cheng Xin recovers and AA introduces her to the era's art. Some of the works she takes for human creations were made by Trisolarans.",
+   "kw": [
+    "Cheng Xin",
+    "AA",
+    "art",
+    "Trisolaris",
+    "Swordholder"
+   ]
+  },
+  {
+   "ch": 3019,
+   "title": "Cultural Reflection",
+   "text": "Humans receive scientific knowledge from Trisolaris and see their culture reflected in its artwork. The exchange leaves much about Trisolaran society hidden.",
+   "kw": [
+    "Trisolaris",
+    "human culture",
+    "art",
+    "science",
+    "exchange"
+   ]
+  },
+  {
+   "ch": 3020,
+   "title": "Deterrence Era, Year 61 — The Swordholder",
+   "text": "Sophon serves tea to Cheng Xin and AA. Other candidates urge Cheng Xin to stay out of the Swordholder election, but she decides to run.",
+   "kw": [
+    "Sophon",
+    "Cheng Xin",
+    "AA",
+    "tea",
+    "Swordholder"
+   ]
+  },
+  {
+   "ch": 3021,
+   "title": "Deterrence Era, Year 62 — Gravity Near the Oort Cloud",
+   "text": "Gravity closes on Blue Space after a pursuit lasting decades. The ships enter a region where sophons lose contact.",
+   "kw": [
+    "Gravity",
+    "Blue Space",
+    "Oort Cloud",
+    "droplets",
+    "sophons"
+   ]
+  },
+  {
+   "ch": 3022,
+   "title": "More Indirect Evidence for the Dark Forest: Sophon-Blind Regions",
+   "text": "An excerpt describes regions that cut sophons off from their partners. Trisolaran efforts to explore the universe through them have repeatedly lost contact.",
+   "kw": [
+    "sophons",
+    "blind regions",
+    "Trisolaris",
+    "exploration",
+    "communication"
+   ]
+  },
+  {
+   "ch": 3023,
+   "title": "Deterrence Era, Year 62 — Gravity Near the Oort Cloud",
+   "text": "People aboard Gravity report impossible sightings and intrusions. A psychologist investigates as the ship closes on its quarry.",
+   "kw": [
+    "Gravity",
+    "Blue Space",
+    "West",
+    "Guan Yifan",
+    "intrusions"
+   ]
+  },
+  {
+   "ch": 3024,
+   "title": "Deterrence Era, Year 62 — Deterrence Center",
+   "text": "Cheng Xin descends beneath the Gobi Desert to replace Luo Ji. She sees the isolated station where he has spent years guarding the trigger.",
+   "kw": [
+    "Cheng Xin",
+    "Luo Ji",
+    "Gobi Desert",
+    "Deterrence Center",
+    "trigger"
+   ]
+  },
+  {
+   "ch": 3025,
+   "title": "The Choice of the Swordholder: Ten Minutes Between Existence and Annihilation",
+   "text": "A historical account traces the move from Luo Ji's bombs to gravitational-wave transmitters. Humanity has concentrated this power while giving the Swordholder very little time to decide.",
+   "kw": [
+    "Luo Ji",
+    "Swordholder",
+    "gravitational waves",
+    "transmitters",
+    "deterrence"
+   ]
+  },
+  {
+   "ch": 3026,
+   "title": "Deterrence Era, Year 62 — Deterrence Center",
+   "text": "Luo Ji hands over the switch and leaves the station. Officials approach him about the destruction of the star he used to test his hypothesis.",
+   "kw": [
+    "Luo Ji",
+    "Cheng Xin",
+    "switch",
+    "deterrence",
+    "star"
+   ]
+  },
+  {
+   "ch": 3027,
+   "title": "The Final Ten Minutes of the Deterrence Era — Deterrence Center",
+   "text": "Droplets attack after the handover. Cheng Xin cannot bring herself to trigger a broadcast that could doom both worlds.",
+   "kw": [
+    "Cheng Xin",
+    "droplets",
+    "transmitters",
+    "broadcast",
+    "deterrence"
+   ]
+  },
+  {
+   "ch": 3028,
+   "title": "Post-Deterrence Era, First Hour — A Lost World",
+   "text": "Cheng Xin reaches the surface and sees a distant sign of the transmitter's destruction. AA meets her unaware that deterrence has collapsed.",
+   "kw": [
+    "Cheng Xin",
+    "AA",
+    "transmitter",
+    "Deterrence Center",
+    "collapse"
+   ]
+  },
+  {
+   "ch": 3029,
+   "title": "Reflections on the Failure of Dark Forest Deterrence",
+   "text": "An excerpt considers why Earth left its deterrent open to a coordinated strike. Transmitters aboard independent ships were a possibility that governments rejected.",
+   "kw": [
+    "Earth",
+    "deterrence",
+    "droplets",
+    "transmitters",
+    "ships"
+   ]
+  },
+  {
+   "ch": 3030,
+   "title": "Post-Deterrence Era, First Hour — A Lost World",
+   "text": "Sophon tells Cheng Xin the attack was timed for the handover. Trisolaris predicted she would give up the chance to broadcast.",
+   "kw": [
+    "Sophon",
+    "Cheng Xin",
+    "AA",
+    "handover",
+    "Trisolaris"
+   ]
+  },
+  {
+   "ch": 3031,
+   "title": "Post-Deterrence Era, Day 60 — A Lost World",
+   "text": "Astronomers detect a second fleet and discover it has traveled at lightspeed. Its approach overturns Earth's expectations of the time remaining.",
+   "kw": [
+    "astronomers",
+    "Trisolaris",
+    "second fleet",
+    "lightspeed",
+    "Earth"
+   ]
+  },
+  {
+   "ch": 3032,
+   "title": "Technology Explosion on Trisolaris",
+   "text": "A retrospective considers how Trisolaris could have advanced so quickly. The underlying causes remain uncertain to Earth.",
+   "kw": [
+    "Trisolaris",
+    "technology",
+    "scientific exchange",
+    "sophons",
+    "retrospective"
+   ]
+  },
+  {
+   "ch": 3033,
+   "title": "Post-Deterrence Era, Day 60 — A Lost World",
+   "text": "Sophon orders humans to relocate, principally to Australia. Droplet strikes enforce the order after people resist.",
+   "kw": [
+    "Sophon",
+    "Australia",
+    "relocation",
+    "droplets",
+    "Earth"
+   ]
+  },
+  {
+   "ch": 3034,
+   "title": "Post-Deterrence Era, Year 2 — Australia",
+   "text": "Cheng Xin and AA stay with Fraisse as refugees fill Australia. Sophon threatens the food supply, and Cheng Xin loses her sight.",
+   "kw": [
+    "Cheng Xin",
+    "AA",
+    "Fraisse",
+    "Australia",
+    "refugees"
+   ]
+  },
+  {
+   "ch": 3035,
+   "title": "The Final Ten Minutes of the Deterrence Era — Gravity and Blue Space",
+   "text": "The droplets fail to destroy Gravity and Blue Space. The crews vote to broadcast the location of Trisolaris when they conclude that Earth can no longer do so.",
+   "kw": [
+    "Gravity",
+    "Blue Space",
+    "droplets",
+    "broadcast",
+    "Trisolaris"
+   ]
+  },
+  {
+   "ch": 3036,
+   "title": "Post-Deterrence Era, Year 2 — The Morning After the Great Resettlement",
+   "text": "Celebration breaks out in Australia after word arrives of Gravity's broadcast. The Trisolaran fleet turns away and the resettlement ends.",
+   "kw": [
+    "Australia",
+    "Gravity",
+    "broadcast",
+    "Trisolaran fleet",
+    "Cheng Xin"
+   ]
+  },
+  {
+   "ch": 3037,
+   "title": "Post-Deterrence Era, Days 1–5 — Beyond the Oort Cloud",
+   "text": "Blue Space explains how access to a fourth spatial dimension let its crew disable the droplets and board Gravity. The explorers encounter a ring-shaped tomb before the region collapses.",
+   "kw": [
+    "Blue Space",
+    "Gravity",
+    "fourth dimension",
+    "Oort Cloud",
+    "tomb"
+   ]
+  },
+  {
+   "ch": 3038,
+   "title": "Broadcast Era, Year 7 — Cheng Xin",
+   "text": "Cheng Xin wakes with her sight restored and learns what AA has built with her fortune. Earth has recovered from the resettlement and grown more confident of its safety.",
+   "kw": [
+    "Cheng Xin",
+    "AA",
+    "Halo Group",
+    "hibernation",
+    "Earth"
+   ]
+  },
+  {
+   "ch": 3039,
+   "title": "Delusions of Cosmic Persecution: The Last Attempt to Invalidate Dark Forest Theory",
+   "text": "Some people propose other explanations for the evidence of dark forest attacks. The excerpt records how these arguments briefly make the threat seem less urgent.",
+   "kw": [
+    "dark forest",
+    "evidence",
+    "Trisolaris",
+    "destroyed star",
+    "retrospective"
+   ]
+  },
+  {
+   "ch": 3040,
+   "title": "Broadcast Era, Year 7 — Cheng Xin",
+   "text": "Fraisse tells Cheng Xin to look at the night sky. She watches the light of Trisolaris's destruction reach Earth.",
+   "kw": [
+    "Cheng Xin",
+    "Fraisse",
+    "Trisolaris",
+    "night sky",
+    "destruction"
+   ]
+  },
+  {
+   "ch": 3041,
+   "title": "A New Model for the Dark Forest",
+   "text": "Researchers find that a fast projectile struck one of Trisolaris's suns. The timing suggests that the attacker was much closer than Earth had expected.",
+   "kw": [
+    "Trisolaris",
+    "projectile",
+    "photoid",
+    "star",
+    "dark forest"
+   ]
+  },
+  {
+   "ch": 3042,
+   "title": "Broadcast Era, Year 7 — Sophon",
+   "text": "Sophon meets Cheng Xin and Luo Ji after the strike. Luo Ji asks whether a civilization can signal that it poses no threat.",
+   "kw": [
+    "Sophon",
+    "Cheng Xin",
+    "Luo Ji",
+    "Trisolaris",
+    "safety notice"
+   ]
+  },
+  {
+   "ch": 3043,
+   "title": "The Cosmic Safety Notice: A Lonely Performance Art",
+   "text": "Humanity debates ways of advertising peaceful intentions. Each proposal runs into the problem of convincing an observer who cannot verify the claim.",
+   "kw": [
+    "safety notice",
+    "Earth",
+    "dark forest",
+    "technology",
+    "trust"
+   ]
+  },
+  {
+   "ch": 3044,
+   "title": "Broadcast Era, Year 7 — Sophon",
+   "text": "Attempts to design a safety notice provoke schemes and accusations on Earth. At their farewell meeting, Sophon leaves Cheng Xin with unexpected news.",
+   "kw": [
+    "Sophon",
+    "Cheng Xin",
+    "safety notice",
+    "Trisolaris",
+    "farewell"
+   ]
+  },
+  {
+   "ch": 3045,
+   "title": "The Long Staircase",
+   "text": "New evidence revives interest in the lost probe. A retrospective considers how the Trisolarans might have intercepted Tianming despite the launch failure.",
+   "kw": [
+    "Yun Tianming",
+    "Staircase",
+    "probe",
+    "interception",
+    "Trisolaris"
+   ]
+  },
+  {
+   "ch": 3046,
+   "title": "Broadcast Era, Year 7 — Yun Tianming",
+   "text": "Cheng Xin speaks with Tianming under strict Trisolaran monitoring. He tells three fairy tales by pretending they are stories they shared as children.",
+   "kw": [
+    "Cheng Xin",
+    "Yun Tianming",
+    "Trisolaris",
+    "fairy tales",
+    "monitoring"
+   ]
+  },
+  {
+   "ch": 3047,
+   "title": "Broadcast Era, Year 7 — Yun Tianming’s Fairy Tales",
+   "text": "Investigators study the recording of Tianming's conversation. Cheng Xin confirms the childhood stories were invented, so the team treats them as a possible message.",
+   "kw": [
+    "Yun Tianming",
+    "Cheng Xin",
+    "fairy tales",
+    "recording",
+    "decoding"
+   ]
+  },
+  {
+   "ch": 3048,
+   "title": "The First Tale of Yun Tianming — The New Royal Painter",
+   "text": "A prince uses a painter to trap members of the royal household in portraits. A spinning umbrella protects Princess Dewdrop long enough for her to escape.",
+   "kw": [
+    "Dewdrop",
+    "Needle-Eye",
+    "Ice Sand",
+    "portraits",
+    "umbrella"
+   ]
+  },
+  {
+   "ch": 3049,
+   "title": "The Second Tale of Yun Tianming — The Glutton’s Sea",
+   "text": "Dewdrop reaches a sea whose fish keep travelers from Prince Deep Water's island. Long-Sail tells her about worlds beyond the kingdom.",
+   "kw": [
+    "Dewdrop",
+    "Long-Sail",
+    "Deep Water",
+    "Glutton’s Sea",
+    "fish"
+   ]
+  },
+  {
+   "ch": 3050,
+   "title": "The Third Tale of Yun Tianming — Prince Deep Water",
+   "text": "Soap allows Dewdrop's party to cross the sea and bring Deep Water back. The painter and the usurper cannot overcome the prince's peculiar resistance to perspective.",
+   "kw": [
+    "Dewdrop",
+    "Deep Water",
+    "soap",
+    "perspective",
+    "Needle-Eye"
+   ]
+  },
+  {
+   "ch": 3051,
+   "title": "Broadcast Era, Year 7 — Yun Tianming’s Fairy Tales",
+   "text": "The investigators generate several incompatible readings of Tianming's stories. A place name defies explanation as political pressure grows around the inquiry.",
+   "kw": [
+    "fairy tales",
+    "decoding",
+    "dimensions",
+    "place name",
+    "committee"
+   ]
+  },
+  {
+   "ch": 3052,
+   "title": "The Bunker Project: An Ark for Earth Civilization",
+   "text": "The project would build habitats in the shadows of the outer planets. Their bulk could protect the cities from the blast of a stellar attack.",
+   "kw": [
+    "Bunker Project",
+    "gas giants",
+    "habitats",
+    "photoid",
+    "shielding"
+   ]
+  },
+  {
+   "ch": 3053,
+   "title": "Broadcast Era, Year 7 — Yun Tianming’s Fairy Tales",
+   "text": "AA watches soap set a paper boat in motion and realizes the tale may describe propulsion. She and Cheng Xin consider the clue before disclosing it.",
+   "kw": [
+    "AA",
+    "Cheng Xin",
+    "soap",
+    "paper boats",
+    "propulsion"
+   ]
+  },
+  {
+   "ch": 3054,
+   "title": "Motion Through Bending Space",
+   "text": "A technical interlude describes propulsion through changing the curvature of space. The idea supplies a new way to read Tianming's clues.",
+   "kw": [
+    "curvature propulsion",
+    "space",
+    "lightspeed",
+    "soap",
+    "Tianming"
+   ]
+  },
+  {
+   "ch": 3055,
+   "title": "Broadcast Era, Year 7 — Yun Tianming’s Fairy Tales",
+   "text": "Connected clues point the investigators to lightspeed and the possibility of reducing it. A whirlpool helps them interpret a place name from the tales.",
+   "kw": [
+    "fairy tales",
+    "lightspeed",
+    "whirlpool",
+    "umbrella",
+    "Deep Water"
+   ]
+  },
+  {
+   "ch": 3056,
+   "title": "Three Paths of Survival for Earth Civilization",
+   "text": "The plans under consideration include bunker settlements, a domain cut off from the outside universe, and lightspeed flight. Each would send human civilization along a different path.",
+   "kw": [
+    "Bunker Project",
+    "black domain",
+    "lightspeed",
+    "Earth",
+    "survival"
+   ]
+  },
+  {
+   "ch": 3057,
+   "title": "Broadcast Era, Year 8 — Fate’s Choice",
+   "text": "A false warning sparks panic at a spaceport. Cheng Xin gives up the chance to launch when doing so would kill people around the ship.",
+   "kw": [
+    "Cheng Xin",
+    "AA",
+    "spaceport",
+    "false alarm",
+    "photoid"
+   ]
+  },
+  {
+   "ch": 3058,
+   "title": "Space Sentries: The Solar System Advance Warning System",
+   "text": "Scientists consider placing detectors far from the Sun to spot radiation from an incoming attack. The system depends on detecting light that arrives before the projectile.",
+   "kw": [
+    "Space Sentries",
+    "photoid",
+    "detectors",
+    "radiation",
+    "Solar System"
+   ]
+  },
+  {
+   "ch": 3059,
+   "title": "Broadcast Era, Year 8 — Fate’s Choice",
+   "text": "An observation crew investigates distortions associated with curvature propulsion. The trails raise the possibility that lightspeed travel could betray a civilization's presence.",
+   "kw": [
+    "observation station",
+    "curvature propulsion",
+    "trails",
+    "Trisolaris",
+    "lightspeed"
+   ]
+  },
+  {
+   "ch": 3060,
+   "title": "Terror of the Endless Night",
+   "text": "Fears about life aboard independent starships turn people against lightspeed travel. Advocates argue that remaining in the Solar System presents dangers of its own.",
+   "kw": [
+    "lightspeed",
+    "starships",
+    "Solar System",
+    "bunkers",
+    "public debate"
+   ]
+  },
+  {
+   "ch": 3061,
+   "title": "Broadcast Era, Year 8 — Sun-Earth Lagrangian Point",
+   "text": "Wade offers to build lightspeed ships if Cheng Xin gives him the resources to do it. She agrees on the condition that he return the decision to her if the work threatens humanity.",
+   "kw": [
+    "Wade",
+    "Cheng Xin",
+    "Halo Group",
+    "Lagrangian point",
+    "hibernation"
+   ]
+  },
+  {
+   "ch": 3062,
+   "title": "Bunker Era, Year 11 — Bunker World",
+   "text": "Cheng Xin wakes in a space city decades later. Cao Bin shows her how different settlements around Jupiter make life possible away from Earth.",
+   "kw": [
+    "Cheng Xin",
+    "Cao Bin",
+    "Jupiter",
+    "Bunker World",
+    "space cities"
+   ]
+  },
+  {
+   "ch": 3063,
+   "title": "Bunker Era, Year 11 — Lightspeed II",
+   "text": "Cao Bin brings Cheng Xin to an abandoned research center. He tells her what happened to a scientist who entered an artificial black hole.",
+   "kw": [
+    "Cao Bin",
+    "Cheng Xin",
+    "Lightspeed II",
+    "black hole",
+    "Gao Way"
+   ]
+  },
+  {
+   "ch": 3064,
+   "title": "Bunker Era, Year 11 — Halo City",
+   "text": "Wade shows Cheng Xin a working experiment and the weapons with which he could defend it. She invokes their agreement and orders him to surrender.",
+   "kw": [
+    "Wade",
+    "Cheng Xin",
+    "Halo City",
+    "curvature propulsion",
+    "antimatter"
+   ]
+  },
+  {
+   "ch": 3065,
+   "title": "Bunker Era, Year 67 — Orion Arm of the Milky Way",
+   "text": "An alien worker called Singer traces signs of communication to the Solar System. The giant planets lead him to request a weapon that changes the geometry of its target.",
+   "kw": [
+    "Singer",
+    "Orion Arm",
+    "Solar System",
+    "giant planets",
+    "dual-vector foil"
+   ]
+  },
+  {
+   "ch": 3066,
+   "title": "Bunker Era, Year 67 — Halo",
+   "text": "Cheng Xin and AA wake aboard Halo to news of a real attack. Cao Bin tells them the bunker cities cannot shield humanity from the object that has been found.",
+   "kw": [
+    "Cheng Xin",
+    "AA",
+    "Halo",
+    "Cao Bin",
+    "bunker cities"
+   ]
+  },
+  {
+   "ch": 3067,
+   "title": "Bunker Era, Year 66 — Outside the Solar System",
+   "text": "A human ship retrieves a thin object that an alien vessel left behind. As its enclosing field fails, the surrounding space begins to collapse into two dimensions.",
+   "kw": [
+    "Revelation",
+    "Bai Ice",
+    "dual-vector foil",
+    "Solar System",
+    "dimensional collapse"
+   ]
+  },
+  {
+   "ch": 3068,
+   "title": "Bunker Era, Year 68 — Pluto",
+   "text": "Cheng Xin and AA travel to Pluto to help preserve records. They meet Luo Ji, who has been tending a museum built to outlast its makers.",
+   "kw": [
+    "Cheng Xin",
+    "AA",
+    "Pluto",
+    "Luo Ji",
+    "museum"
+   ]
+  },
+  {
+   "ch": 3069,
+   "title": "Bunker Era, Year 68 — The Two-Dimensional Solar System",
+   "text": "The collapse spreads across the Solar System and Luo Ji shows Cheng Xin and AA that Halo has a curvature engine. They flee while he stays on Pluto.",
+   "kw": [
+    "Solar System",
+    "Pluto",
+    "Luo Ji",
+    "Halo",
+    "curvature engine"
+   ]
+  },
+  {
+   "ch": 3070,
+   "title": "Galaxy Era, Year 409 — Our Star",
+   "text": "Cheng Xin and AA reach the star Tianming bought and meet Guan Yifan. Cheng Xin goes with him to investigate traces of weapons on another planet.",
+   "kw": [
+    "DX3906",
+    "Cheng Xin",
+    "AA",
+    "Guan Yifan",
+    "death lines"
+   ]
+  },
+  {
+   "ch": 3071,
+   "title": "About Seventeen Billion Years After the Beginning of Time — Our Star",
+   "text": "Cheng Xin and Guan Yifan return to find that millions of years have passed outside the ship. A stone message tells them what happened to AA and Tianming and points them toward a refuge.",
+   "kw": [
+    "Cheng Xin",
+    "Guan Yifan",
+    "AA",
+    "Yun Tianming",
+    "stone message"
+   ]
+  },
+  {
+   "ch": 3072,
+   "title": "Outside of Time — Our Universe",
+   "text": "Cheng Xin and Guan Yifan enter a miniature universe left by Tianming. The Returners ask its inhabitants to send matter back to the greater universe.",
+   "kw": [
+    "Universe 647",
+    "Cheng Xin",
+    "Guan Yifan",
+    "Sophon",
+    "Returners"
+   ]
+  },
+  {
+   "ch": 3073,
+   "title": "The Stairs of Responsibility",
+   "text": "Cheng Xin writes about how the decisions placed in her hands grew in scale. Her account follows those responsibilities from her early life to the fate of the universe.",
+   "kw": [
+    "Cheng Xin",
+    "A Past Outside of Time",
+    "responsibility",
+    "history",
+    "universe"
+   ]
+  },
+  {
+   "ch": 3074,
+   "title": "Outside of Time — Our Universe",
+   "text": "Cheng Xin and Guan Yifan dismantle most of the miniature universe and depart with Sophon. They leave a record and a small sphere of living things behind.",
+   "kw": [
+    "Universe 647",
+    "Cheng Xin",
+    "Guan Yifan",
+    "Sophon",
+    "ecological sphere"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "ye",
+   "n": "Ye Wenjie",
+   "r": "Physicist's daughter",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Watches her father die at a struggle session."
+    ],
+    [
+     1,
+     "Is arrested after Bai Mulin implicates her."
+    ],
+    [
+     2,
+     "Accepts work at Red Coast."
+    ],
+    [
+     7,
+     "Is Yang Dong's mother."
+    ],
+    [
+     20,
+     "Is recognized as the commander of the gathering."
+    ],
+    [
+     22,
+     "Replies to a warning from another civilization."
+    ],
+    [
+     24,
+     "Admits causing the deaths of Lei Zhicheng and Yang Weining."
+    ],
+    [
+     34,
+     "Returns to the ruins of Red Coast."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "yang-weining",
+   "n": "Yang Weining",
+   "r": "Red Coast officer",
+   "a": 2,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     2,
+     "Helps recruit Ye Wenjie to Red Coast."
+    ],
+    [
+     24,
+     "Is revealed as Ye's husband."
+    ],
+    [
+     24,
+     "Dies when Ye cuts the rope."
+    ]
+   ],
+   "dead": 24
+  },
+  {
+   "id": "lei",
+   "n": "Lei Zhicheng",
+   "r": "Red Coast officer",
+   "a": 2,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     2,
+     "Brings Ye to the installation with Yang Weining."
+    ],
+    [
+     24,
+     "Discovers evidence of Ye's secret contact."
+    ],
+    [
+     24,
+     "Dies with Yang Weining when Ye cuts the rope."
+    ]
+   ],
+   "dead": 24
+  },
+  {
+   "id": "wang",
+   "n": "Wang Miao",
+   "r": "Nanomaterials researcher",
+   "a": 3,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     3,
+     "Agrees to investigate the Frontiers of Science."
+    ],
+    [
+     5,
+     "Sees a countdown tied to his experiment."
+    ],
+    [
+     6,
+     "Plays Three Body as Hairen."
+    ],
+    [
+     14,
+     "Identifies the game's three-sun system."
+    ],
+    [
+     17,
+     "Poses as a supporter of Trisolaran intervention."
+    ],
+    [
+     20,
+     "Attends a gathering led by Ye."
+    ],
+    [
+     30,
+     "His nanomaterial is used in Operation Guzheng."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     6,
+     "Hairen"
+    ],
+    [
+     14,
+     "Copernicus"
+    ]
+   ]
+  },
+  {
+   "id": "shi",
+   "n": "Shi Qiang",
+   "r": "Police captain",
+   "a": 3,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     3,
+     "Questions Wang about his scientific contacts."
+    ],
+    [
+     9,
+     "Helps Wang look for the human motives behind the countdown."
+    ],
+    [
+     17,
+     "Tells Wang to pose as a believer at the meet-up."
+    ],
+    [
+     23,
+     "Intervenes during the raid."
+    ],
+    [
+     33,
+     "Takes Wang and Ding to see locusts."
+    ],
+    [
+     38,
+     "Helps protect Luo Ji after hibernation."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     9,
+     "Da Shi"
+    ]
+   ]
+  },
+  {
+   "id": "chang",
+   "n": "Chang Weisi",
+   "r": "Military commander",
+   "a": 3,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     3,
+     "Heads the meeting about the deaths of physicists."
+    ],
+    [
+     3,
+     "Asks Wang to investigate the Frontiers of Science."
+    ],
+    [
+     36,
+     "Helps organize the development of a military space force."
+    ]
+   ]
+  },
+  {
+   "id": "yang-dong",
+   "n": "Yang Dong",
+   "r": "Theoretical physicist",
+   "a": 3,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     3,
+     "Is among the physicists reported dead."
+    ],
+    [
+     4,
+     "Her death follows inconsistent results in accelerator experiments."
+    ],
+    [
+     7,
+     "Is Ye Wenjie's daughter."
+    ],
+    [
+     40,
+     "Before her death she investigated what life might have changed about the universe."
+    ]
+   ],
+   "dead": 3
+  },
+  {
+   "id": "ding",
+   "n": "Ding Yi",
+   "r": "Physicist",
+   "a": 3,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     3,
+     "Gives Wang Yang Dong's suicide note."
+    ],
+    [
+     4,
+     "Explains the inconsistent accelerator results to Wang."
+    ],
+    [
+     33,
+     "Goes with Shi and Wang to see the locusts."
+    ],
+    [
+     37,
+     "Discusses research with Zhang Beihai."
+    ],
+    [
+     38,
+     "Approaches the Trisolaran probe with the inspection team."
+    ]
+   ]
+  },
+  {
+   "id": "shen",
+   "n": "Shen Yufei",
+   "r": "Physicist",
+   "a": 3,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     3,
+     "Is Wang's contact in the Frontiers of Science."
+    ],
+    [
+     5,
+     "Tells Wang to stop his nanomaterials research."
+    ],
+    [
+     15,
+     "Is found shot dead in her home."
+    ],
+    [
+     20,
+     "Pan Han is called to account for killing her."
+    ]
+   ],
+   "dead": 15
+  },
+  {
+   "id": "wei",
+   "n": "Wei Cheng",
+   "r": "Mathematician",
+   "a": 5,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     5,
+     "Is Shen Yufei's husband."
+    ],
+    [
+     15,
+     "Reports threats related to his work."
+    ],
+    [
+     15,
+     "Gives Wang a copy of his three-body model."
+    ]
+   ]
+  },
+  {
+   "id": "pan",
+   "n": "Pan Han",
+   "r": "Environmental activist",
+   "a": 5,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     5,
+     "Visits Shen Yufei while Wang is there."
+    ],
+    [
+     17,
+     "Uses a players' meeting to test support for Trisolaris."
+    ],
+    [
+     20,
+     "Is killed during the gathering led by Ye."
+    ]
+   ],
+   "dead": 20
+  },
+  {
+   "id": "listener",
+   "n": "Trisolaran listener",
+   "r": "Radio station operator",
+   "a": 22,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     22,
+     "Warns Earth against answering its message."
+    ],
+    [
+     31,
+     "Has been working at a listening station on Trisolaris."
+    ],
+    [
+     31,
+     "Is interrogated after sending the warning."
+    ]
+   ]
+  },
+  {
+   "id": "evans",
+   "n": "Mike Evans",
+   "r": "Environmental conservationist",
+   "a": 26,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     26,
+     "Meets Ye while protecting a bird's habitat."
+    ],
+    [
+     27,
+     "Establishes the second Red Coast base at sea."
+    ],
+    [
+     30,
+     "His ship is destroyed during Operation Guzheng."
+    ]
+   ]
+  },
+  {
+   "id": "luo",
+   "n": "Luo Ji",
+   "r": "Young academic",
+   "a": 35,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     35,
+     "Receives Ye Wenjie's ideas about cosmic sociology."
+    ],
+    [
+     36,
+     "Is appointed a Wallfacer."
+    ],
+    [
+     37,
+     "Sends the coordinates of a distant star."
+    ],
+    [
+     38,
+     "Uses the threat of exposing Trisolaris to establish deterrence."
+    ],
+    [
+     55,
+     "Has held the deterrent for decades."
+    ],
+    [
+     64,
+     "Hands the trigger to Cheng Xin."
+    ],
+    [
+     106,
+     "Tends the museum on Pluto."
+    ],
+    [
+     107,
+     "Stays behind as the Solar System collapses."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tyler",
+   "n": "Frederick Tyler",
+   "r": "Former defense secretary",
+   "a": 36,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     36,
+     "Is appointed a Wallfacer."
+    ],
+    [
+     37,
+     "His Wallbreaker confronts him with the purpose of his project."
+    ],
+    [
+     37,
+     "Dies by suicide after the confrontation."
+    ]
+   ],
+   "dead": 37
+  },
+  {
+   "id": "rey",
+   "n": "Manuel Rey Diaz",
+   "r": "Former Venezuelan president",
+   "a": 36,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     36,
+     "Is appointed a Wallfacer."
+    ],
+    [
+     37,
+     "Pursues an arsenal of large nuclear weapons."
+    ],
+    [
+     37,
+     "Enters hibernation."
+    ]
+   ]
+  },
+  {
+   "id": "hines",
+   "n": "Bill Hines",
+   "r": "Neuroscientist",
+   "a": 36,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     36,
+     "Is appointed a Wallfacer."
+    ],
+    [
+     37,
+     "His research leads to the Mental Seal."
+    ],
+    [
+     38,
+     "His Wallbreaker reveals what he concealed about the imprint."
+    ]
+   ]
+  },
+  {
+   "id": "zhang",
+   "n": "Zhang Beihai",
+   "r": "Naval political officer",
+   "a": 36,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     36,
+     "Joins preparations for a military space force."
+    ],
+    [
+     37,
+     "Enters the program that will send officers into the future."
+    ],
+    [
+     38,
+     "Takes Natural Selection away from the Solar System."
+    ],
+    [
+     38,
+     "Dies after other ships turn on his."
+    ]
+   ],
+   "main": true,
+   "dead": 38
+  },
+  {
+   "id": "yun",
+   "n": "Yun Tianming",
+   "r": "Hospital patient",
+   "a": 41,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     41,
+     "Receives money from Hu Wen despite his terminal illness."
+    ],
+    [
+     43,
+     "Buys Cheng Xin a star."
+    ],
+    [
+     49,
+     "Is selected for Staircase and his brain is launched."
+    ],
+    [
+     84,
+     "Tells Cheng Xin three fairy tales under Trisolaran monitoring."
+    ],
+    [
+     109,
+     "Leaves her a message with AA."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "cheng",
+   "n": "Cheng Xin",
+   "r": "Aerospace engineer",
+   "a": 43,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     44,
+     "Proposes the basis for the Staircase probe."
+    ],
+    [
+     48,
+     "Asks Tianming to volunteer."
+    ],
+    [
+     54,
+     "Wakes to learn her star has planets."
+    ],
+    [
+     65,
+     "Chooses not to broadcast during the attack."
+    ],
+    [
+     84,
+     "Hears Tianming's three tales."
+    ],
+    [
+     102,
+     "Orders Wade to surrender."
+    ],
+    [
+     107,
+     "Escapes the Solar System on Halo."
+    ],
+    [
+     112,
+     "Returns most of Universe 647's matter."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "wade",
+   "n": "Thomas Wade",
+   "r": "Intelligence director",
+   "a": 44,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     44,
+     "Recruits Cheng Xin."
+    ],
+    [
+     49,
+     "Selects Yun Tianming for Staircase."
+    ],
+    [
+     54,
+     "Shoots Cheng Xin."
+    ],
+    [
+     99,
+     "Takes charge of the Halo Group's propulsion effort."
+    ],
+    [
+     102,
+     "Surrenders after Cheng Xin invokes their agreement."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "aa",
+   "n": "AA",
+   "r": "Astronomer",
+   "a": 54,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     54,
+     "Helps Cheng Xin settle her claim to the planets around DX3906."
+    ],
+    [
+     72,
+     "Lives with Cheng Xin and Fraisse in Australia."
+    ],
+    [
+     91,
+     "Helps identify a propulsion clue in Tianming's tales."
+    ],
+    [
+     107,
+     "Escapes with Cheng Xin aboard Halo."
+    ],
+    [
+     109,
+     "A message reveals that she and Tianming lived together."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sophon",
+   "n": "Sophon",
+   "r": "Trisolaran envoy",
+   "a": 58,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     58,
+     "Hosts Cheng Xin and AA at a tea ceremony."
+    ],
+    [
+     68,
+     "Explains the timing of the handover attack."
+    ],
+    [
+     71,
+     "Orders Earth's population to relocate."
+    ],
+    [
+     80,
+     "Discusses the fate of Trisolaris with Cheng Xin and Luo Ji."
+    ]
+   ]
+  },
+  {
+   "id": "guan",
+   "n": "Guan Yifan",
+   "r": "Physicist",
+   "a": 61,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     61,
+     "Is aboard Gravity during the pursuit of Blue Space."
+    ],
+    [
+     108,
+     "Meets Cheng Xin and takes her to investigate death lines."
+    ],
+    [
+     110,
+     "Enters Universe 647 with Cheng Xin."
+    ],
+    [
+     112,
+     "Leaves the miniature universe."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "cao",
+   "n": "Cao Bin",
+   "r": "Bunker Era resident",
+   "a": 100,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     100,
+     "Shows Cheng Xin the settlements around Jupiter."
+    ],
+    [
+     101,
+     "Tells Cheng Xin about the Lightspeed II experiments."
+    ],
+    [
+     104,
+     "Alerts her to an attack the bunkers cannot withstand."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "ye",
+   "yang-weining",
+   2
+  ],
+  [
+   "ye",
+   "lei",
+   2
+  ],
+  [
+   "wang",
+   "shi",
+   3
+  ],
+  [
+   "wang",
+   "chang",
+   3
+  ],
+  [
+   "wang",
+   "ding",
+   3
+  ],
+  [
+   "wang",
+   "shen",
+   3
+  ],
+  [
+   "ding",
+   "yang-dong",
+   3
+  ],
+  [
+   "wang",
+   "wei",
+   5
+  ],
+  [
+   "shen",
+   "wei",
+   5
+  ],
+  [
+   "shen",
+   "pan",
+   5
+  ],
+  [
+   "wang",
+   "ye",
+   7
+  ],
+  [
+   "ye",
+   "yang-dong",
+   7
+  ],
+  [
+   "wang",
+   "pan",
+   17
+  ],
+  [
+   "ye",
+   "pan",
+   20
+  ],
+  [
+   "ye",
+   "listener",
+   22
+  ],
+  [
+   "shi",
+   "ye",
+   23
+  ],
+  [
+   "ye",
+   "evans",
+   26
+  ],
+  [
+   "ye",
+   "luo",
+   35
+  ],
+  [
+   "shi",
+   "luo",
+   36
+  ],
+  [
+   "tyler",
+   "luo",
+   37
+  ],
+  [
+   "ding",
+   "zhang",
+   37
+  ],
+  [
+   "yun",
+   "cheng",
+   43
+  ],
+  [
+   "cheng",
+   "wade",
+   44
+  ],
+  [
+   "yun",
+   "wade",
+   49
+  ],
+  [
+   "cheng",
+   "aa",
+   54
+  ],
+  [
+   "cheng",
+   "sophon",
+   58
+  ],
+  [
+   "aa",
+   "sophon",
+   58
+  ],
+  [
+   "cheng",
+   "luo",
+   62
+  ],
+  [
+   "luo",
+   "sophon",
+   80
+  ],
+  [
+   "cheng",
+   "cao",
+   100
+  ],
+  [
+   "cheng",
+   "guan",
+   108
+  ],
+  [
+   "yun",
+   "aa",
+   109
+  ]
+ ],
+ "couples": [
+  [
+   "ding",
+   "yang-dong",
+   3,
+   3
+  ],
+  [
+   "ye",
+   "yang-weining",
+   24,
+   24
+  ]
+ ],
+ "kids": [
+  [
+   "ye",
+   "yang-dong",
+   7
+  ]
+ ]
+}

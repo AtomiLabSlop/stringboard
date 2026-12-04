@@ -1,0 +1,6308 @@
+{
+ "id": "warandpeace",
+ "title": "War and Peace",
+ "type": "book",
+ "background": "assets/bg/warandpeace.webp",
+ "parts": [
+  {
+   "n": "Book I",
+   "short": "Book I"
+  },
+  {
+   "n": "Book II",
+   "short": "Book II"
+  },
+  {
+   "n": "Book III",
+   "short": "Book III"
+  },
+  {
+   "n": "Book IV",
+   "short": "Book IV"
+  },
+  {
+   "n": "Book V",
+   "short": "Book V"
+  },
+  {
+   "n": "Book VI",
+   "short": "Book VI"
+  },
+  {
+   "n": "Book VII",
+   "short": "Book VII"
+  },
+  {
+   "n": "Book VIII",
+   "short": "Book VIII"
+  },
+  {
+   "n": "Book IX",
+   "short": "Book IX"
+  },
+  {
+   "n": "Book X",
+   "short": "Book X"
+  },
+  {
+   "n": "Book XI",
+   "short": "Book XI"
+  },
+  {
+   "n": "Book XII",
+   "short": "Book XII"
+  },
+  {
+   "n": "Book XIII",
+   "short": "Book XIII"
+  },
+  {
+   "n": "Book XIV",
+   "short": "Book XIV"
+  },
+  {
+   "n": "Book XV",
+   "short": "Book XV"
+  },
+  {
+   "n": "First Epilogue",
+   "short": "First Epilogue"
+  },
+  {
+   "n": "Second Epilogue",
+   "short": "Second Epilogue"
+  }
+ ],
+ "unit": "Chapter",
+ "partLabel": "Book",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1001,
+   "title": "Book I, Chapter I",
+   "text": "Anna Pavlovna opens her Petersburg reception with a conversation about Napoleon. She and Prince Vasili also discuss a possible marriage for his son Anatole.",
+   "kw": [
+    "Anna Pavlovna",
+    "Prince Vasili",
+    "Anatole",
+    "Napoleon",
+    "Petersburg"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "Book I, Chapter II",
+   "text": "Guests at the reception pay their respects to Anna's aunt. The pregnant Princess Lise charms the room, while Pierre's manner makes the hostess uneasy.",
+   "kw": [
+    "Anna Pavlovna",
+    "Lise",
+    "Pierre",
+    "aunt",
+    "reception"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "Book I, Chapter III",
+   "text": "The vicomte tells a story about Napoleon and the Duke of Enghien. Hélène draws admiration, while Pierre steers conversation toward matters the hostess would rather avoid.",
+   "kw": [
+    "vicomte",
+    "Napoleon",
+    "Duke of Enghien",
+    "Hélène",
+    "Pierre"
+   ]
+  },
+  {
+   "ch": 1004,
+   "title": "Book I, Chapter IV",
+   "text": "Prince Andrew greets his old friend Pierre and lets him know that he is going to war. Anna Mikhaylovna presses Vasili to obtain a place in the Guards for Boris.",
+   "kw": [
+    "Andrew",
+    "Pierre",
+    "Anna Mikhaylovna",
+    "Vasili",
+    "Boris"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "Book I, Chapter V",
+   "text": "The guests debate the French Revolution and Napoleon. Pierre defends Napoleon's achievements and Andrew gives a more qualified response.",
+   "kw": [
+    "Pierre",
+    "Andrew",
+    "Napoleon",
+    "French Revolution",
+    "vicomte"
+   ]
+  },
+  {
+   "ch": 1006,
+   "title": "Book I, Chapter VI",
+   "text": "The guests begin to leave Anna's salon and Hippolyte lingers near Lise. Pierre goes to Andrew's home, where the atmosphere is markedly different from the reception.",
+   "kw": [
+    "Hippolyte",
+    "Lise",
+    "Pierre",
+    "Andrew",
+    "reception"
+   ]
+  },
+  {
+   "ch": 1007,
+   "title": "Book I, Chapter VII",
+   "text": "Lise tells Andrew how lonely she expects to be when he leaves. Pierre tries to ease the argument between husband and wife.",
+   "kw": [
+    "Lise",
+    "Andrew",
+    "Pierre",
+    "marriage",
+    "war"
+   ]
+  },
+  {
+   "ch": 1008,
+   "title": "Book I, Chapter VIII",
+   "text": "Over supper Andrew tells Pierre why he regrets marrying. He urges his friend to give up the company of Anatole and his circle.",
+   "kw": [
+    "Andrew",
+    "Pierre",
+    "Anatole",
+    "marriage",
+    "supper"
+   ]
+  },
+  {
+   "ch": 1009,
+   "title": "Book I, Chapter IX",
+   "text": "Pierre breaks his promise and goes to Anatole's gathering. Dolokhov wins a wager by drinking while balanced in a high window.",
+   "kw": [
+    "Pierre",
+    "Anatole",
+    "Dolokhov",
+    "wager",
+    "rum"
+   ]
+  },
+  {
+   "ch": 1010,
+   "title": "Book I, Chapter X",
+   "text": "After Vasili obtains Boris's transfer, Anna Mikhaylovna returns to Moscow. Visitors to the Rostovs trade stories about Pierre's conduct and his father's fortune.",
+   "kw": [
+    "Vasili",
+    "Boris",
+    "Anna Mikhaylovna",
+    "Rostovs",
+    "Pierre"
+   ]
+  },
+  {
+   "ch": 1011,
+   "title": "Book I, Chapter XI",
+   "text": "Natasha interrupts the adults' conversation when she rushes into the room with a doll. The children and young people bring a different energy to the name-day visit.",
+   "kw": [
+    "Natasha",
+    "Rostovs",
+    "doll",
+    "name day",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 1012,
+   "title": "Book I, Chapter XII",
+   "text": "Nicholas insists he means to enter the hussars. Sonya is hurt when his attention turns to Julie Karagina.",
+   "kw": [
+    "Nicholas",
+    "Sonya",
+    "Julie Karagina",
+    "hussars",
+    "Rostovs"
+   ]
+  },
+  {
+   "ch": 1013,
+   "title": "Book I, Chapter XIII",
+   "text": "Natasha secretly watches Nicholas and Sonya make up. She draws Boris into the conservatory, where they kiss and talk of marrying later.",
+   "kw": [
+    "Natasha",
+    "Boris",
+    "Nicholas",
+    "Sonya",
+    "conservatory"
+   ]
+  },
+  {
+   "ch": 1014,
+   "title": "Book I, Chapter XIV",
+   "text": "Vera interrupts the younger people's private exchanges. In the drawing room, Anna Mikhaylovna tells the countess that she cannot afford Boris's equipment.",
+   "kw": [
+    "Vera",
+    "Natasha",
+    "Boris",
+    "Anna Mikhaylovna",
+    "Countess Rostova"
+   ]
+  },
+  {
+   "ch": 1015,
+   "title": "Book I, Chapter XV",
+   "text": "Anna Mikhaylovna takes Boris to the ailing Count Bezukhov's house. Boris resents having to seek favor while his mother tries to get past Vasili.",
+   "kw": [
+    "Anna Mikhaylovna",
+    "Boris",
+    "Count Bezukhov",
+    "Vasili",
+    "godfather"
+   ]
+  },
+  {
+   "ch": 1016,
+   "title": "Book I, Chapter XVI",
+   "text": "Pierre meets Boris at his father's house, where he has been kept from seeing the count. Boris tells him openly that he is seeking no inheritance.",
+   "kw": [
+    "Pierre",
+    "Boris",
+    "Count Bezukhov",
+    "Vasili",
+    "inheritance"
+   ]
+  },
+  {
+   "ch": 1017,
+   "title": "Book I, Chapter XVII",
+   "text": "Countess Rostova asks her husband for money. She gives Anna Mikhaylovna enough to help outfit Boris for the Guards.",
+   "kw": [
+    "Countess Rostova",
+    "Count Rostov",
+    "Anna Mikhaylovna",
+    "Boris",
+    "money"
+   ]
+  },
+  {
+   "ch": 1018,
+   "title": "Book I, Chapter XVIII",
+   "text": "The Rostovs gather their dinner guests, including Pierre and Berg. Marya Dmitrievna greets Natasha warmly and reproves Pierre for the bear affair.",
+   "kw": [
+    "Marya Dmitrievna",
+    "Natasha",
+    "Pierre",
+    "Berg",
+    "Rostovs"
+   ]
+  },
+  {
+   "ch": 1019,
+   "title": "Book I, Chapter XIX",
+   "text": "The dinner guests argue about Russia's war with France, and Nicholas speaks up in favor of fighting. Natasha interrupts the solemn conversation to ask about dessert.",
+   "kw": [
+    "Nicholas",
+    "Natasha",
+    "Count Rostov",
+    "dinner",
+    "war"
+   ]
+  },
+  {
+   "ch": 1020,
+   "title": "Book I, Chapter XX",
+   "text": "Natasha finds Sonya crying over Nicholas and encourages her to come back to the others. Singing and dancing take over the evening.",
+   "kw": [
+    "Natasha",
+    "Sonya",
+    "Nicholas",
+    "singing",
+    "dancing"
+   ]
+  },
+  {
+   "ch": 1021,
+   "title": "Book I, Chapter XXI",
+   "text": "As Count Bezukhov nears death, Vasili talks to Princess Catherine about the count's papers. Both fear the effect of a will that would favor Pierre.",
+   "kw": [
+    "Count Bezukhov",
+    "Vasili",
+    "Princess Catherine",
+    "Pierre",
+    "will"
+   ]
+  },
+  {
+   "ch": 1022,
+   "title": "Book I, Chapter XXII",
+   "text": "Anna Mikhaylovna brings Pierre into his father's house by a side entrance. The deference he receives puzzles him as he is led toward the sickroom.",
+   "kw": [
+    "Anna Mikhaylovna",
+    "Pierre",
+    "Count Bezukhov",
+    "servants",
+    "sickroom"
+   ]
+  },
+  {
+   "ch": 1023,
+   "title": "Book I, Chapter XXIII",
+   "text": "Pierre watches the religious rites at his father's bedside. Anna Mikhaylovna guides him forward to see the dying count.",
+   "kw": [
+    "Pierre",
+    "Count Bezukhov",
+    "Anna Mikhaylovna",
+    "last rites",
+    "bedside"
+   ]
+  },
+  {
+   "ch": 1024,
+   "title": "Book I, Chapter XXIV",
+   "text": "Anna Mikhaylovna and Princess Catherine struggle over a portfolio containing the count's papers. The count dies, and the household's attitude to Pierre changes with his inheritance.",
+   "kw": [
+    "Anna Mikhaylovna",
+    "Princess Catherine",
+    "Count Bezukhov",
+    "Pierre",
+    "portfolio"
+   ]
+  },
+  {
+   "ch": 1025,
+   "title": "Book I, Chapter XXV",
+   "text": "At Bald Hills the old prince drills his daughter Mary in geometry. Julie's letter brings news of Pierre's fortune and a possible match with Anatole.",
+   "kw": [
+    "Princess Mary",
+    "Prince Bolkonsky",
+    "Bald Hills",
+    "Julie Karagina",
+    "geometry"
+   ]
+  },
+  {
+   "ch": 1026,
+   "title": "Book I, Chapter XXVI",
+   "text": "Andrew arrives at Bald Hills with Lise and reunites with his sister. His father greets him with pointed questions about his military plans.",
+   "kw": [
+    "Andrew",
+    "Lise",
+    "Princess Mary",
+    "Prince Bolkonsky",
+    "Bald Hills"
+   ]
+  },
+  {
+   "ch": 1027,
+   "title": "Book I, Chapter XXVII",
+   "text": "At dinner Andrew and his father disagree about Napoleon's abilities. Lise is unsettled by the old prince and tells Mary that he frightens her.",
+   "kw": [
+    "Andrew",
+    "Prince Bolkonsky",
+    "Napoleon",
+    "Lise",
+    "Princess Mary"
+   ]
+  },
+  {
+   "ch": 1028,
+   "title": "Book I, Chapter XXVIII",
+   "text": "Mary gives Andrew an icon before he leaves for war and asks him to be kinder to Lise. He takes leave of his father, and Lise faints as he departs.",
+   "kw": [
+    "Andrew",
+    "Princess Mary",
+    "Lise",
+    "Prince Bolkonsky",
+    "icon"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "Book II, Chapter I",
+   "text": "A Russian regiment near Braunau prepares for inspection after a long march. Kutuzov wants the Austrians to see the men in their marching clothes, so the preparations have to be undone.",
+   "kw": [
+    "Braunau",
+    "Kutuzov",
+    "regiment",
+    "Austrian allies",
+    "inspection"
+   ]
+  },
+  {
+   "ch": 2002,
+   "title": "Book II, Chapter II",
+   "text": "Kutuzov inspects the regiment with an Austrian general. He sees the condition of the soldiers' footwear and singles out men he recognizes.",
+   "kw": [
+    "Kutuzov",
+    "Braunau",
+    "Austrian general",
+    "boots",
+    "regiment"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "Book II, Chapter III",
+   "text": "Kutuzov discusses the Austrian position and asks Andrew to prepare a memorandum. General Mack arrives with news of the defeat at Ulm.",
+   "kw": [
+    "Kutuzov",
+    "Andrew",
+    "Mack",
+    "Ulm",
+    "Austrian allies"
+   ]
+  },
+  {
+   "ch": 2004,
+   "title": "Book II, Chapter IV",
+   "text": "Nicholas discovers that Denisov's purse has disappeared. He confronts Telyanin and backs down when the man pleads with him.",
+   "kw": [
+    "Nicholas",
+    "Denisov",
+    "Telyanin",
+    "purse",
+    "hussars"
+   ]
+  },
+  {
+   "ch": 2005,
+   "title": "Book II, Chapter V",
+   "text": "Nicholas's public accusation puts him at odds with his regiment's officers. Orders to march interrupt the dispute and send the regiment toward the fighting.",
+   "kw": [
+    "Nicholas",
+    "hussars",
+    "officers",
+    "regimental honor",
+    "march"
+   ]
+  },
+  {
+   "ch": 2006,
+   "title": "Book II, Chapter VI",
+   "text": "The Russians retreat toward Vienna, destroying bridges behind them. At the Enns, the troops can see the French across the valley.",
+   "kw": [
+    "Kutuzov",
+    "Enns",
+    "Vienna",
+    "French army",
+    "retreat"
+   ]
+  },
+  {
+   "ch": 2007,
+   "title": "Book II, Chapter VII",
+   "text": "Nesvitsky tries to push through the traffic on the bridge. French fire increases the confusion before Denisov helps clear a way.",
+   "kw": [
+    "Nesvitsky",
+    "Denisov",
+    "Enns",
+    "bridge",
+    "artillery"
+   ]
+  },
+  {
+   "ch": 2008,
+   "title": "Book II, Chapter VIII",
+   "text": "The hussars return under fire to set the bridge ablaze. Nicholas's first close experience of battle leaves him frightened and disoriented.",
+   "kw": [
+    "Nicholas",
+    "Denisov",
+    "Enns bridge",
+    "hussars",
+    "fire"
+   ]
+  },
+  {
+   "ch": 2009,
+   "title": "Book II, Chapter IX",
+   "text": "Kutuzov's troops defeat part of Mortier's force after crossing the Danube. Andrew takes news of the victory to the Austrian court and receives a cool welcome.",
+   "kw": [
+    "Kutuzov",
+    "Mortier",
+    "Danube",
+    "Andrew",
+    "Brünn"
+   ]
+  },
+  {
+   "ch": 2010,
+   "title": "Book II, Chapter X",
+   "text": "Bilibin explains why a Russian success offers little comfort to the Austrian court. With Vienna threatened, Andrew learns how differently the allies regard the same battle.",
+   "kw": [
+    "Bilibin",
+    "Andrew",
+    "Vienna",
+    "Brünn",
+    "alliance"
+   ]
+  },
+  {
+   "ch": 2011,
+   "title": "Book II, Chapter XI",
+   "text": "Andrew meets diplomats while preparing for his audience. Among them is Hippolyte, whose performance amuses the men around Bilibin.",
+   "kw": [
+    "Andrew",
+    "Bilibin",
+    "Hippolyte",
+    "diplomats",
+    "Brünn"
+   ]
+  },
+  {
+   "ch": 2012,
+   "title": "Book II, Chapter XII",
+   "text": "The Austrian emperor asks Andrew about the engagement. Andrew then learns the French have taken a bridge over the Danube and decides to return to the army.",
+   "kw": [
+    "Andrew",
+    "Emperor Francis",
+    "Danube",
+    "Vienna",
+    "Bilibin"
+   ]
+  },
+  {
+   "ch": 2013,
+   "title": "Book II, Chapter XIII",
+   "text": "Andrew rides back to the Russians through a chaotic retreat. After finding Nesvitsky, he reaches Kutuzov and reports on the Austrian court.",
+   "kw": [
+    "Andrew",
+    "Nesvitsky",
+    "Kutuzov",
+    "retreat",
+    "army"
+   ]
+  },
+  {
+   "ch": 2014,
+   "title": "Book II, Chapter XIV",
+   "text": "Kutuzov sends Bagration ahead to delay a larger French force. An armistice buys time until Napoleon orders Murat to resume the attack.",
+   "kw": [
+    "Kutuzov",
+    "Bagration",
+    "Murat",
+    "Napoleon",
+    "armistice"
+   ]
+  },
+  {
+   "ch": 2015,
+   "title": "Book II, Chapter XV",
+   "text": "Andrew rides through Bagration's positions to see the ground for himself. Near the front he hears men from the two armies talking across the lines.",
+   "kw": [
+    "Andrew",
+    "Bagration",
+    "French soldiers",
+    "Russian soldiers",
+    "front line"
+   ]
+  },
+  {
+   "ch": 2016,
+   "title": "Book II, Chapter XVI",
+   "text": "Andrew studies where the troops and guns are placed. A French shot interrupts a conversation among officers near Tushin's battery.",
+   "kw": [
+    "Andrew",
+    "Tushin",
+    "battery",
+    "artillery",
+    "positions"
+   ]
+  },
+  {
+   "ch": 2017,
+   "title": "Book II, Chapter XVII",
+   "text": "The French attack and Andrew rides with Bagration toward the fighting. Bagration's calm manner steadies the men even when events outrun his orders.",
+   "kw": [
+    "Andrew",
+    "Bagration",
+    "French attack",
+    "officers",
+    "morale"
+   ]
+  },
+  {
+   "ch": 2018,
+   "title": "Book II, Chapter XVIII",
+   "text": "Bagration visits the infantry under fire. He orders an advance that allows some units to withdraw while others engage the French.",
+   "kw": [
+    "Bagration",
+    "infantry",
+    "advance",
+    "French army",
+    "withdrawal"
+   ]
+  },
+  {
+   "ch": 2019,
+   "title": "Book II, Chapter XIX",
+   "text": "Confusion among the Russian commanders exposes the hussars to an attack. Nicholas falls with his horse, realizes his arm is injured, and runs from approaching French soldiers.",
+   "kw": [
+    "Nicholas",
+    "hussars",
+    "Schöngrabern",
+    "French soldiers",
+    "wound"
+   ]
+  },
+  {
+   "ch": 2020,
+   "title": "Book II, Chapter XX",
+   "text": "Tushin's battery continues firing while the rest of the line withdraws. Andrew reaches the guns and helps Tushin get away with part of the battery.",
+   "kw": [
+    "Tushin",
+    "Andrew",
+    "battery",
+    "Schöngrabern",
+    "withdrawal"
+   ]
+  },
+  {
+   "ch": 2021,
+   "title": "Book II, Chapter XXI",
+   "text": "The survivors move away from the battlefield as Nicholas rides with the wounded. When officers question Tushin about his guns, Andrew explains how long the battery held out.",
+   "kw": [
+    "Nicholas",
+    "Tushin",
+    "Andrew",
+    "Bagration",
+    "wounded"
+   ]
+  },
+  {
+   "ch": 3001,
+   "title": "Book III, Chapter I",
+   "text": "After Pierre's inheritance, Vasili arranges a court position and draws him into Petersburg society. He also puts Pierre and Hélène together until Pierre feels that a marriage is expected.",
+   "kw": [
+    "Pierre",
+    "Vasili",
+    "Hélène",
+    "Petersburg",
+    "inheritance"
+   ]
+  },
+  {
+   "ch": 3002,
+   "title": "Book III, Chapter II",
+   "text": "At Hélène's name-day gathering, Vasili presses the pair toward an engagement. Pierre gives way to the expectation, and the chapter closes with them married.",
+   "kw": [
+    "Pierre",
+    "Hélène",
+    "Vasili",
+    "name day",
+    "marriage"
+   ]
+  },
+  {
+   "ch": 3003,
+   "title": "Book III, Chapter III",
+   "text": "Vasili brings Anatole to Bald Hills to seek a match with Mary. As the household prepares for them, Mary thinks privately about what such a marriage would mean.",
+   "kw": [
+    "Vasili",
+    "Anatole",
+    "Princess Mary",
+    "Bald Hills",
+    "matchmaking"
+   ]
+  },
+  {
+   "ch": 3004,
+   "title": "Book III, Chapter IV",
+   "text": "Mary meets Anatole and struggles to interpret his interest. Mademoiselle Bourienne entertains hopes of her own while the old prince considers what to tell his daughter.",
+   "kw": [
+    "Princess Mary",
+    "Anatole",
+    "Bourienne",
+    "Prince Bolkonsky",
+    "Bald Hills"
+   ]
+  },
+  {
+   "ch": 3005,
+   "title": "Book III, Chapter V",
+   "text": "Mary sees Anatole embracing Bourienne. Asked to decide about the marriage, she refuses and chooses to stay with her father.",
+   "kw": [
+    "Princess Mary",
+    "Anatole",
+    "Bourienne",
+    "Prince Bolkonsky",
+    "proposal"
+   ]
+  },
+  {
+   "ch": 3006,
+   "title": "Book III, Chapter VI",
+   "text": "The Rostovs receive a letter reporting Nicholas's wound, recovery, and promotion. They prepare money, equipment, and letters to send back to him.",
+   "kw": [
+    "Rostovs",
+    "Nicholas",
+    "Natasha",
+    "Sonya",
+    "letter"
+   ]
+  },
+  {
+   "ch": 3007,
+   "title": "Book III, Chapter VII",
+   "text": "Nicholas visits Boris and Berg at the Guards' camp near Olmütz. Andrew's criticism of his account of battle leaves him angry and impressed.",
+   "kw": [
+    "Nicholas",
+    "Boris",
+    "Berg",
+    "Andrew",
+    "Olmütz"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "Book III, Chapter VIII",
+   "text": "Russian and Austrian troops assemble for an imperial review. Nicholas is so moved by Alexander's presence that he sets aside his quarrel with Andrew.",
+   "kw": [
+    "Nicholas",
+    "Emperor Alexander",
+    "Emperor Francis",
+    "Olmütz",
+    "review"
+   ]
+  },
+  {
+   "ch": 3009,
+   "title": "Book III, Chapter IX",
+   "text": "Boris seeks Andrew's help in obtaining a better position. Visiting the headquarters, he sees how personal access can matter more than rank.",
+   "kw": [
+    "Boris",
+    "Andrew",
+    "Dolgorukov",
+    "Olmütz",
+    "military patronage"
+   ]
+  },
+  {
+   "ch": 3010,
+   "title": "Book III, Chapter X",
+   "text": "Nicholas waits in reserve near Wischau while a small success is celebrated. He watches Alexander ride past and sees the emperor's reaction to a wounded man.",
+   "kw": [
+    "Nicholas",
+    "Alexander",
+    "Wischau",
+    "hussars",
+    "wounded soldier"
+   ]
+  },
+  {
+   "ch": 3011,
+   "title": "Book III, Chapter XI",
+   "text": "Savary fails to arrange a meeting between Napoleon and Alexander. While the allies prepare to advance, Andrew finds little interest in his proposals.",
+   "kw": [
+    "Savary",
+    "Napoleon",
+    "Alexander",
+    "Andrew",
+    "Austerlitz"
+   ]
+  },
+  {
+   "ch": 3012,
+   "title": "Book III, Chapter XII",
+   "text": "Weyrother reads his battle plan to the allied generals. Kutuzov advises rest, and Andrew leaves the council imagining his chance to distinguish himself.",
+   "kw": [
+    "Weyrother",
+    "Kutuzov",
+    "Andrew",
+    "war council",
+    "Austerlitz"
+   ]
+  },
+  {
+   "ch": 3013,
+   "title": "Book III, Chapter XIII",
+   "text": "French cheers and fires disturb the picket line in the fog. Nicholas rides out to investigate and returns after drawing fire.",
+   "kw": [
+    "Nicholas",
+    "Bagration",
+    "picket line",
+    "fog",
+    "French camp"
+   ]
+  },
+  {
+   "ch": 3014,
+   "title": "Book III, Chapter XIV",
+   "text": "The allied columns advance in the fog near the Goldbach. Napoleon watches them leave the Pratzen Heights and sends his troops forward.",
+   "kw": [
+    "Napoleon",
+    "Pratzen Heights",
+    "Goldbach",
+    "fog",
+    "allied army"
+   ]
+  },
+  {
+   "ch": 3015,
+   "title": "Book III, Chapter XV",
+   "text": "Kutuzov delays the advance as he waits for order in the ranks. The emperors arrive and press him to move forward while Andrew waits for battle.",
+   "kw": [
+    "Kutuzov",
+    "Alexander",
+    "Francis",
+    "Andrew",
+    "Pratzen Heights"
+   ]
+  },
+  {
+   "ch": 3016,
+   "title": "Book III, Chapter XVI",
+   "text": "The French attack and the Russians begin to flee. Andrew takes up a standard to rally the troops, then falls wounded and lies looking at the sky.",
+   "kw": [
+    "Andrew",
+    "Kutuzov",
+    "standard",
+    "Austerlitz",
+    "sky"
+   ]
+  },
+  {
+   "ch": 3017,
+   "title": "Book III, Chapter XVII",
+   "text": "Bagration sends Nicholas to find the commander in chief. Nicholas rides through the battle, sees Boris and the wounded Berg, and goes on toward Pratzen.",
+   "kw": [
+    "Nicholas",
+    "Bagration",
+    "Boris",
+    "Berg",
+    "Austerlitz"
+   ]
+  },
+  {
+   "ch": 3018,
+   "title": "Book III, Chapter XVIII",
+   "text": "Nicholas finds Alexander but cannot bring himself to approach him. The retreat becomes a disaster as French fire catches men crowded at a crossing.",
+   "kw": [
+    "Nicholas",
+    "Alexander",
+    "retreat",
+    "crossing",
+    "Austerlitz"
+   ]
+  },
+  {
+   "ch": 3019,
+   "title": "Book III, Chapter XIX",
+   "text": "Napoleon stops near the wounded Andrew and orders that he be taken away. To Andrew, the man he once admired seems small beside the sky above the battlefield.",
+   "kw": [
+    "Andrew",
+    "Napoleon",
+    "Austerlitz",
+    "sky",
+    "prisoners"
+   ]
+  },
+  {
+   "ch": 4001,
+   "title": "Book IV, Chapter I",
+   "text": "Nicholas and Denisov reach the Rostovs' Moscow house on leave. The family celebrates, and Natasha tells Nicholas that Sonya is prepared to release him from his promise.",
+   "kw": [
+    "Nicholas",
+    "Denisov",
+    "Natasha",
+    "Sonya",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 4002,
+   "title": "Book IV, Chapter II",
+   "text": "Nicholas settles into life in Moscow while his father organizes a dinner for Bagration. Talk around the family turns to Pierre, Hélène, and Dolokhov.",
+   "kw": [
+    "Nicholas",
+    "Count Rostov",
+    "Bagration",
+    "Pierre",
+    "Dolokhov"
+   ]
+  },
+  {
+   "ch": 4003,
+   "title": "Book IV, Chapter III",
+   "text": "Moscow's English Club welcomes Bagration with a banquet. The toasts excite Nicholas, while Pierre remains withdrawn among the guests.",
+   "kw": [
+    "English Club",
+    "Bagration",
+    "Count Rostov",
+    "Nicholas",
+    "Pierre"
+   ]
+  },
+  {
+   "ch": 4004,
+   "title": "Book IV, Chapter IV",
+   "text": "Dolokhov provokes Pierre at the dinner and Pierre challenges him. The two men meet with their seconds the following morning.",
+   "kw": [
+    "Pierre",
+    "Dolokhov",
+    "Hélène",
+    "duel",
+    "seconds"
+   ]
+  },
+  {
+   "ch": 4005,
+   "title": "Book IV, Chapter V",
+   "text": "Pierre wounds Dolokhov, whose return shot misses. As Dolokhov is taken away, he worries about what the news will do to his mother.",
+   "kw": [
+    "Pierre",
+    "Dolokhov",
+    "duel",
+    "wound",
+    "mother"
+   ]
+  },
+  {
+   "ch": 4006,
+   "title": "Book IV, Chapter VI",
+   "text": "Pierre questions his decision to marry Hélène. Their confrontation ends in threats and separation, and Pierre leaves for Petersburg.",
+   "kw": [
+    "Pierre",
+    "Hélène",
+    "marriage",
+    "separation",
+    "Petersburg"
+   ]
+  },
+  {
+   "ch": 4007,
+   "title": "Book IV, Chapter VII",
+   "text": "Kutuzov writes that Andrew fell in battle, without confirming what became of him. The family keeps the letter's news from Lise as her pregnancy advances.",
+   "kw": [
+    "Kutuzov",
+    "Andrew",
+    "Lise",
+    "Princess Mary",
+    "Bald Hills"
+   ]
+  },
+  {
+   "ch": 4008,
+   "title": "Book IV, Chapter VIII",
+   "text": "Lise goes into labor during a storm. Mary waits anxiously, and Andrew unexpectedly arrives back at Bald Hills.",
+   "kw": [
+    "Lise",
+    "Andrew",
+    "Princess Mary",
+    "Bald Hills",
+    "childbirth"
+   ]
+  },
+  {
+   "ch": 4009,
+   "title": "Book IV, Chapter IX",
+   "text": "Lise dies after giving birth to Andrew's son. The household mourns her and the infant is baptized a few days later.",
+   "kw": [
+    "Lise",
+    "Andrew",
+    "Nicholas Bolkonsky",
+    "childbirth",
+    "baptism"
+   ]
+  },
+  {
+   "ch": 4010,
+   "title": "Book IV, Chapter X",
+   "text": "Nicholas avoids punishment over the duel and befriends the recovering Dolokhov. Dolokhov begins paying attention to Sonya as the Rostovs return to Moscow.",
+   "kw": [
+    "Nicholas",
+    "Dolokhov",
+    "Sonya",
+    "Natasha",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 4011,
+   "title": "Book IV, Chapter XI",
+   "text": "Dolokhov asks Sonya to marry him, and she refuses because she loves Nicholas. Nicholas tells her he cannot promise marriage despite his feelings.",
+   "kw": [
+    "Dolokhov",
+    "Sonya",
+    "Nicholas",
+    "proposal",
+    "Rostovs"
+   ]
+  },
+  {
+   "ch": 4012,
+   "title": "Book IV, Chapter XII",
+   "text": "At a dance, Natasha spends much of the evening with Denisov. Nicholas and Sonya have to face the uncertainty that remains between them.",
+   "kw": [
+    "Natasha",
+    "Denisov",
+    "Nicholas",
+    "Sonya",
+    "dance"
+   ]
+  },
+  {
+   "ch": 4013,
+   "title": "Book IV, Chapter XIII",
+   "text": "Dolokhov invites Nicholas to a gathering where the men play cards. Nicholas sits down to play and quickly loses more than he brought.",
+   "kw": [
+    "Dolokhov",
+    "Nicholas",
+    "cards",
+    "gambling",
+    "debt"
+   ]
+  },
+  {
+   "ch": 4014,
+   "title": "Book IV, Chapter XIV",
+   "text": "Nicholas's losses reach forty-three thousand rubles. He realizes how closely Dolokhov's behavior is tied to Sonya's refusal.",
+   "kw": [
+    "Nicholas",
+    "Dolokhov",
+    "Sonya",
+    "cards",
+    "debt"
+   ]
+  },
+  {
+   "ch": 4015,
+   "title": "Book IV, Chapter XV",
+   "text": "Nicholas returns home miserable about his debt. Hearing Natasha sing absorbs him for a while and gives him a brief respite.",
+   "kw": [
+    "Nicholas",
+    "Natasha",
+    "singing",
+    "Rostovs",
+    "debt"
+   ]
+  },
+  {
+   "ch": 4016,
+   "title": "Book IV, Chapter XVI",
+   "text": "Nicholas confesses the gambling loss to his father. With her mother's help, Natasha refuses Denisov's proposal before the men return to the army.",
+   "kw": [
+    "Nicholas",
+    "Count Rostov",
+    "Natasha",
+    "Denisov",
+    "proposal"
+   ]
+  },
+  {
+   "ch": 5001,
+   "title": "Book V, Chapter I",
+   "text": "On his way to Petersburg, Pierre waits for horses at a posting station. He turns over questions about death, belief, and the course of his life until an older traveler sits near him.",
+   "kw": [
+    "Pierre",
+    "posting station",
+    "Petersburg",
+    "traveler",
+    "belief"
+   ]
+  },
+  {
+   "ch": 5002,
+   "title": "Book V, Chapter II",
+   "text": "The stranger, Joseph Alexeyevich Bazdeev, speaks to Pierre about faith and moral conduct. His account of Freemasonry gives Pierre a direction he had been unable to find on his own.",
+   "kw": [
+    "Pierre",
+    "Joseph Bazdeev",
+    "Freemasonry",
+    "faith",
+    "conversation"
+   ]
+  },
+  {
+   "ch": 5003,
+   "title": "Book V, Chapter III",
+   "text": "Back in Petersburg, Pierre receives a visitor connected to the Masons. He agrees to undergo the rites by which they will admit him.",
+   "kw": [
+    "Pierre",
+    "Freemasons",
+    "Petersburg",
+    "visitor",
+    "initiation"
+   ]
+  },
+  {
+   "ch": 5004,
+   "title": "Book V, Chapter IV",
+   "text": "Blindfolded, Pierre answers questions about why he wants to join. The ceremonies impress him, although he struggles to interpret some of what he hears and sees.",
+   "kw": [
+    "Pierre",
+    "Freemasons",
+    "blindfold",
+    "ceremony",
+    "oath"
+   ]
+  },
+  {
+   "ch": 5005,
+   "title": "Book V, Chapter V",
+   "text": "Vasili comes to press Pierre to reconcile with Hélène. Pierre refuses and leaves to put his new moral principles into practice on his estates.",
+   "kw": [
+    "Vasili",
+    "Pierre",
+    "Hélène",
+    "estates",
+    "Freemasonry"
+   ]
+  },
+  {
+   "ch": 5006,
+   "title": "Book V, Chapter VI",
+   "text": "At Anna Pavlovna's gathering, Boris tells stories about the army. Hélène takes an interest in him and invites him to visit her.",
+   "kw": [
+    "Anna Pavlovna",
+    "Boris",
+    "Hélène",
+    "army",
+    "Petersburg"
+   ]
+  },
+  {
+   "ch": 5007,
+   "title": "Book V, Chapter VII",
+   "text": "Boris visits Hélène after her invitation. His new footing in Petersburg society also gives him reason to cultivate people who can advance his career.",
+   "kw": [
+    "Boris",
+    "Hélène",
+    "Petersburg",
+    "patronage",
+    "visit"
+   ]
+  },
+  {
+   "ch": 5008,
+   "title": "Book V, Chapter VIII",
+   "text": "At Bald Hills, Andrew and Mary worry over the fever of Andrew's little son. Andrew puts the child's condition ahead of a message from his father.",
+   "kw": [
+    "Andrew",
+    "Mary",
+    "Nicholas Bolkonsky",
+    "Bald Hills",
+    "fever"
+   ]
+  },
+  {
+   "ch": 5009,
+   "title": "Book V, Chapter IX",
+   "text": "Andrew reads a letter from Bilibin about politics and the campaign. His immediate concerns at home leave him little patience for the world described in the letter.",
+   "kw": [
+    "Andrew",
+    "Bilibin",
+    "letter",
+    "campaign",
+    "Bald Hills"
+   ]
+  },
+  {
+   "ch": 5010,
+   "title": "Book V, Chapter X",
+   "text": "Pierre orders his stewards to improve conditions on his estates. They show him signs of progress while retaining control over how little actually changes.",
+   "kw": [
+    "Pierre",
+    "stewards",
+    "estates",
+    "serfs",
+    "reform"
+   ]
+  },
+  {
+   "ch": 5011,
+   "title": "Book V, Chapter XI",
+   "text": "Pierre visits Andrew and describes what he believes he has accomplished. Andrew challenges his ideas about duty and the value of improving other people's lives.",
+   "kw": [
+    "Pierre",
+    "Andrew",
+    "estates",
+    "duty",
+    "reform"
+   ]
+  },
+  {
+   "ch": 5012,
+   "title": "Book V, Chapter XII",
+   "text": "On the way to Bald Hills, Pierre and Andrew continue their argument. Pierre's account of faith and a larger purpose marks Andrew more deeply than he expects.",
+   "kw": [
+    "Pierre",
+    "Andrew",
+    "Bald Hills",
+    "faith",
+    "ferry"
+   ]
+  },
+  {
+   "ch": 5013,
+   "title": "Book V, Chapter XIII",
+   "text": "The two find Mary receiving religious pilgrims at Bald Hills. Their questions and jokes give way to a closer look at the people she welcomes.",
+   "kw": [
+    "Mary",
+    "Pierre",
+    "Andrew",
+    "pilgrims",
+    "Bald Hills"
+   ]
+  },
+  {
+   "ch": 5014,
+   "title": "Book V, Chapter XIV",
+   "text": "The old prince returns and the household gathers. Pierre takes pleasure in the time he spends with Andrew's family before leaving their estate.",
+   "kw": [
+    "Prince Bolkonsky",
+    "Andrew",
+    "Pierre",
+    "Princess Mary",
+    "Bald Hills"
+   ]
+  },
+  {
+   "ch": 5015,
+   "title": "Book V, Chapter XV",
+   "text": "Nicholas returns to the regiment and finds soldiers going hungry. Despite the shortage, he shelters a sick man and his family.",
+   "kw": [
+    "Nicholas",
+    "regiment",
+    "hunger",
+    "sick man",
+    "campaign"
+   ]
+  },
+  {
+   "ch": 5016,
+   "title": "Book V, Chapter XVI",
+   "text": "Denisov takes a supply transport to feed his men and faces a court-martial. A wound gives him a reason to go to hospital while the case proceeds.",
+   "kw": [
+    "Denisov",
+    "provisions",
+    "transport",
+    "court-martial",
+    "hospital"
+   ]
+  },
+  {
+   "ch": 5017,
+   "title": "Book V, Chapter XVII",
+   "text": "Nicholas goes to see Denisov and encounters the overcrowded military hospital. The suffering there unsettles him before he reaches his friend.",
+   "kw": [
+    "Nicholas",
+    "Denisov",
+    "hospital",
+    "wounded",
+    "soldiers"
+   ]
+  },
+  {
+   "ch": 5018,
+   "title": "Book V, Chapter XVIII",
+   "text": "The legal case has consumed Denisov's attention during his recovery. He gives Nicholas a petition for the emperor asking for clemency.",
+   "kw": [
+    "Denisov",
+    "Nicholas",
+    "petition",
+    "clemency",
+    "emperor"
+   ]
+  },
+  {
+   "ch": 5019,
+   "title": "Book V, Chapter XIX",
+   "text": "Nicholas arrives at Tilsit as Russia and France make peace. He considers seeking help through Boris but is uncomfortable with the man he finds there.",
+   "kw": [
+    "Nicholas",
+    "Boris",
+    "Tilsit",
+    "peace",
+    "petition"
+   ]
+  },
+  {
+   "ch": 5020,
+   "title": "Book V, Chapter XX",
+   "text": "Nicholas tries to bring Denisov's petition to Alexander. The emperor leaves the matter to the law, and Nicholas is swept up by the crowd's enthusiasm nonetheless.",
+   "kw": [
+    "Nicholas",
+    "Denisov",
+    "Alexander",
+    "petition",
+    "Tilsit"
+   ]
+  },
+  {
+   "ch": 5021,
+   "title": "Book V, Chapter XXI",
+   "text": "Nicholas watches Alexander and Napoleon meet as allies. The honors of the ceremony bring back memories of the hospital and leave him doubting how to reconcile the two sights.",
+   "kw": [
+    "Nicholas",
+    "Alexander",
+    "Napoleon",
+    "Tilsit",
+    "hospital"
+   ]
+  },
+  {
+   "ch": 5022,
+   "title": "Book V, Chapter XXII",
+   "text": "Russia aids France against Austria, and a marriage alliance is discussed at court. The narrator turns from these high-level decisions to the ordinary lives that continue independently of them.",
+   "kw": [
+    "Russia",
+    "France",
+    "Austria",
+    "Napoleon",
+    "Alexander"
+   ]
+  },
+  {
+   "ch": 6001,
+   "title": "Book VI, Chapter I",
+   "text": "Andrew puts reforms into practice on his estates during his years away from public life. An old oak he sees on a journey seems to confirm his sense that his own life has stopped changing.",
+   "kw": [
+    "Andrew",
+    "estates",
+    "Bogucharovo",
+    "Ryazan",
+    "oak"
+   ]
+  },
+  {
+   "ch": 6002,
+   "title": "Book VI, Chapter II",
+   "text": "Andrew visits Count Rostov on business and notices Natasha's happiness. Later, he hears her at an upstairs window admiring the moonlit night.",
+   "kw": [
+    "Andrew",
+    "Natasha",
+    "Count Rostov",
+    "Otradnoe",
+    "moonlight"
+   ]
+  },
+  {
+   "ch": 6003,
+   "title": "Book VI, Chapter III",
+   "text": "On his return journey Andrew sees the same oak in leaf. Its transformation and his memories of the visit make him want to rejoin the life around him.",
+   "kw": [
+    "Andrew",
+    "oak",
+    "forest",
+    "Otradnoe",
+    "renewal"
+   ]
+  },
+  {
+   "ch": 6004,
+   "title": "Book VI, Chapter IV",
+   "text": "Andrew comes to Petersburg with proposals for military reform. The reception is cool, but he secures a place on the committee concerned with military regulations.",
+   "kw": [
+    "Andrew",
+    "Petersburg",
+    "army regulations",
+    "committee",
+    "reform"
+   ]
+  },
+  {
+   "ch": 6005,
+   "title": "Book VI, Chapter V",
+   "text": "Andrew meets Speransky in Petersburg as rival circles argue over government reform. The statesman's assurance and manner make a strong impression on him.",
+   "kw": [
+    "Andrew",
+    "Speransky",
+    "Petersburg",
+    "government",
+    "reform"
+   ]
+  },
+  {
+   "ch": 6006,
+   "title": "Book VI, Chapter VI",
+   "text": "Appointments and visits begin to fill Andrew's days. He comes to admire Speransky's approach and takes on work connected with the revision of the laws.",
+   "kw": [
+    "Andrew",
+    "Speransky",
+    "legislation",
+    "commission",
+    "Petersburg"
+   ]
+  },
+  {
+   "ch": 6007,
+   "title": "Book VI, Chapter VII",
+   "text": "Pierre seeks guidance from Freemasons abroad and returns with proposals for his lodge. The members dispute his ideas and he withdraws in frustration.",
+   "kw": [
+    "Pierre",
+    "Freemasons",
+    "lodge",
+    "travel",
+    "reform"
+   ]
+  },
+  {
+   "ch": 6008,
+   "title": "Book VI, Chapter VIII",
+   "text": "Pierre shuts himself away after the meeting and receives messages from Hélène. He seeks advice from Bazdeev and agrees to live with her again.",
+   "kw": [
+    "Pierre",
+    "Hélène",
+    "Bazdeev",
+    "Freemasonry",
+    "reconciliation"
+   ]
+  },
+  {
+   "ch": 6009,
+   "title": "Book VI, Chapter IX",
+   "text": "Hélène's Petersburg salon becomes a place where society gathers. Pierre is perplexed by her reputation and uneasy about Boris's frequent visits.",
+   "kw": [
+    "Hélène",
+    "Pierre",
+    "Boris",
+    "salon",
+    "Petersburg"
+   ]
+  },
+  {
+   "ch": 6010,
+   "title": "Book VI, Chapter X",
+   "text": "Pierre's diary records his effort to curb anger and vanity while living by Masonic rules. His doubts about Boris persist even when he takes part in Boris's initiation.",
+   "kw": [
+    "Pierre",
+    "Boris",
+    "diary",
+    "Freemasonry",
+    "initiation"
+   ]
+  },
+  {
+   "ch": 6011,
+   "title": "Book VI, Chapter XI",
+   "text": "The Rostovs continue to entertain in Petersburg despite their financial strain. Berg proposes to Vera and negotiates what her family can provide.",
+   "kw": [
+    "Rostovs",
+    "Berg",
+    "Vera",
+    "Petersburg",
+    "dowry"
+   ]
+  },
+  {
+   "ch": 6012,
+   "title": "Book VI, Chapter XII",
+   "text": "Boris comes intending to put his childhood attachment to Natasha behind him. Seeing her again renews that attachment and he keeps returning to the house.",
+   "kw": [
+    "Boris",
+    "Natasha",
+    "Countess Rostova",
+    "childhood promise",
+    "Petersburg"
+   ]
+  },
+  {
+   "ch": 6013,
+   "title": "Book VI, Chapter XIII",
+   "text": "Natasha talks to her mother about Boris late at night. The countess warns her against continuing the relationship and prepares to intervene.",
+   "kw": [
+    "Natasha",
+    "Boris",
+    "Countess Rostova",
+    "conversation",
+    "courtship"
+   ]
+  },
+  {
+   "ch": 6014,
+   "title": "Book VI, Chapter XIV",
+   "text": "The Rostov women spend hours getting ready for a major New Year's Eve ball. Natasha sets aside her own preparations to help make sure the others are ready.",
+   "kw": [
+    "Natasha",
+    "Sonya",
+    "Countess Rostova",
+    "ball",
+    "New Year's Eve"
+   ]
+  },
+  {
+   "ch": 6015,
+   "title": "Book VI, Chapter XV",
+   "text": "Natasha enters her first grand Petersburg ball and takes in the spectacle. Her excitement is mixed with uncertainty about what the other guests expect of her.",
+   "kw": [
+    "Natasha",
+    "Petersburg",
+    "ball",
+    "music",
+    "guests"
+   ]
+  },
+  {
+   "ch": 6016,
+   "title": "Book VI, Chapter XVI",
+   "text": "Natasha stands with her family fearing she will be passed over. Pierre asks Andrew to invite her to dance and the invitation changes her evening.",
+   "kw": [
+    "Natasha",
+    "Pierre",
+    "Andrew",
+    "ball",
+    "dance"
+   ]
+  },
+  {
+   "ch": 6017,
+   "title": "Book VI, Chapter XVII",
+   "text": "Natasha dances through the ball with growing confidence. Andrew finds himself drawn to the joy with which she meets the evening.",
+   "kw": [
+    "Natasha",
+    "Andrew",
+    "ball",
+    "dancing",
+    "Petersburg"
+   ]
+  },
+  {
+   "ch": 6018,
+   "title": "Book VI, Chapter XVIII",
+   "text": "Andrew attends a dinner at Speransky's house and hears his host in a different light. He reconsiders how much meaning he has found in government work.",
+   "kw": [
+    "Andrew",
+    "Speransky",
+    "dinner",
+    "legislation",
+    "reform"
+   ]
+  },
+  {
+   "ch": 6019,
+   "title": "Book VI, Chapter XIX",
+   "text": "Andrew visits the Rostovs and stays to hear Natasha sing. Her voice moves him and he returns home unable to dismiss his feelings for her.",
+   "kw": [
+    "Andrew",
+    "Natasha",
+    "Rostovs",
+    "singing",
+    "visit"
+   ]
+  },
+  {
+   "ch": 6020,
+   "title": "Book VI, Chapter XX",
+   "text": "Berg invites Pierre to an evening he and Vera are hosting as newlyweds. The couple carefully arranges the gathering to resemble the parties they admire.",
+   "kw": [
+    "Berg",
+    "Vera",
+    "Pierre",
+    "evening party",
+    "newlyweds"
+   ]
+  },
+  {
+   "ch": 6021,
+   "title": "Book VI, Chapter XXI",
+   "text": "At the party Pierre watches Natasha brighten as Andrew approaches her. The change tells him more about their feelings than anything either says aloud.",
+   "kw": [
+    "Pierre",
+    "Natasha",
+    "Andrew",
+    "Berg",
+    "cards"
+   ]
+  },
+  {
+   "ch": 6022,
+   "title": "Book VI, Chapter XXII",
+   "text": "Andrew spends much of the day with Natasha and later tells Pierre how he feels. Natasha talks to her mother, excited and frightened by the possibility of marriage.",
+   "kw": [
+    "Andrew",
+    "Natasha",
+    "Pierre",
+    "Countess Rostova",
+    "marriage"
+   ]
+  },
+  {
+   "ch": 6023,
+   "title": "Book VI, Chapter XXIII",
+   "text": "Andrew's father insists on a year's delay before a wedding. Andrew returns to Natasha, proposes, and tells her about the condition.",
+   "kw": [
+    "Andrew",
+    "Natasha",
+    "Prince Bolkonsky",
+    "proposal",
+    "delay"
+   ]
+  },
+  {
+   "ch": 6024,
+   "title": "Book VI, Chapter XXIV",
+   "text": "Andrew and Natasha agree to keep their engagement private, and he tells her she can change her mind while he is away. His departure leaves Natasha struggling with the separation.",
+   "kw": [
+    "Andrew",
+    "Natasha",
+    "engagement",
+    "departure",
+    "separation"
+   ]
+  },
+  {
+   "ch": 6025,
+   "title": "Book VI, Chapter XXV",
+   "text": "The old prince's temper worsens as his health declines. Mary relies on her religious convictions to endure life at Bald Hills.",
+   "kw": [
+    "Prince Bolkonsky",
+    "Princess Mary",
+    "Bald Hills",
+    "illness",
+    "faith"
+   ]
+  },
+  {
+   "ch": 6026,
+   "title": "Book VI, Chapter XXVI",
+   "text": "Mary receives a letter from Andrew about his engagement. She hopes their father might shorten the waiting period, but he refuses.",
+   "kw": [
+    "Princess Mary",
+    "Andrew",
+    "Natasha",
+    "Prince Bolkonsky",
+    "letter"
+   ]
+  },
+  {
+   "ch": 7001,
+   "title": "Book VII, Chapter I",
+   "text": "Nicholas takes leave at his mother's request and returns to Otradnoe. The estate is in financial trouble and his family expects him to help run it.",
+   "kw": [
+    "Nicholas",
+    "Countess Rostova",
+    "Otradnoe",
+    "estate",
+    "finances"
+   ]
+  },
+  {
+   "ch": 7002,
+   "title": "Book VII, Chapter II",
+   "text": "Nicholas confronts the steward over the accounts. His father shows him that he has misunderstood the figures, and he loses confidence in his ability to manage the estate.",
+   "kw": [
+    "Nicholas",
+    "Mitenka",
+    "Count Rostov",
+    "accounts",
+    "Otradnoe"
+   ]
+  },
+  {
+   "ch": 7003,
+   "title": "Book VII, Chapter III",
+   "text": "Nicholas sets out to organize a wolf hunt. Natasha and Petya insist on coming along, and the household prepares the horses and hounds.",
+   "kw": [
+    "Nicholas",
+    "Natasha",
+    "Petya",
+    "wolf hunt",
+    "hounds"
+   ]
+  },
+  {
+   "ch": 7004,
+   "title": "Book VII, Chapter IV",
+   "text": "Several groups gather for the hunt and the dogs are sent into cover. Count Rostov has a chance at a wolf but lets it pass, provoking a rebuke from the huntsman.",
+   "kw": [
+    "Count Rostov",
+    "Daniel",
+    "wolf",
+    "hounds",
+    "hunt"
+   ]
+  },
+  {
+   "ch": 7005,
+   "title": "Book VII, Chapter V",
+   "text": "Nicholas waits for an old wolf and joins the chase when it appears. The hounds struggle to bring it down before Daniel finally secures it.",
+   "kw": [
+    "Nicholas",
+    "Daniel",
+    "old wolf",
+    "hounds",
+    "chase"
+   ]
+  },
+  {
+   "ch": 7006,
+   "title": "Book VII, Chapter VI",
+   "text": "The Rostov huntsmen clash with men from Ilagin's party over a fox. Nicholas finds Ilagin courteous when they meet and agrees to continue hunting with him.",
+   "kw": [
+    "Nicholas",
+    "Ilagin",
+    "fox",
+    "huntsmen",
+    "hounds"
+   ]
+  },
+  {
+   "ch": 7007,
+   "title": "Book VII, Chapter VII",
+   "text": "The young Rostovs have supper at their uncle's house after the hunt. Natasha dances to Russian music, surprising Nicholas with how naturally she takes to it.",
+   "kw": [
+    "Natasha",
+    "Nicholas",
+    "Petya",
+    "uncle",
+    "dance"
+   ]
+  },
+  {
+   "ch": 7008,
+   "title": "Book VII, Chapter VIII",
+   "text": "As the family debts increase, the countess urges Nicholas to consider marrying Julie. Nicholas remains attached to Sonya, while Natasha hears that Andrew will be away longer.",
+   "kw": [
+    "Countess Rostova",
+    "Nicholas",
+    "Julie",
+    "Sonya",
+    "Natasha",
+    "Andrew"
+   ]
+  },
+  {
+   "ch": 7009,
+   "title": "Book VII, Chapter IX",
+   "text": "On Christmas afternoon Natasha cannot bear sitting still at home. She sends people on errands while wishing Andrew were there.",
+   "kw": [
+    "Natasha",
+    "Andrew",
+    "Christmas",
+    "Otradnoe",
+    "household"
+   ]
+  },
+  {
+   "ch": 7010,
+   "title": "Book VII, Chapter X",
+   "text": "Natasha, Nicholas, and Sonya recall moments from childhood. When Christmas mummers arrive, the young people put on disguises and go out themselves.",
+   "kw": [
+    "Natasha",
+    "Nicholas",
+    "Sonya",
+    "Christmas",
+    "mummers"
+   ]
+  },
+  {
+   "ch": 7011,
+   "title": "Book VII, Chapter XI",
+   "text": "At the Melyukovs' house the visitors dance and try fortune-telling games. Sonya ventures out toward the bathhouse, where she and Nicholas meet and kiss.",
+   "kw": [
+    "Sonya",
+    "Nicholas",
+    "Melyukovs",
+    "bathhouse",
+    "disguises"
+   ]
+  },
+  {
+   "ch": 7012,
+   "title": "Book VII, Chapter XII",
+   "text": "On the sleigh ride home Nicholas tells Natasha that he means to marry Sonya. Back at home the two young women speak about what married life might bring.",
+   "kw": [
+    "Nicholas",
+    "Natasha",
+    "Sonya",
+    "sleigh",
+    "marriage"
+   ]
+  },
+  {
+   "ch": 7013,
+   "title": "Book VII, Chapter XIII",
+   "text": "Nicholas tells his parents that he intends to marry Sonya. His mother opposes the match, and Natasha intervenes as the disagreement strains the family.",
+   "kw": [
+    "Nicholas",
+    "Sonya",
+    "Countess Rostova",
+    "Natasha",
+    "marriage"
+   ]
+  },
+  {
+   "ch": 8001,
+   "title": "Book VIII, Chapter I",
+   "text": "Pierre loses interest in the discipline that once gave his life direction. He settles in Moscow, where familiar habits offer an escape from his life in Petersburg.",
+   "kw": [
+    "Pierre",
+    "Moscow",
+    "Petersburg",
+    "Freemasonry",
+    "Hélène"
+   ]
+  },
+  {
+   "ch": 8002,
+   "title": "Book VIII, Chapter II",
+   "text": "The old prince moves to Moscow and draws admiring visitors. Inside the household, his treatment of Mary and attention to Bourienne make Mary increasingly miserable.",
+   "kw": [
+    "Prince Bolkonsky",
+    "Princess Mary",
+    "Bourienne",
+    "Moscow",
+    "household"
+   ]
+  },
+  {
+   "ch": 8003,
+   "title": "Book VIII, Chapter III",
+   "text": "On his name day the old prince throws out a French doctor he calls a spy. He then turns his anger on Mary as guests are due to arrive.",
+   "kw": [
+    "Prince Bolkonsky",
+    "Princess Mary",
+    "Métivier",
+    "Moscow",
+    "name day"
+   ]
+  },
+  {
+   "ch": 8004,
+   "title": "Book VIII, Chapter IV",
+   "text": "Pierre speaks to Mary about the possibility that Boris is pursuing her fortune. Mary breaks down over her life with her father and Pierre tries to comfort her.",
+   "kw": [
+    "Pierre",
+    "Princess Mary",
+    "Boris",
+    "Prince Bolkonsky",
+    "fortune"
+   ]
+  },
+  {
+   "ch": 8005,
+   "title": "Book VIII, Chapter V",
+   "text": "Boris courts the wealthy Julie Karagina and hesitates over proposing. Afraid that another man may get there first, he finally asks her to marry him.",
+   "kw": [
+    "Boris",
+    "Julie Karagina",
+    "Anna Mikhaylovna",
+    "Moscow",
+    "proposal"
+   ]
+  },
+  {
+   "ch": 8006,
+   "title": "Book VIII, Chapter VI",
+   "text": "The Rostovs arrive in Moscow and stay with Marya Dmitrievna. Under her brisk supervision, Natasha prepares for visits and for the wedding she hopes will take place soon.",
+   "kw": [
+    "Rostovs",
+    "Marya Dmitrievna",
+    "Natasha",
+    "Moscow",
+    "wedding"
+   ]
+  },
+  {
+   "ch": 8007,
+   "title": "Book VIII, Chapter VII",
+   "text": "Natasha and her father visit the Bolkonskys. Her meeting with Princess Mary goes badly, increasing her anxiety about Andrew's family.",
+   "kw": [
+    "Natasha",
+    "Count Rostov",
+    "Princess Mary",
+    "Prince Bolkonsky",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 8008,
+   "title": "Book VIII, Chapter VIII",
+   "text": "Natasha and Sonya go to the opera while Natasha is longing for Andrew. The audience becomes as much a spectacle for her as the performance itself.",
+   "kw": [
+    "Natasha",
+    "Sonya",
+    "Andrew",
+    "Moscow",
+    "opera"
+   ]
+  },
+  {
+   "ch": 8009,
+   "title": "Book VIII, Chapter IX",
+   "text": "Natasha finds the opera's stage conventions strange at first. The glittering room and Anatole's attention gradually draw her into the evening.",
+   "kw": [
+    "Natasha",
+    "Anatole",
+    "Moscow",
+    "opera",
+    "audience"
+   ]
+  },
+  {
+   "ch": 8010,
+   "title": "Book VIII, Chapter X",
+   "text": "Hélène draws Natasha into her circle at the opera and Anatole flirts with her. Natasha is unsettled by how much she enjoys his attention while engaged to Andrew.",
+   "kw": [
+    "Natasha",
+    "Hélène",
+    "Anatole",
+    "Andrew",
+    "opera"
+   ]
+  },
+  {
+   "ch": 8011,
+   "title": "Book VIII, Chapter XI",
+   "text": "Anatole comes to Moscow after accumulating debts in Petersburg. He keeps up the appearance of an eligible bachelor although he has a wife elsewhere.",
+   "kw": [
+    "Anatole",
+    "Moscow",
+    "Petersburg",
+    "debts",
+    "marriage"
+   ]
+  },
+  {
+   "ch": 8012,
+   "title": "Book VIII, Chapter XII",
+   "text": "Natasha waits anxiously for Andrew and replays her recent encounters. Hélène comes to see her and invites her to a gathering.",
+   "kw": [
+    "Natasha",
+    "Andrew",
+    "Anatole",
+    "Hélène",
+    "invitation"
+   ]
+  },
+  {
+   "ch": 8013,
+   "title": "Book VIII, Chapter XIII",
+   "text": "At Hélène's gathering Anatole dances with Natasha and declares his love. He kisses her before she can settle what she wants to do about Andrew.",
+   "kw": [
+    "Natasha",
+    "Anatole",
+    "Hélène",
+    "Andrew",
+    "dance"
+   ]
+  },
+  {
+   "ch": 8014,
+   "title": "Book VIII, Chapter XIV",
+   "text": "The Rostovs prepare to leave Moscow while the disagreement over Natasha's wedding remains unresolved. A letter from Anatole makes Natasha question the future she had planned.",
+   "kw": [
+    "Natasha",
+    "Anatole",
+    "Andrew",
+    "Marya Dmitrievna",
+    "letter"
+   ]
+  },
+  {
+   "ch": 8015,
+   "title": "Book VIII, Chapter XV",
+   "text": "Sonya discovers Anatole's letter and confronts Natasha. Natasha insists that she loves him and breaks off her engagement to Andrew.",
+   "kw": [
+    "Sonya",
+    "Natasha",
+    "Anatole",
+    "Andrew",
+    "engagement"
+   ]
+  },
+  {
+   "ch": 8016,
+   "title": "Book VIII, Chapter XVI",
+   "text": "Anatole and Dolokhov assemble what they need for an elopement. Dolokhov warns him of the danger, but Anatole refuses to reconsider.",
+   "kw": [
+    "Anatole",
+    "Dolokhov",
+    "Natasha",
+    "elopement",
+    "troyka"
+   ]
+  },
+  {
+   "ch": 8017,
+   "title": "Book VIII, Chapter XVII",
+   "text": "Anatole sets off in a troyka after bidding farewell to his companions. An unexpected reception at the rendezvous forces him to flee without Natasha.",
+   "kw": [
+    "Anatole",
+    "Dolokhov",
+    "Balaga",
+    "troyka",
+    "rendezvous"
+   ]
+  },
+  {
+   "ch": 8018,
+   "title": "Book VIII, Chapter XVIII",
+   "text": "Sonya's warning allows Marya Dmitrievna to stop the elopement. She confronts Natasha and locks her in her room to keep her from leaving.",
+   "kw": [
+    "Sonya",
+    "Marya Dmitrievna",
+    "Natasha",
+    "elopement",
+    "letter"
+   ]
+  },
+  {
+   "ch": 8019,
+   "title": "Book VIII, Chapter XIX",
+   "text": "Marya Dmitrievna calls on Pierre to help after the failed elopement. Pierre confirms that Anatole is already married, and Natasha learns that she has been deceived.",
+   "kw": [
+    "Pierre",
+    "Marya Dmitrievna",
+    "Natasha",
+    "Anatole",
+    "marriage"
+   ]
+  },
+  {
+   "ch": 8020,
+   "title": "Book VIII, Chapter XX",
+   "text": "Pierre finds Anatole at Hélène's and confronts him in his study. He takes Natasha's letters and insists that Anatole leave Moscow.",
+   "kw": [
+    "Pierre",
+    "Anatole",
+    "Hélène",
+    "Natasha",
+    "letters"
+   ]
+  },
+  {
+   "ch": 8021,
+   "title": "Book VIII, Chapter XXI",
+   "text": "Andrew returns and discusses the broken engagement with Pierre. Pierre finds him unwilling to forgive Natasha, despite the concern shown by his family.",
+   "kw": [
+    "Andrew",
+    "Pierre",
+    "Natasha",
+    "Princess Mary",
+    "engagement"
+   ]
+  },
+  {
+   "ch": 8022,
+   "title": "Book VIII, Chapter XXII",
+   "text": "Natasha asks Pierre to convey her remorse to Andrew and he tries to comfort her. Leaving the house, Pierre sees the comet over Moscow and feels a sudden return of hope.",
+   "kw": [
+    "Natasha",
+    "Pierre",
+    "Andrew",
+    "Moscow",
+    "comet"
+   ]
+  },
+  {
+   "ch": 9001,
+   "title": "Book IX, Chapter I",
+   "text": "Napoleon's forces enter Russia in 1812. The narrator questions whether the decisions of individual leaders can explain a movement involving so many people.",
+   "kw": [
+    "Napoleon",
+    "Russia",
+    "1812",
+    "invasion",
+    "historical causes"
+   ]
+  },
+  {
+   "ch": 9002,
+   "title": "Book IX, Chapter II",
+   "text": "Napoleon and his army advance from the west and cross the Niemen. Polish cavalrymen eager to impress him try to swim across the Vilia and some drown.",
+   "kw": [
+    "Napoleon",
+    "Niemen",
+    "Vilia",
+    "Polish cavalry",
+    "invasion"
+   ]
+  },
+  {
+   "ch": 9003,
+   "title": "Book IX, Chapter III",
+   "text": "The Russian court receives news of the French crossing while in Vilna. Alexander learns that the invasion has begun and sends a letter to Napoleon.",
+   "kw": [
+    "Alexander",
+    "Vilna",
+    "Napoleon",
+    "Niemen",
+    "dispatch"
+   ]
+  },
+  {
+   "ch": 9004,
+   "title": "Book IX, Chapter IV",
+   "text": "Alexander sends Balashev with his message and orders him to deliver it to Napoleon. After crossing into French lines, the envoy is received by Murat.",
+   "kw": [
+    "Alexander",
+    "Balashev",
+    "Napoleon",
+    "Murat",
+    "French lines"
+   ]
+  },
+  {
+   "ch": 9005,
+   "title": "Book IX, Chapter V",
+   "text": "Marshal Davout receives Balashev coldly and takes possession of his dispatch. The envoy is kept waiting while the French army moves deeper into Russian territory.",
+   "kw": [
+    "Davout",
+    "Balashev",
+    "dispatch",
+    "French army",
+    "advance"
+   ]
+  },
+  {
+   "ch": 9006,
+   "title": "Book IX, Chapter VI",
+   "text": "Balashev reaches Napoleon and tries to communicate Alexander's terms. Napoleon turns the audience into an increasingly angry account of his grievances.",
+   "kw": [
+    "Balashev",
+    "Napoleon",
+    "Alexander",
+    "peace",
+    "audience"
+   ]
+  },
+  {
+   "ch": 9007,
+   "title": "Book IX, Chapter VII",
+   "text": "Napoleon invites Balashev to dine after the contentious audience. The emperor sends him back to Alexander without a settlement.",
+   "kw": [
+    "Napoleon",
+    "Balashev",
+    "Alexander",
+    "Vilna",
+    "dinner"
+   ]
+  },
+  {
+   "ch": 9008,
+   "title": "Book IX, Chapter VIII",
+   "text": "Andrew searches for Anatole after the broken engagement and then returns to military service. Before joining his new command, he visits Bald Hills and quarrels with his father over Mary.",
+   "kw": [
+    "Andrew",
+    "Anatole",
+    "Prince Bolkonsky",
+    "Princess Mary",
+    "Bald Hills"
+   ]
+  },
+  {
+   "ch": 9009,
+   "title": "Book IX, Chapter IX",
+   "text": "Andrew reaches the army near Drissa and studies the fortified camp. The competing commanders, advisers, and factions make it hard to see who can decide what the army will do.",
+   "kw": [
+    "Andrew",
+    "Drissa",
+    "Alexander",
+    "fortifications",
+    "command"
+   ]
+  },
+  {
+   "ch": 9010,
+   "title": "Book IX, Chapter X",
+   "text": "Summoned to the emperor's quarters, Andrew hears strong opinions about the camp and the campaign. Pfuel's confidence in the plan stands against the fears of officers who have seen the position.",
+   "kw": [
+    "Andrew",
+    "Alexander",
+    "Pfuel",
+    "Drissa",
+    "council"
+   ]
+  },
+  {
+   "ch": 9011,
+   "title": "Book IX, Chapter XI",
+   "text": "At Drissa the commanders argue over strategy in front of Alexander. The dispute leaves Andrew preferring an ordinary regimental posting to serving at headquarters.",
+   "kw": [
+    "Andrew",
+    "Alexander",
+    "Drissa",
+    "Pfuel",
+    "regiment"
+   ]
+  },
+  {
+   "ch": 9012,
+   "title": "Book IX, Chapter XII",
+   "text": "Nicholas stays with his regiment even while thinking of a quieter life with Sonya. On campaign he finds the duties and routines of the hussars familiar and reassuring.",
+   "kw": [
+    "Nicholas",
+    "Sonya",
+    "hussars",
+    "campaign",
+    "regiment"
+   ]
+  },
+  {
+   "ch": 9013,
+   "title": "Book IX, Chapter XIII",
+   "text": "Officers gather at a tavern in bad weather and crowd around the doctor's wife. The teasing and attention continue until the doctor comes to fetch her.",
+   "kw": [
+    "Nicholas",
+    "Ilyin",
+    "Marya Hendrikovna",
+    "doctor",
+    "tavern"
+   ]
+  },
+  {
+   "ch": 9014,
+   "title": "Book IX, Chapter XIV",
+   "text": "The squadron leaves before dawn and rides toward Ostrovna. Nicholas finds himself unexpectedly calm as the sounds of fighting grow louder.",
+   "kw": [
+    "Nicholas",
+    "Ostrovna",
+    "hussars",
+    "squadron",
+    "battle"
+   ]
+  },
+  {
+   "ch": 9015,
+   "title": "Book IX, Chapter XV",
+   "text": "Nicholas leads a charge against French dragoons and captures a young officer. The sight of the man he nearly kills troubles him despite the praise he receives.",
+   "kw": [
+    "Nicholas",
+    "Ostrovna",
+    "French dragoons",
+    "prisoner",
+    "charge"
+   ]
+  },
+  {
+   "ch": 9016,
+   "title": "Book IX, Chapter XVI",
+   "text": "Natasha is seriously ill and the Rostovs bring her back to their Moscow home. Her family and doctors surround her with medicine and anxious attention.",
+   "kw": [
+    "Natasha",
+    "Rostovs",
+    "Moscow",
+    "doctors",
+    "illness"
+   ]
+  },
+  {
+   "ch": 9017,
+   "title": "Book IX, Chapter XVII",
+   "text": "Natasha withdraws from society and finds some ease in the company of Petya and Pierre. Prayer and communion bring her a measure of calm.",
+   "kw": [
+    "Natasha",
+    "Petya",
+    "Pierre",
+    "prayer",
+    "communion"
+   ]
+  },
+  {
+   "ch": 9018,
+   "title": "Book IX, Chapter XVIII",
+   "text": "Reports of the invasion unsettle Moscow and the Rostovs attend a service. Natasha is moved by the prayers for Russia but struggles with the call to destroy its enemies.",
+   "kw": [
+    "Natasha",
+    "Rostovs",
+    "Moscow",
+    "chapel",
+    "prayer"
+   ]
+  },
+  {
+   "ch": 9019,
+   "title": "Book IX, Chapter XIX",
+   "text": "Pierre plays with the numbers associated with Napoleon's name and his own. He sees a possible connection to prophecy as he considers what role he should take in the war.",
+   "kw": [
+    "Pierre",
+    "Napoleon",
+    "numbers",
+    "prophecy",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 9020,
+   "title": "Book IX, Chapter XX",
+   "text": "Natasha asks Pierre whether Andrew will ever forgive her. Petya announces that he wants to join the army, while Pierre leaves resolved to keep away from the Rostovs.",
+   "kw": [
+    "Natasha",
+    "Pierre",
+    "Andrew",
+    "Petya",
+    "army"
+   ]
+  },
+  {
+   "ch": 9021,
+   "title": "Book IX, Chapter XXI",
+   "text": "Petya pushes into a crowd at the Kremlin hoping to see Alexander. The crush overwhelms him, but the experience strengthens his resolve to serve.",
+   "kw": [
+    "Petya",
+    "Alexander",
+    "Kremlin",
+    "crowd",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 9022,
+   "title": "Book IX, Chapter XXII",
+   "text": "Moscow nobles and merchants assemble to hear the emperor's appeal. As the discussion turns to supplying the army, Pierre tries to speak and encounters competing ideas about duty.",
+   "kw": [
+    "Pierre",
+    "Alexander",
+    "nobles",
+    "merchants",
+    "Sloboda Palace"
+   ]
+  },
+  {
+   "ch": 9023,
+   "title": "Book IX, Chapter XXIII",
+   "text": "Rostopchin urges the nobility to provide men for the war, and the assembly commits itself to raising recruits. The emperor's arrival and response leave Pierre deeply moved.",
+   "kw": [
+    "Rostopchin",
+    "Pierre",
+    "Alexander",
+    "militia",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 10001,
+   "title": "Book X, Chapter I",
+   "text": "The narrator examines the retreat from Russia's frontier to Smolensk. Rival commanders and competing demands account for decisions that later historians treat as a single plan.",
+   "kw": [
+    "Smolensk",
+    "Barclay de Tolly",
+    "Bagration",
+    "Alexander",
+    "retreat"
+   ]
+  },
+  {
+   "ch": 10002,
+   "title": "Book X, Chapter II",
+   "text": "At Bald Hills the old prince blames Mary for his quarrel with Andrew. He dismisses Andrew's warning about the approaching French as Mary cares for her nephew.",
+   "kw": [
+    "Prince Bolkonsky",
+    "Princess Mary",
+    "Andrew",
+    "Bald Hills",
+    "letter"
+   ]
+  },
+  {
+   "ch": 10003,
+   "title": "Book X, Chapter III",
+   "text": "The old prince gives detailed orders about the estate but cannot settle down to sleep. Andrew's letter briefly brings home the danger before the prince retreats into memories of his past.",
+   "kw": [
+    "Prince Bolkonsky",
+    "Andrew",
+    "letter",
+    "Smolensk",
+    "Bald Hills"
+   ]
+  },
+  {
+   "ch": 10004,
+   "title": "Book X, Chapter IV",
+   "text": "Alpatych reaches Smolensk on his master's business as the city comes under shellfire. Amid fire and flight he meets Andrew, who sends urgent instructions for the family to leave Bald Hills.",
+   "kw": [
+    "Alpatych",
+    "Smolensk",
+    "Andrew",
+    "Bald Hills",
+    "bombardment"
+   ]
+  },
+  {
+   "ch": 10005,
+   "title": "Book X, Chapter V",
+   "text": "Andrew throws himself into regimental duties during the retreat. At deserted Bald Hills he sees what has happened to his home before returning to his men.",
+   "kw": [
+    "Andrew",
+    "regiment",
+    "Bald Hills",
+    "retreat",
+    "Smolensk"
+   ]
+  },
+  {
+   "ch": 10006,
+   "title": "Book X, Chapter VI",
+   "text": "Anna Pavlovna's guests take a different view of the war from Hélène's circle. Vasili adjusts his opinions to his audience and hails Kutuzov once the appointment is made.",
+   "kw": [
+    "Anna Pavlovna",
+    "Hélène",
+    "Vasili",
+    "Kutuzov",
+    "Petersburg"
+   ]
+  },
+  {
+   "ch": 10007,
+   "title": "Book X, Chapter VII",
+   "text": "Napoleon questions Lavrushka after the French capture him. The servant plays the part expected of him and returns to Nicholas with another version of the encounter.",
+   "kw": [
+    "Napoleon",
+    "Lavrushka",
+    "Nicholas",
+    "French army",
+    "capture"
+   ]
+  },
+  {
+   "ch": 10008,
+   "title": "Book X, Chapter VIII",
+   "text": "The old prince suffers a stroke and Mary accompanies him to Bogucharovo. He speaks tenderly to her before he dies, leaving her to reckon with grief and guilt.",
+   "kw": [
+    "Prince Bolkonsky",
+    "Princess Mary",
+    "Bogucharovo",
+    "stroke",
+    "death"
+   ]
+  },
+  {
+   "ch": 10009,
+   "title": "Book X, Chapter IX",
+   "text": "Alpatych asks the village elder Dron for transport as the French approach. The peasants hide their horses, and Dron is caught between them and the estate.",
+   "kw": [
+    "Alpatych",
+    "Dron",
+    "Bogucharovo",
+    "peasants",
+    "horses"
+   ]
+  },
+  {
+   "ch": 10010,
+   "title": "Book X, Chapter X",
+   "text": "Bourienne suggests seeking protection from the French. Mary decides to leave and asks Dron to distribute her brother's grain to the hungry villagers.",
+   "kw": [
+    "Princess Mary",
+    "Bourienne",
+    "Dron",
+    "Bogucharovo",
+    "grain"
+   ]
+  },
+  {
+   "ch": 10011,
+   "title": "Book X, Chapter XI",
+   "text": "Mary offers the assembled villagers grain and refuge at her Moscow estate. They distrust her proposal and refuse, so she orders horses for herself.",
+   "kw": [
+    "Princess Mary",
+    "Bogucharovo",
+    "peasants",
+    "grain",
+    "horses"
+   ]
+  },
+  {
+   "ch": 10012,
+   "title": "Book X, Chapter XII",
+   "text": "Unable to sleep, Mary sits at the open window remembering her father's last days. Her grief overwhelms her and she goes to find company among the servants.",
+   "kw": [
+    "Princess Mary",
+    "Prince Bolkonsky",
+    "Bogucharovo",
+    "window",
+    "grief"
+   ]
+  },
+  {
+   "ch": 10013,
+   "title": "Book X, Chapter XIII",
+   "text": "Nicholas and Ilyin arrive seeking provisions and learn that the villagers will not let Mary leave. Nicholas speaks to her and undertakes to help.",
+   "kw": [
+    "Nicholas",
+    "Ilyin",
+    "Princess Mary",
+    "Bogucharovo",
+    "provisions"
+   ]
+  },
+  {
+   "ch": 10014,
+   "title": "Book X, Chapter XIV",
+   "text": "Nicholas breaks the villagers' resistance and the household gets safely away. His farewell to Mary leaves both thinking about each other and Nicholas about his promise to Sonya.",
+   "kw": [
+    "Nicholas",
+    "Princess Mary",
+    "Sonya",
+    "Bogucharovo",
+    "Yankovo"
+   ]
+  },
+  {
+   "ch": 10015,
+   "title": "Book X, Chapter XV",
+   "text": "Andrew waits for Kutuzov and hears Denisov's proposal for irregular fighting. When Kutuzov arrives he greets Andrew warmly and speaks to him about his father's death.",
+   "kw": [
+    "Andrew",
+    "Kutuzov",
+    "Denisov",
+    "guerrilla warfare",
+    "Tsarevo-Zaymishche"
+   ]
+  },
+  {
+   "ch": 10016,
+   "title": "Book X, Chapter XVI",
+   "text": "Kutuzov asks Andrew to join his staff, but Andrew chooses to return to his regiment. Their private conversation gives Andrew renewed confidence in his commander.",
+   "kw": [
+    "Kutuzov",
+    "Andrew",
+    "staff",
+    "regiment",
+    "patience"
+   ]
+  },
+  {
+   "ch": 10017,
+   "title": "Book X, Chapter XVII",
+   "text": "The advance on Moscow becomes a subject of patriotic jokes and rumor in society. Pierre objects to ridicule of his militia and hears how Nicholas helped Mary.",
+   "kw": [
+    "Moscow",
+    "Pierre",
+    "Julie",
+    "militia",
+    "Princess Mary"
+   ]
+  },
+  {
+   "ch": 10018,
+   "title": "Book X, Chapter XVIII",
+   "text": "Pierre watches a French cook flogged before a crowd as Moscow grows fearful. He resolves to go to the army and leaves the city behind him.",
+   "kw": [
+    "Pierre",
+    "Moscow",
+    "Rostopchin",
+    "French cook",
+    "departure"
+   ]
+  },
+  {
+   "ch": 10019,
+   "title": "Book X, Chapter XIX",
+   "text": "The narrator questions the usual account of how Borodino was chosen. The attack on the Shevardino redoubt forces the Russians to change their position.",
+   "kw": [
+    "Borodino",
+    "Shevardino",
+    "redoubt",
+    "Kutuzov",
+    "Napoleon"
+   ]
+  },
+  {
+   "ch": 10020,
+   "title": "Book X, Chapter XX",
+   "text": "Outside Mozhaisk Pierre passes wounded men on his way to the army. At Gorki he sees militiamen at work on the defenses and begins to grasp what is coming.",
+   "kw": [
+    "Pierre",
+    "Mozhaisk",
+    "Gorki",
+    "militia",
+    "fortifications"
+   ]
+  },
+  {
+   "ch": 10021,
+   "title": "Book X, Chapter XXI",
+   "text": "An officer shows Pierre the battlefield positions before a procession brings the Smolensk icon. Kutuzov joins the soldiers and militiamen in prayer.",
+   "kw": [
+    "Pierre",
+    "Borodino",
+    "Kutuzov",
+    "Smolensk icon",
+    "procession"
+   ]
+  },
+  {
+   "ch": 10022,
+   "title": "Book X, Chapter XXII",
+   "text": "Pierre asks Boris about the battlefield and looks for Andrew's regiment. Dolokhov approaches Pierre to ask his forgiveness before the battle.",
+   "kw": [
+    "Pierre",
+    "Boris",
+    "Andrew",
+    "Dolokhov",
+    "Russian camp"
+   ]
+  },
+  {
+   "ch": 10023,
+   "title": "Book X, Chapter XXIII",
+   "text": "Pierre rides with Bennigsen through the Russian positions and tries to understand what he sees. An order to move troops undoes an arrangement whose purpose the visitors have missed.",
+   "kw": [
+    "Pierre",
+    "Bennigsen",
+    "Borodino",
+    "positions",
+    "ambush"
+   ]
+  },
+  {
+   "ch": 10024,
+   "title": "Book X, Chapter XXIV",
+   "text": "On the eve of battle Andrew thinks about the possibility that he may die. Pierre finds him in a ruined shed and tells him where his family has gone.",
+   "kw": [
+    "Andrew",
+    "Pierre",
+    "Knyazkovo",
+    "shed",
+    "Borodino"
+   ]
+  },
+  {
+   "ch": 10025,
+   "title": "Book X, Chapter XXV",
+   "text": "Andrew tells Pierre that a battle turns on the resolve of the men who fight it. After their difficult farewell, he remembers Natasha and the life he once hoped for.",
+   "kw": [
+    "Andrew",
+    "Pierre",
+    "Natasha",
+    "Borodino",
+    "soldiers"
+   ]
+  },
+  {
+   "ch": 10026,
+   "title": "Book X, Chapter XXVI",
+   "text": "Napoleon receives a portrait of his son and shows it to the Old Guard. He dictates a proclamation before riding out to see his troops.",
+   "kw": [
+    "Napoleon",
+    "portrait",
+    "Old Guard",
+    "proclamation",
+    "Borodino"
+   ]
+  },
+  {
+   "ch": 10027,
+   "title": "Book X, Chapter XXVII",
+   "text": "Napoleon issues detailed instructions for the French attack at Borodino. The narrator follows what actually happened to show how the orders failed to govern the action.",
+   "kw": [
+    "Napoleon",
+    "Borodino",
+    "orders",
+    "artillery",
+    "French army"
+   ]
+  },
+  {
+   "ch": 10028,
+   "title": "Book X, Chapter XXVIII",
+   "text": "The narrator questions explanations of the battle that rely on Napoleon's decisions or health. The troops have already been carried toward battle by many decisions beyond his control.",
+   "kw": [
+    "Napoleon",
+    "Borodino",
+    "command",
+    "soldiers",
+    "historical causes"
+   ]
+  },
+  {
+   "ch": 10029,
+   "title": "Book X, Chapter XXIX",
+   "text": "Napoleon spends an uneasy night talking and checking on his army. At dawn he rides to Shevardino, where the opening cannon fire can be heard.",
+   "kw": [
+    "Napoleon",
+    "Shevardino",
+    "French camp",
+    "dawn",
+    "cannon fire"
+   ]
+  },
+  {
+   "ch": 10030,
+   "title": "Book X, Chapter XXX",
+   "text": "Pierre wakes to the guns and looks over the battlefield from a knoll. He wants to get closer and follows a general toward a crossing.",
+   "kw": [
+    "Pierre",
+    "Borodino",
+    "battlefield",
+    "knoll",
+    "crossing"
+   ]
+  },
+  {
+   "ch": 10031,
+   "title": "Book X, Chapter XXXI",
+   "text": "Pierre reaches Raevsky's battery and watches the men work under bombardment. He tries to help fetch ammunition and is stunned when the wagons explode.",
+   "kw": [
+    "Pierre",
+    "Raevsky's redoubt",
+    "artillery",
+    "ammunition",
+    "explosion"
+   ]
+  },
+  {
+   "ch": 10032,
+   "title": "Book X, Chapter XXXII",
+   "text": "Pierre struggles with a French officer as the position changes hands. When he returns to the battery, the men he had been watching are dead, wounded, or gone.",
+   "kw": [
+    "Pierre",
+    "French officer",
+    "battery",
+    "Borodino",
+    "casualties"
+   ]
+  },
+  {
+   "ch": 10033,
+   "title": "Book X, Chapter XXXIII",
+   "text": "French and Russian troops fight for the fieldworks while smoke hides much of the action. Napoleon receives reports that are already out of date by the time they reach him.",
+   "kw": [
+    "Napoleon",
+    "Borodino",
+    "flèches",
+    "Shevardino",
+    "reports"
+   ]
+  },
+  {
+   "ch": 10034,
+   "title": "Book X, Chapter XXXIV",
+   "text": "Napoleon sends reinforcements without breaking the Russian resistance. Seeing the carnage near Semyonovsk, he declines to commit the Old Guard.",
+   "kw": [
+    "Napoleon",
+    "Semyonovsk",
+    "Old Guard",
+    "reinforcements",
+    "Borodino"
+   ]
+  },
+  {
+   "ch": 10035,
+   "title": "Book X, Chapter XXXV",
+   "text": "Kutuzov rejects Wolzogen's report that the Russian position has collapsed. Raevsky's account encourages him to announce an attack for the following day.",
+   "kw": [
+    "Kutuzov",
+    "Wolzogen",
+    "Raevsky",
+    "Gorki",
+    "Borodino"
+   ]
+  },
+  {
+   "ch": 10036,
+   "title": "Book X, Chapter XXXVI",
+   "text": "Andrew's reserve regiment waits under artillery fire as men fall around him. A shell lands nearby and gravely wounds him before he can leave the field.",
+   "kw": [
+    "Andrew",
+    "reserves",
+    "artillery",
+    "shell",
+    "Borodino"
+   ]
+  },
+  {
+   "ch": 10037,
+   "title": "Book X, Chapter XXXVII",
+   "text": "At a dressing station Andrew recognizes Anatole among the wounded. Seeing what Anatole has suffered overturns Andrew's anger and brings back his memories of Natasha.",
+   "kw": [
+    "Andrew",
+    "Anatole",
+    "Natasha",
+    "dressing station",
+    "wounded"
+   ]
+  },
+  {
+   "ch": 10038,
+   "title": "Book X, Chapter XXXVIII",
+   "text": "Napoleon sees the dead and wounded and briefly recoils from the day's work. He nevertheless orders his guns to continue firing.",
+   "kw": [
+    "Napoleon",
+    "Borodino",
+    "artillery",
+    "casualties",
+    "battlefield"
+   ]
+  },
+  {
+   "ch": 10039,
+   "title": "Book X, Chapter XXXIX",
+   "text": "The fighting dwindles as both armies exhaust themselves. The narrator sees Russian endurance as a defeat for the French even though the Russians do not hold the field.",
+   "kw": [
+    "Borodino",
+    "Russian army",
+    "French army",
+    "exhaustion",
+    "aftermath"
+   ]
+  },
+  {
+   "ch": 11001,
+   "title": "Book XI, Chapter I",
+   "text": "The narrator compares the study of history to the study of continuous motion. He argues that explanations should account for many small acts instead of assigning the whole movement to a few leaders.",
+   "kw": [
+    "history",
+    "motion",
+    "Napoleon",
+    "French Revolution",
+    "causation"
+   ]
+  },
+  {
+   "ch": 11002,
+   "title": "Book XI, Chapter II",
+   "text": "The Russians retreat toward Moscow after Borodino while the French continue to advance. The changing demands on Kutuzov narrow his choices well before he gives a formal order.",
+   "kw": [
+    "Borodino",
+    "Moscow",
+    "Kutuzov",
+    "retreat",
+    "French advance"
+   ]
+  },
+  {
+   "ch": 11003,
+   "title": "Book XI, Chapter III",
+   "text": "Ermolov tells Kutuzov that the position outside Moscow cannot be held. As the generals discuss the danger, Kutuzov calls a council to decide what to do.",
+   "kw": [
+    "Ermolov",
+    "Kutuzov",
+    "Moscow",
+    "Poklonnaya Hill",
+    "council"
+   ]
+  },
+  {
+   "ch": 11004,
+   "title": "Book XI, Chapter IV",
+   "text": "The commanders meet in a peasant hut at Fili, where a child watches from the stove. Kutuzov rejects Bennigsen's proposal and orders the army to retreat.",
+   "kw": [
+    "Kutuzov",
+    "Bennigsen",
+    "Fili",
+    "Malasha",
+    "retreat"
+   ]
+  },
+  {
+   "ch": 11005,
+   "title": "Book XI, Chapter V",
+   "text": "Residents leave Moscow even as official messages discourage flight. The narrator credits their departure to the decisions of ordinary people across the city.",
+   "kw": [
+    "Moscow",
+    "Rostopchin",
+    "evacuation",
+    "French army",
+    "city residents"
+   ]
+  },
+  {
+   "ch": 11006,
+   "title": "Book XI, Chapter VI",
+   "text": "Hélène manages the competing interests of two suitors in Petersburg. She turns to a Catholic priest while seeking a way to remarry.",
+   "kw": [
+    "Hélène",
+    "Petersburg",
+    "Stone Island",
+    "suitors",
+    "conversion"
+   ]
+  },
+  {
+   "ch": 11007,
+   "title": "Book XI, Chapter VII",
+   "text": "Hélène presents her plans as a choice between suitors and draws her family and friends into the matter. Marya Dmitrievna speaks openly against her conduct.",
+   "kw": [
+    "Hélène",
+    "Marya Dmitrievna",
+    "Vasili",
+    "Petersburg",
+    "marriage"
+   ]
+  },
+  {
+   "ch": 11008,
+   "title": "Book XI, Chapter VIII",
+   "text": "Pierre walks away from Borodino toward Mozhaisk. Three soldiers share their food and guide him to town, where he goes to sleep in his carriage.",
+   "kw": [
+    "Pierre",
+    "Borodino",
+    "Mozhaisk",
+    "soldiers",
+    "carriage"
+   ]
+  },
+  {
+   "ch": 11009,
+   "title": "Book XI, Chapter IX",
+   "text": "Pierre wakes among the wounded at Mozhaisk and gives up his carriage to an injured general. He hears unconfirmed reports about Andrew and Anatole as the French approach.",
+   "kw": [
+    "Pierre",
+    "Andrew",
+    "Anatole",
+    "Mozhaisk",
+    "wounded"
+   ]
+  },
+  {
+   "ch": 11010,
+   "title": "Book XI, Chapter X",
+   "text": "Pierre returns to Moscow and is summoned to see its governor. While he waits, an officer tells him about Vereshchagin and the charge against him.",
+   "kw": [
+    "Pierre",
+    "Rostopchin",
+    "Vereshchagin",
+    "Moscow",
+    "proclamations"
+   ]
+  },
+  {
+   "ch": 11011,
+   "title": "Book XI, Chapter XI",
+   "text": "Rostopchin questions Pierre about his Masonic connections and warns him to leave. Pierre also receives a letter from Hélène and slips away from his house in confusion.",
+   "kw": [
+    "Rostopchin",
+    "Pierre",
+    "Hélène",
+    "Freemasonry",
+    "letter"
+   ]
+  },
+  {
+   "ch": 11012,
+   "title": "Book XI, Chapter XII",
+   "text": "The Rostovs wait for Petya before leaving Moscow. When he arrives, he escapes his mother's anxious attention to spend time with Natasha while Sonya helps organize the departure.",
+   "kw": [
+    "Rostovs",
+    "Petya",
+    "Natasha",
+    "Sonya",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 11013,
+   "title": "Book XI, Chapter XIII",
+   "text": "The sight of carts carrying wounded people rouses Natasha from her distraction. She arranges for them to shelter at the house while the family prepares to leave.",
+   "kw": [
+    "Natasha",
+    "Rostovs",
+    "wounded",
+    "carts",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 11014,
+   "title": "Book XI, Chapter XIV",
+   "text": "Natasha takes charge of much of the packing. After the others retire, a wounded Prince Andrew is brought into a wing of the Rostovs' house.",
+   "kw": [
+    "Natasha",
+    "Andrew",
+    "Rostovs",
+    "packing",
+    "wounded"
+   ]
+  },
+  {
+   "ch": 11015,
+   "title": "Book XI, Chapter XV",
+   "text": "Count Rostov orders that some carts be used to carry wounded officers. His wife protests that leaving the household goods behind will cost the family dearly.",
+   "kw": [
+    "Count Rostov",
+    "Countess Rostova",
+    "wounded",
+    "carts",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 11016,
+   "title": "Book XI, Chapter XVI",
+   "text": "Berg asks for transport for furniture as the Rostovs prepare to leave. Natasha persuades her mother to give the family's carts to the wounded instead.",
+   "kw": [
+    "Berg",
+    "Natasha",
+    "Countess Rostova",
+    "carts",
+    "wounded"
+   ]
+  },
+  {
+   "ch": 11017,
+   "title": "Book XI, Chapter XVII",
+   "text": "The Rostovs set out, and Sonya and the countess worry about telling Natasha that Andrew is traveling with them. On the way out Natasha notices Pierre in disguise.",
+   "kw": [
+    "Rostovs",
+    "Andrew",
+    "Sonya",
+    "Natasha",
+    "Pierre",
+    "evacuation"
+   ]
+  },
+  {
+   "ch": 11018,
+   "title": "Book XI, Chapter XVIII",
+   "text": "Pierre hides at the house of his late Masonic mentor. He takes on a disguise and seeks a pistol as the city prepares for the French.",
+   "kw": [
+    "Pierre",
+    "Bazdeev",
+    "disguise",
+    "pistol",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 11019,
+   "title": "Book XI, Chapter XIX",
+   "text": "Napoleon looks down on Moscow expecting a delegation to surrender the city. His troops go forward while he waits for an audience that never comes.",
+   "kw": [
+    "Napoleon",
+    "Moscow",
+    "Poklonnaya Hill",
+    "delegation",
+    "French army"
+   ]
+  },
+  {
+   "ch": 11020,
+   "title": "Book XI, Chapter XX",
+   "text": "Moscow is compared to a hive that has lost its queen. Napoleon finally understands that the city is deserted and goes to an inn in the suburbs.",
+   "kw": [
+    "Moscow",
+    "Napoleon",
+    "deserted city",
+    "queenless hive",
+    "inn"
+   ]
+  },
+  {
+   "ch": 11021,
+   "title": "Book XI, Chapter XXI",
+   "text": "Russian soldiers trying to leave Moscow are held up at the bridges. Looting and panic grow until Ermolov brings guns into view to disperse the crowd.",
+   "kw": [
+    "Moscow",
+    "Ermolov",
+    "bridges",
+    "bazaar",
+    "retreat"
+   ]
+  },
+  {
+   "ch": 11022,
+   "title": "Book XI, Chapter XXII",
+   "text": "At the nearly empty Rostov house, Mavra Kuzminichna meets a young officer looking for the count. She gives him money of her own so he can rejoin his regiment.",
+   "kw": [
+    "Mavra Kuzminichna",
+    "Rostov house",
+    "young officer",
+    "Moscow",
+    "money"
+   ]
+  },
+  {
+   "ch": 11023,
+   "title": "Book XI, Chapter XXIII",
+   "text": "A drunken street quarrel turns into a larger gathering. The crowd seeks an explanation for the authorities' disappearance and follows a police official.",
+   "kw": [
+    "Moscow",
+    "crowd",
+    "police",
+    "broadside",
+    "evacuation"
+   ]
+  },
+  {
+   "ch": 11024,
+   "title": "Book XI, Chapter XXIV",
+   "text": "Rostopchin learns from Kutuzov that Moscow is to be abandoned. As officials seek instructions, the governor spends the night trying to dispose of affairs he can no longer control.",
+   "kw": [
+    "Rostopchin",
+    "Kutuzov",
+    "Moscow",
+    "evacuation",
+    "city officials"
+   ]
+  },
+  {
+   "ch": 11025,
+   "title": "Book XI, Chapter XXV",
+   "text": "Rostopchin delivers Vereshchagin to an angry crowd and tells them to kill him. The mob does so, leaving Rostopchin shaken as he flees the city.",
+   "kw": [
+    "Rostopchin",
+    "Vereshchagin",
+    "crowd",
+    "Moscow",
+    "death"
+   ]
+  },
+  {
+   "ch": 11026,
+   "title": "Book XI, Chapter XXVI",
+   "text": "French troops enter and find a city largely emptied of its people. Military order breaks down into looting as fires begin to take hold.",
+   "kw": [
+    "Murat",
+    "French army",
+    "Moscow",
+    "Kremlin",
+    "fire"
+   ]
+  },
+  {
+   "ch": 11027,
+   "title": "Book XI, Chapter XXVII",
+   "text": "Pierre convinces himself that he must stay in Moscow to kill Napoleon. In the house where he is hiding, Makar gets hold of Pierre's pistol as horsemen arrive.",
+   "kw": [
+    "Pierre",
+    "Napoleon's advance",
+    "Makar",
+    "Gerasim",
+    "pistol"
+   ]
+  },
+  {
+   "ch": 11028,
+   "title": "Book XI, Chapter XXVIII",
+   "text": "Captain Ramballe enters and Makar tries to shoot him. Pierre intervenes and the grateful French officer insists on treating him as a compatriot.",
+   "kw": [
+    "Pierre",
+    "Ramballe",
+    "Makar",
+    "French officer",
+    "pistol"
+   ]
+  },
+  {
+   "ch": 11029,
+   "title": "Book XI, Chapter XXIX",
+   "text": "Pierre eats with Ramballe and confides his love for Natasha to him. The conversation distracts him from his plan as a glow of fire appears over Moscow.",
+   "kw": [
+    "Pierre",
+    "Ramballe",
+    "Natasha",
+    "Moscow",
+    "fire"
+   ]
+  },
+  {
+   "ch": 11030,
+   "title": "Book XI, Chapter XXX",
+   "text": "At Mytishchi, servants traveling with the Rostovs see the glow on the horizon. As they realize Moscow itself is burning, the watchers fall silent or weep.",
+   "kw": [
+    "Mytishchi",
+    "Rostovs",
+    "servants",
+    "Moscow",
+    "fire"
+   ]
+  },
+  {
+   "ch": 11031,
+   "title": "Book XI, Chapter XXXI",
+   "text": "Natasha learns that Andrew is wounded and traveling with her family. During the night she finds him alive in the lodging and kneels beside him.",
+   "kw": [
+    "Natasha",
+    "Andrew",
+    "Sonya",
+    "Rostovs",
+    "Mytishchi"
+   ]
+  },
+  {
+   "ch": 11032,
+   "title": "Book XI, Chapter XXXII",
+   "text": "Andrew thinks about the compassion he felt after his wound in battle. When Natasha begs forgiveness he receives her tenderly, and she stays to nurse him.",
+   "kw": [
+    "Andrew",
+    "Natasha",
+    "forgiveness",
+    "injury",
+    "nursing"
+   ]
+  },
+  {
+   "ch": 11033,
+   "title": "Book XI, Chapter XXXIII",
+   "text": "Pierre sets out still intending to reach Napoleon. He is diverted by a family searching for a child and goes into the city fire to find her.",
+   "kw": [
+    "Pierre",
+    "Napoleon",
+    "Moscow",
+    "fire",
+    "missing child"
+   ]
+  },
+  {
+   "ch": 11034,
+   "title": "Book XI, Chapter XXXIV",
+   "text": "After carrying the child out, Pierre sees French soldiers attack an Armenian family. He intervenes and a patrol arrests him on suspicion of setting fires.",
+   "kw": [
+    "Pierre",
+    "child",
+    "Armenian family",
+    "French patrol",
+    "arrest"
+   ]
+  },
+  {
+   "ch": 12001,
+   "title": "Book XII, Chapter I",
+   "text": "Petersburg society continues its routine of balls and salons as the French advance. At Anna Pavlovna's gathering Vasili reads a bishop's appeal and the guests discuss Hélène.",
+   "kw": [
+    "Anna Pavlovna",
+    "Vasili",
+    "Hélène",
+    "Petersburg",
+    "bishop's appeal"
+   ]
+  },
+  {
+   "ch": 12002,
+   "title": "Book XII, Chapter II",
+   "text": "An early report from Kutuzov prompts celebration in Petersburg. News of Hélène's death and then of Moscow's surrender changes the mood at court.",
+   "kw": [
+    "Kutuzov",
+    "Hélène",
+    "Vasili",
+    "Alexander",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 12003,
+   "title": "Book XII, Chapter III",
+   "text": "Colonel Michaud tells Alexander that Moscow has fallen and burned. After recovering his composure the emperor declares that he will continue the fight.",
+   "kw": [
+    "Michaud",
+    "Alexander",
+    "Moscow",
+    "Petersburg",
+    "war"
+   ]
+  },
+  {
+   "ch": 12004,
+   "title": "Book XII, Chapter IV",
+   "text": "Nicholas goes to Voronezh to obtain horses and enjoys being away from the campaigning army. At a provincial gathering he dances and flirts among the governor's guests.",
+   "kw": [
+    "Nicholas",
+    "Voronezh",
+    "horses",
+    "governor",
+    "dance"
+   ]
+  },
+  {
+   "ch": 12005,
+   "title": "Book XII, Chapter V",
+   "text": "Nicholas meets Princess Mary's aunt and is urged to consider Mary as a wife. He admits his attraction but tells the governor's wife that he is promised to Sonya.",
+   "kw": [
+    "Nicholas",
+    "Princess Mary",
+    "Sonya",
+    "Voronezh",
+    "governor's wife"
+   ]
+  },
+  {
+   "ch": 12006,
+   "title": "Book XII, Chapter VI",
+   "text": "Mary receives a visit from Nicholas while staying in Voronezh. His warmth toward her and her young nephew brings them closer.",
+   "kw": [
+    "Princess Mary",
+    "Nicholas",
+    "Nicholas Bolkonsky",
+    "Voronezh",
+    "visit"
+   ]
+  },
+  {
+   "ch": 12007,
+   "title": "Book XII, Chapter VII",
+   "text": "After meeting Mary at church, Nicholas prays to be freed from his promise to Sonya. A letter from Sonya releases him, and he also learns that Andrew is traveling with the Rostovs.",
+   "kw": [
+    "Nicholas",
+    "Princess Mary",
+    "Sonya",
+    "Andrew",
+    "letter"
+   ]
+  },
+  {
+   "ch": 12008,
+   "title": "Book XII, Chapter VIII",
+   "text": "Sonya recalls the countess's pressure to let Nicholas marry an heiress. Seeing Natasha and Andrew reunited, she finds a reason to hope as she writes the letter releasing him.",
+   "kw": [
+    "Sonya",
+    "Countess Rostova",
+    "Nicholas",
+    "Natasha",
+    "Andrew",
+    "letter"
+   ]
+  },
+  {
+   "ch": 12009,
+   "title": "Book XII, Chapter IX",
+   "text": "Pierre is brought before a French tribunal on suspicion of setting fires. The court brushes aside his account of rescuing the child and defending a woman.",
+   "kw": [
+    "Pierre",
+    "French tribunal",
+    "arson",
+    "prisoners",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 12010,
+   "title": "Book XII, Chapter X",
+   "text": "Pierre and other prisoners are marched to Marshal Davout's headquarters. A moment of mutual recognition interrupts their confrontation, but no one tells Pierre whether he will live.",
+   "kw": [
+    "Pierre",
+    "Davout",
+    "prisoners",
+    "French headquarters",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 12011,
+   "title": "Book XII, Chapter XI",
+   "text": "A French firing squad shoots prisoners in a garden while Pierre watches. The shared horror of the witnesses leaves him wondering how to assign responsibility for what he saw.",
+   "kw": [
+    "Pierre",
+    "firing squad",
+    "prisoners",
+    "garden",
+    "French soldiers"
+   ]
+  },
+  {
+   "ch": 12012,
+   "title": "Book XII, Chapter XII",
+   "text": "Pierre is taken to a crowded shed after the executions. There he meets Platon Karataev, who shares food and speaks to him with a kindness he badly needs.",
+   "kw": [
+    "Pierre",
+    "Platon Karataev",
+    "prisoners",
+    "shed",
+    "potatoes"
+   ]
+  },
+  {
+   "ch": 12013,
+   "title": "Book XII, Chapter XIII",
+   "text": "Pierre comes to know Karataev through his stories, songs, and everyday work. The soldier's way of living with captivity gives Pierre a new point of reference.",
+   "kw": [
+    "Pierre",
+    "Platon Karataev",
+    "prisoners",
+    "captivity",
+    "stories"
+   ]
+  },
+  {
+   "ch": 12014,
+   "title": "Book XII, Chapter XIV",
+   "text": "Mary travels to Yaroslavl with her nephew to see Andrew. When she meets Natasha, Natasha's distress makes clear how little hope remains.",
+   "kw": [
+    "Princess Mary",
+    "Nicholas Bolkonsky",
+    "Andrew",
+    "Natasha",
+    "Yaroslavl"
+   ]
+  },
+  {
+   "ch": 12015,
+   "title": "Book XII, Chapter XV",
+   "text": "Mary and Natasha visit the dying Andrew and see how distant he has become. He speaks to his son while those around him confront the approach of his death.",
+   "kw": [
+    "Princess Mary",
+    "Natasha",
+    "Andrew",
+    "Nicholas Bolkonsky",
+    "Yaroslavl"
+   ]
+  },
+  {
+   "ch": 12016,
+   "title": "Book XII, Chapter XVI",
+   "text": "Andrew reflects on love and death during his final illness. Natasha and Mary stay with him as he dies.",
+   "kw": [
+    "Andrew",
+    "Natasha",
+    "Princess Mary",
+    "death",
+    "vigil"
+   ]
+  },
+  {
+   "ch": 13001,
+   "title": "Book XIII, Chapter I",
+   "text": "After leaving Moscow, the Russian army gradually turns toward Tarutino. The narrator traces the role of supplies and enemy movements in a march later credited to individual foresight.",
+   "kw": [
+    "Moscow",
+    "Tarutino",
+    "retreat",
+    "supplies",
+    "Russian army"
+   ]
+  },
+  {
+   "ch": 13002,
+   "title": "Book XIII, Chapter II",
+   "text": "The Russians move toward country where they can feed and rest their army. Kutuzov waits as French inaction and the strain of occupation begin to work in his favor.",
+   "kw": [
+    "Kutuzov",
+    "Kaluga",
+    "Tarutino",
+    "supplies",
+    "French army"
+   ]
+  },
+  {
+   "ch": 13003,
+   "title": "Book XIII, Chapter III",
+   "text": "The emperor urges Kutuzov to attack the French. By the time the letter reaches him, a Cossack's discovery has already prompted moves against Murat.",
+   "kw": [
+    "Alexander",
+    "Kutuzov",
+    "Murat",
+    "Cossack",
+    "dispatch"
+   ]
+  },
+  {
+   "ch": 13004,
+   "title": "Book XIII, Chapter IV",
+   "text": "An officer carrying instructions for an attack searches for Ermolov. He finds the generals at a country house after spending much of the day trying to locate them.",
+   "kw": [
+    "Ermolov",
+    "officer",
+    "orders",
+    "country house",
+    "Tarutino"
+   ]
+  },
+  {
+   "ch": 13005,
+   "title": "Book XIII, Chapter V",
+   "text": "Kutuzov rides out expecting the attack to begin and discovers that the columns are still at rest. The orders have failed to reach them, so the operation is postponed.",
+   "kw": [
+    "Kutuzov",
+    "Tarutino",
+    "columns",
+    "orders",
+    "delay"
+   ]
+  },
+  {
+   "ch": 13006,
+   "title": "Book XIII, Chapter VI",
+   "text": "Orlov-Denisov's Cossacks reach their position while other columns lose their way. After abandoning a scheme to seize Murat, the count leads an attack of opportunity.",
+   "kw": [
+    "Orlov-Denisov",
+    "Cossacks",
+    "Murat",
+    "Tarutino",
+    "night march"
+   ]
+  },
+  {
+   "ch": 13007,
+   "title": "Book XIII, Chapter VII",
+   "text": "Kutuzov resists committing more troops at Tarutino as the French start to withdraw. The confused engagement gains less than its planners expected and costs Russian lives.",
+   "kw": [
+    "Kutuzov",
+    "Tarutino",
+    "French retreat",
+    "Russian army",
+    "casualties"
+   ]
+  },
+  {
+   "ch": 13008,
+   "title": "Book XIII, Chapter VIII",
+   "text": "Napoleon has several possible courses open to him in Moscow, yet his army remains in place and loses discipline. The narrator questions whether his eventual route out merits the name of strategy.",
+   "kw": [
+    "Napoleon",
+    "Moscow",
+    "looting",
+    "Smolensk road",
+    "retreat"
+   ]
+  },
+  {
+   "ch": 13009,
+   "title": "Book XIII, Chapter IX",
+   "text": "Napoleon issues orders to reassure the public and restore civic life. His proclamations and appointments make a show of governing a city the French cannot control.",
+   "kw": [
+    "Napoleon",
+    "Moscow",
+    "proclamations",
+    "occupation",
+    "city government"
+   ]
+  },
+  {
+   "ch": 13010,
+   "title": "Book XIII, Chapter X",
+   "text": "The occupiers' measures cannot restore trade and order or stop the looting. News from Tarutino adds to the pressure on the French to leave Moscow.",
+   "kw": [
+    "Moscow",
+    "French occupation",
+    "Tarutino",
+    "looting",
+    "Napoleon"
+   ]
+  },
+  {
+   "ch": 13011,
+   "title": "Book XIII, Chapter XI",
+   "text": "Pierre takes pleasure in sunshine and familiar company outside the prisoners' shed. The dog that has attached itself to the men shares in their small freedoms.",
+   "kw": [
+    "Pierre",
+    "prisoners",
+    "Moscow",
+    "sunshine",
+    "dog"
+   ]
+  },
+  {
+   "ch": 13012,
+   "title": "Book XIII, Chapter XII",
+   "text": "Pierre discovers how much simple necessities mean to him after weeks in captivity. A view of the frost and river at dawn brings him an unexpected sense of peace.",
+   "kw": [
+    "Pierre",
+    "captivity",
+    "Moscow River",
+    "frost",
+    "dawn"
+   ]
+  },
+  {
+   "ch": 13013,
+   "title": "Book XIII, Chapter XIII",
+   "text": "The French order the prisoners to march out of Moscow. Pierre pleads for the sick Sokolov and sees that the orders leave no room for his appeal.",
+   "kw": [
+    "Pierre",
+    "Sokolov",
+    "prisoners",
+    "evacuation",
+    "French officers"
+   ]
+  },
+  {
+   "ch": 13014,
+   "title": "Book XIII, Chapter XIV",
+   "text": "The prisoners march through congested streets as the French pull out. At a halt beyond the city they are exposed to cold, violence, and the threat of being killed.",
+   "kw": [
+    "Pierre",
+    "prisoners",
+    "Moscow",
+    "French retreat",
+    "cold"
+   ]
+  },
+  {
+   "ch": 13015,
+   "title": "Book XIII, Chapter XV",
+   "text": "Dokhturov is sent toward Fominsk expecting to deal with part of the French army. Reports reveal that Napoleon's whole force has turned onto the Kaluga road.",
+   "kw": [
+    "Dokhturov",
+    "Fominsk",
+    "Kaluga road",
+    "Napoleon",
+    "dispatch"
+   ]
+  },
+  {
+   "ch": 13016,
+   "title": "Book XIII, Chapter XVI",
+   "text": "Bolkhovitinov rides through the rain with news of Napoleon's position. Konovnitsyn reads the report and takes it to Kutuzov without delay.",
+   "kw": [
+    "Bolkhovitinov",
+    "Konovnitsyn",
+    "Kutuzov",
+    "Fominsk",
+    "dispatch"
+   ]
+  },
+  {
+   "ch": 13017,
+   "title": "Book XIII, Chapter XVII",
+   "text": "Kutuzov waits for better evidence rather than rush into an attack. When Bolkhovitinov arrives, the news confirms that Napoleon is leaving Moscow.",
+   "kw": [
+    "Kutuzov",
+    "Bolkhovitinov",
+    "Napoleon",
+    "Tarutino",
+    "retreat"
+   ]
+  },
+  {
+   "ch": 13018,
+   "title": "Book XIII, Chapter XVIII",
+   "text": "The Russians avoid committing themselves to another large engagement. Near Maloyaroslavets, Napoleon's commanders face the condition of their army and the need to withdraw.",
+   "kw": [
+    "Kutuzov",
+    "Napoleon",
+    "Maloyaroslavets",
+    "French army",
+    "withdrawal"
+   ]
+  },
+  {
+   "ch": 13019,
+   "title": "Book XIII, Chapter XIX",
+   "text": "The French head for Smolensk along a road their own advance has stripped of supplies. Kutuzov sees little reason to force a battle against men already leaving Russia.",
+   "kw": [
+    "Smolensk road",
+    "French retreat",
+    "Kutuzov",
+    "hunger",
+    "exhaustion"
+   ]
+  },
+  {
+   "ch": 14001,
+   "title": "Book XIV, Chapter I",
+   "text": "The narrator examines the collapse of the French army after it occupied Moscow. The outcome challenges accounts of war that depend on decisive battles and control of capitals.",
+   "kw": [
+    "Moscow",
+    "Borodino",
+    "French army",
+    "retreat",
+    "military history"
+   ]
+  },
+  {
+   "ch": 14002,
+   "title": "Book XIV, Chapter II",
+   "text": "Partisan warfare puts pressure on the French in ways conventional rules do not explain. The narrator distinguishes the strength of an army from its numbers and formal organization.",
+   "kw": [
+    "partisans",
+    "French retreat",
+    "organization",
+    "morale",
+    "military theory"
+   ]
+  },
+  {
+   "ch": 14003,
+   "title": "Book XIV, Chapter III",
+   "text": "Cossacks and partisans harry small parties along the French line of retreat. Denisov and Dolokhov prepare to act against a transport.",
+   "kw": [
+    "Denisov",
+    "Dolokhov",
+    "Cossacks",
+    "partisans",
+    "French transport"
+   ]
+  },
+  {
+   "ch": 14004,
+   "title": "Book XIV, Chapter IV",
+   "text": "Denisov waits on a muddy forest road for news of Dolokhov. Petya arrives with a dispatch and is delighted to find someone he knows.",
+   "kw": [
+    "Denisov",
+    "Dolokhov",
+    "Petya",
+    "dispatch",
+    "forest"
+   ]
+  },
+  {
+   "ch": 14005,
+   "title": "Book XIV, Chapter V",
+   "text": "Denisov, Petya, and the Cossack officer observe French troops near a village. Their scout Tikhon comes back under fire and escapes through a stream.",
+   "kw": [
+    "Denisov",
+    "Petya",
+    "Tikhon",
+    "French troops",
+    "stream"
+   ]
+  },
+  {
+   "ch": 14006,
+   "title": "Book XIV, Chapter VI",
+   "text": "At the watchhouse Denisov questions Tikhon about his expedition. The scout's story amuses the men but makes Petya briefly uneasy about what actually happened.",
+   "kw": [
+    "Denisov",
+    "Petya",
+    "Tikhon",
+    "watchhouse",
+    "scouting"
+   ]
+  },
+  {
+   "ch": 14007,
+   "title": "Book XIV, Chapter VII",
+   "text": "Petya decides to remain with Denisov's party although he is meant to return. He shares what he has with the men and takes an interest in a captured French drummer boy.",
+   "kw": [
+    "Petya",
+    "Denisov",
+    "partisan camp",
+    "French drummer",
+    "orders"
+   ]
+  },
+  {
+   "ch": 14008,
+   "title": "Book XIV, Chapter VIII",
+   "text": "Dolokhov arrives and proposes entering the enemy camp in disguise. He and Denisov disagree about prisoners, while Petya is eager to join him.",
+   "kw": [
+    "Dolokhov",
+    "Denisov",
+    "Petya",
+    "prisoners",
+    "disguise"
+   ]
+  },
+  {
+   "ch": 14009,
+   "title": "Book XIV, Chapter IX",
+   "text": "Wearing French uniforms, Dolokhov and Petya ride into the camp. They talk to officers by a fire and leave without being recognized.",
+   "kw": [
+    "Dolokhov",
+    "Petya",
+    "French camp",
+    "uniforms",
+    "sentries"
+   ]
+  },
+  {
+   "ch": 14010,
+   "title": "Book XIV, Chapter X",
+   "text": "Petya stays awake after the reconnaissance and asks a Cossack to sharpen his saber. In the darkness his imagination turns the sounds around him into music.",
+   "kw": [
+    "Petya",
+    "Likhachev",
+    "partisan camp",
+    "saber",
+    "music"
+   ]
+  },
+  {
+   "ch": 14011,
+   "title": "Book XIV, Chapter XI",
+   "text": "Denisov's men attack at dawn. Petya rides into danger against orders and is killed, and the French surrender shortly afterward.",
+   "kw": [
+    "Denisov",
+    "Petya",
+    "Dolokhov",
+    "French prisoners",
+    "raid"
+   ]
+  },
+  {
+   "ch": 14012,
+   "title": "Book XIV, Chapter XII",
+   "text": "The prisoner column follows the retreating army as discipline disintegrates. Pierre sees Karataev becoming weaker and tries to turn his thoughts away from what may happen to him.",
+   "kw": [
+    "Pierre",
+    "Karataev",
+    "prisoner convoy",
+    "French retreat",
+    "illness"
+   ]
+  },
+  {
+   "ch": 14013,
+   "title": "Book XIV, Chapter XIII",
+   "text": "On the march Pierre thinks about a story Karataev told the previous evening. Its account of an innocent man condemned for another's crime stays with him.",
+   "kw": [
+    "Pierre",
+    "Karataev",
+    "prisoner convoy",
+    "road",
+    "story"
+   ]
+  },
+  {
+   "ch": 14014,
+   "title": "Book XIV, Chapter XIV",
+   "text": "Pierre sees Karataev sitting beneath a birch and goes on without speaking to him. A shot behind the column and the dog's howling suggest what has happened.",
+   "kw": [
+    "Pierre",
+    "Karataev",
+    "birch",
+    "prisoner convoy",
+    "dog"
+   ]
+  },
+  {
+   "ch": 14015,
+   "title": "Book XIV, Chapter XV",
+   "text": "At Shamshevo Pierre dreams about life as a changing whole. Cossacks free the prisoners before dawn, and Pierre weeps after the rescue.",
+   "kw": [
+    "Pierre",
+    "Shamshevo",
+    "Cossacks",
+    "prisoners",
+    "dream"
+   ]
+  },
+  {
+   "ch": 14016,
+   "title": "Book XIV, Chapter XVI",
+   "text": "The French retreat worsens as soldiers abandon weapons and formation. At Smolensk the starving army consumes its own supplies and sets out again.",
+   "kw": [
+    "Smolensk",
+    "French retreat",
+    "winter",
+    "supplies",
+    "desertion"
+   ]
+  },
+  {
+   "ch": 14017,
+   "title": "Book XIV, Chapter XVII",
+   "text": "Near Krasnoe the exhausted armies repeatedly lose track of one another. French columns stumble into Russian forces as the retreat continues toward Orsha.",
+   "kw": [
+    "Krasnoe",
+    "Orsha",
+    "Murat",
+    "French retreat",
+    "Russian pursuit"
+   ]
+  },
+  {
+   "ch": 14018,
+   "title": "Book XIV, Chapter XVIII",
+   "text": "The narrator objects to accounts that make Napoleon's retreat a succession of heroic decisions. He contrasts those accounts with the abandonment of exhausted soldiers along the road.",
+   "kw": [
+    "Napoleon",
+    "French retreat",
+    "abandoned soldiers",
+    "historians",
+    "command"
+   ]
+  },
+  {
+   "ch": 14019,
+   "title": "Book XIV, Chapter XIX",
+   "text": "The Russians pursue an enemy already trying to get out of the country. The narrator explains the practical obstacles to surrounding a large army still capable of moving.",
+   "kw": [
+    "Russian army",
+    "French retreat",
+    "pursuit",
+    "capture",
+    "strategy"
+   ]
+  },
+  {
+   "ch": 15001,
+   "title": "Book XV, Chapter I",
+   "text": "After Andrew's death, Natasha and Mary live quietly with their grief. Mary begins to think about returning to Moscow, while Natasha remains withdrawn.",
+   "kw": [
+    "Natasha",
+    "Princess Mary",
+    "Andrew",
+    "grief",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 15002,
+   "title": "Book XV, Chapter II",
+   "text": "Natasha learns that Petya has been killed when she hears her mother's cries and sees her father overcome. She goes to the countess and tries to reach her through the shock.",
+   "kw": [
+    "Natasha",
+    "Petya",
+    "Countess Rostova",
+    "Count Rostov",
+    "grief"
+   ]
+  },
+  {
+   "ch": 15003,
+   "title": "Book XV, Chapter III",
+   "text": "Caring for her mother brings Natasha back into contact with the living. She and Mary grow close as they speak about what each has lost.",
+   "kw": [
+    "Natasha",
+    "Countess Rostova",
+    "Princess Mary",
+    "Petya",
+    "friendship"
+   ]
+  },
+  {
+   "ch": 15004,
+   "title": "Book XV, Chapter IV",
+   "text": "Kutuzov slows the pursuit near Krasnoe to spare his worn-out men. Rival plans and the confusion of the fighting produce engagements he had hoped to avoid.",
+   "kw": [
+    "Kutuzov",
+    "Krasnoe",
+    "French retreat",
+    "Russian pursuit",
+    "exhaustion"
+   ]
+  },
+  {
+   "ch": 15005,
+   "title": "Book XV, Chapter V",
+   "text": "The narrator defends Kutuzov against charges that he was indecisive. His aim was to get the French out of Russia while preserving his own soldiers wherever possible.",
+   "kw": [
+    "Kutuzov",
+    "French army",
+    "Russian soldiers",
+    "pursuit",
+    "historians"
+   ]
+  },
+  {
+   "ch": 15006,
+   "title": "Book XV, Chapter VI",
+   "text": "Kutuzov rides past prisoners and captured guns after Krasnoe. He thanks his troops and reminds them to have pity on the defeated men.",
+   "kw": [
+    "Kutuzov",
+    "Krasnoe",
+    "Dobroe",
+    "prisoners",
+    "captured guns"
+   ]
+  },
+  {
+   "ch": 15007,
+   "title": "Book XV, Chapter VII",
+   "text": "A depleted Russian regiment reaches a snow-covered village full of sick and dead French soldiers. The men set about finding shelter and making fires.",
+   "kw": [
+    "Krasnoe",
+    "Russian regiment",
+    "village",
+    "French soldiers",
+    "firewood"
+   ]
+  },
+  {
+   "ch": 15008,
+   "title": "Book XV, Chapter VIII",
+   "text": "Members of the Eighth Company gather around a fire and exchange stories and jokes. The comfort they offer each other persists despite the cold and the losses in their ranks.",
+   "kw": [
+    "Eighth Company",
+    "campfire",
+    "cold",
+    "soldiers",
+    "stories"
+   ]
+  },
+  {
+   "ch": 15009,
+   "title": "Book XV, Chapter IX",
+   "text": "Ramballe and his orderly Morel come out of the snowy woods starving and exhausted. Russian soldiers give them food and carry Ramballe into shelter.",
+   "kw": [
+    "Ramballe",
+    "Morel",
+    "Russian soldiers",
+    "snow",
+    "shelter"
+   ]
+  },
+  {
+   "ch": 15010,
+   "title": "Book XV, Chapter X",
+   "text": "The narrator considers why the Russian armies failed to trap the French at the Berezina. He argues that hunger and cold were breaking the retreating army more effectively than plans to capture it.",
+   "kw": [
+    "Berezina",
+    "French retreat",
+    "river",
+    "Russian pursuit",
+    "exhaustion"
+   ]
+  },
+  {
+   "ch": 15011,
+   "title": "Book XV, Chapter XI",
+   "text": "Alexander honors Kutuzov in Vilna while preparing to carry the war beyond Russia. The aging commander increasingly finds himself excluded from decisions about the next campaign.",
+   "kw": [
+    "Alexander",
+    "Kutuzov",
+    "Vilna",
+    "honors",
+    "campaign"
+   ]
+  },
+  {
+   "ch": 15012,
+   "title": "Book XV, Chapter XII",
+   "text": "Pierre falls seriously ill in Orel after his rescue. During his recovery he absorbs the news that Andrew and Hélène are dead and discovers that captivity has changed him.",
+   "kw": [
+    "Pierre",
+    "Orel",
+    "Andrew",
+    "Hélène",
+    "convalescence"
+   ]
+  },
+  {
+   "ch": 15013,
+   "title": "Book XV, Chapter XIII",
+   "text": "In Orel Pierre listens to his visitors with an attention that encourages them to confide in him. He finds it easier to make choices without the anxious reasoning that once governed him.",
+   "kw": [
+    "Pierre",
+    "Orel",
+    "Willarski",
+    "visitors",
+    "recovery"
+   ]
+  },
+  {
+   "ch": 15014,
+   "title": "Book XV, Chapter XIV",
+   "text": "People return to Moscow when the French leave. Trade, building, worship, and civic duties resume in a city still scarred by fire and occupation.",
+   "kw": [
+    "Moscow",
+    "reconstruction",
+    "residents",
+    "trade",
+    "fire"
+   ]
+  },
+  {
+   "ch": 15015,
+   "title": "Book XV, Chapter XV",
+   "text": "Pierre returns to Moscow and visits Mary. He is surprised to find Natasha with her and recognizes her despite the change grief has made in her appearance.",
+   "kw": [
+    "Pierre",
+    "Princess Mary",
+    "Natasha",
+    "Moscow",
+    "return"
+   ]
+  },
+  {
+   "ch": 15016,
+   "title": "Book XV, Chapter XVI",
+   "text": "Mary tells Pierre about Andrew's last days. Natasha opens up about nursing him and the weeks they spent together, allowing the friends to mourn more openly.",
+   "kw": [
+    "Mary",
+    "Pierre",
+    "Natasha",
+    "Andrew",
+    "grief"
+   ]
+  },
+  {
+   "ch": 15017,
+   "title": "Book XV, Chapter XVII",
+   "text": "At supper Pierre tells Mary and Natasha about his imprisonment and what he learned from Karataev. Natasha's attention makes it possible for him to put those experiences into words.",
+   "kw": [
+    "Pierre",
+    "Natasha",
+    "Mary",
+    "Karataev",
+    "captivity"
+   ]
+  },
+  {
+   "ch": 15018,
+   "title": "Book XV, Chapter XVIII",
+   "text": "Pierre realizes what his feelings for Natasha now mean and returns to see her and Mary. He trusts Mary enough to ask her about the possibility of a marriage.",
+   "kw": [
+    "Pierre",
+    "Natasha",
+    "Mary",
+    "Moscow",
+    "marriage"
+   ]
+  },
+  {
+   "ch": 15019,
+   "title": "Book XV, Chapter XIX",
+   "text": "Hope that Natasha loves him changes Pierre's view of everyone he meets. He revisits their conversation and anxiously wonders whether he has understood it correctly.",
+   "kw": [
+    "Pierre",
+    "Natasha",
+    "Princess Mary",
+    "hope",
+    "Moscow"
+   ]
+  },
+  {
+   "ch": 15020,
+   "title": "Book XV, Chapter XX",
+   "text": "Natasha becomes joyful again after Pierre's visits. She tells Mary how much she loves him when Mary says that he is leaving for Petersburg.",
+   "kw": [
+    "Natasha",
+    "Pierre",
+    "Princess Mary",
+    "Petersburg",
+    "love"
+   ]
+  },
+  {
+   "ch": 16001,
+   "title": "First Epilogue, Chapter I",
+   "text": "Years after the end of the wars, Europe looks settled. The narrator questions why historians judge Alexander's later actions by standards different from the ones they apply to his earlier policies.",
+   "kw": [
+    "Europe",
+    "Alexander",
+    "postwar politics",
+    "historians",
+    "policy"
+   ]
+  },
+  {
+   "ch": 16002,
+   "title": "First Epilogue, Chapter II",
+   "text": "The narrator questions explanations of events that rely on chance or genius. A parable about a well-fed ram illustrates how little a participant can know about the purpose others see in its life.",
+   "kw": [
+    "chance",
+    "genius",
+    "ram",
+    "history",
+    "purpose"
+   ]
+  },
+  {
+   "ch": 16003,
+   "title": "First Epilogue, Chapter III",
+   "text": "Napoleon's rise is reconsidered as a chain of circumstances that allowed his reputation to grow. The narrator follows the changes in Europe that prepared a place for a man cast as a hero.",
+   "kw": [
+    "Napoleon",
+    "France",
+    "Europe",
+    "reputation",
+    "historical causes"
+   ]
+  },
+  {
+   "ch": 16004,
+   "title": "First Epilogue, Chapter IV",
+   "text": "Napoleon returns briefly from exile before his final defeat and confinement. The narrator contrasts the collapse of his role with the role Alexander plays in the movement back across Europe.",
+   "kw": [
+    "Napoleon",
+    "Alexander",
+    "exile",
+    "Europe",
+    "defeat"
+   ]
+  },
+  {
+   "ch": 16005,
+   "title": "First Epilogue, Chapter V",
+   "text": "After Natasha marries Pierre, Count Rostov dies and leaves his affairs heavily in debt. Nicholas accepts responsibility and takes a civil post to support his mother and Sonya.",
+   "kw": [
+    "Natasha",
+    "Pierre",
+    "Count Rostov",
+    "Nicholas",
+    "debts"
+   ]
+  },
+  {
+   "ch": 16006,
+   "title": "First Epilogue, Chapter VI",
+   "text": "Mary visits the Rostovs in Moscow and is hurt by Nicholas's reserve. He finally returns the visit, and an honest exchange makes their mutual feelings clear.",
+   "kw": [
+    "Princess Mary",
+    "Nicholas",
+    "Countess Rostova",
+    "Moscow",
+    "visit"
+   ]
+  },
+  {
+   "ch": 16007,
+   "title": "First Epilogue, Chapter VII",
+   "text": "Nicholas marries Mary and settles at Bald Hills. He restores the family's finances by working closely with the estate and the people who farm it.",
+   "kw": [
+    "Nicholas",
+    "Mary",
+    "Bald Hills",
+    "estates",
+    "finances"
+   ]
+  },
+  {
+   "ch": 16008,
+   "title": "First Epilogue, Chapter VIII",
+   "text": "Mary is distressed by Nicholas's violence toward a village elder, and Nicholas promises to restrain himself. The household also depends on Sonya, whose place in the family remains difficult.",
+   "kw": [
+    "Nicholas",
+    "Mary",
+    "Sonya",
+    "village elder",
+    "temper"
+   ]
+  },
+  {
+   "ch": 16009,
+   "title": "First Epilogue, Chapter IX",
+   "text": "A tired Nicholas seems angry to Mary, who is pregnant and fears that he no longer finds her attractive. An interruption from their daughter helps them put the misunderstanding aside.",
+   "kw": [
+    "Nicholas",
+    "Mary",
+    "children",
+    "name day",
+    "reconciliation"
+   ]
+  },
+  {
+   "ch": 16010,
+   "title": "First Epilogue, Chapter X",
+   "text": "Natasha devotes herself to Pierre and their children. The habits of their marriage reveal how far her daily life has shifted from the Petersburg ballrooms of her youth.",
+   "kw": [
+    "Natasha",
+    "Pierre",
+    "children",
+    "marriage",
+    "household"
+   ]
+  },
+  {
+   "ch": 16011,
+   "title": "First Epilogue, Chapter XI",
+   "text": "Pierre returns late from Petersburg and Natasha's worry turns first to relief and then to reproach. Once the strain passes, he renews his place amid the children and their routines.",
+   "kw": [
+    "Pierre",
+    "Natasha",
+    "Petersburg",
+    "children",
+    "return"
+   ]
+  },
+  {
+   "ch": 16012,
+   "title": "First Epilogue, Chapter XII",
+   "text": "Pierre's arrival delights the household and especially Andrew's son, who looks up to him. Pierre and Natasha sort the presents he has brought back.",
+   "kw": [
+    "Pierre",
+    "Natasha",
+    "Nicholas Bolkonsky",
+    "Bald Hills",
+    "presents"
+   ]
+  },
+  {
+   "ch": 16013,
+   "title": "First Epilogue, Chapter XIII",
+   "text": "The old countess looks over Pierre's presents as the family sits down to tea. Discussions of public affairs have to make room for the familiar rhythms of the household.",
+   "kw": [
+    "Pierre",
+    "Natasha",
+    "Countess Rostova",
+    "tea",
+    "presents"
+   ]
+  },
+  {
+   "ch": 16014,
+   "title": "First Epilogue, Chapter XIV",
+   "text": "Pierre argues that honest people should organize against corruption, and Nicholas insists on the duty to obey the government. Young Nicholas listens closely to a dispute the adults do not know he is following.",
+   "kw": [
+    "Pierre",
+    "Nicholas Rostov",
+    "Nicholas Bolkonsky",
+    "government",
+    "debate"
+   ]
+  },
+  {
+   "ch": 16015,
+   "title": "First Epilogue, Chapter XV",
+   "text": "Mary shares the diary she keeps about the children with Nicholas. Their conversation brings out the different kinds of care they bring to their household.",
+   "kw": [
+    "Mary",
+    "Nicholas",
+    "children",
+    "diary",
+    "household"
+   ]
+  },
+  {
+   "ch": 16016,
+   "title": "First Epilogue, Chapter XVI",
+   "text": "Natasha and Pierre speak privately and return from public concerns to family life. Young Nicholas has a dream in which Pierre and his father are joined, and wakes resolved to do something worthy of him.",
+   "kw": [
+    "Natasha",
+    "Pierre",
+    "Nicholas Bolkonsky",
+    "Andrew",
+    "dream"
+   ]
+  },
+  {
+   "ch": 17001,
+   "title": "Second Epilogue, Chapter I",
+   "text": "Modern historians have set aside explanations based on divine intervention. The narrator argues that their accounts still leave unexplained what makes whole populations act.",
+   "kw": [
+    "historians",
+    "divine intervention",
+    "populations",
+    "leaders",
+    "causation"
+   ]
+  },
+  {
+   "ch": 17002,
+   "title": "Second Epilogue, Chapter II",
+   "text": "The narrator considers explanations based on rulers, groups of people, and ideas. Examples from the Napoleonic period expose gaps between each proposed cause and the events it is meant to explain.",
+   "kw": [
+    "Napoleon",
+    "history",
+    "rulers",
+    "ideas",
+    "cultural influence"
+   ]
+  },
+  {
+   "ch": 17003,
+   "title": "Second Epilogue, Chapter III",
+   "text": "The movement of a locomotive illustrates the difference between noticing something nearby and identifying a cause. The narrator asks historians to find explanations equal to the scale of a people's movement.",
+   "kw": [
+    "locomotive",
+    "movement",
+    "history",
+    "causation",
+    "populations"
+   ]
+  },
+  {
+   "ch": 17004,
+   "title": "Second Epilogue, Chapter IV",
+   "text": "The narrator examines theories that rulers hold power through superiority or as delegates of the people. None accounts for the variation in how people obey or resist a command.",
+   "kw": [
+    "power",
+    "delegation",
+    "rulers",
+    "obedience",
+    "political theory"
+   ]
+  },
+  {
+   "ch": 17005,
+   "title": "Second Epilogue, Chapter V",
+   "text": "A herd's apparent leader does not by itself explain the direction it takes. The narrator uses this example to question explanations of historical events based on individual or collective will alone.",
+   "kw": [
+    "herd",
+    "leadership",
+    "collective will",
+    "history",
+    "movement"
+   ]
+  },
+  {
+   "ch": 17006,
+   "title": "Second Epilogue, Chapter VI",
+   "text": "The narrator argues that orders can be carried out only when circumstances permit them. Napoleon's successful commands stand out because many other commands never resulted in action.",
+   "kw": [
+    "Napoleon",
+    "orders",
+    "circumstances",
+    "events",
+    "command"
+   ]
+  },
+  {
+   "ch": 17007,
+   "title": "Second Epilogue, Chapter VII",
+   "text": "Leaders' explanations follow the actions of many people and can give them an appearance of purpose. The narrator compares confusing cause and consequence to mistaking a ship's wake for what pushes it.",
+   "kw": [
+    "leaders",
+    "collective action",
+    "purpose",
+    "ship's wake",
+    "causation"
+   ]
+  },
+  {
+   "ch": 17008,
+   "title": "Second Epilogue, Chapter VIII",
+   "text": "People experience themselves as free even as they recognize laws that shape behavior. The narrator sets out the tension between these two ways of understanding an action.",
+   "kw": [
+    "freedom",
+    "necessity",
+    "consciousness",
+    "reason",
+    "action"
+   ]
+  },
+  {
+   "ch": 17009,
+   "title": "Second Epilogue, Chapter IX",
+   "text": "An action appears more or less free according to what an observer knows. Circumstance, elapsed time, and knowledge of causes change how the same act is judged.",
+   "kw": [
+    "freedom",
+    "necessity",
+    "circumstances",
+    "time",
+    "causes"
+   ]
+  },
+  {
+   "ch": 17010,
+   "title": "Second Epilogue, Chapter X",
+   "text": "The narrator argues that freedom and necessity both belong to the understanding of human life. Consciousness supplies one perspective and reason seeks the laws that supply the other.",
+   "kw": [
+    "freedom",
+    "necessity",
+    "reason",
+    "consciousness",
+    "laws"
+   ]
+  },
+  {
+   "ch": 17011,
+   "title": "Second Epilogue, Chapter XI",
+   "text": "The narrator asks historians to examine acts of will as parts of an unfolding movement. Treating every act as wholly independent would make it impossible to formulate laws of history.",
+   "kw": [
+    "free will",
+    "historical laws",
+    "science",
+    "action",
+    "movement"
+   ]
+  },
+  {
+   "ch": 17012,
+   "title": "Second Epilogue, Chapter XII",
+   "text": "The final chapter compares a change in historical thinking with the shift to an Earth that moves. It asks readers to look for laws of human action despite the immediate feeling of freedom.",
+   "kw": [
+    "astronomy",
+    "Earth",
+    "history",
+    "free will",
+    "necessity"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "anna-pavlovna",
+   "n": "Anna Pavlovna Scherer",
+   "r": "Petersburg hostess",
+   "a": 0,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     0,
+     "Receives Prince Vasili and discusses a possible match for Anatole."
+    ],
+    [
+     1,
+     "Watches Pierre with concern as he meets her guests."
+    ],
+    [
+     2,
+     "Guides her guests into conversation groups."
+    ]
+   ]
+  },
+  {
+   "id": "vasili",
+   "n": "Prince Vasili Kuragin",
+   "r": "Court aristocrat",
+   "a": 0,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     0,
+     "Discusses his son Anatole's prospects with Anna Pavlovna."
+    ],
+    [
+     3,
+     "Agrees to help Boris obtain a Guards position."
+    ],
+    [
+     20,
+     "Tries to learn where Count Bezukhov's papers are kept."
+    ],
+    [
+     49,
+     "Arranges a court position for Pierre."
+    ],
+    [
+     50,
+     "Presses Pierre toward an engagement with Hélène."
+    ],
+    [
+     51,
+     "Brings Anatole to Bald Hills to court Mary."
+    ]
+   ]
+  },
+  {
+   "id": "lise",
+   "n": "Lise Bolkonskaya",
+   "r": "Young princess",
+   "a": 1,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     1,
+     "Attends Anna Pavlovna's party while pregnant."
+    ],
+    [
+     3,
+     "Is Andrew's wife."
+    ],
+    [
+     6,
+     "Remonstrates with him over his departure for war."
+    ],
+    [
+     25,
+     "Goes to stay at Bald Hills."
+    ],
+    [
+     76,
+     "Dies after giving birth to a son."
+    ]
+   ],
+   "dead": 76
+  },
+  {
+   "id": "pierre",
+   "n": "Pierre Bezukhov",
+   "r": "Young society outsider",
+   "a": 1,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     23,
+     "Inherits Count Bezukhov's fortune."
+    ],
+    [
+     50,
+     "Marries Hélène."
+    ],
+    [
+     72,
+     "Wounds Dolokhov in the duel."
+    ],
+    [
+     73,
+     "Separates from Hélène."
+    ],
+    [
+     262,
+     "Is arrested after defending an Armenian family."
+    ],
+    [
+     274,
+     "Meets Platon Karataev in captivity."
+    ],
+    [
+     312,
+     "Is freed when the partisans rescue the prisoners."
+    ],
+    [
+     341,
+     "Marries Natasha."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     23,
+     "Count Bezukhov"
+    ]
+   ]
+  },
+  {
+   "id": "helene",
+   "n": "Hélène Kuragina",
+   "r": "Prince Vasili's daughter",
+   "a": 1,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     2,
+     "Draws attention at Anna Pavlovna's reception."
+    ],
+    [
+     50,
+     "Marries Pierre."
+    ],
+    [
+     73,
+     "Confronts Pierre after his duel and separates from him."
+    ],
+    [
+     113,
+     "Resumes living with Pierre."
+    ],
+    [
+     114,
+     "Hosts a prominent Petersburg salon."
+    ],
+    [
+     154,
+     "Brings Natasha and Anatole into the same circle at the opera."
+    ],
+    [
+     234,
+     "Turns to a Catholic priest while seeking to remarry."
+    ],
+    [
+     264,
+     "Her death is reported in Petersburg."
+    ]
+   ],
+   "dead": 264,
+   "rs": [
+    [
+     50,
+     "Countess Bezukhov"
+    ]
+   ]
+  },
+  {
+   "id": "andrew",
+   "n": "Prince Andrew Bolkonsky",
+   "r": "Young prince",
+   "a": 3,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     3,
+     "Greets Pierre as an old friend and plans to go to war."
+    ],
+    [
+     27,
+     "Takes Mary's icon when he leaves Bald Hills."
+    ],
+    [
+     64,
+     "Is wounded while carrying the standard at Austerlitz."
+    ],
+    [
+     76,
+     "Mourns Lise and baptizes their son."
+    ],
+    [
+     128,
+     "Proposes to Natasha after accepting a year's delay."
+    ],
+    [
+     165,
+     "Refuses to forgive Natasha after their engagement ends."
+    ],
+    [
+     225,
+     "Is gravely wounded at Borodino."
+    ],
+    [
+     278,
+     "Dies with Natasha and Mary beside him."
+    ]
+   ],
+   "main": true,
+   "dead": 278
+  },
+  {
+   "id": "anna-mikhaylovna",
+   "n": "Anna Mikhaylovna Drubetskaya",
+   "r": "Russian princess",
+   "a": 3,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     3,
+     "Asks Vasili to secure a Guards post for her son Boris."
+    ],
+    [
+     14,
+     "Takes Boris to Count Bezukhov's house."
+    ],
+    [
+     16,
+     "Receives money to help equip Boris."
+    ],
+    [
+     23,
+     "Stops Princess Catherine from taking the portfolio."
+    ]
+   ]
+  },
+  {
+   "id": "anatole",
+   "n": "Anatole Kuragin",
+   "r": "Prince Vasili's son",
+   "a": 8,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     8,
+     "Hosts a drinking party attended by Pierre and Dolokhov."
+    ],
+    [
+     51,
+     "Arrives at Bald Hills as a prospective husband for Mary."
+    ],
+    [
+     53,
+     "Is discovered embracing Bourienne and Mary refuses him."
+    ],
+    [
+     155,
+     "Is already married despite passing as a bachelor."
+    ],
+    [
+     161,
+     "His attempted elopement with Natasha fails."
+    ],
+    [
+     164,
+     "Pierre demands that he leave Moscow."
+    ],
+    [
+     226,
+     "Andrew recognizes him after his leg is amputated."
+    ]
+   ]
+  },
+  {
+   "id": "dolokhov",
+   "n": "Fyodor Dolokhov",
+   "r": "Reckless officer",
+   "a": 8,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     8,
+     "Wins a wager while perched outside a window."
+    ],
+    [
+     47,
+     "Fights at Schöngrabern after his demotion."
+    ],
+    [
+     72,
+     "Is wounded in a duel with Pierre."
+    ],
+    [
+     78,
+     "Proposes to Sonya and is refused."
+    ],
+    [
+     81,
+     "Wins forty-three thousand rubles from Nicholas."
+    ]
+   ]
+  },
+  {
+   "id": "count-rostov",
+   "n": "Count Ilya Rostov",
+   "r": "Moscow nobleman",
+   "a": 9,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     9,
+     "Welcomes visitors at the family's name-day gathering."
+    ],
+    [
+     16,
+     "Gives his wife money that helps Boris."
+    ],
+    [
+     69,
+     "Organizes a dinner for Bagration."
+    ],
+    [
+     83,
+     "Learns the size of Nicholas's gambling debt."
+    ],
+    [
+     341,
+     "Dies after Natasha's marriage, leaving his family with debts."
+    ]
+   ],
+   "dead": 341
+  },
+  {
+   "id": "countess-rostova",
+   "n": "Countess Natalya Rostova",
+   "r": "Rostov family matriarch",
+   "a": 9,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     9,
+     "Receives visitors at the name-day gathering."
+    ],
+    [
+     16,
+     "Gives Anna Mikhaylovna money for Boris's outfit."
+    ],
+    [
+     83,
+     "Helps Natasha answer Denisov's proposal."
+    ]
+   ]
+  },
+  {
+   "id": "boris",
+   "n": "Boris Drubetskoy",
+   "r": "Young guardsman",
+   "a": 9,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     9,
+     "Is assigned a Guards position through Vasili's influence."
+    ],
+    [
+     12,
+     "Kisses Natasha in the conservatory."
+    ],
+    [
+     15,
+     "Tells Pierre he seeks none of the count's inheritance."
+    ],
+    [
+     55,
+     "Receives Nicholas at the Guards' camp."
+    ],
+    [
+     57,
+     "Asks Andrew for help with his military prospects."
+    ],
+    [
+     149,
+     "Proposes to Julie Karagina."
+    ]
+   ]
+  },
+  {
+   "id": "natasha",
+   "n": "Natasha Rostova",
+   "r": "Rostov daughter",
+   "a": 10,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     10,
+     "Interrupts the name-day gathering with a doll."
+    ],
+    [
+     128,
+     "Accepts Andrew's proposal."
+    ],
+    [
+     159,
+     "Breaks off her engagement to Andrew."
+    ],
+    [
+     244,
+     "Wins the family's carts for the wounded."
+    ],
+    [
+     260,
+     "Stays to nurse Andrew after he receives her tenderly."
+    ],
+    [
+     278,
+     "Keeps vigil with Mary as Andrew dies."
+    ],
+    [
+     319,
+     "Grows close to Mary while caring for her grieving mother."
+    ],
+    [
+     341,
+     "Marries Pierre."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "nicholas",
+   "n": "Nicholas Rostov",
+   "r": "Prospective hussar",
+   "a": 10,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     46,
+     "Is wounded at Schöngrabern."
+    ],
+    [
+     66,
+     "Finds Alexander at Austerlitz but cannot bring himself to approach."
+    ],
+    [
+     78,
+     "Learns that Sonya has refused Dolokhov."
+    ],
+    [
+     83,
+     "Tells his father what he owes."
+    ],
+    [
+     203,
+     "Enables Mary to leave Bogucharovo."
+    ],
+    [
+     269,
+     "Receives Sonya's letter releasing him from his promise."
+    ],
+    [
+     341,
+     "Accepts responsibility for his father's debts."
+    ],
+    [
+     343,
+     "Marries Mary and settles at Bald Hills."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "sonya",
+   "n": "Sonya",
+   "r": "Rostovs' young cousin",
+   "a": 10,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     11,
+     "Is upset by Nicholas's flirtation with Julie."
+    ],
+    [
+     12,
+     "Makes up with Nicholas in the conservatory."
+    ],
+    [
+     19,
+     "Weeps about his impending departure."
+    ],
+    [
+     68,
+     "Offers to release Nicholas from his promise."
+    ],
+    [
+     78,
+     "Refuses Dolokhov's proposal."
+    ],
+    [
+     162,
+     "Warns Marya Dmitrievna about the elopement."
+    ],
+    [
+     269,
+     "Her letter releasing Nicholas reaches him in Voronezh."
+    ],
+    [
+     270,
+     "Her reasons for releasing Nicholas are revealed."
+    ]
+   ]
+  },
+  {
+   "id": "julie",
+   "n": "Julie Karagina",
+   "r": "Rostov family acquaintance",
+   "a": 11,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     11,
+     "Flirts with Nicholas, upsetting Sonya."
+    ],
+    [
+     24,
+     "Writes to Mary with news of Pierre's inheritance and a possible marriage."
+    ],
+    [
+     139,
+     "Is the countess's preferred wife for Nicholas."
+    ],
+    [
+     149,
+     "Accepts Boris's proposal."
+    ]
+   ]
+  },
+  {
+   "id": "vera",
+   "n": "Vera Rostova",
+   "r": "Rostov daughter",
+   "a": 13,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     13,
+     "Interrupts the younger Rostovs' private conversations."
+    ],
+    [
+     116,
+     "Receives a proposal from Berg."
+    ],
+    [
+     125,
+     "Hosts an evening gathering with Berg after their marriage."
+    ]
+   ]
+  },
+  {
+   "id": "count-bezukhov",
+   "n": "Count Kirill Bezukhov",
+   "r": "Ailing Moscow nobleman",
+   "a": 14,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     14,
+     "Is very ill when Anna Mikhaylovna brings Boris to see him."
+    ],
+    [
+     22,
+     "Receives the last rites with Pierre present."
+    ],
+    [
+     23,
+     "Dies, leaving Pierre his fortune."
+    ]
+   ],
+   "dead": 23
+  },
+  {
+   "id": "berg",
+   "n": "Adolf Berg",
+   "r": "Military officer",
+   "a": 17,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     17,
+     "Attends the Rostovs' name-day dinner."
+    ],
+    [
+     55,
+     "Is at the Guards' camp when Nicholas visits Boris."
+    ],
+    [
+     65,
+     "Is wounded at Austerlitz."
+    ],
+    [
+     116,
+     "Proposes to Vera and discusses her dowry."
+    ],
+    [
+     125,
+     "Hosts a gathering with Vera."
+    ]
+   ]
+  },
+  {
+   "id": "marya-dmitrievna",
+   "n": "Marya Dmitrievna Akhrosimova",
+   "r": "Moscow society matron",
+   "a": 17,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     17,
+     "Greets Natasha warmly and reproves Pierre at the name-day dinner."
+    ],
+    [
+     150,
+     "Receives the Rostovs in her Moscow home."
+    ],
+    [
+     162,
+     "Stops Natasha from leaving with Anatole."
+    ],
+    [
+     163,
+     "Asks Pierre to help after the failed elopement."
+    ]
+   ]
+  },
+  {
+   "id": "mary",
+   "n": "Princess Mary Bolkonskaya",
+   "r": "Bolkonsky daughter",
+   "a": 24,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     24,
+     "Studies geometry under her father at Bald Hills."
+    ],
+    [
+     27,
+     "Gives Andrew an icon before he leaves for war."
+    ],
+    [
+     53,
+     "Refuses to marry Anatole after finding him with Bourienne."
+    ],
+    [
+     74,
+     "Keeps news of Andrew's fall at Austerlitz from Lise."
+    ],
+    [
+     197,
+     "Loses her father after his stroke."
+    ],
+    [
+     278,
+     "Is with Andrew when he dies."
+    ],
+    [
+     319,
+     "Grows closer to Natasha after the deaths of Andrew and Petya."
+    ],
+    [
+     343,
+     "Marries Nicholas and settles at Bald Hills."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "old-prince",
+   "n": "Prince Nicholas Bolkonsky",
+   "r": "Retired general",
+   "a": 24,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     24,
+     "Teaches his daughter geometry at Bald Hills."
+    ],
+    [
+     26,
+     "Disputes Andrew's estimate of Napoleon."
+    ],
+    [
+     27,
+     "Gives Andrew advice and papers for the army commander."
+    ],
+    [
+     53,
+     "Asks Mary to decide whether she will marry Anatole."
+    ],
+    [
+     191,
+     "Dismisses Andrew's warning of the French advance."
+    ],
+    [
+     197,
+     "Dies after a stroke."
+    ]
+   ],
+   "dead": 197
+  },
+  {
+   "id": "kutuzov",
+   "n": "Mikhail Kutuzov",
+   "r": "Russian commander",
+   "a": 28,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     28,
+     "Orders an inspection in marching clothes."
+    ],
+    [
+     41,
+     "Sends Bagration to delay the French."
+    ],
+    [
+     60,
+     "Listens to Weyrother's plan and wants the generals to rest."
+    ],
+    [
+     63,
+     "Is pressed to advance at Austerlitz."
+    ],
+    [
+     74,
+     "Reports that Andrew fell in battle."
+    ],
+    [
+     232,
+     "Orders the retreat from Moscow at Fili."
+    ],
+    [
+     295,
+     "Receives confirmation that Napoleon has left Moscow."
+    ],
+    [
+     327,
+     "Is honored in Vilna as Alexander prepares a further campaign."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "denisov",
+   "n": "Vasily Denisov",
+   "r": "Hussar officer",
+   "a": 31,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     31,
+     "Shares quarters with Nicholas and loses his purse."
+    ],
+    [
+     34,
+     "Helps clear the Enns bridge."
+    ],
+    [
+     68,
+     "Accompanies Nicholas home on leave."
+    ],
+    [
+     83,
+     "Proposes to Natasha and is refused."
+    ],
+    [
+     300,
+     "Plans a partisan attack with Dolokhov."
+    ],
+    [
+     308,
+     "Leads the raid in which Petya is killed."
+    ]
+   ]
+  },
+  {
+   "id": "bagration",
+   "n": "Prince Pyotr Bagration",
+   "r": "Russian general",
+   "a": 41,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     41,
+     "Takes a detachment to delay the French advance."
+    ],
+    [
+     44,
+     "Rides toward the fighting with Andrew."
+    ],
+    [
+     48,
+     "Questions Tushin about his guns."
+    ],
+    [
+     65,
+     "Sends Nicholas to find the commander in chief."
+    ],
+    [
+     70,
+     "Is honored at an English Club banquet."
+    ]
+   ]
+  },
+  {
+   "id": "tushin",
+   "n": "Captain Tushin",
+   "r": "Artillery captain",
+   "a": 43,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     43,
+     "Is near the front when Andrew surveys the positions."
+    ],
+    [
+     47,
+     "His battery continues firing as the line retreats."
+    ],
+    [
+     48,
+     "Is questioned about the guns his battery left behind."
+    ]
+   ]
+  },
+  {
+   "id": "bourienne",
+   "n": "Mademoiselle Bourienne",
+   "r": "Bolkonsky household companion",
+   "a": 51,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     51,
+     "Helps Mary dress for the visit from Vasili and Anatole."
+    ],
+    [
+     53,
+     "Is found embracing Anatole."
+    ],
+    [
+     146,
+     "Receives the old prince's attention in Moscow, to Mary's distress."
+    ]
+   ]
+  },
+  {
+   "id": "alexander",
+   "n": "Alexander I",
+   "r": "Emperor of Russia",
+   "a": 56,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     56,
+     "Reviews the allied troops near Olmütz."
+    ],
+    [
+     66,
+     "Is seen alone after the rout at Austerlitz."
+    ],
+    [
+     104,
+     "Honors the new peace with Napoleon at Tilsit."
+    ],
+    [
+     170,
+     "Sends Balashev to carry his message across the French lines."
+    ],
+    [
+     265,
+     "Refuses to make peace after hearing Moscow has fallen."
+    ],
+    [
+     327,
+     "Honors Kutuzov at Vilna while preparing a further campaign."
+    ]
+   ]
+  },
+  {
+   "id": "napoleon",
+   "n": "Napoleon Bonaparte",
+   "r": "Emperor of France",
+   "a": 62,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     62,
+     "Watches the allied advance and orders the French forward at Austerlitz."
+    ],
+    [
+     67,
+     "Orders the wounded Andrew taken from the battlefield."
+    ],
+    [
+     168,
+     "Leads his army across the Niemen into Russia."
+    ],
+    [
+     223,
+     "Refuses to commit the Old Guard at Borodino."
+    ],
+    [
+     247,
+     "Waits for a delegation outside Moscow."
+    ],
+    [
+     295,
+     "His departure from Moscow is confirmed."
+    ],
+    [
+     340,
+     "Is defeated after returning from exile."
+    ]
+   ]
+  },
+  {
+   "id": "young-nicholas",
+   "n": "Nicholas Bolkonsky",
+   "r": "Andrew and Lise's son",
+   "a": 76,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     76,
+     "Is baptized after his mother dies in childbirth."
+    ],
+    [
+     91,
+     "Has a fever while Andrew and Mary keep watch."
+    ],
+    [
+     92,
+     "Survives the crisis."
+    ],
+    [
+     276,
+     "Travels to Yaroslavl with Mary to see his father."
+    ],
+    [
+     277,
+     "Sees his dying father and turns to Natasha."
+    ],
+    [
+     348,
+     "Admires Pierre and wants to resemble him."
+    ],
+    [
+     352,
+     "Dreams of Pierre and his father and vows to do something worthy of Andrew."
+    ]
+   ]
+  },
+  {
+   "id": "bazdeev",
+   "n": "Joseph Alexeyevich Bazdeev",
+   "r": "Traveling Freemason",
+   "a": 85,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     85,
+     "Is identified as the traveler Pierre met at a posting station."
+    ],
+    [
+     85,
+     "Speaks to Pierre about his beliefs."
+    ],
+    [
+     85,
+     "Encourages Pierre to seek a new direction through Freemasonry."
+    ],
+    [
+     145,
+     "Is reported dead when Pierre returns to Moscow."
+    ]
+   ],
+   "dead": 145
+  },
+  {
+   "id": "speransky",
+   "n": "Mikhail Speransky",
+   "r": "Government reformer",
+   "a": 110,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     110,
+     "Discusses government reform with Andrew."
+    ],
+    [
+     111,
+     "Draws Andrew into work on revising the laws."
+    ],
+    [
+     123,
+     "Hosts the dinner that changes Andrew's opinion of him."
+    ]
+   ]
+  },
+  {
+   "id": "petya",
+   "n": "Petya Rostov",
+   "r": "Rostov son",
+   "a": 134,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     134,
+     "Insists on joining the wolf hunt."
+    ],
+    [
+     186,
+     "Tells his family he wants to serve in the army."
+    ],
+    [
+     187,
+     "Pushes into the Kremlin crowd to see Alexander."
+    ],
+    [
+     301,
+     "Carries a dispatch to Denisov's partisan group."
+    ],
+    [
+     306,
+     "Enters the French camp in disguise with Dolokhov."
+    ],
+    [
+     308,
+     "Is killed during the dawn raid."
+    ]
+   ],
+   "dead": 308
+  },
+  {
+   "id": "balashev",
+   "n": "Alexander Balashev",
+   "r": "Russian imperial envoy",
+   "a": 170,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     170,
+     "Takes Alexander's message into the French lines."
+    ],
+    [
+     171,
+     "Has his dispatch taken by Davout."
+    ],
+    [
+     172,
+     "Presents Alexander's terms to Napoleon."
+    ],
+    [
+     173,
+     "Is sent back without a settlement."
+    ]
+   ]
+  },
+  {
+   "id": "rostopchin",
+   "n": "Count Fyodor Rostopchin",
+   "r": "Moscow governor",
+   "a": 189,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     189,
+     "Urges the nobility to raise recruits."
+    ],
+    [
+     238,
+     "Summons Pierre after his return from Borodino."
+    ],
+    [
+     239,
+     "Questions Pierre about his Masonic contacts."
+    ],
+    [
+     252,
+     "Learns that the army is abandoning Moscow."
+    ],
+    [
+     253,
+     "Gives Vereshchagin up to the crowd."
+    ]
+   ]
+  },
+  {
+   "id": "alpatych",
+   "n": "Yakov Alpatych",
+   "r": "Bolkonsky estate steward",
+   "a": 192,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     192,
+     "Receives instructions from the old prince before going to Smolensk."
+    ],
+    [
+     193,
+     "Encounters Andrew during the bombardment."
+    ],
+    [
+     198,
+     "Asks Dron to provide transport for the evacuation."
+    ]
+   ]
+  },
+  {
+   "id": "dron",
+   "n": "Dron",
+   "r": "Village elder",
+   "a": 198,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     198,
+     "Is pressed for carts by Alpatych."
+    ],
+    [
+     199,
+     "Tells Mary that the villagers are hungry."
+    ],
+    [
+     200,
+     "The villagers reject Mary's offer while he is acting as their elder."
+    ]
+   ]
+  },
+  {
+   "id": "ramballe",
+   "n": "Captain Ramballe",
+   "r": "French officer",
+   "a": 256,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     256,
+     "Is saved when Pierre intervenes to stop Makar shooting him."
+    ],
+    [
+     256,
+     "Mistakes Pierre for a Frenchman because he speaks French."
+    ],
+    [
+     257,
+     "Shares dinner with Pierre and hears about his love for Natasha."
+    ],
+    [
+     325,
+     "Receives food and shelter from Russian soldiers during the French retreat."
+    ]
+   ]
+  },
+  {
+   "id": "karataev",
+   "n": "Platon Karataev",
+   "r": "Russian prisoner",
+   "a": 274,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     274,
+     "Shares potatoes with Pierre in the prisoner shed."
+    ],
+    [
+     274,
+     "Speaks kindly to Pierre after the executions."
+    ],
+    [
+     275,
+     "Sings and tells stories during his captivity."
+    ],
+    [
+     309,
+     "Grows weaker on the march from Moscow."
+    ],
+    [
+     311,
+     "Is left beneath a birch and a shot is heard behind the column."
+    ]
+   ],
+   "dead": 311
+  },
+  {
+   "id": "tikhon",
+   "n": "Tikhon Shcherbaty",
+   "r": "Partisan scout",
+   "a": 302,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     302,
+     "Escapes pursuing French soldiers by going through a stream."
+    ],
+    [
+     303,
+     "Accounts for his scouting expedition to Denisov."
+    ],
+    [
+     303,
+     "Makes the men laugh despite Denisov's annoyance."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "anna-pavlovna",
+   "vasili",
+   0
+  ],
+  [
+   "vasili",
+   "helene",
+   1
+  ],
+  [
+   "pierre",
+   "andrew",
+   3
+  ],
+  [
+   "andrew",
+   "lise",
+   3
+  ],
+  [
+   "vasili",
+   "anna-mikhaylovna",
+   3
+  ],
+  [
+   "pierre",
+   "anatole",
+   8
+  ],
+  [
+   "anatole",
+   "vasili",
+   8
+  ],
+  [
+   "anatole",
+   "dolokhov",
+   8
+  ],
+  [
+   "pierre",
+   "dolokhov",
+   8
+  ],
+  [
+   "anna-mikhaylovna",
+   "boris",
+   9
+  ],
+  [
+   "count-rostov",
+   "countess-rostova",
+   9
+  ],
+  [
+   "count-rostov",
+   "nicholas",
+   10
+  ],
+  [
+   "countess-rostova",
+   "natasha",
+   10
+  ],
+  [
+   "nicholas",
+   "natasha",
+   10
+  ],
+  [
+   "natasha",
+   "sonya",
+   10
+  ],
+  [
+   "nicholas",
+   "sonya",
+   11
+  ],
+  [
+   "julie",
+   "nicholas",
+   11
+  ],
+  [
+   "julie",
+   "sonya",
+   11
+  ],
+  [
+   "natasha",
+   "boris",
+   12
+  ],
+  [
+   "vera",
+   "countess-rostova",
+   13
+  ],
+  [
+   "boris",
+   "count-bezukhov",
+   14
+  ],
+  [
+   "pierre",
+   "count-bezukhov",
+   15
+  ],
+  [
+   "pierre",
+   "boris",
+   15
+  ],
+  [
+   "countess-rostova",
+   "anna-mikhaylovna",
+   16
+  ],
+  [
+   "natasha",
+   "marya-dmitrievna",
+   17
+  ],
+  [
+   "pierre",
+   "marya-dmitrievna",
+   17
+  ],
+  [
+   "vasili",
+   "count-bezukhov",
+   20
+  ],
+  [
+   "pierre",
+   "anna-mikhaylovna",
+   21
+  ],
+  [
+   "old-prince",
+   "mary",
+   24
+  ],
+  [
+   "julie",
+   "mary",
+   24
+  ],
+  [
+   "andrew",
+   "mary",
+   25
+  ],
+  [
+   "andrew",
+   "old-prince",
+   25
+  ],
+  [
+   "lise",
+   "mary",
+   25
+  ],
+  [
+   "andrew",
+   "kutuzov",
+   30
+  ],
+  [
+   "nicholas",
+   "denisov",
+   31
+  ],
+  [
+   "kutuzov",
+   "bagration",
+   41
+  ],
+  [
+   "andrew",
+   "bagration",
+   42
+  ],
+  [
+   "andrew",
+   "tushin",
+   43
+  ],
+  [
+   "bagration",
+   "tushin",
+   48
+  ],
+  [
+   "pierre",
+   "helene",
+   49
+  ],
+  [
+   "bourienne",
+   "mary",
+   51
+  ],
+  [
+   "anatole",
+   "mary",
+   52
+  ],
+  [
+   "bourienne",
+   "anatole",
+   53
+  ],
+  [
+   "berg",
+   "nicholas",
+   55
+  ],
+  [
+   "berg",
+   "boris",
+   55
+  ],
+  [
+   "alexander",
+   "nicholas",
+   56
+  ],
+  [
+   "boris",
+   "andrew",
+   57
+  ],
+  [
+   "alexander",
+   "kutuzov",
+   63
+  ],
+  [
+   "napoleon",
+   "andrew",
+   67
+  ],
+  [
+   "nicholas",
+   "dolokhov",
+   71
+  ],
+  [
+   "andrew",
+   "young-nicholas",
+   76
+  ],
+  [
+   "lise",
+   "young-nicholas",
+   76
+  ],
+  [
+   "dolokhov",
+   "sonya",
+   78
+  ],
+  [
+   "natasha",
+   "denisov",
+   83
+  ],
+  [
+   "bazdeev",
+   "pierre",
+   85
+  ],
+  [
+   "boris",
+   "helene",
+   89
+  ],
+  [
+   "mary",
+   "young-nicholas",
+   91
+  ],
+  [
+   "napoleon",
+   "alexander",
+   104
+  ],
+  [
+   "andrew",
+   "natasha",
+   107
+  ],
+  [
+   "andrew",
+   "speransky",
+   110
+  ],
+  [
+   "vera",
+   "berg",
+   116
+  ],
+  [
+   "natasha",
+   "petya",
+   134
+  ],
+  [
+   "nicholas",
+   "petya",
+   134
+  ],
+  [
+   "countess-rostova",
+   "petya",
+   134
+  ],
+  [
+   "old-prince",
+   "bourienne",
+   146
+  ],
+  [
+   "julie",
+   "boris",
+   149
+  ],
+  [
+   "mary",
+   "natasha",
+   151
+  ],
+  [
+   "anatole",
+   "natasha",
+   154
+  ],
+  [
+   "marya-dmitrievna",
+   "sonya",
+   162
+  ],
+  [
+   "pierre",
+   "natasha",
+   166
+  ],
+  [
+   "alexander",
+   "balashev",
+   170
+  ],
+  [
+   "napoleon",
+   "balashev",
+   172
+  ],
+  [
+   "alpatych",
+   "old-prince",
+   192
+  ],
+  [
+   "alpatych",
+   "andrew",
+   193
+  ],
+  [
+   "alpatych",
+   "dron",
+   198
+  ],
+  [
+   "mary",
+   "dron",
+   199
+  ],
+  [
+   "mary",
+   "nicholas",
+   202
+  ],
+  [
+   "pierre",
+   "rostopchin",
+   238
+  ],
+  [
+   "rostopchin",
+   "kutuzov",
+   252
+  ],
+  [
+   "pierre",
+   "ramballe",
+   256
+  ],
+  [
+   "pierre",
+   "karataev",
+   274
+  ],
+  [
+   "natasha",
+   "young-nicholas",
+   277
+  ],
+  [
+   "denisov",
+   "dolokhov",
+   300
+  ],
+  [
+   "denisov",
+   "petya",
+   301
+  ],
+  [
+   "denisov",
+   "tikhon",
+   302
+  ],
+  [
+   "petya",
+   "dolokhov",
+   306
+  ],
+  [
+   "pierre",
+   "young-nicholas",
+   348
+  ],
+  [
+   "pierre",
+   "nicholas",
+   350
+  ]
+ ],
+ "couples": [
+  [
+   "andrew",
+   "lise",
+   3,
+   76
+  ],
+  [
+   "count-rostov",
+   "countess-rostova",
+   9,
+   341
+  ],
+  [
+   "pierre",
+   "helene",
+   50,
+   264
+  ],
+  [
+   "berg",
+   "vera",
+   125
+  ],
+  [
+   "andrew",
+   "natasha",
+   128,
+   159
+  ],
+  [
+   "nicholas",
+   "sonya",
+   12,
+   269
+  ],
+  [
+   "pierre",
+   "natasha",
+   341
+  ],
+  [
+   "nicholas",
+   "mary",
+   343
+  ]
+ ],
+ "kids": [
+  [
+   "vasili",
+   "helene",
+   1
+  ],
+  [
+   "vasili",
+   "anatole",
+   8
+  ],
+  [
+   "anna-mikhaylovna",
+   "boris",
+   9
+  ],
+  [
+   "count-rostov",
+   "nicholas",
+   10
+  ],
+  [
+   "countess-rostova",
+   "nicholas",
+   10
+  ],
+  [
+   "countess-rostova",
+   "natasha",
+   10
+  ],
+  [
+   "count-bezukhov",
+   "pierre",
+   15
+  ],
+  [
+   "old-prince",
+   "mary",
+   24
+  ],
+  [
+   "old-prince",
+   "andrew",
+   25
+  ],
+  [
+   "count-rostov",
+   "natasha",
+   10
+  ],
+  [
+   "countess-rostova",
+   "vera",
+   13
+  ],
+  [
+   "count-rostov",
+   "vera",
+   13
+  ],
+  [
+   "countess-rostova",
+   "petya",
+   134
+  ],
+  [
+   "count-rostov",
+   "petya",
+   134
+  ],
+  [
+   "andrew",
+   "young-nicholas",
+   76
+  ],
+  [
+   "lise",
+   "young-nicholas",
+   76
+  ]
+ ]
+}

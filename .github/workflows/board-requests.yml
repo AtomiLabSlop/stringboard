@@ -1,0 +1,46 @@
+name: Collect board requests
+
+# Every 3 hours: fetch new requests sent from the landing page (api/request.php) and post them
+# as a comment on the open "Board requests" issue, so they arrive as GitHub notifications.
+# Close the issue when you've gone through it; the next request opens a new one.
+on:
+  schedule:
+    - cron: '41 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+env:
+  SITE: ${{ vars.SITE_URL || 'https://atomilab.fi/stringboard' }}
+  TITLE: Board requests
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch new requests and post them
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SEED: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          token=$(printf '%s' "${SEED}:stringboard-requests" | sha256sum | cut -c1-48)
+          num=$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=open&per_page=100" --jq "[.[] | select(.title == \"${TITLE}\" and .pull_request == null)][0].number // empty")
+          # the id of the last request already posted is kept in a hidden marker in the issue body
+          # (a new issue starts from the last id recorded in any earlier, closed one)
+          last=$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=all&per_page=100" --jq "[.[] | select(.title == \"${TITLE}\") | (.body // "") | capture(\"last:(?<n>[0-9]+)\").n | tonumber] | max // 0")
+          curl -fsS -H "X-Token: ${token}" "${SITE}/api/request.php?since=${last}" -o new.json
+          n=$(jq '.requests | length' new.json)
+          echo "$n new since #$last"
+          [ "$n" -gt 0 ] || exit 0
+          jq -r '.requests[] | "- **\(.text | gsub("\n"; " ") )**  \n  <sub>\(.at) UTC\(if .cat != "" then " · browsing " + .cat else "" end)</sub>"' new.json > comment.md
+          max=$(jq '[.requests[].id] | max' new.json)
+          body="Requests sent from the Stringboard landing page. New ones are added as comments every few hours; close this issue when you've gone through them.
+
+          <!-- last:${max} -->"
+          if [ -z "$num" ]; then
+            num=$(gh api "repos/${GITHUB_REPOSITORY}/issues" -f title="$TITLE" -f body="$body" --jq .number)
+          else
+            gh api -X PATCH "repos/${GITHUB_REPOSITORY}/issues/$num" -f body="$body" >/dev/null
+          fi
+          gh api "repos/${GITHUB_REPOSITORY}/issues/$num/comments" -F body=@comment.md >/dev/null

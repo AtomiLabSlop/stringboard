@@ -1,0 +1,2089 @@
+{
+ "id": "christie",
+ "title": "Agatha Christie's Poirot Novels",
+ "type": "book",
+ "background": "assets/bg/christie.webp",
+ "parts": [
+  {
+   "n": "The Mysterious Affair at Styles",
+   "short": "The Mysterious Affair at Styles",
+   "chapters": 13
+  },
+  {
+   "n": "The Murder of Roger Ackroyd",
+   "short": "Ackroyd",
+   "chapters": 27
+  },
+  {
+   "n": "Murder on the Orient Express",
+   "short": "Orient Express",
+   "chapters": 32
+  }
+ ],
+ "unit": "Chapter",
+ "partLabel": "Book",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1001,
+   "title": "I Go to Styles",
+   "text": "Arthur Hastings visits the Cavendishes while recovering from a war injury. At Styles Court he encounters a household strained by Emily's recent marriage to Alfred Inglethorp.",
+   "kw": [
+    "Hastings",
+    "John Cavendish",
+    "Emily Inglethorp",
+    "Alfred Inglethorp",
+    "Styles Court"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "The 16th and 17th of July",
+   "text": "Hastings visits the village with Cynthia and meets his old acquaintance Poirot. Back at Styles, Emily is upset after an argument and withdraws to her room.",
+   "kw": [
+    "Hastings",
+    "Cynthia",
+    "Poirot",
+    "Emily",
+    "Styles St Mary",
+    "quarrel"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "The Night of the Tragedy",
+   "text": "The household forces its way into Emily's room after hearing her in distress. Emily dies before anyone can save her, and Hastings thinks of turning to Poirot.",
+   "kw": [
+    "Emily",
+    "Hastings",
+    "Poirot",
+    "bedroom",
+    "doctors"
+   ]
+  },
+  {
+   "ch": 1004,
+   "title": "Poirot Investigates",
+   "text": "Hastings brings Poirot to Styles, where he examines the bedroom and questions the household. He takes particular interest in the grate, a broken coffee cup, and evidence that Emily had made a will.",
+   "kw": [
+    "Poirot",
+    "Emily",
+    "bedroom",
+    "coffee cup",
+    "will"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "“It Isn’t Strychnine, Is It?”",
+   "text": "Poirot asks Hastings to identify the cups from the previous evening. He questions the lawyer about Emily's will and continues to examine what the household reported.",
+   "kw": [
+    "Poirot",
+    "Hastings",
+    "coffee cups",
+    "will",
+    "strychnine"
+   ]
+  },
+  {
+   "ch": 1006,
+   "title": "The Inquest",
+   "text": "Witnesses give evidence about Emily's death and about a purchase of strychnine in the village. Alfred denies making that purchase, but his refusal to explain his movements deepens suspicion.",
+   "kw": [
+    "inquest",
+    "Emily",
+    "Alfred",
+    "strychnine",
+    "chemist"
+   ]
+  },
+  {
+   "ch": 1007,
+   "title": "Poirot Pays His Debts",
+   "text": "Poirot intervenes before the police arrest Alfred. He produces witnesses who place Alfred elsewhere when someone bought the poison in his name.",
+   "kw": [
+    "Poirot",
+    "Alfred",
+    "Japp",
+    "witnesses",
+    "alibi"
+   ]
+  },
+  {
+   "ch": 1008,
+   "title": "Fresh Suspicions",
+   "text": "The investigators reconsider suspects once Alfred's alibi is established. Poirot questions Evelyn about whom she suspects and keeps the implications of the conversation to himself.",
+   "kw": [
+    "Poirot",
+    "Hastings",
+    "Evelyn",
+    "interview",
+    "alibi"
+   ]
+  },
+  {
+   "ch": 1009,
+   "title": "Dr. Bauerstein",
+   "text": "Hastings learns that Bauerstein has been arrested and thinks it bears on the murder. Poirot explains that the arrest concerns espionage.",
+   "kw": [
+    "Hastings",
+    "Bauerstein",
+    "Poirot",
+    "espionage",
+    "arrest"
+   ]
+  },
+  {
+   "ch": 1010,
+   "title": "The Arrest",
+   "text": "The police arrest John Cavendish for Emily's murder. Evidence connected to his room and the household's accounts puts pressure on his defense.",
+   "kw": [
+    "John Cavendish",
+    "Japp",
+    "Emily",
+    "arrest",
+    "evidence"
+   ]
+  },
+  {
+   "ch": 1011,
+   "title": "The Case for the Prosecution",
+   "text": "At John's trial the prosecution presents evidence of financial trouble, a dispute with Emily, and material found at Styles. His defense challenges the case built from these circumstances.",
+   "kw": [
+    "John Cavendish",
+    "trial",
+    "prosecution",
+    "Emily",
+    "defense"
+   ]
+  },
+  {
+   "ch": 1012,
+   "title": "The Last Link",
+   "text": "A remark by Hastings prompts Poirot to reconsider where vital evidence could have been hidden. He recovers a letter and identifies Alfred and Evelyn Howard as partners in the murder.",
+   "kw": [
+    "Hastings",
+    "Poirot",
+    "letter",
+    "Alfred",
+    "Evelyn Howard"
+   ]
+  },
+  {
+   "ch": 1013,
+   "title": "Poirot Explains",
+   "text": "Poirot explains how Emily was poisoned through her medicine and how the conspirators tried to direct suspicion. He also accounts for the household's other secrets and the clues that had appeared to contradict one another.",
+   "kw": [
+    "Poirot",
+    "Emily",
+    "Alfred",
+    "Evelyn Howard",
+    "medicine",
+    "clues"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "Dr. Sheppard at the Breakfast Table",
+   "text": "The village doctor returns home after examining Mrs. Ferrars, who has died. His sister Caroline has already heard the news and offers her own explanation.",
+   "kw": [
+    "James Sheppard",
+    "Caroline Sheppard",
+    "Mrs. Ferrars",
+    "King’s Abbot",
+    "veronal"
+   ]
+  },
+  {
+   "ch": 2002,
+   "title": "Who’s Who in King’s Abbot",
+   "text": "Sheppard introduces the Ackroyd household and describes the village's interest in Roger and Mrs. Ferrars. Miss Russell comes to him with unusual questions about drugs and poisons.",
+   "kw": [
+    "Roger Ackroyd",
+    "Ralph Paton",
+    "Miss Russell",
+    "Fernly Park",
+    "Mrs. Ferrars"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "The Man Who Grew Vegetable Marrows",
+   "text": "Caroline reports that Ralph Paton is staying at the inn. A chance encounter with the Sheppards' new neighbor brings news of Ralph's engagement to Flora.",
+   "kw": [
+    "Ralph Paton",
+    "Flora Ackroyd",
+    "Caroline",
+    "neighbor",
+    "Three Boars"
+   ]
+  },
+  {
+   "ch": 2004,
+   "title": "Dinner at Fernly",
+   "text": "After dinner Roger tells Sheppard that Mrs. Ferrars was being blackmailed and begins reading her final letter. He keeps its last portion private as Sheppard leaves.",
+   "kw": [
+    "Roger Ackroyd",
+    "James Sheppard",
+    "Mrs. Ferrars",
+    "blackmail",
+    "letter"
+   ]
+  },
+  {
+   "ch": 2005,
+   "title": "Murder",
+   "text": "A telephone call sends Sheppard back to Fernly, where Parker denies having made it. The men break into Roger's locked study and find him stabbed.",
+   "kw": [
+    "James Sheppard",
+    "Parker",
+    "Roger Ackroyd",
+    "telephone",
+    "locked study"
+   ]
+  },
+  {
+   "ch": 2006,
+   "title": "The Tunisian Dagger",
+   "text": "The people at Fernly recognize the weapon as a dagger from Roger's collection. The police question the household about the last time anyone saw him alive.",
+   "kw": [
+    "Tunisian dagger",
+    "Inspector Davis",
+    "Flora Ackroyd",
+    "Fernly Park",
+    "curio case"
+   ]
+  },
+  {
+   "ch": 2007,
+   "title": "I Learn My Neighbor’s Profession",
+   "text": "Flora asks the Sheppards' neighbor, Hercule Poirot, to investigate because the police suspect Ralph. Poirot examines the study and learns that the call to Sheppard came from the station.",
+   "kw": [
+    "Poirot",
+    "Flora",
+    "Ralph",
+    "Inspector Raglan",
+    "telephone"
+   ]
+  },
+  {
+   "ch": 2008,
+   "title": "Inspector Raglan Is Confident",
+   "text": "Raglan builds a case against Ralph from the footprints and the evening's movements. Poirot questions the witnesses about an unfamiliar visitor and pays attention to the arrangement of the study.",
+   "kw": [
+    "Raglan",
+    "Poirot",
+    "Ralph",
+    "footprints",
+    "study"
+   ]
+  },
+  {
+   "ch": 2009,
+   "title": "The Goldfish Pond",
+   "text": "Poirot questions Blunt about hearing Roger's voice from the terrace. An object Poirot retrieves from the pond becomes another part of the inquiry.",
+   "kw": [
+    "Poirot",
+    "Blunt",
+    "Flora",
+    "terrace",
+    "goldfish pond"
+   ]
+  },
+  {
+   "ch": 2010,
+   "title": "The Parlormaid",
+   "text": "The terms of Roger's will come out and cash is found to be missing. Poirot learns about Ursula Bourne's notice and asks Sheppard to check her reference.",
+   "kw": [
+    "Ursula Bourne",
+    "Mr. Hammond",
+    "will",
+    "cash",
+    "Fernly Park"
+   ]
+  },
+  {
+   "ch": 2011,
+   "title": "Poirot Pays a Call",
+   "text": "Sheppard visits Ursula's former employer and meets an evasive reception. Poirot hears from Caroline about Ralph and an unknown woman as well as Sheppard's patients.",
+   "kw": [
+    "Ursula",
+    "Mrs. Folliott",
+    "Caroline",
+    "Ralph",
+    "patients"
+   ]
+  },
+  {
+   "ch": 2012,
+   "title": "Round the Table",
+   "text": "After the inquest, Poirot brings members of the household together and asks for information about Ralph. Flora wants to make their engagement public, but Poirot persuades her to wait.",
+   "kw": [
+    "Poirot",
+    "Ralph",
+    "Flora",
+    "inquest",
+    "Fernly Park"
+   ]
+  },
+  {
+   "ch": 2013,
+   "title": "The Goose Quill",
+   "text": "Poirot explains what a goose quill found in the summerhouse suggests about the stranger. Sheppard gives his own account of how someone might have entered through the window.",
+   "kw": [
+    "Poirot",
+    "Sheppard",
+    "goose quill",
+    "summerhouse",
+    "stranger"
+   ]
+  },
+  {
+   "ch": 2014,
+   "title": "Mrs. Ackroyd",
+   "text": "Mrs. Ackroyd admits opening the curio case near the time the dagger disappeared. Her account also discloses a private search for Roger's will.",
+   "kw": [
+    "Mrs. Ackroyd",
+    "Sheppard",
+    "curio case",
+    "will",
+    "Ursula"
+   ]
+  },
+  {
+   "ch": 2015,
+   "title": "Geoffrey Raymond",
+   "text": "Raymond discloses that he was in debt and that Roger's bequest helped him. Poirot has Parker reconstruct how he encountered Flora outside the study.",
+   "kw": [
+    "Geoffrey Raymond",
+    "Poirot",
+    "Parker",
+    "Flora",
+    "study door"
+   ]
+  },
+  {
+   "ch": 2016,
+   "title": "An Evening at Mah Jong",
+   "text": "Caroline and her guests speculate about Ralph over a game. Sheppard lets slip that the ring has an inscription, prompting several theories about a secret marriage.",
+   "kw": [
+    "Mah Jong",
+    "Caroline",
+    "Sheppard",
+    "ring",
+    "marriage"
+   ]
+  },
+  {
+   "ch": 2017,
+   "title": "Parker",
+   "text": "Poirot questions Parker about blackmailing a former employer. The lawyer tells the investigators about Mrs. Ferrars's withdrawals, which help establish the scale of the extortion.",
+   "kw": [
+    "Parker",
+    "Poirot",
+    "Mr. Hammond",
+    "Mrs. Ferrars",
+    "blackmail"
+   ]
+  },
+  {
+   "ch": 2018,
+   "title": "Charles Kent",
+   "text": "Investigators question Charles Kent in Liverpool as the possible stranger at Fernly. Kent supplies an alibi for the time at which Roger was believed to have died.",
+   "kw": [
+    "Charles Kent",
+    "Liverpool",
+    "Raglan",
+    "Poirot",
+    "alibi"
+   ]
+  },
+  {
+   "ch": 2019,
+   "title": "Flora Ackroyd",
+   "text": "Flora admits taking money and inventing her goodnight visit to Roger. The investigators lose a key point in their timeline, and Poirot addresses Blunt's feelings for Flora.",
+   "kw": [
+    "Flora",
+    "Blunt",
+    "Poirot",
+    "missing money",
+    "timeline"
+   ]
+  },
+  {
+   "ch": 2020,
+   "title": "Miss Russell",
+   "text": "Miss Russell tells Poirot the reason Charles Kent came to Fernly. Poirot prepares a misleading newspaper announcement about Ralph to prompt someone to come forward.",
+   "kw": [
+    "Miss Russell",
+    "Charles Kent",
+    "Poirot",
+    "Ralph",
+    "newspaper"
+   ]
+  },
+  {
+   "ch": 2021,
+   "title": "The Paragraph in the Paper",
+   "text": "The paragraph about Ralph appears and a visitor arrives at Poirot's house. When Ursula comes looking for him, Poirot addresses her as Ralph's wife.",
+   "kw": [
+    "Ralph",
+    "Ursula",
+    "Poirot",
+    "Caroline",
+    "newspaper"
+   ]
+  },
+  {
+   "ch": 2022,
+   "title": "Ursula’s Story",
+   "text": "Ursula explains why she went into service and how she married Ralph without telling the Ackroyds. Her account places both of them at the summerhouse on the night of the murder.",
+   "kw": [
+    "Ursula",
+    "Ralph",
+    "secret marriage",
+    "summerhouse",
+    "Roger"
+   ]
+  },
+  {
+   "ch": 2023,
+   "title": "Poirot’s Little Reunion",
+   "text": "Poirot gathers the household and tells them about the concealed marriage. He also raises the possibility that a recording supplied the voice heard from the study before Ralph arrives in person.",
+   "kw": [
+    "Poirot",
+    "Ralph",
+    "Ursula",
+    "Dictaphone",
+    "reunion"
+   ]
+  },
+  {
+   "ch": 2024,
+   "title": "Ralph Paton’s Story",
+   "text": "Ralph explains his movements and Poirot reveals where Sheppard hid him. A telegram arrives with the information Poirot has been waiting for.",
+   "kw": [
+    "Ralph",
+    "Sheppard",
+    "Poirot",
+    "Cranchester",
+    "telegram"
+   ]
+  },
+  {
+   "ch": 2025,
+   "title": "The Whole Truth",
+   "text": "Poirot reviews the telephone call, the footprints, and the voice heard after the murder. He concludes that Sheppard killed Roger and used the recording to establish a false time of death.",
+   "kw": [
+    "Poirot",
+    "Sheppard",
+    "Roger",
+    "Dictaphone",
+    "telephone"
+   ]
+  },
+  {
+   "ch": 2026,
+   "title": "And Nothing but the Truth",
+   "text": "Poirot explains how Sheppard's visit and the later telephone call fit together. He connects the murder to Mrs. Ferrars's blackmail and gives Sheppard time before he informs the police.",
+   "kw": [
+    "Poirot",
+    "Sheppard",
+    "Mrs. Ferrars",
+    "blackmail",
+    "police"
+   ]
+  },
+  {
+   "ch": 2027,
+   "title": "Apologia",
+   "text": "Sheppard uses the final pages of his account to confess and revisit the omissions in his narrative. He states what he intends to do before Poirot goes to the police.",
+   "kw": [
+    "Sheppard",
+    "confession",
+    "manuscript",
+    "Caroline",
+    "veronal"
+   ]
+  },
+  {
+   "ch": 3001,
+   "title": "An Important Passenger on the Taurus Express",
+   "text": "Poirot takes the Taurus Express and observes Mary Debenham with Colonel Arbuthnot. Their conversation suggests that they share a concern they will not discuss openly.",
+   "kw": [
+    "Poirot",
+    "Debenham",
+    "Arbuthnot",
+    "Taurus Express",
+    "Syria"
+   ]
+  },
+  {
+   "ch": 3002,
+   "title": "The Tokatlian Hotel",
+   "text": "A telegram changes Poirot's plans in Istanbul. His friend Bouc finds him a way onto the unexpectedly crowded Orient Express.",
+   "kw": [
+    "Poirot",
+    "Bouc",
+    "Tokatlian Hotel",
+    "Istanbul",
+    "telegram"
+   ]
+  },
+  {
+   "ch": 3003,
+   "title": "Poirot Refuses a Case",
+   "text": "On the train Poirot observes the passengers and their different backgrounds. Ratchett tells him he has received threats and offers him money for protection, which Poirot declines.",
+   "kw": [
+    "Poirot",
+    "Ratchett",
+    "threats",
+    "dining car",
+    "Orient Express"
+   ]
+  },
+  {
+   "ch": 3004,
+   "title": "A Cry in the Night",
+   "text": "Poirot hears a cry from the neighboring compartment and later learns that Mrs. Hubbard thought someone was in hers. He notices a person in a scarlet kimono in the corridor.",
+   "kw": [
+    "Poirot",
+    "Ratchett",
+    "Mrs. Hubbard",
+    "scarlet kimono",
+    "conductor"
+   ]
+  },
+  {
+   "ch": 3005,
+   "title": "The Crime",
+   "text": "Snow has stopped the train, and Bouc tells Poirot that Ratchett has been stabbed. An open window suggests an escape, but there are no tracks in the snow beneath it.",
+   "kw": [
+    "Poirot",
+    "Bouc",
+    "Ratchett",
+    "Constantine",
+    "snow",
+    "window"
+   ]
+  },
+  {
+   "ch": 3006,
+   "title": "A Woman?",
+   "text": "The investigators consider what the wounds might say about the attacker. Poirot questions MacQueen after the passengers’ passports and tickets are gathered.",
+   "kw": [
+    "Poirot",
+    "Constantine",
+    "MacQueen",
+    "wounds",
+    "passports"
+   ]
+  },
+  {
+   "ch": 3007,
+   "title": "The Body",
+   "text": "Poirot examines the compartment and finds a handkerchief, a pipe cleaner, and burned paper. The writing he recovers connects Ratchett to Daisy Armstrong and identifies him as Cassetti.",
+   "kw": [
+    "Poirot",
+    "Ratchett",
+    "Cassetti",
+    "Daisy Armstrong",
+    "handkerchief",
+    "burned paper"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "The Armstrong Kidnapping Case",
+   "text": "Poirot tells Bouc and Constantine what happened to Daisy Armstrong and her family. He explains Cassetti's part in the crime and how he escaped punishment.",
+   "kw": [
+    "Poirot",
+    "Bouc",
+    "Constantine",
+    "Daisy Armstrong",
+    "Cassetti",
+    "kidnapping"
+   ]
+  },
+  {
+   "ch": 3009,
+   "title": "The Evidence of the Wagon Lit Conductor",
+   "text": "Pierre Michel recalls the bells he answered and the order in which he saw the passengers. Poirot compares his account with the disturbance he heard overnight.",
+   "kw": [
+    "Pierre Michel",
+    "Poirot",
+    "bells",
+    "conductor",
+    "corridor"
+   ]
+  },
+  {
+   "ch": 3010,
+   "title": "The Evidence of the Secretary",
+   "text": "Hector MacQueen describes his work for Ratchett and the threats his employer had received. He reacts strongly when Poirot tells him Ratchett's real identity.",
+   "kw": [
+    "MacQueen",
+    "Poirot",
+    "Ratchett",
+    "Cassetti",
+    "threat letters"
+   ]
+  },
+  {
+   "ch": 3011,
+   "title": "The Evidence of the Valet",
+   "text": "Masterman describes looking after Ratchett and preparing him for bed. He gives the investigators an account of where he and his compartment companion were during the night.",
+   "kw": [
+    "Masterman",
+    "Ratchett",
+    "Foscarelli",
+    "compartment",
+    "valet"
+   ]
+  },
+  {
+   "ch": 3012,
+   "title": "The Evidence of the American Lady",
+   "text": "Mrs. Hubbard insists that someone entered her compartment from Ratchett's side. She produces a button she says was left by a Wagon Lit employee.",
+   "kw": [
+    "Mrs. Hubbard",
+    "Poirot",
+    "button",
+    "communicating door",
+    "conductor"
+   ]
+  },
+  {
+   "ch": 3013,
+   "title": "The Evidence of the Swedish Lady",
+   "text": "Greta Ohlsson answers questions about accidentally opening Ratchett's door. She also describes helping Mrs. Hubbard check the communicating door.",
+   "kw": [
+    "Greta Ohlsson",
+    "Ratchett",
+    "Mrs. Hubbard",
+    "communicating door",
+    "Poirot"
+   ]
+  },
+  {
+   "ch": 3014,
+   "title": "The Evidence of the Russian Princess",
+   "text": "Princess Dragomiroff describes ringing for her maid in the night. She acknowledges knowing the Armstrong family when Poirot asks her about them.",
+   "kw": [
+    "Princess Dragomiroff",
+    "Hildegarde Schmidt",
+    "Armstrongs",
+    "Poirot",
+    "night bell"
+   ]
+  },
+  {
+   "ch": 3015,
+   "title": "The Evidence of Count and Countess Andrenyi",
+   "text": "The count gives an account of the couple's evening and seeks to spare his wife an interview. The investigators question the countess and examine their travel documents.",
+   "kw": [
+    "Count Andrenyi",
+    "Countess Andrenyi",
+    "Poirot",
+    "passports",
+    "compartment"
+   ]
+  },
+  {
+   "ch": 3016,
+   "title": "The Evidence of Colonel Arbuthnot",
+   "text": "Arbuthnot describes his conversation with MacQueen during the night. Poirot asks about pipes and about Arbuthnot's acquaintance with Mary Debenham.",
+   "kw": [
+    "Arbuthnot",
+    "MacQueen",
+    "Mary Debenham",
+    "Poirot",
+    "pipe cleaner"
+   ]
+  },
+  {
+   "ch": 3017,
+   "title": "The Evidence of Mr. Hardman",
+   "text": "Hardman discloses that he is a private detective who was hired to guard Ratchett. He describes the kind of man Ratchett said he feared and what he saw from the corridor.",
+   "kw": [
+    "Hardman",
+    "Ratchett",
+    "Poirot",
+    "private detective",
+    "corridor"
+   ]
+  },
+  {
+   "ch": 3018,
+   "title": "The Evidence of the Italian",
+   "text": "Foscarelli tells Poirot about his work and the time he spent in the compartment with Masterman. His testimony contributes to the overlapping accounts of the night.",
+   "kw": [
+    "Foscarelli",
+    "Masterman",
+    "Poirot",
+    "compartment",
+    "testimony"
+   ]
+  },
+  {
+   "ch": 3019,
+   "title": "The Evidence of Miss Debenham",
+   "text": "Poirot asks Debenham about the conversation he overheard before they reached Istanbul. She gives him little help in explaining it and describes her movements separately.",
+   "kw": [
+    "Mary Debenham",
+    "Poirot",
+    "Arbuthnot",
+    "Taurus Express",
+    "testimony"
+   ]
+  },
+  {
+   "ch": 3020,
+   "title": "The Evidence of the German Lady’s Maid",
+   "text": "Hildegarde Schmidt describes attending to the princess in the night. She recalls seeing a uniformed man she did not recognize as their conductor.",
+   "kw": [
+    "Hildegarde Schmidt",
+    "Princess Dragomiroff",
+    "Pierre Michel",
+    "uniform",
+    "corridor"
+   ]
+  },
+  {
+   "ch": 3021,
+   "title": "Summary of the Passengers’ Evidence",
+   "text": "Poirot reviews the statements with Bouc and Constantine. The timing, disputed sightings, and overlapping alibis leave several details that do not fit together.",
+   "kw": [
+    "Poirot",
+    "Bouc",
+    "Constantine",
+    "alibis",
+    "chronology"
+   ]
+  },
+  {
+   "ch": 3022,
+   "title": "The Evidence of the Weapon",
+   "text": "Mrs. Hubbard produces a bloodstained dagger found among her belongings. Poirot inspects her compartment and the door between it and Ratchett's.",
+   "kw": [
+    "Mrs. Hubbard",
+    "Poirot",
+    "dagger",
+    "compartment",
+    "communicating door"
+   ]
+  },
+  {
+   "ch": 3023,
+   "title": "The Evidence of the Passengers’ Luggage",
+   "text": "The investigators search baggage for the uniform and the scarlet kimono. Discoveries in unexpected cases make it harder to infer ownership from where an object is found.",
+   "kw": [
+    "Poirot",
+    "Schmidt",
+    "uniform",
+    "scarlet kimono",
+    "luggage"
+   ]
+  },
+  {
+   "ch": 3024,
+   "title": "Which of Them?",
+   "text": "Poirot, Bouc, and Constantine take stock of what the evidence allows them to assume. Bouc's preferred explanation runs into problems with the testimony and the clues in the compartment.",
+   "kw": [
+    "Poirot",
+    "Bouc",
+    "Constantine",
+    "evidence",
+    "alibis"
+   ]
+  },
+  {
+   "ch": 3025,
+   "title": "Ten Questions",
+   "text": "Poirot sets out questions about the possessions, the witnesses, and the timing. He invites the other investigators to work through the same problems before he decides what to do next.",
+   "kw": [
+    "Poirot",
+    "Bouc",
+    "Constantine",
+    "questions",
+    "clues"
+   ]
+  },
+  {
+   "ch": 3026,
+   "title": "Certain Suggestive Points",
+   "text": "Poirot thinks through the inconsistencies that survive the interviews. He begins to see a pattern in the passengers' accounts and their possible ties to the Armstrong household.",
+   "kw": [
+    "Poirot",
+    "Armstrong household",
+    "testimony",
+    "connections",
+    "alibis"
+   ]
+  },
+  {
+   "ch": 3027,
+   "title": "The Grease Spot on a Hungarian Passport",
+   "text": "Poirot uses the mark on the countess's passport to challenge the name given in her interview. She acknowledges that she is Sonia Armstrong's sister.",
+   "kw": [
+    "Countess Andrenyi",
+    "Poirot",
+    "passport",
+    "Helena",
+    "Sonia Armstrong"
+   ]
+  },
+  {
+   "ch": 3028,
+   "title": "The Christian Name of Princess Dragomiroff",
+   "text": "The princess claims the handkerchief and explains how her first initial appears in the Russian alphabet. The identification gives the embroidered letter a different meaning.",
+   "kw": [
+    "Princess Dragomiroff",
+    "Poirot",
+    "handkerchief",
+    "initial",
+    "Russian alphabet"
+   ]
+  },
+  {
+   "ch": 3029,
+   "title": "A Second Interview with Colonel Arbuthnot",
+   "text": "Poirot questions Arbuthnot again about the Armstrongs and the significance of trial by jury. The colonel refuses to help implicate Mary Debenham.",
+   "kw": [
+    "Arbuthnot",
+    "Poirot",
+    "Armstrongs",
+    "jury",
+    "Mary Debenham"
+   ]
+  },
+  {
+   "ch": 3030,
+   "title": "The Identity of Mary Debenham",
+   "text": "Poirot confronts Debenham with her past connection to the Armstrong family. She acknowledges that she once worked as a governess in their household.",
+   "kw": [
+    "Mary Debenham",
+    "Poirot",
+    "Armstrongs",
+    "governess",
+    "identity"
+   ]
+  },
+  {
+   "ch": 3031,
+   "title": "Further Surprising Revelations",
+   "text": "More passengers admit that they worked for the Armstrong household. Their statements make the apparent coincidence of the passenger list harder to sustain.",
+   "kw": [
+    "Poirot",
+    "Foscarelli",
+    "Masterman",
+    "Greta Ohlsson",
+    "Armstrongs"
+   ]
+  },
+  {
+   "ch": 3032,
+   "title": "Poirot Propounds Two Solutions",
+   "text": "Poirot offers an account involving an outsider and an account in which the passengers acted together to avenge Daisy. Mrs. Hubbard confirms the second account, and Bouc chooses the first for the authorities.",
+   "kw": [
+    "Poirot",
+    "Mrs. Hubbard",
+    "Linda Arden",
+    "Daisy Armstrong",
+    "Bouc"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "hastings",
+   "n": "Arthur Hastings",
+   "r": "Convalescing officer",
+   "a": 0,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     0,
+     "Accepts John's invitation to Styles Court."
+    ],
+    [
+     1,
+     "Encounters Poirot in the village."
+    ],
+    [
+     3,
+     "Brings Poirot to Styles to investigate Emily's death."
+    ],
+    [
+     11,
+     "Makes a remark that helps Poirot find the missing letter."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "emily",
+   "n": "Emily Inglethorp",
+   "r": "Styles Court matriarch",
+   "a": 0,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     0,
+     "Has recently married Alfred Inglethorp."
+    ],
+    [
+     1,
+     "Withdraws after an argument at Styles."
+    ],
+    [
+     2,
+     "Dies in her locked bedroom."
+    ],
+    [
+     12,
+     "Poirot explains how she was poisoned through her medicine."
+    ]
+   ],
+   "main": true,
+   "dead": 2
+  },
+  {
+   "id": "alfred",
+   "n": "Alfred Inglethorp",
+   "r": "Emily's husband",
+   "a": 0,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     0,
+     "Is Emily's new husband."
+    ],
+    [
+     5,
+     "Denies buying strychnine at the chemist's."
+    ],
+    [
+     6,
+     "Has an alibi for the time of the purchase."
+    ],
+    [
+     11,
+     "Reacts when Poirot reads the letter he wrote to Evelyn Howard."
+    ]
+   ]
+  },
+  {
+   "id": "evelyn",
+   "n": "Evelyn Howard",
+   "r": "Emily's companion",
+   "a": 0,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     0,
+     "Warns Hastings against trusting Alfred and leaves after a quarrel."
+    ],
+    [
+     7,
+     "Tells Poirot she has another suspicion about the murder."
+    ],
+    [
+     11,
+     "Is implicated by a letter detailing the plot."
+    ]
+   ]
+  },
+  {
+   "id": "john",
+   "n": "John Cavendish",
+   "r": "Emily's stepson",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "Invites Hastings to Styles Court."
+    ],
+    [
+     9,
+     "Is arrested for Emily's murder."
+    ],
+    [
+     10,
+     "Faces evidence concerning his finances and his quarrel with Emily."
+    ]
+   ]
+  },
+  {
+   "id": "mary",
+   "n": "Mary Cavendish",
+   "r": "John's wife",
+   "a": 0,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     0,
+     "Is married to John Cavendish."
+    ],
+    [
+     11,
+     "Admits giving Emily and Cynthia a sleeping drug."
+    ],
+    [
+     12,
+     "Poirot explains why she wanted access to Emily's papers."
+    ]
+   ]
+  },
+  {
+   "id": "lawrence",
+   "n": "Lawrence Cavendish",
+   "r": "John's younger brother",
+   "a": 0,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     0,
+     "Lives at Styles Court with his brother."
+    ],
+    [
+     4,
+     "Considers whether Emily's death might have had a natural cause."
+    ],
+    [
+     11,
+     "Finds Cynthia's missing cup."
+    ]
+   ]
+  },
+  {
+   "id": "cynthia",
+   "n": "Cynthia Murdoch",
+   "r": "Hospital dispensary worker",
+   "a": 0,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     0,
+     "Lives at Styles and works in a dispensary."
+    ],
+    [
+     1,
+     "Goes to the village with Hastings."
+    ],
+    [
+     11,
+     "Her missing coffee cup is found and examined."
+    ]
+   ]
+  },
+  {
+   "id": "bauerstein",
+   "n": "Dr. Bauerstein",
+   "r": "Visiting doctor",
+   "a": 0,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     0,
+     "Is staying in the village."
+    ],
+    [
+     2,
+     "Helps examine Emily during the emergency."
+    ],
+    [
+     8,
+     "Is arrested on suspicion of espionage."
+    ]
+   ]
+  },
+  {
+   "id": "poirot",
+   "n": "Hercule Poirot",
+   "r": "Belgian detective",
+   "a": 1,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     1,
+     "Meets Hastings again near Styles Court."
+    ],
+    [
+     3,
+     "Examines Emily's room."
+    ],
+    [
+     11,
+     "Produces a letter implicating Alfred and Evelyn."
+    ],
+    [
+     19,
+     "Agrees to investigate Roger Ackroyd's death."
+    ],
+    [
+     37,
+     "Identifies Sheppard as the murderer."
+    ],
+    [
+     44,
+     "Accepts the investigation aboard the snowbound train."
+    ],
+    [
+     71,
+     "Gives Bouc two accounts of Ratchett's death."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "dorcas",
+   "n": "Dorcas",
+   "r": "Styles Court servant",
+   "a": 3,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     3,
+     "Tells Poirot about an argument she overheard."
+    ],
+    [
+     3,
+     "Recalls seeing Emily distressed that afternoon."
+    ],
+    [
+     11,
+     "Her account of Emily holding a paper helps Poirot reconstruct the afternoon."
+    ]
+   ]
+  },
+  {
+   "id": "sheppard",
+   "n": "Dr. James Sheppard",
+   "r": "Village doctor",
+   "a": 13,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     13,
+     "Examines Mrs. Ferrars after her death."
+    ],
+    [
+     16,
+     "Hears Roger's account of the blackmail."
+    ],
+    [
+     17,
+     "Helps find Roger's body after receiving a telephone call."
+    ],
+    [
+     36,
+     "Is revealed to have hidden Ralph in Cranchester."
+    ],
+    [
+     37,
+     "Is identified by Poirot as Roger's murderer."
+    ],
+    [
+     39,
+     "Confesses in his manuscript."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "caroline",
+   "n": "Caroline Sheppard",
+   "r": "Doctor's sister",
+   "a": 13,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     13,
+     "Learns about Mrs. Ferrars's death before her brother returns home."
+    ],
+    [
+     15,
+     "Reports that Ralph is staying at the inn."
+    ],
+    [
+     28,
+     "Discusses the investigation over Mah Jong."
+    ]
+   ]
+  },
+  {
+   "id": "roger",
+   "n": "Roger Ackroyd",
+   "r": "Fernly Park owner",
+   "a": 14,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     14,
+     "Lives at Fernly Park with relatives and staff."
+    ],
+    [
+     16,
+     "Tells Sheppard he was engaged to Mrs. Ferrars."
+    ],
+    [
+     17,
+     "Is found stabbed in his study."
+    ]
+   ],
+   "main": true,
+   "dead": 17
+  },
+  {
+   "id": "ralph",
+   "n": "Ralph Paton",
+   "r": "Roger's stepson",
+   "a": 14,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     15,
+     "Is reported engaged to Flora."
+    ],
+    [
+     19,
+     "Is suspected after his shoes match prints at the study window."
+    ],
+    [
+     33,
+     "Is revealed to be Ursula's husband."
+    ],
+    [
+     36,
+     "Returns and explains his movements."
+    ]
+   ]
+  },
+  {
+   "id": "flora",
+   "n": "Flora Ackroyd",
+   "r": "Roger's niece",
+   "a": 14,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     15,
+     "Her engagement to Ralph is reported."
+    ],
+    [
+     19,
+     "Asks Poirot to investigate on Ralph's behalf."
+    ],
+    [
+     31,
+     "Admits taking the missing money and inventing her visit to Roger."
+    ]
+   ]
+  },
+  {
+   "id": "russell",
+   "n": "Miss Russell",
+   "r": "Fernly housekeeper",
+   "a": 14,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     14,
+     "Asks Sheppard about drugs and poisons."
+    ],
+    [
+     22,
+     "Is left money in Roger's will."
+    ],
+    [
+     32,
+     "Admits that Charles Kent is her son."
+    ]
+   ]
+  },
+  {
+   "id": "parker",
+   "n": "John Parker",
+   "r": "Fernly butler",
+   "a": 16,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     16,
+     "Admits Sheppard to Fernly Park for dinner."
+    ],
+    [
+     17,
+     "Denies making the telephone call and helps discover the body."
+    ],
+    [
+     29,
+     "Admits blackmailing a former employer."
+    ]
+   ]
+  },
+  {
+   "id": "blunt",
+   "n": "Major Hector Blunt",
+   "r": "Roger's friend",
+   "a": 16,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     16,
+     "Dines at Fernly Park."
+    ],
+    [
+     21,
+     "Reports hearing Roger's voice from the terrace."
+    ],
+    [
+     31,
+     "His interest in Flora becomes clear to Poirot."
+    ]
+   ]
+  },
+  {
+   "id": "raymond",
+   "n": "Geoffrey Raymond",
+   "r": "Roger's secretary",
+   "a": 16,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     16,
+     "Meets Sheppard at Fernly Park on the evening of the murder."
+    ],
+    [
+     22,
+     "Is named as a beneficiary in Roger's will."
+    ],
+    [
+     27,
+     "Admits that he had been in debt."
+    ]
+   ]
+  },
+  {
+   "id": "ursula",
+   "n": "Ursula Bourne",
+   "r": "Fernly parlormaid",
+   "a": 22,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     22,
+     "Has given notice at Fernly Park."
+    ],
+    [
+     33,
+     "Is revealed to be married to Ralph."
+    ],
+    [
+     34,
+     "Explains her history and meeting with Ralph at the summerhouse."
+    ]
+   ],
+   "rs": [
+    [
+     33,
+     "Ursula Paton"
+    ]
+   ]
+  },
+  {
+   "id": "kent",
+   "n": "Charles Kent",
+   "r": "Man questioned in Liverpool",
+   "a": 30,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     30,
+     "Gives an alibi for the presumed time of Roger's death."
+    ],
+    [
+     31,
+     "His alibi is confirmed but he will not explain his visit."
+    ],
+    [
+     32,
+     "Miss Russell reveals that he is her son."
+    ]
+   ]
+  },
+  {
+   "id": "debenham",
+   "n": "Mary Debenham",
+   "r": "English governess",
+   "a": 40,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     40,
+     "Is overheard speaking privately with Arbuthnot."
+    ],
+    [
+     58,
+     "Resists questions about the earlier conversation."
+    ],
+    [
+     69,
+     "Admits working for the Armstrong household."
+    ]
+   ]
+  },
+  {
+   "id": "arbuthnot",
+   "n": "Colonel Arbuthnot",
+   "r": "British army officer",
+   "a": 40,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     40,
+     "Travels on the Taurus Express with Debenham."
+    ],
+    [
+     55,
+     "Describes speaking to MacQueen and acknowledges smoking a pipe."
+    ],
+    [
+     68,
+     "Refuses to explain his exchange with Debenham."
+    ],
+    [
+     71,
+     "Is connected to Colonel Armstrong."
+    ]
+   ]
+  },
+  {
+   "id": "bouc",
+   "n": "Monsieur Bouc",
+   "r": "Railway company director",
+   "a": 41,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     41,
+     "Helps Poirot get a place on the train."
+    ],
+    [
+     44,
+     "Asks Poirot to investigate Ratchett's death."
+    ],
+    [
+     71,
+     "Elects the outsider solution for the authorities."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "ratchett",
+   "n": "Samuel Ratchett",
+   "r": "American traveler",
+   "a": 41,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     42,
+     "Offers Poirot money for protection."
+    ],
+    [
+     44,
+     "Is reported dead aboard the train."
+    ],
+    [
+     46,
+     "Is identified as Cassetti from the evidence in his compartment."
+    ],
+    [
+     47,
+     "His role in the Armstrong kidnapping is explained."
+    ]
+   ],
+   "main": true,
+   "dead": 44,
+   "rs": [
+    [
+     46,
+     "Cassetti"
+    ]
+   ]
+  },
+  {
+   "id": "macqueen",
+   "n": "Hector MacQueen",
+   "r": "Ratchett's secretary",
+   "a": 41,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     45,
+     "Is questioned after his employer's murder."
+    ],
+    [
+     49,
+     "Describes Ratchett's threatening letters."
+    ],
+    [
+     55,
+     "Is placed in conversation with Arbuthnot during the night."
+    ]
+   ]
+  },
+  {
+   "id": "dragomiroff",
+   "n": "Princess Dragomiroff",
+   "r": "Russian aristocrat",
+   "a": 42,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     53,
+     "Acknowledges knowing the Armstrong family."
+    ],
+    [
+     59,
+     "Her maid describes attending to her."
+    ],
+    [
+     67,
+     "Claims the embroidered handkerchief as hers."
+    ]
+   ]
+  },
+  {
+   "id": "countess",
+   "n": "Countess Andrenyi",
+   "r": "Hungarian traveler",
+   "a": 42,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     54,
+     "Gives an account of her evening to Poirot."
+    ],
+    [
+     66,
+     "Admits that her first name is Helena."
+    ],
+    [
+     66,
+     "Is revealed to be Sonia Armstrong's sister."
+    ]
+   ],
+   "rs": [
+    [
+     66,
+     "Helena Andrenyi"
+    ]
+   ]
+  },
+  {
+   "id": "hubbard",
+   "n": "Mrs. Hubbard",
+   "r": "American passenger",
+   "a": 43,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     43,
+     "Rings the conductor after believing someone entered her compartment."
+    ],
+    [
+     51,
+     "Produces a uniform button."
+    ],
+    [
+     61,
+     "Reports finding the dagger among her things."
+    ],
+    [
+     71,
+     "Reveals that she is Linda Arden and confirms the conspiracy."
+    ]
+   ],
+   "rs": [
+    [
+     71,
+     "Linda Arden"
+    ]
+   ]
+  },
+  {
+   "id": "michel",
+   "n": "Pierre Michel",
+   "r": "Wagon Lit conductor",
+   "a": 43,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     43,
+     "Responds to bells during the night."
+    ],
+    [
+     48,
+     "Gives his account of his movements to Poirot."
+    ],
+    [
+     71,
+     "Is identified as Susanne's father."
+    ]
+   ]
+  },
+  {
+   "id": "constantine",
+   "n": "Dr. Constantine",
+   "r": "Greek physician",
+   "a": 44,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     44,
+     "Discusses the murder with Poirot and Bouc."
+    ],
+    [
+     46,
+     "Helps examine Ratchett's body and compartment."
+    ],
+    [
+     71,
+     "Agrees to the account that Bouc chooses."
+    ]
+   ]
+  },
+  {
+   "id": "masterman",
+   "n": "Edward Masterman",
+   "r": "Ratchett's valet",
+   "a": 50,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     50,
+     "Describes preparing Ratchett for bed."
+    ],
+    [
+     57,
+     "Shares a compartment with Foscarelli."
+    ],
+    [
+     70,
+     "Is connected to the Armstrong household."
+    ]
+   ]
+  },
+  {
+   "id": "foscarelli",
+   "n": "Antonio Foscarelli",
+   "r": "Car salesman",
+   "a": 50,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     50,
+     "Shares a compartment with Masterman."
+    ],
+    [
+     57,
+     "Gives Poirot his account of the night."
+    ],
+    [
+     70,
+     "Admits that he was the Armstrongs' chauffeur."
+    ]
+   ]
+  },
+  {
+   "id": "ohlsson",
+   "n": "Greta Ohlsson",
+   "r": "Swedish passenger",
+   "a": 52,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     52,
+     "Describes opening Ratchett's door by mistake."
+    ],
+    [
+     52,
+     "Tells how she helped Mrs. Hubbard check the communicating door."
+    ],
+    [
+     70,
+     "Admits that she served as Daisy Armstrong's nurse."
+    ]
+   ]
+  },
+  {
+   "id": "schmidt",
+   "n": "Hildegarde Schmidt",
+   "r": "Princess's maid",
+   "a": 53,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     53,
+     "Is identified as the princess's maid."
+    ],
+    [
+     59,
+     "Describes seeing an unfamiliar man in a conductor's uniform."
+    ],
+    [
+     62,
+     "A uniform is found in her luggage."
+    ],
+    [
+     71,
+     "Her former role as the Armstrongs' cook is revealed."
+    ]
+   ]
+  },
+  {
+   "id": "hardman",
+   "n": "Cyrus Hardman",
+   "r": "American passenger",
+   "a": 56,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     56,
+     "Reveals that he is a private detective."
+    ],
+    [
+     56,
+     "Says Ratchett hired him for protection."
+    ],
+    [
+     71,
+     "His connection to Susanne is revealed."
+    ]
+   ]
+  }
+ ],
+ "links": [
+  [
+   "hastings",
+   "john",
+   0
+  ],
+  [
+   "emily",
+   "alfred",
+   0
+  ],
+  [
+   "emily",
+   "john",
+   0
+  ],
+  [
+   "emily",
+   "evelyn",
+   0
+  ],
+  [
+   "john",
+   "lawrence",
+   0
+  ],
+  [
+   "john",
+   "mary",
+   0
+  ],
+  [
+   "hastings",
+   "cynthia",
+   0
+  ],
+  [
+   "poirot",
+   "hastings",
+   1
+  ],
+  [
+   "poirot",
+   "emily",
+   3
+  ],
+  [
+   "poirot",
+   "dorcas",
+   3
+  ],
+  [
+   "poirot",
+   "alfred",
+   6
+  ],
+  [
+   "poirot",
+   "evelyn",
+   7
+  ],
+  [
+   "alfred",
+   "evelyn",
+   11
+  ],
+  [
+   "mary",
+   "cynthia",
+   11
+  ],
+  [
+   "lawrence",
+   "cynthia",
+   11
+  ],
+  [
+   "sheppard",
+   "caroline",
+   13
+  ],
+  [
+   "roger",
+   "ralph",
+   14
+  ],
+  [
+   "roger",
+   "flora",
+   14
+  ],
+  [
+   "roger",
+   "russell",
+   14
+  ],
+  [
+   "sheppard",
+   "roger",
+   14
+  ],
+  [
+   "flora",
+   "ralph",
+   15
+  ],
+  [
+   "roger",
+   "parker",
+   16
+  ],
+  [
+   "roger",
+   "blunt",
+   16
+  ],
+  [
+   "roger",
+   "raymond",
+   16
+  ],
+  [
+   "sheppard",
+   "parker",
+   17
+  ],
+  [
+   "poirot",
+   "sheppard",
+   19
+  ],
+  [
+   "poirot",
+   "flora",
+   19
+  ],
+  [
+   "poirot",
+   "blunt",
+   21
+  ],
+  [
+   "poirot",
+   "ursula",
+   22
+  ],
+  [
+   "poirot",
+   "parker",
+   29
+  ],
+  [
+   "flora",
+   "blunt",
+   31
+  ],
+  [
+   "kent",
+   "russell",
+   32
+  ],
+  [
+   "ralph",
+   "ursula",
+   33
+  ],
+  [
+   "debenham",
+   "arbuthnot",
+   40
+  ],
+  [
+   "poirot",
+   "debenham",
+   40
+  ],
+  [
+   "poirot",
+   "arbuthnot",
+   40
+  ],
+  [
+   "poirot",
+   "bouc",
+   41
+  ],
+  [
+   "ratchett",
+   "macqueen",
+   42
+  ],
+  [
+   "poirot",
+   "ratchett",
+   42
+  ],
+  [
+   "hubbard",
+   "michel",
+   43
+  ],
+  [
+   "poirot",
+   "constantine",
+   44
+  ],
+  [
+   "poirot",
+   "macqueen",
+   45
+  ],
+  [
+   "poirot",
+   "michel",
+   48
+  ],
+  [
+   "ratchett",
+   "masterman",
+   50
+  ],
+  [
+   "masterman",
+   "foscarelli",
+   50
+  ],
+  [
+   "hubbard",
+   "ohlsson",
+   52
+  ],
+  [
+   "dragomiroff",
+   "schmidt",
+   53
+  ],
+  [
+   "macqueen",
+   "arbuthnot",
+   55
+  ],
+  [
+   "hardman",
+   "ratchett",
+   56
+  ]
+ ],
+ "couples": [
+  [
+   "emily",
+   "alfred",
+   0,
+   2
+  ],
+  [
+   "john",
+   "mary",
+   0
+  ],
+  [
+   "flora",
+   "ralph",
+   15,
+   33
+  ],
+  [
+   "ralph",
+   "ursula",
+   33
+  ]
+ ],
+ "kids": [
+  [
+   "russell",
+   "kent",
+   32
+  ]
+ ]
+}

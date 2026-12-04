@@ -1,0 +1,7827 @@
+{
+ "id": "malazan",
+ "title": "Malazan Book of the Fallen",
+ "type": "book",
+ "background": "assets/bg/malazan.webp",
+ "parts": [
+  {
+   "n": "Gardens of the Moon",
+   "short": "Gardens of the Moon",
+   "chapters": 26
+  },
+  {
+   "n": "Deadhouse Gates",
+   "short": "Deadhouse Gates",
+   "chapters": 26
+  },
+  {
+   "n": "Memories of Ice",
+   "short": "Memories of Ice",
+   "chapters": 27
+  },
+  {
+   "n": "House of Chains",
+   "short": "House of Chains",
+   "chapters": 28
+  },
+  {
+   "n": "Midnight Tides",
+   "short": "Midnight Tides",
+   "chapters": 27
+  },
+  {
+   "n": "The Bonehunters",
+   "short": "The Bonehunters",
+   "chapters": 26
+  },
+  {
+   "n": "Reaper’s Gale",
+   "short": "Reaper’s Gale",
+   "chapters": 26
+  },
+  {
+   "n": "Toll the Hounds",
+   "short": "Toll the Hounds",
+   "chapters": 26
+  },
+  {
+   "n": "Dust of Dreams",
+   "short": "Dust of Dreams",
+   "chapters": 25
+  },
+  {
+   "n": "The Crippled God",
+   "short": "The Crippled God",
+   "chapters": 26
+  }
+ ],
+ "unit": "Chapter",
+ "partLabel": "Book",
+ "matcher": {
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "sizeMB": 23,
+  "language": "English"
+ },
+ "steps": [
+  {
+   "ch": 1000,
+   "title": "Prologue",
+   "text": "Ganoes Paran watches Malaz City’s Mouse Quarter burn from Mock’s Hold. He meets a veteran commander and hears Surly assert her authority over the empire’s use of sorcery.",
+   "kw": [
+    "Ganoes Paran",
+    "Surly",
+    "Mock’s Hold",
+    "Malaz City",
+    "Mouse Quarter",
+    "Sorcery"
+   ]
+  },
+  {
+   "ch": 1001,
+   "title": "Chapter 1",
+   "text": "A fishergirl on the Itko Kan coast falls into the hands of Cotillion and Ammanas. After a massacre near the coast, Adjunct Lorn recruits Paran to help investigate the violence and the missing survivors.",
+   "kw": [
+    "Fishergirl",
+    "Cotillion",
+    "Ammanas",
+    "Itko Kan",
+    "Lorn",
+    "Ganoes Paran"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "Chapter 2",
+   "text": "At Pale, Tattersail looks back on the attack on Moon’s Spawn that killed several of her fellow mages. Quick Ben and Kalam bring her a puppet containing Hairlock, whose survival gives them a way to investigate what happened.",
+   "kw": [
+    "Tattersail",
+    "Hairlock",
+    "Quick Ben",
+    "Kalam",
+    "Tayschrenn",
+    "Moon’s Spawn",
+    "Pale"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "Chapter 3",
+   "text": "Paran is assigned to Whiskeyjack’s Bridgeburners with secret orders concerning Sorry. His arrival in Pale takes a violent turn when he is attacked in an alley.",
+   "kw": [
+    "Ganoes Paran",
+    "Whiskeyjack",
+    "Sorry",
+    "Bridgeburners",
+    "Pale",
+    "Ambush"
+   ]
+  },
+  {
+   "ch": 1004,
+   "title": "Chapter 4",
+   "text": "Oponn intervenes as Paran passes through the gate of death and sends him back to the world of the living. When a Hound of Shadow attacks, Paran’s sword wounds the creature.",
+   "kw": [
+    "Ganoes Paran",
+    "Oponn",
+    "Tattersail",
+    "Gear",
+    "Hounds of Shadow",
+    "Sword"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "Chapter 5",
+   "text": "Kruppe dreams of leaving Darujhistan but decides to return and face what is coming. On the rooftops, Crokus becomes caught in a fight between assassins and escapes with the aid of a strangely timely coin.",
+   "kw": [
+    "Kruppe",
+    "Crokus",
+    "Darujhistan",
+    "Assassins",
+    "Coin",
+    "Phoenix Inn"
+   ]
+  },
+  {
+   "ch": 1006,
+   "title": "Chapter 6",
+   "text": "Circle Breaker reports on Turban Orr’s plans as Darujhistan debates neutrality. Baruk receives Crone and meets Anomander Rake, whose position after Pale’s fall matters to the city’s chances.",
+   "kw": [
+    "Circle Breaker",
+    "Turban Orr",
+    "Baruk",
+    "Crone",
+    "Anomander Rake",
+    "Darujhistan"
+   ]
+  },
+  {
+   "ch": 1007,
+   "title": "Chapter 7",
+   "text": "Kruppe meets K’rul in a dream and hears a warning about the powers moving toward Darujhistan. As Murillio arranges invitations for a scheme, Baruk learns that Oponn’s coin has found a bearer.",
+   "kw": [
+    "Kruppe",
+    "K’rul",
+    "Murillio",
+    "Baruk",
+    "Oponn",
+    "Coin"
+   ]
+  },
+  {
+   "ch": 1008,
+   "title": "Chapter 8",
+   "text": "Whiskeyjack gives his squad a covert route into Darujhistan. Quick Ben questions Hairlock about the attack on Tattersail and finds the puppet harder to control than before.",
+   "kw": [
+    "Whiskeyjack",
+    "Quick Ben",
+    "Hairlock",
+    "Tattersail",
+    "Darujhistan",
+    "Lake Azur"
+   ]
+  },
+  {
+   "ch": 1009,
+   "title": "Chapter 9",
+   "text": "Toc finds Lorn under attack, and the intervention of a T’lan Imass allows him to bring her to Pale. There, Lorn’s past complicates her encounter with Tattersail before she leaves with Tool.",
+   "kw": [
+    "Toc",
+    "Lorn",
+    "Tool",
+    "Tattersail",
+    "Pale",
+    "Barghast"
+   ]
+  },
+  {
+   "ch": 1010,
+   "title": "Chapter 10",
+   "text": "Paran sets out to warn Whiskeyjack about the danger that may be coming for his squad. Tattersail confronts Bellurdan on the plain, and their meeting ends in fire after he reveals part of the plan involving a Jaghut Tyrant.",
+   "kw": [
+    "Ganoes Paran",
+    "Whiskeyjack",
+    "Tattersail",
+    "Bellurdan",
+    "Rhivi Plain",
+    "Jaghut Tyrant"
+   ]
+  },
+  {
+   "ch": 1011,
+   "title": "Chapter 11",
+   "text": "In Kruppe’s dream, Tattersail’s soul is part of a rite that brings a child into the world. Meanwhile, Whiskeyjack’s squad prepares to sabotage Darujhistan, and Sorry continues moving through the city on business of her own.",
+   "kw": [
+    "Kruppe",
+    "Tattersail",
+    "Pran Chole",
+    "Whiskeyjack",
+    "Sorry",
+    "Darujhistan"
+   ]
+  },
+  {
+   "ch": 1012,
+   "title": "Chapter 12",
+   "text": "Baruk and Kruppe consider why powerful factions are converging on the Gadrobi Hills. Quick Ben bargains with Shadowthrone, while Crokus sets out to return the jewels he stole.",
+   "kw": [
+    "Baruk",
+    "Kruppe",
+    "Quick Ben",
+    "Shadowthrone",
+    "Crokus",
+    "Gadrobi Hills"
+   ]
+  },
+  {
+   "ch": 1013,
+   "title": "Chapter 13",
+   "text": "Kalam and Quick Ben try to make contact with the Assassins’ Guild, but a fight with the Tiste Andii interrupts them. Elsewhere, Crokus returns Challice’s jewels and is warned away from the city’s dangerous affairs.",
+   "kw": [
+    "Kalam",
+    "Quick Ben",
+    "Tiste Andii",
+    "Crokus",
+    "Challice",
+    "Assassins’ Guild"
+   ]
+  },
+  {
+   "ch": 1014,
+   "title": "Chapter 14",
+   "text": "Lorn and Tool approach the Jaghut barrow, and Tool explains the danger of counting on Rake and his sword. Kruppe and his companions travel into the hills while Paran and Toc follow a trail of dead ravens.",
+   "kw": [
+    "Lorn",
+    "Tool",
+    "Anomander Rake",
+    "Dragnipur",
+    "Kruppe",
+    "Gadrobi Hills"
+   ]
+  },
+  {
+   "ch": 1015,
+   "title": "Chapter 15",
+   "text": "Hairlock attacks Toc, and Quick Ben turns against the puppet as the Hounds close in. Rake kills two Hounds and forces Shadowthrone to recall Cotillion from Sorry, while Paran enters Dragnipur and helps the Hounds escape.",
+   "kw": [
+    "Hairlock",
+    "Toc",
+    "Quick Ben",
+    "Anomander Rake",
+    "Shadowthrone",
+    "Sorry",
+    "Dragnipur"
+   ]
+  },
+  {
+   "ch": 1016,
+   "title": "Chapter 16",
+   "text": "Lorn and Tool enter the Jaghut barrow and argue over whether they should carry out their mission. On the road, Crokus gives the girl freed from Cotillion a new name, Apsalar.",
+   "kw": [
+    "Lorn",
+    "Tool",
+    "Jaghut barrow",
+    "Crokus",
+    "Apsalar",
+    "Cotillion"
+   ]
+  },
+  {
+   "ch": 1017,
+   "title": "Chapter 17",
+   "text": "Rallick learns that Lady Simtal has hired Ocelot to kill Coll and sets out to stop him. Rake warns Baruk about the Tyrant, while Crokus and Apsalar are forced into hiding on their return to the city.",
+   "kw": [
+    "Rallick",
+    "Lady Simtal",
+    "Ocelot",
+    "Coll",
+    "Anomander Rake",
+    "Baruk",
+    "Darujhistan"
+   ]
+  },
+  {
+   "ch": 1018,
+   "title": "Chapter 18",
+   "text": "Paran brings Coll to the Phoenix Inn, where Mallet treats him, and learns more about Dujek’s plans. Rallick kills Ocelot, while Lorn takes the Finnest from the barrow.",
+   "kw": [
+    "Ganoes Paran",
+    "Coll",
+    "Mallet",
+    "Dujek",
+    "Rallick",
+    "Lorn",
+    "Finnest"
+   ]
+  },
+  {
+   "ch": 1019,
+   "title": "Chapter 19",
+   "text": "Crokus and Apsalar find a murdered assassin as they explore an abandoned tower. Elsewhere, Paran begins to understand why the Bridgeburners want to secure Darujhistan against a threat beyond the Empire.",
+   "kw": [
+    "Crokus",
+    "Apsalar",
+    "Ganoes Paran",
+    "Bridgeburners",
+    "Pannion Seer",
+    "Darujhistan"
+   ]
+  },
+  {
+   "ch": 1020,
+   "title": "Chapter 20",
+   "text": "The city prepares for Lady Simtal’s fête as Lorn reasserts command over the Bridgeburners. The awakened Tyrant Raest emerges from the barrow and encounters dragons on his way toward Darujhistan.",
+   "kw": [
+    "Lorn",
+    "Whiskeyjack",
+    "Raest",
+    "Jaghut Tyrant",
+    "Dragons",
+    "Fête"
+   ]
+  },
+  {
+   "ch": 1021,
+   "title": "Chapter 21",
+   "text": "At the fête, Rallick kills Turban Orr in a duel and Murillio confronts Lady Simtal. Circle Breaker is released from service as Lorn searches the crowd for the Coin Bearer.",
+   "kw": [
+    "Rallick",
+    "Turban Orr",
+    "Murillio",
+    "Lady Simtal",
+    "Circle Breaker",
+    "Lorn",
+    "Fête"
+   ]
+  },
+  {
+   "ch": 1022,
+   "title": "Chapter 22",
+   "text": "Raest possesses Mammot and attacks during the fête. Paran helps the growing Azath take the Finnest, while Kalam realizes what the squad’s mines could do to Darujhistan’s gas supply.",
+   "kw": [
+    "Raest",
+    "Mammot",
+    "Ganoes Paran",
+    "Azath",
+    "Finnest",
+    "Kalam",
+    "Fête"
+   ]
+  },
+  {
+   "ch": 1023,
+   "title": "Chapter 23",
+   "text": "Lorn’s search for the Coin Bearer ends in her death, and Paran refuses to let Oponn decide what he does with her sword. Over the city, Rake takes dragon form to face the Galayn Lord.",
+   "kw": [
+    "Lorn",
+    "Ganoes Paran",
+    "Oponn",
+    "Anomander Rake",
+    "Galayn Lord",
+    "Darujhistan"
+   ]
+  },
+  {
+   "ch": 1024,
+   "title": "Chapter 24",
+   "text": "Crokus helps Baruk survive Vorcan’s attack as Rake defeats the Galayn Lord. Rallick and Vorcan take refuge in the new Azath, while Dujek’s soldiers learn that the Empire has outlawed them.",
+   "kw": [
+    "Crokus",
+    "Baruk",
+    "Vorcan",
+    "Rallick",
+    "Azath",
+    "Dujek",
+    "Anomander Rake"
+   ]
+  },
+  {
+   "ch": 1025,
+   "title": "Epilogue",
+   "text": "After the fighting, Mallet tends Whiskeyjack and Paran senses that Tattersail is still present in some form. Kalam, Crokus and Apsalar leave Darujhistan by ship as the others prepare for another campaign.",
+   "kw": [
+    "Whiskeyjack",
+    "Mallet",
+    "Ganoes Paran",
+    "Tattersail",
+    "Kalam",
+    "Crokus",
+    "Apsalar"
+   ]
+  },
+  {
+   "ch": 2000,
+   "title": "Prologue",
+   "text": "Felisin Paran is swept up in the purge of the nobility. Chained beside Heboric and Baudin, she is driven through a hostile crowd toward the prison ships.",
+   "kw": [
+    "Felisin",
+    "Heboric",
+    "Baudin",
+    "purge",
+    "prison ships"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "Chapter 1",
+   "text": "Mappo and Icarium encounter the shapeshifter Ryllandaras on the trail of a demon. Coltaine arrives at Hissar, while Fiddler and his companions reach Seven Cities.",
+   "kw": [
+    "Mappo",
+    "Icarium",
+    "Ryllandaras",
+    "Coltaine",
+    "Hissar",
+    "Fiddler"
+   ]
+  },
+  {
+   "ch": 2002,
+   "title": "Chapter 2",
+   "text": "Duiker witnesses a vision of Dryjhna and learns that Coltaine intends to hold Hissar. Fiddler and Kalam acquire the Book of Dryjhna, while Mappo and Icarium meet Iskaral Pust.",
+   "kw": [
+    "Duiker",
+    "Dryjhna",
+    "Coltaine",
+    "Hissar",
+    "Book of Dryjhna",
+    "Iskaral Pust"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "Chapter 3",
+   "text": "At Skullcup, Felisin comes to depend on Beneth for protection as Sawark singles out Heboric. Duiker and Kulp watch the Wickans prepare for unrest.",
+   "kw": [
+    "Skullcup",
+    "Felisin",
+    "Beneth",
+    "Sawark",
+    "Heboric",
+    "Kulp"
+   ]
+  },
+  {
+   "ch": 2004,
+   "title": "Chapter 4",
+   "text": "Heboric finds Felisin after Beneth beats her. Sormo's ritual draws dangerous shapeshifters, and Kalam consults a reading of the Deck.",
+   "kw": [
+    "Felisin",
+    "Heboric",
+    "Beneth",
+    "Sormo",
+    "shapeshifters",
+    "Deck of Dragons"
+   ]
+  },
+  {
+   "ch": 2005,
+   "title": "Chapter 5",
+   "text": "Fiddler's group escapes a massacre while Kalam gives Sha’ik the Book of Dryjhna. Red Blades kill the prophetess, and Fiddler connects the rulers of Shadow to Kellanved and Dancer.",
+   "kw": [
+    "Fiddler",
+    "Kalam",
+    "Sha’ik",
+    "Book of Dryjhna",
+    "Red Blades",
+    "Shadow"
+   ]
+  },
+  {
+   "ch": 2006,
+   "title": "Chapter 6",
+   "text": "The revolt reaches Skullcup, driving Felisin, Heboric and Baudin toward Sinker Lake. Hissar falls, and Duiker and Kulp encounter Gesler's marines.",
+   "kw": [
+    "Skullcup",
+    "Sinker Lake",
+    "Hissar",
+    "Duiker",
+    "Kulp",
+    "Gesler"
+   ]
+  },
+  {
+   "ch": 2007,
+   "title": "Chapter 7",
+   "text": "Duiker studies the aftermath of a battle at Vin’til Basin. In the desert Heboric touches a giant jade hand, and Fener is pulled into the mortal realm.",
+   "kw": [
+    "Duiker",
+    "Vin’til Basin",
+    "Heboric",
+    "jade hand",
+    "Fener"
+   ]
+  },
+  {
+   "ch": 2008,
+   "title": "Chapter 8",
+   "text": "Coltaine's Wickans spring an ambush, and Duiker reaches an abandoned oasis. Kulp and Gesler take Felisin's party aboard the Silanda and discover a hold full of severed heads.",
+   "kw": [
+    "Coltaine",
+    "Wickans",
+    "Duiker",
+    "Silanda",
+    "Kulp",
+    "Gesler"
+   ]
+  },
+  {
+   "ch": 2009,
+   "title": "Chapter 9",
+   "text": "Kalam comes upon murdered refugees and helps Keneb's family escape. Near the Silanda, a T’lan Imass gives himself up to close a tear between realms.",
+   "kw": [
+    "Kalam",
+    "Keneb",
+    "refugees",
+    "Silanda",
+    "T’lan Imass",
+    "warren"
+   ]
+  },
+  {
+   "ch": 2010,
+   "title": "Chapter 10",
+   "text": "Duiker rejoins the column during fighting at the Sekala. A hidden causeway and the sappers' defenses help the refugees get across as the Semk god is destroyed.",
+   "kw": [
+    "Duiker",
+    "Sekala",
+    "causeway",
+    "sappers",
+    "Semk",
+    "refugees"
+   ]
+  },
+  {
+   "ch": 2011,
+   "title": "Chapter 11",
+   "text": "Kulp follows a dragon through a warren, and the survivors emerge from the fire in Raraku. Baudin reveals that Tavore sent him to protect Felisin, who sends him away.",
+   "kw": [
+    "Kulp",
+    "dragon",
+    "Raraku",
+    "Baudin",
+    "Tavore",
+    "Felisin"
+   ]
+  },
+  {
+   "ch": 2012,
+   "title": "Chapter 12",
+   "text": "Constant attacks wear down Coltaine's column as Duiker accompanies Lull on a raid. Felisin and her companions discover the remains of a drowned city in the desert.",
+   "kw": [
+    "Coltaine",
+    "Duiker",
+    "Lull",
+    "refugees",
+    "Felisin",
+    "drowned city"
+   ]
+  },
+  {
+   "ch": 2013,
+   "title": "Chapter 13",
+   "text": "Coltaine gets the column across the P’atha despite another attack. Kalam escorts his traveling companions to Aren and makes contact aboard the Ragstopper.",
+   "kw": [
+    "Coltaine",
+    "P’atha",
+    "Kalam",
+    "Aren",
+    "Ragstopper",
+    "Minala"
+   ]
+  },
+  {
+   "ch": 2014,
+   "title": "Chapter 14",
+   "text": "A swarm kills Kulp, and Baudin dies helping Felisin and Heboric escape. Felisin reaches the Whirlwind camp, where the prophetess's followers recognize her as Sha’ik's successor.",
+   "kw": [
+    "Kulp",
+    "Baudin",
+    "Felisin",
+    "Heboric",
+    "Whirlwind",
+    "Sha’ik"
+   ]
+  },
+  {
+   "ch": 2015,
+   "title": "Chapter 15",
+   "text": "Salk Elan claims credit for arranging Kalam's passage, and Coltaine's column approaches the Vathar. Felisin accepts the role of Sha’ik as Fiddler's party nears the Azath called Tremorlor.",
+   "kw": [
+    "Salk Elan",
+    "Kalam",
+    "Coltaine",
+    "Vathar",
+    "Felisin",
+    "Tremorlor"
+   ]
+  },
+  {
+   "ch": 2016,
+   "title": "Chapter 16",
+   "text": "Rebel forces slaughter refugees at the Vathar crossing. Sormo dies and butterflies gather around him, while Coltaine refuses the enemy's offer.",
+   "kw": [
+    "Vathar",
+    "refugees",
+    "Sormo",
+    "butterflies",
+    "Coltaine"
+   ]
+  },
+  {
+   "ch": 2017,
+   "title": "Chapter 17",
+   "text": "A creature threatens the Ragstopper, forcing Kalam and Salk Elan to work together. The encounter exposes the treasurer's involvement.",
+   "kw": [
+    "Ragstopper",
+    "Kalam",
+    "Salk Elan",
+    "treasurer",
+    "summoning"
+   ]
+  },
+  {
+   "ch": 2018,
+   "title": "Chapter 18",
+   "text": "Mappo incapacitates Icarium before his anger can overtake him. Fiddler turns a conch against Gryllen, and the survivors reach the Azath.",
+   "kw": [
+    "Mappo",
+    "Icarium",
+    "Fiddler",
+    "conch",
+    "Gryllen",
+    "Tremorlor"
+   ]
+  },
+  {
+   "ch": 2019,
+   "title": "Chapter 19",
+   "text": "Supplies arrive by Trygalle caravan on Dujek's orders. The Khundryl intervene during the fighting at Sanimon and give Coltaine's column a chance to keep moving.",
+   "kw": [
+    "Trygalle Trade Guild",
+    "Dujek",
+    "Khundryl",
+    "Sanimon",
+    "Coltaine"
+   ]
+  },
+  {
+   "ch": 2020,
+   "title": "Chapter 20",
+   "text": "Salk Elan reveals himself as Pearl and casts Kalam overboard, while Moby defends Tremorlor. With Aren close, Coltaine sends Duiker ahead with the refugees.",
+   "kw": [
+    "Pearl",
+    "Kalam",
+    "Moby",
+    "Tremorlor",
+    "Aren",
+    "Duiker"
+   ]
+  },
+  {
+   "ch": 2021,
+   "title": "Chapter 21",
+   "text": "From Aren, the defenders watch Korbolo Dom display the dying Coltaine on a cross. Squint ends his suffering with an arrow, while Sha’ik discovers the Whirlwind is itself a warren.",
+   "kw": [
+    "Aren",
+    "Korbolo Dom",
+    "Coltaine",
+    "Squint",
+    "Sha’ik",
+    "Whirlwind"
+   ]
+  },
+  {
+   "ch": 2022,
+   "title": "Chapter 22",
+   "text": "Kalam fights his way through the Claw in Malaz City, while Mappo and Icarium part from the others inside Tremorlor. Pormqual surrenders his army, and Duiker is crucified.",
+   "kw": [
+    "Kalam",
+    "Claw",
+    "Malaz City",
+    "Tremorlor",
+    "Pormqual",
+    "Duiker"
+   ]
+  },
+  {
+   "ch": 2023,
+   "title": "Chapter 23",
+   "text": "Laseen tells Kalam that Dujek's outlawry was arranged to give him room to act. Kalam abandons the assassination, and Fiddler chooses to return to the army after the company reunites.",
+   "kw": [
+    "Laseen",
+    "Kalam",
+    "Dujek",
+    "Fiddler",
+    "Shadowthrone",
+    "Malaz City"
+   ]
+  },
+  {
+   "ch": 2024,
+   "title": "Chapter 24",
+   "text": "Sha’ik withdraws to Raraku with Felisin Younger, and Tavore arrives in Seven Cities. Mappo and Icarium come upon the devastation left by the fighting.",
+   "kw": [
+    "Sha’ik",
+    "Felisin Younger",
+    "Raraku",
+    "Tavore",
+    "Mappo",
+    "Icarium"
+   ]
+  },
+  {
+   "ch": 2025,
+   "title": "Epilogue",
+   "text": "Crows descend on a pregnant Wickan widow. The child moves as the birds settle around her.",
+   "kw": [
+    "crows",
+    "Wickans",
+    "widow",
+    "child",
+    "rebirth"
+   ]
+  },
+  {
+   "ch": 3000,
+   "title": "Prologue",
+   "text": "At Morn, Kilava's attempt to save two Jaghut children dislodges whatever was trapped inside a wounded gate. In a later age, three Elder Gods discover that Kallor has destroyed his own empire and lay curses on him.",
+   "kw": [
+    "Kilava",
+    "Morn",
+    "Jaghut",
+    "Rent",
+    "Kallor",
+    "Jacuruku"
+   ]
+  },
+  {
+   "ch": 3001,
+   "title": "Chapter 1",
+   "text": "Gruntle and his fellow guards wait at a ruined bridge with their employer Keruli. Toc wakes at Morn and joins Tool and Lady Envy on a journey toward the Pannion Domin.",
+   "kw": [
+    "Gruntle",
+    "Keruli",
+    "Toc",
+    "Morn",
+    "Tool",
+    "Lady Envy"
+   ]
+  },
+  {
+   "ch": 3002,
+   "title": "Chapter 2",
+   "text": "Picker acquires ivory torcs that will not come off her arm. Quick Ben follows the trader to the Crippled God and learns that Burn is being poisoned.",
+   "kw": [
+    "Picker",
+    "torcs",
+    "Munug",
+    "Quick Ben",
+    "Crippled God",
+    "Burn"
+   ]
+  },
+  {
+   "ch": 3003,
+   "title": "Chapter 3",
+   "text": "Dujek and Brood agree to march against the Pannion Domin. The Mhybe watches Silverfox age unnaturally fast, and Whiskeyjack intervenes when Kallor seizes the girl.",
+   "kw": [
+    "Dujek",
+    "Brood",
+    "Capustan",
+    "Mhybe",
+    "Silverfox",
+    "Whiskeyjack"
+   ]
+  },
+  {
+   "ch": 3004,
+   "title": "Chapter 4",
+   "text": "Buke takes work with the necromancers to watch Korbal Broach. Dujek brings Paran news of his sisters, and Silverfox tells Paran that he is Master of the Deck.",
+   "kw": [
+    "Buke",
+    "Korbal Broach",
+    "Dujek",
+    "Paran",
+    "Tavore",
+    "Deck of Dragons"
+   ]
+  },
+  {
+   "ch": 3005,
+   "title": "Chapter 5",
+   "text": "Tool and one of the Seguleh duel as Toc learns more about their journey. Paran is drawn to the Finnest House and sees Burn's affliction before the allied armies begin their march.",
+   "kw": [
+    "Tool",
+    "Seguleh",
+    "Toc",
+    "Paran",
+    "Finnest House",
+    "Burn"
+   ]
+  },
+  {
+   "ch": 3006,
+   "title": "Chapter 6",
+   "text": "Three Barghast siblings join the caravan guards on the road from Saltoan. The party comes upon a wreck, and Harllo steps between Gruntle and one of the creatures that attack that night.",
+   "kw": [
+    "Saltoan",
+    "Gruntle",
+    "Harllo",
+    "Hetan",
+    "Barghast",
+    "K’ell Hunters"
+   ]
+  },
+  {
+   "ch": 3007,
+   "title": "Chapter 7",
+   "text": "Itkovian's patrol suffers heavy losses before the T’lan Imass intervene. Toc shares Treach's dying moments, and K’rul tells Lady Envy what the warrens are made of.",
+   "kw": [
+    "Itkovian",
+    "T’lan Imass",
+    "Toc",
+    "Treach",
+    "K’rul",
+    "warrens"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "Chapter 8",
+   "text": "Whiskeyjack tells Rake how Quick Ben came to carry the souls of fellow mages. As the Bridgeburners reach Barghast territory, Quick Ben frees Talamandas in a poisoned warren.",
+   "kw": [
+    "Whiskeyjack",
+    "Rake",
+    "Quick Ben",
+    "Bridgeburners",
+    "Barghast",
+    "Talamandas"
+   ]
+  },
+  {
+   "ch": 3009,
+   "title": "Chapter 9",
+   "text": "Lady Envy's party crosses into the Domin and destroys a border temple. At Bastion they encounter Anaster's starving followers, and Toc slips into their ranks.",
+   "kw": [
+    "Lady Envy",
+    "Bastion",
+    "Anaster",
+    "Tenescowri",
+    "Toc",
+    "Pannion Domin"
+   ]
+  },
+  {
+   "ch": 3010,
+   "title": "Chapter 10",
+   "text": "The Pannion army surrounds Capustan as Gruntle comes out of his grief-stricken drinking. Hetan and Cafal demand the return of Barghast ancestors whose canoes lie under the Thrall.",
+   "kw": [
+    "Capustan",
+    "Gruntle",
+    "Hetan",
+    "Cafal",
+    "Thrall",
+    "canoes"
+   ]
+  },
+  {
+   "ch": 3011,
+   "title": "Chapter 11",
+   "text": "Trotts wins a duel for leadership but needs Mallet and the Barghast spirits to save him. The spirits tell the clans that their gods are imprisoned inside Capustan.",
+   "kw": [
+    "Trotts",
+    "Mallet",
+    "Barghast",
+    "spirits",
+    "Humbrall Taur",
+    "Capustan"
+   ]
+  },
+  {
+   "ch": 3012,
+   "title": "Chapter 12",
+   "text": "Toc refuses to eat human flesh during his march with the Tenescowri. The Seer recognizes the god within him and delivers him to the Matron.",
+   "kw": [
+    "Toc",
+    "Tenescowri",
+    "Anaster",
+    "Outlook",
+    "Pannion Seer",
+    "Matron"
+   ]
+  },
+  {
+   "ch": 3013,
+   "title": "Chapter 13",
+   "text": "A Trygalle caravan emerges from a warren on a river of blood. Kallor makes a bargain with Gethol, and Whiskeyjack and Korlat become lovers.",
+   "kw": [
+    "Trygalle Trade Guild",
+    "warren",
+    "Kallor",
+    "Gethol",
+    "Whiskeyjack",
+    "Korlat"
+   ]
+  },
+  {
+   "ch": 3014,
+   "title": "Chapter 14",
+   "text": "Itkovian directs the defense as the Pannions attack Capustan. Gruntle rallies a militia in the streets, while Keruli warns the Mask Council about a traitor.",
+   "kw": [
+    "Itkovian",
+    "Capustan",
+    "Gruntle",
+    "militia",
+    "Keruli",
+    "Mask Council"
+   ]
+  },
+  {
+   "ch": 3015,
+   "title": "Chapter 15",
+   "text": "Silverfox reveals that undead wolves travel with her and warns of a living Matron behind the Domin. Brood loses his temper and strikes the ground hard enough to raise mountains.",
+   "kw": [
+    "Silverfox",
+    "T’lan Ay",
+    "Matron",
+    "Brood",
+    "hammer",
+    "Catlin"
+   ]
+  },
+  {
+   "ch": 3016,
+   "title": "Chapter 16",
+   "text": "The Tenescowri enter Capustan and fight the city's defenders building by building. Brukhalian dies in an ambush at the Thrall, and Itkovian leads survivors back into the palace.",
+   "kw": [
+    "Tenescowri",
+    "Capustan",
+    "Brukhalian",
+    "Thrall",
+    "Itkovian",
+    "Gruntle"
+   ]
+  },
+  {
+   "ch": 3017,
+   "title": "Chapter 17",
+   "text": "Barghast warriors and Bridgeburners reach Capustan as the Seer escapes from Outlook with Toc. Itkovian punishes Rath’Fener and takes on the pain of the city's dead.",
+   "kw": [
+    "Barghast",
+    "Bridgeburners",
+    "Capustan",
+    "Toc",
+    "Itkovian",
+    "Rath’Fener"
+   ]
+  },
+  {
+   "ch": 3018,
+   "title": "Chapter 18",
+   "text": "Quick Ben uses Talamandas to protect himself in the poisoned warrens. Rake restrains Kallor after the allies defeat the retreating army, and the remaining Grey Swords take new vows.",
+   "kw": [
+    "Quick Ben",
+    "Talamandas",
+    "Rake",
+    "Kallor",
+    "Grey Swords",
+    "Beast Thrones"
+   ]
+  },
+  {
+   "ch": 3019,
+   "title": "Chapter 19",
+   "text": "Silverfox refuses to release the T’lan Imass from their vows at the Gathering. Rake captures Anaster, and Whiskeyjack intervenes in the fate of the Women of the Dead Seed.",
+   "kw": [
+    "Silverfox",
+    "Gathering",
+    "T’lan Imass",
+    "Rake",
+    "Anaster",
+    "Whiskeyjack"
+   ]
+  },
+  {
+   "ch": 3020,
+   "title": "Chapter 20",
+   "text": "The armies agree to take separate roads toward Maurik, and Kallor identifies Keruli as K’rul. Lady Envy meets a T’lan Imass who brings troubling news from Assail.",
+   "kw": [
+    "Maurik",
+    "Kallor",
+    "Keruli",
+    "K’rul",
+    "Lady Envy",
+    "Assail"
+   ]
+  },
+  {
+   "ch": 3021,
+   "title": "Chapter 21",
+   "text": "Coll and Murillio leave with the Mhybe but run into Korbal Broach. Dujek describes the Empire's wider plans, while Paran promotes Picker to lieutenant.",
+   "kw": [
+    "Coll",
+    "Murillio",
+    "Mhybe",
+    "Korbal Broach",
+    "Dujek",
+    "Picker"
+   ]
+  },
+  {
+   "ch": 3022,
+   "title": "Chapter 22",
+   "text": "The Seer lays an ambush for the approaching armies at Coral. Brood finds Lest deserted and burned, and the Grey Swords leave Anaster emptied of his old identity.",
+   "kw": [
+    "Coral",
+    "Pannion Seer",
+    "Brood",
+    "Lest",
+    "Grey Swords",
+    "Anaster"
+   ]
+  },
+  {
+   "ch": 3023,
+   "title": "Chapter 23",
+   "text": "Paran enters Dragnipur and hears Draconus call for the sword's destruction. Dujek moves troops by air toward Coral, where the Bridgeburners attack the outer defenses.",
+   "kw": [
+    "Paran",
+    "Dragnipur",
+    "Draconus",
+    "Dujek",
+    "Coral",
+    "Bridgeburners"
+   ]
+  },
+  {
+   "ch": 3024,
+   "title": "Chapter 24",
+   "text": "The Malazans breach Coral while Silverfox appears with the T’lan Imass. Kallor turns on her and kills Whiskeyjack when he intervenes, before Tayschrenn drives Kallor away.",
+   "kw": [
+    "Coral",
+    "Silverfox",
+    "Kallor",
+    "Whiskeyjack",
+    "Tayschrenn",
+    "Itkovian"
+   ]
+  },
+  {
+   "ch": 3025,
+   "title": "Chapter 25",
+   "text": "Itkovian takes on the grief of the T’lan Imass and dies. Moon's Spawn rises from the bay to halt the Matron, while Toc dies and returns in Anaster's body and the Seer is taken to Burn.",
+   "kw": [
+    "Itkovian",
+    "Moon’s Spawn",
+    "Matron",
+    "Toc",
+    "Anaster",
+    "Pannion Seer",
+    "Burn"
+   ]
+  },
+  {
+   "ch": 3026,
+   "title": "Epilogue",
+   "text": "Paran settles in at the Finnest House while surviving Bridgeburners gather at their new bar. Duiker, restored to life, starts telling the story of the Chain of Dogs.",
+   "kw": [
+    "Paran",
+    "Finnest House",
+    "Bridgeburners",
+    "K’rul’s Bar",
+    "Duiker",
+    "Chain of Dogs"
+   ]
+  },
+  {
+   "ch": 4000,
+   "title": "Prologue",
+   "text": "Trull Sengar's brothers strip him of his standing and chain him to a wall above a drowned realm. They leave him there after he challenges the direction one of them is taking their people.",
+   "kw": [
+    "Trull Sengar",
+    "Shorning",
+    "Nascent",
+    "chains",
+    "Tiste Edur"
+   ]
+  },
+  {
+   "ch": 4001,
+   "title": "Chapter 1",
+   "text": "Karsa sets out for Silver Lake with Bairoth and Delum despite his father's warning about the Seven. The expedition begins with an attack on fellow Teblor in Rathyd territory.",
+   "kw": [
+    "Karsa",
+    "Bairoth",
+    "Delum",
+    "Seven Gods",
+    "Rathyd",
+    "Havok"
+   ]
+  },
+  {
+   "ch": 4002,
+   "title": "Chapter 2",
+   "text": "The warriors free a prisoner from under a stone slab and barely survive the encounter. The raid on Silver Lake ends with Bairoth and Delum dead and Karsa in chains, where he meets Torvald Nom.",
+   "kw": [
+    "Calm",
+    "Silver Lake",
+    "Karsa",
+    "Bairoth",
+    "Delum",
+    "Torvald Nom"
+   ]
+  },
+  {
+   "ch": 4003,
+   "title": "Chapter 3",
+   "text": "Karsa and Torvald survive the wreck of their prison ship and explore a drowned realm. Karsa fights the crew of a black ship, and the two prisoners eventually set out for Ehrlitan.",
+   "kw": [
+    "Karsa",
+    "Torvald Nom",
+    "Nascent",
+    "Tiste Edur",
+    "black ship",
+    "Ehrlitan"
+   ]
+  },
+  {
+   "ch": 4004,
+   "title": "Chapter 4",
+   "text": "Torvald helps free Karsa from a cell in Ehrlitan. Karsa evades his pursuers and follows a fellow prisoner named Leoman toward Sha’ik.",
+   "kw": [
+    "Ehrlitan",
+    "Karsa",
+    "Torvald Nom",
+    "Silgar",
+    "Leoman",
+    "Raraku"
+   ]
+  },
+  {
+   "ch": 4005,
+   "title": "Chapter 5",
+   "text": "Tavore organizes the Fourteenth Army and privately sends Pearl and Lostara to find Felisin. Gesler recognizes the newcomer Strings as Fiddler.",
+   "kw": [
+    "Tavore",
+    "Fourteenth Army",
+    "Pearl",
+    "Lostara Yil",
+    "Strings",
+    "Gesler"
+   ]
+  },
+  {
+   "ch": 4006,
+   "title": "Chapter 6",
+   "text": "Crokus calls himself Cutter and accepts a mission from Cotillion, who also recruits Kalam. In the drowned realm, Onrack breaks Trull's chains and the two discover giant hound statues.",
+   "kw": [
+    "Cutter",
+    "Apsalar",
+    "Cotillion",
+    "Kalam",
+    "Onrack",
+    "Trull"
+   ]
+  },
+  {
+   "ch": 4007,
+   "title": "Chapter 7",
+   "text": "Heboric hears that Bidithal has taken an interest in Felisin Younger and confronts him. News from the Pannion campaign reaches Sha’ik, who learns that Ganoes survived.",
+   "kw": [
+    "Heboric",
+    "Bidithal",
+    "Felisin Younger",
+    "Sha’ik",
+    "Ganoes Paran",
+    "Raraku"
+   ]
+  },
+  {
+   "ch": 4008,
+   "title": "Chapter 8",
+   "text": "A grim omen on the parade ground leaves the recruits rattled, so the soldiers take up finger bones as a common emblem. Pearl and Lostara question Gesler's squad and visit the Silanda.",
+   "kw": [
+    "Grub",
+    "finger bones",
+    "Fourteenth Army",
+    "Lostara Yil",
+    "Gesler",
+    "Silanda"
+   ]
+  },
+  {
+   "ch": 4009,
+   "title": "Chapter 9",
+   "text": "Kalam breaks a siege at B’ridys while Cutter learns that Edur are coming for the Throne of Shadow. Onrack breaks two giant statues and releases powerful hounds.",
+   "kw": [
+    "Kalam",
+    "B’ridys",
+    "Cutter",
+    "Drift Avalii",
+    "Onrack",
+    "Hounds of Darkness"
+   ]
+  },
+  {
+   "ch": 4010,
+   "title": "Chapter 10",
+   "text": "Sha’ik's council studies new cards while Karsa leaves camp to find a horse. The spirits of his fallen companions join him after he defies the Seven, and Korbolo discusses a plot against Sha’ik.",
+   "kw": [
+    "Deck of Dragons",
+    "Karsa",
+    "Bairoth",
+    "Delum",
+    "Korbolo Dom",
+    "Sha’ik"
+   ]
+  },
+  {
+   "ch": 4011,
+   "title": "Chapter 11",
+   "text": "The Fourteenth marches past the places where Coltaine fell and Pormqual's soldiers were executed. An imperial report gives Tavore false news about her brother and tells Fiddler what happened to the Bridgeburners.",
+   "kw": [
+    "Tavore",
+    "Coltaine",
+    "Topper",
+    "Fiddler",
+    "Ganoes Paran",
+    "Bridgeburners"
+   ]
+  },
+  {
+   "ch": 4012,
+   "title": "Chapter 12",
+   "text": "Andarist dies defending Drift Avalii and Traveller takes his sword. Iskaral Pust heals Kalam after a fight, while Pearl and Lostara discover an otataral dragon pinned in a hidden realm.",
+   "kw": [
+    "Andarist",
+    "Traveller",
+    "Drift Avalii",
+    "Kalam",
+    "Iskaral Pust",
+    "otataral dragon"
+   ]
+  },
+  {
+   "ch": 4013,
+   "title": "Chapter 13",
+   "text": "Bidithal attacks Felisin Younger and L’oric hides her in Karsa's glade. Heboric sees jade figures in a vision and wakes with his sight restored and the marks of Treach on him.",
+   "kw": [
+    "Bidithal",
+    "Felisin Younger",
+    "L’oric",
+    "Heboric",
+    "jade",
+    "Treach"
+   ]
+  },
+  {
+   "ch": 4014,
+   "title": "Chapter 14",
+   "text": "Karsa fights Icarium and later frees the imprisoned Jaghut Aramala. He takes a flint blade and accepts a title from the Seven on his own terms.",
+   "kw": [
+    "Karsa",
+    "Icarium",
+    "Mappo",
+    "Aramala",
+    "flint",
+    "Knight of Chains"
+   ]
+  },
+  {
+   "ch": 4015,
+   "title": "Chapter 15",
+   "text": "The Khundryl ride up to join the Fourteenth and Gall gives Temul a broken sword. The sappers clear the Vathar crossing and Tavore gets her first view of the Whirlwind Wall.",
+   "kw": [
+    "Khundryl",
+    "Gall",
+    "Temul",
+    "Vathar",
+    "sappers",
+    "Whirlwind Wall"
+   ]
+  },
+  {
+   "ch": 4016,
+   "title": "Chapter 16",
+   "text": "Kalam crosses the Whirlwind with help from Iskaral Pust while Cutter and Apsalar leave Drift Avalii. Pearl and Lostara find Kulp's and Baudin's remains, and Onrack tells Trull about a painting of Kilava.",
+   "kw": [
+    "Kalam",
+    "Drift Avalii",
+    "Pearl",
+    "Baudin",
+    "Onrack",
+    "Kilava"
+   ]
+  },
+  {
+   "ch": 4017,
+   "title": "Chapter 17",
+   "text": "Karsa finishes his sword and turns against the Seven when they press their new faith on him. After meeting Cynnigig and Phyrlis, he takes a Jhag stallion and names it Havok.",
+   "kw": [
+    "Karsa",
+    "Seven Gods",
+    "Siballe",
+    "Cynnigig",
+    "Phyrlis",
+    "Havok"
+   ]
+  },
+  {
+   "ch": 4018,
+   "title": "Chapter 18",
+   "text": "Inside Heboric's wards Felisin briefly escapes the goddess's influence and asks after the girl. Leoman defies orders and attacks the Fourteenth's supplies.",
+   "kw": [
+    "Felisin",
+    "Heboric",
+    "Whirlwind Goddess",
+    "Mathok",
+    "Leoman",
+    "supply wagons"
+   ]
+  },
+  {
+   "ch": 4019,
+   "title": "Chapter 19",
+   "text": "The marines lure Leoman's riders into an ambush among the barrows. Gamet is injured amid the fighting and Keneb takes on greater responsibility.",
+   "kw": [
+    "Leoman",
+    "marines",
+    "barrows",
+    "Khundryl",
+    "Gamet",
+    "Keneb"
+   ]
+  },
+  {
+   "ch": 4020,
+   "title": "Chapter 20",
+   "text": "Onrack and Trull agree to help stop the threat to the First Throne. Lostara shows Pearl the previous Sha’ik's body, and he realizes who has taken her place.",
+   "kw": [
+    "Onrack",
+    "Trull",
+    "First Throne",
+    "Lostara Yil",
+    "Pearl",
+    "Sha’ik"
+   ]
+  },
+  {
+   "ch": 4021,
+   "title": "Chapter 21",
+   "text": "Febryl opens a route for Korbolo's killers and reveals the nature of the Whirlwind Goddess. Osric rescues L’oric from a vision of Raraku, while Heboric takes in Scillara.",
+   "kw": [
+    "Febryl",
+    "Korbolo Dom",
+    "Whirlwind Goddess",
+    "L’oric",
+    "Osric",
+    "Scillara"
+   ]
+  },
+  {
+   "ch": 4022,
+   "title": "Chapter 22",
+   "text": "Bottle looks into the Whirlwind and sees a shadow moving inside it. The wall falls as Tavore faces it, and Gamet returns to his post.",
+   "kw": [
+    "Bottle",
+    "Whirlwind Wall",
+    "Tavore",
+    "otataral",
+    "Gamet",
+    "Grub"
+   ]
+  },
+  {
+   "ch": 4023,
+   "title": "Chapter 23",
+   "text": "Apsalar leaves Cutter, and Trull's party reaches the outer defenses of the First Throne. Lostara keeps Pearl from the oasis while Kalam spots an acorn in the petrified forest.",
+   "kw": [
+    "Apsalar",
+    "Cutter",
+    "Trull",
+    "First Throne",
+    "Lostara Yil",
+    "acorn"
+   ]
+  },
+  {
+   "ch": 4024,
+   "title": "Chapter 24",
+   "text": "A rite on the eve of battle rouses Raraku's dead and Bottle recognizes the Bridgeburners' song. Korbolo's assassins strike inside the rebel camp, and ghosts save Heboric.",
+   "kw": [
+    "Raraku",
+    "Bottle",
+    "Bridgeburners",
+    "Korbolo Dom",
+    "Heboric",
+    "ghost soldiers"
+   ]
+  },
+  {
+   "ch": 4025,
+   "title": "Chapter 25",
+   "text": "The dead ride against the Dogslayers as Kalam and Quick Ben move on Korbolo's conspirators. Karsa kills Bidithal and fights the two hounds, and Heboric leaves the camp with Felisin Younger.",
+   "kw": [
+    "Dogslayers",
+    "Kalam",
+    "Quick Ben",
+    "Bidithal",
+    "Karsa",
+    "Felisin Younger"
+   ]
+  },
+  {
+   "ch": 4026,
+   "title": "Chapter 26",
+   "text": "The goddess dies and Tavore kills the woman who meets her in the basin, unaware it is Felisin. Leoman scatters his forces and the sea returns to the oasis.",
+   "kw": [
+    "Tavore",
+    "Felisin",
+    "Whirlwind Goddess",
+    "Leoman",
+    "Y’Ghatan",
+    "Raraku"
+   ]
+  },
+  {
+   "ch": 4027,
+   "title": "Epilogue",
+   "text": "At the First Throne, Onrack learns that a woman from his mortal life has been destroyed. He waits with Trull and Minala, ready to hear how Trull came to be chained.",
+   "kw": [
+    "First Throne",
+    "Onrack",
+    "Trull",
+    "Minala",
+    "Monok Ochem"
+   ]
+  },
+  {
+   "ch": 5000,
+   "title": "Prologue",
+   "text": "After defeating a common enemy, Scabandari betrays Silchas Ruin and imprisons him in an Azath. Much later Withal survives his city's destruction and is ordered to forge a sword.",
+   "kw": [
+    "Scabandari",
+    "Silchas Ruin",
+    "Azath",
+    "Withal",
+    "Meckros",
+    "Crippled God"
+   ]
+  },
+  {
+   "ch": 5001,
+   "title": "Chapter 1",
+   "text": "Trull reports that Letherii ships are killing seals in Edur waters. Hannan Mosag forbids retaliation by raid, while Udinaas is wounded saving Feather Witch from a Wyval.",
+   "kw": [
+    "Trull",
+    "Hannan Mosag",
+    "Udinaas",
+    "Feather Witch",
+    "Wyval",
+    "seals"
+   ]
+  },
+  {
+   "ch": 5002,
+   "title": "Chapter 2",
+   "text": "Seren guides a caravan toward Edur territory with Hull Beddict. In Letheras, Tehol is hired to bring down the economy and his brother Brys is shown the chamber from which the Ceda reads the Holds.",
+   "kw": [
+    "Seren Pedac",
+    "Hull",
+    "Tehol",
+    "Brys",
+    "Letheras",
+    "Cedance"
+   ]
+  },
+  {
+   "ch": 5003,
+   "title": "Chapter 3",
+   "text": "Hannan Mosag uses sorcery to destroy the harvest crews. Fear shows his brothers a crushed dragon skull and tells them whose it was.",
+   "kw": [
+    "Hannan Mosag",
+    "harvest fleet",
+    "Fear",
+    "Trull",
+    "Stone Bowl",
+    "Scabandari"
+   ]
+  },
+  {
+   "ch": 5004,
+   "title": "Chapter 4",
+   "text": "Seren suspects that the seal hunt was staged to provoke the Edur. Tehol hires a bodyguard, Bugg sends Shurq after a ruthless official's fortune, and Kettle feeds a spy to the Azath grounds.",
+   "kw": [
+    "Seren",
+    "Tehol",
+    "Bugg",
+    "Shurq Elalle",
+    "Gerun Eberict",
+    "Kettle"
+   ]
+  },
+  {
+   "ch": 5005,
+   "title": "Chapter 5",
+   "text": "Wither attaches himself to Udinaas and explains the origin of the shadow wraiths. An apparition confronts the caravan while the Edur tribes forge weapons and give Fear command over them.",
+   "kw": [
+    "Wither",
+    "Udinaas",
+    "shadow wraiths",
+    "Silchas Ruin",
+    "Fear",
+    "Edur"
+   ]
+  },
+  {
+   "ch": 5006,
+   "title": "Chapter 6",
+   "text": "The wrecked harvest ships are carried into Trate. Sent beneath the sea by the Ceda, Brys meets a guardian and memorizes the names of forgotten gods.",
+   "kw": [
+    "Trate",
+    "harvest ships",
+    "Brys",
+    "Ceda",
+    "Guardian",
+    "forgotten gods"
+   ]
+  },
+  {
+   "ch": 5007,
+   "title": "Chapter 7",
+   "text": "Mayen helps the caravan's starving porters while Seren waits to see the Warlock King. Feather Witch casts the tiles again, and the reading points to trouble at the Azath.",
+   "kw": [
+    "Mayen",
+    "Seren",
+    "Nerek",
+    "Warlock King",
+    "Feather Witch",
+    "Azath"
+   ]
+  },
+  {
+   "ch": 5008,
+   "title": "Chapter 8",
+   "text": "The Sengars reach a sword trapped in ice and are attacked by the Jheck. Rhulad takes the weapon and is killed, but his brothers cannot pry it from his hands.",
+   "kw": [
+    "Sengars",
+    "ice wastes",
+    "sword",
+    "Jheck",
+    "Rhulad",
+    "Trull"
+   ]
+  },
+  {
+   "ch": 5009,
+   "title": "Chapter 9",
+   "text": "The Crippled God explains the price of the sword to Rhulad's soul. Back in the village Udinaas prepares the body for burial, and Rhulad comes back screaming.",
+   "kw": [
+    "Crippled God",
+    "Rhulad",
+    "sword",
+    "Udinaas",
+    "burial coins",
+    "Hannan Mosag"
+   ]
+  },
+  {
+   "ch": 5010,
+   "title": "Chapter 10",
+   "text": "Tehol visits Kettle and learns the tower is afraid. Shurq steals Gerun's fortune and leaves with his undead brother, while Kettle realizes the Azath has died.",
+   "kw": [
+    "Tehol",
+    "Kettle",
+    "Azath",
+    "Shurq Elalle",
+    "Gerun Eberict",
+    "Harlest"
+   ]
+  },
+  {
+   "ch": 5011,
+   "title": "Chapter 11",
+   "text": "Rhulad uses his return to demand the Warlock King's submission and proclaim an empire. Fear kneels and gives up Mayen as the Letherii delegation arrives.",
+   "kw": [
+    "Rhulad",
+    "Hannan Mosag",
+    "Fear",
+    "Mayen",
+    "Letherii delegation",
+    "Udinaas"
+   ]
+  },
+  {
+   "ch": 5012,
+   "title": "Chapter 12",
+   "text": "The dead Azath disrupts the Ceda's reading of the tiles. Brys meets a prisoner beneath the barrows, and Tehol hires the Rat Catchers' Guild to help move refugees out of the city.",
+   "kw": [
+    "Azath",
+    "Ceda",
+    "Brys",
+    "barrows",
+    "Tehol",
+    "Rat Catchers’ Guild"
+   ]
+  },
+  {
+   "ch": 5013,
+   "title": "Chapter 13",
+   "text": "Rhulad dismisses the Letherii demands and Hull offers him military information. Fear urges Trull to keep his doubts private, while the Edur prepare to abandon their villages and march.",
+   "kw": [
+    "Rhulad",
+    "Hull",
+    "Lether",
+    "Fear",
+    "Trull",
+    "Edur villages"
+   ]
+  },
+  {
+   "ch": 5014,
+   "title": "Chapter 14",
+   "text": "The king's council plans an attack now that war is certain. Tehol holds off on collapsing the economy, and Brys assigns him guards after hearing about assassins.",
+   "kw": [
+    "king's council",
+    "Ceda",
+    "Tehol",
+    "Brys",
+    "Rat Catchers’ Guild",
+    "assassins"
+   ]
+  },
+  {
+   "ch": 5015,
+   "title": "Chapter 15",
+   "text": "Letherii magic burns abandoned villages and Buruk takes his own life. Feather Witch brings Udinaas to a realm where he discovers that he has a son.",
+   "kw": [
+    "Kraig’s Landing",
+    "Buruk",
+    "Trate",
+    "Feather Witch",
+    "Udinaas",
+    "Rud Elalle"
+   ]
+  },
+  {
+   "ch": 5016,
+   "title": "Chapter 16",
+   "text": "The Edur take Trate and Iron Bars intervenes to save Seren. He kills Rhulad, who returns again in front of his army after trying to resist the Crippled God.",
+   "kw": [
+    "Trate",
+    "Seren",
+    "Iron Bars",
+    "Rhulad",
+    "Crippled God",
+    "Sandalath"
+   ]
+  },
+  {
+   "ch": 5017,
+   "title": "Chapter 17",
+   "text": "Tehol and Bugg prepare to move destitute people to safety. The Ceda asks about the absent Hold of Death, while Shurq sends ghosts to copy the city's toll records.",
+   "kw": [
+    "Tehol",
+    "Bugg",
+    "Ceda",
+    "Hold of Death",
+    "Shurq Elalle",
+    "Tolls Repository"
+   ]
+  },
+  {
+   "ch": 5018,
+   "title": "Chapter 18",
+   "text": "The Edur rout the defenders at High Fort, and the queen and prince are captured. Trull takes charge of a dying demon and clashes with Fear over his decisions.",
+   "kw": [
+    "High Fort",
+    "Trull",
+    "Fear",
+    "Lilac",
+    "Queen Janall",
+    "Prince Quillas"
+   ]
+  },
+  {
+   "ch": 5019,
+   "title": "Chapter 19",
+   "text": "Udinaas warns Rhulad about the Warlock King and promises to stay with him. Seren heads south with the Crimson Guard while Sandalath presses Withal to act.",
+   "kw": [
+    "Udinaas",
+    "Rhulad",
+    "Hannan Mosag",
+    "Seren",
+    "Crimson Guard",
+    "Withal"
+   ]
+  },
+  {
+   "ch": 5020,
+   "title": "Chapter 20",
+   "text": "The Ceda prepares a tile outside the throne room, and the king chooses to stay on his throne. Bugg tells Tehol what the Azath has become, and Tehol leaves the economy alone.",
+   "kw": [
+    "Ceda",
+    "Eternal Domicile",
+    "Azath",
+    "Hold of the Dead",
+    "Tehol",
+    "Bugg"
+   ]
+  },
+  {
+   "ch": 5021,
+   "title": "Chapter 21",
+   "text": "At Brous a man digs into an old barrow. Trull learns what Scabandari did, Hull pays off Udinaas's debt, and Rhulad tells Udinaas about a realm he has flooded.",
+   "kw": [
+    "Brous",
+    "Trull",
+    "Scabandari",
+    "Hull",
+    "Udinaas",
+    "Nascent"
+   ]
+  },
+  {
+   "ch": 5022,
+   "title": "Chapter 22",
+   "text": "Rhulad tries to make amends with Fear, then is killed again when the brothers encounter Serenity. In Letheras the Errant reveals himself to Moroch and a clerical mistake moves the coronation forward.",
+   "kw": [
+    "Rhulad",
+    "Fear",
+    "Serenity",
+    "Brous",
+    "Errant",
+    "Ezgara"
+   ]
+  },
+  {
+   "ch": 5023,
+   "title": "Chapter 23",
+   "text": "At Brans Keep, Hannan Mosag's sorcery devastates the Letherii and frightens even Rhulad. Udinaas calms Rhulad while Trull fights a duel over an accusation against Ahlrada Ahn.",
+   "kw": [
+    "Brans Keep",
+    "Hannan Mosag",
+    "Rhulad",
+    "Udinaas",
+    "Trull",
+    "Ahlrada Ahn"
+   ]
+  },
+  {
+   "ch": 5024,
+   "title": "Chapter 24",
+   "text": "The Edur enter Letheras, where Rhulad and Moroch kill each other on a bridge. Rhulad revives, while the Ceda and Bugg trap the sea demon beneath a lake.",
+   "kw": [
+    "Letheras",
+    "Rhulad",
+    "Moroch Nevath",
+    "Ceda",
+    "Bugg",
+    "Settle Lake"
+   ]
+  },
+  {
+   "ch": 5025,
+   "title": "Chapter 25",
+   "text": "Bugg saves Tehol and gives him another name, Mael. In the palace Trull kills the Ceda, Brys cripples Rhulad and dies from poisoned wine, and the Edur put Rhulad on the throne.",
+   "kw": [
+    "Mael",
+    "Tehol",
+    "Trull",
+    "Kuru Qan",
+    "Brys",
+    "Rhulad",
+    "Seventh Closure"
+   ]
+  },
+  {
+   "ch": 5026,
+   "title": "Epilogue",
+   "text": "Withal tears away the Crippled God's tent and lets the storm in. Mael arrives and gives Withal, Sandalath and the Nachts a boat to leave the island.",
+   "kw": [
+    "Withal",
+    "Crippled God",
+    "Sandalath",
+    "Nachts",
+    "Mael",
+    "island"
+   ]
+  },
+  {
+   "ch": 6000,
+   "title": "Prologue",
+   "text": "Hellian and Banaschar discover the dead priesthood of D’rek in Kartool. In Seven Cities the Nameless Ones free Dejim Nebrahl, and the creature turns on them.",
+   "kw": [
+    "Hellian",
+    "Banaschar",
+    "Kartool",
+    "D’rek",
+    "Nameless Ones",
+    "Dejim Nebrahl"
+   ]
+  },
+  {
+   "ch": 6001,
+   "title": "Chapter 1",
+   "text": "Apsalar picks up two shades and finds her target already dead. Karsa finds Samar Dev stranded beside a broken wagon and carries her to Ugarat.",
+   "kw": [
+    "Apsalar",
+    "Telorast",
+    "Curdle",
+    "Karsa",
+    "Samar Dev",
+    "Ugarat"
+   ]
+  },
+  {
+   "ch": 6002,
+   "title": "Chapter 2",
+   "text": "Cotillion questions three dragons held in Shadow about the throne. Cutter escorts Heboric and his companions toward the coast, while Kalam and the Bridgeburners meet Dujek in secret.",
+   "kw": [
+    "Cotillion",
+    "dragons",
+    "Throne of Shadow",
+    "Cutter",
+    "Heboric",
+    "Dujek"
+   ]
+  },
+  {
+   "ch": 6003,
+   "title": "Chapter 3",
+   "text": "Apsalar finds records under the body of the spy she was sent to kill. Karsa finds Moraval Keep deserted, and huge shapes drive the Malazan scouts out of the Imperial Warren.",
+   "kw": [
+    "Apsalar",
+    "Mebra",
+    "Moraval Keep",
+    "Karsa",
+    "Malazan scouts",
+    "Imperial Warren"
+   ]
+  },
+  {
+   "ch": 6004,
+   "title": "Chapter 4",
+   "text": "Mappo and Icarium find a dragon pinned to a cross inside a trapped sky keep. Leoman takes control of Y’Ghatan and makes Dunsparrow one of his commanders.",
+   "kw": [
+    "Mappo",
+    "Icarium",
+    "Sorrit",
+    "sky keep",
+    "Leoman",
+    "Y’Ghatan",
+    "Dunsparrow"
+   ]
+  },
+  {
+   "ch": 6005,
+   "title": "Chapter 5",
+   "text": "Samar Dev finds metal mechanisms inside the creature Karsa killed, and the two ride west. Tavore sends her scouts back to investigate the sky keeps, while Apsalar encounters Paran aboard a ship.",
+   "kw": [
+    "Samar Dev",
+    "Karsa",
+    "sky keeps",
+    "Tavore",
+    "Apsalar",
+    "Paran"
+   ]
+  },
+  {
+   "ch": 6006,
+   "title": "Chapter 6",
+   "text": "Leoman puts stores of olive oil inside Y’Ghatan's towers and evacuates the city. Tavore orders a night assault, while Dejim Nebrahl ambushes Icarium and Mappo.",
+   "kw": [
+    "Leoman",
+    "Y’Ghatan",
+    "olive oil",
+    "Tavore",
+    "Dejim Nebrahl",
+    "Mappo"
+   ]
+  },
+  {
+   "ch": 6007,
+   "title": "Chapter 7",
+   "text": "Leoman's followers set Y’Ghatan ablaze during the assault, and he escapes with Dunsparrow. Bottle guides trapped soldiers through buried ruins by sharing a rat's senses, and Sinn helps them reach the surface.",
+   "kw": [
+    "Y’Ghatan",
+    "firestorm",
+    "Leoman",
+    "Dunsparrow",
+    "Bottle",
+    "rat",
+    "Sinn"
+   ]
+  },
+  {
+   "ch": 6008,
+   "title": "Chapter 8",
+   "text": "Paran takes on a Jaghut traveling companion named Ganath. At the Raraku Sea, Hedge tells him who freed Dejim Nebrahl, and Paran decides to set the Deragoth after it.",
+   "kw": [
+    "Paran",
+    "Ganath",
+    "Raraku Sea",
+    "Hedge",
+    "Dejim Nebrahl",
+    "Deragoth"
+   ]
+  },
+  {
+   "ch": 6009,
+   "title": "Chapter 9",
+   "text": "Icarium wakes with no memory and accepts Taralack Veed's account of their past. Iskaral Pust drives off Dejim Nebrahl and finds Mappo, badly injured beneath the cliff.",
+   "kw": [
+    "Icarium",
+    "Taralack Veed",
+    "Iskaral Pust",
+    "Dejim Nebrahl",
+    "Mappo",
+    "cliff"
+   ]
+  },
+  {
+   "ch": 6010,
+   "title": "Chapter 10",
+   "text": "Kalam and his companions meet Apsalar near the ruins and find the survivors led by Faradan Sort. Paran hires a Trygalle carriage to cross a bridge in the Jaghut underworld.",
+   "kw": [
+    "Kalam",
+    "Apsalar",
+    "Faradan Sort",
+    "Y’Ghatan",
+    "Paran",
+    "Trygalle Trade Guild"
+   ]
+  },
+  {
+   "ch": 6011,
+   "title": "Chapter 11",
+   "text": "Paran bargains with Shadowthrone and sends Hedge to break the remaining Deragoth statues. Elsewhere, attackers overwhelm Cutter's party and kill Heboric.",
+   "kw": [
+    "Paran",
+    "Shadowthrone",
+    "Hedge",
+    "Deragoth",
+    "Cutter",
+    "Heboric"
+   ]
+  },
+  {
+   "ch": 6012,
+   "title": "Chapter 12",
+   "text": "The Anibar ask Karsa to help them against raiders arriving by sea. Villagers tend Cutter's wounded companions, while the captors of Felisin Younger proclaim her Sha’ik Reborn.",
+   "kw": [
+    "Anibar",
+    "Karsa",
+    "raiders",
+    "Cutter",
+    "Felisin Younger",
+    "Sha’ik Reborn"
+   ]
+  },
+  {
+   "ch": 6013,
+   "title": "Chapter 13",
+   "text": "Paran finds Onearm's Host without its leaders after an outbreak of plague. As the Fourteenth waits for transports, the Deragoth fall on Dejim Nebrahl and the Hounds of Shadow seize its surviving body.",
+   "kw": [
+    "Paran",
+    "Onearm’s Host",
+    "plague",
+    "Fourteenth Army",
+    "Deragoth",
+    "Dejim Nebrahl"
+   ]
+  },
+  {
+   "ch": 6014,
+   "title": "Chapter 14",
+   "text": "Scillara decides to leave her newborn in the care of two villagers. Spite offers Mappo passage and admits helping to free Dejim Nebrahl.",
+   "kw": [
+    "Scillara",
+    "newborn",
+    "Spite",
+    "Mappo",
+    "Dejim Nebrahl",
+    "ship"
+   ]
+  },
+  {
+   "ch": 6015,
+   "title": "Chapter 15",
+   "text": "Paran pins Poliel in the mortal realm, where the Deragoth kill her. He returns to learn Dujek has died and the officers have made him High Fist.",
+   "kw": [
+    "Paran",
+    "Poliel",
+    "Deragoth",
+    "otataral",
+    "Dujek",
+    "High Fist"
+   ]
+  },
+  {
+   "ch": 6016,
+   "title": "Chapter 16",
+   "text": "Karsa accepts the chance to go to Lether as a challenger, and Samar Dev sails with him. The survivors of Y’Ghatan rejoin Tavore at the coast, where the army gains its new name.",
+   "kw": [
+    "Karsa",
+    "Samar Dev",
+    "Lether",
+    "Y’Ghatan",
+    "Tavore",
+    "Bonehunters"
+   ]
+  },
+  {
+   "ch": 6017,
+   "title": "Chapter 17",
+   "text": "Pearl finds Mallick Rel at Mock's Hold as rumors turn the city against the Wickans. Trull and Onrack help hold the First Throne while Taralack Veed prepares Icarium for the Edur.",
+   "kw": [
+    "Pearl",
+    "Mallick Rel",
+    "Wickans",
+    "First Throne",
+    "Trull",
+    "Icarium"
+   ]
+  },
+  {
+   "ch": 6018,
+   "title": "Chapter 18",
+   "text": "Tavore gives the Bonehunters a sigil. Surrounded by Edur ships, Quick Ben raises an illusion that becomes powerful enough through Bottle to send the fleets away.",
+   "kw": [
+    "Tavore",
+    "Bonehunters",
+    "sigil",
+    "Quick Ben",
+    "Bottle",
+    "Tiste Edur"
+   ]
+  },
+  {
+   "ch": 6019,
+   "title": "Chapter 19",
+   "text": "Pearl learns why D’rek turned against her priests. The fleet reaches Sepik and finds that the island's people have been killed, so Tavore forbids anyone to land.",
+   "kw": [
+    "Pearl",
+    "D’rek",
+    "Banaschar",
+    "Sepik",
+    "Tavore",
+    "fleet"
+   ]
+  },
+  {
+   "ch": 6020,
+   "title": "Chapter 20",
+   "text": "Paran makes a bargain at Hood's Gate as falling stones sink the Grief. Heboric's spirit returns, and great jade hands rise to receive the souls in the falling fragments.",
+   "kw": [
+    "Paran",
+    "Hood",
+    "Grief",
+    "Heboric",
+    "jade",
+    "Otataral Island"
+   ]
+  },
+  {
+   "ch": 6021,
+   "title": "Chapter 21",
+   "text": "Mathok abandons Felisin Younger's cause and brings his riders to Paran. The Perish take the fleet through a gate, while Icarium sees through an illusion protecting Drift Avalii.",
+   "kw": [
+    "Mathok",
+    "Felisin Younger",
+    "Paran",
+    "Perish",
+    "Icarium",
+    "Drift Avalii"
+   ]
+  },
+  {
+   "ch": 6022,
+   "title": "Chapter 22",
+   "text": "The fleet is ordered to Malaz City and learns Wickans are blamed for the fall of Aren. A reading on the flagship identifies Tavore's brother as Master of the Deck, and she limits the landing to one ship.",
+   "kw": [
+    "Malaz City",
+    "Wickans",
+    "Aren",
+    "Tavore",
+    "Deck of Dragons",
+    "flagship"
+   ]
+  },
+  {
+   "ch": 6023,
+   "title": "Chapter 23",
+   "text": "Tavore meets Laseen and decides to leave the Empire, with Kalam as her escort. They fight through the city and the fleet puts to sea before dawn.",
+   "kw": [
+    "Tavore",
+    "Laseen",
+    "Kalam",
+    "Mock’s Hold",
+    "Claw",
+    "fleet"
+   ]
+  },
+  {
+   "ch": 6024,
+   "title": "Chapter 24",
+   "text": "Icarium turns on attackers and defenders alike outside the First Throne. Quick Ben holds him off until the Eres’al intervenes, and the survivors drag Icarium back through the gate.",
+   "kw": [
+    "Icarium",
+    "First Throne",
+    "Trull",
+    "Quick Ben",
+    "Eres’al",
+    "gate"
+   ]
+  },
+  {
+   "ch": 6025,
+   "title": "Epilogue",
+   "text": "Karsa learns his rival has survived, while Icarium declines to be told about his past. As the fleet departs, Shadowthrone tells Tayschrenn that Kalam is in the Deadhouse.",
+   "kw": [
+    "Karsa",
+    "Icarium",
+    "Shadowthrone",
+    "Tayschrenn",
+    "Kalam",
+    "Deadhouse"
+   ]
+  },
+  {
+   "ch": 7000,
+   "title": "Prologue",
+   "text": "Kilmandaros kills Scabandari and Gothos keeps the object holding his soul. In later scenes, thousands of war canoes are discovered on shore and a masked rider finds the bodies of foreign soldiers.",
+   "kw": [
+    "Kilmandaros",
+    "Scabandari",
+    "Gothos",
+    "Finnest",
+    "war canoes",
+    "masked rider"
+   ]
+  },
+  {
+   "ch": 7001,
+   "title": "Chapter 1",
+   "text": "Karos meets an Edur liaison while prisoners swelter in the sun, and Rautos suspects someone is undermining the economy. In the Awl'dan, Bivatt's troops massacre a camp in front of Brohl Handar.",
+   "kw": [
+    "Karos",
+    "Bruthen Trana",
+    "Rautos",
+    "Bivatt",
+    "Brohl Handar",
+    "Awl"
+   ]
+  },
+  {
+   "ch": 7002,
+   "title": "Chapter 2",
+   "text": "Silchas's party passes the wreck of a sky keep, while Tanal holds Janath below the city. Redmask returns from exile and cuts his way out of Drene.",
+   "kw": [
+    "Silchas Ruin",
+    "sky keep",
+    "Tanal",
+    "Janath",
+    "Redmask",
+    "Drene"
+   ]
+  },
+  {
+   "ch": 7003,
+   "title": "Chapter 3",
+   "text": "Rhulad hears petitions and suffers nightmares, and Bruthen visits Brys's empty urn. In the city, Tehol secures money from Rucket of the outlawed guild.",
+   "kw": [
+    "Rhulad",
+    "Bruthen Trana",
+    "Brys",
+    "Tehol",
+    "Rucket",
+    "Rat Catchers’ Guild"
+   ]
+  },
+  {
+   "ch": 7004,
+   "title": "Chapter 4",
+   "text": "Redmask takes charge of his clan and helps it seize a herd. Silchas attacks a Letherii fort and tells Fear he will oppose any effort to free Scabandari's soul.",
+   "kw": [
+    "Redmask",
+    "Renfayar",
+    "Fear",
+    "Silchas Ruin",
+    "Letherii fort",
+    "Scabandari"
+   ]
+  },
+  {
+   "ch": 7005,
+   "title": "Chapter 5",
+   "text": "Karos receives a puzzle with a two-headed insect. Hannan Mosag forms an alliance with Sukul Ankhadu, and Shadowthrone and Hood bargain with Menandore over a gate.",
+   "kw": [
+    "Karos",
+    "puzzle",
+    "Hannan Mosag",
+    "Sukul Ankhadu",
+    "Menandore",
+    "Starvald Demelain"
+   ]
+  },
+  {
+   "ch": 7006,
+   "title": "Chapter 6",
+   "text": "Redmask exposes Hadralt's betrayal and becomes war leader of the Awl. A captive survivor of the Grey Swords calls himself Toc the Unlucky, while Shurq sails ahead of the Edur fleet.",
+   "kw": [
+    "Redmask",
+    "Hadralt",
+    "Awl",
+    "Grey Swords",
+    "Toc",
+    "Shurq"
+   ]
+  },
+  {
+   "ch": 7007,
+   "title": "Chapter 7",
+   "text": "Karsa, Samar Dev and Icarium reach Letheras with the fleet. Rhulad hears that his brother's killer is among the champions, and Bugg carries Janath away from the wells.",
+   "kw": [
+    "Karsa",
+    "Samar Dev",
+    "Icarium",
+    "Rhulad",
+    "Bugg",
+    "Janath"
+   ]
+  },
+  {
+   "ch": 7008,
+   "title": "Chapter 8",
+   "text": "Cotillion sends Quick Ben, Trull and Onrack across a lake in Shadow. Shurq comes to Second Maiden Fort, and Clip is appointed to guide Silchas.",
+   "kw": [
+    "Cotillion",
+    "Quick Ben",
+    "Trull",
+    "Onrack",
+    "Second Maiden Fort",
+    "Clip"
+   ]
+  },
+  {
+   "ch": 7009,
+   "title": "Chapter 9",
+   "text": "Kuru Qan's ghost approaches Feather Witch and Fener hides in an old temple. The Patriotists arrest Nisall, prompting Bruthen to force his way into their headquarters.",
+   "kw": [
+    "Kuru Qan",
+    "Feather Witch",
+    "Fener",
+    "Nisall",
+    "Bruthen Trana",
+    "Patriotists"
+   ]
+  },
+  {
+   "ch": 7010,
+   "title": "Chapter 10",
+   "text": "Quick Ben opens a way into another realm after Onrack names Trull Knight of Shadow. Redmask marches to Bast Fulmar with Toc, while Hedge follows an Imass through the land of the dead.",
+   "kw": [
+    "Quick Ben",
+    "Onrack",
+    "Trull",
+    "Redmask",
+    "Bast Fulmar",
+    "Hedge"
+   ]
+  },
+  {
+   "ch": 7011,
+   "title": "Chapter 11",
+   "text": "Feather Witch takes the Errant's eye and makes herself his priestess. Tehol is warned that his plan is moving too quickly, while Ublala pledges himself to Karsa.",
+   "kw": [
+    "Feather Witch",
+    "Errant",
+    "Tehol",
+    "Ormly",
+    "Ublala",
+    "Karsa"
+   ]
+  },
+  {
+   "ch": 7012,
+   "title": "Chapter 12",
+   "text": "Redmask defeats Bivatt's army at Bast Fulmar, and Onrack regains a living body. Yan Tovis learns she is Queen of the Shake and sees the Malazan transports burning.",
+   "kw": [
+    "Redmask",
+    "Bast Fulmar",
+    "Bivatt",
+    "Onrack",
+    "Yan Tovis",
+    "Shake"
+   ]
+  },
+  {
+   "ch": 7013,
+   "title": "Chapter 13",
+   "text": "The Bonehunters land squads along the coast after disposing of their transports. Shurq reaches Second Maiden Fort and Sinn deals with the Jaghut ice.",
+   "kw": [
+    "Bonehunters",
+    "transports",
+    "Shurq",
+    "Second Maiden Fort",
+    "Sinn",
+    "marines"
+   ]
+  },
+  {
+   "ch": 7014,
+   "title": "Chapter 14",
+   "text": "Hellian's troops attack an Edur patrol, and Beak helps Faradan Sort take horses. Shurq tells Tavore that Lether's population will stay out of the fight.",
+   "kw": [
+    "Hellian",
+    "Edur patrol",
+    "Beak",
+    "Faradan Sort",
+    "Shurq",
+    "Tavore"
+   ]
+  },
+  {
+   "ch": 7015,
+   "title": "Chapter 15",
+   "text": "Tehol explains how a single default will spread across the economy. Hannan Mosag works a ritual on Bruthen, and Icarium leaves Rhulad's challenge to Karsa.",
+   "kw": [
+    "Tehol",
+    "default",
+    "Bruthen Trana",
+    "Hannan Mosag",
+    "Icarium",
+    "Karsa"
+   ]
+  },
+  {
+   "ch": 7016,
+   "title": "Chapter 16",
+   "text": "Letur Anict and his allies massacre the Andii at the Andara. At Pradegar a night attack goes badly for the Awl despite Toc killing two mages with one shot.",
+   "kw": [
+    "Letur Anict",
+    "Andara",
+    "Pradegar",
+    "Awl",
+    "Toc",
+    "Letherii mages"
+   ]
+  },
+  {
+   "ch": 7017,
+   "title": "Chapter 17",
+   "text": "Fiddler's squad uses munitions to escape pursuit while Trull and his companions reach the Refugium. Tavore asks Shurq to pilot her fleet up to Letheras.",
+   "kw": [
+    "Fiddler",
+    "munitions",
+    "Trull",
+    "Refugium",
+    "Tavore",
+    "Shurq"
+   ]
+  },
+  {
+   "ch": 7018,
+   "title": "Chapter 18",
+   "text": "Bugg's Construction defaults and Tanal arrests Tehol and Janath. The Errant traps Bugg while Triban Gnol prepares the arena challenges.",
+   "kw": [
+    "Bugg",
+    "default",
+    "Tehol",
+    "Janath",
+    "Errant",
+    "Triban Gnol"
+   ]
+  },
+  {
+   "ch": 7019,
+   "title": "Chapter 19",
+   "text": "Seren uses Mockra to look into Udinaas's dream and nearly pays with her life. Riots break out in Drene as Redmask prepares another stand at Q’uson Tapi.",
+   "kw": [
+    "Seren",
+    "Mockra",
+    "Udinaas",
+    "Drene",
+    "Redmask",
+    "Q’uson Tapi"
+   ]
+  },
+  {
+   "ch": 7020,
+   "title": "Chapter 20",
+   "text": "Rud Elalle guides Trull's party to the Imass of the Refugium. Shurq pilots Tavore's fleet upriver as Rhulad fights his challengers in the arena.",
+   "kw": [
+    "Rud Elalle",
+    "Trull",
+    "Refugium",
+    "Shurq",
+    "Tavore",
+    "Rhulad"
+   ]
+  },
+  {
+   "ch": 7021,
+   "title": "Chapter 21",
+   "text": "Marine squads join forces in a village near Letheras and repel an Edur attack. The Imass pledge to fight, and Silchas's party passes into a realm strewn with dead dragons.",
+   "kw": [
+    "marines",
+    "Letheras",
+    "Edur",
+    "Imass",
+    "Silchas Ruin",
+    "Starvald Demelain"
+   ]
+  },
+  {
+   "ch": 7022,
+   "title": "Chapter 22",
+   "text": "Redmask's allies kill him and Toc dies covering the escape of Awl children. Elsewhere Beak saves the surrounded marines by expending all his power.",
+   "kw": [
+    "Redmask",
+    "Toc",
+    "Q’uson Tapi",
+    "Awl",
+    "Beak",
+    "marines"
+   ]
+  },
+  {
+   "ch": 7023,
+   "title": "Chapter 23",
+   "text": "Quick Ben and Hedge fight the Soletaken sisters. Clip kills Fear in the gate cavern, and Silchas uses Kettle and the Finnest to bring a new Azath into being.",
+   "kw": [
+    "Quick Ben",
+    "Hedge",
+    "Clip",
+    "Fear",
+    "Kettle",
+    "Finnest",
+    "Azath"
+   ]
+  },
+  {
+   "ch": 7024,
+   "title": "Chapter 24",
+   "text": "The marines enter Letheras as the Letherii leadership falls apart. Karsa defeats Rhulad, Withal breaks his sword, and Sirryn murders Trull before the fighting ends.",
+   "kw": [
+    "Letheras",
+    "Karsa",
+    "Rhulad",
+    "Withal",
+    "sword",
+    "Sirryn",
+    "Trull"
+   ]
+  },
+  {
+   "ch": 7025,
+   "title": "Epilogue",
+   "text": "Udinaas remains with Rud and Janath becomes Chancellor. Seren lays Trull's spear beneath the threshold of her home.",
+   "kw": [
+    "Udinaas",
+    "Rud Elalle",
+    "Janath",
+    "Seren",
+    "Trull’s spear",
+    "threshold"
+   ]
+  },
+  {
+   "ch": 8000,
+   "title": "Prologue",
+   "text": "A meeting takes place in a town of the dead while the prisoners inside Dragnipur haul their wagon ahead of a storm. By a fire, Kruppe prepares to tell his tale.",
+   "kw": [
+    "Kruppe",
+    "Edgewalker",
+    "Shadowthrone",
+    "Dragnipur",
+    "Ditch",
+    "wagon"
+   ]
+  },
+  {
+   "ch": 8001,
+   "title": "Chapter 1",
+   "text": "The Gedderone Fete opens as assassins target the Malazans at K’rul’s Bar. Murillio is wounded in a separate encounter, and Baruk hears that someone has emerged from the Azath.",
+   "kw": [
+    "Gedderone Fete",
+    "Picker",
+    "K’rul’s Bar",
+    "Murillio",
+    "Baruk",
+    "Azath"
+   ]
+  },
+  {
+   "ch": 8002,
+   "title": "Chapter 2",
+   "text": "Endest remembers holding back the sea as Moon's Spawn sank. Spinnock spends time with the Seerdomin in Black Coral while Clip brings Nimander's party out on an unfamiliar coast.",
+   "kw": [
+    "Endest",
+    "Spinnock",
+    "Seerdomin",
+    "Black Coral",
+    "Clip",
+    "Nimander"
+   ]
+  },
+  {
+   "ch": 8003,
+   "title": "Chapter 3",
+   "text": "Gruntle brings a ruined caravan into Darujhistan and releases its dead drivers. Spite's ship brings Cutter and his companions to the city, and Rallick wakes in the Finnest House.",
+   "kw": [
+    "Gruntle",
+    "Darujhistan",
+    "Spite",
+    "Cutter",
+    "Rallick",
+    "Finnest House"
+   ]
+  },
+  {
+   "ch": 8004,
+   "title": "Chapter 4",
+   "text": "Traveller survives a shipwreck and comes ashore. Nimander's companions encounter the Dying God's influence at Morsko, while the Seerdomin prays at the Great Barrow.",
+   "kw": [
+    "Traveller",
+    "Morsko",
+    "Nimander",
+    "Dying God",
+    "Seerdomin",
+    "Great Barrow"
+   ]
+  },
+  {
+   "ch": 8005,
+   "title": "Chapter 5",
+   "text": "Harllo lives with Bedek and Myrla, away from his mother Stonny. Iskaral Pust claims a place at the Temple of Shadow and Cutter fights Rallick by mistake.",
+   "kw": [
+    "Harllo",
+    "Stonny",
+    "Iskaral Pust",
+    "Temple of Shadow",
+    "Cutter",
+    "Rallick"
+   ]
+  },
+  {
+   "ch": 8006,
+   "title": "Chapter 6",
+   "text": "Traveller tells the rulers of Shadow whom he means to kill. At Morsko something happens to Clip and his companions find him unresponsive the next morning.",
+   "kw": [
+    "Traveller",
+    "Shadowthrone",
+    "Cotillion",
+    "Hood",
+    "Clip",
+    "Morsko"
+   ]
+  },
+  {
+   "ch": 8007,
+   "title": "Chapter 7",
+   "text": "Snell attacks Harllo and abandons him, and the boy is sold to an iron mine. Mappo seeks another way to Lether and hires the Trygalle.",
+   "kw": [
+    "Snell",
+    "Harllo",
+    "iron mine",
+    "Mappo",
+    "Lether",
+    "Trygalle Trade Guild"
+   ]
+  },
+  {
+   "ch": 8008,
+   "title": "Chapter 8",
+   "text": "Karsa breaks apart a slave column as Samar Dev and Traveller follow his trail. Nimander and Skintick encounter Gothos, and Desra pulls Nimander out of danger.",
+   "kw": [
+    "Karsa",
+    "slaves",
+    "Samar Dev",
+    "Traveller",
+    "Gothos",
+    "Nimander"
+   ]
+  },
+  {
+   "ch": 8009,
+   "title": "Chapter 9",
+   "text": "Murillio learns Harllo is missing and promises to look for him. In the mine Harllo finds protection from Bainisk and meets an injured Imass.",
+   "kw": [
+    "Murillio",
+    "Harllo",
+    "Bainisk",
+    "Dev’ad Anan Tol",
+    "iron mine"
+   ]
+  },
+  {
+   "ch": 8010,
+   "title": "Chapter 10",
+   "text": "Endest meets Caladan Brood by a river and talks with him about restitution. Traveller and Samar Dev find Karsa and the three decide to travel to Darujhistan together.",
+   "kw": [
+    "Endest",
+    "Caladan Brood",
+    "river",
+    "Traveller",
+    "Samar Dev",
+    "Karsa",
+    "Darujhistan"
+   ]
+  },
+  {
+   "ch": 8011,
+   "title": "Chapter 11",
+   "text": "The Assassins' Guild strikes K’rul’s Bar in force, killing Mallet and Bluepearl. Barathol and Chaur reach the bar in time to help the surviving defenders.",
+   "kw": [
+    "Assassins’ Guild",
+    "K’rul’s Bar",
+    "Mallet",
+    "Bluepearl",
+    "Barathol",
+    "Chaur"
+   ]
+  },
+  {
+   "ch": 8012,
+   "title": "Chapter 12",
+   "text": "The Seerdomin is struck down and finds himself with the Redeemer. At Bastion, Aranatha draws out the Dying God and Clip wakes.",
+   "kw": [
+    "Seerdomin",
+    "Redeemer",
+    "Bastion",
+    "Aranatha",
+    "Dying God",
+    "Clip"
+   ]
+  },
+  {
+   "ch": 8013,
+   "title": "Chapter 13",
+   "text": "The Trygalle crosses Hood's realm and the dead march past in ranks. Inside Dragnipur, Draconus brings Ditch to the prisoner tattooing bodies on the wagon.",
+   "kw": [
+    "Trygalle Trade Guild",
+    "Hood",
+    "Dragnipur",
+    "Draconus",
+    "Ditch",
+    "Kadaspala"
+   ]
+  },
+  {
+   "ch": 8014,
+   "title": "Chapter 14",
+   "text": "Gruntle encounters the dead in Hood's realm. Rake leaves Endest to hold his position, and Shadowthrone warns Karsa against getting in Traveller's way.",
+   "kw": [
+    "Gruntle",
+    "Hood",
+    "Rake",
+    "Endest",
+    "Shadowthrone",
+    "Traveller"
+   ]
+  },
+  {
+   "ch": 8015,
+   "title": "Chapter 15",
+   "text": "Picker tries to contact Paran from the Finnest House and falls into a coma. Cutter and Challice become lovers while Murillio keeps looking for Harllo.",
+   "kw": [
+    "Picker",
+    "Paran",
+    "Finnest House",
+    "Cutter",
+    "Challice",
+    "Murillio"
+   ]
+  },
+  {
+   "ch": 8016,
+   "title": "Chapter 16",
+   "text": "Apsal’ara refuses Draconus and he injures Ditch so he cannot crawl away from the tattooist. Tulas Shorn visits Karsa's party and drives off their horses.",
+   "kw": [
+    "Apsal’ara",
+    "Draconus",
+    "Ditch",
+    "Tulas Shorn",
+    "Karsa",
+    "horses"
+   ]
+  },
+  {
+   "ch": 8017,
+   "title": "Chapter 17",
+   "text": "Murillio reaches the mine in his search for Harllo. Gorlas provokes him into a duel and kills him after changing the terms.",
+   "kw": [
+    "Murillio",
+    "Harllo",
+    "Gorlas",
+    "iron mine",
+    "duel"
+   ]
+  },
+  {
+   "ch": 8018,
+   "title": "Chapter 18",
+   "text": "Clip kills Kedeviss and makes it look like a fall. Rake leaves Black Coral on foot with Dragnipur.",
+   "kw": [
+    "Clip",
+    "Kedeviss",
+    "Nimander",
+    "Rake",
+    "Black Coral",
+    "Dragnipur"
+   ]
+  },
+  {
+   "ch": 8019,
+   "title": "Chapter 19",
+   "text": "Murillio's body is brought back to Darujhistan and Kruppe tells Cutter who killed him. Bainisk cuts a rope to help Harllo escape and dies in the attempt.",
+   "kw": [
+    "Murillio",
+    "Darujhistan",
+    "Kruppe",
+    "Cutter",
+    "Bainisk",
+    "Harllo"
+   ]
+  },
+  {
+   "ch": 8020,
+   "title": "Chapter 20",
+   "text": "Nimander's companions grow suspicious of Clip as the priestess in Black Coral senses danger. Monkrat meets Spindle, and the Hounds howl on the Dwelling Plain.",
+   "kw": [
+    "Nimander",
+    "Clip",
+    "Black Coral",
+    "Monkrat",
+    "Spindle",
+    "Hounds"
+   ]
+  },
+  {
+   "ch": 8021,
+   "title": "Chapter 21",
+   "text": "Cutter kills Gorlas at the mine and the Assassins' Guild falls into Vorcan's trap. Thordy spills Gaz's blood, bringing Hood into Darujhistan, where Rake beheads him.",
+   "kw": [
+    "Cutter",
+    "Gorlas",
+    "Vorcan",
+    "Thordy",
+    "Hood",
+    "Rake"
+   ]
+  },
+  {
+   "ch": 8022,
+   "title": "Chapter 22",
+   "text": "Spinnock bars Kallor's road and Traveller approaches the stricken city. Inside Dragnipur, Hood brings the armies of the dead and orders the wagon turned around.",
+   "kw": [
+    "Spinnock",
+    "Kallor",
+    "Traveller",
+    "Dragnipur",
+    "Hood",
+    "wagon"
+   ]
+  },
+  {
+   "ch": 8023,
+   "title": "Chapter 23",
+   "text": "Traveller's blow drives Dragnipur into Rake, killing him. Hounds of Light arrive for the sword, and Kruppe tries to keep Iskaral Pust away from it.",
+   "kw": [
+    "Traveller",
+    "Rake",
+    "Dragnipur",
+    "Hounds of Light",
+    "Kruppe",
+    "Iskaral Pust"
+   ]
+  },
+  {
+   "ch": 8024,
+   "title": "Chapter 24",
+   "text": "The Gate of Darkness leaves Dragnipur and Mother Dark receives it in Black Coral. Brood buries Rake, and Harllo returns to Stonny.",
+   "kw": [
+    "Gate of Darkness",
+    "Dragnipur",
+    "Mother Dark",
+    "Black Coral",
+    "Brood",
+    "Harllo"
+   ]
+  },
+  {
+   "ch": 8025,
+   "title": "Epilogue",
+   "text": "Nimander takes charge in Black Coral and Brood breaks Dragnipur in Baruk's cellar. Envy senses her father's return as Kruppe closes his story.",
+   "kw": [
+    "Nimander",
+    "Black Coral",
+    "Brood",
+    "Dragnipur",
+    "Envy",
+    "Kruppe"
+   ]
+  },
+  {
+   "ch": 9000,
+   "title": "Prologue",
+   "text": "The Snake crosses the Elan Plain with Badalle making poems and Rutt carrying an infant. In Ampelas Rooted, the Matron sends Kalyth to find leaders for her people.",
+   "kw": [
+    "Snake",
+    "Badalle",
+    "Rutt",
+    "Held",
+    "Kalyth",
+    "Ampelas Rooted"
+   ]
+  },
+  {
+   "ch": 9001,
+   "title": "Chapter 1",
+   "text": "The marines pursue Fiddler through Letheras because Tavore wants a reading. Sinn and Grub explore an Azath, and Bugg guards the pregnant Seren Pedac.",
+   "kw": [
+    "Letheras",
+    "Fiddler",
+    "Tavore",
+    "Sinn",
+    "Grub",
+    "Seren"
+   ]
+  },
+  {
+   "ch": 9002,
+   "title": "Chapter 2",
+   "text": "Silchas Ruin flies east with Rud after speaking to Udinaas. Tanakalian conceals a dying warning, while Yan Tovis banishes Yedan after he kills the Shake witches and warlocks.",
+   "kw": [
+    "Silchas Ruin",
+    "Rud",
+    "Udinaas",
+    "Tanakalian",
+    "Yan Tovis",
+    "Yedan"
+   ]
+  },
+  {
+   "ch": 9003,
+   "title": "Chapter 3",
+   "text": "Fiddler deals the cards and leaves Tavore without one. The Errant admits to arranging Brys's poisoning before Ublala drives him off.",
+   "kw": [
+    "Fiddler",
+    "Deck of Dragons",
+    "Tavore",
+    "Errant",
+    "Brys",
+    "Ublala"
+   ]
+  },
+  {
+   "ch": 9004,
+   "title": "Chapter 4",
+   "text": "Kalyth has a vision after taking Elan herbs and Gu’Rull kills Barghast scouts. Hetan urges Tool to find the clans an enemy, while a strange girl appears among the Snake.",
+   "kw": [
+    "Kalyth",
+    "Gu’Rull",
+    "Barghast",
+    "Hetan",
+    "Tool",
+    "Snake"
+   ]
+  },
+  {
+   "ch": 9005,
+   "title": "Chapter 5",
+   "text": "Tavore tells her officers they are going to Kolanse, where the heart of the Crippled God fell. Brys secures permission to bring a Letherii escort.",
+   "kw": [
+    "Tavore",
+    "Kolanse",
+    "Crippled God",
+    "heart",
+    "Brys",
+    "Letherii"
+   ]
+  },
+  {
+   "ch": 9006,
+   "title": "Chapter 6",
+   "text": "Gall moves against Bolkando to secure passage for the army. Yan Tovis chooses the Road of Gallan, while Taxilian's group enters a machine city.",
+   "kw": [
+    "Gall",
+    "Bolkando",
+    "Yan Tovis",
+    "Road of Gallan",
+    "Taxilian",
+    "machine city"
+   ]
+  },
+  {
+   "ch": 9007,
+   "title": "Chapter 7",
+   "text": "The Errant meets Sechul Lath and wakes Kilmandaros. Outside Letheras, Fiddler wins a training exercise after Brys ambushes Keneb's force.",
+   "kw": [
+    "Errant",
+    "Sechul Lath",
+    "Kilmandaros",
+    "Letheras",
+    "Fiddler",
+    "Brys"
+   ]
+  },
+  {
+   "ch": 9008,
+   "title": "Chapter 8",
+   "text": "The Shake open the Road of Gallan, and the Snake decides to brave the Glass Desert. Kalyth learns of the Otataral Dragon and offers her companions a reason to fight.",
+   "kw": [
+    "Shake",
+    "Road of Gallan",
+    "Snake",
+    "Glass Desert",
+    "Kalyth",
+    "Otataral Dragon"
+   ]
+  },
+  {
+   "ch": 9009,
+   "title": "Chapter 9",
+   "text": "Felash hires Shurq Elalle to take her home. The army suffers a mysterious illness and Brys treats it with water from Bugg's well.",
+   "kw": [
+    "Felash",
+    "Shurq Elalle",
+    "Shivers",
+    "Brys",
+    "Bugg",
+    "well"
+   ]
+  },
+  {
+   "ch": 9010,
+   "title": "Chapter 10",
+   "text": "Tool takes his critics to see the Barghast dead as Sekara plots against him. The Shake pass through hostile territory, where Yedan kills a Forkrul Assail and Liosan scouts.",
+   "kw": [
+    "Tool",
+    "Sekara",
+    "Barghast",
+    "Shake",
+    "Yedan",
+    "Forkrul Assail"
+   ]
+  },
+  {
+   "ch": 9011,
+   "title": "Chapter 11",
+   "text": "The Akrynnai report a declaration of war. Fiddler restores the sergeants' meetings, while Bugg gives Tavore a knife meant for a time when blood is needed.",
+   "kw": [
+    "Akrynnai",
+    "Barghast",
+    "Fiddler",
+    "sergeants",
+    "Bugg",
+    "Tavore",
+    "knife"
+   ]
+  },
+  {
+   "ch": 9012,
+   "title": "Chapter 12",
+   "text": "Tool resigns and urges his people to escape to Lether. When the Senan are ambushed he stabs himself, while the Shake reach dead Kharkanas.",
+   "kw": [
+    "Tool",
+    "Senan",
+    "Lether",
+    "ambush",
+    "Shake",
+    "Kharkanas"
+   ]
+  },
+  {
+   "ch": 9013,
+   "title": "Chapter 13",
+   "text": "Silchas tells Rud that Korabas is to be freed. The Nah’ruk kill two of Kalyth's companions, and fourteen undead Jaghut turn to fight them.",
+   "kw": [
+    "Silchas Ruin",
+    "Rud",
+    "Korabas",
+    "Kalyth",
+    "Nah’ruk",
+    "Jaghut"
+   ]
+  },
+  {
+   "ch": 9014,
+   "title": "Chapter 14",
+   "text": "The Khundryl defeat a Bolkando army at great cost. Gall and Queen Abrastal agree on terms that will let the Khundryl and Perish continue east.",
+   "kw": [
+    "Khundryl",
+    "Bolkando",
+    "Gall",
+    "Abrastal",
+    "Spax",
+    "Perish"
+   ]
+  },
+  {
+   "ch": 9015,
+   "title": "Chapter 15",
+   "text": "Toc turns Tool back from death and rescues Hetan's children. While the clans turn on each other, Olar Ethil raises Tool as a T’lan Imass again.",
+   "kw": [
+    "Toc",
+    "Tool",
+    "Hetan",
+    "children",
+    "Olar Ethil",
+    "T’lan Imass"
+   ]
+  },
+  {
+   "ch": 9016,
+   "title": "Chapter 16",
+   "text": "The Errant explains his plan for the Otataral Dragon, and Mael banishes him from Letheras. Tavore's force and Brys's escort travel south on barges.",
+   "kw": [
+    "Errant",
+    "Otataral Dragon",
+    "Mael",
+    "Tavore",
+    "Brys",
+    "river Gress"
+   ]
+  },
+  {
+   "ch": 9017,
+   "title": "Chapter 17",
+   "text": "The Snake nears the far side of the Glass Desert. Toc carries Tool's children north, while fighting breaks out among the clans and Hetan dies in the cold.",
+   "kw": [
+    "Snake",
+    "Glass Desert",
+    "Toc",
+    "Tool",
+    "Hetan",
+    "Barghast"
+   ]
+  },
+  {
+   "ch": 9018,
+   "title": "Chapter 18",
+   "text": "The travelers in Kalse Rooted are revealed as fragments of Icarium. Darkness kills most of the forces facing each other on the Barghast battlefield, and Draconus emerges from a cracked hill.",
+   "kw": [
+    "Kalse Rooted",
+    "Icarium",
+    "Barghast",
+    "Akrynnai",
+    "Draconus",
+    "Kharkanas"
+   ]
+  },
+  {
+   "ch": 9019,
+   "title": "Chapter 19",
+   "text": "Badalle turns the inquisitors' Voice against them. The mages collapse in the Bonehunter camp, while Ublala encounters Draconus.",
+   "kw": [
+    "Badalle",
+    "inquisitors",
+    "Voice",
+    "Bonehunters",
+    "Ublala",
+    "Draconus"
+   ]
+  },
+  {
+   "ch": 9020,
+   "title": "Chapter 20",
+   "text": "Olar Ethil tells Silchas what happened to Rake. Setoc finds a wrecked carriage and its survivors, while Krughava grows wary of Tanakalian.",
+   "kw": [
+    "Olar Ethil",
+    "Silchas Ruin",
+    "Rake",
+    "Setoc",
+    "Krughava",
+    "Tanakalian"
+   ]
+  },
+  {
+   "ch": 9021,
+   "title": "Chapter 21",
+   "text": "Sandalath reaches Kharkanas and Yedan returns with a Hust sword. The Elder Gods prepare to free their chained sister as Felash's ship nears Kolanse.",
+   "kw": [
+    "Sandalath",
+    "Kharkanas",
+    "Yedan",
+    "Hust sword",
+    "Elder Gods",
+    "Kolanse"
+   ]
+  },
+  {
+   "ch": 9022,
+   "title": "Chapter 22",
+   "text": "The Snake finds shelter in Icarias and Badalle drives Brayderal away. Kalyth names Gesler and Stormy to lead the K’Chain Che’Malle as their army arrives.",
+   "kw": [
+    "Snake",
+    "Icarias",
+    "Badalle",
+    "Brayderal",
+    "Kalyth",
+    "Gesler",
+    "Stormy"
+   ]
+  },
+  {
+   "ch": 9023,
+   "title": "Chapter 23",
+   "text": "A Nah’ruk army collides with the Bonehunters on its way to fight a different enemy. Keneb falls, Quick Ben is struck by lightning, and the Khundryl are cut down during a charge.",
+   "kw": [
+    "Nah’ruk",
+    "Bonehunters",
+    "Keneb",
+    "Quick Ben",
+    "Khundryl",
+    "lightning"
+   ]
+  },
+  {
+   "ch": 9024,
+   "title": "Chapter 24",
+   "text": "The K’Chain Che’Malle counterattack and Icarium seals a gate from Kalse Rooted. Sinn and Grub destroy sky keeps, while the Elder Gods consider what to do next.",
+   "kw": [
+    "K’Chain Che’Malle",
+    "Icarium",
+    "Kalse Rooted",
+    "Sinn",
+    "Grub",
+    "sky keeps"
+   ]
+  },
+  {
+   "ch": 10001,
+   "title": "Chapter 1",
+   "text": "Cotillion offers freedom to three chained dragons as Calm binds a shattered Icarium. In a besieged keep, Paran receives a visit from Shadowthrone.",
+   "kw": [
+    "Cotillion",
+    "dragons",
+    "Calm",
+    "Icarium",
+    "Paran",
+    "Shadowthrone"
+   ]
+  },
+  {
+   "ch": 10002,
+   "title": "Chapter 2",
+   "text": "Olar Ethil kills the children's guardian and takes Tool's children north. At the battlefield, Bottle draws himself back together from his rats, while Quick Ben recovers a sceptre.",
+   "kw": [
+    "Olar Ethil",
+    "Tool",
+    "Bottle",
+    "rats",
+    "Quick Ben",
+    "sceptre"
+   ]
+  },
+  {
+   "ch": 10003,
+   "title": "Chapter 3",
+   "text": "Felash bargains with Jaghut sorcery to save Shurq's ship. In the south, Kalyth explains the history of the Forkrul Assail in Kolanse to Gesler and Stormy.",
+   "kw": [
+    "Felash",
+    "Shurq",
+    "Jaghut sorcery",
+    "Kalyth",
+    "Gesler",
+    "Stormy",
+    "Kolanse"
+   ]
+  },
+  {
+   "ch": 10004,
+   "title": "Chapter 4",
+   "text": "Tavore's army reorganizes after the battle and Fiddler becomes a captain. Lostara explains what happened when she danced over Tavore, and the allies arrive for a parley.",
+   "kw": [
+    "Tavore",
+    "Fiddler",
+    "Lostara",
+    "Shadow Dance",
+    "Bonehunters",
+    "parley"
+   ]
+  },
+  {
+   "ch": 10005,
+   "title": "Chapter 5",
+   "text": "Sandalath takes the Throne of Darkness and Yedan draws a line in front of Lightfall. In Kolanse the Pures gather around the chained god's heart as a fleet arrives.",
+   "kw": [
+    "Sandalath",
+    "Throne of Darkness",
+    "Yedan",
+    "Lightfall",
+    "Pures",
+    "heart"
+   ]
+  },
+  {
+   "ch": 10006,
+   "title": "Chapter 6",
+   "text": "Tool leads his Imass southeast while two of the Unbound desert him. Sinn recalls striking Keneb with lightning, and Stormy encounters fourteen waiting Jaghut.",
+   "kw": [
+    "Tool",
+    "Imass",
+    "Sinn",
+    "Keneb",
+    "Stormy",
+    "Jaghut"
+   ]
+  },
+  {
+   "ch": 10007,
+   "title": "Chapter 7",
+   "text": "Tavore's plan calls for the Bonehunters to cross the Glass Desert as a decoy while the allies go south. Masan Gilani returns with survivors and five Unbound carrying a greeting.",
+   "kw": [
+    "Tavore",
+    "Glass Desert",
+    "Bonehunters",
+    "Masan Gilani",
+    "Unbound",
+    "Spire"
+   ]
+  },
+  {
+   "ch": 10008,
+   "title": "Chapter 8",
+   "text": "Shadowthrone gives Silchas Ruin a Hust sword while gods gather to discuss the Fallen One. At the Shore, Lightfall cracks and the Liosan break through.",
+   "kw": [
+    "Shadowthrone",
+    "Silchas Ruin",
+    "Hust sword",
+    "Fallen One",
+    "First Shore",
+    "Liosan"
+   ]
+  },
+  {
+   "ch": 10009,
+   "title": "Chapter 9",
+   "text": "Toc recovers a woman's body as Olar Ethil is turned back. On a beach, Sister Equity attacks Shurq's crew and Hood intervenes.",
+   "kw": [
+    "Toc",
+    "Olar Ethil",
+    "Sister Equity",
+    "Shurq",
+    "Hood",
+    "beach"
+   ]
+  },
+  {
+   "ch": 10010,
+   "title": "Chapter 10",
+   "text": "The Letherii watch the Bonehunters enter the Glass Desert, then Gesler and Stormy accept command of the allied force. Tanakalian confronts Krughava and she relinquishes her title.",
+   "kw": [
+    "Letherii",
+    "Glass Desert",
+    "Gesler",
+    "Stormy",
+    "Tanakalian",
+    "Krughava"
+   ]
+  },
+  {
+   "ch": 10011,
+   "title": "Chapter 11",
+   "text": "The Great Ravens leave Black Coral and the soldiers count out their dwindling water. Blistig sets aside his own reserve as Tavore orders horses killed.",
+   "kw": [
+    "Great Ravens",
+    "Black Coral",
+    "Glass Desert",
+    "water",
+    "Blistig",
+    "Tavore"
+   ]
+  },
+  {
+   "ch": 10012,
+   "title": "Chapter 12",
+   "text": "The Shake and their allies repel an attack through Lightfall. When the Liosan return, Yedan leads the Watch into the breach.",
+   "kw": [
+    "Shake",
+    "Lightfall",
+    "Liosan",
+    "Yedan",
+    "Watch",
+    "breach"
+   ]
+  },
+  {
+   "ch": 10013,
+   "title": "Chapter 13",
+   "text": "The southern allies continue around the desert and Hood speaks to Abrastal and Spax through a gate. Krughava rides away to warn Tavore about the Perish.",
+   "kw": [
+    "Hood",
+    "Abrastal",
+    "Spax",
+    "Krughava",
+    "Tavore",
+    "Perish"
+   ]
+  },
+  {
+   "ch": 10014,
+   "title": "Chapter 14",
+   "text": "Badalle drives a swarm away from Mappo with a song. The Bonehunters run desperately short of water, and Fiddler sees figures approaching in the dark.",
+   "kw": [
+    "Badalle",
+    "Mappo",
+    "swarm",
+    "Bonehunters",
+    "water",
+    "Fiddler"
+   ]
+  },
+  {
+   "ch": 10015,
+   "title": "Chapter 15",
+   "text": "Yedan kills a Liosan dragon in the breach and Hounds of Light break through. Shake witches draw Yan Tovis's blood for their sorcery as the defenders take more losses.",
+   "kw": [
+    "Yedan",
+    "Liosan dragon",
+    "Hounds of Light",
+    "Yan Tovis",
+    "Shake",
+    "Lightfall"
+   ]
+  },
+  {
+   "ch": 10016,
+   "title": "Chapter 16",
+   "text": "The Elder Gods free Korabas and the Errant reveals the destruction he wants her to cause. Elsewhere Mappo reaches Icarias and Gruntle clashes with Kilava.",
+   "kw": [
+    "Korabas",
+    "Errant",
+    "Elder Gods",
+    "Mappo",
+    "Icarias",
+    "Gruntle",
+    "Kilava"
+   ]
+  },
+  {
+   "ch": 10017,
+   "title": "Chapter 17",
+   "text": "The Bonehunters meet the Snake and Tavore takes in the children. The reserves are opened, but soldiers continue to die as the army crosses the desert.",
+   "kw": [
+    "Bonehunters",
+    "Snake",
+    "children",
+    "Tavore",
+    "Blistig",
+    "water reserves"
+   ]
+  },
+  {
+   "ch": 10018,
+   "title": "Chapter 18",
+   "text": "Quick Ben and Minala revive Kalam in the Deadhouse. Paran evades Sister Belie's Voice, while Gruntle dies fighting an Eleint and dragons pour into the world.",
+   "kw": [
+    "Quick Ben",
+    "Minala",
+    "Kalam",
+    "Deadhouse",
+    "Paran",
+    "Gruntle",
+    "Eleint"
+   ]
+  },
+  {
+   "ch": 10019,
+   "title": "Chapter 19",
+   "text": "Yedan dies after killing a dragon in the final battle for the Shore. The Andii arrive and drive the Liosan back through Lightfall.",
+   "kw": [
+    "Yedan",
+    "First Shore",
+    "dragon",
+    "Andii",
+    "Liosan",
+    "Lightfall"
+   ]
+  },
+  {
+   "ch": 10020,
+   "title": "Chapter 20",
+   "text": "Hanavat's newborn is given to Rutt, and Blistig stabs the quartermaster. Tavore cuts her hand with Mael's knife and brings water out of the ground.",
+   "kw": [
+    "Hanavat",
+    "Rutt",
+    "Blistig",
+    "Pores",
+    "Tavore",
+    "Mael",
+    "water"
+   ]
+  },
+  {
+   "ch": 10021,
+   "title": "Chapter 21",
+   "text": "Quick Ben draws Sister Belie out and Kalam kills her, allowing Paran to turn south. Armies gather at Blessed Gift while Picker reminds Karsa of his vow.",
+   "kw": [
+    "Quick Ben",
+    "Kalam",
+    "Sister Belie",
+    "Paran",
+    "Blessed Gift",
+    "Picker",
+    "Karsa"
+   ]
+  },
+  {
+   "ch": 10022,
+   "title": "Chapter 22",
+   "text": "Draconus kills Kilmandaros and Sechul Lath as dragons battle Korabas. Paran's force breaks the enemy at a mountain pass and the Perish there surrender.",
+   "kw": [
+    "Draconus",
+    "Kilmandaros",
+    "Sechul Lath",
+    "Korabas",
+    "Paran",
+    "Perish"
+   ]
+  },
+  {
+   "ch": 10023,
+   "title": "Chapter 23",
+   "text": "Tavore's allies fight at Blessed Gift and storm the Spire, where Hood kills Reverence and frees the god's heart. Karsa destroys Fener's temple and the god's blood makes the Imass mortal.",
+   "kw": [
+    "Blessed Gift",
+    "Spire",
+    "Hood",
+    "Reverence",
+    "heart",
+    "Fener",
+    "Imass"
+   ]
+  },
+  {
+   "ch": 10024,
+   "title": "Chapter 24",
+   "text": "The marines defend the reborn god while Tavore's regulars hold until Paran arrives. The god binds Korabas and Cotillion sends him home, ending his captivity.",
+   "kw": [
+    "marines",
+    "Tavore",
+    "Paran",
+    "Crippled God",
+    "Korabas",
+    "Cotillion",
+    "Elan barrow"
+   ]
+  },
+  {
+   "ch": 10025,
+   "title": "Epilogue I",
+   "text": "Gesler and Stormy are buried at the Spire. Fiddler plays a new fiddle and calls Whiskeyjack back to Korlat.",
+   "kw": [
+    "Gesler",
+    "Stormy",
+    "Spire",
+    "Fiddler",
+    "Whiskeyjack",
+    "Korlat"
+   ]
+  },
+  {
+   "ch": 10026,
+   "title": "Epilogue II",
+   "text": "Quiet scenes follow the end of the campaign. In Malaz harbour, an old man fishes as the story closes with a request to remember the fallen.",
+   "kw": [
+    "Malaz harbour",
+    "fishing",
+    "memory",
+    "fallen",
+    "soldiers"
+   ]
+  }
+ ],
+ "chars": [
+  {
+   "id": "paran",
+   "n": "Ganoes Paran",
+   "r": "Malazan nobleman",
+   "a": 0,
+   "x": 485,
+   "y": 420,
+   "f": [
+    [
+     0,
+     "Watches the Mouse Quarter burn from Mock’s Hold."
+    ],
+    [
+     1,
+     "Is recruited by Lorn to investigate the Itko Kan massacre."
+    ],
+    [
+     3,
+     "Joins the Bridgeburners under orders concerning Sorry."
+    ],
+    [
+     4,
+     "Returns to life after Oponn intervenes."
+    ],
+    [
+     15,
+     "Helps two Hounds escape from Dragnipur."
+    ],
+    [
+     22,
+     "Helps the Azath seize the Finnest."
+    ],
+    [
+     56,
+     "Silverfox names him Master of the Deck."
+    ],
+    [
+     75,
+     "Meets Draconus inside Dragnipur."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "laseen",
+   "n": "Surly",
+   "r": "Imperial official",
+   "a": 0,
+   "x": 184,
+   "y": 1031,
+   "f": [
+    [
+     0,
+     "Enforces a prohibition on sorcery."
+    ],
+    [
+     1,
+     "Is now Empress Laseen."
+    ],
+    [
+     1,
+     "Speaks to Paran after the Itko Kan investigation begins."
+    ]
+   ],
+   "rs": [
+    [
+     1,
+     "Empress Laseen"
+    ]
+   ]
+  },
+  {
+   "id": "whiskeyjack",
+   "n": "Whiskeyjack",
+   "r": "Malazan soldier",
+   "a": 0,
+   "x": 35,
+   "y": 199,
+   "f": [
+    [
+     0,
+     "Advises young Paran against a soldier’s life."
+    ],
+    [
+     3,
+     "Leads the Bridgeburners Paran is sent to join."
+    ],
+    [
+     8,
+     "Plans a covert approach to Darujhistan."
+    ],
+    [
+     25,
+     "Receives treatment for his leg from Mallet."
+    ],
+    [
+     55,
+     "Intervenes when Kallor seizes Silverfox."
+    ],
+    [
+     65,
+     "Becomes Korlat's lover."
+    ],
+    [
+     76,
+     "Is killed by Kallor while protecting Silverfox."
+    ]
+   ],
+   "main": true,
+   "dead": 76
+  },
+  {
+   "id": "sorry",
+   "n": "Fishergirl",
+   "r": "Itko Kan resident",
+   "a": 1,
+   "x": 455,
+   "y": 975,
+   "f": [
+    [
+     1,
+     "Is possessed by Cotillion and takes the name Sorry."
+    ],
+    [
+     3,
+     "Is the target of Paran’s secret assignment."
+    ],
+    [
+     15,
+     "Is freed when Shadowthrone recalls Cotillion."
+    ],
+    [
+     16,
+     "Takes the name Apsalar."
+    ],
+    [
+     157,
+     "Kills Pearl and is released from her assignment."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     1,
+     "Sorry"
+    ],
+    [
+     16,
+     "Apsalar"
+    ]
+   ]
+  },
+  {
+   "id": "cotillion",
+   "n": "Cotillion",
+   "r": "Shadow figure",
+   "a": 1,
+   "x": 69,
+   "y": 566,
+   "f": [
+    [
+     1,
+     "Claims a fishergirl on the coast with Ammanas."
+    ],
+    [
+     4,
+     "Becomes part of the Bridgeburners’ suspicions about Shadow."
+    ],
+    [
+     15,
+     "Is recalled from the girl after Rake confronts Shadowthrone."
+    ]
+   ],
+   "rs": [
+    [
+     31,
+     "Dancer"
+    ]
+   ]
+  },
+  {
+   "id": "shadowthrone",
+   "n": "Ammanas",
+   "r": "Shadow figure",
+   "a": 1,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     1,
+     "Plans to use the fishergirl against Laseen."
+    ],
+    [
+     12,
+     "Bargains with Quick Ben."
+    ],
+    [
+     15,
+     "Recalls Cotillion after Rake kills two Hounds."
+    ]
+   ],
+   "rs": [
+    [
+     12,
+     "Shadowthrone"
+    ],
+    [
+     31,
+     "Kellanved"
+    ]
+   ]
+  },
+  {
+   "id": "lorn",
+   "n": "Lorn",
+   "r": "Imperial Adjunct",
+   "a": 1,
+   "x": 216,
+   "y": -215,
+   "f": [
+    [
+     1,
+     "Recruits Paran after the Itko Kan massacre."
+    ],
+    [
+     9,
+     "Is saved from Barghast attackers by Tool."
+    ],
+    [
+     16,
+     "Enters the barrow with Tool."
+    ],
+    [
+     18,
+     "Takes the Finnest."
+    ],
+    [
+     23,
+     "Dies while carrying out her mission in Darujhistan."
+    ]
+   ],
+   "main": true,
+   "dead": 23
+  },
+  {
+   "id": "tattersail",
+   "n": "Tattersail",
+   "r": "Malazan mage",
+   "a": 2,
+   "x": 1166,
+   "y": 498,
+   "f": [
+    [
+     2,
+     "Survives the magical battle at Pale."
+    ],
+    [
+     2,
+     "Takes custody of Hairlock in puppet form."
+    ],
+    [
+     10,
+     "Appears to die in the fire with Bellurdan."
+    ],
+    [
+     11,
+     "Her soul is part of the rite that gives a child a new life."
+    ]
+   ],
+   "main": true,
+   "dead": 10
+  },
+  {
+   "id": "quick-ben",
+   "n": "Quick Ben",
+   "r": "Bridgeburner mage",
+   "a": 2,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     2,
+     "Helps preserve Hairlock in a puppet."
+    ],
+    [
+     12,
+     "Bargains with Shadowthrone."
+    ],
+    [
+     15,
+     "Turns against Hairlock."
+    ],
+    [
+     25,
+     "Remains with Whiskeyjack after the fighting."
+    ],
+    [
+     54,
+     "Learns that the Crippled God is poisoning Burn."
+    ],
+    [
+     60,
+     "His history with eleven mages is revealed."
+    ],
+    [
+     70,
+     "Uses Talamandas to shield himself in the warrens."
+    ],
+    [
+     77,
+     "Helps take the Seer to Burn."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "kalam",
+   "n": "Kalam",
+   "r": "Bridgeburner",
+   "a": 2,
+   "x": 190,
+   "y": 376,
+   "f": [
+    [
+     2,
+     "Works with Quick Ben on the Hairlock arrangement."
+    ],
+    [
+     13,
+     "Is wounded during the rooftop fight."
+    ],
+    [
+     22,
+     "Realizes the mines could ignite the city’s gas."
+    ],
+    [
+     25,
+     "Leaves Darujhistan with Crokus and Apsalar."
+    ],
+    [
+     31,
+     "Delivers the Book of Dryjhna to Sha’ik."
+    ],
+    [
+     35,
+     "Helps Keneb and his family."
+    ],
+    [
+     48,
+     "Fights the Claw in Malaz City."
+    ],
+    [
+     49,
+     "Spares Laseen after speaking to her."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "hairlock",
+   "n": "Hairlock",
+   "r": "Malazan mage",
+   "a": 2,
+   "x": 790,
+   "y": 1423,
+   "f": [
+    [
+     2,
+     "Is gravely injured at Pale and survives in a puppet."
+    ],
+    [
+     8,
+     "Discusses the attack on Tattersail with Quick Ben."
+    ],
+    [
+     15,
+     "Attacks Toc and is destroyed by the Hounds."
+    ]
+   ],
+   "dead": 15
+  },
+  {
+   "id": "tayschrenn",
+   "n": "Tayschrenn",
+   "r": "Imperial High Mage",
+   "a": 2,
+   "x": -436,
+   "y": 348,
+   "f": [
+    [
+     2,
+     "Leads the magical attack on Moon’s Spawn."
+    ],
+    [
+     2,
+     "The attack kills several mages on his own side."
+    ],
+    [
+     9,
+     "Faces Lorn in Pale after she returns wounded."
+    ],
+    [
+     76,
+     "Reveals that he has been traveling as Artanthos."
+    ]
+   ]
+  },
+  {
+   "id": "dujek",
+   "n": "Dujek Onearm",
+   "r": "Malazan High Fist",
+   "a": 2,
+   "x": 1200,
+   "y": 739,
+   "f": [
+    [
+     2,
+     "Announces the plan to attack Moon’s Spawn."
+    ],
+    [
+     18,
+     "Discusses the Empire’s campaign and the Pannion threat with Whiskeyjack and Paran."
+    ],
+    [
+     24,
+     "His command is declared outlaw."
+    ],
+    [
+     49,
+     "Laseen reveals that his outlawry is a ruse."
+    ],
+    [
+     55,
+     "Agrees to relieve Capustan with Brood."
+    ],
+    [
+     75,
+     "Moves troops by air toward Coral."
+    ],
+    [
+     149,
+     "Dies of the plague."
+    ]
+   ],
+   "dead": 149
+  },
+  {
+   "id": "rake",
+   "n": "Anomander Rake",
+   "r": "Lord of Moon’s Spawn",
+   "a": 2,
+   "x": 768,
+   "y": 267,
+   "f": [
+    [
+     2,
+     "Withdraws Moon’s Spawn from Pale after the magical battle."
+    ],
+    [
+     6,
+     "Meets Baruk in Darujhistan."
+    ],
+    [
+     15,
+     "Kills two Hounds with Dragnipur."
+    ],
+    [
+     24,
+     "Defeats the Galayn Lord."
+    ],
+    [
+     71,
+     "Captures Anaster."
+    ],
+    [
+     77,
+     "Brings Moon’s Spawn into the battle at Coral."
+    ],
+    [
+     207,
+     "Beheads Hood with Dragnipur."
+    ],
+    [
+     209,
+     "Dies fighting Traveller."
+    ]
+   ],
+   "main": true,
+   "dead": 209
+  },
+  {
+   "id": "kruppe",
+   "n": "Kruppe",
+   "r": "Darujhistan resident",
+   "a": 5,
+   "x": -309,
+   "y": 598,
+   "f": [
+    [
+     5,
+     "Dreams about whether to flee the city."
+    ],
+    [
+     7,
+     "Encounters K’rul in a dream."
+    ],
+    [
+     11,
+     "Witnesses the rite connected to Tattersail’s rebirth."
+    ],
+    [
+     21,
+     "Releases Circle Breaker from service."
+    ],
+    [
+     186,
+     "Begins telling the tale by a fire."
+    ],
+    [
+     209,
+     "Brawls with Iskaral Pust over Dragnipur."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "crokus",
+   "n": "Crokus Younghand",
+   "r": "Darujhistan thief",
+   "a": 5,
+   "x": 504,
+   "y": 240,
+   "f": [
+    [
+     5,
+     "Escapes from the rooftops after finding a coin."
+    ],
+    [
+     13,
+     "Returns Challice’s jewels."
+    ],
+    [
+     16,
+     "Suggests Apsalar as a name for the girl freed from Cotillion."
+    ],
+    [
+     24,
+     "Helps Baruk survive an attack."
+    ],
+    [
+     207,
+     "Kills Gorlas at the mine."
+    ],
+    [
+     210,
+     "Leaves Darujhistan with Spite."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     85,
+     "Cutter"
+    ]
+   ]
+  },
+  {
+   "id": "baruk",
+   "n": "Baruk",
+   "r": "High Alchemist",
+   "a": 6,
+   "x": 1231,
+   "y": -61,
+   "f": [
+    [
+     6,
+     "Meets Anomander Rake after hearing from Crone."
+    ],
+    [
+     12,
+     "Looks into the convergence around the Jaghut barrow."
+    ],
+    [
+     24,
+     "Survives Vorcan’s attack with help from Crokus."
+    ]
+   ]
+  },
+  {
+   "id": "rallick",
+   "n": "Rallick Nom",
+   "r": "Darujhistan assassin",
+   "a": 6,
+   "x": 315,
+   "y": 1213,
+   "f": [
+    [
+     6,
+     "Kills Councilman Lim."
+    ],
+    [
+     17,
+     "Sets out to stop Ocelot from killing Coll."
+    ],
+    [
+     18,
+     "Kills Ocelot."
+    ],
+    [
+     21,
+     "Kills Turban Orr in a duel."
+    ],
+    [
+     24,
+     "Enters the Azath with Vorcan."
+    ]
+   ]
+  },
+  {
+   "id": "coll",
+   "n": "Coll",
+   "r": "Darujhistan resident",
+   "a": 6,
+   "x": -27,
+   "y": -271,
+   "f": [
+    [
+     17,
+     "Is the target of a contract given to Ocelot."
+    ],
+    [
+     18,
+     "Is treated by Mallet at the Phoenix Inn."
+    ],
+    [
+     21,
+     "Rallick and Murillio act against the people who displaced him."
+    ]
+   ]
+  },
+  {
+   "id": "murillio",
+   "n": "Murillio",
+   "r": "Darujhistan resident",
+   "a": 6,
+   "x": 937,
+   "y": -177,
+   "f": [
+    [
+     7,
+     "Gets invitations for the scheme involving Lady Simtal."
+    ],
+    [
+     14,
+     "Travels with the party into the Gadrobi Hills."
+    ],
+    [
+     21,
+     "Confronts Lady Simtal during the fête."
+    ],
+    [
+     195,
+     "Promises to look for Harllo."
+    ],
+    [
+     203,
+     "Is killed by Gorlas at the mine."
+    ]
+   ],
+   "dead": 203
+  },
+  {
+   "id": "toc",
+   "n": "Toc the Younger",
+   "r": "Malazan scout",
+   "a": 9,
+   "x": 390,
+   "y": 722,
+   "f": [
+    [
+     9,
+     "Escorts the wounded Lorn to Pale."
+    ],
+    [
+     10,
+     "Accompanies Paran when he goes to warn Whiskeyjack."
+    ],
+    [
+     15,
+     "Disappears after Hairlock attacks him."
+    ],
+    [
+     53,
+     "Wakes at Morn and finds Tool."
+    ],
+    [
+     64,
+     "The Seer gives him to the Matron."
+    ],
+    [
+     77,
+     "Dies at Coral and returns in Anaster's body."
+    ],
+    [
+     182,
+     "Dies covering the escape of Awl children."
+    ]
+   ],
+   "dead": 182,
+   "rs": [
+    [
+     64,
+     "The Defier"
+    ],
+    [
+     166,
+     "Toc the Unlucky"
+    ]
+   ]
+  },
+  {
+   "id": "tool",
+   "n": "Onos T’oolan",
+   "r": "T’lan Imass warrior",
+   "a": 9,
+   "x": -92,
+   "y": 762,
+   "f": [
+    [
+     9,
+     "Intervenes when Lorn is attacked by Barghast warriors."
+    ],
+    [
+     16,
+     "Enters the Jaghut barrow with Lorn."
+    ],
+    [
+     52,
+     "Kilava is his sister."
+    ],
+    [
+     53,
+     "Meets Toc at Morn."
+    ],
+    [
+     77,
+     "Becomes mortal again."
+    ],
+    [
+     224,
+     "Stabs himself in an attempt to save the Senan."
+    ],
+    [
+     227,
+     "Olar Ethil raises him as a T’lan Imass."
+    ],
+    [
+     259,
+     "Becomes mortal again and finds Hetan alive."
+    ]
+   ],
+   "rs": [
+    [
+     9,
+     "Tool"
+    ]
+   ]
+  },
+  {
+   "id": "raest",
+   "n": "Raest",
+   "r": "Jaghut Tyrant",
+   "a": 20,
+   "x": -545,
+   "y": -149,
+   "f": [
+    [
+     20,
+     "Emerges from the barrow and fights dragons."
+    ],
+    [
+     22,
+     "Takes possession of Mammot."
+    ],
+    [
+     22,
+     "Is taken by the Azath."
+    ]
+   ]
+  },
+  {
+   "id": "felisin",
+   "n": "Felisin Paran",
+   "r": "Malazan prisoner",
+   "a": 26,
+   "x": 686,
+   "y": 55,
+   "f": [
+    [
+     26,
+     "Is sent away in the purge of the nobility."
+    ],
+    [
+     29,
+     "Relies on Beneth's protection at Skullcup."
+    ],
+    [
+     37,
+     "Learns that Baudin was sent to protect her."
+    ],
+    [
+     41,
+     "Takes on the role of Sha’ik."
+    ],
+    [
+     50,
+     "Takes Felisin Younger with her to Raraku."
+    ],
+    [
+     105,
+     "Is killed by Tavore, who does not recognize her."
+    ]
+   ],
+   "main": true,
+   "dead": 105,
+   "rs": [
+    [
+     41,
+     "Sha’ik"
+    ]
+   ]
+  },
+  {
+   "id": "heboric",
+   "n": "Heboric",
+   "r": "Malazan prisoner",
+   "a": 26,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     26,
+     "Is chained alongside Felisin."
+    ],
+    [
+     29,
+     "Draws Sawark's attention at Skullcup."
+    ],
+    [
+     33,
+     "Touches a giant jade hand in the desert."
+    ],
+    [
+     40,
+     "Survives the swarm's attack with Felisin."
+    ],
+    [
+     92,
+     "Regains his sight and wakes bearing Treach’s marks."
+    ],
+    [
+     145,
+     "Is killed in the attack on Cutter’s party."
+    ],
+    [
+     154,
+     "His spirit returns and receives the souls in the falling jade."
+    ]
+   ],
+   "main": true,
+   "dead": 145
+  },
+  {
+   "id": "baudin",
+   "n": "Baudin",
+   "r": "Malazan prisoner",
+   "a": 26,
+   "x": 1423,
+   "y": 638,
+   "f": [
+    [
+     26,
+     "Is sent to the mines with Felisin and Heboric."
+    ],
+    [
+     32,
+     "Escapes Skullcup with both prisoners."
+    ],
+    [
+     37,
+     "Reveals that he is a Talon working for Tavore."
+    ],
+    [
+     40,
+     "Dies helping Felisin escape."
+    ]
+   ],
+   "dead": 40
+  },
+  {
+   "id": "fiddler",
+   "n": "Fiddler",
+   "r": "Bridgeburner sapper",
+   "a": 27,
+   "x": 850,
+   "y": 962,
+   "f": [
+    [
+     28,
+     "Helps obtain the Book of Dryjhna."
+    ],
+    [
+     31,
+     "Connects the rulers of Shadow to the former imperial leadership."
+    ],
+    [
+     44,
+     "Uses a conch against Gryllen."
+    ],
+    [
+     49,
+     "Reenlists in the Malazan army."
+    ],
+    [
+     260,
+     "Leads the marines defending the god on the barrow."
+    ],
+    [
+     261,
+     "Calls Whiskeyjack back to Korlat by playing a fiddle."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     84,
+     "Strings"
+    ]
+   ]
+  },
+  {
+   "id": "coltaine",
+   "n": "Coltaine",
+   "r": "Wickan commander",
+   "a": 27,
+   "x": 1705,
+   "y": 247,
+   "f": [
+    [
+     28,
+     "Plans to hold Hissar."
+    ],
+    [
+     36,
+     "Gets his column across the Sekala."
+    ],
+    [
+     46,
+     "Puts Duiker in charge of getting the refugees to Aren."
+    ],
+    [
+     47,
+     "Dies when Squint shoots him on the cross."
+    ]
+   ],
+   "main": true,
+   "dead": 47
+  },
+  {
+   "id": "mappo",
+   "n": "Mappo Runt",
+   "r": "Trell traveler",
+   "a": 27,
+   "x": 629,
+   "y": 1131,
+   "f": [
+    [
+     27,
+     "Travels with Icarium."
+    ],
+    [
+     28,
+     "Meets Iskaral Pust at the temple."
+    ],
+    [
+     44,
+     "Knocks Icarium unconscious to forestall his rage."
+    ],
+    [
+     50,
+     "Continues traveling with him after Aren."
+    ],
+    [
+     260,
+     "Is killed by Calm."
+    ]
+   ],
+   "main": true,
+   "dead": 260
+  },
+  {
+   "id": "icarium",
+   "n": "Icarium",
+   "r": "Wandering traveler",
+   "a": 27,
+   "x": 1013,
+   "y": 321,
+   "f": [
+    [
+     27,
+     "Encounters Ryllandaras with Mappo."
+    ],
+    [
+     28,
+     "Meets Iskaral Pust."
+    ],
+    [
+     44,
+     "Loses consciousness when Mappo strikes him."
+    ],
+    [
+     50,
+     "Does not recall the events his companion remembers."
+    ],
+    [
+     236,
+     "Seals the Nah’ruk gate from Kalse Rooted."
+    ],
+    [
+     237,
+     "Is found broken and bound by Calm."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "duiker",
+   "n": "Duiker",
+   "r": "Imperial historian",
+   "a": 28,
+   "x": -390,
+   "y": 802,
+   "f": [
+    [
+     28,
+     "Joins Coltaine's command."
+    ],
+    [
+     36,
+     "Rejoins the column at the Sekala."
+    ],
+    [
+     46,
+     "Leads the refugees ahead toward Aren."
+    ],
+    [
+     48,
+     "Is crucified after Pormqual surrenders."
+    ],
+    [
+     78,
+     "Returns to life and begins recounting the Chain of Dogs."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "pust",
+   "n": "Iskaral Pust",
+   "r": "Temple priest",
+   "a": 28,
+   "x": -196,
+   "y": -28,
+   "f": [
+    [
+     28,
+     "Encounters Mappo and Icarium at his temple."
+    ],
+    [
+     41,
+     "Travels in the vicinity of Tremorlor."
+    ],
+    [
+     48,
+     "The Azath separates Mappo and Icarium from the others."
+    ]
+   ]
+  },
+  {
+   "id": "kulp",
+   "n": "Kulp",
+   "r": "Malazan mage",
+   "a": 29,
+   "x": 831,
+   "y": -373,
+   "f": [
+    [
+     29,
+     "Watches the Wickans prepare with Duiker."
+    ],
+    [
+     34,
+     "Helps take the escaped prisoners aboard the Silanda."
+    ],
+    [
+     37,
+     "Finds a way out by following a dragon."
+    ],
+    [
+     40,
+     "Is killed by a swarm."
+    ]
+   ],
+   "dead": 40
+  },
+  {
+   "id": "sormo",
+   "n": "Sormo E’nath",
+   "r": "Wickan warlock",
+   "a": 30,
+   "x": 1899,
+   "y": 382,
+   "f": [
+    [
+     30,
+     "Undertakes a ritual that draws shapeshifters."
+    ],
+    [
+     36,
+     "The crossing involves a sorcerous fight with the Semk god."
+    ],
+    [
+     42,
+     "Dies at the Vathar and butterflies arrive."
+    ]
+   ],
+   "dead": 42
+  },
+  {
+   "id": "shaik",
+   "n": "Sha’ik",
+   "r": "Whirlwind prophetess",
+   "a": 31,
+   "x": -283,
+   "y": 1254,
+   "f": [
+    [
+     31,
+     "Receives the Book of Dryjhna from Kalam."
+    ],
+    [
+     31,
+     "Is killed by Red Blades."
+    ],
+    [
+     40,
+     "Her followers recognize Felisin as her successor."
+    ]
+   ],
+   "dead": 31
+  },
+  {
+   "id": "gesler",
+   "n": "Gesler",
+   "r": "Malazan marine",
+   "a": 32,
+   "x": 865,
+   "y": 1212,
+   "f": [
+    [
+     32,
+     "Encounters Duiker and Kulp."
+    ],
+    [
+     34,
+     "His marines take the escaped prisoners aboard the Silanda."
+    ],
+    [
+     37,
+     "Survives the fiery journey into Raraku."
+    ],
+    [
+     234,
+     "Becomes the Che’Malle’s Mortal Sword."
+    ],
+    [
+     259,
+     "Dies at the Spire."
+    ]
+   ],
+   "dead": 259
+  },
+  {
+   "id": "stormy",
+   "n": "Stormy",
+   "r": "Malazan marine",
+   "a": 32,
+   "x": -434,
+   "y": 50,
+   "f": [
+    [
+     34,
+     "Travels aboard the Silanda with Gesler."
+    ],
+    [
+     144,
+     "Learns Truth died in Y’Ghatan."
+    ],
+    [
+     234,
+     "Becomes Shield Anvil of the K’Chain Che’Malle."
+    ],
+    [
+     259,
+     "Dies taking Sinn down the stairs at the Spire."
+    ]
+   ],
+   "dead": 259
+  },
+  {
+   "id": "tavore",
+   "n": "Tavore Paran",
+   "r": "Malazan noblewoman",
+   "a": 37,
+   "x": 374,
+   "y": 506,
+   "f": [
+    [
+     37,
+     "Sent Baudin to keep Felisin alive."
+    ],
+    [
+     56,
+     "Dujek tells Ganoes she is Adjunct."
+    ],
+    [
+     105,
+     "Kills Sha’ik without recognizing Felisin."
+    ],
+    [
+     150,
+     "Welcomes the survivors of Y’Ghatan back to the army."
+    ],
+    [
+     157,
+     "Leaves the Empire after meeting Laseen."
+    ],
+    [
+     184,
+     "Meets Tehol in Letheras."
+    ],
+    [
+     256,
+     "Uses Mael’s knife to draw water from the Glass Desert."
+    ],
+    [
+     260,
+     "Is reunited with Ganoes on the battlefield."
+    ]
+   ]
+  },
+  {
+   "id": "pearl",
+   "n": "Salk Elan",
+   "r": "Ragstopper passenger",
+   "a": 41,
+   "x": 302,
+   "y": 121,
+   "f": [
+    [
+     41,
+     "Claims to have arranged Kalam's passage."
+    ],
+    [
+     43,
+     "Fights a summoned creature aboard ship with Kalam."
+    ],
+    [
+     46,
+     "Reveals himself as Pearl and casts Kalam overboard."
+    ],
+    [
+     157,
+     "Wounds Kalam and is killed by Apsalar."
+    ]
+   ],
+   "dead": 157,
+   "rs": [
+    [
+     46,
+     "Pearl"
+    ]
+   ]
+  },
+  {
+   "id": "kilava",
+   "n": "Kilava",
+   "r": "Renegade Bonecaster",
+   "a": 52,
+   "x": 387,
+   "y": -643,
+   "f": [
+    [
+     52,
+     "Tries to save two Jaghut children by sending them through the Rent."
+    ],
+    [
+     52,
+     "Declares she will refuse the Ritual of Tellann."
+    ],
+    [
+     59,
+     "Cradles Treach as he dies and meets Tool."
+    ],
+    [
+     77,
+     "Reaches Morn as the Seer's fate is being decided."
+    ]
+   ]
+  },
+  {
+   "id": "kallor",
+   "n": "Kallor",
+   "r": "Fallen emperor",
+   "a": 52,
+   "x": 634,
+   "y": 823,
+   "f": [
+    [
+     52,
+     "Destroys his empire and is cursed by the Elder Gods."
+    ],
+    [
+     55,
+     "Seizes Silverfox during the parley."
+    ],
+    [
+     65,
+     "Accepts Gethol's offer."
+    ],
+    [
+     76,
+     "Kills Whiskeyjack and escapes Tayschrenn."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "draconus",
+   "n": "Draconus",
+   "r": "Elder God",
+   "a": 52,
+   "x": 463,
+   "y": 1745,
+   "f": [
+    [
+     52,
+     "Is among the gods who curse Kallor."
+    ],
+    [
+     75,
+     "Paran meets him inside Dragnipur."
+    ],
+    [
+     211,
+     "Is freed when Brood breaks Dragnipur."
+    ],
+    [
+     230,
+     "Returns in the flesh at the Barghast battlefield."
+    ],
+    [
+     258,
+     "Kills Kilmandaros and Sechul Lath."
+    ]
+   ]
+  },
+  {
+   "id": "gruntle",
+   "n": "Gruntle",
+   "r": "Caravan captain",
+   "a": 53,
+   "x": 1468,
+   "y": 162,
+   "f": [
+    [
+     53,
+     "Guards Keruli's caravan."
+    ],
+    [
+     58,
+     "Harllo takes a blow intended for him."
+    ],
+    [
+     66,
+     "Rallies civilians to defend Capustan."
+    ],
+    [
+     68,
+     "Is named Treach's Mortal Sword."
+    ],
+    [
+     69,
+     "Takes Treach's torcs from Picker."
+    ],
+    [
+     254,
+     "Dies killing an Eleint at Starvald Demelain."
+    ]
+   ],
+   "main": true,
+   "dead": 254
+  },
+  {
+   "id": "envy",
+   "n": "Lady Envy",
+   "r": "Sorceress",
+   "a": 53,
+   "x": 1409,
+   "y": 1153,
+   "f": [
+    [
+     53,
+     "Travels north with Toc and Tool."
+    ],
+    [
+     59,
+     "Learns from K’rul what the warrens are made of."
+    ],
+    [
+     61,
+     "Crosses into the Domin."
+    ],
+    [
+     72,
+     "Hears Lanas Tog's account of Assail."
+    ]
+   ]
+  },
+  {
+   "id": "keruli",
+   "n": "Keruli",
+   "r": "Caravan employer",
+   "a": 53,
+   "x": -40,
+   "y": 1182,
+   "f": [
+    [
+     53,
+     "Hires Gruntle's party."
+    ],
+    [
+     58,
+     "Reveals that his god is an Elder God."
+    ],
+    [
+     66,
+     "Speaks to the Mask Council about a traitor."
+    ],
+    [
+     72,
+     "Is identified as K’rul."
+    ]
+   ],
+   "rs": [
+    [
+     72,
+     "K’rul"
+    ]
+   ]
+  },
+  {
+   "id": "picker",
+   "n": "Picker",
+   "r": "Bridgeburner corporal",
+   "a": 54,
+   "x": -788,
+   "y": 410,
+   "f": [
+    [
+     54,
+     "Buys ivory torcs that lock onto her arm."
+    ],
+    [
+     69,
+     "Passes the torcs to Gruntle."
+    ],
+    [
+     73,
+     "Paran promotes her to lieutenant."
+    ],
+    [
+     78,
+     "Helps open a bar in the former temple."
+    ]
+   ]
+  },
+  {
+   "id": "crippled-god",
+   "n": "Crippled God",
+   "r": "Chained deity",
+   "a": 54,
+   "x": 162,
+   "y": 810,
+   "f": [
+    [
+     54,
+     "Accepts a set of cards from Munug."
+    ],
+    [
+     54,
+     "Is poisoning Burn."
+    ],
+    [
+     60,
+     "Recruits Gethol for his new House."
+    ],
+    [
+     116,
+     "Links the sword’s power to Rhulad’s deaths."
+    ],
+    [
+     259,
+     "His heart is freed at the Spire."
+    ],
+    [
+     260,
+     "Chains Korabas and is sent home by Cotillion."
+    ]
+   ],
+   "rs": [
+    [
+     237,
+     "Kaminsod"
+    ]
+   ]
+  },
+  {
+   "id": "brood",
+   "n": "Caladan Brood",
+   "r": "Army commander",
+   "a": 55,
+   "x": 1357,
+   "y": 359,
+   "f": [
+    [
+     55,
+     "Plans the Capustan campaign with the Malazans."
+    ],
+    [
+     67,
+     "Raises mountains with a hammer blow."
+    ],
+    [
+     75,
+     "Chooses a slower approach to Coral after learning of Dujek's move."
+    ],
+    [
+     210,
+     "Raises Rake’s barrow."
+    ],
+    [
+     211,
+     "Shatters Dragnipur."
+    ]
+   ]
+  },
+  {
+   "id": "mhybe",
+   "n": "Mhybe",
+   "r": "Rhivi mother",
+   "a": 55,
+   "x": -230,
+   "y": 226,
+   "f": [
+    [
+     55,
+     "Ages as Silverfox grows."
+    ],
+    [
+     60,
+     "Receives copper ornaments from Kruppe."
+    ],
+    [
+     71,
+     "Encounters Toc in a dream."
+    ],
+    [
+     77,
+     "Her dreamworld receives the memories of the T’lan Imass."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "silverfox",
+   "n": "Silverfox",
+   "r": "Rhivi child",
+   "a": 55,
+   "x": 410,
+   "y": -70,
+   "f": [
+    [
+     55,
+     "Explains that her birth called a Gathering."
+    ],
+    [
+     56,
+     "Tells Paran he is Master of the Deck."
+    ],
+    [
+     71,
+     "Refuses the assembled T’lan Imass their release."
+    ],
+    [
+     77,
+     "Goes with the Imass who intend to help their kin."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "korlat",
+   "n": "Korlat",
+   "r": "Tiste Andii",
+   "a": 55,
+   "x": 264,
+   "y": -453,
+   "f": [
+    [
+     55,
+     "Begins to trust Whiskeyjack at the alliance parley."
+    ],
+    [
+     65,
+     "Becomes Whiskeyjack's lover."
+    ],
+    [
+     76,
+     "Is struck down by Kallor during his attack on Silverfox."
+    ]
+   ]
+  },
+  {
+   "id": "hetan",
+   "n": "Hetan",
+   "r": "Barghast warrior",
+   "a": 58,
+   "x": 1438,
+   "y": -308,
+   "f": [
+    [
+     58,
+     "Joins the caravan with her brothers."
+    ],
+    [
+     62,
+     "Demands the Barghast ancestors' remains from the Mask Council."
+    ],
+    [
+     62,
+     "Finds the canoes beneath the Thrall."
+    ],
+    [
+     229,
+     "Dies in the cold."
+    ],
+    [
+     259,
+     "Is found alive by Tool."
+    ]
+   ]
+  },
+  {
+   "id": "itkovian",
+   "n": "Itkovian",
+   "r": "Grey Swords Shield Anvil",
+   "a": 59,
+   "x": 1350,
+   "y": 942,
+   "f": [
+    [
+     59,
+     "Leads a patrol against the K’ell Hunters."
+    ],
+    [
+     66,
+     "Directs the defense of Capustan."
+    ],
+    [
+     69,
+     "Takes on the pain of the city's dead."
+    ],
+    [
+     77,
+     "Dies after taking on the memories of the T’lan Imass."
+    ],
+    [
+     210,
+     "As the Redeemer, embraces Salind and drives off the Dying God."
+    ]
+   ],
+   "main": true,
+   "dead": 77,
+   "rs": [
+    [
+     198,
+     "The Redeemer"
+    ]
+   ]
+  },
+  {
+   "id": "brukhalian",
+   "n": "Brukhalian",
+   "r": "Grey Swords commander",
+   "a": 59,
+   "x": 360,
+   "y": 1512,
+   "f": [
+    [
+     59,
+     "Contacts Quick Ben from Capustan."
+    ],
+    [
+     59,
+     "Rejects Gethol's offer to escape."
+    ],
+    [
+     68,
+     "Dies in Kulpath's ambush at the Thrall."
+    ]
+   ],
+   "dead": 68
+  },
+  {
+   "id": "anaster",
+   "n": "Anaster",
+   "r": "Tenescowri leader",
+   "a": 61,
+   "x": -296,
+   "y": -463,
+   "f": [
+    [
+     61,
+     "Leads the Tenescowri out of Bastion."
+    ],
+    [
+     71,
+     "Is captured by Rake."
+    ],
+    [
+     74,
+     "Loses his former identity after the Shield Anvil embraces him."
+    ],
+    [
+     77,
+     "His body receives Toc's soul."
+    ]
+   ]
+  },
+  {
+   "id": "seer",
+   "n": "Pannion Seer",
+   "r": "Domin ruler",
+   "a": 64,
+   "x": -578,
+   "y": 533,
+   "f": [
+    [
+     64,
+     "Recognizes the wolf within Toc and gives Toc to the Matron."
+    ],
+    [
+     69,
+     "Escapes Outlook with his prisoner."
+    ],
+    [
+     74,
+     "Plans an ambush at Coral."
+    ],
+    [
+     77,
+     "Is taken to Burn's cavern."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "trull",
+   "n": "Trull Sengar",
+   "r": "Tiste Edur",
+   "a": 79,
+   "x": 944,
+   "y": 749,
+   "f": [
+    [
+     79,
+     "Is shorn and chained in the Nascent."
+    ],
+    [
+     85,
+     "Is freed by Onrack."
+    ],
+    [
+     106,
+     "Prepares to tell Onrack his story."
+    ],
+    [
+     108,
+     "Reports the Letherii seal harvest."
+    ],
+    [
+     115,
+     "Fights as rearguard after Rhulad falls."
+    ],
+    [
+     125,
+     "Takes in a dying demon."
+    ],
+    [
+     132,
+     "Kills Kuru Qan and returns to Rhulad."
+    ],
+    [
+     184,
+     "Is murdered by Sirryn in Letheras."
+    ]
+   ],
+   "main": true,
+   "dead": 184
+  },
+  {
+   "id": "karsa",
+   "n": "Karsa Orlong",
+   "r": "Teblor warrior",
+   "a": 80,
+   "x": 884,
+   "y": 544,
+   "f": [
+    [
+     80,
+     "Leaves for Silver Lake with Bairoth and Delum."
+    ],
+    [
+     81,
+     "Is captured after the raid fails."
+    ],
+    [
+     83,
+     "Meets Leoman and sets out to meet Sha’ik."
+    ],
+    [
+     89,
+     "Defies the Seven's orders."
+    ],
+    [
+     96,
+     "Finishes his flint sword and turns against his gods."
+    ],
+    [
+     104,
+     "Kills Bidithal and fights the Deragoth."
+    ],
+    [
+     105,
+     "Leaves Raraku after its sea returns."
+    ],
+    [
+     184,
+     "Defeats Rhulad and refuses the Crippled God."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "torvald",
+   "n": "Torvald Nom",
+   "r": "Prisoner",
+   "a": 81,
+   "x": -533,
+   "y": 1265,
+   "f": [
+    [
+     81,
+     "Meets Karsa while imprisoned by Silgar."
+    ],
+    [
+     82,
+     "Survives the wreck of the prison ship."
+    ],
+    [
+     83,
+     "Frees Karsa and remains with his kin."
+    ]
+   ]
+  },
+  {
+   "id": "leoman",
+   "n": "Leoman",
+   "r": "Ehrlitan prisoner",
+   "a": 83,
+   "x": 565,
+   "y": -794,
+   "f": [
+    [
+     83,
+     "Leads Karsa out of Ehrlitan and offers to take him to Sha’ik."
+    ],
+    [
+     92,
+     "Leads warriors out under orders to avoid battle."
+    ],
+    [
+     97,
+     "Raids Tavore's supplies against orders."
+    ],
+    [
+     104,
+     "Helps Karsa fight a Deragoth."
+    ],
+    [
+     105,
+     "Disperses the tribes and rides for Y’Ghatan."
+    ]
+   ]
+  },
+  {
+   "id": "gamet",
+   "n": "Gamet",
+   "r": "Malazan Fist",
+   "a": 84,
+   "x": 1396,
+   "y": 1366,
+   "f": [
+    [
+     84,
+     "Takes command of the Eighth Legion."
+    ],
+    [
+     98,
+     "Is injured in the fighting near the barrows."
+    ],
+    [
+     101,
+     "Returns to duty."
+    ],
+    [
+     104,
+     "Dies in his cot and rides with the dead."
+    ]
+   ],
+   "dead": 104
+  },
+  {
+   "id": "lostara",
+   "n": "Lostara Yil",
+   "r": "Malazan officer",
+   "a": 84,
+   "x": 1179,
+   "y": 147,
+   "f": [
+    [
+     84,
+     "Is sent with Pearl to find Felisin."
+    ],
+    [
+     87,
+     "Is visited by Cotillion, and her connection to Bidithal's temple is revealed."
+    ],
+    [
+     91,
+     "Discovers an otataral dragon with Pearl."
+    ],
+    [
+     99,
+     "Shows Pearl the old Sha’ik's remains."
+    ],
+    [
+     102,
+     "Stops Pearl from reaching the oasis."
+    ]
+   ]
+  },
+  {
+   "id": "onrack",
+   "n": "Onrack",
+   "r": "T’lan Imass",
+   "a": 85,
+   "x": 1770,
+   "y": 624,
+   "f": [
+    [
+     85,
+     "Releases Trull from his chains."
+    ],
+    [
+     88,
+     "Loses an arm and is torn free of the Vow."
+    ],
+    [
+     91,
+     "Swears service to Trull."
+    ],
+    [
+     95,
+     "Remembers painting Kilava."
+    ],
+    [
+     106,
+     "Waits at the First Throne to hear Trull's story."
+    ],
+    [
+     172,
+     "Regains a living body."
+    ],
+    [
+     183,
+     "Is reunited with Kilava."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "felisin-younger",
+   "n": "Felisin Younger",
+   "r": "Sha’ik's ward",
+   "a": 86,
+   "x": 1186,
+   "y": -280,
+   "f": [
+    [
+     86,
+     "Walks through the camp with Heboric."
+    ],
+    [
+     92,
+     "Is hidden by L’oric after Bidithal attacks her."
+    ],
+    [
+     104,
+     "Leaves with Heboric, Scillara and Greyfrog."
+    ]
+   ],
+   "rs": [
+    [
+     146,
+     "Sha’ik Reborn"
+    ]
+   ]
+  },
+  {
+   "id": "bidithal",
+   "n": "Bidithal",
+   "r": "Raraku priest",
+   "a": 86,
+   "x": 525,
+   "y": 1348,
+   "f": [
+    [
+     86,
+     "Draws a warning from Heboric over his interest in Felisin Younger."
+    ],
+    [
+     92,
+     "Attacks Felisin Younger."
+    ],
+    [
+     100,
+     "Is pressed into Febryl's plot."
+    ],
+    [
+     104,
+     "Is killed by Karsa."
+    ]
+   ],
+   "dead": 104
+  },
+  {
+   "id": "sinn",
+   "n": "Sinn",
+   "r": "Malazan mage",
+   "a": 88,
+   "x": -947,
+   "y": 245,
+   "f": [
+    [
+     88,
+     "Is with the defenders of B’ridys."
+    ],
+    [
+     141,
+     "Helps the trapped soldiers escape Y’Ghatan."
+    ],
+    [
+     236,
+     "Helps destroy the remaining sky keeps."
+    ],
+    [
+     242,
+     "Remembers striking Keneb with lightning."
+    ],
+    [
+     259,
+     "Dies at the Spire with Stormy."
+    ]
+   ],
+   "dead": 259
+  },
+  {
+   "id": "traveller",
+   "n": "Traveller",
+   "r": "Wandering swordsman",
+   "a": 91,
+   "x": -118,
+   "y": 974,
+   "f": [
+    [
+     91,
+     "Takes Andarist's sword after the battle at Drift Avalii."
+    ],
+    [
+     190,
+     "Survives a shipwreck."
+    ],
+    [
+     192,
+     "Intends to kill Hood."
+    ],
+    [
+     196,
+     "Joins Karsa and Samar Dev on the road to Darujhistan."
+    ],
+    [
+     209,
+     "Kills Rake with Rake's own sword."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     209,
+     "Dassem Ultor"
+    ]
+   ]
+  },
+  {
+   "id": "korabas",
+   "n": "Otataral Dragon",
+   "r": "Chained dragon",
+   "a": 91,
+   "x": 489,
+   "y": -345,
+   "f": [
+    [
+     91,
+     "Pearl and Lostara find her chained in a hidden realm."
+    ],
+    [
+     225,
+     "Silchas names her and tells Rud she is to be freed."
+    ],
+    [
+     252,
+     "Is released by the Elder Gods."
+    ],
+    [
+     258,
+     "Is attacked by the Eleint."
+    ],
+    [
+     260,
+     "Is chained beneath the barrow."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     225,
+     "Korabas"
+    ]
+   ]
+  },
+  {
+   "id": "silchas",
+   "n": "Silchas Ruin",
+   "r": "Tiste Andii commander",
+   "a": 107,
+   "x": -289,
+   "y": -247,
+   "f": [
+    [
+     107,
+     "Is betrayed by Scabandari and imprisoned in an Azath."
+    ],
+    [
+     112,
+     "Appears before Seren's party."
+    ],
+    [
+     132,
+     "Rises from the grounds and defeats the five Seregahl."
+    ],
+    [
+     183,
+     "Uses Kettle and the Finnest to bring a new Azath into being."
+    ],
+    [
+     184,
+     "Is driven off by Fiddler and Quick Ben."
+    ]
+   ]
+  },
+  {
+   "id": "withal",
+   "n": "Withal",
+   "r": "Meckros swordsmith",
+   "a": 107,
+   "x": -632,
+   "y": 1011,
+   "f": [
+    [
+     107,
+     "Survives the destruction of his city and is ordered to forge a sword."
+    ],
+    [
+     123,
+     "Is joined by Sandalath."
+    ],
+    [
+     133,
+     "Tears away the tent and leaves in the boat Mael provides."
+    ],
+    [
+     157,
+     "Is found in Malaz City under the name Foreigner."
+    ],
+    [
+     184,
+     "Breaks the sword he forged."
+    ]
+   ]
+  },
+  {
+   "id": "rhulad",
+   "n": "Rhulad Sengar",
+   "r": "Tiste Edur youth",
+   "a": 108,
+   "x": -133,
+   "y": 442,
+   "f": [
+    [
+     108,
+     "Shows off before his brother's betrothed."
+    ],
+    [
+     115,
+     "Takes the sword and dies in the Jheck attack."
+    ],
+    [
+     116,
+     "Revives during his burial preparations."
+    ],
+    [
+     118,
+     "Forces the Warlock King to kneel and proclaims an empire."
+    ],
+    [
+     123,
+     "Revives after Iron Bars kills him."
+    ],
+    [
+     132,
+     "Takes the throne after surviving the fight with Brys."
+    ],
+    [
+     184,
+     "Falls to Karsa for the last time."
+    ]
+   ],
+   "main": true,
+   "dead": 184
+  },
+  {
+   "id": "fear",
+   "n": "Fear Sengar",
+   "r": "Tiste Edur warrior",
+   "a": 108,
+   "x": 1098,
+   "y": 994,
+   "f": [
+    [
+     110,
+     "Shows his brothers Scabandari's skull."
+    ],
+    [
+     118,
+     "Accepts Rhulad as emperor and gives up Mayen."
+    ],
+    [
+     125,
+     "Clashes with Trull over his conduct in battle."
+    ],
+    [
+     132,
+     "Leaves to seek Scabandari's spirit."
+    ],
+    [
+     183,
+     "Is killed by Clip in the gate cavern."
+    ]
+   ],
+   "dead": 183
+  },
+  {
+   "id": "mosag",
+   "n": "Hannan Mosag",
+   "r": "Warlock King",
+   "a": 108,
+   "x": 1596,
+   "y": 468,
+   "f": [
+    [
+     108,
+     "Refuses permission for a raid and sends the Sengars to retrieve a gift."
+    ],
+    [
+     110,
+     "Uses sorcery against the harvest fleet."
+    ],
+    [
+     118,
+     "Bows to Rhulad."
+    ],
+    [
+     130,
+     "Destroys Letherii battalions with sorcery."
+    ],
+    [
+     184,
+     "Is killed by a Jaghut at Settle Lake."
+    ]
+   ],
+   "dead": 184
+  },
+  {
+   "id": "udinaas",
+   "n": "Udinaas",
+   "r": "Letherii slave",
+   "a": 108,
+   "x": 841,
+   "y": -665,
+   "f": [
+    [
+     108,
+     "Is wounded while protecting Feather Witch."
+    ],
+    [
+     112,
+     "Acquires a shadow companion named Wither."
+    ],
+    [
+     116,
+     "Prepares Rhulad's body and calms him when he revives."
+    ],
+    [
+     122,
+     "Learns Rud Elalle is his son."
+    ],
+    [
+     128,
+     "Hull pays off his debt."
+    ],
+    [
+     132,
+     "Leaves with Fear and the others."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "feather-witch",
+   "n": "Feather Witch",
+   "r": "Letherii slave",
+   "a": 108,
+   "x": 1687,
+   "y": -276,
+   "f": [
+    [
+     108,
+     "Casts the tiles before a Wyval attacks her."
+    ],
+    [
+     114,
+     "Reads danger around the Azath in another casting."
+    ],
+    [
+     122,
+     "Shows Udinaas where his son lives."
+    ],
+    [
+     171,
+     "Takes the Errant’s eye and becomes his High Priestess."
+    ],
+    [
+     184,
+     "Drowns."
+    ]
+   ],
+   "dead": 184
+  },
+  {
+   "id": "seren",
+   "n": "Seren Pedac",
+   "r": "Trade caravan guide",
+   "a": 109,
+   "x": -380,
+   "y": 1028,
+   "f": [
+    [
+     109,
+     "Guides Buruk's party toward Edur territory."
+    ],
+    [
+     111,
+     "Suspects the seal harvest was a deliberate provocation."
+    ],
+    [
+     123,
+     "Survives the fall of Trate with help from Iron Bars."
+    ],
+    [
+     132,
+     "Receives Fear and his companions at her house."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "tehol",
+   "n": "Tehol Beddict",
+   "r": "Letherii financier",
+   "a": 109,
+   "x": 936,
+   "y": 38,
+   "f": [
+    [
+     109,
+     "Takes a commission to wreck the economy."
+    ],
+    [
+     119,
+     "Hires the Rat Catchers’ Guild to evacuate refugees."
+    ],
+    [
+     121,
+     "Delays the collapse despite his leverage over lenders."
+    ],
+    [
+     132,
+     "Is saved by Bugg after the Edur beat him."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "brys",
+   "n": "Brys Beddict",
+   "r": "King's Champion",
+   "a": 109,
+   "x": 641,
+   "y": -533,
+   "f": [
+    [
+     109,
+     "Is shown the Cedance by Kuru Qan."
+    ],
+    [
+     113,
+     "Memorizes the names of forgotten gods."
+    ],
+    [
+     121,
+     "Assigns guards to Tehol."
+    ],
+    [
+     132,
+     "Cripples Rhulad and dies after drinking from the king's goblet."
+    ],
+    [
+     184,
+     "Returns and kills Karos."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bugg",
+   "n": "Bugg",
+   "r": "Tehol's servant",
+   "a": 111,
+   "x": 1133,
+   "y": 1220,
+   "f": [
+    [
+     111,
+     "Recruits Shurq Elalle to steal from Gerun."
+    ],
+    [
+     121,
+     "Bargains with the Pack."
+    ],
+    [
+     131,
+     "Helps imprison the sea demon."
+    ],
+    [
+     132,
+     "Tells Tehol his name is Mael and heals him."
+    ]
+   ],
+   "main": true,
+   "rs": [
+    [
+     132,
+     "Mael"
+    ]
+   ]
+  },
+  {
+   "id": "kettle",
+   "n": "Kettle",
+   "r": "Undead child",
+   "a": 111,
+   "x": 151,
+   "y": 1630,
+   "f": [
+    [
+     111,
+     "Feeds a spy to the Azath grounds."
+    ],
+    [
+     117,
+     "Realizes the tower has died."
+    ],
+    [
+     121,
+     "Learns about the origin of her soul."
+    ],
+    [
+     127,
+     "Bugg reports that she is alive."
+    ],
+    [
+     132,
+     "Leaves with Silchas Ruin and Fear."
+    ],
+    [
+     183,
+     "Is planted with the Finnest and becomes the foundation of a new Azath."
+    ]
+   ]
+  },
+  {
+   "id": "yan-tovis",
+   "n": "Yan Tovis",
+   "r": "Letherii officer",
+   "a": 122,
+   "x": -234,
+   "y": -670,
+   "f": [
+    [
+     122,
+     "Surrenders Fent Reach."
+    ],
+    [
+     172,
+     "Learns she is Queen of the Shake."
+    ],
+    [
+     218,
+     "Chooses the Road of Gallan."
+    ],
+    [
+     220,
+     "Opens the road with her blood."
+    ],
+    [
+     255,
+     "Receives Korlat as her Sister of Night."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "hellian",
+   "n": "Hellian",
+   "r": "Kartool guard sergeant",
+   "a": 134,
+   "x": 1888,
+   "y": 813,
+   "f": [
+    [
+     134,
+     "Helps enter D’rek's temple and discovers the bodies inside."
+    ],
+    [
+     144,
+     "Takes charge of a new squad."
+    ],
+    [
+     156,
+     "Saves Banaschar from a Claw and arrests him."
+    ],
+    [
+     174,
+     "Her squad helps destroy an Edur patrol."
+    ]
+   ]
+  },
+  {
+   "id": "banaschar",
+   "n": "Banaschar",
+   "r": "Former priest",
+   "a": 134,
+   "x": 1088,
+   "y": 1431,
+   "f": [
+    [
+     134,
+     "Calls in Kartool's guards to open D’rek's temple."
+    ],
+    [
+     151,
+     "Tries to get word to Tayschrenn in Malaz City."
+    ],
+    [
+     153,
+     "Tells Pearl why D’rek killed her priests."
+    ],
+    [
+     156,
+     "Is saved from a Claw by Hellian."
+    ]
+   ]
+  },
+  {
+   "id": "dejim",
+   "n": "Dejim Nebrahl",
+   "r": "Imprisoned D’ivers",
+   "a": 134,
+   "x": -638,
+   "y": 201,
+   "f": [
+    [
+     134,
+     "Is freed by the Nameless Ones and turns on them."
+    ],
+    [
+     140,
+     "Ambushes Icarium and Mappo."
+    ],
+    [
+     147,
+     "Loses more bodies to the Deragoth."
+    ],
+    [
+     149,
+     "Its last body is killed in Poliel's temple."
+    ]
+   ],
+   "dead": 149
+  },
+  {
+   "id": "taralack",
+   "n": "Taralack Veed",
+   "r": "Gral outlaw",
+   "a": 134,
+   "x": -869,
+   "y": 939,
+   "f": [
+    [
+     134,
+     "Follows Dejim Nebrahl's trail."
+    ],
+    [
+     143,
+     "Claims to be Icarium's long-time companion."
+    ],
+    [
+     151,
+     "Prepares Icarium as an Edur champion."
+    ],
+    [
+     158,
+     "Helps drag Icarium away from the First Throne."
+    ]
+   ]
+  },
+  {
+   "id": "samar",
+   "n": "Samar Dev",
+   "r": "Inventor and witch",
+   "a": 135,
+   "x": 1074,
+   "y": -746,
+   "f": [
+    [
+     135,
+     "Is rescued by Karsa after her wagon breaks."
+    ],
+    [
+     139,
+     "Discovers mechanisms inside the beast Karsa killed."
+    ],
+    [
+     150,
+     "Sails for Lether with Karsa."
+    ],
+    [
+     169,
+     "Hears Taxilian's warning about the companions of champions."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "bottle",
+   "n": "Bottle",
+   "r": "Malazan squad mage",
+   "a": 136,
+   "x": -771,
+   "y": 19,
+   "f": [
+    [
+     141,
+     "Shares a rat's senses to find a route beneath Y’Ghatan."
+    ],
+    [
+     152,
+     "Channels the Eres’al's power during the encounter with the Edur fleet."
+    ],
+    [
+     157,
+     "Finds Withal in Malaz City."
+    ],
+    [
+     238,
+     "Reassembles himself from his rats."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "faradan",
+   "n": "Faradan Sort",
+   "r": "Malazan captain",
+   "a": 139,
+   "x": 1738,
+   "y": -8,
+   "f": [
+    [
+     139,
+     "Takes over from Kindly."
+    ],
+    [
+     150,
+     "Brings the Y’Ghatan survivors back to Tavore."
+    ],
+    [
+     173,
+     "Lands with Beak on the Letherii coast."
+    ]
+   ]
+  },
+  {
+   "id": "mallick",
+   "n": "Mallick Rel",
+   "r": "Imperial court figure",
+   "a": 151,
+   "x": -102,
+   "y": 1461,
+   "f": [
+    [
+     151,
+     "Spreads his account of Aren from Mock's Hold."
+    ],
+    [
+     156,
+     "Tells Pearl to have Banaschar killed."
+    ],
+    [
+     157,
+     "Sits beside Laseen when she receives Tavore."
+    ]
+   ]
+  },
+  {
+   "id": "bivatt",
+   "n": "Bivatt",
+   "r": "Letherii commander",
+   "a": 160,
+   "x": 979,
+   "y": 1624,
+   "f": [
+    [
+     160,
+     "Finds thousands of beached war canoes with Letur Anict."
+    ],
+    [
+     161,
+     "Leads the attack on an Awl camp."
+    ],
+    [
+     172,
+     "Loses to Redmask at Bast Fulmar."
+    ]
+   ]
+  },
+  {
+   "id": "karos",
+   "n": "Karos Invictad",
+   "r": "Patriotist leader",
+   "a": 161,
+   "x": 1496,
+   "y": -67,
+   "f": [
+    [
+     161,
+     "Receives a puzzle from Tanal and meets Bruthen Trana."
+    ],
+    [
+     165,
+     "Receives a box containing a two-headed insect."
+    ],
+    [
+     178,
+     "Claims to have exploited the economic sabotage."
+    ],
+    [
+     184,
+     "Is killed by Brys."
+    ]
+   ],
+   "main": true,
+   "dead": 184
+  },
+  {
+   "id": "tanal",
+   "n": "Tanal Yathvanar",
+   "r": "Patriotist officer",
+   "a": 161,
+   "x": 124,
+   "y": 1367,
+   "f": [
+    [
+     161,
+     "Brings Karos a puzzle and abuses a prisoner."
+    ],
+    [
+     162,
+     "Keeps Janath hidden in the dungeon."
+    ],
+    [
+     178,
+     "Arrests Tehol and Janath."
+    ],
+    [
+     184,
+     "Is killed by Janath."
+    ]
+   ],
+   "dead": 184
+  },
+  {
+   "id": "bruthen",
+   "n": "Bruthen Trana",
+   "r": "Edur liaison",
+   "a": 161,
+   "x": 88,
+   "y": -692,
+   "f": [
+    [
+     161,
+     "Meets Karos among the chained prisoners."
+    ],
+    [
+     163,
+     "Visits Brys's empty urn."
+    ],
+    [
+     169,
+     "Storms Patriotist headquarters after Nisall's arrest."
+    ],
+    [
+     175,
+     "Hannan Mosag sends his spirit away."
+    ],
+    [
+     180,
+     "Encounters Elders on the sea floor."
+    ]
+   ]
+  },
+  {
+   "id": "redmask",
+   "n": "Redmask",
+   "r": "Awl exile",
+   "a": 162,
+   "x": 1668,
+   "y": 1015,
+   "f": [
+    [
+     162,
+     "Leaves Drene after killing Patriotists and guards."
+    ],
+    [
+     166,
+     "Becomes war leader of the Awl."
+    ],
+    [
+     172,
+     "Defeats Bivatt's army at Bast Fulmar."
+    ],
+    [
+     182,
+     "Is killed by his own K’Chain Che’Malle companions."
+    ]
+   ],
+   "main": true,
+   "dead": 182
+  },
+  {
+   "id": "janath",
+   "n": "Janath Anar",
+   "r": "Letherii academic",
+   "a": 162,
+   "x": -5,
+   "y": -493,
+   "f": [
+    [
+     162,
+     "Is held in a flooded dungeon by Tanal."
+    ],
+    [
+     167,
+     "Is rescued by Bugg."
+    ],
+    [
+     178,
+     "Is arrested with Tehol."
+    ],
+    [
+     184,
+     "Strangles Tanal."
+    ],
+    [
+     185,
+     "Becomes Chancellor and Tehol's wife."
+    ]
+   ]
+  },
+  {
+   "id": "clip",
+   "n": "Clip",
+   "r": "Tiste Andii guide",
+   "a": 166,
+   "x": 1581,
+   "y": 815,
+   "f": [
+    [
+     168,
+     "Is appointed to guide Silchas by the Onyx Wizards."
+    ],
+    [
+     172,
+     "Reveals that he can walk through Darkness."
+    ],
+    [
+     183,
+     "Kills Fear."
+    ],
+    [
+     185,
+     "Calls Rake's children home."
+    ]
+   ]
+  },
+  {
+   "id": "yedan",
+   "n": "Yedan Derryg",
+   "r": "Shake warrior",
+   "a": 172,
+   "x": -843,
+   "y": -187,
+   "f": [
+    [
+     172,
+     "Meets Yan Tovis at Boaral Keep."
+    ],
+    [
+     214,
+     "Is banished after killing Shake witches and warlocks."
+    ],
+    [
+     233,
+     "Returns with a healed Hust sword."
+    ],
+    [
+     248,
+     "Leads the Watch into the breach."
+    ],
+    [
+     255,
+     "Dies after killing a Liosan dragon."
+    ]
+   ],
+   "main": true,
+   "dead": 255
+  },
+  {
+   "id": "beak",
+   "n": "Beak",
+   "r": "Malazan mage",
+   "a": 173,
+   "x": 1953,
+   "y": 104,
+   "f": [
+    [
+     173,
+     "Lands with Faradan Sort's party."
+    ],
+    [
+     174,
+     "Helps Faradan steal horses."
+    ],
+    [
+     182,
+     "Gives his life shielding the marines from sorcery."
+    ]
+   ],
+   "main": true,
+   "dead": 182
+  },
+  {
+   "id": "gorlas",
+   "n": "Gorlas Vidikas",
+   "r": "Darujhistan councillor",
+   "a": 187,
+   "x": -646,
+   "y": 761,
+   "f": [
+    [
+     187,
+     "Takes a seat on the Council."
+    ],
+    [
+     195,
+     "Visits the mine where Harllo works."
+    ],
+    [
+     203,
+     "Kills Murillio in a duel."
+    ],
+    [
+     207,
+     "Is killed by Cutter at the mine."
+    ]
+   ],
+   "dead": 207
+  },
+  {
+   "id": "challice",
+   "n": "Challice Vidikas",
+   "r": "Darujhistan noblewoman",
+   "a": 187,
+   "x": -868,
+   "y": 662,
+   "f": [
+    [
+     187,
+     "Watches the festivities from her balcony."
+    ],
+    [
+     201,
+     "Becomes Cutter's lover."
+    ],
+    [
+     205,
+     "Urges Cutter to kill Gorlas."
+    ]
+   ]
+  },
+  {
+   "id": "endest",
+   "n": "Endest Silann",
+   "r": "Black Coral castellan",
+   "a": 188,
+   "x": 1296,
+   "y": -541,
+   "f": [
+    [
+     188,
+     "Remembers holding back the sea as Moon's Spawn sank."
+    ],
+    [
+     196,
+     "Speaks about restitution with Brood."
+    ],
+    [
+     210,
+     "Holds against the Dying God and hears Mother Dark."
+    ]
+   ]
+  },
+  {
+   "id": "spinnock",
+   "n": "Spinnock Durav",
+   "r": "Tiste Andii warrior",
+   "a": 188,
+   "x": 652,
+   "y": 1601,
+   "f": [
+    [
+     188,
+     "Plays Kef Tanar with the Seerdomin."
+    ],
+    [
+     208,
+     "Bars Kallor's road to Darujhistan."
+    ],
+    [
+     209,
+     "Is spared by Kallor and treated by Korlat."
+    ],
+    [
+     255,
+     "Marches to the First Shore with the Andii."
+    ]
+   ]
+  },
+  {
+   "id": "nimander",
+   "n": "Nimander Golit",
+   "r": "Tiste Andii traveler",
+   "a": 188,
+   "x": -350,
+   "y": 1502,
+   "f": [
+    [
+     188,
+     "Comes out of Kurald Galain with Clip's party."
+    ],
+    [
+     194,
+     "Encounters Gothos with Skintick."
+    ],
+    [
+     211,
+     "Rules Black Coral."
+    ],
+    [
+     255,
+     "Fights with the Andii at the First Shore."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "harllo",
+   "n": "Harllo",
+   "r": "Darujhistan child",
+   "a": 191,
+   "x": 240,
+   "y": -863,
+   "f": [
+    [
+     191,
+     "Lives with Bedek and Myrla and knows Stonny is his mother."
+    ],
+    [
+     193,
+     "Is attacked by Snell and sold to a mine."
+    ],
+    [
+     195,
+     "Meets Bainisk and Dev’ad Anan Tol underground."
+    ],
+    [
+     205,
+     "Escapes with Bainisk's help."
+    ],
+    [
+     210,
+     "Returns to Stonny."
+    ]
+   ]
+  },
+  {
+   "id": "badalle",
+   "n": "Badalle",
+   "r": "Poet of the Snake",
+   "a": 212,
+   "x": 1053,
+   "y": -488,
+   "f": [
+    [
+     212,
+     "Makes poems as the children cross the plain."
+    ],
+    [
+     231,
+     "Turns the inquisitors' Voice against them."
+    ],
+    [
+     234,
+     "Banishes Brayderal from Icarias."
+    ],
+    [
+     250,
+     "Drives a swarm away from Mappo."
+    ],
+    [
+     260,
+     "Calls a swarm that kills Brother Aloft."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "rutt",
+   "n": "Rutt",
+   "r": "Child of the Snake",
+   "a": 212,
+   "x": 1691,
+   "y": 1230,
+   "f": [
+    [
+     212,
+     "Carries the infant Held on the march."
+    ],
+    [
+     234,
+     "Reaches the city of Icarias with the children."
+    ],
+    [
+     253,
+     "Joins the Bonehunters with the Snake."
+    ],
+    [
+     256,
+     "Receives Hanavat's newborn."
+    ]
+   ]
+  },
+  {
+   "id": "kalyth",
+   "n": "Kalyth",
+   "r": "Elan Destriant",
+   "a": 212,
+   "x": -582,
+   "y": -359,
+   "f": [
+    [
+     212,
+     "Is sent to find a Mortal Sword and Shield Anvil."
+    ],
+    [
+     220,
+     "Gives the Che’Malle a reason to fight based on compassion."
+    ],
+    [
+     234,
+     "Names Gesler Mortal Sword and Stormy Shield Anvil."
+    ],
+    [
+     239,
+     "Tells them how the Assail came to Kolanse."
+    ],
+    [
+     261,
+     "Helps bury Gesler and Stormy at the Spire."
+    ]
+   ],
+   "main": true
+  },
+  {
+   "id": "krughava",
+   "n": "Krughava",
+   "r": "Perish Mortal Sword",
+   "a": 214,
+   "x": -1055,
+   "y": 516,
+   "f": [
+    [
+     214,
+     "Meets the envoys from Bolkando."
+    ],
+    [
+     218,
+     "Faces down Bolkando's representatives."
+    ],
+    [
+     246,
+     "Relinquishes her title after Tanakalian confronts her."
+    ],
+    [
+     249,
+     "Rides into the desert to warn Tavore."
+    ],
+    [
+     259,
+     "Dies fighting Tanakalian and kills him."
+    ]
+   ],
+   "dead": 259
+  },
+  {
+   "id": "tanakalian",
+   "n": "Tanakalian",
+   "r": "Perish Shield Anvil",
+   "a": 214,
+   "x": 1549,
+   "y": -540,
+   "f": [
+    [
+     214,
+     "Conceals a dying warning meant for Krughava."
+    ],
+    [
+     246,
+     "Denounces Krughava before the Perish."
+    ],
+    [
+     257,
+     "Reveals Tavore's otataral sword to the Watered."
+    ],
+    [
+     259,
+     "Kills Setoc and Krughava and is killed by Krughava."
+    ]
+   ],
+   "dead": 259
+  }
+ ],
+ "links": [
+  [
+   "paran",
+   "whiskeyjack",
+   0
+  ],
+  [
+   "paran",
+   "laseen",
+   1
+  ],
+  [
+   "paran",
+   "lorn",
+   1
+  ],
+  [
+   "sorry",
+   "cotillion",
+   1
+  ],
+  [
+   "cotillion",
+   "shadowthrone",
+   1
+  ],
+  [
+   "quick-ben",
+   "kalam",
+   2
+  ],
+  [
+   "quick-ben",
+   "hairlock",
+   2
+  ],
+  [
+   "tattersail",
+   "hairlock",
+   2
+  ],
+  [
+   "tattersail",
+   "tayschrenn",
+   2
+  ],
+  [
+   "tayschrenn",
+   "dujek",
+   2
+  ],
+  [
+   "tayschrenn",
+   "rake",
+   2
+  ],
+  [
+   "whiskeyjack",
+   "sorry",
+   3
+  ],
+  [
+   "paran",
+   "tattersail",
+   4
+  ],
+  [
+   "baruk",
+   "rake",
+   6
+  ],
+  [
+   "crokus",
+   "kruppe",
+   6
+  ],
+  [
+   "rallick",
+   "murillio",
+   7
+  ],
+  [
+   "lorn",
+   "toc",
+   9
+  ],
+  [
+   "lorn",
+   "tool",
+   9
+  ],
+  [
+   "paran",
+   "toc",
+   10
+  ],
+  [
+   "kruppe",
+   "tattersail",
+   11
+  ],
+  [
+   "quick-ben",
+   "shadowthrone",
+   12
+  ],
+  [
+   "crokus",
+   "rallick",
+   13
+  ],
+  [
+   "rake",
+   "shadowthrone",
+   15
+  ],
+  [
+   "crokus",
+   "sorry",
+   15
+  ],
+  [
+   "paran",
+   "rake",
+   15
+  ],
+  [
+   "rallick",
+   "coll",
+   17
+  ],
+  [
+   "paran",
+   "coll",
+   18
+  ],
+  [
+   "whiskeyjack",
+   "dujek",
+   18
+  ],
+  [
+   "lorn",
+   "raest",
+   20
+  ],
+  [
+   "paran",
+   "raest",
+   22
+  ],
+  [
+   "crokus",
+   "baruk",
+   24
+  ],
+  [
+   "felisin",
+   "heboric",
+   26
+  ],
+  [
+   "felisin",
+   "baudin",
+   26
+  ],
+  [
+   "heboric",
+   "baudin",
+   26
+  ],
+  [
+   "mappo",
+   "icarium",
+   27
+  ],
+  [
+   "fiddler",
+   "crokus",
+   27
+  ],
+  [
+   "fiddler",
+   "sorry",
+   27
+  ],
+  [
+   "fiddler",
+   "kalam",
+   28
+  ],
+  [
+   "duiker",
+   "coltaine",
+   28
+  ],
+  [
+   "mappo",
+   "pust",
+   28
+  ],
+  [
+   "icarium",
+   "pust",
+   28
+  ],
+  [
+   "duiker",
+   "kulp",
+   29
+  ],
+  [
+   "coltaine",
+   "sormo",
+   30
+  ],
+  [
+   "kalam",
+   "shaik",
+   31
+  ],
+  [
+   "kulp",
+   "gesler",
+   32
+  ],
+  [
+   "felisin",
+   "kulp",
+   34
+  ],
+  [
+   "gesler",
+   "stormy",
+   34
+  ],
+  [
+   "baudin",
+   "tavore",
+   37
+  ],
+  [
+   "felisin",
+   "tavore",
+   37
+  ],
+  [
+   "felisin",
+   "shaik",
+   40
+  ],
+  [
+   "kalam",
+   "pearl",
+   41
+  ],
+  [
+   "kalam",
+   "laseen",
+   49
+  ],
+  [
+   "tool",
+   "kilava",
+   52
+  ],
+  [
+   "toc",
+   "tool",
+   53
+  ],
+  [
+   "toc",
+   "envy",
+   53
+  ],
+  [
+   "tool",
+   "envy",
+   53
+  ],
+  [
+   "gruntle",
+   "keruli",
+   53
+  ],
+  [
+   "quick-ben",
+   "crippled-god",
+   54
+  ],
+  [
+   "dujek",
+   "brood",
+   55
+  ],
+  [
+   "brood",
+   "kallor",
+   55
+  ],
+  [
+   "mhybe",
+   "silverfox",
+   55
+  ],
+  [
+   "silverfox",
+   "tattersail",
+   55
+  ],
+  [
+   "silverfox",
+   "whiskeyjack",
+   55
+  ],
+  [
+   "silverfox",
+   "kallor",
+   55
+  ],
+  [
+   "korlat",
+   "whiskeyjack",
+   55
+  ],
+  [
+   "paran",
+   "silverfox",
+   56
+  ],
+  [
+   "gruntle",
+   "hetan",
+   58
+  ],
+  [
+   "itkovian",
+   "brukhalian",
+   59
+  ],
+  [
+   "quick-ben",
+   "brukhalian",
+   59
+  ],
+  [
+   "kruppe",
+   "mhybe",
+   60
+  ],
+  [
+   "toc",
+   "anaster",
+   64
+  ],
+  [
+   "toc",
+   "seer",
+   64
+  ],
+  [
+   "kallor",
+   "crippled-god",
+   65
+  ],
+  [
+   "picker",
+   "gruntle",
+   69
+  ],
+  [
+   "itkovian",
+   "paran",
+   69
+  ],
+  [
+   "rake",
+   "anaster",
+   71
+  ],
+  [
+   "toc",
+   "mhybe",
+   71
+  ],
+  [
+   "kallor",
+   "keruli",
+   72
+  ],
+  [
+   "brood",
+   "keruli",
+   72
+  ],
+  [
+   "paran",
+   "picker",
+   73
+  ],
+  [
+   "coll",
+   "mhybe",
+   73
+  ],
+  [
+   "murillio",
+   "mhybe",
+   73
+  ],
+  [
+   "kallor",
+   "whiskeyjack",
+   76
+  ],
+  [
+   "kallor",
+   "korlat",
+   76
+  ],
+  [
+   "itkovian",
+   "silverfox",
+   77
+  ],
+  [
+   "quick-ben",
+   "seer",
+   77
+  ],
+  [
+   "paran",
+   "seer",
+   77
+  ],
+  [
+   "duiker",
+   "baruk",
+   78
+  ],
+  [
+   "karsa",
+   "torvald",
+   81
+  ],
+  [
+   "karsa",
+   "leoman",
+   83
+  ],
+  [
+   "tavore",
+   "gamet",
+   84
+  ],
+  [
+   "tavore",
+   "pearl",
+   84
+  ],
+  [
+   "tavore",
+   "lostara",
+   84
+  ],
+  [
+   "pearl",
+   "lostara",
+   84
+  ],
+  [
+   "trull",
+   "onrack",
+   85
+  ],
+  [
+   "crokus",
+   "cotillion",
+   85
+  ],
+  [
+   "kalam",
+   "cotillion",
+   85
+  ],
+  [
+   "heboric",
+   "felisin-younger",
+   86
+  ],
+  [
+   "heboric",
+   "bidithal",
+   86
+  ],
+  [
+   "bidithal",
+   "felisin-younger",
+   86
+  ],
+  [
+   "cotillion",
+   "lostara",
+   87
+  ],
+  [
+   "traveller",
+   "cotillion",
+   91
+  ],
+  [
+   "korabas",
+   "pearl",
+   91
+  ],
+  [
+   "korabas",
+   "lostara",
+   91
+  ],
+  [
+   "karsa",
+   "icarium",
+   93
+  ],
+  [
+   "onrack",
+   "kilava",
+   95
+  ],
+  [
+   "lostara",
+   "felisin",
+   99
+  ],
+  [
+   "pearl",
+   "felisin",
+   99
+  ],
+  [
+   "karsa",
+   "bidithal",
+   104
+  ],
+  [
+   "karsa",
+   "tavore",
+   105
+  ],
+  [
+   "crokus",
+   "felisin-younger",
+   105
+  ],
+  [
+   "crippled-god",
+   "withal",
+   107
+  ],
+  [
+   "trull",
+   "rhulad",
+   108
+  ],
+  [
+   "trull",
+   "fear",
+   108
+  ],
+  [
+   "fear",
+   "rhulad",
+   108
+  ],
+  [
+   "trull",
+   "mosag",
+   108
+  ],
+  [
+   "udinaas",
+   "feather-witch",
+   108
+  ],
+  [
+   "tehol",
+   "brys",
+   109
+  ],
+  [
+   "tehol",
+   "bugg",
+   111
+  ],
+  [
+   "seren",
+   "silchas",
+   112
+  ],
+  [
+   "rhulad",
+   "crippled-god",
+   116
+  ],
+  [
+   "rhulad",
+   "udinaas",
+   116
+  ],
+  [
+   "tehol",
+   "kettle",
+   117
+  ],
+  [
+   "rhulad",
+   "mosag",
+   118
+  ],
+  [
+   "seren",
+   "fear",
+   132
+  ],
+  [
+   "hellian",
+   "banaschar",
+   134
+  ],
+  [
+   "karsa",
+   "samar",
+   135
+  ],
+  [
+   "crokus",
+   "heboric",
+   136
+  ],
+  [
+   "kalam",
+   "dujek",
+   136
+  ],
+  [
+   "fiddler",
+   "bottle",
+   136
+  ],
+  [
+   "mappo",
+   "dejim",
+   140
+  ],
+  [
+   "icarium",
+   "dejim",
+   140
+  ],
+  [
+   "icarium",
+   "taralack",
+   143
+  ],
+  [
+   "pust",
+   "dejim",
+   143
+  ],
+  [
+   "paran",
+   "shadowthrone",
+   145
+  ],
+  [
+   "faradan",
+   "tavore",
+   150
+  ],
+  [
+   "mallick",
+   "pearl",
+   151
+  ],
+  [
+   "pearl",
+   "banaschar",
+   153
+  ],
+  [
+   "mallick",
+   "laseen",
+   156
+  ],
+  [
+   "tavore",
+   "laseen",
+   157
+  ],
+  [
+   "tavore",
+   "kalam",
+   157
+  ],
+  [
+   "sorry",
+   "pearl",
+   157
+  ],
+  [
+   "withal",
+   "bottle",
+   157
+  ],
+  [
+   "quick-ben",
+   "icarium",
+   158
+  ],
+  [
+   "karos",
+   "bruthen",
+   161
+  ],
+  [
+   "karos",
+   "tanal",
+   161
+  ],
+  [
+   "janath",
+   "tanal",
+   162
+  ],
+  [
+   "redmask",
+   "toc",
+   166
+  ],
+  [
+   "bugg",
+   "janath",
+   167
+  ],
+  [
+   "clip",
+   "silchas",
+   168
+  ],
+  [
+   "quick-ben",
+   "trull",
+   168
+  ],
+  [
+   "redmask",
+   "bivatt",
+   172
+  ],
+  [
+   "yedan",
+   "yan-tovis",
+   172
+  ],
+  [
+   "beak",
+   "faradan",
+   173
+  ],
+  [
+   "mosag",
+   "bruthen",
+   175
+  ],
+  [
+   "tehol",
+   "tanal",
+   178
+  ],
+  [
+   "clip",
+   "fear",
+   183
+  ],
+  [
+   "seren",
+   "trull",
+   183
+  ],
+  [
+   "brys",
+   "karos",
+   184
+  ],
+  [
+   "karsa",
+   "rhulad",
+   184
+  ],
+  [
+   "tavore",
+   "tehol",
+   184
+  ],
+  [
+   "tehol",
+   "janath",
+   185
+  ],
+  [
+   "gorlas",
+   "challice",
+   187
+  ],
+  [
+   "spinnock",
+   "rake",
+   188
+  ],
+  [
+   "endest",
+   "rake",
+   188
+  ],
+  [
+   "nimander",
+   "clip",
+   188
+  ],
+  [
+   "traveller",
+   "shadowthrone",
+   192
+  ],
+  [
+   "murillio",
+   "harllo",
+   195
+  ],
+  [
+   "endest",
+   "brood",
+   196
+  ],
+  [
+   "karsa",
+   "traveller",
+   196
+  ],
+  [
+   "crokus",
+   "challice",
+   201
+  ],
+  [
+   "murillio",
+   "gorlas",
+   203
+  ],
+  [
+   "crokus",
+   "gorlas",
+   207
+  ],
+  [
+   "spinnock",
+   "kallor",
+   208
+  ],
+  [
+   "traveller",
+   "rake",
+   209
+  ],
+  [
+   "kruppe",
+   "pust",
+   209
+  ],
+  [
+   "badalle",
+   "rutt",
+   212
+  ],
+  [
+   "krughava",
+   "tanakalian",
+   214
+  ],
+  [
+   "tool",
+   "hetan",
+   216
+  ],
+  [
+   "tavore",
+   "brys",
+   217
+  ],
+  [
+   "tavore",
+   "bugg",
+   223
+  ],
+  [
+   "silchas",
+   "korabas",
+   225
+  ],
+  [
+   "kalyth",
+   "gesler",
+   234
+  ],
+  [
+   "kalyth",
+   "stormy",
+   234
+  ],
+  [
+   "badalle",
+   "mappo",
+   250
+  ],
+  [
+   "tavore",
+   "badalle",
+   253
+  ],
+  [
+   "stormy",
+   "sinn",
+   259
+  ],
+  [
+   "paran",
+   "tavore",
+   260
+  ],
+  [
+   "crippled-god",
+   "korabas",
+   260
+  ],
+  [
+   "crippled-god",
+   "cotillion",
+   260
+  ],
+  [
+   "fiddler",
+   "korlat",
+   261
+  ]
+ ],
+ "couples": [
+  [
+   "whiskeyjack",
+   "korlat",
+   65,
+   76
+  ],
+  [
+   "trull",
+   "seren",
+   183,
+   184
+  ],
+  [
+   "tehol",
+   "janath",
+   185
+  ],
+  [
+   "crokus",
+   "challice",
+   201,
+   210
+  ]
+ ],
+ "kids": []
+}

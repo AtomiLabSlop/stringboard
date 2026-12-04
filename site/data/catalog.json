@@ -1048,6 +1048,21 @@
       "background": "assets/bg/asoiaf.webp"
     },
     {
+      "id": "christie",
+      "type": "book",
+      "title": "Agatha Christie: Poirot (three novels)",
+      "theme": {
+        "colors": [
+          "#101418",
+          "#2e3a36",
+          "#1a1e1c",
+          "#d9c27a"
+        ],
+        "motif": "lines"
+      },
+      "background": "assets/bg/christie.webp"
+    },
+    {
       "id": "harrypotter",
       "type": "book",
       "title": "Harry Potter (all seven books)",
@@ -1063,56 +1078,9 @@
       "background": "assets/bg/harrypotter.webp"
     },
     {
-      "id": "stormlight",
-      "type": "book",
-      "title": "The Stormlight Archive (book 1)",
-      "theme": {
-        "colors": [
-          "#081420",
-          "#1f3e5a",
-          "#0d1a26",
-          "#bfe3ff"
-        ],
-        "motif": "rain"
-      },
-      "background": "assets/bg/stormlight.webp"
-    },
-    {
-      "id": "wot",
-      "type": "book",
-      "title": "The Wheel of Time (all 14 books)",
-      "theme": {
-        "colors": [
-          "#14101e",
-          "#3a2f5a",
-          "#1e1a2e",
-          "#e6d29a"
-        ],
-        "motif": "rings"
-      },
-      "background": "assets/bg/wot.webp"
-    },
-    {
-      "id": "christie",
-      "type": "book",
-      "title": "Agatha Christie mysteries",
-      "status": "soon",
-      "theme": {
-        "colors": [
-          "#101418",
-          "#2e3a36",
-          "#1a1e1c",
-          "#d9c27a"
-        ],
-        "motif": "lines"
-      },
-      "background": "assets/bg/christie.webp"
-    },
-    {
       "id": "malazan",
       "type": "book",
-      "title": "Malazan Book of the Fallen",
-      "status": "soon",
+      "title": "Malazan Book of the Fallen (all ten books)",
       "theme": {
         "colors": [
           "#1a120e",
@@ -1125,10 +1093,24 @@
       "background": "assets/bg/malazan.webp"
     },
     {
+      "id": "stormlight",
+      "type": "book",
+      "title": "The Stormlight Archive (all books so far)",
+      "theme": {
+        "colors": [
+          "#081420",
+          "#1f3e5a",
+          "#0d1a26",
+          "#bfe3ff"
+        ],
+        "motif": "rain"
+      },
+      "background": "assets/bg/stormlight.webp"
+    },
+    {
       "id": "threebody",
       "type": "book",
-      "title": "The Three-Body Problem",
-      "status": "soon",
+      "title": "The Three-Body Problem (trilogy)",
       "theme": {
         "colors": [
           "#010205",
@@ -1144,7 +1126,6 @@
       "id": "warandpeace",
       "type": "book",
       "title": "War and Peace",
-      "status": "soon",
       "theme": {
         "colors": [
           "#1b1e26",
@@ -1155,6 +1136,21 @@
         "motif": "snow"
       },
       "background": "assets/bg/warandpeace.webp"
+    },
+    {
+      "id": "wot",
+      "type": "book",
+      "title": "The Wheel of Time (all 14 books)",
+      "theme": {
+        "colors": [
+          "#14101e",
+          "#3a2f5a",
+          "#1e1a2e",
+          "#e6d29a"
+        ],
+        "motif": "rings"
+      },
+      "background": "assets/bg/wot.webp"
     }
   ]
 }

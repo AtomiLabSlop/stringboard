@@ -19,6 +19,13 @@ jobs:
       - name: Stamp asset versions (cache busting)
         run: sed -i "s/__V__/${GITHUB_SHA::7}/g" site/*.html
 
+      - name: Write the token the request sync uses to read board requests
+        env:
+          SEED: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          t=$(printf '%s' "${SEED}:stringboard-requests" | sha256sum | cut -c1-48)
+          printf "<?php return '%s';\n" "$t" > site/api/token.php
+
       - name: Upload via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
