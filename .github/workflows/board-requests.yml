@@ -28,7 +28,7 @@ jobs:
           num=$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=open&per_page=100" --jq "[.[] | select(.title == \"${TITLE}\" and .pull_request == null)][0].number // empty")
           # the id of the last request already posted is kept in a hidden marker in the issue body
           # (a new issue starts from the last id recorded in any earlier, closed one)
-          last=$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=all&per_page=100" --jq "[.[] | select(.title == \"${TITLE}\") | (.body // "") | capture(\"last:(?<n>[0-9]+)\").n | tonumber] | max // 0")
+          last=$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=all&per_page=100" --jq "[.[] | select(.title == \"${TITLE}\") | (.body // \"\") | capture(\"last:(?<n>[0-9]+)\").n | tonumber] | max // 0")
           curl -fsS -H "X-Token: ${token}" "${SITE}/api/request.php?since=${last}" -o new.json
           n=$(jq '.requests | length' new.json)
           echo "$n new since #$last"
