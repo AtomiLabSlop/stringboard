@@ -1,19 +1,19 @@
 {
  "id": "knivesout",
- "title": "Knives Out: A Benoit Blanc Mystery Collection",
+ "title": "Knives Out",
  "type": "movie",
  "background": "assets/bg/knivesout.webp",
  "parts": [
   {
-   "n": "Knives Out (2019)",
+   "n": "Knives Out",
    "short": "Knives Out"
   },
   {
-   "n": "Glass Onion: A Knives Out Mystery (2022)",
+   "n": "Glass Onion: A Knives Out Mystery",
    "short": "Glass Onion"
   },
   {
-   "n": "Wake Up Dead Man: A Knives Out Mystery (2025)",
+   "n": "Wake Up Dead Man: A Knives Out Mystery",
    "short": "Wake Up Dead Man"
   }
  ],
@@ -26,232 +26,641 @@
  },
  "steps": [
   {
-   "ch": 1012,
-   "title": "The morning after",
-   "text": "A housekeeper discovers Harlan dead in his study. Police begin interviewing the family.",
+   "ch": 1005,
+   "title": "The Morning After",
+   "text": "Housekeeper Fran finds Harlan Thrombey dead at his estate. Later, police gather there to interview the household and family.",
    "kw": [
-    "Harlan",
     "Fran",
-    "mansion",
+    "Harlan",
+    "estate",
     "police",
-    "birthday"
+    "interviews"
    ]
   },
   {
-   "ch": 1034,
-   "title": "Family interviews",
-   "text": "Blanc listens to incompatible accounts of the birthday gathering. The relatives have financial and personal grievances.",
+   "ch": 1012,
+   "title": "Family Accounts",
+   "text": "Lieutenant Elliott asks the family about Harlan's birthday party while a private detective listens. Linda, Richard and the others give their accounts of the evening.",
    "kw": [
+    "Elliott",
     "Blanc",
     "Linda",
+    "Richard",
+    "party"
+   ]
+  },
+  {
+   "ch": 1019,
+   "title": "Private Arguments",
+   "text": "Flashbacks show confrontations that some relatives play down in their interviews. Harlan had been challenging several arrangements that kept his family dependent on him.",
+   "kw": [
+    "Harlan",
     "Walt",
     "Joni",
-    "Richard"
-   ]
-  },
-  {
-   "ch": 1055,
-   "title": "Marta's account",
-   "text": "A flashback shows why Marta believes she caused Harlan's death. She attempts to protect her family while cooperating with the detective.",
-   "kw": [
-    "Marta",
-    "medication",
-    "alibi",
-    "Harlan",
-    "flashback"
-   ]
-  },
-  {
-   "ch": 1075,
-   "title": "The inheritance",
-   "text": "The lawyer announces that Marta inherits the estate. Ransom offers her assistance after the family turns against her.",
-   "kw": [
-    "will",
-    "Marta",
-    "Ransom",
-    "inheritance",
-    "family"
-   ]
-  },
-  {
-   "ch": 1095,
-   "title": "The blackmail",
-   "text": "A threatening message and a destroyed laboratory complicate Marta's position. She finds Fran in distress and seeks medical help.",
-   "kw": [
-    "Fran",
-    "letter",
-    "report",
-    "Marta",
+    "Richard",
     "Ransom"
    ]
   },
   {
-   "ch": 1118,
-   "title": "Blanc's reconstruction",
-   "text": "Evidence clears Marta of the suspected medical error. Blanc identifies Ransom's deception and the origin of his involvement.",
+   "ch": 1026,
+   "title": "The Anonymous Client",
+   "text": "Blanc explains that someone hired him anonymously to look into the death. He asks Harlan's nurse, Marta, to help him understand the household.",
    "kw": [
-    "toxicology",
     "Blanc",
+    "Elliott",
+    "Marta",
+    "Harlan",
+    "anonymous client"
+   ]
+  },
+  {
+   "ch": 1033,
+   "title": "Marta's Recollection",
+   "text": "Marta remembers playing Go with Harlan after the party and giving him medication. Reading the bottles afterward makes her fear that she has given him the wrong drug.",
+   "kw": [
+    "Marta",
+    "Harlan",
+    "Go",
+    "medicine",
+    "bottles"
+   ]
+  },
+  {
+   "ch": 1040,
+   "title": "Harlan's Instructions",
+   "text": "Convinced there is no time for help, Harlan tells Marta to leave and return by a different route. He wants the witnesses to believe he was still alive after she departed.",
+   "kw": [
+    "Harlan",
+    "Marta",
+    "stairs",
+    "car",
+    "alibi"
+   ]
+  },
+  {
+   "ch": 1047,
+   "title": "The Morning Search",
+   "text": "Blanc walks Marta through the estate and questions the accounts of the preceding night. She tries to keep the investigation from picking up traces of her return.",
+   "kw": [
+    "Blanc",
+    "Marta",
+    "estate",
+    "grounds",
+    "footprints"
+   ]
+  },
+  {
+   "ch": 1054,
+   "title": "The Return to the Study",
+   "text": "Marta's memory shows her leaving after returning to the house and seeing what Harlan did. She keeps this to herself as Blanc asks about the family.",
+   "kw": [
+    "Marta",
+    "Harlan",
+    "Blanc",
+    "study",
+    "flashback"
+   ]
+  },
+  {
+   "ch": 1062,
+   "title": "Ransom Returns",
+   "text": "Ransom arrives while the family is assembling for the reading of the will. His exchanges with the relatives make the depth of the quarrel clear.",
+   "kw": [
+    "Ransom",
+    "Thrombeys",
+    "will",
+    "estate",
+    "lawyer"
+   ]
+  },
+  {
+   "ch": 1070,
+   "title": "The Reading of the Will",
+   "text": "The lawyer reads the new will. Harlan has left his estate and publishing business to Marta, and the family turns on her.",
+   "kw": [
+    "Marta",
+    "will",
+    "Harlan",
+    "inheritance",
+    "Thrombeys"
+   ]
+  },
+  {
+   "ch": 1077,
+   "title": "Outside the Estate",
+   "text": "Ransom drives Marta away from the angry family and takes her to a restaurant. He presses her to tell him what really happened.",
+   "kw": [
     "Ransom",
     "Marta",
+    "restaurant",
+    "inheritance",
+    "slayer rule"
+   ]
+  },
+  {
+   "ch": 1084,
+   "title": "The Bargain",
+   "text": "Marta tells Ransom about the medication and Harlan's instructions. He agrees to help her in return for a share of the inheritance, and she receives a piece of a toxicology report.",
+   "kw": [
+    "Marta",
+    "Ransom",
+    "bargain",
+    "toxicology",
+    "envelope"
+   ]
+  },
+  {
+   "ch": 1092,
+   "title": "Smoke at the Lab",
+   "text": "Walt presses Marta about the money and her family. She and Ransom find the medical examiner's building burning, and a message directs her to a meeting.",
+   "kw": [
+    "Walt",
+    "Marta",
+    "Ransom",
+    "lab",
+    "meeting"
+   ]
+  },
+  {
+   "ch": 1099,
+   "title": "The Meeting Address",
+   "text": "After a police pursuit, Marta goes to the address and finds Fran barely alive beside a syringe. Marta calls for help instead of leaving her there.",
+   "kw": [
+    "Marta",
+    "Fran",
+    "address",
+    "syringe",
+    "ambulance"
+   ]
+  },
+  {
+   "ch": 1106,
+   "title": "The Full Report",
+   "text": "Marta tells Blanc what she believes happened to Harlan. She gives him the report Fran had hidden, and he asks to speak to Marta and Ransom separately from the family.",
+   "kw": [
+    "Marta",
+    "Blanc",
+    "Fran",
+    "toxicology",
+    "Ransom"
+   ]
+  },
+  {
+   "ch": 1114,
+   "title": "The Medication Swap",
+   "text": "Blanc explains that Harlan received the correct drugs despite the switched labels. He identifies Ransom as the person who tampered with the medication and anonymously hired him.",
+   "kw": [
+    "Blanc",
+    "Harlan",
+    "Marta",
+    "Ransom",
+    "medication"
+   ]
+  },
+  {
+   "ch": 1122,
+   "title": "The Final Admission",
+   "text": "Blanc connects Ransom to the attack on Fran. Marta tricks Ransom into admitting what he did, then exposes her own lie when she learns Fran has died.",
+   "kw": [
+    "Blanc",
+    "Fran",
+    "Marta",
+    "Ransom",
     "confession"
    ]
   },
   {
-   "ch": 1126,
-   "title": "The estate",
-   "text": "Ransom's final attempt to escape responsibility fails. Marta remains at the house as the family watches from below.",
+   "ch": 1129,
+   "title": "The House",
+   "text": "Ransom attacks Marta with a knife from the display, which turns out to be a prop, and the police take him away. Marta watches the family depart from the balcony.",
    "kw": [
-    "arrest",
     "Marta",
-    "mansion",
-    "inheritance",
-    "knife"
+    "Ransom",
+    "prop knife",
+    "police",
+    "balcony"
    ]
   },
   {
-   "ch": 2020,
-   "title": "The invitations",
-   "text": "A group of acquaintances receives elaborate invitations from billionaire Miles Bron. Blanc joins them for a weekend on a Greek island.",
+   "ch": 2008,
+   "title": "The Boxes",
+   "text": "Miles Bron's friends receive puzzle boxes during lockdown. Claire, Lionel, Birdie and Duke compare what they find, with Peg and Whiskey beside them.",
    "kw": [
-    "Miles",
-    "Blanc",
     "Claire",
     "Lionel",
     "Birdie",
-    "Duke"
+    "Duke",
+    "Peg",
+    "Whiskey"
    ]
   },
   {
-   "ch": 2045,
-   "title": "Island games",
-   "text": "The guests gather for a staged murder mystery. Their financial reliance on Miles and their troubled history become apparent.",
+   "ch": 2015,
+   "title": "The Invitation",
+   "text": "The puzzle reveals an invitation to a gathering on Miles's private island. Blanc is shown at home, restless for a case.",
    "kw": [
-    "island",
-    "Glass Onion",
+    "Miles",
+    "Blanc",
+    "invitation",
+    "puzzle",
+    "island"
+   ]
+  },
+  {
+   "ch": 2023,
+   "title": "The Island",
+   "text": "Blanc joins the group on the dock in Greece, where the others react to the arrival of the woman they know as Andi. Miles receives them at the island.",
+   "kw": [
+    "Blanc",
     "Andi",
-    "Whiskey",
+    "Miles",
+    "dock",
+    "island"
+   ]
+  },
+  {
+   "ch": 2031,
+   "title": "An Unexpected Guest",
+   "text": "Miles tells Blanc that he never sent him a box, then invites him to stay. Blanc starts to observe the strains within the group.",
+   "kw": [
+    "Blanc",
+    "Miles",
+    "box",
+    "invitation",
+    "guests"
+   ]
+  },
+  {
+   "ch": 2039,
+   "title": "Old Commitments",
+   "text": "The guests talk privately about problems they expect Miles to solve. Blanc watches their relationships and notices the favors and pressure holding the group together.",
+   "kw": [
+    "Birdie",
     "Peg",
+    "Duke",
+    "Whiskey",
     "Miles"
    ]
   },
   {
-   "ch": 2075,
-   "title": "A real death",
-   "text": "Duke dies unexpectedly and the gathering descends into panic. The person known to the guests as Andi is attacked.",
+   "ch": 2047,
+   "title": "Klear",
+   "text": "Miles displays the Mona Lisa and describes the fuel he is using to power the island. His friends have reasons to be uneasy about the project.",
    "kw": [
-    "Duke",
-    "Blanc",
-    "Andi",
     "Miles",
-    "panic"
+    "Klear",
+    "Mona Lisa",
+    "Lionel",
+    "Claire"
    ]
   },
   {
-   "ch": 2100,
-   "title": "The other story",
-   "text": "A flashback reveals that the woman at the island is Helen, Andi's twin. She and Blanc have been investigating Andi's death together.",
+   "ch": 2055,
+   "title": "The Dinner Game",
+   "text": "Miles presents the setup for his staged murder. Blanc immediately solves it, and the guests are left to fill the rest of the evening.",
+   "kw": [
+    "Blanc",
+    "Miles",
+    "dinner",
+    "murder game",
+    "guests"
+   ]
+  },
+  {
+   "ch": 2062,
+   "title": "A Real Death",
+   "text": "Duke collapses after taking a drink, and Blanc confirms he is dead. The group realizes Duke's gun is missing.",
+   "kw": [
+    "Duke",
+    "Blanc",
+    "glass",
+    "gun",
+    "guests"
+   ]
+  },
+  {
+   "ch": 2070,
+   "title": "The Blackout",
+   "text": "The planned blackout leaves the guests groping through the house. A gunshot hits the woman the group has been calling Andi, and Blanc prepares to explain.",
+   "kw": [
+    "Blackout",
+    "gunshot",
+    "Andi",
+    "Blanc",
+    "Glass Onion"
+   ]
+  },
+  {
+   "ch": 2078,
+   "title": "Helen's Visit",
+   "text": "A flashback shows Helen telling Blanc that her twin sister Andi was found dead. Blanc agrees to help Helen go to the island in her sister's place.",
    "kw": [
     "Helen",
     "Andi",
     "Blanc",
-    "flashback",
+    "twin",
+    "invitation"
+   ]
+  },
+  {
+   "ch": 2086,
+   "title": "The Business Dispute",
+   "text": "Helen explains Andi and Miles's long partnership, the dispute over Klear and the court case. Andi had recovered an original napkin that could challenge Miles's account of the business.",
+   "kw": [
+    "Andi",
+    "Helen",
+    "Miles",
+    "Klear",
     "napkin"
    ]
   },
   {
-   "ch": 2125,
-   "title": "The culprit",
-   "text": "Blanc explains the connections between the deaths and Miles's actions. The guests initially refuse to support Helen's accusations.",
+   "ch": 2094,
+   "title": "Working a Cover",
+   "text": "The film returns to the island from Helen's point of view. She and Blanc compare what they have learned and look for the envelope Andi described.",
    "kw": [
+    "Helen",
+    "Blanc",
+    "envelope",
+    "island",
+    "cover"
+   ]
+  },
+  {
+   "ch": 2102,
+   "title": "The Rooms",
+   "text": "Helen searches the guests' rooms while the others drink and argue. A report of Andi's death reaches the island, and Helen crosses paths with Whiskey during the blackout.",
+   "kw": [
+    "Helen",
+    "Whiskey",
+    "Andi",
+    "rooms",
+    "report"
+   ]
+  },
+  {
+   "ch": 2110,
+   "title": "The Notebook",
+   "text": "The attack is replayed from Helen's side, revealing that a notebook saved her. Blanc returns to the guests while Helen looks for the envelope.",
+   "kw": [
+    "Helen",
+    "Blanc",
+    "notebook",
+    "gunshot",
+    "envelope"
+   ]
+  },
+  {
+   "ch": 2118,
+   "title": "Blanc's Explanation",
+   "text": "Blanc identifies Miles as the killer and explains the drink Duke was given. Helen brings back the original napkin, and Miles destroys it before the others will back her story.",
+   "kw": [
+    "Blanc",
     "Miles",
     "Duke",
-    "Andi",
     "Helen",
+    "napkin"
+   ]
+  },
+  {
+   "ch": 2126,
+   "title": "Breaking the Collection",
+   "text": "The others hesitate to testify without the napkin. Helen begins breaking Miles's collection, and the guests briefly join in before she goes further.",
+   "kw": [
+    "Helen",
+    "Miles",
+    "collection",
+    "guests",
     "evidence"
    ]
   },
   {
    "ch": 2134,
-   "title": "The aftermath",
-   "text": "Helen destroys Miles's prized possessions and his reputation collapses. The guests finally agree to testify against him.",
+   "title": "After the Fire",
+   "text": "Helen adds Klear to the fire, destroying the house and the Mona Lisa. The guests begin to change what they will say about Miles as help approaches.",
    "kw": [
     "Helen",
     "Klear",
-    "Glass Onion",
-    "art",
-    "witnesses"
+    "Mona Lisa",
+    "Miles",
+    "fire"
    ]
   },
   {
-   "ch": 3025,
-   "title": "A troubled parish",
-   "text": "Jud arrives at a church led by the abrasive Jefferson Wicks. He learns about a missing family fortune and meets the congregation.",
+   "ch": 3007,
+   "title": "A New Parish",
+   "text": "After punching a deacon, Father Jud is sent to a parish in Chimney Rock. Monsignor Wicks greets him and sets out his expectations.",
    "kw": [
     "Jud",
     "Wicks",
-    "Martha",
-    "Grace",
-    "church"
-   ]
-  },
-  {
-   "ch": 3055,
-   "title": "Good Friday",
-   "text": "Wicks is found dead during a service and suspicion falls on Jud. Police chief Geraldine Scott brings Blanc into the investigation.",
-   "kw": [
-    "Wicks",
-    "Jud",
-    "Scott",
-    "Blanc",
+    "bishop",
+    "Chimney Rock",
     "parish"
    ]
   },
   {
-   "ch": 3080,
-   "title": "Hidden motives",
-   "text": "Blanc and Jud question the congregation and uncover Wicks's plans. Cy's connection to Wicks changes the apparent inheritance dispute.",
+   "ch": 3015,
+   "title": "The Church's Story",
+   "text": "Jud meets Samson and Martha. Martha tells him about Prentice's death and recounts the parish's story about Grace damaging the church.",
+   "kw": [
+    "Jud",
+    "Samson",
+    "Martha",
+    "Prentice",
+    "Grace"
+   ]
+  },
+  {
+   "ch": 3022,
+   "title": "The Flock",
+   "text": "Jud meets members of the congregation, including Cy, Vera, Nat, Lee and Simone. He watches Wicks preach a sermon that invokes his mother.",
    "kw": [
     "Cy",
     "Vera",
+    "Nat",
+    "Lee",
+    "Simone",
+    "Wicks"
+   ]
+  },
+  {
+   "ch": 3030,
+   "title": "Opposing Methods",
+   "text": "Jud challenges Wicks over his approach to the parish. The dispute turns physical, and Cy records part of their confrontation.",
+   "kw": [
+    "Jud",
+    "Wicks",
+    "Cy",
+    "parish",
+    "recording"
+   ]
+  },
+  {
+   "ch": 3037,
+   "title": "Good Friday",
+   "text": "Wicks steps into a small room off the sanctuary after his homily. He is found mortally wounded, and the congregation reacts in horror.",
+   "kw": [
+    "Wicks",
+    "Jud",
+    "Good Friday",
+    "sanctuary",
+    "wound"
+   ]
+  },
+  {
+   "ch": 3045,
+   "title": "Blanc Arrives",
+   "text": "Jud recounts the extraordinary death to Benoit Blanc. They discuss the religious interpretation some parishioners have put on what happened.",
+   "kw": [
+    "Jud",
+    "Blanc",
+    "Wicks",
+    "parish",
+    "account"
+   ]
+  },
+  {
+   "ch": 3053,
+   "title": "The Impossible Room",
+   "text": "Police chief Geraldine Scott works with Blanc to reconstruct who was in the sanctuary. The timing and confined space make the apparent stabbing hard to account for.",
+   "kw": [
+    "Scott",
     "Blanc",
     "Jud",
-    "inheritance"
+    "sanctuary",
+    "timing"
    ]
   },
   {
-   "ch": 3105,
-   "title": "The apparent resurrection",
-   "text": "Jud witnesses a disturbing event at the mausoleum. Further discoveries complicate the investigation and leave him doubting himself.",
+   "ch": 3061,
+   "title": "Testing the Story",
+   "text": "The investigators study the scene and consider how an impossible-crime story could be staged. A book from the parish gives Blanc another way to think about the puzzle.",
    "kw": [
+    "Blanc",
+    "Jud",
+    "Scott",
+    "book",
+    "locked room"
+   ]
+  },
+  {
+   "ch": 3069,
+   "title": "The Coffin",
+   "text": "Wicks is laid to rest while tensions among the parishioners persist. Blanc asks Jud to consider what he knows about their lives and loyalties.",
+   "kw": [
+    "Wicks",
+    "coffin",
+    "Jud",
+    "Blanc",
+    "parishioners"
+   ]
+  },
+  {
+   "ch": 3076,
+   "title": "Their Last Meeting",
+   "text": "The parishioners recount a meeting in which Wicks humiliated his supporters and threatened to expose private matters. Their accounts complicate the picture of his influence over them.",
+   "kw": [
+    "Wicks",
+    "Nat",
+    "Vera",
+    "Lee",
+    "parishioners"
+   ]
+  },
+  {
+   "ch": 3084,
+   "title": "Cy's Plan",
+   "text": "The interviews disclose Wicks's plans to pursue a wider platform with Cy and his claim to an inheritance. Vera reveals that Wicks is Cy's father.",
+   "kw": [
+    "Cy",
+    "Wicks",
+    "Vera",
+    "inheritance",
+    "politics"
+   ]
+  },
+  {
+   "ch": 3092,
+   "title": "A Call for Help",
+   "text": "A phone inquiry becomes a private conversation with a woman worried about her mother. Jud takes the time to pray with her before returning to the case.",
+   "kw": [
+    "Jud",
+    "Louise",
+    "phone",
+    "prayer",
+    "mother"
+   ]
+  },
+  {
+   "ch": 3100,
+   "title": "The Open Tomb",
+   "text": "An apparent sighting of Wicks adds to the confusion around the burial. After losing consciousness at the tomb, Jud wakes near Samson's body.",
+   "kw": [
+    "Tomb",
     "Samson",
     "Jud",
-    "mausoleum",
-    "Nat",
-    "Blanc"
+    "Wicks",
+    "scythe"
    ]
   },
   {
-   "ch": 3136,
-   "title": "Confession",
-   "text": "Blanc reconstructs the crime and Martha reveals her involvement. The missing jewel and the additional deaths are explained.",
+   "ch": 3108,
+   "title": "At Nat's House",
+   "text": "Blanc keeps Jud from surrendering and leads him to Nat's house. They find Nat and the body of Wicks, and the investigators revisit what could have happened at the tomb.",
+   "kw": [
+    "Blanc",
+    "Jud",
+    "Nat",
+    "Wicks",
+    "house"
+   ]
+  },
+  {
+   "ch": 3116,
+   "title": "The First Reconstruction",
+   "text": "Blanc explains how Wicks could have collapsed before being stabbed and how the weapon could have been planted. The account makes the death possible without anyone slipping unseen into the room.",
+   "kw": [
+    "Blanc",
+    "Scott",
+    "flask",
+    "weapon",
+    "reconstruction"
+   ]
+  },
+  {
+   "ch": 3124,
+   "title": "Grace's Story",
+   "text": "Blanc gives Martha room to tell what happened. Martha reveals what Prentice hid, what Grace was seeking, and what she herself had told Wicks about the inheritance.",
+   "kw": [
+    "Martha",
+    "Grace",
+    "Prentice",
+    "Wicks",
+    "diamond"
+   ]
+  },
+  {
+   "ch": 3132,
+   "title": "Martha's Account",
+   "text": "Martha explains Nat's part in Wicks's murder, Samson's role in the staged resurrection and how Nat betrayed them. She admits switching the poisoned coffee and asks Jud for forgiveness as the drug she took takes effect.",
    "kw": [
     "Martha",
     "Nat",
     "Samson",
-    "diamond",
-    "Blanc"
+    "Jud",
+    "confession",
+    "coffee"
    ]
   },
   {
-   "ch": 3141,
-   "title": "A new beginning",
-   "text": "Jud prepares to reopen the church with a new name. The final image discloses where the missing jewel remains.",
+   "ch": 3140,
+   "title": "The Parish Afterward",
+   "text": "Jud leads the church in a different spirit, and the congregation begins to move on. The last scene reveals what he did with the diamond.",
    "kw": [
     "Jud",
-    "Blanc",
-    "Cy",
     "church",
+    "diamond",
+    "congregation",
     "crucifix"
    ]
   }
@@ -266,32 +675,28 @@
    "y": 506,
    "f": [
     [
-     0,
-     "Joins the investigation of Harlan's death"
+     3,
+     "An anonymous client paid him to investigate Harlan's death."
     ],
     [
-     2,
-     "Works with Marta"
+     15,
+     "He explains why Marta's medication did not kill Harlan."
     ],
     [
-     5,
-     "Identifies the person responsible for the scheme"
+     27,
+     "Helen asked him to investigate Andi's death before the island trip."
     ],
     [
-     7,
-     "Attends Miles's island gathering"
+     32,
+     "He identifies Miles as the killer."
     ],
     [
-     10,
-     "Is secretly working with Helen"
+     40,
+     "He hears Jud's account of the Good Friday death."
     ],
     [
-     14,
-     "Investigates Wicks's death"
-    ],
-    [
-     17,
-     "Allows Martha to confess"
+     50,
+     "He gives Martha space to speak for herself."
     ]
    ],
    "main": true
@@ -306,78 +711,85 @@
    "f": [
     [
      0,
-     "Is found dead at his estate"
+     "Fran finds him dead in his study."
     ],
     [
-     2,
-     "Tries to protect Marta in the flashback"
+     7,
+     "Marta's memory shows him cutting his own throat."
     ],
     [
-     3,
-     "Leaves his property to Marta"
+     9,
+     "His will leaves his estate to Marta."
     ],
     [
-     5,
-     "Was not fatally poisoned by Marta"
+     15,
+     "The toxicology report shows he received his proper medication."
     ]
    ],
-   "main": true,
    "dead": 0
   },
   {
    "id": "marta",
    "n": "Marta Cabrera",
-   "r": "Personal nurse",
-   "a": 1,
-   "x": 190,
-   "y": 376,
+   "r": "Harlan's nurse",
+   "a": 3,
+   "x": 768,
+   "y": 267,
    "f": [
     [
-     1,
-     "Worked as Harlan's nurse"
-    ],
-    [
-     2,
-     "Believes she made a fatal mistake"
-    ],
-    [
      3,
-     "Inherits the estate"
+     "Blanc asks her to help with his inquiry."
     ],
     [
-     5,
-     "Is cleared of causing the suspected overdose"
+     4,
+     "She believes she gave Harlan the wrong medication."
     ],
     [
-     6,
-     "Remains at the mansion"
+     9,
+     "She learns that Harlan left everything to her."
+    ],
+    [
+     13,
+     "She calls for help after finding Fran."
+    ],
+    [
+     15,
+     "Blanc tells her she administered the correct medication."
+    ],
+    [
+     16,
+     "She gets Ransom to confess to the attack on Fran."
     ]
    ],
    "main": true
   },
   {
    "id": "ransom",
-   "n": "Ransom Drysdale",
+   "n": "Hugh Ransom Drysdale",
    "r": "Harlan's grandson",
    "a": 1,
-   "x": 768,
-   "y": 267,
+   "x": 190,
+   "y": 376,
    "f": [
     [
      1,
-     "Is Linda and Richard's son"
+     "His absence from the interviews is discussed."
     ],
     [
-     3,
-     "Offers Marta help after the will reading"
+     8,
+     "He returns for the will reading."
     ],
     [
-     5,
-     "Is revealed as the architect of the deception"
+     11,
+     "He offers Marta help in return for part of the estate."
     ],
     [
-     6,
-     "Is arrested"
+     15,
+     "Blanc explains that he switched Harlan's medication labels."
+    ],
+    [
+     16,
+     "He admits his attack on Fran."
     ]
    ],
    "main": true
@@ -385,22 +797,22 @@
   {
    "id": "linda",
    "n": "Linda Drysdale",
-   "r": "Business owner",
+   "r": "Harlan's daughter",
    "a": 1,
    "x": 884,
    "y": 544,
    "f": [
     [
      1,
-     "Is Harlan's daughter"
+     "She tells Elliott about her own business and family."
     ],
     [
-     1,
-     "Is married to Richard"
+     9,
+     "Harlan's will leaves her without a share."
     ],
     [
-     3,
-     "Receives no inheritance from Harlan"
+     17,
+     "She reads the message Harlan had left her."
     ]
    ]
   },
@@ -409,143 +821,119 @@
    "n": "Richard Drysdale",
    "r": "Linda's husband",
    "a": 1,
-   "x": 634,
-   "y": 823,
+   "x": 410,
+   "y": -70,
    "f": [
     [
-     1,
-     "Has a secret affair"
-    ],
-    [
-     1,
-     "Is Ransom's father"
-    ],
-    [
-     1,
-     "Is married to Linda"
-    ],
-    [
      3,
-     "Objects to the will"
+     "Blanc establishes that Harlan knew Richard was having an affair."
+    ],
+    [
+     9,
+     "He joins the family in challenging Marta over the will."
     ]
    ]
   },
   {
    "id": "walt",
-   "n": "Walt Thrombey",
-   "r": "Publishing executive",
-   "a": 1,
-   "x": 850,
-   "y": 962,
+   "n": "Walter Thrombey",
+   "r": "Harlan's son",
+   "a": 2,
+   "x": -230,
+   "y": 226,
    "f": [
     [
-     1,
-     "Is Harlan's son"
+     2,
+     "Harlan tells him he will lose control of the publishing company."
     ],
     [
-     1,
-     "Manages the publishing business"
-    ],
-    [
-     3,
-     "Pressures Marta over the inheritance"
+     12,
+     "He pressures Marta by raising her mother's immigration status."
     ]
    ]
   },
   {
    "id": "joni",
    "n": "Joni Thrombey",
-   "r": "Lifestyle entrepreneur",
-   "a": 1,
-   "x": 35,
-   "y": 199,
+   "r": "Harlan's daughter-in-law",
+   "a": 2,
+   "x": 944,
+   "y": 749,
    "f": [
     [
-     1,
-     "Has received money for Meg's education"
+     2,
+     "Harlan confronts her about the duplicate tuition payments."
     ],
     [
-     1,
-     "Is Harlan's widowed daughter-in-law"
-    ],
-    [
-     1,
-     "Is Meg's mother"
-    ],
-    [
-     3,
-     "Opposes the will"
+     9,
+     "She learns that Marta inherited the estate."
     ]
    ]
   },
   {
    "id": "meg",
    "n": "Meg Thrombey",
-   "r": "College student",
-   "a": 1,
-   "x": 1013,
-   "y": 321,
+   "r": "Harlan's granddaughter",
+   "a": 7,
+   "x": -133,
+   "y": 442,
    "f": [
     [
-     1,
-     "Is Joni's daughter"
+     7,
+     "Her conversation with Walt brings up marijuana."
     ],
     [
-     1,
-     "Is close to Marta"
-    ],
-    [
-     3,
-     "Faces pressure from her family"
+     11,
+     "She calls Marta after the family learns the contents of the will."
     ]
    ]
   },
   {
    "id": "fran",
    "n": "Fran",
-   "r": "Housekeeper",
+   "r": "Thrombey housekeeper",
    "a": 0,
-   "x": 162,
-   "y": 810,
+   "x": 69,
+   "y": 566,
    "f": [
     [
      0,
-     "Finds Harlan's body"
+     "She discovers Harlan's body."
     ],
     [
-     4,
-     "Is found in medical distress"
+     13,
+     "Marta finds her barely alive and calls an ambulance."
     ],
     [
-     5,
-     "Had obtained evidence concerning Harlan's death"
+     16,
+     "Marta receives word that Fran has died."
     ],
     [
-     6,
-     "Her death is confirmed"
+     16,
+     "Ransom's admission confirms he attacked her."
     ]
    ],
-   "dead": 6
+   "dead": 16
   },
   {
    "id": "elliott",
    "n": "Lieutenant Elliott",
-   "r": "Police detective",
+   "r": "Police investigator",
    "a": 0,
-   "x": -230,
-   "y": 226,
+   "x": 686,
+   "y": 55,
    "f": [
     [
-     0,
-     "Investigates Harlan's death"
-    ],
-    [
      1,
-     "Interviews family members"
+     "He interviews the family about the party."
     ],
     [
-     6,
-     "Participates in Ransom's arrest"
+     14,
+     "He is present as the investigation turns to the toxicology evidence."
+    ],
+    [
+     17,
+     "He hears the case resolved and Ransom is arrested."
     ]
    ]
   },
@@ -553,76 +941,79 @@
    "id": "miles",
    "n": "Miles Bron",
    "r": "Technology billionaire",
-   "a": 7,
+   "a": 18,
    "x": 643,
    "y": 595,
    "f": [
     [
-     7,
-     "Invites friends to his island"
+     18,
+     "His friends receive puzzle boxes from him."
     ],
     [
-     8,
-     "Supports their careers and projects"
+     21,
+     "He tells Blanc that he never sent him a box."
     ],
     [
-     11,
-     "Is exposed as responsible for Andi and Duke's deaths"
+     23,
+     "He promotes Klear to his guests."
     ],
     [
-     12,
-     "Loses the support of his friends"
+     32,
+     "Blanc identifies him as Andi and Duke's killer."
+    ],
+    [
+     34,
+     "The other guests turn against him after the fire."
     ]
    ],
    "main": true
   },
   {
    "id": "andi",
-   "n": "Cassandra Brand",
-   "r": "Former business partner",
-   "a": 8,
-   "x": 410,
-   "y": -70,
+   "n": "Cassandra “Andi” Brand",
+   "r": "Alpha co-founder",
+   "a": 20,
+   "x": 936,
+   "y": 38,
    "f": [
     [
-     8,
-     "Is known to the group as Miles's estranged cofounder"
+     27,
+     "Helen reveals that Andi died before the island trip."
     ],
     [
-     10,
-     "Is revealed to have died before the gathering"
+     28,
+     "Andi had recovered the napkin after losing her case against Miles."
     ],
     [
-     11,
-     "Had evidence challenging Miles's account of their company's origins"
+     32,
+     "Blanc explains how Miles killed her and took the envelope."
     ]
    ],
-   "main": true,
-   "dead": 10
+   "dead": 27
   },
   {
    "id": "helen",
    "n": "Helen Brand",
    "r": "Andi's twin sister",
-   "a": 10,
-   "x": 69,
-   "y": 566,
+   "a": 27,
+   "x": 634,
+   "y": 823,
    "f": [
     [
-     10,
-     "Has taken Andi's place at the island"
+     27,
+     "She asks Blanc to investigate Andi's death and agrees to take her place."
     ],
     [
-     10,
-     "Recruited Blanc to investigate her sister's death"
+     31,
+     "A notebook stops the bullet that hits her."
     ],
     [
-     11,
-     "Confronts Miles over the evidence"
+     32,
+     "She finds the napkin and brings it to the group."
     ],
     [
-     12,
-     "Persuades the group to turn against him"
+     34,
+     "She destroys Miles's collection and the Mona Lisa in the fire."
     ]
    ],
    "main": true
@@ -630,49 +1021,45 @@
   {
    "id": "duke",
    "n": "Duke Cody",
-   "r": "Online personality",
-   "a": 7,
-   "x": 944,
-   "y": 749,
+   "r": "Online streamer",
+   "a": 18,
+   "x": 455,
+   "y": 975,
    "f": [
     [
-     7,
-     "Receives an invitation from Miles"
+     18,
+     "He is one of the people receiving a box."
     ],
     [
-     8,
-     "Is romantically involved with Whiskey"
+     25,
+     "He collapses and dies after taking a drink."
     ],
     [
-     9,
-     "Dies during the gathering"
-    ],
-    [
-     11,
-     "Is revealed to have been killed by Miles"
+     32,
+     "Blanc explains the significance of his pineapple allergy."
     ]
    ],
-   "dead": 9
+   "dead": 25
   },
   {
    "id": "whiskey",
    "n": "Whiskey",
-   "r": "Duke's girlfriend",
-   "a": 8,
+   "r": "Duke's partner",
+   "a": 18,
    "x": 1179,
    "y": 147,
    "f": [
     [
-     8,
-     "Accompanies Duke to the island"
+     18,
+     "She is with Duke as the invitations arrive."
     ],
     [
-     8,
-     "Has ambitions beyond Duke's online career"
+     30,
+     "She encounters Helen during the blackout."
     ],
     [
-     9,
-     "Is present when Duke dies"
+     34,
+     "She is among the survivors after the fire."
     ]
    ]
   },
@@ -680,43 +1067,43 @@
    "id": "claire",
    "n": "Claire Debella",
    "r": "Politician",
-   "a": 7,
+   "a": 18,
    "x": 184,
    "y": 1031,
    "f": [
     [
-     7,
-     "Is invited to the island"
+     18,
+     "She is interviewed on television while the box arrives."
     ],
     [
-     8,
-     "Depends on Miles's backing"
+     23,
+     "Miles's fuel project puts pressure on her political commitments."
     ],
     [
-     12,
-     "Agrees to testify against Miles"
+     34,
+     "She is among those who offer to speak against Miles."
     ]
    ]
   },
   {
    "id": "lionel",
    "n": "Lionel Toussaint",
-   "r": "Scientist",
-   "a": 7,
+   "r": "Alpha scientist",
+   "a": 18,
    "x": 216,
    "y": -215,
    "f": [
     [
-     7,
-     "Works for Miles"
+     18,
+     "Colleagues ask him to rein in Miles's plans."
     ],
     [
-     8,
-     "Has concerns about Miles's energy project"
+     23,
+     "He has concerns about Klear."
     ],
     [
-     12,
-     "Agrees to support Helen"
+     34,
+     "He is willing to back the accusations after the fire."
     ]
    ]
   },
@@ -724,21 +1111,21 @@
    "id": "birdie",
    "n": "Birdie Jay",
    "r": "Fashion entrepreneur",
-   "a": 7,
-   "x": -133,
-   "y": 442,
+   "a": 18,
+   "x": 55,
+   "y": -18,
    "f": [
     [
-     7,
-     "Is a member of Miles's circle"
+     18,
+     "She opens a box while hosting a gathering."
     ],
     [
-     8,
-     "Travels with her assistant Peg"
+     22,
+     "Her clothing business is a source of pressure from Miles."
     ],
     [
-     12,
-     "Withdraws her support from Miles"
+     34,
+     "She agrees to speak against him."
     ]
    ]
   },
@@ -746,55 +1133,51 @@
    "id": "peg",
    "n": "Peg",
    "r": "Birdie's assistant",
-   "a": 8,
+   "a": 18,
    "x": 1200,
    "y": 739,
    "f": [
     [
-     8,
-     "Attempts to manage Birdie's public controversies"
+     18,
+     "She is present when Birdie's box arrives."
     ],
     [
-     8,
-     "Works for Birdie"
+     22,
+     "She tries to get Miles to address the statement Birdie is being pressed to make."
     ],
     [
-     12,
-     "Witnesses the collapse of Miles's gathering"
+     30,
+     "She tells Birdie how hard it has been to work for her."
     ]
    ]
   },
   {
    "id": "jud",
    "n": "Jud Duplenticy",
-   "r": "Catholic priest",
-   "a": 13,
+   "r": "Priest",
+   "a": 35,
    "x": 390,
    "y": 722,
    "f": [
     [
-     13,
-     "Is transferred to Wicks's parish"
+     35,
+     "He is sent to Chimney Rock after punching a deacon."
     ],
     [
-     14,
-     "Becomes a suspect in Wicks's death"
+     39,
+     "He finds Wicks down in the room off the sanctuary."
     ],
     [
-     15,
-     "Assists Blanc with the investigation"
+     46,
+     "He pauses the inquiry to pray with Louise."
     ],
     [
-     16,
-     "Fears he may be responsible for another death"
+     51,
+     "He hears Martha's confession and gives her absolution."
     ],
     [
-     17,
-     "Hears Martha's confession"
-    ],
-    [
-     18,
-     "Reopens the church"
+     52,
+     "He hides the diamond in the new crucifix."
     ]
    ],
    "main": true
@@ -803,150 +1186,149 @@
    "id": "wicks",
    "n": "Jefferson Wicks",
    "r": "Monsignor",
-   "a": 13,
+   "a": 35,
    "x": 485,
    "y": 420,
    "f": [
     [
-     13,
-     "Leads the parish"
+     35,
+     "He sets the terms for Jud's arrival."
     ],
     [
-     14,
-     "Dies during a service"
+     39,
+     "He dies during the Good Friday service."
     ],
     [
-     15,
-     "Is revealed to be Cy's biological father"
+     45,
+     "His plan with Cy involves an inheritance and a wider audience."
     ],
     [
-     17,
-     "Had sought the missing family fortune"
+     51,
+     "Martha's confession identifies Nat as the man who stabbed him."
     ]
    ],
    "main": true,
-   "dead": 14
+   "dead": 39
   },
   {
    "id": "martha",
    "n": "Martha Delacroix",
-   "r": "Church secretary",
-   "a": 13,
+   "r": "Parish assistant",
+   "a": 36,
    "x": 302,
    "y": 121,
    "f": [
     [
-     13,
-     "Serves as Wicks's trusted assistant"
+     36,
+     "She tells Jud the parish's story about Grace."
     ],
     [
-     15,
-     "Knows the parish's history"
+     50,
+     "She admits knowing what Prentice did with the diamond."
     ],
     [
-     17,
-     "Confesses her role in Wicks's death"
-    ],
-    [
-     17,
-     "Dies after seeking forgiveness"
+     51,
+     "She confesses to planning Wicks's murder and poisoning Nat, then dies after taking the drug herself."
     ]
    ],
    "main": true,
-   "dead": 17
+   "dead": 51
   },
   {
    "id": "scott",
    "n": "Geraldine Scott",
    "r": "Police chief",
-   "a": 14,
-   "x": 936,
-   "y": 38,
+   "a": 40,
+   "x": 1166,
+   "y": 498,
    "f": [
     [
-     14,
-     "Enlists Blanc's assistance"
+     41,
+     "She helps Blanc reconstruct the Good Friday death."
     ],
     [
-     14,
-     "Investigates Wicks's death"
+     48,
+     "She investigates the deaths discovered after the tomb opens."
     ],
     [
-     17,
-     "Attends the final reconstruction"
+     51,
+     "She hears Martha's account of the murders."
     ]
    ]
   },
   {
    "id": "nat",
    "n": "Nat Sharp",
-   "r": "Local doctor",
-   "a": 13,
-   "x": 455,
-   "y": 975,
+   "r": "Local physician",
+   "a": 37,
+   "x": 35,
+   "y": 199,
    "f": [
     [
-     13,
-     "Belongs to Wicks's congregation"
+     37,
+     "He is part of Wicks's congregation."
     ],
     [
-     14,
-     "Examines Wicks after the incident"
+     44,
+     "Wicks threatens to expose his conduct as a physician."
     ],
     [
-     16,
-     "Is found dead"
+     48,
+     "His body is found at his house."
     ],
     [
-     17,
-     "Is identified as Martha's accomplice"
+     51,
+     "Martha identifies him as Wicks and Samson's killer."
     ]
    ],
-   "main": true,
-   "dead": 16
+   "dead": 48
   },
   {
    "id": "samson",
    "n": "Samson Holt",
    "r": "Church groundskeeper",
-   "a": 13,
-   "x": 55,
-   "y": -18,
+   "a": 36,
+   "x": 1013,
+   "y": 321,
    "f": [
     [
-     13,
-     "Works at the church"
+     36,
+     "He tells Jud that Wicks helps him stay sober."
     ],
     [
-     16,
-     "Is found dead near Jud"
+     47,
+     "He is found dead near the crypt."
     ],
     [
-     17,
-     "Had assisted Martha with her plan"
+     51,
+     "Martha reveals that he agreed to impersonate Wicks at the tomb."
     ]
    ],
-   "dead": 16
+   "dead": 47
   },
   {
    "id": "cy",
    "n": "Cy Draven",
-   "r": "Political influencer",
-   "a": 13,
-   "x": 1166,
-   "y": 498,
+   "r": "Aspiring politician",
+   "a": 37,
+   "x": -92,
+   "y": 762,
    "f": [
     [
-     13,
-     "Belongs to the congregation"
+     37,
+     "He belongs to Wicks's circle at the church."
     ],
     [
-     15,
-     "Is revealed as Wicks's biological son"
+     38,
+     "He records part of Jud's conflict with Wicks."
     ],
     [
-     18,
-     "Suspects Jud has retained the fortune"
+     45,
+     "He wants to build a larger audience with Wicks."
+    ],
+    [
+     52,
+     "He still wants to recover the inheritance."
     ]
    ]
   },
@@ -954,21 +1336,21 @@
    "id": "vera",
    "n": "Vera Draven",
    "r": "Lawyer",
-   "a": 13,
-   "x": -92,
-   "y": 762,
+   "a": 37,
+   "x": 643,
+   "y": -177,
    "f": [
     [
-     13,
-     "Is Cy's adoptive mother"
+     37,
+     "She is one of Wicks's regular parishioners."
     ],
     [
-     13,
-     "Is part of the congregation"
+     45,
+     "The inquiry reveals that she raised Cy and later learned Wicks was his father."
     ],
     [
-     15,
-     "Learns more about Wicks's plans for Cy"
+     52,
+     "She leaves to make a life elsewhere."
     ]
    ]
   },
@@ -976,101 +1358,96 @@
    "id": "lee",
    "n": "Lee Ross",
    "r": "Writer",
-   "a": 13,
+   "a": 37,
    "x": -309,
    "y": 598,
    "f": [
     [
-     13,
-     "Is a parishioner"
+     37,
+     "He explains his frustration with his readers."
     ],
     [
-     15,
-     "Is among those questioned over Wicks's plans"
+     44,
+     "He recounts the meeting with Wicks."
     ],
     [
-     17,
-     "Attends the gathering at the church"
+     52,
+     "He publishes a book about the events."
     ]
    ]
   },
   {
    "id": "simone",
    "n": "Simone Vivane",
-   "r": "Former cellist",
-   "a": 13,
+   "r": "Cellist",
+   "a": 37,
    "x": 937,
    "y": -177,
    "f": [
     [
-     13,
-     "Belongs to the parish"
+     37,
+     "She is a member of Wicks's congregation."
     ],
     [
-     15,
-     "Her hopes and relationship with the church become relevant to the investigation"
-    ],
-    [
-     17,
-     "Attends the final gathering"
+     52,
+     "She is shown playing the cello again."
     ]
    ]
   },
   {
    "id": "grace",
-   "n": "Grace Wicks",
-   "r": "Wicks family member",
-   "a": 13,
-   "x": 686,
-   "y": 55,
+   "n": "Grace",
+   "r": "Wicks's mother",
+   "a": 36,
+   "x": 162,
+   "y": 810,
    "f": [
     [
-     13,
-     "Sought her father's missing inheritance"
+     36,
+     "Martha tells Jud a story blaming Grace for damage to the church after Prentice's death."
     ],
     [
-     13,
-     "Was Jefferson's mother"
-    ],
-    [
-     17,
-     "Martha reveals the truth about their conflict"
+     50,
+     "Martha reveals that Grace was searching for the diamond her father withheld."
     ]
-   ]
+   ],
+   "dead": 50
   },
   {
    "id": "prentice",
    "n": "Prentice Wicks",
-   "r": "Former parish priest",
-   "a": 13,
-   "x": 643,
-   "y": -177,
+   "r": "Former monsignor",
+   "a": 36,
+   "x": 850,
+   "y": 962,
    "f": [
     [
-     13,
-     "Left behind a disputed fortune"
+     36,
+     "Martha remembers him dying at the church."
     ],
     [
-     13,
-     "Was Jefferson's grandfather"
-    ],
-    [
-     17,
-     "Is revealed to have concealed the jewel by swallowing it"
+     50,
+     "She reveals how he kept the family diamond from Grace."
     ]
-   ]
+   ],
+   "dead": 36
   }
  ],
  "links": [
   [
+   "elliott",
    "blanc",
+   0
+  ],
+  [
+   "elliott",
    "harlan",
    0
   ],
   [
-   "blanc",
    "elliott",
-   0
+   "linda",
+   1
   ],
   [
    "harlan",
@@ -1080,227 +1457,242 @@
   [
    "harlan",
    "marta",
-   1
+   3
   ],
   [
-   "harlan",
-   "linda",
-   1
-  ],
-  [
-   "harlan",
-   "walt",
-   1
-  ],
-  [
-   "harlan",
-   "ransom",
-   1
-  ],
-  [
-   "harlan",
-   "joni",
-   1
-  ],
-  [
-   "linda",
-   "richard",
-   1
-  ],
-  [
-   "linda",
-   "ransom",
-   1
-  ],
-  [
-   "richard",
-   "ransom",
-   1
-  ],
-  [
-   "joni",
-   "meg",
-   1
-  ],
-  [
-   "meg",
    "marta",
-   1
-  ],
-  [
    "blanc",
-   "marta",
+   3
+  ],
+  [
+   "harlan",
+   "joni",
+   2
+  ],
+  [
+   "harlan",
+   "ransom",
    2
   ],
   [
    "marta",
    "ransom",
-   3
+   11
   ],
   [
    "marta",
    "fran",
-   4
+   13
   ],
   [
-   "blanc",
    "ransom",
-   5
-  ],
-  [
-   "blanc",
-   "miles",
-   7
-  ],
-  [
-   "miles",
-   "duke",
-   7
+   "fran",
+   16
   ],
   [
    "miles",
    "claire",
-   7
+   18
   ],
   [
    "miles",
    "lionel",
-   7
+   18
+  ],
+  [
+   "miles",
+   "duke",
+   18
   ],
   [
    "miles",
    "birdie",
-   7
-  ],
-  [
-   "miles",
-   "andi",
-   8
-  ],
-  [
-   "duke",
-   "whiskey",
-   8
+   18
   ],
   [
    "birdie",
    "peg",
-   8
+   18
   ],
   [
    "blanc",
-   "helen",
-   10
+   "miles",
+   20
+  ],
+  [
+   "miles",
+   "andi",
+   28
   ],
   [
    "helen",
    "andi",
-   10
+   27
+  ],
+  [
+   "helen",
+   "blanc",
+   27
+  ],
+  [
+   "jud",
+   "wicks",
+   35
+  ],
+  [
+   "jud",
+   "martha",
+   36
+  ],
+  [
+   "jud",
+   "samson",
+   36
+  ],
+  [
+   "wicks",
+   "martha",
+   36
+  ],
+  [
+   "jud",
+   "blanc",
+   40
+  ],
+  [
+   "blanc",
+   "scott",
+   41
+  ],
+  [
+   "vera",
+   "cy",
+   45
+  ],
+  [
+   "martha",
+   "nat",
+   51
+  ],
+  [
+   "martha",
+   "samson",
+   51
+  ],
+  [
+   "nat",
+   "samson",
+   51
+  ],
+  [
+   "nat",
+   "wicks",
+   51
+  ],
+  [
+   "blanc",
+   "harlan",
+   1
+  ],
+  [
+   "harlan",
+   "linda",
+   5
+  ],
+  [
+   "harlan",
+   "walt",
+   5
+  ],
+  [
+   "linda",
+   "richard",
+   5
+  ],
+  [
+   "linda",
+   "ransom",
+   5
+  ],
+  [
+   "richard",
+   "ransom",
+   5
+  ],
+  [
+   "joni",
+   "meg",
+   7
+  ],
+  [
+   "meg",
+   "marta",
+   7
+  ],
+  [
+   "blanc",
+   "ransom",
+   16
+  ],
+  [
+   "duke",
+   "whiskey",
+   23
   ],
   [
    "helen",
    "miles",
-   10
-  ],
-  [
-   "jud",
-   "wicks",
-   13
-  ],
-  [
-   "jud",
-   "martha",
-   13
-  ],
-  [
-   "wicks",
-   "martha",
-   13
+   30
   ],
   [
    "wicks",
    "grace",
-   13
+   38
   ],
   [
    "wicks",
    "prentice",
-   13
+   38
   ],
   [
    "grace",
    "prentice",
-   13
-  ],
-  [
-   "jud",
-   "samson",
-   13
-  ],
-  [
-   "wicks",
-   "nat",
-   13
+   38
   ],
   [
    "wicks",
    "vera",
-   13
+   38
   ],
   [
    "wicks",
    "lee",
-   13
+   38
   ],
   [
    "wicks",
    "simone",
-   13
-  ],
-  [
-   "vera",
-   "cy",
-   13
+   38
   ],
   [
    "jud",
    "scott",
-   14
-  ],
-  [
-   "blanc",
-   "scott",
-   14
-  ],
-  [
-   "blanc",
-   "jud",
-   14
+   42
   ],
   [
    "blanc",
    "wicks",
-   14
+   42
   ],
   [
    "wicks",
    "cy",
-   15
-  ],
-  [
-   "martha",
-   "nat",
-   17
-  ],
-  [
-   "martha",
-   "samson",
-   17
+   45
   ],
   [
    "martha",
    "grace",
-   17
+   52
   ]
  ],
  "couples": [
@@ -1312,8 +1704,8 @@
   [
    "duke",
    "whiskey",
-   8,
-   9
+   18,
+   25
   ]
  ],
  "kids": [
@@ -1325,7 +1717,7 @@
   [
    "harlan",
    "walt",
-   1
+   2
   ],
   [
    "linda",
@@ -1340,27 +1732,27 @@
   [
    "joni",
    "meg",
-   1
+   7
+  ],
+  [
+   "grace",
+   "wicks",
+   36
+  ],
+  [
+   "wicks",
+   "cy",
+   45
   ],
   [
    "prentice",
    "grace",
-   13
-  ],
-  [
-   "grace",
-   "wicks",
-   13
+   36
   ],
   [
    "vera",
    "cy",
-   13
-  ],
-  [
-   "wicks",
-   "cy",
-   15
+   38
   ]
  ]
 }

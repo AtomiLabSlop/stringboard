@@ -1,212 +1,1426 @@
 {
  "id": "mgs",
- "title": "Metal Gear Solid series",
+ "title": "Metal Gear Solid",
  "type": "game",
- "unit": "Chapter",
+ "unit": "Mission",
+ "parts": [
+  {
+   "n": "1. Metal Gear Solid",
+   "short": "MGS"
+  },
+  {
+   "n": "2. Metal Gear Solid 2: Sons of Liberty",
+   "short": "Sons of Liberty"
+  },
+  {
+   "n": "3. Metal Gear Solid 3: Snake Eater",
+   "short": "Snake Eater"
+  },
+  {
+   "n": "4. Metal Gear Solid 4: Guns of the Patriots",
+   "short": "Guns of the Patriots"
+  },
+  {
+   "n": "5. Metal Gear Solid: Peace Walker",
+   "short": "Peace Walker"
+  },
+  {
+   "n": "6. Metal Gear Solid V: Ground Zeroes",
+   "short": "Ground Zeroes"
+  },
+  {
+   "n": "7. Metal Gear Solid V: The Phantom Pain",
+   "short": "The Phantom Pain"
+  }
+ ],
  "theme": {
   "colors": [
-   "#1F2929",
-   "#53634F",
-   "#B2AD91",
-   "#715849"
+   "#151c1c",
+   "#485c49",
+   "#a49a7b",
+   "#8b3636"
   ],
   "motif": "codec"
  },
- "notes": {
-  "scope": "Release-order main Metal Gear Solid entries (MGS1, 2, 3, 4, Peace Walker, Ground Zeroes, Phantom Pain). The original Metal Gear titles and spin-offs are excluded.",
-  "ordering": "Positions represent completed missions or chapters in one reference play order; optional or parallel events can differ.",
-  "status": "Draft: coarse story-arc coverage only. Does not enumerate every individual main mission; exact character reveal positions are not verified. Do not treat as complete.",
-  "sources": [
-   "https://www.pushsquare.com/guides/metal-gear-solid-series-how-to-get-started-and-all-games-ranked",
-   "https://www.thepopverse.com/gaming-metal-gear-solid-how-to-play-release-order-chronological-order"
-  ]
- },
  "steps": [
   [
-   1,
-   "Metal Gear Solid: Shadow Moses infiltration",
-   "Solid Snake infiltrates Shadow Moses after a renegade FOXHOUND unit seizes a nuclear weapons facility. He encounters hostages and learns that the terrorists possess a new Metal Gear.",
-   [
-    "Snake",
-    "Campbell",
-    "FOXHOUND",
-    "Shadow Moses",
-    "Metal Gear"
-   ]
-  ],
-  [
-   2,
-   "Metal Gear Solid: Shadow Moses confrontation",
-   "Snake fights the members of FOXHOUND and learns that Liquid Snake is his genetic brother. Metal Gear REX is stopped and the operation reveals hidden agendas involving FOXDIE and the government.",
+   1001,
+   "Insertion at Shadow Moses",
+   "Solid Snake infiltrates the island facility under Colonel Campbell's direction. His immediate assignment is to locate two hostages held by the FOXHOUND revolt.",
    [
     "Solid Snake",
-    "Liquid",
-    "Otacon",
-    "Meryl",
-    "REX",
-    "FOXDIE"
+    "Campbell",
+    "Shadow Moses",
+    "FOXHOUND",
+    "hostages"
    ]
   ],
   [
-   3,
-   "Metal Gear Solid 2: Tanker",
-   "Snake investigates a tanker carrying Metal Gear RAY alongside Otacon. Revolver Ocelot seizes the machine, and the tanker sinks.",
+   1002,
+   "Holding Cells",
+   "Snake reaches the DARPA chief, who tells him about a new Metal Gear and then dies suddenly. A woman in a neighboring cell helps Snake get past the guards.",
    [
     "Snake",
+    "DARPA chief",
+    "Metal Gear",
+    "cells",
+    "hostages"
+   ]
+  ],
+  [
+   1003,
+   "Armory",
+   "Snake finds ArmsTech president Kenneth Baker and defeats Revolver Ocelot, whose hand is severed by a cyborg. Baker provides information about the test and dies before he can leave.",
+   [
+    "Baker",
+    "Ocelot",
+    "cyborg",
+    "armory",
+    "Snake"
+   ]
+  ],
+  [
+   1004,
+   "Snowfield",
+   "Snake makes contact with Meryl by Codec. On the way to the nuclear storage building, he defeats a tank commanded by Vulcan Raven.",
+   [
+    "Meryl",
+    "Codec",
+    "Vulcan Raven",
+    "tank",
+    "nuclear storage"
+   ]
+  ],
+  [
+   1005,
+   "Laboratory",
+   "Snake confronts the cyborg, who identifies himself as Gray Fox. The surviving engineer, Hal Emmerich, tells Snake about the machine he helped design.",
+   [
+    "Gray Fox",
+    "Otacon",
+    "REX",
+    "laboratory",
+    "Snake"
+   ]
+  ],
+  [
+   1006,
+   "Commander's Room",
+   "Meryl guides Snake toward the underground passage. Psycho Mantis takes control of her until Snake defeats him.",
+   [
+    "Meryl",
+    "Psycho Mantis",
+    "Snake",
+    "command room",
+    "passage"
+   ]
+  ],
+  [
+   1007,
+   "Underground Passage",
+   "Sniper Wolf wounds Meryl and captures Snake after their first fight. Ocelot tortures Snake for information and threatens Meryl.",
+   [
+    "Sniper Wolf",
+    "Meryl",
+    "Ocelot",
+    "Snake",
+    "prison"
+   ]
+  ],
+  [
+   1008,
+   "Communications Towers",
+   "After escaping captivity, Snake reaches the towers and confronts Liquid in a helicopter. He destroys the helicopter and continues across the snowfield.",
+   [
+    "Snake",
+    "Liquid",
+    "towers",
+    "helicopter",
+    "snowfield"
+   ]
+  ],
+  [
+   1009,
+   "Second Sniper Duel",
+   "Snake confronts Sniper Wolf again and mortally wounds her. Otacon is there when she dies.",
+   [
+    "Snake",
+    "Sniper Wolf",
+    "Otacon",
+    "snowfield",
+    "duel"
+   ]
+  ],
+  [
+   1010,
+   "Blast Furnace and Warehouse",
+   "Snake wins a second fight with Raven. Before dying, Raven says the supposed DARPA chief was actually Decoy Octopus.",
+   [
+    "Raven",
+    "Decoy Octopus",
+    "warehouse",
+    "Snake",
+    "FOXHOUND"
+   ]
+  ],
+  [
+   1011,
+   "REX Hangar",
+   "Snake uses the key card on REX's control system. The man who has been posing as Master Miller reveals himself as Liquid and explains that Snake armed the machine.",
+   [
+    "REX",
+    "key card",
+    "Liquid",
+    "Master Miller",
+    "Snake"
+   ]
+  ],
+  [
+   1012,
+   "Metal Gear REX",
+   "Gray Fox intervenes in the fight and disables REX's sensor before Liquid kills him. Snake defeats REX and confronts Liquid on foot.",
+   [
+    "Gray Fox",
+    "REX",
+    "Liquid",
+    "Snake",
+    "hangar"
+   ]
+  ],
+  [
+   1013,
+   "Escape from Shadow Moses",
+   "Snake defeats Liquid, escapes with Meryl on this route and watches Liquid die after pursuing them. The closing call reveals Ocelot has been reporting to the president.",
+   [
+    "Snake",
+    "Meryl",
+    "Liquid",
+    "Ocelot",
+    "jeep"
+   ]
+  ],
+  [
+   2001,
+   "Tanker Chapter",
+   "Snake boards a tanker to photograph a new Metal Gear. Ocelot takes RAY, the tanker sinks, and Snake's fate is left uncertain.",
+   [
+    "Solid Snake",
     "Otacon",
     "Ocelot",
     "RAY",
-    "Tanker"
+    "tanker"
    ]
   ],
   [
-   4,
-   "Metal Gear Solid 2: Plant",
-   "Raiden infiltrates the Big Shell to rescue the president from a group claiming to be led by Solid Snake. The operation reveals a system of manipulation involving Arsenal Gear, the Patriots and artificial intelligence.",
+   2002,
+   "Plant Chapter — Insertion",
+   "A new operative, Raiden, enters Big Shell to rescue the president. The Colonel directs the assignment while Rose supports it over Codec.",
+   [
+    "Raiden",
+    "Rose",
+    "Colonel",
+    "Big Shell",
+    "president"
+   ]
+  ],
+  [
+   2003,
+   "Plant Chapter — Bomb Disposal",
+   "Peter Stillman enlists Raiden and a Navy SEAL calling himself Pliskin to locate explosives. Fatman's plot claims Stillman's life before Raiden defeats Fatman.",
+   [
+    "Stillman",
+    "Raiden",
+    "Pliskin",
+    "Fatman",
+    "bombs"
+   ]
+  ],
+  [
+   2004,
+   "Plant Chapter — Hostages",
+   "Raiden infiltrates the core to find an informant among the hostages. Ames points him toward the president and dies as Ocelot approaches.",
+   [
+    "Ames",
+    "Raiden",
+    "Ocelot",
+    "hostages",
+    "Shell 1"
+   ]
+  ],
+  [
+   2005,
+   "Plant Chapter — Shell Connecting Bridge",
+   "The leader calling himself Solid Snake confronts Raiden. Pliskin reveals that he is the real Solid Snake and helps Raiden fight the Harrier.",
+   [
+    "Raiden",
+    "Snake",
+    "Harrier",
+    "bridge",
+    "terrorists"
+   ]
+  ],
+  [
+   2006,
+   "Plant Chapter — The President",
+   "President Johnson identifies the rebel leader as Solidus Snake and explains the Patriots' control and Arsenal Gear. Ocelot kills Johnson before Raiden can leave with him.",
+   [
+    "Johnson",
+    "Solidus",
+    "Patriots",
+    "Arsenal Gear",
+    "Ocelot"
+   ]
+  ],
+  [
+   2007,
+   "Plant Chapter — Emma Emmerich",
+   "Raiden finds Emma and guides her toward Shell 1. Vamp mortally wounds her before she can escape, and she dies after passing on the computer virus.",
+   [
+    "Emma",
+    "Raiden",
+    "Vamp",
+    "Otacon",
+    "virus"
+   ]
+  ],
+  [
+   2008,
+   "Plant Chapter — Arsenal Gear",
+   "Raiden is captured and brought inside Arsenal Gear. He rejoins Snake, while the Colonel's Codec behavior becomes increasingly erratic.",
+   [
+    "Raiden",
+    "Snake",
+    "Arsenal Gear",
+    "Colonel",
+    "Codec"
+   ]
+  ],
+  [
+   2009,
+   "Plant Chapter — The S3 Plan",
+   "Raiden fights mass-produced RAY units. Ocelot describes the exercise, and the intelligence behind the Colonel contacts Raiden and gives a different account of the plan.",
+   [
+    "RAY",
+    "Raiden",
+    "Ocelot",
+    "AI",
+    "S3"
+   ]
+  ],
+  [
+   2010,
+   "Plant Chapter — Federal Hall",
+   "Raiden defeats Solidus on the roof of Federal Hall and meets Rose afterward. A closing conversation leaves Snake and Otacon with a new question about the Patriots.",
    [
     "Raiden",
     "Solidus",
     "Rose",
-    "Emma",
-    "Patriots",
-    "Arsenal Gear"
+    "Federal Hall",
+    "Patriots"
    ]
   ],
   [
-   5,
-   "Metal Gear Solid 3: Virtuous Mission",
-   "Naked Snake enters Soviet territory during the Cold War to recover scientist Nikolai Sokolov. His mentor, the Boss, defects and the mission fails.",
+   3001,
+   "Virtuous Mission",
+   "Naked Snake reaches Sokolov and tries to extract him. The Boss defects, Volgin takes Sokolov and a nuclear blast ends the operation in failure.",
    [
     "Naked Snake",
+    "Sokolov",
     "The Boss",
+    "Volgin",
+    "Zero"
+   ]
+  ],
+  [
+   3002,
+   "Operation Snake Eater — Insertion",
+   "Snake is sent back to recover Sokolov and eliminate The Boss. He meets EVA at the rendezvous and accepts her help reaching the research facility.",
+   [
+    "Snake",
+    "EVA",
+    "Zero",
+    "Sokolov",
+    "rendezvous"
+   ]
+  ],
+  [
+   3003,
+   "Operation Snake Eater — Ocelot Unit",
+   "Snake holds off Ocelot's unit and later duels Ocelot near a ravine. An attack by hornets sends Snake down into the caves.",
+   [
+    "Snake",
+    "Ocelot",
+    "ravine",
+    "hornets",
+    "caves"
+   ]
+  ],
+  [
+   3004,
+   "Operation Snake Eater — The Pain",
+   "Snake defeats The Pain in the cave system. He emerges and heads toward the facility where he hopes to locate Sokolov.",
+   [
+    "Snake",
+    "The Pain",
+    "caves",
+    "Cobras",
+    "research facility"
+   ]
+  ],
+  [
+   3005,
+   "Operation Snake Eater — Graniny Gorki",
+   "Granin tells Snake that Sokolov has been taken to Groznyj Grad. Snake leaves with a route into the mountains and a look at Granin's designs.",
+   [
+    "Granin",
+    "Sokolov",
+    "Snake",
+    "Groznyj Grad",
+    "designs"
+   ]
+  ],
+  [
+   3006,
+   "Operation Snake Eater — The Fear",
+   "Snake encounters The Fear while leaving the laboratory area and defeats him. He continues toward the forest and the route into the mountains.",
+   [
+    "Snake",
+    "The Fear",
+    "Cobras",
+    "forest",
+    "facility"
+   ]
+  ],
+  [
+   3007,
+   "Operation Snake Eater — The End",
+   "The End confronts Snake in the woodland. After the encounter, Snake climbs toward the mountain rendezvous.",
+   [
+    "The End",
+    "Snake",
+    "forest",
+    "Cobras",
+    "mountain"
+   ]
+  ],
+  [
+   3008,
+   "Operation Snake Eater — Mountain Rendezvous",
+   "EVA meets Snake in the mountains and gives him information for the infiltration of Groznyj Grad. Snake then defeats The Fury in the tunnels leading to the fortress.",
+   [
+    "EVA",
+    "Snake",
+    "The Fury",
+    "mountains",
+    "Groznyj Grad"
+   ]
+  ],
+  [
+   3009,
+   "Operation Snake Eater — Groznyj Grad",
+   "Snake enters disguised as Raikov and finds Sokolov. Volgin captures and tortures him, and Snake loses an eye when Ocelot fires during the interrogation.",
+   [
     "Sokolov",
     "Volgin",
-    "Cold War"
-   ]
-  ],
-  [
-   6,
-   "Metal Gear Solid 3: Operation Snake Eater",
-   "Snake returns to stop Volgin and confront the Boss. Her sacrifice is revealed as part of a secret operation, and Snake receives the title Big Boss.",
-   [
-    "Big Boss",
-    "The Boss",
-    "EVA",
     "Ocelot",
-    "Volgin",
-    "Shagohod"
+    "Raikov",
+    "Snake"
    ]
   ],
   [
-   7,
-   "Metal Gear Solid 4: Liquid Sun",
-   "An aging Solid Snake enters a conflict involving private military forces and Liquid Ocelot. He investigates the system linking soldiers to battlefield control technology.",
+   3010,
+   "Operation Snake Eater — Escape and the River",
+   "Snake escapes his cell and flees into the water. In a river encounter with The Sorrow, he passes the dead before returning to consciousness.",
    [
-    "Old Snake",
-    "Otacon",
+    "Snake",
+    "The Sorrow",
+    "river",
+    "escape",
+    "Groznyj Grad"
+   ]
+  ],
+  [
+   3011,
+   "Operation Snake Eater — Shagohod",
+   "Snake returns to sabotage the Shagohod and confronts Volgin. He escapes with EVA and stops the Shagohod after a chase.",
+   [
+    "Snake",
+    "Volgin",
+    "EVA",
+    "Shagohod",
+    "fortress"
+   ]
+  ],
+  [
+   3012,
+   "Operation Snake Eater — The Boss",
+   "The Boss explains her role in nuclear testing and tells Snake about her life. Snake defeats and kills her in the field of flowers.",
+   [
+    "The Boss",
+    "Snake",
+    "flowers",
+    "duel",
+    "mission"
+   ]
+  ],
+  [
+   3013,
+   "Operation Snake Eater — Debriefing",
+   "EVA's recording explains why The Boss defected and where EVA's loyalties lay. Snake receives the title Big Boss but grieves for his mentor.",
+   [
+    "EVA",
+    "The Boss",
+    "Big Boss",
+    "Legacy",
+    "Washington"
+   ]
+  ],
+  [
+   4001,
+   "Act 1: Liquid Sun",
+   "Campbell sends an ageing Snake to track Liquid Ocelot. Snake meets Meryl's unit, and an incident with the soldiers' nanomachines throws the battlefield into chaos.",
+   [
+    "Snake",
+    "Campbell",
     "Liquid Ocelot",
     "Meryl",
     "SOP"
    ]
   ],
   [
-   8,
-   "Metal Gear Solid 4: Solid Sun",
-   "Snake travels to South America in search of Naomi Hunter. He learns more about his accelerated aging and the technology controlling modern warfare.",
+   4002,
+   "Act 2: Solid Sun",
+   "Snake extracts Naomi in South America and learns about his accelerated ageing and FOXDIE. Raiden joins the escape and is badly injured.",
    [
     "Snake",
     "Naomi",
-    "Otacon",
     "Raiden",
+    "FOXDIE",
     "South America"
    ]
   ],
   [
-   9,
-   "Metal Gear Solid 4: Third Sun",
-   "Snake accompanies resistance contacts in Eastern Europe and encounters Big Mama. Ocelot continues his effort to take control of the Patriots' system.",
+   4003,
+   "Act 3: Third Sun",
+   "A resistance leader in Europe reveals that she is EVA, now known as Big Mama, and explains the Patriots' origins. Liquid seizes a body he identifies as Big Boss's while taking control of the battlefield system.",
    [
-    "Snake",
+    "EVA",
     "Big Mama",
     "Patriots",
-    "Ocelot",
-    "Eastern Europe"
+    "Snake",
+    "Liquid Ocelot"
    ]
   ],
   [
-   10,
-   "Metal Gear Solid 4: Twin Suns",
-   "Snake returns to Shadow Moses to retrieve technology needed for the final confrontation. The ruins connect the current crisis to the operation that began his conflict with Liquid.",
+   4004,
+   "Act 4: Twin Suns",
+   "At Shadow Moses, Snake uses REX against RAY after confronting Vamp. Naomi dies after helping prepare the program the team needs against Liquid.",
    [
-    "Snake",
-    "Otacon",
     "Shadow Moses",
     "REX",
-    "RAY"
+    "RAY",
+    "Naomi",
+    "Vamp"
    ]
   ],
   [
-   11,
-   "Metal Gear Solid 4: Old Sun",
-   "Snake and his allies infiltrate Outer Haven and disable the Patriots' network. A subsequent meeting with Big Boss brings further revelations about the origins of the conflict and Snake's future.",
+   4005,
+   "Act 5: Old Sun",
+   "Snake reaches the server aboard Outer Haven and uploads Sunny's program with the team's help. He defeats Ocelot in their final fight.",
    [
+    "Outer Haven",
     "Snake",
+    "Sunny",
+    "server",
+    "Ocelot"
+   ]
+  ],
+  [
+   4006,
+   "Epilogue: Naked Sin / Debriefing",
+   "Meryl marries Johnny, and Raiden reunites with Rose and their son. At the cemetery, Big Boss explains Ocelot's deception and the Patriots' fall before dying.",
+   [
     "Big Boss",
     "Zero",
-    "Ocelot",
-    "Patriots",
-    "Outer Haven"
+    "Snake",
+    "Raiden",
+    "Rose"
    ]
   ],
   [
-   12,
-   "Metal Gear Solid: Peace Walker",
-   "Big Boss and Kazuhira Miller establish a mercenary force and investigate a nuclear weapons project in Costa Rica. The operation confronts Big Boss with an artificial intelligence modeled after the Boss and exposes Paz's concealed agenda.",
+   5001,
+   "Main Op 01: Investigate the Supply Facility",
+   "Paz and Gálvez ask Big Boss and Kazuhira Miller to investigate armed forces in Costa Rica. Big Boss searches the facility where Paz says she was held.",
    [
     "Big Boss",
-    "Miller",
+    "Kaz",
     "Paz",
+    "Gálvez",
+    "facility"
+   ]
+  ],
+  [
+   5002,
+   "Main Op 02: Contact the Sandinista Comandante",
+   "Big Boss makes contact with the Sandinistas and their leader, Amanda. The meeting provides a lead on the armed group moving through the region.",
+   [
+    "Amanda",
+    "Big Boss",
+    "Sandinistas",
+    "Costa Rica",
+    "contact"
+   ]
+  ],
+  [
+   5003,
+   "Main Op 03: Pursue Amanda",
+   "Big Boss follows Amanda after the meeting is interrupted. The pursuit brings the conflict over the local supply route into the open.",
+   [
+    "Amanda",
+    "Big Boss",
+    "Sandinistas",
+    "pursuit",
+    "supply route"
+   ]
+  ],
+  [
+   5004,
+   "Main Op 04: Armored Vehicle Battle: LAV-Type G",
+   "An armored vehicle blocks the operation in the area. Big Boss defeats the vehicle or its crew to continue the search.",
+   [
+    "Big Boss",
+    "LAV",
+    "crew",
+    "Sandinistas",
+    "road"
+   ]
+  ],
+  [
+   5005,
+   "Main Op 05: Rescue Chico",
+   "Big Boss gets Chico out of the prison camp. Chico shares what he knows about the group's activities and its movements.",
+   [
     "Chico",
+    "Big Boss",
+    "prison camp",
+    "Amanda",
+    "escape"
+   ]
+  ],
+  [
+   5006,
+   "Main Op 06: Pursue the Jungle Train",
+   "Big Boss follows the railway through the jungle in search of the cargo. A military force continues to guard the route.",
+   [
+    "Big Boss",
+    "railway",
+    "jungle",
+    "cargo",
+    "guards"
+   ]
+  ],
+  [
+   5007,
+   "Main Op 07: Tank Battle: T-72U",
+   "A tank and its escorts block progress along the route. Big Boss gets past the position by defeating the force there.",
+   [
+    "Big Boss",
+    "T-72U",
+    "escort",
+    "railway",
+    "tank"
+   ]
+  ],
+  [
+   5008,
+   "Main Op 08: Destroy the Barricade",
+   "Big Boss reaches a barricade on the road to the crater base and clears the obstruction. The operation can continue toward the installation.",
+   [
+    "Big Boss",
+    "barricade",
+    "crater",
+    "road",
+    "installation"
+   ]
+  ],
+  [
+   5009,
+   "Main Op 09: Infiltrate the Crater Base",
+   "Big Boss enters the crater installation and locates its work on experimental weapons. He reaches the area where the project is being tested.",
+   [
+    "Big Boss",
+    "crater",
+    "installation",
+    "project",
+    "test area"
+   ]
+  ],
+  [
+   5010,
+   "Main Op 10: Pupa Battle",
+   "Big Boss encounters Huey Emmerich and fights the AI-controlled Pupa. The encounter gives his group information about the machines being developed in Costa Rica.",
+   [
+    "Big Boss",
+    "Huey",
+    "Pupa",
+    "AI",
+    "crater"
+   ]
+  ],
+  [
+   5011,
+   "Main Op 11: Travel to the Cloud Forest",
+   "Big Boss follows the operation into the cloud forest. The terrain and guards stand between him and the next research site.",
+   [
+    "Big Boss",
+    "cloud forest",
+    "guards",
+    "research site",
+    "route"
+   ]
+  ],
+  [
+   5012,
+   "Main Op 12: Attack Chopper Battle: Mi-24A",
+   "An attack helicopter and its support force intercept Big Boss. He overcomes the patrol to resume his search for the laboratory.",
+   [
+    "Big Boss",
+    "Mi-24A",
+    "helicopter",
+    "patrol",
+    "lab"
+   ]
+  ],
+  [
+   5013,
+   "Main Op 13: Head for the Lab",
+   "Big Boss approaches the guarded laboratory. Reaching it moves him closer to the team working on the autonomous weapons.",
+   [
+    "Big Boss",
+    "laboratory",
+    "guards",
+    "AI",
+    "cloud forest"
+   ]
+  ],
+  [
+   5014,
+   "Main Op 14: Locate the ID Card",
+   "Big Boss searches the laboratory area for a credential. It gives him access to the next part of the installation.",
+   [
+    "Big Boss",
+    "ID card",
+    "laboratory",
+    "access",
+    "installation"
+   ]
+  ],
+  [
+   5015,
+   "Main Op 15: Chrysalis Battle",
+   "Big Boss confronts the aerial AI weapon Chrysalis. The fight ends with the machine disabled.",
+   [
+    "Big Boss",
+    "Chrysalis",
+    "AI",
+    "aircraft",
+    "lab"
+   ]
+  ],
+  [
+   5016,
+   "Main Op 16: Travel to the Mine Base",
+   "The investigation leads Big Boss toward a base in a mine. He moves through the surrounding area under guard.",
+   [
+    "Big Boss",
+    "mine",
+    "base",
+    "guards",
+    "route"
+   ]
+  ],
+  [
+   5017,
+   "Main Op 17: Eliminate the Guards",
+   "Big Boss clears guards from the approach to the mine installation. He gains a path toward the weapon inside.",
+   [
+    "Big Boss",
+    "guards",
+    "mine",
+    "approach",
+    "installation"
+   ]
+  ],
+  [
+   5018,
+   "Main Op 18: Cocoon Battle",
+   "Big Boss fights the heavily armored Cocoon at the mine. Defeating it allows him to press deeper into the facility.",
+   [
+    "Big Boss",
+    "Cocoon",
+    "AI",
+    "mine",
+    "facility"
+   ]
+  ],
+  [
+   5019,
+   "Main Op 19: Infiltrate the Underground Base",
+   "Big Boss enters the underground installation connected to Peace Walker. He reaches the area controlled by the project's staff.",
+   [
+    "Big Boss",
     "Peace Walker",
-    "MSF"
+    "underground",
+    "base",
+    "project"
    ]
   ],
   [
-   13,
-   "Metal Gear Solid V: Ground Zeroes",
-   "Big Boss infiltrates a detention facility to rescue Chico and Paz. The rescue leads to a catastrophe involving Mother Base and leaves Big Boss severely injured.",
+   5020,
+   "Main Op 20: Torture Chamber Escape",
+   "Big Boss survives interrogation and escapes confinement. He returns to the operation inside the base.",
    [
     "Big Boss",
-    "Chico",
-    "Paz",
-    "Skull Face",
+    "Strangelove",
+    "interrogation",
+    "cell",
+    "base"
+   ]
+  ],
+  [
+   5021,
+   "Main Op 21: Head for Peace Walker's Hangar",
+   "Big Boss searches the installation for Peace Walker's hangar. The route brings him back to the project's central weapon.",
+   [
+    "Big Boss",
+    "Peace Walker",
+    "hangar",
+    "base",
+    "AI"
+   ]
+  ],
+  [
+   5022,
+   "Main Op 22: Peace Walker Battle",
+   "Big Boss fights Peace Walker, whose command AI is modeled on The Boss. The confrontation continues toward the missile base in Nicaragua.",
+   [
+    "Big Boss",
+    "Peace Walker",
+    "The Boss",
+    "AI",
+    "Nicaragua"
+   ]
+  ],
+  [
+   5023,
+   "Main Op 23: Infiltrate the U.S. Missile Base",
+   "Big Boss enters the missile base to stop the operation there. Peace Walker is now part of a plan to provoke a nuclear response.",
+   [
+    "Big Boss",
+    "missile base",
+    "Peace Walker",
+    "Nicaragua",
+    "Coldman"
+   ]
+  ],
+  [
+   5024,
+   "Main Op 24: Head to the Control Tower",
+   "Big Boss reaches the control tower as the project's backers turn on one another. The threat from the launch system remains after the confrontation inside.",
+   [
+    "Big Boss",
+    "control tower",
+    "Coldman",
+    "Zadornov",
+    "launch"
+   ]
+  ],
+  [
+   5025,
+   "Main Op 25: Peace Walker Battle 2",
+   "Big Boss confronts Peace Walker again at the missile base. Disabling the weapon does not by itself end the false threat it is transmitting.",
+   [
+    "Big Boss",
+    "Peace Walker",
+    "missile base",
+    "AI",
+    "transmission"
+   ]
+  ],
+  [
+   5026,
+   "Main Op 26: Peace Walker Battle 3",
+   "Peace Walker submerges itself and stops transmitting the false launch data. The immediate threat of nuclear retaliation ends.",
+   [
+    "Peace Walker",
+    "AI",
+    "lake",
+    "launch data",
+    "retaliation"
+   ]
+  ],
+  [
+   5027,
+   "Main Op 27: Zadornov Search Mission 1",
+   "Zadornov escapes from custody. Big Boss tracks him down and returns him to Mother Base.",
+   [
+    "Zadornov",
+    "Big Boss",
+    "Mother Base",
+    "escape",
+    "search"
+   ]
+  ],
+  [
+   5028,
+   "Main Op 28: Zadornov Search Mission 2",
+   "A second escape sends Big Boss back out to find Zadornov. The prisoner is taken into custody again.",
+   [
+    "Zadornov",
+    "Big Boss",
+    "search",
+    "prisoner",
     "Mother Base"
    ]
   ],
   [
-   14,
-   "Metal Gear Solid V: The Phantom Pain — Chapter 1: Revenge",
-   "A man believed to be Big Boss awakens after a long coma and rebuilds a mercenary organization with Miller and Ocelot. Their campaign uncovers Skull Face's plan involving vocal cord parasites and a new Metal Gear.",
+   5029,
+   "Main Op 29: Zadornov Search Mission 3",
+   "Big Boss pursues Zadornov after another escape. Recovering him ends the immediate search.",
    [
-    "Mercenary commander",
-    "Miller",
+    "Zadornov",
+    "Big Boss",
+    "search",
+    "escape",
+    "custody"
+   ]
+  ],
+  [
+   5030,
+   "Main Op 30: Zadornov Search Mission 4",
+   "Zadornov gets away again, forcing a new search. Big Boss captures him and returns him to base.",
+   [
+    "Zadornov",
+    "Big Boss",
+    "runaway",
+    "capture",
+    "base"
+   ]
+  ],
+  [
+   5031,
+   "Main Op 31: Zadornov Search Mission 5",
+   "Big Boss looks for Zadornov in another area after he slips out of custody. The search ends when he is recaptured.",
+   [
+    "Zadornov",
+    "Big Boss",
+    "search",
+    "custody",
+    "capture"
+   ]
+  ],
+  [
+   5032,
+   "Main Op 32: Zadornov Search Mission 6",
+   "A further escape prompts another field search. Big Boss finds Zadornov and brings him back.",
+   [
+    "Zadornov",
+    "Big Boss",
+    "field",
+    "search",
+    "escape"
+   ]
+  ],
+  [
+   5033,
+   "Main Op 33: ZEKE Battle",
+   "A final encounter with Zadornov leads into the confrontation with Paz, who reveals her mission for Cipher and takes ZEKE. Big Boss defeats ZEKE, and Paz falls into the sea.",
+   [
+    "Paz",
+    "Cipher",
+    "ZEKE",
+    "Zadornov",
+    "Big Boss"
+   ]
+  ],
+  [
+   6001,
+   "Ground Zeroes",
+   "Big Boss infiltrates Camp Omega and extracts Chico and Paz. The operation ends with Paz's death and the destruction of the original Mother Base.",
+   [
+    "Big Boss",
+    "Chico",
+    "Paz",
+    "Camp Omega",
+    "Mother Base"
+   ]
+  ],
+  [
+   7000,
+   "Prologue: Awakening",
+   "A patient called Ahab wakes after nine years in a coma. Another patient helps him escape when soldiers and strange attackers overrun the hospital.",
+   [
+    "Ahab",
+    "Ishmael",
+    "hospital",
+    "coma",
+    "escape"
+   ]
+  ],
+  [
+   7001,
+   "Episode 1: Phantom Limbs",
+   "Ocelot sends Snake to recover Kazuhira Miller in Afghanistan. Snake frees him and gets away from the pursuing Skulls.",
+   [
+    "Snake",
     "Ocelot",
-    "Quiet",
+    "Miller",
+    "Afghanistan",
+    "Skulls"
+   ]
+  ],
+  [
+   7002,
+   "Episode 2: Diamond Dogs",
+   "Snake returns to the new Mother Base. Ocelot introduces the unit and shows Snake how its personnel and recovery system work.",
+   [
+    "Diamond Dogs",
+    "Mother Base",
+    "Ocelot",
+    "Snake",
+    "Fulton"
+   ]
+  ],
+  [
+   7003,
+   "Episode 3: A Hero's Way",
+   "Diamond Dogs takes a contract against a Soviet commander. Snake neutralizes the officer and leaves the area.",
+   [
+    "Snake",
+    "Diamond Dogs",
+    "Soviets",
+    "commander",
+    "Afghanistan"
+   ]
+  ],
+  [
+   7004,
+   "Episode 4: C2W",
+   "Snake disables communications equipment at a Soviet outpost. The work interrupts the post's ability to transmit orders and call nearby forces.",
+   [
+    "Snake",
+    "communications",
+    "outpost",
+    "Soviets",
+    "Afghanistan"
+   ]
+  ],
+  [
+   7005,
+   "Episode 5: Over the Fence",
+   "Snake locates a captured engineer at Wakh Sind Barracks. Getting him back alive gives Diamond Dogs another specialist.",
+   [
+    "Snake",
+    "engineer",
+    "barracks",
+    "Diamond Dogs",
+    "extraction"
+   ]
+  ],
+  [
+   7006,
+   "Episode 6: Where Do the Bees Sleep?",
+   "Snake retrieves the Honey Bee system from a Soviet-occupied fort. Skull Face appears, and the Skulls block the escape.",
+   [
+    "Snake",
+    "Honey Bee",
+    "fort",
     "Skull Face",
+    "Skulls"
+   ]
+  ],
+  [
+   7007,
+   "Episode 7: Red Brass",
+   "Three Soviet commanders are scheduled to meet in a village. Snake neutralizes the officers involved in the meeting.",
+   [
+    "Snake",
+    "commanders",
+    "village",
+    "Soviets",
+    "contract"
+   ]
+  ],
+  [
+   7008,
+   "Episode 8: Occupation Forces",
+   "Snake pursues a Soviet colonel and his armored escort. He prevents the convoy from reaching its destination intact.",
+   [
+    "Snake",
+    "colonel",
+    "convoy",
+    "armored escort",
+    "Afghanistan"
+   ]
+  ],
+  [
+   7009,
+   "Episode 9: Backup, Back Down",
+   "Diamond Dogs accepts a timed contract against military vehicles. Snake intercepts vehicles operating along the road before the deadline.",
+   [
+    "Snake",
+    "vehicles",
+    "road",
+    "contract",
     "Diamond Dogs"
    ]
   ],
   [
-   15,
-   "Metal Gear Solid V: The Phantom Pain — Chapter 2: Race",
-   "The mercenary organization faces further betrayals and a parasite outbreak. A final revelation identifies the protagonist as a former medic transformed into Big Boss's double.",
+   7010,
+   "Episode 10: Angel with Broken Wings",
+   "Snake finds Malak in Soviet custody. He extracts the prisoner before the Soviets can keep or transfer him.",
    [
-    "Venom Snake",
-    "Big Boss",
-    "Medic",
+    "Snake",
+    "Malak",
+    "prisoner",
+    "Soviets",
+    "extraction"
+   ]
+  ],
+  [
+   7011,
+   "Episode 11: Cloaked in Silence",
+   "A sniper named Quiet challenges Snake at the ruins. He defeats her and takes her back to Mother Base alive on this route.",
+   [
     "Quiet",
-    "Eli",
+    "Snake",
+    "ruins",
+    "sniper",
+    "Mother Base"
+   ]
+  ],
+  [
+   7012,
+   "Episode 12: Hellbound",
+   "Following the lead on Huey Emmerich, Snake reaches the Soviet base and extracts him. A huge machine pursues them as they escape.",
+   [
+    "Huey",
+    "Snake",
+    "Soviet base",
+    "walking weapon",
+    "escape"
+   ]
+  ],
+  [
+   7013,
+   "Episode 13: Pitch Dark",
+   "Diamond Dogs begins work in Central Africa. Snake shuts down an oil facility polluting the surrounding area.",
+   [
+    "Snake",
+    "Africa",
+    "oil facility",
+    "pollution",
     "Diamond Dogs"
+   ]
+  ],
+  [
+   7014,
+   "Episode 14: Lingua Franca",
+   "Snake searches for a prisoner known as the Viscount. Interpreter activity helps reveal where the captive is being held.",
+   [
+    "Snake",
+    "Viscount",
+    "interpreter",
+    "prisoners",
+    "Africa"
+   ]
+  ],
+  [
+   7015,
+   "Episode 15: Footprints of Phantoms",
+   "Snake locates Walker Gears supplied to a private force. He removes or destroys the machines under contract.",
+   [
+    "Walker Gears",
+    "Snake",
+    "private force",
+    "contract",
+    "Africa"
+   ]
+  ],
+  [
+   7016,
+   "Episode 16: Traitors' Caravan",
+   "Snake intercepts a transport carrying unusual cargo. The Skulls emerge as he approaches the convoy.",
+   [
+    "Snake",
+    "convoy",
+    "cargo",
+    "Skulls",
+    "transport"
+   ]
+  ],
+  [
+   7017,
+   "Episode 17: Rescue the Intel Agents",
+   "Snake searches for two Diamond Dogs agents in danger. He gets the team members clear of the area.",
+   [
+    "Snake",
+    "intel agents",
+    "Diamond Dogs",
+    "rescue",
+    "Africa"
+   ]
+  ],
+  [
+   7018,
+   "Episode 18: Blood Runs Deep",
+   "Snake investigates a mining site and finds children among the targets of the contract. He brings them out alive instead of killing them.",
+   [
+    "Snake",
+    "children",
+    "mine",
+    "contract",
+    "extraction"
+   ]
+  ],
+  [
+   7019,
+   "Episode 19: On the Trail",
+   "Snake follows a subordinate to locate a commander known as the Major. He neutralizes the commander and leaves the area.",
+   [
+    "Snake",
+    "Major",
+    "subordinate",
+    "trail",
+    "Africa"
+   ]
+  ],
+  [
+   7020,
+   "Episode 20: Voices",
+   "Snake follows a lead on Shabani to a remote industrial site. He finds victims of experiments and escapes an encounter with the Man on Fire.",
+   [
+    "Snake",
+    "Shabani",
+    "Man on Fire",
+    "industrial site",
+    "experiments"
+   ]
+  ],
+  [
+   7021,
+   "Episode 21: The War Economy",
+   "Snake targets a private military commander who is meeting an arms dealer. The assignment takes him to Nova Braga Airport.",
+   [
+    "Snake",
+    "arms dealer",
+    "commander",
+    "Nova Braga",
+    "airport"
+   ]
+  ],
+  [
+   7022,
+   "Episode 22: Retake the Platform",
+   "A former Diamond Dogs soldier seizes a Mother Base platform with armed followers. Snake restores control by defeating their leader.",
+   [
+    "Snake",
+    "Mother Base",
+    "platform",
+    "Diamond Dogs",
+    "hostage crisis"
+   ]
+  ],
+  [
+   7023,
+   "Episode 23: The White Mamba",
+   "Snake confronts a boy called the White Mamba who leads armed children. He defeats the boy and brings him to Mother Base.",
+   [
+    "White Mamba",
+    "Snake",
+    "children",
+    "extraction",
+    "Mother Base"
+   ]
+  ],
+  [
+   7024,
+   "Episode 24: Close Contact",
+   "Snake searches for two civilian engineers held in the field. Extracting them takes both specialists out of the private force's custody.",
+   [
+    "Snake",
+    "engineers",
+    "captives",
+    "private force",
+    "extraction"
+   ]
+  ],
+  [
+   7025,
+   "Episode 25: Aim True, Ye Vengeful",
+   "Snake extracts a child commander and a captive officer. The assignment brings him into another dispute between child soldiers and an adult force.",
+   [
+    "Snake",
+    "child soldiers",
+    "commander",
+    "captive officer",
+    "Africa"
+   ]
+  ],
+  [
+   7026,
+   "Episode 26: Hunting Down",
+   "Snake tracks a human trafficker and his escort. The contract ends when the trafficker is neutralized.",
+   [
+    "Snake",
+    "trafficker",
+    "escort",
+    "contract",
+    "Africa"
+   ]
+  ],
+  [
+   7027,
+   "Episode 27: Root Cause",
+   "Snake goes after an intelligence agent with information about the illness threatening Mother Base. Recovering the agent gives Diamond Dogs a lead on Code Talker.",
+   [
+    "Snake",
+    "intel agent",
+    "Code Talker",
+    "illness",
+    "Mother Base"
+   ]
+  ],
+  [
+   7028,
+   "Episode 28: Code Talker",
+   "Snake reaches Code Talker and listens to his explanation of the vocal cord parasites. The two leave the mansion and head for extraction.",
+   [
+    "Snake",
+    "Code Talker",
+    "parasites",
+    "mansion",
+    "extraction"
+   ]
+  ],
+  [
+   7029,
+   "Episode 29: Metallic Archaea",
+   "The Skulls bring down the evacuation helicopter. Snake repels their attack and gets Code Talker out alive.",
+   [
+    "Snake",
+    "Code Talker",
+    "Skulls",
+    "helicopter",
+    "evacuation"
+   ]
+  ],
+  [
+   7030,
+   "Episode 30: Skull Face",
+   "Snake reaches Skull Face at OKB Zero. Skull Face describes his plans for language and nuclear deterrence before bringing Snake before Sahelanthropus.",
+   [
+    "Snake",
+    "Skull Face",
+    "OKB Zero",
+    "Sahelanthropus",
+    "language"
+   ]
+  ],
+  [
+   7031,
+   "Episode 31: Sahelanthropus",
+   "Snake defeats the machine after it turns against Skull Face's forces. Huey kills the mortally wounded Skull Face, and Diamond Dogs recovers the machine.",
+   [
+    "Snake",
+    "Sahelanthropus",
+    "Skull Face",
+    "Huey",
+    "Diamond Dogs"
+   ]
+  ],
+  [
+   7032,
+   "Episode 32: To Know Too Much",
+   "Snake rescues an intelligence agent whom the Soviets are searching for. He gets the agent out before the pursuit can close in.",
+   [
+    "Snake",
+    "intelligence agent",
+    "Soviets",
+    "rescue",
+    "Afghanistan"
+   ]
+  ],
+  [
+   7035,
+   "Episode 35: Cursed Legacy",
+   "Snake retrieves cargo connected to Code Talker's research before a private military force can secure it. The material is taken away from the area.",
+   [
+    "Snake",
+    "Code Talker",
+    "containers",
+    "research",
+    "private force"
+   ]
+  ],
+  [
+   7038,
+   "Episode 38: Extraordinary",
+   "Snake searches a ruined settlement for a film canister. He retrieves the record before leaving the area.",
+   [
+    "Snake",
+    "film canister",
+    "ruins",
+    "record",
+    "Afghanistan"
+   ]
+  ],
+  [
+   7041,
+   "Episode 41: Proxy War Without End",
+   "Diamond Dogs intervenes against a military force after the death of Skull Face. Snake removes its armored column and air support from the fight.",
+   [
+    "Snake",
+    "Diamond Dogs",
+    "armored column",
+    "air support",
+    "Africa"
+   ]
+  ],
+  [
+   7043,
+   "Episode 43: Shining Lights, Even in Death",
+   "A new outbreak isolates personnel on the quarantine platform. Snake kills infected comrades to keep the parasites from spreading.",
+   [
+    "Snake",
+    "parasites",
+    "quarantine",
+    "Diamond Dogs",
+    "Mother Base"
+   ]
+  ],
+  [
+   7045,
+   "Episode 45: A Quiet Exit",
+   "After following the trail of Quiet's disappearance, Snake fights beside her against Soviet forces. Quiet uses English to call for help and then disappears into the desert.",
+   [
+    "Quiet",
+    "Snake",
+    "Soviets",
+    "English",
+    "desert"
+   ]
+  ],
+  [
+   7046,
+   "Episode 46: Truth: The Man Who Sold the World",
+   "The hospital escape is shown again with the missing details restored. Big Boss's recording identifies the playable Snake as the former medic who was remade as his double.",
+   [
+    "Big Boss",
+    "Ahab",
+    "Venom Snake",
+    "medic",
+    "hospital"
    ]
   ]
  ],
@@ -214,515 +1428,590 @@
   {
    "id": "solid",
    "name": "Solid Snake",
-   "role": "FOXHOUND veteran",
+   "role": "Infiltration operative",
+   "from": 1001,
    "facts": [
     [
-     1,
-     "Infiltrates Shadow Moses."
+     1001,
+     "Campbell sends him to Shadow Moses to find two hostages."
     ],
     [
-     2,
-     "Is a genetic brother of Liquid Snake."
+     1012,
+     "Liquid explains their connection to Big Boss."
     ],
     [
-     3,
-     "Investigates Metal Gear RAY."
+     1013,
+     "He escapes with Meryl on this route."
     ],
     [
-     7,
-     "Suffers from accelerated aging."
+     2005,
+     "He reveals that he is the operative Raiden knew as Pliskin."
     ],
     [
-     11,
-     "Helps end the Patriots' control."
+     4002,
+     "Naomi explains his premature ageing."
+    ],
+    [
+     4005,
+     "He delivers Sunny's program to the server on Outer Haven."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 1
+   "rename": []
   },
   {
    "id": "liquid",
    "name": "Liquid Snake",
-   "role": "FOXHOUND commander",
+   "role": "FOXHOUND leader",
+   "from": 1001,
    "facts": [
     [
-     1,
-     "Leads the takeover at Shadow Moses."
+     1001,
+     "He leads the rebels at Shadow Moses."
     ],
     [
-     2,
-     "Is revealed to be Solid Snake's genetic brother."
+     1011,
+     "He reveals that he was impersonating Master Miller."
     ],
     [
-     2,
-     "Dies during the confrontation with Snake."
+     1012,
+     "He fights Snake while operating REX."
+    ],
+    [
+     1013,
+     "He collapses under the effects of FOXDIE."
     ]
    ],
    "main": true,
-   "dead": 2,
-   "from": 1
+   "dead": 1013,
+   "rename": []
   },
   {
    "id": "otacon",
    "name": "Hal Emmerich",
-   "role": "Weapons engineer",
+   "role": "ArmsTech engineer",
+   "from": 1005,
    "facts": [
     [
-     1,
-     "Worked on Metal Gear REX."
+     1005,
+     "He explains his work on Metal Gear REX."
     ],
     [
-     2,
-     "Helps Snake during the Shadow Moses operation."
+     1009,
+     "He is present when Sniper Wolf dies."
     ],
     [
-     3,
-     "Works with Snake to investigate new Metal Gear technology."
+     2001,
+     "He helps Snake gather evidence about RAY."
     ],
     [
-     11,
-     "Assists the operation against the Patriots."
+     2007,
+     "His sister Emma dies after being wounded by Vamp."
     ]
    ],
-   "main": true,
+   "main": false,
    "dead": null,
-   "from": 1
+   "rename": []
   },
   {
    "id": "campbell",
    "name": "Roy Campbell",
    "role": "Mission commander",
+   "from": 1001,
    "facts": [
     [
-     1,
-     "Directs Snake's mission at Shadow Moses."
+     1001,
+     "He directs the Shadow Moses operation."
     ],
     [
-     2,
-     "Has concealed important information concerning the operation."
+     1004,
+     "Meryl is identified as his niece."
     ],
     [
-     7,
-     "Contacts Snake concerning Liquid Ocelot."
+     1013,
+     "He helps clear the way for the escape."
+    ],
+    [
+     4001,
+     "He asks Snake to stop Liquid Ocelot."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 1
+   "rename": []
   },
   {
    "id": "meryl",
-   "name": "Meryl Silverburgh",
-   "role": "Soldier",
+   "name": "Prisoner in the next cell",
+   "role": "Detained soldier",
+   "from": 1002,
    "facts": [
     [
-     1,
-     "Helps Snake during the Shadow Moses incident."
+     1002,
+     "She helps Snake fight out of the holding area."
     ],
     [
-     2,
-     "Her fate depends on Snake's choices in the original game."
+     1004,
+     "She identifies herself as Meryl Silverburgh."
     ],
     [
-     7,
-     "Leads a military unit in the later story."
+     1007,
+     "Sniper Wolf shoots her in the passage."
+    ],
+    [
+     1013,
+     "She escapes with Snake on this route."
+    ],
+    [
+     4006,
+     "She marries Johnny."
     ]
    ],
-   "main": true,
+   "main": false,
    "dead": null,
-   "from": 1
+   "rename": [
+    [
+     1004,
+     "Meryl Silverburgh"
+    ]
+   ]
   },
   {
    "id": "ocelot",
    "name": "Revolver Ocelot",
    "role": "FOXHOUND operative",
+   "from": 1003,
    "facts": [
     [
-     1,
-     "Serves with the renegade FOXHOUND unit."
+     1003,
+     "The cyborg severs his hand during the fight with Snake."
     ],
     [
-     3,
-     "Seizes Metal Gear RAY."
+     1013,
+     "He reports to the president in a call after the escape."
     ],
     [
-     6,
-     "Appears as a younger operative during the Cold War."
+     2001,
+     "He steals Metal Gear RAY."
     ],
     [
-     11,
-     "His role in the struggle against the Patriots is exposed."
+     4005,
+     "Snake beats him on Outer Haven."
+    ],
+    [
+     4006,
+     "Big Boss explains how he made himself appear to be Liquid."
     ]
    ],
    "main": true,
-   "dead": 11,
-   "from": 1
+   "dead": 4005,
+   "rename": []
   },
   {
    "id": "naomi",
    "name": "Naomi Hunter",
-   "role": "Medical specialist",
+   "role": "Medical support",
+   "from": 1001,
    "facts": [
     [
-     1,
-     "Provides medical support for Snake."
+     1001,
+     "She supports Snake by Codec."
     ],
     [
-     2,
-     "Is connected to the FOXDIE virus."
+     1013,
+     "She tells Snake about FOXDIE and advises him to live his life."
     ],
     [
-     8,
-     "Helps investigate Snake's condition."
+     4002,
+     "She examines Snake and explains his condition."
+    ],
+    [
+     4004,
+     "She dies at Shadow Moses."
     ]
    ],
-   "main": true,
-   "dead": 10,
-   "from": 1
+   "main": false,
+   "dead": 4004,
+   "rename": []
   },
   {
    "id": "raiden",
    "name": "Raiden",
-   "role": "Special operations agent",
+   "role": "Infiltration operative",
+   "from": 2002,
    "facts": [
     [
-     4,
-     "Infiltrates the Big Shell."
+     2002,
+     "He enters Big Shell to find the president."
     ],
     [
-     4,
-     "Is manipulated by the Patriots' system."
+     2010,
+     "He defeats Solidus in a duel."
     ],
     [
-     8,
-     "Assists Snake as a cyborg warrior."
+     4002,
+     "He joins Snake's escape from South America."
+    ],
+    [
+     4006,
+     "He reunites with Rose and their son."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 4
+   "rename": []
   },
   {
    "id": "rose",
    "name": "Rosemary",
    "role": "Mission analyst",
+   "from": 2002,
    "facts": [
     [
-     4,
-     "Is involved in Raiden's mission support."
+     2002,
+     "She supports Raiden on the Big Shell operation."
     ],
     [
-     4,
-     "Has a personal relationship with Raiden."
+     2010,
+     "She meets Raiden after the fight at Federal Hall."
     ],
     [
-     11,
-     "Reunites with him after the conflict."
+     4006,
+     "She reunites with him and introduces their son."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 4
+   "rename": []
   },
   {
    "id": "solidus",
-   "name": "Solidus Snake",
-   "role": "Rebel leader",
+   "name": "Rebel leader",
+   "role": "Big Shell hostage-taker",
+   "from": 2005,
    "facts": [
     [
-     4,
-     "Commands the takeover of the Big Shell."
+     2005,
+     "He claims the name Solid Snake and attacks Raiden at the bridge."
     ],
     [
-     4,
-     "Is another clone of Big Boss."
+     2006,
+     "President Johnson identifies him as Solidus Snake."
     ],
     [
-     4,
-     "Is defeated by Raiden."
+     2010,
+     "Raiden defeats him at Federal Hall."
     ]
    ],
-   "main": true,
-   "dead": 4,
-   "from": 4
-  },
-  {
-   "id": "big-boss",
-   "name": "Naked Snake",
-   "role": "Special operations soldier",
-   "facts": [
-    [
-     5,
-     "Serves on a Cold War mission to recover Sokolov."
-    ],
-    [
-     6,
-     "Defeats his mentor and receives the title Big Boss."
-    ],
-    [
-     11,
-     "Meets Solid Snake before dying."
-    ],
-    [
-     12,
-     "Establishes a mercenary force in the earlier Peace Walker storyline."
-    ]
-   ],
-   "main": true,
-   "dead": 11,
-   "from": 5,
+   "main": false,
+   "dead": 2010,
    "rename": [
     [
-     6,
-     "Big Boss"
+     2006,
+     "Solidus Snake"
     ]
    ]
   },
   {
-   "id": "boss",
-   "name": "The Boss",
-   "role": "Legendary soldier",
+   "id": "big-boss",
+   "name": "Big Boss",
+   "role": "Former commander",
+   "from": 1001,
    "facts": [
     [
-     5,
-     "Is Naked Snake's mentor."
+     1001,
+     "His remains are part of the demands at Shadow Moses."
     ],
     [
-     5,
-     "Appears to defect during the Virtuous Mission."
+     1012,
+     "Liquid explains the cloning project behind his and Snake's origins."
     ],
     [
-     6,
-     "Dies after carrying out a covert mission."
+     3013,
+     "The government awards Naked Snake the title Big Boss."
+    ],
+    [
+     4006,
+     "He meets Snake at the cemetery and dies after explaining what happened to the Patriots."
+    ],
+    [
+     7046,
+     "The hospital account shows his role in creating a double."
     ]
    ],
    "main": true,
-   "dead": 6,
-   "from": 5
+   "dead": 4006,
+   "rename": []
+  },
+  {
+   "id": "boss",
+   "name": "The Boss",
+   "role": "Naked Snake's mentor",
+   "from": 3001,
+   "facts": [
+    [
+     3001,
+     "She joins Volgin and turns against Snake during the extraction."
+    ],
+    [
+     3012,
+     "She dies in the duel with Snake."
+    ],
+    [
+     3013,
+     "EVA's recording reveals that the defection was part of her assignment."
+    ]
+   ],
+   "main": true,
+   "dead": 3012,
+   "rename": []
   },
   {
    "id": "sokolov",
    "name": "Nikolai Sokolov",
-   "role": "Soviet scientist",
+   "role": "Weapons scientist",
+   "from": 3001,
    "facts": [
     [
-     5,
-     "Works on a weapons project."
+     3001,
+     "Snake attempts to extract him during the Virtuous Mission."
     ],
     [
-     5,
-     "Is the subject of Naked Snake's rescue mission."
-    ],
-    [
-     6,
-     "Is held by Volgin's forces."
+     3009,
+     "Snake finds him at Groznyj Grad before Volgin intervenes."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 5
+   "rename": []
   },
   {
    "id": "volgin",
-   "name": "Yevgeny Volgin",
+   "name": "Colonel Volgin",
    "role": "Soviet colonel",
+   "from": 3001,
    "facts": [
     [
-     5,
-     "Controls the Shagohod project."
+     3001,
+     "He takes Sokolov and fires a nuclear weapon."
     ],
     [
-     6,
-     "Is defeated by Naked Snake."
+     3009,
+     "He interrogates Snake."
     ],
     [
-     14,
-     "A supernatural figure associated with Volgin appears during the Phantom Pain campaign."
+     3011,
+     "Snake stops the Shagohod while escaping Volgin's forces."
     ]
    ],
-   "main": true,
+   "main": false,
    "dead": null,
-   "from": 5
+   "rename": []
   },
   {
    "id": "eva",
    "name": "EVA",
-   "role": "Intelligence operative",
+   "role": "Snake's contact",
+   "from": 3002,
    "facts": [
     [
-     6,
-     "Assists Naked Snake during Operation Snake Eater."
+     3002,
+     "She meets Snake in the field and offers to help him."
     ],
     [
-     6,
-     "Has a concealed intelligence assignment."
+     3013,
+     "Her recording reveals her actual mission and explains The Boss's orders."
     ],
     [
-     9,
-     "Is revealed as Big Mama and dies during the later conflict."
+     4003,
+     "In Europe, she explains the Patriots' origins and her role in the birth of Snake and Liquid."
     ]
    ],
-   "main": true,
-   "dead": 9,
-   "from": 6
+   "main": false,
+   "dead": 4003,
+   "rename": [
+    [
+     4003,
+     "EVA / Big Mama"
+    ]
+   ]
   },
   {
    "id": "zero",
    "name": "Major Zero",
    "role": "Operation commander",
+   "from": 3001,
    "facts": [
     [
-     5,
-     "Commands Naked Snake's mission."
+     3001,
+     "He directs the Virtuous Mission."
     ],
     [
-     6,
-     "Supports Operation Snake Eater."
+     4003,
+     "EVA reveals he was among the founders of the Patriots."
     ],
     [
-     11,
-     "Is revealed to have played a central role in establishing the Patriots."
+     4006,
+     "Big Boss disconnects his life support."
     ]
    ],
-   "main": true,
-   "dead": 11,
-   "from": 5
+   "main": false,
+   "dead": 4006,
+   "rename": []
   },
   {
    "id": "patriots",
    "name": "The Patriots",
-   "role": "Secret governing network",
+   "role": "Covert organization",
+   "from": 2006,
    "facts": [
     [
-     4,
-     "Manipulate the Big Shell operation."
+     2006,
+     "Johnson says they control the political system behind the presidency."
     ],
     [
-     9,
-     "Control much of modern warfare through a network."
+     2009,
+     "An intelligence speaking for them explains the S3 test."
     ],
     [
-     11,
-     "Their system is disabled."
-    ]
-   ],
-   "main": true,
-   "dead": null,
-   "from": 4
-  },
-  {
-   "id": "kaz",
-   "name": "Kazuhira Miller",
-   "role": "Mercenary commander",
-   "facts": [
-    [
-     12,
-     "Helps Big Boss establish a mercenary organization."
+     4003,
+     "EVA describes the group's founding."
     ],
     [
-     13,
-     "Survives the destruction of Mother Base."
-    ],
-    [
-     14,
-     "Helps rebuild the organization as Diamond Dogs."
-    ]
-   ],
-   "main": true,
-   "dead": null,
-   "from": 12
-  },
-  {
-   "id": "paz",
-   "name": "Paz Ortega Andrade",
-   "role": "Student and informant",
-   "facts": [
-    [
-     12,
-     "Approaches Big Boss while concealing her agenda."
-    ],
-    [
-     12,
-     "Is revealed to work for Cipher."
-    ],
-    [
-     13,
-     "Dies during the rescue operation."
-    ]
-   ],
-   "main": true,
-   "dead": 13,
-   "from": 12
-  },
-  {
-   "id": "chico",
-   "name": "Chico",
-   "role": "Young guerrilla",
-   "facts": [
-    [
-     12,
-     "Is involved in the Costa Rican resistance."
-    ],
-    [
-     13,
-     "Is held captive at a detention facility."
-    ],
-    [
-     13,
-     "Is rescued by Big Boss."
+     4006,
+     "Big Boss explains how its system was defeated."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 12
+   "rename": []
+  },
+  {
+   "id": "kaz",
+   "name": "Master Miller",
+   "role": "Snake's former instructor",
+   "from": 1011,
+   "facts": [
+    [
+     1011,
+     "Campbell reports that Miller was dead before the Shadow Moses operation and that Liquid took his place on the Codec."
+    ],
+    [
+     5001,
+     "The earlier story shows Kazuhira Miller working with Big Boss in MSF."
+    ],
+    [
+     7001,
+     "Snake rescues him in Afghanistan."
+    ]
+   ],
+   "main": false,
+   "dead": 1011,
+   "rename": [
+    [
+     5001,
+     "Kazuhira Miller"
+    ]
+   ]
+  },
+  {
+   "id": "paz",
+   "name": "Paz Ortega Andrade",
+   "role": "Costa Rican student",
+   "from": 5001,
+   "facts": [
+    [
+     5001,
+     "She asks MSF to investigate armed forces in Costa Rica."
+    ],
+    [
+     5033,
+     "She reveals her assignment for Cipher and takes control of ZEKE."
+    ],
+    [
+     6001,
+     "She is taken out of Camp Omega but dies in the escape."
+    ]
+   ],
+   "main": false,
+   "dead": 6001,
+   "rename": []
+  },
+  {
+   "id": "chico",
+   "name": "Chico",
+   "role": "Young Sandinista",
+   "from": 5005,
+   "facts": [
+    [
+     5005,
+     "Big Boss rescues him from captivity in Costa Rica."
+    ],
+    [
+     6001,
+     "Big Boss extracts him from Camp Omega."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "skull-face",
    "name": "Skull Face",
    "role": "XOF commander",
+   "from": 6001,
    "facts": [
     [
-     13,
-     "Oversees the detention facility."
+     6001,
+     "He is at Camp Omega while Chico is held there."
     ],
     [
-     14,
-     "Develops a plan involving vocal cord parasites."
+     7006,
+     "He confronts Snake during the Honey Bee operation."
     ],
     [
-     14,
-     "Is defeated during the Diamond Dogs campaign."
+     7030,
+     "He explains his plans to Snake at OKB Zero."
+    ],
+    [
+     7031,
+     "Huey kills him after the fight turns against him."
     ]
    ],
-   "main": true,
-   "dead": 14,
-   "from": 13
+   "main": false,
+   "dead": 7031,
+   "rename": []
   },
   {
    "id": "venom",
-   "name": "The Awakening Man",
-   "role": "Mercenary commander",
+   "name": "Ahab",
+   "role": "Hospital patient",
+   "from": 7000,
    "facts": [
     [
-     14,
-     "Awakens from a long coma."
+     7000,
+     "A patient calling himself Ishmael helps him escape the hospital."
     ],
     [
-     14,
-     "Rebuilds Mother Base as Diamond Dogs."
+     7001,
+     "He rescues Miller from captivity."
     ],
     [
-     15,
-     "Is revealed to have been a medic made into Big Boss's double."
+     7043,
+     "He goes into the quarantine platform during the outbreak."
+    ],
+    [
+     7046,
+     "He learns from Big Boss's recording that he was the medic remade as a double."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 14,
    "rename": [
     [
-     15,
+     7046,
      "Venom Snake"
     ]
    ]
@@ -730,195 +2019,263 @@
   {
    "id": "quiet",
    "name": "Quiet",
-   "role": "Mysterious sniper",
+   "role": "Sniper",
+   "from": 7011,
    "facts": [
     [
-     14,
-     "Can join Diamond Dogs after confronting the protagonist."
+     7011,
+     "Snake defeats her and takes her to Mother Base alive."
     ],
     [
-     14,
-     "Possesses unusual abilities."
-    ],
-    [
-     15,
-     "Can leave the organization following her final mission."
-    ]
-   ],
-   "main": true,
-   "dead": null,
-   "from": 14
-  },
-  {
-   "id": "eli",
-   "name": "Eli",
-   "role": "Child commander",
-   "facts": [
-    [
-     14,
-     "Leads a group of child soldiers."
-    ],
-    [
-     14,
-     "Is brought to Mother Base."
-    ],
-    [
-     15,
-     "Leaves the organization with stolen technology."
+     7045,
+     "She speaks English to call for help during the evacuation before leaving."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 14
+   "rename": []
+  },
+  {
+   "id": "eli",
+   "name": "White Mamba",
+   "role": "Child commander",
+   "from": 7023,
+   "facts": [
+    [
+     7023,
+     "Snake brings him to Mother Base after their fight."
+    ],
+    [
+     7046,
+     "The closing timeline identifies him as the boy who becomes Liquid Snake."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [
+    [
+     7046,
+     "Eli / Liquid Snake"
+    ]
+   ]
   }
  ],
  "links": [
   [
    "solid",
-   "liquid",
-   1
-  ],
-  [
-   "solid",
-   "otacon",
-   1
-  ],
-  [
-   "solid",
    "campbell",
-   1
-  ],
-  [
-   "solid",
-   "meryl",
-   1
-  ],
-  [
-   "solid",
-   "ocelot",
-   1
+   1001
   ],
   [
    "solid",
    "naomi",
-   1
+   1001
   ],
   [
    "solid",
-   "raiden",
-   4
+   "meryl",
+   1002
+  ],
+  [
+   "solid",
+   "ocelot",
+   1003
+  ],
+  [
+   "liquid",
+   "ocelot",
+   1003
+  ],
+  [
+   "campbell",
+   "meryl",
+   1004
+  ],
+  [
+   "solid",
+   "otacon",
+   1005
+  ],
+  [
+   "liquid",
+   "kaz",
+   1011
+  ],
+  [
+   "solid",
+   "liquid",
+   1012
   ],
   [
    "raiden",
    "rose",
-   4
+   2002
   ],
   [
    "raiden",
+   "solid",
+   2005
+  ],
+  [
    "solidus",
-   4
+   "patriots",
+   2006
   ],
   [
+   "solidus",
    "raiden",
-   "patriots",
-   4
+   2010
+  ],
+  [
+   "boss",
+   "volgin",
+   3001
   ],
   [
    "big-boss",
    "boss",
-   5
+   3013
   ],
   [
    "big-boss",
    "sokolov",
-   5
+   3013
   ],
   [
    "big-boss",
    "volgin",
-   5
-  ],
-  [
-   "big-boss",
-   "zero",
-   5
+   3013
   ],
   [
    "big-boss",
    "eva",
-   6
+   3013
   ],
   [
    "big-boss",
-   "ocelot",
-   6
+   "zero",
+   3013
   ],
   [
-   "boss",
-   "volgin",
-   6
-  ],
-  [
-   "ocelot",
    "patriots",
-   9
+   "zero",
+   4003
   ],
   [
-   "solid",
+   "patriots",
+   "ocelot",
+   4003
+  ],
+  [
+   "patriots",
+   "eva",
+   4003
+  ],
+  [
+   "patriots",
    "big-boss",
-   11
+   4003
   ],
   [
    "big-boss",
    "kaz",
-   12
+   5001
   ],
   [
    "big-boss",
    "paz",
-   12
+   5001
   ],
   [
    "big-boss",
    "chico",
-   12
+   5005
   ],
   [
-   "big-boss",
    "skull-face",
-   13
-  ],
-  [
-   "venom",
-   "kaz",
-   14
+   "chico",
+   6001
   ],
   [
    "venom",
    "ocelot",
-   14
+   7001
+  ],
+  [
+   "venom",
+   "kaz",
+   7001
   ],
   [
    "venom",
    "quiet",
-   14
+   7011
   ],
   [
    "venom",
    "eli",
-   14
-  ],
-  [
-   "venom",
-   "skull-face",
-   14
+   7023
   ],
   [
    "venom",
    "big-boss",
-   15
+   7046
+  ],
+  [
+   "eli",
+   "liquid",
+   7046
+  ],
+  [
+   "raiden",
+   "patriots",
+   2010
   ]
  ],
- "couples": [],
- "kids": []
+ "couples": [
+  [
+   "raiden",
+   "rose",
+   2010,
+   null
+  ]
+ ],
+ "kids": [
+  [
+   "big-boss",
+   "solid",
+   1012
+  ],
+  [
+   "big-boss",
+   "liquid",
+   1012
+  ],
+  [
+   "eva",
+   "solid",
+   4003
+  ],
+  [
+   "eva",
+   "liquid",
+   4003
+  ]
+ ],
+ "notes": {
+  "sources": [
+   "https://www.konami.com/games/us/en/products/mgsmc/",
+   "https://eu-support.konami.com/hc/en-gb/articles/9822379926423-Backstory-What-is-the-timeline-of-the-events-that-precede-Metal-Gear-Solid-V-Ground-Zeroes-and-Metal-Gear-Solid-V-The-Phantom-Pain",
+   "https://gamefaqs.gamespot.com/ps/197909-metal-gear-solid/faqs/26783",
+   "https://gamefaqs.gamespot.com/ps3/632694-metal-gear-solid-hd-collection/faqs/59900",
+   "https://img.konami.com/mg/mc2/s/img/top/book_sample_mgs4_en.pdf",
+   "https://strategywiki.org/wiki/Metal_Gear_Solid%3A_Peace_Walker/Table_of_Contents",
+   "https://www.tentenpro.com/muni_shinobu/mgspw/operation.html",
+   "https://mgsvmodding.wiki/MissionCodes/"
+  ],
+  "scope": "Seven released Metal Gear Solid campaigns in release order, including Peace Walker and both Metal Gear Solid V releases. The original MSX Metal Gear games, remakes, Portable Ops, other spin-offs, bonus missions, and the unreleased Phantom Pain Episode 51 are outside this dataset.",
+  "numbering": "Position is game index × 1000 plus local checkpoint. Peace Walker uses the printed Main Op number and The Phantom Pain the displayed episode number; Awakening is episode 0. Unnumbered campaigns use consecutive scene or act checkpoints, with the original chapter or operation names included in labels. The gaps in The Phantom Pain are difficulty replays.",
+  "route": "Meryl survives Shadow Moses, both MGS2 chapters are played, and Quiet is recruited and her farewell completed in The Phantom Pain. Optional debriefs and tapes are used only where their content is available at the selected checkpoint. Some Phantom Pain episodes can be completed out of order. Unlock their material by completed story checkpoint, including the conditions for episode 45.",
+  "aliases": "Eli and Liquid keep their distinct existing saved-board IDs, with a connection when the final timeline establishes their identity. Big Boss’s card includes the prequel events after his death has been shown in release order. The kids entries for Snake and Liquid describe genetic or surrogate parent links."
+ }
 }

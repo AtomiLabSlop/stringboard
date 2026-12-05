@@ -109,7 +109,7 @@ def convert(d, log):
     if os.path.exists(bg): meta['background'] = f'assets/bg/{sid}.webp'
     if d.get('parts'):
         meta['parts'] = [part(x) for x in d['parts']]; meta['unit'] = d.get('unit') or 'Chapter'
-        meta['partLabel'] = 'Book' if meta['type'] == 'book' else 'Film'
+        meta['partLabel'] = {'book': 'Book', 'game': 'Game', 'series': 'Season'}.get(meta['type'], 'Film')
     elif meta['type'] == 'game':
         meta['unit'] = d.get('unit') or 'Chapter'
         r = (d.get('notes') or {}).get('game_ranges') if isinstance(d.get('notes'), dict) else None

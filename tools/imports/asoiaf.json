@@ -4589,6 +4589,10 @@
     [
      5034,
      "Uses Winterfell's heart tree to glimpse the past."
+    ],
+    [
+     5034,
+     "Sees his father in a scene revealed through Winterfell’s heart tree."
     ]
    ],
    "main": true,
@@ -4673,6 +4677,10 @@
     [
      5069,
      "Is stabbed by several brothers of the Watch."
+    ],
+    [
+     5053,
+     "Agrees to take hostages and valuables in exchange for letting Tormund’s people through the Wall."
     ]
    ],
    "main": true,
@@ -5147,6 +5155,10 @@
     [
      5048,
      "Meets Brienne after the surrender of Raventree Hall."
+    ],
+    [
+     4030,
+     "Hears Lancel acknowledge his affair with Cersei."
     ]
    ],
    "main": true,
@@ -5189,6 +5201,10 @@
     [
      5065,
      "Performs a public walk of atonement."
+    ],
+    [
+     5054,
+     "Confesses to some charges and learns that she must perform a public penance."
     ]
    ],
    "main": true,
@@ -5813,6 +5829,10 @@
     [
      5029,
      "Is asked to retrieve Rickon from Skagos."
+    ],
+    [
+     5029,
+     "Learns that Manderly’s public rejection was a cover for his plan to restore the Starks."
     ]
    ],
    "main": true,
@@ -6497,6 +6517,320 @@
    ],
    "main": false,
    "dead": null
+  },
+  {
+   "id": "luwin",
+   "name": "Luwin",
+   "role": "Winterfell maester",
+   "facts": [
+    [
+     1006,
+     "Brings Catelyn a concealed message from her sister."
+    ],
+    [
+     2028,
+     "Explains what he knows about greensight to Bran."
+    ],
+    [
+     2066,
+     "Advises Theon to surrender Winterfell and take the black."
+    ],
+    [
+     2069,
+     "Asks Osha to take the Stark boys away in separate groups."
+    ]
+   ],
+   "main": false,
+   "dead": 2069,
+   "rename": [],
+   "from": 1006
+  },
+  {
+   "id": "rodrik-cassel",
+   "name": "Rodrik Cassel",
+   "role": "Winterfell knight",
+   "facts": [
+    [
+     1031,
+     "Travels with Catelyn and fights during the attack on her party in the mountains."
+    ],
+    [
+     2035,
+     "Returns to Winterfell with the prisoner known as Reek."
+    ],
+    [
+     2066,
+     "Demands that Theon yield Winterfell."
+    ]
+   ],
+   "main": false,
+   "dead": 2066,
+   "rename": [],
+   "from": 1031
+  },
+  {
+   "id": "kevan",
+   "name": "Kevan Lannister",
+   "role": "Lannister adviser",
+   "facts": [
+    [
+     1069,
+     "Discusses the Lannister war effort with his brother Tywin."
+    ],
+    [
+     4007,
+     "Makes the regency his condition for serving as Cersei’s Hand."
+    ],
+    [
+     4016,
+     "Tells Jaime about Lancel’s conduct and changed priorities."
+    ],
+    [
+     5072,
+     "Tries to steady the crown as news of the invasion reaches court."
+    ]
+   ],
+   "main": false,
+   "dead": 5072,
+   "rename": [],
+   "from": 1069
+  },
+  {
+   "id": "rickon",
+   "name": "Rickon Stark",
+   "role": "Stark child",
+   "facts": [
+    [
+     1066,
+     "Dreams about his father before Winterfell receives the news from King’s Landing."
+    ],
+    [
+     2069,
+     "Leaves the ruins of Winterfell with Osha."
+    ],
+    [
+     5029,
+     "Manderly tells Davos that Rickon can be found on Skagos."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 1002
+  },
+  {
+   "id": "yoren",
+   "name": "Yoren",
+   "role": "Watch recruiter",
+   "facts": [
+    [
+     1065,
+     "Stops Arya from going to her father during the execution."
+    ],
+    [
+     2001,
+     "Cuts Arya’s hair and takes her north with his recruits."
+    ],
+    [
+     2005,
+     "Refuses to give Gendry up to the gold cloaks."
+    ]
+   ],
+   "main": false,
+   "dead": 2014,
+   "rename": [],
+   "from": 1065
+  },
+  {
+   "id": "hot-pie",
+   "name": "Hot Pie",
+   "role": "Watch recruit",
+   "facts": [
+    [
+     2064,
+     "Leaves Harrenhal with Arya and Gendry."
+    ],
+    [
+     3017,
+     "Stays at the inn when his companions ride away with the outlaws."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 2001
+  },
+  {
+   "id": "pycelle",
+   "name": "Pycelle",
+   "role": "Grand Maester",
+   "facts": [
+    [
+     1025,
+     "Answers Ned’s questions about Jon Arryn’s final illness."
+    ],
+    [
+     2025,
+     "Tyrion has him arrested and questions him about Arryn’s death."
+    ]
+   ],
+   "main": false,
+   "dead": 5072,
+   "rename": [],
+   "from": 1025
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa Arryn",
+   "role": "Lady of the Eyrie",
+   "facts": [
+    [
+     1006,
+     "Sends Catelyn a secret accusation about Jon Arryn’s death."
+    ],
+    [
+     1034,
+     "Receives Catelyn at the Eyrie."
+    ],
+    [
+     3080,
+     "Admits to poisoning Jon Arryn at Littlefinger’s urging."
+    ]
+   ],
+   "main": false,
+   "dead": 3080,
+   "rename": [],
+   "from": 1006
+  },
+  {
+   "id": "janos",
+   "name": "Janos Slynt",
+   "role": "City Watch commander",
+   "facts": [
+    [
+     2008,
+     "Loses his command and is sent to the Wall on Tyrion’s orders."
+    ],
+    [
+     3069,
+     "Accuses Jon of desertion alongside Alliser Thorne."
+    ],
+    [
+     3073,
+     "Orders Jon to kill Mance during a parley."
+    ],
+    [
+     5021,
+     "Refuses Jon’s order to take command of Greyguard."
+    ]
+   ],
+   "main": false,
+   "dead": 5021,
+   "rename": [],
+   "from": 2008
+  },
+  {
+   "id": "lancel",
+   "name": "Lancel Lannister",
+   "role": "Royal squire",
+   "facts": [
+    [
+     2029,
+     "Brings Cersei’s demand for Pycelle’s release and is pressed into informing for Tyrion."
+    ],
+    [
+     2044,
+     "Tells Tyrion about the plan to send Tommen to Rosby."
+    ],
+    [
+     4030,
+     "Tells Jaime he means to give up his lands for the Faith."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 2029
+  },
+  {
+   "id": "cleos",
+   "name": "Cleos Frey",
+   "role": "Frey knight",
+   "facts": [
+    [
+     3001,
+     "Travels downriver with Jaime and Brienne after Jaime’s release."
+    ],
+    [
+     3011,
+     "Stops with his companions at the Inn of the Kneeling Man."
+    ]
+   ],
+   "main": false,
+   "dead": 3021,
+   "rename": [],
+   "from": 3001
+  },
+  {
+   "id": "harwin",
+   "name": "Harwin",
+   "role": "Riverlands outlaw",
+   "facts": [
+    [
+     3013,
+     "Recognizes Arya as Ned Stark’s daughter."
+    ],
+    [
+     3017,
+     "Means to bring Arya to Beric before attempting to return her to her family."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 3013
+  },
+  {
+   "id": "wyman",
+   "name": "Wyman Manderly",
+   "role": "Lord of White Harbor",
+   "facts": [
+    [
+     5019,
+     "Rejects Davos’s appeal in open court and orders him imprisoned."
+    ],
+    [
+     5029,
+     "Privately asks Davos to recover Rickon in exchange for his support."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 2021
+  },
+  {
+   "id": "tormund",
+   "name": "Tormund",
+   "role": "Free folk leader",
+   "facts": [
+    [
+     3015,
+     "Leads the war band that Jon and Ygritte join."
+    ],
+    [
+     5053,
+     "Negotiates entry through the Wall for his people."
+    ],
+    [
+     5058,
+     "Leads the free folk through the Wall under the agreed terms."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 3015
   }
  ],
  "links": [
@@ -7099,6 +7433,56 @@
    "stannis",
    "theon",
    5062
+  ],
+  [
+   "luwin",
+   "catelyn",
+   1006
+  ],
+  [
+   "rodrik-cassel",
+   "catelyn",
+   1031
+  ],
+  [
+   "kevan",
+   "tywin",
+   1069
+  ],
+  [
+   "rickon",
+   "osha",
+   2069
+  ],
+  [
+   "lysa",
+   "petyr",
+   3068
+  ],
+  [
+   "wyman",
+   "davos",
+   5019
+  ],
+  [
+   "tormund",
+   "jon",
+   3015
+  ],
+  [
+   "cleos",
+   "brienne",
+   3001
+  ],
+  [
+   "harwin",
+   "arya",
+   3013
+  ],
+  [
+   "janos",
+   "jon",
+   3069
   ]
  ],
  "couples": [
@@ -7137,6 +7521,12 @@
    "daario",
    5043,
    null
+  ],
+  [
+   "petyr",
+   "lysa",
+   3068,
+   3080
   ]
  ],
  "kids": [
@@ -7214,6 +7604,16 @@
    "doran",
    "quentyn",
    5006
+  ],
+  [
+   "ned",
+   "rickon",
+   1002
+  ],
+  [
+   "catelyn",
+   "rickon",
+   1002
   ]
  ]
 }

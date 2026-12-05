@@ -1,103 +1,1001 @@
 {
  "id": "bg3",
- "title": "Baldur's Gate 3",
+ "title": "Baldur’s Gate 3",
  "type": "game",
- "unit": "Chapter",
+ "unit": "Mission",
  "theme": {
   "colors": [
-   "#191520",
-   "#61432E",
-   "#A48750",
-   "#543B70"
+   "#241d30",
+   "#754142",
+   "#ae8755",
+   "#d8c6a9"
   ],
-  "motif": "arcane"
- },
- "notes": {
-  "scope": "The complete main story, including the prologue, three acts, epilogue and major companion storylines.",
-  "ordering": "Positions represent the prologue, Act One, Act Two, Act Three and epilogue respectively.",
-  "spoiler_safety": "Facts are safe after completing the corresponding chapter. Optional exploration and dialogue can reveal information at different times.",
-  "branching": "Conditional events are described as possibilities rather than established outcomes. Death positions are reserved for unavoidable deaths during a completed main story. Player-dependent romances are excluded.",
-  "sources": [
-   "https://bg3.wiki/wiki/Act_One",
-   "https://bg3.wiki/wiki/Act_Two",
-   "https://bg3.wiki/wiki/Act_Three",
-   "https://bg3.wiki/wiki/Companions",
-   "https://bg3.wiki/wiki/Quests",
-   "https://bg3.wiki/wiki/Endings",
-   "https://bg3.wiki/wiki/Epilogue"
-  ]
+  "motif": "prism"
  },
  "steps": [
   [
    1,
-   "Prologue",
-   "The protagonist awakens aboard a mind flayer vessel after being implanted with an illithid parasite. Together with other captives, they attempt to reach the ship's controls while it comes under attack and passes through Avernus.",
+   "Escape the Nautiloid",
+   "The player character awakens on a mind flayer ship after being implanted with a parasite. They meet Lae'zel, free Shadowheart and reach the helm before the ship crashes.",
    [
     "Nautiloid",
-    "Mind flayers",
-    "Tadpole",
+    "parasite",
     "Lae'zel",
     "Shadowheart",
-    "Avernus",
-    "Escape"
+    "helm"
    ]
   ],
   [
    2,
-   "Act One",
-   "The survivors search for a cure while becoming entangled in a conflict between refugees, druids and followers of the Absolute. Investigations through the wilderness, Underdark and githyanki territory reveal that the parasites and Shadowheart's mysterious artifact are connected to a much larger conspiracy.",
+   "Find a Cure — Ravaged Beach",
+   "The survivors begin looking for a way to remove their parasites. On this route the party meets Astarion and pulls Gale out of an unstable waypoint.",
    [
-    "Emerald Grove",
-    "Goblin Camp",
-    "Underdark",
-    "Githyanki Crèche",
-    "Dream Guardian",
-    "Absolute",
-    "Astral Prism",
-    "Grymforge"
+    "Beach",
+    "parasite",
+    "Astarion",
+    "Gale",
+    "waypoint"
    ]
   ],
   [
    3,
-   "Act Two",
-   "The party enters the Shadow-Cursed Lands and investigates Ketheric Thorm's stronghold at Moonrise Towers. After discovering the source of Ketheric's immortality, the party confronts him and uncovers an alliance between the Chosen of three gods who control an elder brain.",
+   "Explore the Ruins",
+   "The party searches the old chapel and opens a sarcophagus in the crypt. Withers emerges and can later be found at camp.",
    [
-    "Moonrise Towers",
-    "Last Light Inn",
-    "Ketheric Thorm",
-    "Nightsong",
-    "Shadowfell",
-    "Dead Three",
-    "Elder Brain",
-    "Netherstones"
+    "Chapel",
+    "crypt",
+    "Withers",
+    "sarcophagus",
+    "camp"
    ]
   ],
   [
    4,
-   "Act Three",
-   "Upon reaching Baldur's Gate, the party learns the Dream Guardian's true identity and discovers the imprisoned source of its protection. As Gortash and Orin compete for control, the party gathers the remaining Netherstones and determines the fate of the Netherbrain, the city and its companions.",
+   "Save the Refugees — Emerald Grove",
+   "The party helps repel goblins at the grove gate. Zevlor explains the refugees' situation, and Wyll can join the group.",
    [
-    "Baldur's Gate",
-    "Emperor",
-    "Orpheus",
-    "Gortash",
-    "Orin",
-    "Netherbrain",
-    "Crown of Karsus",
-    "Netherstones"
+    "Zevlor",
+    "Wyll",
+    "Grove",
+    "tieflings",
+    "goblins"
    ]
   ],
   [
    5,
-   "Epilogue",
-   "In endings where the Netherbrain is defeated, Withers can reunite the surviving companions six months after the battle. Their conversations and correspondence reveal the consequences of the decisions made throughout their journey.",
+   "Save the Refugees — Rolan's Decision",
+   "Rolan proposes leaving the grove with his siblings, Cal and Lia. The party persuades him to stay and help the refugees.",
+   [
+    "Rolan",
+    "Cal",
+    "Lia",
+    "tieflings",
+    "grove"
+   ]
+  ],
+  [
+   6,
+   "Save Arabella",
+   "Kagha detains a child over the theft of the druids' idol. The party persuades Kagha to release Arabella.",
+   [
+    "Arabella",
+    "Kagha",
+    "idol",
+    "Grove",
+    "Teela"
+   ]
+  ],
+  [
+   7,
+   "Get Help from Healer Nettie",
+   "Nettie examines what she can learn about the infection. The party leaves the grove's healer with a lead on Halsin.",
+   [
+    "Nettie",
+    "Halsin",
+    "parasite",
+    "Grove",
+    "healer"
+   ]
+  ],
+  [
+   8,
+   "Investigate Kagha",
+   "Letters connect Kagha with the Shadow Druids and their plans for the grove. The party exposes them and persuades Kagha to turn against them.",
+   [
+    "Kagha",
+    "Shadow Druids",
+    "letters",
+    "grove",
+    "ritual"
+   ]
+  ],
+  [
+   9,
+   "Find Your Belongings",
+   "The party follows the trail of stolen belongings to a hideout in the grove. They meet Mol and learn how the tiefling children have been getting by.",
+   [
+    "Mol",
+    "tiefling children",
+    "hideout",
+    "grove",
+    "belongings"
+   ]
+  ],
+  [
+   10,
+   "Rescue the Gnome",
+   "The party confronts goblins tormenting a gnome tied to a windmill. Stopping the blades lets them free Barcus Wroot.",
+   [
+    "Barcus",
+    "windmill",
+    "Blighted Village",
+    "goblins",
+    "brake"
+   ]
+  ],
+  [
+   11,
+   "The Blade of Frontiers — Hunt the Devil",
+   "Wyll finds Karlach and learns what the people hunting her want. The party sides with her and deals with the false paladins pursuing her.",
+   [
+    "Wyll",
+    "Karlach",
+    "Anders",
+    "paladins",
+    "Risen Road"
+   ]
+  ],
+  [
+   12,
+   "The Blade of Frontiers — Mizora's Visit",
+   "Mizora visits camp and calls Wyll to account for sparing Karlach. She changes his appearance as punishment under their pact.",
+   [
+    "Mizora",
+    "Wyll",
+    "Karlach",
+    "pact",
+    "camp"
+   ]
+  ],
+  [
+   13,
+   "Our Fiery Friend — First Repair",
+   "Dammon inspects Karlach's engine at the grove. With infernal iron, he makes an initial repair and explains that more work is needed.",
+   [
+    "Karlach",
+    "Dammon",
+    "infernal iron",
+    "engine",
+    "Grove"
+   ]
+  ],
+  [
+   14,
+   "Rescue the Grand Duke — Waukeen's Rest",
+   "The party frees Counsellor Florrick from the burning inn. She asks them to find Grand Duke Ravengard, who has been taken.",
+   [
+    "Florrick",
+    "Ravengard",
+    "Waukeen's Rest",
+    "Flaming Fist",
+    "fire"
+   ]
+  ],
+  [
+   15,
+   "Save Mayrina",
+   "The party follows Ethel to her lair and learns she is a hag. They rescue Mayrina and defeat Ethel in the lair.",
+   [
+    "Ethel",
+    "Mayrina",
+    "hag",
+    "teahouse",
+    "lair"
+   ]
+  ],
+  [
+   16,
+   "The Pale Elf — Astarion's Hunger",
+   "Astarion tries to feed on the player character during a rest. He admits that he is a vampire spawn and tells the party about Cazador.",
+   [
+    "Astarion",
+    "Cazador",
+    "vampire spawn",
+    "camp",
+    "blood"
+   ]
+  ],
+  [
+   17,
+   "The Wizard of Waterdeep — Gale's Condition",
+   "Gale asks for magical items to keep his condition under control. He explains the danger of the magic inside him and his history with Mystra.",
+   [
+    "Gale",
+    "Mystra",
+    "orb",
+    "magic items",
+    "Waterdeep"
+   ]
+  ],
+  [
+   18,
+   "Daughter of Darkness — Shadowheart's Faith",
+   "Shadowheart tells the party that she worships Shar. Her secrecy has kept an important part of her life from her companions.",
+   [
+    "Shadowheart",
+    "Shar",
+    "faith",
+    "camp",
+    "companions"
+   ]
+  ],
+  [
+   19,
+   "Deal with the Devil — Raphael's Offer",
+   "Raphael offers to remove the parasites through a bargain. The party leaves without taking the deal.",
+   [
+    "Raphael",
+    "parasites",
+    "bargain",
+    "devil",
+    "party"
+   ]
+  ],
+  [
+   20,
+   "Ask the Goblin Priestess for Help",
+   "Priestess Gut offers to examine the infection in private. The party discovers the danger in her proposed treatment and defeats her.",
+   [
+    "Gut",
+    "goblin camp",
+    "parasite",
+    "priestess",
+    "prison"
+   ]
+  ],
+  [
+   21,
+   "Shattered Sanctum — Traders and Leaders",
+   "The party encounters the trader Roah Moonglow inside the sanctum. They learn that the goblins are serving a power they call the Absolute.",
+   [
+    "Roah",
+    "Absolute",
+    "Shattered Sanctum",
+    "goblins",
+    "trade"
+   ]
+  ],
+  [
+   22,
+   "Rescue the Druid Halsin",
+   "The party finds Halsin in the worg pens and frees him. He asks them to deal with the goblin leaders before he returns to the grove.",
+   [
+    "Halsin",
+    "worg pens",
+    "goblin camp",
+    "grove",
+    "leaders"
+   ]
+  ],
+  [
+   23,
+   "Defeat the Goblins",
+   "The party defeats Dror Ragzlin and knocks Minthara unconscious instead of killing her. Removing the leaders gives the refugees a chance to leave.",
+   [
+    "Ragzlin",
+    "Minthara",
+    "goblin camp",
+    "refugees",
+    "Halsin"
+   ]
+  ],
+  [
+   24,
+   "Save the Refugees — Celebration",
+   "The party returns to the grove and celebrates with the refugees. Halsin points them toward Moonrise Towers to investigate the parasites.",
+   [
+    "Refugees",
+    "celebration",
+    "Halsin",
+    "Moonrise",
+    "camp"
+   ]
+  ],
+  [
+   25,
+   "Discover the Artefact's Secrets — First Dream",
+   "The Dream Visitor explains that a power is shielding the party from transformation. The visitor asks the party to trust that protection.",
+   [
+    "Dream Visitor",
+    "artifact",
+    "parasite",
+    "dream",
+    "protection"
+   ]
+  ],
+  [
+   26,
+   "Help Omeluum Investigate the Parasite",
+   "Omeluum examines the parasite after the party gathers ingredients in the Underdark. Its treatment fails to remove the parasite.",
+   [
+    "Omeluum",
+    "Underdark",
+    "parasite",
+    "mushrooms",
+    "Society of Brilliance"
+   ]
+  ],
+  [
+   27,
+   "Find the Missing Boots — Grymforge Passage",
+   "The party deals with the duergar near the lake and takes a boat to Grymforge. They find gnomes forced to work at the landing.",
+   [
+    "Duergar",
+    "boat",
+    "Grymforge",
+    "gnomes",
+    "Underdark"
+   ]
+  ],
+  [
+   28,
+   "Free True Soul Nere / Save the Grymforge Gnomes",
+   "The party clears the collapse trapping Nere, then turns against him and secures the gnomes' release. Barcus asks for help finding Wulbren.",
+   [
+    "Nere",
+    "Barcus",
+    "Wulbren",
+    "Grymforge",
+    "duergar"
+   ]
+  ],
+  [
+   29,
+   "Find the Githyanki Crèche — Mountain Pass",
+   "Lae'zel approaches the patrol led by Kith'rak Voss. After reaching the crèche, the party discovers the purification device is dangerous.",
+   [
+    "Lae'zel",
+    "Voss",
+    "crèche",
+    "zaith'isk",
+    "Mountain Pass"
+   ]
+  ],
+  [
+   30,
+   "Discover the Artefact's Secrets — Vlaakith",
+   "Vlaakith demands that the party enter the Astral Prism and kill its occupant. They hear the visitor's account and leave the occupant alive.",
+   [
+    "Vlaakith",
+    "Lae'zel",
+    "Astral Prism",
+    "Dream Visitor",
+    "Inquisitor"
+   ]
+  ],
+  [
+   31,
+   "Help Kith'rak Voss — Night Visit",
+   "Voss visits camp after the crèche and challenges Vlaakith's account. He asks the party to meet him in Baldur's Gate.",
+   [
+    "Voss",
+    "Vlaakith",
+    "Lae'zel",
+    "camp",
+    "Baldur's Gate"
+   ]
+  ],
+  [
+   32,
+   "Travel to Moonrise Towers — Elminster",
+   "Elminster delivers Mystra's instructions to Gale and stabilizes the orb. Gale now knows what Mystra expects him to do when he finds the source of the cult's power.",
+   [
+    "Elminster",
+    "Gale",
+    "Mystra",
+    "orb",
+    "Mountain Pass"
+   ]
+  ],
+  [
+   33,
+   "Seek Protection from the Shadow Curse",
+   "The party enters the cursed lands and reaches Last Light Inn. Jaheira questions them before allowing them inside the refuge.",
+   [
+    "Shadow Curse",
+    "Last Light",
+    "Jaheira",
+    "harpers",
+    "refuge"
+   ]
+  ],
+  [
+   34,
+   "Rescue the Grand Duke — Last Light",
+   "The party speaks to Florrick at Last Light and finds Rolan waiting for word of his siblings. The inn provides a base for reaching Moonrise.",
+   [
+    "Florrick",
+    "Rolan",
+    "Cal",
+    "Lia",
+    "Last Light"
+   ]
+  ],
+  [
+   35,
+   "Resolve the Abduction",
+   "Isobel grants the party protection from the curse. Marcus attacks Last Light to seize her, and the party drives him off while keeping her alive.",
+   [
+    "Isobel",
+    "Marcus",
+    "Jaheira",
+    "Last Light",
+    "blessing"
+   ]
+  ],
+  [
+   36,
+   "Our Fiery Friend — Second Repair",
+   "At Last Light, Dammon works on Karlach's engine again. The repair lets Karlach touch others safely while the engine's larger problem remains unresolved.",
+   [
+    "Karlach",
+    "Dammon",
+    "engine",
+    "infernal iron",
+    "Last Light"
+   ]
+  ],
+  [
+   37,
+   "Follow the Convoy",
+   "The party intercepts a convoy led by Kar'niss. They take its moonlantern and free the pixie, gaining a way to travel through the deeper curse.",
+   [
+    "Kar'niss",
+    "convoy",
+    "moonlantern",
+    "pixie",
+    "shadow curse"
+   ]
+  ],
+  [
+   38,
+   "Find Rolan in the Shadows",
+   "The party finds Rolan fighting shadows away from the inn and helps him get back. His attempt to rescue Cal and Lia put him in danger.",
+   [
+    "Rolan",
+    "Cal",
+    "Lia",
+    "shadows",
+    "Last Light"
+   ]
+  ],
+  [
+   39,
+   "Infiltrate Moonrise Towers",
+   "Passing as True Souls, the party reaches the cult's headquarters. They see Ketheric survive a seemingly fatal wound, and Z'rell sends them to find Balthazar.",
+   [
+    "Moonrise",
+    "Ketheric",
+    "Z'rell",
+    "Balthazar",
+    "True Souls"
+   ]
+  ],
+  [
+   40,
+   "Decide Minthara's Fate",
+   "The party finds Minthara under guard below Moonrise. They free her from interrogation and get her out of the tower.",
+   [
+    "Minthara",
+    "Moonrise",
+    "prison",
+    "interrogators",
+    "escape"
+   ]
+  ],
+  [
+   41,
+   "Rescue the Tieflings / Rescue Wulbren",
+   "The party breaks the tiefling and deep gnome prisoners out of Moonrise. Back at Last Light they see the reunions and speak to Wulbren.",
+   [
+    "Wulbren",
+    "tieflings",
+    "Moonrise",
+    "prison",
+    "Last Light"
+   ]
+  ],
+  [
+   42,
+   "Find Arabella's Parents",
+   "The party meets Arabella near the Reithwin graveyard and finds her parents' bodies at the House of Healing. They tell her what happened at camp.",
+   [
+    "Arabella",
+    "Reithwin",
+    "House of Healing",
+    "parents",
+    "camp"
+   ]
+  ],
+  [
+   43,
+   "Wake Up Art Cullagh",
+   "The party brings a battered lute back from the House of Healing. It wakes Art, who gives Halsin information about Thaniel.",
+   [
+    "Art Cullagh",
+    "lute",
+    "Halsin",
+    "Thaniel",
+    "Last Light"
+   ]
+  ],
+  [
+   44,
+   "Lift the Shadow Curse — Thaniel and Oliver",
+   "The party defends Halsin's portal while he brings back Thaniel. They then persuade Oliver to reunite with Thaniel so the land can begin to recover once Ketheric falls.",
+   [
+    "Halsin",
+    "Thaniel",
+    "Oliver",
+    "portal",
+    "shadow curse"
+   ]
+  ],
+  [
+   45,
+   "Find Ketheric Thorm's Relic",
+   "The party locates Balthazar in the Gauntlet of Shar and confronts him there. They continue the trials to reach what he was sent to retrieve.",
+   [
+    "Balthazar",
+    "Gauntlet of Shar",
+    "Ketheric",
+    "trials",
+    "relic"
+   ]
+  ],
+  [
+   46,
+   "Kill Raphael's Old Enemy",
+   "The party encounters Yurgir in the gauntlet and defeats him on this route. Raphael later explains what Cazador's scars on Astarion are for.",
+   [
+    "Yurgir",
+    "Raphael",
+    "Astarion",
+    "Gauntlet",
+    "scars"
+   ]
+  ],
+  [
+   47,
+   "Find the Nightsong",
+   "The party reaches the Shadowfell and finds Dame Aylin imprisoned. Shadowheart spares her, and Aylin leaves to fight Ketheric.",
+   [
+    "Aylin",
+    "Shadowheart",
+    "Shadowfell",
+    "Spear of Night",
+    "Ketheric"
+   ]
+  ],
+  [
+   48,
+   "Assault Moonrise Towers",
+   "The party attacks Moonrise with the Harpers and confronts Ketheric on the rooftop. He escapes into the colony below, and they follow him.",
+   [
+    "Moonrise",
+    "Harpers",
+    "Jaheira",
+    "Ketheric",
+    "rooftop"
+   ]
+  ],
+  [
+   49,
+   "Find Zevlor / Rescue Zariel's Asset",
+   "Below Moonrise, the party frees Zevlor and finds that the captive Mizora named earlier is Mizora herself. Wyll presses her over the terms of their pact.",
+   [
+    "Zevlor",
+    "Mizora",
+    "Wyll",
+    "mind flayer colony",
+    "pods"
+   ]
+  ],
+  [
+   50,
+   "Defeat Ketheric Thorm",
+   "The party sees Orin, Gortash and Ketheric use their stones to control an elder brain. After defeating Ketheric and Myrkul's avatar, they take Ketheric's Netherstone.",
+   [
+    "Ketheric",
+    "Orin",
+    "Gortash",
+    "Myrkul",
+    "Netherstone",
+    "elder brain"
+   ]
+  ],
+  [
+   51,
+   "Resolve the Abduction — Reunion and Departure",
+   "Aylin and Isobel reunite after Ketheric's defeat. The party leaves for Baldur's Gate after seeing the curse begin to lift on the road away.",
+   [
+    "Aylin",
+    "Isobel",
+    "Thaniel",
+    "shadow curse",
+    "Baldur's Gate"
+   ]
+  ],
+  [
+   52,
+   "Discover the Artefact's Secrets — Astral Ambush",
+   "The party enters the prism during an attack and learns the Dream Visitor is the Emperor, a mind flayer. They also discover the captive prince Orpheus.",
+   [
+    "Emperor",
+    "Dream Visitor",
+    "Orpheus",
+    "Astral Prism",
+    "githyanki"
+   ]
+  ],
+  [
+   53,
+   "Deal with the Devil — Sharess' Caress",
+   "Raphael offers the Orphic Hammer in exchange for the Crown of Karsus. The party refuses and speaks to Voss about finding another route to the hammer.",
+   [
+    "Raphael",
+    "Voss",
+    "Orpheus",
+    "Orphic Hammer",
+    "Sharess' Caress"
+   ]
+  ],
+  [
+   54,
+   "Get Gortash's Netherstone — Coronation",
+   "At Wyrm's Rock the party sees Gortash installed as archduke, with Duke Ravengard under his control. They hear Gortash's proposed alliance and defer the fight.",
+   [
+    "Gortash",
+    "Ravengard",
+    "Wyrm's Rock",
+    "Steel Watch",
+    "coronation"
+   ]
+  ],
+  [
+   55,
+   "Find a Way into Wyrm's Rock — Florrick",
+   "The party learns that Counsellor Florrick is being held at Wyrm's Rock. They help her escape before her execution.",
+   [
+    "Florrick",
+    "Wyrm's Rock",
+    "prison",
+    "execution",
+    "escape"
+   ]
+  ],
+  [
+   56,
+   "Rescue Orin's Victim — Lower City Sewers",
+   "Orin confronts the party in the guise of a companion. She reveals that she is holding that companion captive and challenges the party to deal with Gortash.",
+   [
+    "Orin",
+    "kidnapping",
+    "sewers",
+    "Gortash",
+    "companion"
+   ]
+  ],
+  [
+   57,
+   "The Blade of Frontiers — Pact Decision",
+   "Mizora offers to help locate Wyll's father if Wyll renews his service. He chooses to break the pact and the party looks for another way to save the duke.",
+   [
+    "Mizora",
+    "Wyll",
+    "Ravengard",
+    "pact",
+    "camp"
+   ]
+  ],
+  [
+   58,
+   "Investigate the Murders",
+   "The party pursues a lead from the Open Hand Temple and interrupts Dolor's attacks in the Lower City. The killer's belongings point them toward a tribunal.",
+   [
+    "Dolor",
+    "murders",
+    "Open Hand Temple",
+    "Lower City",
+    "tribunal"
+   ]
+  ],
+  [
+   59,
+   "Help the Hag Survivors",
+   "The party meets the hag survivors and removes a curse from Mayrina. The group gives them information they can use to rescue a missing child.",
+   [
+    "Mayrina",
+    "hag survivors",
+    "curse",
+    "Lower City",
+    "Vanra"
+   ]
+  ],
+  [
+   60,
+   "Save Vanra",
+   "The party finds Ethel alive under another identity and learns she has taken Vanra. They free Vanra and destroy the growths sustaining Ethel before defeating her.",
+   [
+    "Ethel",
+    "Vanra",
+    "Blushing Mermaid",
+    "Mayrina",
+    "hag"
+   ]
+  ],
+  [
+   61,
+   "Find Mol",
+   "The party finds Mol working with the Guild in the Lower City. Mol has plans of her own after surviving the events at Last Light.",
+   [
+    "Mol",
+    "Guild",
+    "Guildhall",
+    "Last Light",
+    "Lower City"
+   ]
+  ],
+  [
+   62,
+   "Aid the Underduke / The High Harper",
+   "Jaheira and the party speak to Nine-Fingers and learn about the Stone Lord. They follow the trail to the Counting House and then the sewers, where they subdue Minsc and bring him to his senses.",
+   [
+    "Jaheira",
+    "Nine-Fingers",
+    "Minsc",
+    "Counting House",
+    "sewers"
+   ]
+  ],
+  [
+   63,
+   "Aid the Underduke — Guildhall",
+   "The party returns to the Guildhall and finds the Zhentarim trying to seize it. They side with Nine-Fingers against Roah's faction.",
+   [
+    "Guildhall",
+    "Nine-Fingers",
+    "Roah",
+    "Zhentarim",
+    "Lower City"
+   ]
+  ],
+  [
+   64,
+   "Avenge the Ironhands — Meet Wulbren",
+   "Wulbren wants to demolish the Steel Watch Foundry. The party discusses the plan with him and Barcus before entering the foundry.",
+   [
+    "Wulbren",
+    "Barcus",
+    "Ironhands",
+    "foundry",
+    "Steel Watch"
+   ]
+  ],
+  [
+   65,
+   "Rescue the Grand Duke / Save the Gondians — Iron Throne",
+   "The party reaches the underwater prison and frees Ravengard and Gondian hostages before the structure collapses. Ravengard later speaks to Wyll at camp.",
+   [
+    "Ravengard",
+    "Wyll",
+    "Iron Throne",
+    "Gondians",
+    "submersible"
+   ]
+  ],
+  [
+   66,
+   "Disable the Steel Watch / Avenge the Ironhands",
+   "The party saves the Gondian workers and destroys the foundry's control centre. When Wulbren confronts the survivors, Barcus takes charge of the Ironhands.",
+   [
+    "Steel Watch",
+    "Toobin",
+    "Gondians",
+    "Barcus",
+    "Wulbren"
+   ]
+  ],
+  [
+   67,
+   "The Blade of Frontiers — The Wyrmway",
+   "Ansur recognizes the Emperor in the Wyrmway and reveals their history before attacking. Afterward Wyll chooses to become the Blade of Avernus.",
+   [
+    "Ansur",
+    "Emperor",
+    "Wyll",
+    "Wyrmway",
+    "dragon"
+   ]
+  ],
+  [
+   68,
+   "Get Gortash's Netherstone",
+   "With the Steel Watch disabled, the party returns to confront Gortash. They defeat him and claim his stone.",
+   [
+    "Gortash",
+    "Netherstone",
+    "Steel Watch",
+    "Wyrm's Rock",
+    "party"
+   ]
+  ],
+  [
+   69,
+   "Impress the Murder Tribunal",
+   "The party enters the tribunal and confronts Sarevok instead of offering a sacrifice. Defeating him opens a way toward the Temple of Bhaal.",
+   [
+    "Sarevok",
+    "tribunal",
+    "Temple of Bhaal",
+    "amulet",
+    "Orin"
+   ]
+  ],
+  [
+   70,
+   "Rescue Orin's Victim / Get Orin's Netherstone",
+   "The party reaches Orin at the temple altar and saves the captive on this route. They defeat Orin and take her Netherstone.",
+   [
+    "Orin",
+    "Netherstone",
+    "Bhaal",
+    "temple",
+    "captive"
+   ]
+  ],
+  [
+   71,
+   "The Pale Elf — Cazador's Palace",
+   "The party interrupts Cazador's ritual and frees Astarion. Astarion kills Cazador and leaves the ritual unfinished.",
+   [
+    "Astarion",
+    "Cazador",
+    "ritual",
+    "spawn",
+    "palace"
+   ]
+  ],
+  [
+   72,
+   "Daughter of Darkness — House of Grief",
+   "At the Sharran cloister, Shadowheart confronts Viconia and finds her parents, Arnell and Emmeline. On this route she chooses to free them.",
+   [
+    "Shadowheart",
+    "Viconia",
+    "Arnell",
+    "Emmeline",
+    "House of Grief"
+   ]
+  ],
+  [
+   73,
+   "Find the Nightsong — Ramazith's Tower",
+   "Lorroakan offers a reward for Aylin and intends to imprison her. The party tells Aylin and helps her defeat him.",
+   [
+    "Aylin",
+    "Lorroakan",
+    "Ramazith's Tower",
+    "Isobel",
+    "immortality"
+   ]
+  ],
+  [
+   74,
+   "The Wizard of Waterdeep — Sorcerous Sundries",
+   "Gale reads a hidden book about the Crown of Karsus and later speaks with Mystra. He chooses to work toward returning the Crown.",
+   [
+    "Gale",
+    "Mystra",
+    "Crown of Karsus",
+    "Annals of Karsus",
+    "Sorcerous Sundries"
+   ]
+  ],
+  [
+   75,
+   "Free Orpheus — House of Hope",
+   "The party enters Raphael's domain and steals the hammer that can break Orpheus's chains. They free Hope and defeat Raphael before escaping.",
+   [
+    "Raphael",
+    "Hope",
+    "Orphic Hammer",
+    "House of Hope",
+    "Orpheus"
+   ]
+  ],
+  [
+   76,
+   "Help Kith'rak Voss — The Orphic Hammer",
+   "The party shows Voss that it recovered the Orphic Hammer. He rewards them and makes plans to support their effort to free the prince.",
+   [
+    "Voss",
+    "Orphic Hammer",
+    "Orpheus",
+    "githyanki",
+    "Baldur's Gate"
+   ]
+  ],
+  [
+   77,
+   "Confront the Elder Brain",
+   "The party tries to impose the Netherstones on the brain, which has grown beyond the control of its former masters. The Emperor withdraws with them to the prism.",
+   [
+    "Netherbrain",
+    "Netherstones",
+    "Emperor",
+    "prism",
+    "Crown of Karsus"
+   ]
+  ],
+  [
+   78,
+   "Free Orpheus — Break the Chains",
+   "The party breaks Orpheus's chains with the hammer, and the Emperor leaves. Orpheus transforms on this route so that the party has a mind flayer who can use the stones.",
+   [
+    "Orpheus",
+    "Emperor",
+    "Orphic Hammer",
+    "Astral Prism",
+    "Netherstones"
+   ]
+  ],
+  [
+   79,
+   "Gather Your Allies — High Hall",
+   "The party meets its recruited allies in the Upper City. They fight toward the brain with help from the allies their earlier choices secured.",
+   [
+    "High Hall",
+    "allies",
+    "Upper City",
+    "Netherbrain",
+    "party"
+   ]
+  ],
+  [
+   80,
+   "Destroy the Netherbrain",
+   "The party reaches the Crown and enters the brain's inner domain. They defeat it and order it to destroy the parasites and itself.",
+   [
+    "Netherbrain",
+    "Crown",
+    "Netherstones",
+    "parasites",
+    "Upper City"
+   ]
+  ],
+  [
+   81,
+   "Our Fiery Friend — The Docks",
+   "With the battle over, Karlach's engine starts to fail. Wyll offers to go with her to Avernus, and Karlach accepts on this route.",
+   [
+    "Karlach",
+    "Wyll",
+    "engine",
+    "Avernus",
+    "docks"
+   ]
+  ],
+  [
+   82,
+   "Epilogue — Reunion",
+   "Six months later, Withers hosts a reunion of the surviving companions. They exchange news of what has happened since the battle.",
    [
     "Withers",
-    "Reunion",
-    "Companions",
-    "Six months",
-    "Letters",
-    "Consequences"
+    "reunion",
+    "companions",
+    "camp",
+    "epilogue"
    ]
   ]
  ],
@@ -105,44 +1003,29 @@
   {
    "id": "protagonist",
    "name": "Player Character",
-   "role": "Infected adventurer",
+   "role": "Nautiloid captive",
    "from": 1,
    "facts": [
     [
      1,
-     "Has been implanted with a mind flayer parasite."
+     "A mind flayer implants a parasite."
     ],
     [
-     1,
-     "Is held captive aboard a nautiloid."
+     25,
+     "A visitor appears in a dream and claims to be keeping the party safe."
     ],
     [
-     2,
-     "Can communicate telepathically with other infected individuals."
+     50,
+     "The party takes Ketheric's Netherstone."
     ],
     [
-     2,
-     "Is protected against transformation through a mysterious artifact."
-    ],
-    [
-     2,
-     "Receives guidance from a mysterious figure during dreams."
-    ],
-    [
-     3,
-     "Discovers the conspiracy involving the Chosen of the Dead Three."
-    ],
-    [
-     3,
-     "Acquires Ketheric Thorm's Netherstone after defeating him."
-    ],
-    [
-     4,
-     "Must decide whether to destroy or dominate the Netherbrain."
+     80,
+     "The party orders the brain to destroy the parasites."
     ]
    ],
    "main": true,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "laezel",
@@ -152,456 +1035,269 @@
    "facts": [
     [
      1,
-     "Is infected with an illithid parasite."
+     "She joins forces with the player character to reach the helm."
     ],
     [
-     1,
-     "Belongs to the githyanki people."
+     29,
+     "The crèche's purification device proves dangerous."
     ],
     [
-     2,
-     "Believes a githyanki crèche can remove the parasites."
+     30,
+     "Vlaakith orders her to kill the prism's occupant."
     ],
     [
-     2,
-     "Serves the githyanki queen Vlaakith."
-    ],
-    [
-     2,
-     "Discovers that the crèche's purification device is dangerous."
-    ],
-    [
-     2,
-     "Can learn that Vlaakith has concealed information about the Astral Prism."
-    ],
-    [
-     4,
-     "Discovers that Prince Orpheus remains alive inside the prism."
-    ],
-    [
-     4,
-     "Can abandon Vlaakith and support the liberation of her people."
-    ]
-   ],
-   "main": true,
-   "dead": null
-  },
-  {
-   "id": "shadowheart",
-   "name": "Shadowheart",
-   "role": "Cleric",
-   "from": 1,
-   "facts": [
-    [
-     1,
-     "Is a captive aboard the nautiloid."
-    ],
-    [
-     1,
-     "Possesses a mysterious artifact."
-    ],
-    [
-     2,
-     "Worships the goddess Shar."
-    ],
-    [
-     2,
-     "Has surrendered much of her memory as part of a religious mission."
-    ],
-    [
-     2,
-     "Was tasked with recovering the artifact from the githyanki."
-    ],
-    [
-     3,
-     "Faces a religious trial involving the imprisoned Nightsong."
-    ],
-    [
-     4,
-     "Can discover that she was born into a family of Selûnite worshippers."
-    ],
-    [
-     4,
-     "Can discover that her parents are imprisoned beneath the House of Grief."
+     78,
+     "The party she travels with frees Orpheus."
     ]
    ],
    "main": true,
    "dead": null,
-   "rename": [
+   "rename": []
+  },
+  {
+   "id": "shadowheart",
+   "name": "Shadowheart",
+   "role": "Nautiloid captive",
+   "from": 1,
+   "facts": [
     [
-     4,
-     "Jenevelle Hallowleaf"
+     1,
+     "She carries a mysterious artifact."
+    ],
+    [
+     18,
+     "She tells the party she worships Shar."
+    ],
+    [
+     47,
+     "She spares the captive in the Shadowfell."
+    ],
+    [
+     72,
+     "She finds her parents in the cloister."
     ]
-   ]
+   ],
+   "main": true,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "astarion",
    "name": "Astarion",
-   "role": "Elven rogue",
+   "role": "Crash survivor",
    "from": 2,
    "facts": [
     [
-     2,
-     "Survived the nautiloid crash."
+     16,
+     "He admits to being a vampire spawn."
     ],
     [
-     2,
-     "Is infected with an illithid parasite."
+     46,
+     "Raphael explains the purpose of the scars on his back."
     ],
     [
-     2,
-     "Is a vampire spawn."
-    ],
-    [
-     2,
-     "Was enslaved by the vampire Cazador Szarr."
-    ],
-    [
-     2,
-     "Can withstand sunlight while affected by the parasite."
-    ],
-    [
-     3,
-     "Can learn that the scars on his back are connected to an infernal contract."
-    ],
-    [
-     4,
-     "Discovers that Cazador intends to sacrifice thousands of vampire spawn."
-    ],
-    [
-     4,
-     "Can choose whether to complete Cazador's ascension ritual himself."
+     71,
+     "He kills Cazador without completing the ritual."
     ]
    ],
    "main": true,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "gale",
-   "name": "Gale of Waterdeep",
+   "name": "Gale",
    "role": "Wizard",
    "from": 2,
    "facts": [
     [
      2,
-     "Is encountered trapped within an unstable magical portal."
+     "The party pulls him from an unstable waypoint."
     ],
     [
-     2,
-     "Was formerly favored by the goddess Mystra."
+     17,
+     "He needs magical items to manage the magic inside him."
     ],
     [
-     2,
-     "Contains a dangerous fragment of Netherese magic."
+     32,
+     "Elminster stabilizes the orb and brings Mystra's instructions."
     ],
     [
-     2,
-     "Requires magical energy to sustain his condition."
-    ],
-    [
-     3,
-     "Receives instructions from Mystra through Elminster."
-    ],
-    [
-     3,
-     "Can detonate the magical orb within his body."
-    ],
-    [
-     4,
-     "Considers using the Crown of Karsus to increase his magical power."
-    ],
-    [
-     4,
-     "Can seek reconciliation with Mystra or pursue godhood."
+     74,
+     "Gale speaks with Mystra about the Crown."
     ]
    ],
    "main": true,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "wyll",
    "name": "Wyll",
    "role": "Blade of Frontiers",
-   "from": 2,
+   "from": 4,
    "facts": [
     [
-     2,
-     "Protects the refugees at the Emerald Grove."
-    ],
-    [
-     2,
-     "Is known as the Blade of Frontiers."
-    ],
-    [
-     2,
-     "Receives supernatural power through a pact with Mizora."
-    ],
-    [
-     2,
-     "Has been instructed to hunt Karlach."
-    ],
-    [
-     2,
-     "Is the son of Duke Ulder Ravengard."
-    ],
-    [
-     3,
-     "Can negotiate the termination of his infernal contract."
-    ],
-    [
      4,
-     "Can investigate his father's imprisonment."
+     "He helps defend the grove."
     ],
     [
-     4,
-     "Can pursue a future as a political leader or continue adventuring."
+     12,
+     "Mizora punishes him for sparing Karlach."
+    ],
+    [
+     57,
+     "He chooses to break his pact."
+    ],
+    [
+     81,
+     "He offers to accompany Karlach to Avernus."
     ]
    ],
    "main": true,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "karlach",
    "name": "Karlach",
-   "role": "Tiefling warrior",
-   "from": 2,
+   "role": "Fugitive",
+   "from": 11,
    "facts": [
     [
-     2,
-     "Escaped from the Blood War in Avernus."
+     11,
+     "She is pursued by people posing as paladins."
     ],
     [
-     2,
-     "Was forced to serve the archdevil Zariel."
+     13,
+     "Dammon begins work on her engine."
     ],
     [
-     2,
-     "Has an infernal engine in place of her heart."
+     36,
+     "A second repair lets her touch people safely."
     ],
     [
-     2,
-     "Is being hunted by Wyll and agents connected to Zariel."
-    ],
-    [
-     2,
-     "Can receive assistance from the blacksmith Dammon."
-    ],
-    [
-     3,
-     "Learns that her engine cannot function indefinitely outside Avernus."
-    ],
-    [
-     3,
-     "Identifies Gortash as the person who sold her into infernal servitude."
-    ],
-    [
-     4,
-     "Must confront the consequences of her failing engine."
+     81,
+     "She accepts Wyll's offer to go with her to Avernus."
     ]
    ],
    "main": true,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "halsin",
    "name": "Halsin",
-   "role": "Druid leader",
-   "from": 2,
+   "role": "First Druid",
+   "from": 7,
    "facts": [
     [
-     2,
-     "Is the First Druid of the Emerald Grove."
+     22,
+     "The party frees him from the goblin pens."
     ],
     [
-     2,
-     "Was captured during an expedition involving the goblins."
+     24,
+     "He points the party toward Moonrise Towers."
     ],
     [
-     2,
-     "Has been investigating the unusual illithid parasites."
-    ],
-    [
-     2,
-     "Is familiar with the history of the Shadow-Cursed Lands."
-    ],
-    [
-     3,
-     "Has a longstanding connection with the land spirit Thaniel."
-    ],
-    [
-     3,
-     "Can help reunite Thaniel with his separated counterpart."
-    ],
-    [
-     3,
-     "Can join the adventuring party."
+     44,
+     "He brings Thaniel out of the Shadowfell."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "minthara",
    "name": "Minthara",
-   "role": "Drow paladin",
-   "from": 2,
+   "role": "Goblin camp commander",
+   "from": 23,
    "facts": [
     [
-     2,
-     "Serves as one of the goblin camp's leaders."
+     23,
+     "The party knocks her unconscious while defeating the goblin leaders."
     ],
     [
-     2,
-     "Follows the Absolute."
-    ],
-    [
-     2,
-     "Plans an attack against the Emerald Grove."
-    ],
-    [
-     3,
-     "Can be found facing punishment at Moonrise Towers."
-    ],
-    [
-     3,
-     "Can be freed from the Absolute's influence and recruited."
-    ],
-    [
-     3,
-     "Can reveal that she was manipulated into serving the cult."
-    ],
-    [
-     4,
-     "Can oppose the remaining leaders of the Absolute."
+     40,
+     "The party frees her from interrogation at Moonrise."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "jaheira",
    "name": "Jaheira",
    "role": "Harper leader",
-   "from": 3,
+   "from": 33,
    "facts": [
     [
-     3,
-     "Commands Harper resistance against the Absolute."
+     33,
+     "She questions the party at Last Light."
     ],
     [
-     3,
-     "Operates from Last Light Inn."
+     48,
+     "She leads the Harpers against Moonrise."
     ],
     [
-     3,
-     "Initially distrusts individuals carrying illithid parasites."
-    ],
-    [
-     3,
-     "Investigates Ketheric Thorm's apparent immortality."
-    ],
-    [
-     3,
-     "Can assist in the assault on Moonrise Towers."
-    ],
-    [
-     3,
-     "Can join the adventuring party."
-    ],
-    [
-     4,
-     "Has a longstanding friendship with Minsc."
-    ],
-    [
-     4,
-     "Can investigate the criminal conspiracy involving the Stone Lord."
+     62,
+     "She helps the party find Minsc."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "minsc",
    "name": "Minsc",
-   "role": "Ranger",
-   "from": 4,
+   "role": "Jaheira's old friend",
+   "from": 62,
    "facts": [
     [
-     4,
-     "Is an old companion of Jaheira."
-    ],
-    [
-     4,
-     "Was petrified for approximately a century."
-    ],
-    [
-     4,
-     "Has been infected with an illithid parasite."
-    ],
-    [
-     4,
-     "Operates under the identity of the Stone Lord while influenced by the Absolute."
-    ],
-    [
-     4,
-     "Is manipulated by a doppelganger impersonating Jaheira."
-    ],
-    [
-     4,
-     "Can be rescued and recruited into the party."
-    ],
-    [
-     4,
-     "Travels with a hamster named Boo."
+     62,
+     "The party discovers he is the Stone Lord and frees him from the cult's influence."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": [
+    [
+     62,
+     "The Stone Lord"
+    ]
+   ]
   },
   {
    "id": "guardian",
-   "name": "Dream Guardian",
-   "role": "Mysterious protector",
-   "from": 2,
+   "name": "Dream Visitor",
+   "role": "Dream apparition",
+   "from": 25,
    "facts": [
     [
-     2,
-     "Communicates with the protagonist during dreams."
+     25,
+     "The visitor says they protect the party from transformation."
     ],
     [
-     2,
-     "Claims to be protecting the protagonist against illithid transformation."
+     30,
+     "They ask the party to leave them alive inside the prism."
     ],
     [
-     2,
-     "Encourages the use of additional parasite powers."
+     52,
+     "They reveal they are a mind flayer called the Emperor."
     ],
     [
-     2,
-     "Is connected to the mysterious artifact carried by Shadowheart."
-    ],
-    [
-     4,
-     "Is revealed to be a mind flayer called the Emperor."
-    ],
-    [
-     4,
-     "Uses the imprisoned Orpheus to resist the Absolute's influence."
-    ],
-    [
-     4,
-     "Was formerly the adventurer Balduran."
-    ],
-    [
-     4,
-     "Can become an ally or opponent depending on Orpheus' fate."
+     78,
+     "The Emperor leaves when the party frees Orpheus."
     ]
    ],
    "main": true,
    "dead": null,
    "rename": [
     [
-     4,
+     52,
      "The Emperor"
     ]
    ]
@@ -609,1147 +1305,651 @@
   {
    "id": "withers",
    "name": "Withers",
-   "role": "Mysterious undead",
-   "from": 2,
+   "role": "Crypt occupant",
+   "from": 3,
    "facts": [
     [
-     2,
-     "Can be encountered within an ancient crypt."
-    ],
-    [
-     2,
-     "Establishes himself at the party's camp."
-    ],
-    [
-     2,
-     "Possesses the ability to resurrect deceased companions."
-    ],
-    [
-     2,
-     "Can alter an adventurer's abilities and profession."
-    ],
-    [
      3,
-     "Demonstrates knowledge concerning souls and divine powers."
+     "He emerges from a sarcophagus in the crypt."
     ],
     [
-     4,
-     "Recognizes the broader consequences of the Dead Three's conspiracy."
-    ],
-    [
-     5,
-     "Can organize a reunion for the surviving companions."
+     82,
+     "He hosts a reunion of the surviving companions."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "raphael",
    "name": "Raphael",
-   "role": "Devil",
-   "from": 2,
+   "role": "Bargaining devil",
+   "from": 19,
    "facts": [
     [
-     2,
-     "Approaches the party with an offer to remove their parasites."
+     19,
+     "He offers to remove the parasites through a bargain."
     ],
     [
-     2,
-     "Can transport visitors to his infernal residence."
+     46,
+     "He explains the scars after the party defeats Yurgir."
     ],
     [
-     2,
-     "Seeks agreements that benefit his own ambitions."
+     53,
+     "He offers the Orphic Hammer in exchange for the Crown."
     ],
     [
-     3,
-     "Can explain the significance of Astarion's scars."
-    ],
-    [
-     3,
-     "Maintains a contract with the orthon Yurgir."
-    ],
-    [
-     4,
-     "Offers the Orphic Hammer in exchange for the Crown of Karsus."
-    ],
-    [
-     4,
-     "Keeps prisoners and valuable contracts within the House of Hope."
-    ],
-    [
-     4,
-     "Can be confronted within his infernal residence."
+     75,
+     "The party defeats him in the House of Hope."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": 75,
+   "rename": []
   },
   {
    "id": "mizora",
    "name": "Mizora",
-   "role": "Infernal patron",
-   "from": 2,
+   "role": "Wyll's patron",
+   "from": 12,
    "facts": [
     [
-     2,
-     "Maintains an infernal pact with Wyll."
+     12,
+     "She punishes Wyll for sparing Karlach."
     ],
     [
-     2,
-     "Serves Zariel."
+     49,
+     "The party finds her in a pod beneath Moonrise."
     ],
     [
-     2,
-     "Orders Wyll to hunt Karlach."
-    ],
-    [
-     2,
-     "Can punish Wyll for refusing to kill Karlach."
-    ],
-    [
-     3,
-     "Can be discovered imprisoned beneath Moonrise Towers."
-    ],
-    [
-     3,
-     "Can be pressured into agreeing to terminate Wyll's contract."
-    ],
-    [
-     4,
-     "Offers Wyll another agreement involving his father's survival."
+     57,
+     "She offers terms regarding Wyll's father and his pact."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "zevlor",
    "name": "Zevlor",
-   "role": "Tiefling refugee leader",
-   "from": 2,
+   "role": "Refugee leader",
+   "from": 4,
    "facts": [
     [
-     2,
-     "Leads tiefling refugees sheltering at the Emerald Grove."
+     4,
+     "He is helping lead the refugees at the grove."
     ],
     [
-     2,
-     "Previously served as a Hellrider of Elturel."
-    ],
-    [
-     2,
-     "Opposes Kagha's plans to remove the refugees."
-    ],
-    [
-     2,
-     "Seeks safe passage toward Baldur's Gate."
-    ],
-    [
-     3,
-     "Disappears during the refugees' journey through the Shadow-Cursed Lands."
-    ],
-    [
-     3,
-     "Can be discovered imprisoned inside the mind flayer colony."
-    ],
-    [
-     3,
-     "Can reveal that the Absolute manipulated him during the attack."
+     49,
+     "The party frees him from a pod in the colony."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "kagha",
    "name": "Kagha",
-   "role": "Acting druid leader",
-   "from": 2,
+   "role": "Grove druid",
+   "from": 6,
    "facts": [
     [
-     2,
-     "Leads the Emerald Grove during Halsin's absence."
+     6,
+     "She holds Arabella over the idol theft."
     ],
     [
-     2,
-     "Intends to complete the Rite of Thorns."
-    ],
-    [
-     2,
-     "Wants the tiefling refugees removed from the grove."
-    ],
-    [
-     2,
-     "Threatens Arabella over the theft of a sacred idol."
-    ],
-    [
-     2,
-     "Can be exposed as secretly cooperating with Shadow Druids."
-    ],
-    [
-     2,
-     "Can be persuaded to abandon the Shadow Druids."
+     8,
+     "Letters connect her to the Shadow Druids, whom she turns against."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "arabella",
    "name": "Arabella",
    "role": "Tiefling child",
-   "from": 2,
+   "from": 6,
    "facts": [
     [
-     2,
-     "Belongs to the refugee community at the Emerald Grove."
+     6,
+     "The party persuades Kagha to release her."
     ],
     [
-     2,
-     "Is accused of stealing the Idol of Silvanus."
-    ],
-    [
-     2,
-     "Can be rescued from Kagha's punishment."
-    ],
-    [
-     3,
-     "Can develop unusual magical abilities."
-    ],
-    [
-     3,
-     "Can discover that her parents died during their journey."
-    ],
-    [
-     3,
-     "Can receive guidance from Withers."
+     42,
+     "The party finds her parents' bodies and tells her what happened."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "mol",
    "name": "Mol",
-   "role": "Tiefling gang leader",
-   "from": 2,
+   "role": "Tiefling child",
+   "from": 9,
    "facts": [
     [
-     2,
-     "Leads a group of tiefling children at the Emerald Grove."
+     9,
+     "She runs the children's hideout in the grove."
     ],
     [
-     2,
-     "Organizes thefts and other schemes among the refugees."
-    ],
-    [
-     3,
-     "Can be encountered at Last Light Inn."
-    ],
-    [
-     3,
-     "Can be seen negotiating with Raphael."
-    ],
-    [
-     4,
-     "Can be found among the Guild's associates in Baldur's Gate."
-    ],
-    [
-     4,
-     "Has entered into an infernal contract with Raphael."
+     61,
+     "The party finds her working with the Guild."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "dammon",
    "name": "Dammon",
-   "role": "Infernal blacksmith",
-   "from": 2,
+   "role": "Tiefling smith",
+   "from": 13,
    "facts": [
     [
-     2,
-     "Works as a blacksmith among the tiefling refugees."
+     13,
+     "He makes a first repair to Karlach's engine."
     ],
     [
-     2,
-     "Has experience working with infernal machinery."
-    ],
-    [
-     2,
-     "Can perform repairs on Karlach's engine."
-    ],
-    [
-     3,
-     "Can relocate to Last Light Inn."
-    ],
-    [
-     3,
-     "Can improve Karlach's engine but cannot provide a permanent solution."
-    ],
-    [
-     4,
-     "Can establish a forge in Baldur's Gate."
+     36,
+     "He fits another piece of infernal iron at Last Light."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "rolan",
    "name": "Rolan",
    "role": "Tiefling wizard",
-   "from": 2,
+   "from": 5,
    "facts": [
     [
-     2,
-     "Travels with Cal and Lia as part of the refugee community."
+     5,
+     "The party persuades him to stay with the refugees."
     ],
     [
-     2,
-     "Hopes to study magic under Lorroakan in Baldur's Gate."
+     38,
+     "The party helps him survive his search through the shadows."
     ],
     [
-     2,
-     "Initially considers leaving the other refugees behind."
-    ],
-    [
-     3,
-     "Can attempt to rescue Cal and Lia from the Absolute."
-    ],
-    [
-     4,
-     "Can become Lorroakan's apprentice."
-    ],
-    [
-     4,
-     "Can oppose Lorroakan during the conflict over the Nightsong."
+     73,
+     "He is present for the confrontation with Lorroakan."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "cal",
    "name": "Cal",
    "role": "Tiefling refugee",
-   "from": 2,
+   "from": 5,
    "facts": [
     [
-     2,
-     "Travels with Rolan and Lia."
+     5,
+     "He stays with the refugees when Rolan agrees to help."
     ],
     [
-     2,
-     "Supports remaining with the other refugees."
-    ],
-    [
-     3,
-     "Can be captured by the Absolute during the journey."
-    ],
-    [
-     3,
-     "Can be rescued from Moonrise Towers."
+     41,
+     "He escapes the prison beneath Moonrise."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "lia",
    "name": "Lia",
    "role": "Tiefling refugee",
-   "from": 2,
+   "from": 5,
    "facts": [
     [
-     2,
-     "Travels with Rolan and Cal."
+     5,
+     "She wants to help the other people at the grove."
     ],
     [
-     2,
-     "Wants to remain and defend the refugees."
-    ],
-    [
-     3,
-     "Can be imprisoned by the cult at Moonrise Towers."
-    ],
-    [
-     3,
-     "Can be rescued and reunited with Rolan."
+     41,
+     "She escapes with the prisoners and returns to Last Light."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "ethel",
    "name": "Auntie Ethel",
-   "role": "Herbalist",
-   "from": 2,
+   "role": "Teahouse resident",
+   "from": 15,
    "facts": [
     [
-     2,
-     "Offers remedies to people seeking medical assistance."
+     15,
+     "The party discovers she is a hag and frees Mayrina."
     ],
     [
-     2,
-     "Lives in a secluded teahouse."
-    ],
-    [
-     2,
-     "Is revealed to be a hag."
-    ],
-    [
-     2,
-     "Has made a deceptive agreement with Mayrina."
-    ],
-    [
-     2,
-     "Cannot safely remove the protagonist's altered parasite."
-    ],
-    [
-     4,
-     "Can return in Baldur's Gate after an earlier defeat."
-    ],
-    [
-     4,
-     "Can become involved in the disappearance of a child named Vanra."
+     60,
+     "She is found alive in Baldur's Gate and is defeated after the party destroys the growths sustaining her."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": 60,
+   "rename": []
   },
   {
    "id": "mayrina",
    "name": "Mayrina",
-   "role": "Grieving widow",
-   "from": 2,
+   "role": "Teahouse captive",
+   "from": 15,
    "facts": [
     [
-     2,
-     "Is pregnant and recently lost her husband."
+     15,
+     "The party rescues her from Ethel's lair."
     ],
     [
-     2,
-     "Has sought help from Auntie Ethel."
-    ],
-    [
-     2,
-     "Has agreed to surrender her unborn child in exchange for assistance."
-    ],
-    [
-     2,
-     "Can discover that Ethel's promises are deceptive."
-    ],
-    [
-     4,
-     "Can become involved with a group of hag survivors."
+     59,
+     "She is with the hag survivors when the party removes her curse."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "gut",
    "name": "Priestess Gut",
    "role": "Goblin priestess",
-   "from": 2,
+   "from": 20,
    "facts": [
     [
-     2,
-     "Is one of the goblin camp's leaders."
-    ],
-    [
-     2,
-     "Serves the Absolute."
-    ],
-    [
-     2,
-     "Carries an illithid parasite."
-    ],
-    [
-     2,
-     "Offers to investigate the protagonist's condition."
-    ],
-    [
-     2,
-     "Can attempt to imprison the protagonist."
+     20,
+     "Her offer of help leads to a confrontation in the sanctum."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": 20,
+   "rename": []
   },
   {
    "id": "ragzlin",
    "name": "Dror Ragzlin",
-   "role": "Hobgoblin commander",
-   "from": 2,
+   "role": "Goblin camp commander",
+   "from": 23,
    "facts": [
     [
-     2,
-     "Commands followers of the Absolute at the goblin camp."
-    ],
-    [
-     2,
-     "Works alongside Minthara and Priestess Gut."
-    ],
-    [
-     2,
-     "Attempts to interrogate a dead mind flayer using magic."
-    ],
-    [
-     2,
-     "Supports the cult's operations against the Emerald Grove."
+     23,
+     "The party kills him while removing the goblin leaders."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": 23,
+   "rename": []
   },
   {
    "id": "nere",
    "name": "True Soul Nere",
-   "role": "Cult operative",
-   "from": 2,
+   "role": "Trapped True Soul",
+   "from": 28,
    "facts": [
     [
-     2,
-     "Serves the Absolute as a True Soul."
-    ],
-    [
-     2,
-     "Commands operations involving enslaved deep gnomes at Grymforge."
-    ],
-    [
-     2,
-     "Becomes trapped behind a collapsed passage."
-    ],
-    [
-     2,
-     "Can be rescued or opposed by the party."
-    ],
-    [
-     2,
-     "Has access to information concerning Moonrise Towers."
+     28,
+     "The party frees him from the collapse and then kills him."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": 28,
+   "rename": []
   },
   {
    "id": "barcus",
    "name": "Barcus Wroot",
-   "role": "Deep gnome inventor",
-   "from": 2,
+   "role": "Deep gnome",
+   "from": 10,
    "facts": [
     [
-     2,
-     "Can be found captured by goblins at a windmill."
+     10,
+     "The party frees him from the windmill."
     ],
     [
-     2,
-     "Is searching for his friend Wulbren Bongle."
+     28,
+     "He asks the party to look for Wulbren."
     ],
     [
-     2,
-     "Can become enslaved at Grymforge."
-    ],
-    [
-     3,
-     "Can seek assistance recovering Wulbren from Moonrise Towers."
-    ],
-    [
-     4,
-     "Opposes Wulbren's hostility toward the Gondians."
-    ],
-    [
-     4,
-     "Can replace Wulbren as leader of the Ironhand Gnomes."
+     66,
+     "He takes charge of the Ironhands after the foundry is destroyed."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "wulbren",
    "name": "Wulbren Bongle",
-   "role": "Ironhand leader",
-   "from": 3,
+   "role": "Deep gnome",
+   "from": 28,
    "facts": [
     [
-     3,
-     "Is imprisoned at Moonrise Towers."
+     28,
+     "Barcus asks for help finding him."
     ],
     [
-     3,
-     "Is an old friend of Barcus Wroot."
+     41,
+     "He escapes from Moonrise prison."
     ],
     [
-     3,
-     "Can organize an escape with the other prisoners."
-    ],
-    [
-     4,
-     "Leads the Ironhand Gnomes in opposition to Gortash."
-    ],
-    [
-     4,
-     "Seeks the destruction of the Steel Watch Foundry."
-    ],
-    [
-     4,
-     "Advocates killing Gondian workers despite their forced participation."
+     64,
+     "He asks the party to destroy the Steel Watch Foundry."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "voss",
    "name": "Kith'rak Voss",
-   "role": "Githyanki knight",
-   "from": 2,
+   "role": "Githyanki commander",
+   "from": 29,
    "facts": [
     [
-     2,
-     "Commands a githyanki patrol searching for a stolen artifact."
+     29,
+     "His patrol encounters Lae'zel's group."
     ],
     [
-     2,
-     "Appears to serve Queen Vlaakith."
+     31,
+     "He challenges Vlaakith's account of the prism."
     ],
     [
-     2,
-     "Can reveal that he secretly opposes Vlaakith."
-    ],
-    [
-     4,
-     "Seeks the liberation of Prince Orpheus."
-    ],
-    [
-     4,
-     "Attempts to obtain the Orphic Hammer from Raphael."
-    ],
-    [
-     4,
-     "Can support a rebellion against Vlaakith."
+     76,
+     "He rewards the party for bringing the Orphic Hammer."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "vlaakith",
    "name": "Vlaakith",
    "role": "Githyanki queen",
-   "from": 2,
+   "from": 29,
    "facts": [
     [
-     2,
-     "Rules the githyanki people."
+     30,
+     "She orders the party into the Astral Prism to kill its occupant."
     ],
     [
-     2,
-     "Is revered by Lae'zel and other githyanki warriors."
-    ],
-    [
-     2,
-     "Seeks possession of the Astral Prism."
-    ],
-    [
-     2,
-     "Commands the party to destroy the being within the prism."
-    ],
-    [
-     2,
-     "Can declare Lae'zel a traitor."
-    ],
-    [
-     4,
-     "Has concealed the survival and imprisonment of Prince Orpheus."
-    ],
-    [
-     4,
-     "Can attempt to restore Lae'zel's loyalty through promises of ascension."
+     31,
+     "Voss disputes her account."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "elminster",
    "name": "Elminster Aumar",
-   "role": "Archmage",
-   "from": 2,
+   "role": "Wizard",
+   "from": 32,
    "facts": [
     [
-     2,
-     "Is a powerful wizard acquainted with Gale."
-    ],
-    [
-     3,
-     "Delivers instructions from Mystra concerning the Absolute."
-    ],
-    [
-     3,
-     "Stabilizes the Netherese orb within Gale."
-    ],
-    [
-     3,
-     "Enables Gale to deliberately detonate the orb."
-    ],
-    [
-     4,
-     "Can act as an intermediary between Gale and Mystra."
+     32,
+     "He stabilizes Gale's orb and delivers Mystra's instructions."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "ketheric",
    "name": "Ketheric Thorm",
-   "role": "Cult general",
-   "from": 3,
+   "role": "Moonrise commander",
+   "from": 39,
    "facts": [
     [
-     3,
-     "Commands the Absolute's forces from Moonrise Towers."
+     39,
+     "He survives a deadly-looking wound at Moonrise."
     ],
     [
-     3,
-     "Previously worshipped Selûne and later Shar."
+     47,
+     "The party frees the prisoner whose captivity sustained him."
     ],
     [
-     3,
-     "Serves Myrkul as his Chosen."
-    ],
-    [
-     3,
-     "Is Isobel's father."
-    ],
-    [
-     3,
-     "Uses the imprisoned Nightsong to sustain his immortality."
-    ],
-    [
-     3,
-     "Collaborates with Gortash and Orin to control an elder brain."
-    ],
-    [
-     3,
-     "Possesses one of the three Netherstones."
-    ],
-    [
-     3,
-     "Dies following the confrontation beneath Moonrise Towers."
+     50,
+     "He falls and the party claims his Netherstone."
     ]
    ],
-   "main": true,
-   "dead": 3
+   "main": false,
+   "dead": 50,
+   "rename": []
   },
   {
    "id": "isobel",
    "name": "Isobel",
    "role": "Selûnite cleric",
-   "from": 3,
+   "from": 35,
    "facts": [
     [
-     3,
-     "Maintains magical protection around Last Light Inn."
+     35,
+     "Her blessing protects the party from the curse."
     ],
     [
-     3,
-     "Worships the goddess Selûne."
-    ],
-    [
-     3,
-     "Is the daughter of Ketheric Thorm."
-    ],
-    [
-     3,
-     "Previously died and was resurrected through Myrkul's power."
-    ],
-    [
-     3,
-     "Is the romantic partner of Dame Aylin."
-    ],
-    [
-     3,
-     "Is targeted by the Absolute's forces."
-    ],
-    [
-     4,
-     "Can accompany Aylin to Baldur's Gate."
+     51,
+     "She reunites with Aylin after Ketheric falls."
     ]
    ],
-   "main": true,
+   "main": false,
    "dead": null,
-   "rename": [
-    [
-     3,
-     "Isobel Thorm"
-    ]
-   ]
+   "rename": []
   },
   {
    "id": "aylin",
-   "name": "The Nightsong",
-   "role": "Mysterious prisoner",
-   "from": 3,
+   "name": "Dame Aylin",
+   "role": "Shadowfell prisoner",
+   "from": 47,
    "facts": [
     [
-     3,
-     "Is imprisoned within the Shadowfell."
+     47,
+     "Shadowheart spares her and she goes to fight Ketheric."
     ],
     [
-     3,
-     "Is an aasimar named Dame Aylin."
+     51,
+     "She reunites with Isobel."
     ],
     [
-     3,
-     "Is the daughter of Selûne."
-    ],
-    [
-     3,
-     "Possesses supernatural immortality."
-    ],
-    [
-     3,
-     "Is being exploited to sustain Ketheric Thorm's immortality."
-    ],
-    [
-     3,
-     "Is Isobel's romantic partner."
-    ],
-    [
-     3,
-     "Can assist in the battle against Ketheric."
-    ],
-    [
-     4,
-     "Can become the target of Lorroakan's pursuit of immortality."
+     73,
+     "Lorroakan tries to take her captive and she defeats him."
     ]
    ],
-   "main": true,
+   "main": false,
    "dead": null,
-   "rename": [
-    [
-     3,
-     "Dame Aylin"
-    ]
-   ]
+   "rename": []
   },
   {
    "id": "balthazar",
    "name": "Balthazar",
-   "role": "Necromancer",
-   "from": 3,
+   "role": "Ketheric's agent",
+   "from": 39,
    "facts": [
     [
-     3,
-     "Serves Ketheric Thorm."
+     39,
+     "Z'rell sends the party after him."
     ],
     [
-     3,
-     "Practices powerful necromantic magic."
-    ],
-    [
-     3,
-     "Investigates the Gauntlet of Shar."
-    ],
-    [
-     3,
-     "Seeks to recover the Nightsong for Ketheric."
-    ],
-    [
-     3,
-     "Can attempt to transport Aylin to Moonrise Towers."
-    ],
-    [
-     3,
-     "Can be opposed during the investigation of Ketheric's immortality."
+     45,
+     "The party kills him in the Gauntlet of Shar."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": 45,
+   "rename": []
   },
   {
    "id": "zrell",
    "name": "Disciple Z'rell",
-   "role": "Absolute cult commander",
-   "from": 3,
+   "role": "Moonrise officer",
+   "from": 39,
    "facts": [
     [
-     3,
-     "Serves Ketheric Thorm at Moonrise Towers."
-    ],
-    [
-     3,
-     "Possesses authority over other followers of the Absolute."
-    ],
-    [
-     3,
-     "Can examine the protagonist's thoughts."
-    ],
-    [
-     3,
-     "Assigns an investigation concerning Balthazar."
-    ],
-    [
-     3,
-     "Can participate in the defense of Moonrise Towers."
+     39,
+     "She sends the party to find Balthazar."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "marcus",
-   "name": "Flaming Fist Marcus",
-   "role": "Cult infiltrator",
-   "from": 3,
+   "name": "Marcus",
+   "role": "Flaming Fist",
+   "from": 35,
    "facts": [
     [
-     3,
-     "Previously served with the Flaming Fist."
-    ],
-    [
-     3,
-     "Has become a follower of the Absolute."
-    ],
-    [
-     3,
-     "Attempts to abduct Isobel from Last Light Inn."
-    ],
-    [
-     3,
-     "Can receive assistance or opposition from the protagonist."
+     35,
+     "He attacks Last Light in an attempt to take Isobel."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": 35,
+   "rename": []
   },
   {
    "id": "thaniel",
    "name": "Thaniel",
-   "role": "Spirit of nature",
-   "from": 3,
+   "role": "Spirit of the land",
+   "from": 43,
    "facts": [
     [
-     3,
-     "Embodies the natural spirit of the Shadow-Cursed Lands."
+     43,
+     "Art tells Halsin about him."
     ],
     [
-     3,
-     "Has known Halsin since the druid's youth."
-    ],
-    [
-     3,
-     "Was displaced by the shadow curse."
-    ],
-    [
-     3,
-     "Has become separated from a counterpart named Oliver."
-    ],
-    [
-     3,
-     "Can be restored through Halsin's intervention."
+     44,
+     "Halsin retrieves him, and he is reunited with Oliver."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "oliver",
    "name": "Oliver",
-   "role": "Mysterious child",
-   "from": 3,
+   "role": "Child in the shadows",
+   "from": 44,
    "facts": [
     [
-     3,
-     "Resides within the Shadow-Cursed Lands."
-    ],
-    [
-     3,
-     "Possesses supernatural abilities connected to the shadows."
-    ],
-    [
-     3,
-     "Is a separated aspect of Thaniel."
-    ],
-    [
-     3,
-     "Can be persuaded to reunite with Thaniel."
+     44,
+     "He reunites with Thaniel after the party persuades him."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "yurgir",
    "name": "Yurgir",
-   "role": "Orthon",
-   "from": 3,
+   "role": "Orthonic devil",
+   "from": 46,
    "facts": [
     [
-     3,
-     "Resides within the Gauntlet of Shar."
-    ],
-    [
-     3,
-     "Is bound by an infernal agreement with Raphael."
-    ],
-    [
-     3,
-     "Cannot complete the contract while a particular surviving Justiciar remains alive."
-    ],
-    [
-     3,
-     "Can be released from his existing contractual obligation."
-    ],
-    [
-     4,
-     "Can participate in the confrontation against Raphael at the House of Hope."
+     46,
+     "The party defeats him in the gauntlet."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "gortash",
    "name": "Enver Gortash",
-   "role": "Chosen of Bane",
-   "from": 3,
+   "role": "Ketheric's ally",
+   "from": 50,
    "facts": [
     [
-     3,
-     "Collaborates with Ketheric Thorm and Orin."
+     50,
+     "He takes part in the ritual below Moonrise."
     ],
     [
-     3,
-     "Serves Bane as his Chosen."
+     54,
+     "He becomes archduke and proposes an alliance."
     ],
     [
-     3,
-     "Possesses one of the three Netherstones."
-    ],
-    [
-     3,
-     "Participated in the conspiracy that established the Absolute."
-    ],
-    [
-     3,
-     "Previously sold Karlach into service under Zariel."
-    ],
-    [
-     4,
-     "Uses the Steel Watch to consolidate political control over Baldur's Gate."
-    ],
-    [
-     4,
-     "Can propose an alliance against Orin."
-    ],
-    [
-     4,
-     "Dies before the final confrontation with the Netherbrain."
+     68,
+     "The party kills him and takes his Netherstone."
     ]
    ],
-   "main": true,
-   "dead": 4
+   "main": false,
+   "dead": 68,
+   "rename": []
   },
   {
    "id": "orin",
    "name": "Orin the Red",
-   "role": "Chosen of Bhaal",
-   "from": 3,
+   "role": "Ketheric's ally",
+   "from": 50,
    "facts": [
     [
-     3,
-     "Collaborates with Ketheric Thorm and Gortash."
+     50,
+     "She helps control the brain below Moonrise."
     ],
     [
-     3,
-     "Serves Bhaal as his Chosen."
+     56,
+     "She tells the party she has kidnapped one of their companions."
     ],
     [
-     3,
-     "Possesses one of the three Netherstones."
-    ],
-    [
-     4,
-     "Can assume the appearance of other people."
-    ],
-    [
-     4,
-     "Uses abducted individuals to manipulate the protagonist."
-    ],
-    [
-     4,
-     "Is descended from Sarevok Anchev."
-    ],
-    [
-     4,
-     "Operates from the Temple of Bhaal."
-    ],
-    [
-     4,
-     "Dies during the confrontation for her Netherstone."
+     70,
+     "The party kills her and takes her Netherstone."
     ]
    ],
-   "main": true,
-   "dead": 4
+   "main": false,
+   "dead": 70,
+   "rename": []
   },
   {
    "id": "absolute",
    "name": "The Absolute",
-   "role": "Mysterious divine presence",
-   "from": 2,
+   "role": "Cult's revered power",
+   "from": 21,
    "facts": [
     [
-     2,
-     "Is worshipped by a rapidly expanding religious cult."
+     21,
+     "Goblins in the sanctum serve a power they call the Absolute."
     ],
     [
-     2,
-     "Communicates with individuals carrying altered illithid parasites."
+     50,
+     "The party witnesses the cult's leaders controlling an elder brain."
     ],
     [
-     2,
-     "Influences the behavior of infected cult members."
+     77,
+     "The brain has broken free of its former masters' control."
     ],
     [
-     3,
-     "Is revealed to be an elder brain controlled through Netherstones."
-    ],
-    [
-     3,
-     "Is empowered by the Crown of Karsus."
-    ],
-    [
-     4,
-     "Has evolved into a more powerful Netherbrain."
-    ],
-    [
-     4,
-     "Has manipulated events to facilitate its own liberation."
-    ],
-    [
-     4,
-     "Can be destroyed or dominated during the final confrontation."
+     80,
+     "The party commands it to destroy itself."
     ]
    ],
-   "main": true,
-   "dead": null,
+   "main": false,
+   "dead": 80,
    "rename": [
     [
-     3,
-     "Elder Brain"
-    ],
-    [
-     4,
+     77,
      "Netherbrain"
     ]
    ]
@@ -1758,495 +1958,274 @@
    "id": "ravengard",
    "name": "Ulder Ravengard",
    "role": "Grand Duke",
-   "from": 3,
+   "from": 14,
    "facts": [
     [
-     3,
-     "Is the father of Wyll."
+     14,
+     "Florrick says he has been kidnapped from Waukeen's Rest."
     ],
     [
-     3,
-     "Holds a senior leadership position in Baldur's Gate."
+     54,
+     "He is under Gortash's control at the coronation."
     ],
     [
-     3,
-     "Has been captured by the Absolute's forces."
-    ],
-    [
-     3,
-     "Is implanted with an illithid parasite beneath Moonrise Towers."
-    ],
-    [
-     4,
-     "Can be manipulated into supporting Gortash's rise to power."
-    ],
-    [
-     4,
-     "Can be imprisoned within the Iron Throne."
-    ],
-    [
-     4,
-     "Can be rescued and reunited with Wyll."
+     65,
+     "The party frees him from the Iron Throne."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "florrick",
    "name": "Counsellor Florrick",
-   "role": "Political counsellor",
-   "from": 2,
+   "role": "Grand Duke's counsellor",
+   "from": 14,
    "facts": [
     [
-     2,
-     "Serves the leadership of Baldur's Gate."
+     14,
+     "The party frees her from the burning inn."
     ],
     [
-     2,
-     "Can be rescued from the burning buildings at Waukeen's Rest."
-    ],
-    [
-     2,
-     "Seeks assistance locating Duke Ravengard."
-    ],
-    [
-     3,
-     "Can be encountered at Last Light Inn."
-    ],
-    [
-     4,
-     "Can be imprisoned by Gortash's administration."
-    ],
-    [
-     4,
-     "Can support opposition to Gortash after being rescued."
+     55,
+     "The party helps her escape from Wyrm's Rock."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "orpheus",
    "name": "Prince Orpheus",
-   "role": "Githyanki prisoner",
-   "from": 4,
+   "role": "Prism captive",
+   "from": 52,
    "facts": [
     [
-     4,
-     "Is the son of Gith."
+     52,
+     "The party sees him imprisoned in the Astral Prism."
     ],
     [
-     4,
-     "Has been imprisoned within the Astral Prism."
-    ],
-    [
-     4,
-     "Possesses the ability to resist elder brain domination."
-    ],
-    [
-     4,
-     "Is being exploited by the Emperor to protect the infected party."
-    ],
-    [
-     4,
-     "Is regarded by Voss as the rightful githyanki leader."
-    ],
-    [
-     4,
-     "Can be freed using the Orphic Hammer."
-    ],
-    [
-     4,
-     "Can become central to the rebellion against Vlaakith."
+     78,
+     "The party frees him, and he transforms to use the Netherstones."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "cazador",
    "name": "Cazador Szarr",
-   "role": "Vampire lord",
-   "from": 4,
+   "role": "Astarion's former master",
+   "from": 16,
    "facts": [
     [
-     4,
-     "Controls a vampire household in Baldur's Gate."
+     16,
+     "Astarion says Cazador made him a spawn."
     ],
     [
-     4,
-     "Turned Astarion into a vampire spawn."
+     46,
+     "Raphael explains Cazador's plans for the ritual."
     ],
     [
-     4,
-     "Has exploited numerous spawn over an extended period."
-    ],
-    [
-     4,
-     "Has arranged an infernal ritual promising increased supernatural power."
-    ],
-    [
-     4,
-     "Intends to sacrifice thousands of vampire spawn."
-    ],
-    [
-     4,
-     "Requires Astarion as part of his ascension ritual."
-    ],
-    [
-     4,
-     "Can be confronted within the dungeon beneath his palace."
+     71,
+     "Astarion kills him and leaves the ritual unfinished."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": 71,
+   "rename": []
   },
   {
    "id": "viconia",
    "name": "Viconia DeVir",
-   "role": "Sharran mother superior",
-   "from": 4,
+   "role": "Sharran leader",
+   "from": 72,
    "facts": [
     [
-     4,
-     "Leads the Sharran congregation beneath the House of Grief."
-    ],
-    [
-     4,
-     "Supervised Shadowheart's upbringing within Shar's religion."
-    ],
-    [
-     4,
-     "Participated in separating Shadowheart from her original family."
-    ],
-    [
-     4,
-     "Maintains control over Shadowheart's imprisoned parents."
-    ],
-    [
-     4,
-     "Can demand that Shadowheart be surrendered to the congregation."
-    ],
-    [
-     4,
-     "Can be confronted during the resolution of Shadowheart's past."
+     72,
+     "Shadowheart confronts her in the cloister beneath the House of Grief."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "arnell",
    "name": "Arnell Hallowleaf",
-   "role": "Imprisoned Selûnite",
-   "from": 4,
+   "role": "Cloister prisoner",
+   "from": 72,
    "facts": [
     [
-     4,
-     "Is Shadowheart's biological father."
-    ],
-    [
-     4,
-     "Worships Selûne."
-    ],
-    [
-     4,
-     "Is married to Emmeline Hallowleaf."
-    ],
-    [
-     4,
-     "Has been imprisoned by the Sharran congregation."
-    ],
-    [
-     4,
-     "Can be rescued from the Chamber of Loss."
+     72,
+     "Shadowheart learns he is her father and frees him."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "emmeline",
    "name": "Emmeline Hallowleaf",
-   "role": "Imprisoned Selûnite",
-   "from": 4,
+   "role": "Cloister prisoner",
+   "from": 72,
    "facts": [
     [
-     4,
-     "Is Shadowheart's biological mother."
-    ],
-    [
-     4,
-     "Is married to Arnell Hallowleaf."
-    ],
-    [
-     4,
-     "Has suffered prolonged imprisonment by the Sharran congregation."
-    ],
-    [
-     4,
-     "Can be reunited with Shadowheart."
+     72,
+     "Shadowheart learns she is her mother and frees her."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "lorroakan",
    "name": "Lorroakan",
-   "role": "Wizard",
-   "from": 4,
+   "role": "Baldur's Gate wizard",
+   "from": 73,
    "facts": [
     [
-     4,
-     "Operates from Ramazith's Tower in Baldur's Gate."
-    ],
-    [
-     4,
-     "Has offered a reward for information concerning the Nightsong."
-    ],
-    [
-     4,
-     "Seeks to exploit Dame Aylin's immortality."
-    ],
-    [
-     4,
-     "Can employ Rolan as his apprentice."
-    ],
-    [
-     4,
-     "Can attempt to imprison Aylin using magic."
-    ],
-    [
-     4,
-     "Can be opposed by the party and Rolan."
+     73,
+     "He seeks Aylin's immortality and is defeated after the party brings her to confront him."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": 73,
+   "rename": []
   },
   {
    "id": "sarevok",
    "name": "Sarevok Anchev",
-   "role": "Murder Tribunal leader",
-   "from": 4,
+   "role": "Tribunal leader",
+   "from": 69,
    "facts": [
     [
-     4,
-     "Has a longstanding connection to Bhaal."
-    ],
-    [
-     4,
-     "Presides over the Murder Tribunal."
-    ],
-    [
-     4,
-     "Tests individuals seeking recognition as assassins of Bhaal."
-    ],
-    [
-     4,
-     "Is Orin's grandfather and biological father."
-    ],
-    [
-     4,
-     "Can provide access to the Temple of Bhaal."
-    ],
-    [
-     4,
-     "Can be confronted by the protagonist."
+     69,
+     "He presides over the Murder Tribunal, and the party defeats him."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": 69,
+   "rename": []
   },
   {
    "id": "nine-fingers",
    "name": "Nine-Fingers Keene",
    "role": "Guild leader",
-   "from": 4,
+   "from": 62,
    "facts": [
     [
-     4,
-     "Leads the Guild's criminal organization in Baldur's Gate."
+     62,
+     "She gives the party a lead on the Stone Lord."
     ],
     [
-     4,
-     "Opposes the Stone Lord's activities."
-    ],
-    [
-     4,
-     "Maintains a professional relationship with Jaheira."
-    ],
-    [
-     4,
-     "Faces a challenge to her authority from the Zhentarim."
-    ],
-    [
-     4,
-     "Can cooperate with the party against the Absolute."
+     63,
+     "The party defends her Guild against the Zhentarim takeover."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "roah",
    "name": "Roah Moonglow",
-   "role": "Zhentarim merchant",
-   "from": 2,
+   "role": "Trader",
+   "from": 21,
    "facts": [
     [
-     2,
-     "Operates as a merchant associated with the Zhentarim."
+     21,
+     "She trades inside the Shattered Sanctum."
     ],
     [
-     2,
-     "Conducts business at the goblin camp."
-    ],
-    [
-     3,
-     "Can continue trading at Moonrise Towers."
-    ],
-    [
-     4,
-     "Can cooperate with forces associated with the Stone Lord."
-    ],
-    [
-     4,
-     "Can attempt to replace Nine-Fingers as leader of the Guild."
+     63,
+     "Her faction attempts to take over the Guildhall."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "hope",
    "name": "Hope",
-   "role": "Infernal prisoner",
-   "from": 4,
+   "role": "Raphael's prisoner",
+   "from": 75,
    "facts": [
     [
-     4,
-     "Is imprisoned within Raphael's House of Hope."
-    ],
-    [
-     4,
-     "Has resisted Raphael's attempts to control her."
-    ],
-    [
-     4,
-     "Can guide the party through Raphael's residence."
-    ],
-    [
-     4,
-     "Can be freed using the Orphic Hammer."
-    ],
-    [
-     4,
-     "Can assist the party in opposing Raphael."
+     75,
+     "The party breaks her chains and helps her survive Raphael's return."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "ansur",
    "name": "Ansur",
-   "role": "Undead bronze dragon",
-   "from": 4,
+   "role": "Wyrmway dragon",
+   "from": 67,
    "facts": [
     [
-     4,
-     "Was a powerful protector associated with Baldur's Gate."
-    ],
-    [
-     4,
-     "Resides beneath Wyrm's Rock Fortress."
-    ],
-    [
-     4,
-     "Was a close companion of Balduran."
-    ],
-    [
-     4,
-     "Attempted to end Balduran's life after his transformation into a mind flayer."
-    ],
-    [
-     4,
-     "Was killed by Balduran in self-defense."
-    ],
-    [
-     4,
-     "Can awaken as an undead adversary during the party's investigation."
+     67,
+     "He recognizes the Emperor and reveals their shared history before the party defeats him."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "mystra",
    "name": "Mystra",
    "role": "Goddess of magic",
-   "from": 4,
+   "from": 17,
    "facts": [
     [
-     4,
-     "Governs the Weave through which much magical power operates."
+     17,
+     "Gale explains how his history with her led to his current condition."
     ],
     [
-     4,
-     "Previously maintained a close relationship with Gale."
+     32,
+     "She sends instructions through Elminster."
     ],
     [
-     4,
-     "Sent Elminster to deliver instructions concerning Gale's orb."
-    ],
-    [
-     4,
-     "Can offer Gale a means of removing his dangerous condition."
-    ],
-    [
-     4,
-     "Opposes Gale's ambitions concerning the Crown of Karsus."
+     74,
+     "Gale speaks with her at the tabernacle."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "shar",
    "name": "Shar",
    "role": "Goddess of darkness",
-   "from": 3,
+   "from": 18,
    "facts": [
     [
-     3,
-     "Is worshipped by Shadowheart."
+     18,
+     "Shadowheart reveals she worships Shar."
     ],
     [
-     3,
-     "Maintains a longstanding conflict with Selûne."
+     47,
+     "Her gauntlet leads to the imprisoned Dame Aylin."
     ],
     [
-     3,
-     "Offers Shadowheart the opportunity to become a Dark Justiciar."
-    ],
-    [
-     3,
-     "Demands the death of the Nightsong as part of Shadowheart's religious trial."
-    ],
-    [
-     4,
-     "Has manipulated Shadowheart through the suppression of her memories."
-    ],
-    [
-     4,
-     "Can confront Shadowheart during the encounter with her parents."
+     72,
+     "Shadowheart confronts the choice Shar demands of her at the cloister."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   }
  ],
  "links": [
@@ -2261,11 +2240,6 @@
    1
   ],
   [
-   "laezel",
-   "shadowheart",
-   1
-  ],
-  [
    "protagonist",
    "astarion",
    2
@@ -2276,660 +2250,369 @@
    2
   ],
   [
-   "protagonist",
-   "wyll",
-   2
-  ],
-  [
-   "protagonist",
-   "karlach",
-   2
-  ],
-  [
-   "protagonist",
-   "halsin",
-   2
-  ],
-  [
-   "protagonist",
-   "minthara",
-   2
-  ],
-  [
-   "protagonist",
-   "guardian",
-   2
-  ],
-  [
-   "protagonist",
-   "withers",
-   2
-  ],
-  [
-   "protagonist",
-   "raphael",
-   2
-  ],
-  [
-   "protagonist",
-   "zevlor",
-   2
-  ],
-  [
-   "protagonist",
-   "kagha",
-   2
-  ],
-  [
-   "protagonist",
-   "ethel",
-   2
-  ],
-  [
-   "protagonist",
-   "absolute",
-   2
-  ],
-  [
-   "wyll",
-   "karlach",
-   2
-  ],
-  [
-   "wyll",
-   "mizora",
-   2
-  ],
-  [
-   "karlach",
-   "mizora",
-   2
-  ],
-  [
-   "karlach",
-   "dammon",
-   2
-  ],
-  [
-   "gale",
-   "elminster",
-   2
-  ],
-  [
-   "laezel",
-   "voss",
-   2
-  ],
-  [
-   "laezel",
-   "vlaakith",
-   2
-  ],
-  [
-   "voss",
-   "vlaakith",
-   2
-  ],
-  [
-   "shadowheart",
-   "voss",
-   2
-  ],
-  [
-   "shadowheart",
-   "guardian",
-   2
-  ],
-  [
-   "halsin",
-   "kagha",
-   2
-  ],
-  [
-   "halsin",
-   "zevlor",
-   2
-  ],
-  [
-   "halsin",
-   "minthara",
-   2
-  ],
-  [
-   "halsin",
-   "ragzlin",
-   2
-  ],
-  [
-   "halsin",
-   "gut",
-   2
-  ],
-  [
-   "minthara",
-   "ragzlin",
-   2
-  ],
-  [
-   "minthara",
-   "gut",
-   2
-  ],
-  [
-   "minthara",
-   "absolute",
-   2
-  ],
-  [
-   "ragzlin",
-   "gut",
-   2
-  ],
-  [
-   "ragzlin",
-   "absolute",
-   2
-  ],
-  [
-   "gut",
-   "absolute",
-   2
-  ],
-  [
-   "nere",
-   "absolute",
-   2
-  ],
-  [
-   "zevlor",
-   "kagha",
-   2
-  ],
-  [
-   "zevlor",
    "rolan",
-   2
+   "cal",
+   5
   ],
   [
-   "zevlor",
-   "minthara",
-   2
+   "rolan",
+   "lia",
+   5
+  ],
+  [
+   "cal",
+   "lia",
+   5
   ],
   [
    "kagha",
    "arabella",
-   2
+   6
   ],
   [
-   "rolan",
-   "cal",
-   2
+   "wyll",
+   "karlach",
+   11
   ],
   [
-   "rolan",
-   "lia",
-   2
+   "mizora",
+   "wyll",
+   12
   ],
   [
-   "cal",
-   "lia",
-   2
+   "dammon",
+   "karlach",
+   13
   ],
   [
    "ethel",
    "mayrina",
-   2
-  ],
-  [
-   "protagonist",
-   "jaheira",
-   3
-  ],
-  [
-   "protagonist",
-   "ketheric",
-   3
-  ],
-  [
-   "protagonist",
-   "isobel",
-   3
-  ],
-  [
-   "protagonist",
-   "aylin",
-   3
-  ],
-  [
-   "protagonist",
-   "balthazar",
-   3
-  ],
-  [
-   "protagonist",
-   "gortash",
-   3
-  ],
-  [
-   "protagonist",
-   "orin",
-   3
-  ],
-  [
-   "jaheira",
-   "isobel",
-   3
-  ],
-  [
-   "jaheira",
-   "ketheric",
-   3
-  ],
-  [
-   "jaheira",
-   "marcus",
-   3
-  ],
-  [
-   "jaheira",
-   "absolute",
-   3
-  ],
-  [
-   "halsin",
-   "thaniel",
-   3
-  ],
-  [
-   "thaniel",
-   "oliver",
-   3
-  ],
-  [
-   "arabella",
-   "withers",
-   3
-  ],
-  [
-   "mol",
-   "raphael",
-   3
-  ],
-  [
-   "barcus",
-   "wulbren",
-   3
-  ],
-  [
-   "raphael",
-   "astarion",
-   3
-  ],
-  [
-   "raphael",
-   "yurgir",
-   3
-  ],
-  [
-   "astarion",
-   "yurgir",
-   3
-  ],
-  [
-   "ketheric",
-   "isobel",
-   3
-  ],
-  [
-   "ketheric",
-   "aylin",
-   3
-  ],
-  [
-   "ketheric",
-   "balthazar",
-   3
-  ],
-  [
-   "ketheric",
-   "zrell",
-   3
-  ],
-  [
-   "ketheric",
-   "gortash",
-   3
-  ],
-  [
-   "ketheric",
-   "orin",
-   3
-  ],
-  [
-   "ketheric",
-   "absolute",
-   3
-  ],
-  [
-   "ketheric",
-   "ravengard",
-   3
-  ],
-  [
-   "ketheric",
-   "minthara",
-   3
-  ],
-  [
-   "isobel",
-   "aylin",
-   3
-  ],
-  [
-   "isobel",
-   "marcus",
-   3
-  ],
-  [
-   "aylin",
-   "balthazar",
-   3
-  ],
-  [
-   "aylin",
-   "shadowheart",
-   3
-  ],
-  [
-   "aylin",
-   "shar",
-   3
-  ],
-  [
-   "shadowheart",
-   "shar",
-   3
-  ],
-  [
-   "ketheric",
-   "shar",
-   3
-  ],
-  [
-   "gortash",
-   "orin",
-   3
-  ],
-  [
-   "gortash",
-   "absolute",
-   3
-  ],
-  [
-   "orin",
-   "absolute",
-   3
-  ],
-  [
-   "gortash",
-   "karlach",
-   3
-  ],
-  [
-   "gortash",
-   "ravengard",
-   3
-  ],
-  [
-   "wyll",
-   "ravengard",
-   3
-  ],
-  [
-   "florrick",
-   "ravengard",
-   3
-  ],
-  [
-   "zrell",
-   "balthazar",
-   3
-  ],
-  [
-   "zrell",
-   "absolute",
-   3
-  ],
-  [
-   "zevlor",
-   "absolute",
-   3
-  ],
-  [
-   "minthara",
-   "zrell",
-   3
-  ],
-  [
-   "protagonist",
-   "orpheus",
-   4
-  ],
-  [
-   "protagonist",
-   "minsc",
-   4
-  ],
-  [
-   "protagonist",
-   "cazador",
-   4
-  ],
-  [
-   "guardian",
-   "orpheus",
-   4
-  ],
-  [
-   "guardian",
-   "absolute",
-   4
-  ],
-  [
-   "guardian",
-   "ansur",
-   4
-  ],
-  [
-   "voss",
-   "orpheus",
-   4
-  ],
-  [
-   "voss",
-   "raphael",
-   4
-  ],
-  [
-   "laezel",
-   "orpheus",
-   4
-  ],
-  [
-   "vlaakith",
-   "orpheus",
-   4
+   15
   ],
   [
    "astarion",
    "cazador",
-   4
-  ],
-  [
-   "shadowheart",
-   "viconia",
-   4
-  ],
-  [
-   "shadowheart",
-   "arnell",
-   4
-  ],
-  [
-   "shadowheart",
-   "emmeline",
-   4
-  ],
-  [
-   "viconia",
-   "arnell",
-   4
-  ],
-  [
-   "viconia",
-   "emmeline",
-   4
-  ],
-  [
-   "viconia",
-   "shar",
-   4
-  ],
-  [
-   "arnell",
-   "emmeline",
-   4
+   16
   ],
   [
    "gale",
    "mystra",
-   4
+   17
+  ],
+  [
+   "shadowheart",
+   "shar",
+   18
+  ],
+  [
+   "gut",
+   "absolute",
+   21
+  ],
+  [
+   "minthara",
+   "ragzlin",
+   23
+  ],
+  [
+   "halsin",
+   "protagonist",
+   24
+  ],
+  [
+   "guardian",
+   "protagonist",
+   25
+  ],
+  [
+   "barcus",
+   "wulbren",
+   28
+  ],
+  [
+   "laezel",
+   "voss",
+   29
+  ],
+  [
+   "voss",
+   "vlaakith",
+   31
   ],
   [
    "elminster",
-   "mystra",
-   4
+   "gale",
+   32
+  ],
+  [
+   "jaheira",
+   "isobel",
+   35
+  ],
+  [
+   "marcus",
+   "isobel",
+   35
+  ],
+  [
+   "zrell",
+   "ketheric",
+   39
+  ],
+  [
+   "balthazar",
+   "ketheric",
+   39
+  ],
+  [
+   "thaniel",
+   "halsin",
+   44
+  ],
+  [
+   "thaniel",
+   "oliver",
+   44
+  ],
+  [
+   "raphael",
+   "yurgir",
+   46
+  ],
+  [
+   "ketheric",
+   "aylin",
+   47
+  ],
+  [
+   "ketheric",
+   "gortash",
+   50
+  ],
+  [
+   "ketheric",
+   "orin",
+   50
+  ],
+  [
+   "gortash",
+   "absolute",
+   50
+  ],
+  [
+   "guardian",
+   "orpheus",
+   52
+  ],
+  [
+   "gortash",
+   "ravengard",
+   54
+  ],
+  [
+   "minsc",
+   "jaheira",
+   62
+  ],
+  [
+   "nine-fingers",
+   "minsc",
+   62
+  ],
+  [
+   "nine-fingers",
+   "roah",
+   63
+  ],
+  [
+   "guardian",
+   "ansur",
+   67
+  ],
+  [
+   "shadowheart",
+   "viconia",
+   72
+  ],
+  [
+   "lorroakan",
+   "aylin",
+   73
   ],
   [
    "raphael",
    "hope",
-   4
+   75
+  ],
+  [
+   "protagonist",
+   "orpheus",
+   81
+  ],
+  [
+   "protagonist",
+   "minsc",
+   81
+  ],
+  [
+   "protagonist",
+   "cazador",
+   81
+  ],
+  [
+   "guardian",
+   "absolute",
+   81
+  ],
+  [
+   "voss",
+   "orpheus",
+   81
+  ],
+  [
+   "voss",
+   "raphael",
+   81
+  ],
+  [
+   "laezel",
+   "orpheus",
+   81
+  ],
+  [
+   "vlaakith",
+   "orpheus",
+   81
+  ],
+  [
+   "shadowheart",
+   "arnell",
+   81
+  ],
+  [
+   "shadowheart",
+   "emmeline",
+   81
+  ],
+  [
+   "viconia",
+   "arnell",
+   81
+  ],
+  [
+   "viconia",
+   "emmeline",
+   81
+  ],
+  [
+   "viconia",
+   "shar",
+   81
+  ],
+  [
+   "arnell",
+   "emmeline",
+   81
+  ],
+  [
+   "elminster",
+   "mystra",
+   81
   ],
   [
    "raphael",
    "orpheus",
-   4
+   81
   ],
   [
    "orin",
    "sarevok",
-   4
-  ],
-  [
-   "jaheira",
-   "minsc",
-   4
+   81
   ],
   [
    "jaheira",
    "nine-fingers",
-   4
-  ],
-  [
-   "minsc",
-   "nine-fingers",
-   4
+   81
   ],
   [
    "minsc",
    "absolute",
-   4
+   81
   ],
   [
    "minsc",
    "roah",
-   4
-  ],
-  [
-   "roah",
-   "nine-fingers",
-   4
-  ],
-  [
-   "aylin",
-   "lorroakan",
-   4
+   81
   ],
   [
    "isobel",
    "lorroakan",
-   4
+   81
   ],
   [
    "rolan",
    "lorroakan",
-   4
+   81
   ],
   [
    "mol",
    "nine-fingers",
-   4
+   81
   ],
   [
    "mizora",
    "ravengard",
-   4
+   81
   ],
   [
    "gortash",
    "florrick",
-   4
+   81
   ],
   [
    "gortash",
    "wulbren",
-   4
+   81
   ]
  ],
  "couples": [
   [
    "isobel",
    "aylin",
-   3,
-   null
-  ],
-  [
-   "arnell",
-   "emmeline",
-   4,
+   51,
    null
   ]
  ],
  "kids": [
   [
-   "ketheric",
-   "isobel",
-   3
-  ],
-  [
    "ravengard",
    "wyll",
-   3
+   57
   ],
   [
    "arnell",
    "shadowheart",
-   4
+   72
   ],
   [
    "emmeline",
    "shadowheart",
-   4
-  ],
-  [
-   "sarevok",
-   "orin",
-   4
+   72
   ]
- ]
+ ],
+ "notes": {
+  "sources": [
+   "https://bg3.wiki/wiki/Act_1",
+   "https://bg3.wiki/wiki/Act_Two",
+   "https://bg3.wiki/wiki/Act_Three",
+   "https://bg3.wiki/wiki/Defeat_Ketheric_Thorm",
+   "https://bg3.wiki/wiki/Rolan",
+   "https://bg3.wiki/wiki/Disable_the_Steel_Watch",
+   "https://bg3.wiki/wiki/Help_Kith%27rak_Voss",
+   "https://bg3.wiki/wiki/Endings"
+  ],
+  "numbering": "Mission positions index completed checkpoints on the reference route in this file. Journal quests with major events in multiple acts use separate checkpoints. Travel, camp scenes and the epilogue have checkpoints where they reveal story information.",
+  "route": "Custom protagonist and a successful grove defence, with Minthara knocked out and recruited later. This route visits the Underdark and the crèche, protects Isobel, frees Aylin, rejects Gortash and Raphael’s deals, rescues the Iron Throne prisoners before disabling the Steel Watch, and frees Orpheus. It ends with Orpheus transforming, the Netherbrain destroyed, and Wyll accompanying Karlach to Avernus.",
+  "visibility": "Use the accumulated positions only for this reference route. For other playthroughs, milestones require actual quest or dialogue completion and compatible outcomes. Most side quests, alternate outcomes, romances and origin-exclusive branches are outside this route. Camp scenes depend on resting and party choices, and individual trigger timings were not verified in live play."
+ }
 }

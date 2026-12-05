@@ -6343,6 +6343,10 @@
     [
      9054,
      "Closes the gates while connected to the station and is lost with it."
+    ],
+    [
+     6033,
+     "Uses Michio Pa’s endorsement to ask the OPA factions for a joint operation."
     ]
    ],
    "main": true,
@@ -6419,6 +6423,10 @@
     [
      6049,
      "Identifies a connection between heavy ring traffic and ship disappearances."
+    ],
+    [
+     8026,
+     "Takes responsibility for restoring the resistance network after the losses in ring space."
     ]
    ],
    "main": true,
@@ -6461,6 +6469,10 @@
     [
      9055,
      "Is still alive when Marrel reaches Earth long after the gates close."
+    ],
+    [
+     9026,
+     "Connects his seizures to the experiments with the Adro diamond."
     ]
    ],
    "main": true,
@@ -6875,6 +6887,10 @@
     [
      8034,
      "Dies during the attack that destroys the Tempest."
+    ],
+    [
+     8034,
+     "Her attack succeeds in destroying the Tempest."
     ]
    ],
    "main": true,
@@ -7615,6 +7631,10 @@
     [
      8051,
      "Takes control of the research and asks Cara and Xan to participate voluntarily."
+    ],
+    [
+     9042,
+     "Prepares Amos to try to connect with the ring station."
     ]
    ],
    "main": true,
@@ -8605,6 +8625,10 @@
     [
      9054,
      "Leaves the station and returns to Sol with others from the crew."
+    ],
+    [
+     9012,
+     "Finds Tanaka waiting at the school on New Egypt."
     ]
    ],
    "main": false,
@@ -8877,6 +8901,432 @@
    ],
    "main": false,
    "dead": null
+  },
+  {
+   "id": "mcdowell",
+   "name": "Captain McDowell",
+   "role": "Canterbury captain",
+   "from": 1001,
+   "facts": [
+    [
+     1001,
+     "Commands Holden’s ship during the return from Saturn."
+    ],
+    [
+     1005,
+     "Dies aboard the Canterbury after the Knight leaves to investigate."
+    ]
+   ],
+   "main": false,
+   "dead": 1005,
+   "rename": []
+  },
+  {
+   "id": "yao",
+   "name": "Captain Yao",
+   "role": "Donnager captain",
+   "from": 1011,
+   "facts": [
+    [
+     1011,
+     "Receives the Canterbury survivors aboard a Martian battleship."
+    ],
+    [
+     1013,
+     "Faces a boarding attack on the Donnager."
+    ],
+    [
+     1015,
+     "Is lost when the Donnager is destroyed."
+    ]
+   ],
+   "main": false,
+   "dead": 1015,
+   "rename": []
+  },
+  {
+   "id": "kelly",
+   "name": "Lieutenant Kelly",
+   "role": "Martian marine",
+   "from": 1013,
+   "facts": [
+    [
+     1013,
+     "Helps the Canterbury survivors get through the boarded Donnager."
+    ],
+    [
+     1015,
+     "Dies during the escape aboard the Tachi."
+    ]
+   ],
+   "main": false,
+   "dead": 1015,
+   "rename": []
+  },
+  {
+   "id": "thorsson",
+   "name": "Captain Thorsson",
+   "role": "Martian military officer",
+   "from": 2004,
+   "facts": [
+    [
+     2004,
+     "Questions Bobbie after her unit is attacked."
+    ],
+    [
+     2008,
+     "Takes Bobbie to Earth for the diplomatic proceedings."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "soren",
+   "name": "Soren",
+   "role": "UN staff member",
+   "from": 2028,
+   "facts": [
+    [
+     2028,
+     "Writes a report that falsely implicates Bobbie."
+    ],
+    [
+     2028,
+     "Avasarala connects his actions to Nguyen."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "souther",
+   "name": "Admiral Souther",
+   "role": "UN naval officer",
+   "from": 2048,
+   "facts": [
+    [
+     2048,
+     "Attempts to take command from Nguyen."
+    ],
+    [
+     2048,
+     "His intervention splits the UN ships’ response."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "travin",
+   "name": "Travin",
+   "role": "Baltimore fixer",
+   "from": 3003,
+   "facts": [
+    [
+     3003,
+     "Is approached by a woman arranging a false identity."
+    ],
+    [
+     3003,
+     "Recognizes her and tries to leverage that information."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "reeve",
+   "name": "Officer Reeve",
+   "role": "RCE security officer",
+   "from": 4009,
+   "facts": [
+    [
+     4009,
+     "Keeps Elvi at the settlement after she reports explosives in the ruins."
+    ],
+    [
+     4015,
+     "His disappearance with the security party alarms Elvi."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "marwick",
+   "name": "Captain Marwick",
+   "role": "Edward Israel captain",
+   "from": 4017,
+   "facts": [
+    [
+     4017,
+     "Warns Havelock about the implications of the action being prepared."
+    ],
+    [
+     4029,
+     "Discusses whether the Rocinante’s threats are credible."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "lydia",
+   "name": "Lydia",
+   "role": "Woman who raised Amos",
+   "from": 5004,
+   "facts": [
+    [
+     5004,
+     "Her death brings Amos back to Earth."
+    ],
+    [
+     5010,
+     "She was married to Charles."
+    ]
+   ],
+   "main": false,
+   "dead": 5004,
+   "rename": []
+  },
+  {
+   "id": "charles",
+   "name": "Charles",
+   "role": "Lydia’s widower",
+   "from": 5010,
+   "facts": [
+    [
+     5010,
+     "Describes Lydia’s final years to Amos."
+    ],
+    [
+     5012,
+     "Amos arranges for Erich to help him keep his home."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "rona",
+   "name": "Rona",
+   "role": "Prison guard",
+   "from": 5024,
+   "facts": [
+    [
+     5024,
+     "Is among those trapped in the underground prison."
+    ],
+    [
+     5026,
+     "Takes part in the escape through the shafts."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "konecheck",
+   "name": "Konecheck",
+   "role": "Prison inmate",
+   "from": 5024,
+   "facts": [
+    [
+     5024,
+     "Is trapped with Amos and Clarissa after the impact."
+    ],
+    [
+     5026,
+     "Attacks Amos during the escape and is stopped with Clarissa’s help."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "babbage",
+   "name": "Lieutenant Babbage",
+   "role": "Barkeith officer",
+   "from": 5052,
+   "facts": [
+    [
+     5052,
+     "Serves under Sauveterre aboard the Barkeith."
+    ],
+    [
+     5052,
+     "Is aboard when the ship’s transit into Laconia turns catastrophic."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "oksana",
+   "name": "Oksana Busch",
+   "role": "Connaught crew member",
+   "from": 6001,
+   "facts": [
+    [
+     6001,
+     "Discusses Marco’s orders with Pa."
+    ],
+    [
+     6019,
+     "Shows Pa the broadcast from Ceres during the supply delivery to Iapetus."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "karal",
+   "name": "Karal",
+   "role": "Free Navy crew member",
+   "from": 6002,
+   "facts": [
+    [
+     6002,
+     "Tells Filip that Naomi is alive."
+    ],
+    [
+     6036,
+     "Talks to Filip on Callisto after he sees footage of Earth’s losses."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "nadia",
+   "name": "Nadia",
+   "role": "Pa’s spouse",
+   "from": 6015,
+   "facts": [
+    [
+     6015,
+     "Discusses Marco’s abandonment of Ceres with Pa."
+    ],
+    [
+     6048,
+     "Helps Pa during her recovery from burns."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "carmondy",
+   "name": "Captain Carmondy",
+   "role": "Free Navy ship captain",
+   "from": 6001,
+   "facts": [
+    [
+     6001,
+     "Leads the party securing the Hornblower."
+    ],
+    [
+     6015,
+     "Receives Pa’s ultimatum when she breaks with Marco."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "fisk",
+   "name": "Carrie Fisk",
+   "role": "Civilian political figure",
+   "from": 7024,
+   "facts": [
+    [
+     7024,
+     "Deals with Singh as Medina’s civilian administration takes shape."
+    ],
+    [
+     7030,
+     "Hears Singh’s plan to resume some trade through the gates."
+    ],
+    [
+     8009,
+     "Discusses a trade compact with Duarte."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "sagale",
+   "name": "Admiral Sagale",
+   "role": "Falcon mission commander",
+   "from": 8010,
+   "facts": [
+    [
+     8010,
+     "Tells Elvi about the plan to induce gate disappearances."
+    ],
+    [
+     8021,
+     "Receives warnings about further experiments after the Tecoma incident."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "muskrat",
+   "name": "Muskrat",
+   "role": "Teresa’s dog",
+   "from": 8049,
+   "facts": [
+    [
+     8049,
+     "Accompanies Teresa and Holden during the escape."
+    ],
+    [
+     9032,
+     "Plays with Teresa and Xan aboard the Rocinante."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "harshaan",
+   "name": "Harshaan Lee",
+   "role": "Falcon officer",
+   "from": 9030,
+   "facts": [
+    [
+     9030,
+     "Supports Elvi’s decision to work with the Rocinante."
+    ],
+    [
+     9042,
+     "The ship he serves on hosts the effort to link Amos to the station."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
   }
  ],
  "links": [
@@ -9709,6 +10159,126 @@
    "amos",
    "marrel",
    9055
+  ],
+  [
+   "mcdowell",
+   "holden",
+   1001
+  ],
+  [
+   "yao",
+   "holden",
+   1011
+  ],
+  [
+   "kelly",
+   "holden",
+   1013
+  ],
+  [
+   "thorsson",
+   "bobbie",
+   2004
+  ],
+  [
+   "soren",
+   "avasarala",
+   2028
+  ],
+  [
+   "souther",
+   "nguyen",
+   2048
+  ],
+  [
+   "travin",
+   "clarissa",
+   3003
+  ],
+  [
+   "reeve",
+   "elvi",
+   4009
+  ],
+  [
+   "marwick",
+   "havelock",
+   4017
+  ],
+  [
+   "lydia",
+   "amos",
+   5004
+  ],
+  [
+   "lydia",
+   "charles",
+   5010
+  ],
+  [
+   "charles",
+   "amos",
+   5010
+  ],
+  [
+   "charles",
+   "erich",
+   5012
+  ],
+  [
+   "rona",
+   "amos",
+   5024
+  ],
+  [
+   "konecheck",
+   "amos",
+   5024
+  ],
+  [
+   "babbage",
+   "sauveterre",
+   5052
+  ],
+  [
+   "oksana",
+   "pa",
+   6001
+  ],
+  [
+   "karal",
+   "filip",
+   6002
+  ],
+  [
+   "nadia",
+   "pa",
+   6015
+  ],
+  [
+   "carmondy",
+   "pa",
+   6001
+  ],
+  [
+   "fisk",
+   "singh",
+   7024
+  ],
+  [
+   "sagale",
+   "elvi",
+   8010
+  ],
+  [
+   "muskrat",
+   "teresa",
+   8049
+  ],
+  [
+   "harshaan",
+   "elvi",
+   9030
   ]
  ],
  "couples": [
@@ -9759,6 +10329,16 @@
    "rohi",
    9010,
    null
+  ],
+  [
+   "pa",
+   "oksana",
+   6001
+  ],
+  [
+   "pa",
+   "nadia",
+   6015
   ]
  ],
  "kids": [

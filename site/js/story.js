@@ -128,6 +128,9 @@ window.SB = (() => {
       return UNITS[typeOf(S)];
     }
     const min = S.unit === 'Minute';
+    if (typeOf(S) === 'game') { const u = (S.unit || 'Mission').toLowerCase();
+      return { label: 'Last ' + u + ' completed', placeholder: 'e.g. 3', upTo: true, partLabel: 'Game',
+        help: `Pick the game you are playing and the last ${u} you completed. The board shows everything up to the end of it, including the earlier games.` }; }
     return { label: min ? 'Minutes watched' : 'Chapter', placeholder: min ? 'e.g. 45' : 'e.g. 12', upTo: true, partLabel: S.partLabel || (min ? 'Film' : 'Book'),
       help: min ? 'Pick the film you are watching and how many minutes in you are. The board shows everything up to that point, including the earlier films.'
                 : 'Pick the book you are reading and the chapter you have finished. The board shows everything up to the end of that chapter, including the earlier books.' };
@@ -139,7 +142,7 @@ window.SB = (() => {
   }
   /* how a step's position reads in the chapter box: "Chapter 3", "S2E5", "Blade Runner 2049", "Goblet of Fire · Ch. 12" */
   function posLabel(S, ch) {
-    if (isSaga(S)) { const p = S.parts[Math.floor(ch / 1000) - 1]; return p ? p.short + (S.unit === 'Chapter' ? (ch % 1000 ? ' · Ch. ' + (ch % 1000) : ' · Prologue') : '') : ''; }
+    if (isSaga(S)) { const p = S.parts[Math.floor(ch / 1000) - 1]; return p ? p.short + (S.unit === 'Chapter' ? (ch % 1000 ? ' · Ch. ' + (ch % 1000) : ' · Prologue') : typeOf(S) === 'game' ? ' · ' + (S.unit || 'Mission') + ' ' + (ch % 1000) : '') : ''; }
     const ty = typeOf(S); return ty === 'series' ? fmtPos('series', ch) : ty === 'game' ? gameLabel(S, ch) : ty === 'book' ? 'Page ' + ch : 'Minute ' + ch;
   }
   /* "Mission 12", or "Mass Effect 2 · Mission 12" when one title covers several games (data.ranges = [[from, to, name]]) */

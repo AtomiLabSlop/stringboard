@@ -8876,6 +8876,10 @@
     [
      7161,
      "He kills Neturo in their final confrontation."
+    ],
+    [
+     3016,
+     "Tells Lift that the Skybreaker initiates are looking for a suspected Lightweaver."
     ]
    ],
    "from": 1001
@@ -8948,6 +8952,10 @@
     [
      7167,
      "He awakens with the other Heralds in a peaceful vision."
+    ],
+    [
+     5003,
+     "Assigns Lopen and Huio to the Akinah expedition."
     ]
    ],
    "from": 1002
@@ -9570,6 +9578,14 @@
     [
      7163,
      "She and the Sibling prepare to shield Urithiru from Retribution."
+    ],
+    [
+     7121,
+     "Uses what she learned about the visions to reconnect with the Sibling and attempt an escape."
+    ],
+    [
+     5002,
+     "Explains to Rysn why the Windrunners have been unable to approach Akinah safely."
     ]
    ],
    "from": 1026
@@ -9612,6 +9628,10 @@
     [
      7165,
      "He awakens on Scadrial."
+    ],
+    [
+     7164,
+     "Passes his Dawnshard to Sigzil and sends him into Shadesmar."
     ]
    ],
    "from": 1026,
@@ -9687,6 +9707,14 @@
     [
      6080,
      "She tells Vstim about the Sleepless and the danger surrounding the Dawnshard."
+    ],
+    [
+     5009,
+     "Receives a hovering chair made possible by Rushu’s use of aluminum."
+    ],
+    [
+     5019,
+     "Agrees to keep the Dawnshard secret and refrain from bonding a spren."
     ]
    ]
   },
@@ -9897,6 +9925,10 @@
     [
      6127,
      "She is reunited with the surviving listeners and her mother."
+    ],
+    [
+     7134,
+     "Uses the staged assault at Narak Prime to put the listeners’ agreement with Sigzil into effect."
     ]
    ]
   },
@@ -10117,6 +10149,10 @@
     [
      5018,
      "He swears his Third Ideal to protect Lopen."
+    ],
+    [
+     5018,
+     "Speaks his next Ideal to protect Lopen on the beach."
     ]
    ],
    "main": false,
@@ -10157,6 +10193,10 @@
     [
      3020,
      "She Heals refugees and sets out for Azir."
+    ],
+    [
+     3007,
+     "Uses the incident at the gate to draw out the man hunting a Radiant in the city."
     ]
    ]
   },
@@ -10183,6 +10223,10 @@
     [
      3013,
      "His reply by spanreed gives Lift authority to ask the scribes for help."
+    ],
+    [
+     3001,
+     "Is still in Azir when Lift leaves the palace and heads into Tashikk."
     ]
    ]
   },
@@ -10237,6 +10281,10 @@
     [
      7126,
      "He listens when Kaladin reaches him through music and a story."
+    ],
+    [
+     3009,
+     "Sends two initiates after the Radiant who has been in Yeddaw for some time."
     ]
    ],
    "main": true,
@@ -10273,6 +10321,10 @@
     [
      3020,
      "She realizes she Healed Mik and has bonded a spren."
+    ],
+    [
+     3020,
+     "Recognizes that Mik recovered because she Healed him."
     ]
    ],
    "main": true,
@@ -10295,6 +10347,10 @@
     [
      3018,
      "Lift sees that his body is made up of small creatures."
+    ],
+    [
+     3018,
+     "Reveals his nature to Lift after she finds the initiates."
     ]
    ],
    "main": false,
@@ -10397,6 +10453,10 @@
     [
      7132,
      "She chooses to accept Taravangian’s terms for Thaylenah."
+    ],
+    [
+     7132,
+     "Accepts Odium’s terms for Thaylenah after hearing his exchange with Jasnah."
     ]
    ],
    "main": false,
@@ -10523,6 +10583,10 @@
     [
      5015,
      "She jumps from the ship with Rysn to escape Nikli."
+    ],
+    [
+     5014,
+     "Explains why she wants Shards to defend the Horneater Peaks."
     ]
    ],
    "main": true,
@@ -10653,6 +10717,634 @@
    ],
    "main": true,
    "dead": null
+  },
+  {
+   "id": "sigzil",
+   "name": "Sigzil",
+   "role": "Bridge Four bridgeman",
+   "facts": [
+    [
+     2012,
+     "Helps Kaladin test his use of Stormlight in the chasms."
+    ],
+    [
+     4038,
+     "Reports on Bridge Four’s needs as the squires practice."
+    ],
+    [
+     7022,
+     "Takes command of the defense of the Shattered Plains."
+    ],
+    [
+     7090,
+     "Prepares a decoy stockpile to draw enemies away from Narak Prime."
+    ],
+    [
+     7164,
+     "Accepts a Dawnshard from Wit and is sent into Shadesmar."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 2012
+  },
+  {
+   "id": "skar",
+   "name": "Skar",
+   "role": "Bridge Four bridgeman",
+   "facts": [
+    [
+     1056,
+     "Practices fighting in formation in the chasms."
+    ],
+    [
+     4049,
+     "Helps Lyn draw Stormlight despite struggling to draw it himself."
+    ],
+    [
+     4136,
+     "Returns with Drehy and Gavinor after the rescue from Kholinar."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 1056
+  },
+  {
+   "id": "drehy",
+   "name": "Drehy",
+   "role": "Bridge Four bridgeman",
+   "facts": [
+    [
+     1056,
+     "Learns to fight in formation with Kaladin’s squad."
+    ],
+    [
+     4136,
+     "Returns alive with Skar and the child they rescued."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 1056
+  },
+  {
+   "id": "ialai",
+   "name": "Ialai Sadeas",
+   "role": "Alethi noblewoman",
+   "facts": [
+    [
+     2033,
+     "Discusses House Kholin’s duel strategy with Sadeas."
+    ],
+    [
+     4022,
+     "Suspects a member of House Kholin killed her husband."
+    ],
+    [
+     4027,
+     "Names Amaram as regent for her house."
+    ],
+    [
+     6007,
+     "Gives Shallan information about the Ghostbloods before dying in custody."
+    ]
+   ],
+   "main": false,
+   "dead": 6007,
+   "rename": [],
+   "from": 2033
+  },
+  {
+   "id": "rushu",
+   "name": "Rushu",
+   "role": "Ardent researcher",
+   "facts": [
+    [
+     5005,
+     "Demonstrates the limits of a proposed hovering chair to Rysn."
+    ],
+    [
+     5009,
+     "Uses Huio’s work with aluminum to make a chair hover."
+    ],
+    [
+     5015,
+     "Discovers a concealed chamber after finding decoys on the island."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 5005
+  },
+  {
+   "id": "gavinor",
+   "name": "Gavinor",
+   "role": "Alethi prince",
+   "facts": [
+    [
+     4090,
+     "Is reached by his father Elhokar during the fighting in Kholinar."
+    ],
+    [
+     4136,
+     "Is brought back to Kaladin by Skar and Drehy."
+    ],
+    [
+     6060,
+     "Speaks with Dalinar about the loss of his father."
+    ],
+    [
+     7035,
+     "Is caught in the collapse after following Dalinar and Navani."
+    ],
+    [
+     7154,
+     "Attacks Dalinar during the contest."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 4090
+  },
+  {
+   "id": "timbre",
+   "name": "Timbre",
+   "role": "Spren",
+   "facts": [
+    [
+     4098,
+     "Urges Venli to resist Odium."
+    ],
+    [
+     6059,
+     "Presses Venli to help people she had been willing to leave behind."
+    ],
+    [
+     6073,
+     "Hears Venli admit guilt as Venli explores her powers."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 4098
+  },
+  {
+   "id": "el",
+   "name": "El",
+   "role": "Fused",
+   "facts": [
+    [
+     6128,
+     "Confronts the returned Pursuer."
+    ],
+    [
+     7036,
+     "Destroys the gemstone once used to hold Jezrien and receives command from Odium."
+    ],
+    [
+     7117,
+     "Offers Venli’s people a deal during the campaign on the Plains."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 6128
+  },
+  {
+   "id": "ishar",
+   "name": "Ishar",
+   "role": "Herald",
+   "facts": [
+    [
+     6123,
+     "Attempts to take Dalinar’s bond before Szeth intervenes."
+    ],
+    [
+     7052,
+     "Keeps a portal open for refugees in a vision of their arrival from Ashyn."
+    ],
+    [
+     7148,
+     "Admits he was the voice Szeth heard."
+    ],
+    [
+     7158,
+     "Feels a change through his connection with Kaladin when Kaladin speaks his next Ideal."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 6123
+  },
+  {
+   "id": "moss",
+   "name": "Moss",
+   "role": "Shin opponent",
+   "facts": [
+    [
+     7080,
+     "Challenges Szeth to locate him among illusions of Shalash."
+    ],
+    [
+     7082,
+     "Uses real acolytes among the illusions."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 7080
+  },
+  {
+   "id": "tanavast",
+   "name": "Tanavast",
+   "role": "Vessel of Honor",
+   "facts": [
+    [
+     7116,
+     "In his memories, Dalinar sees him discover Roshar."
+    ],
+    [
+     7129,
+     "Creates the Stormfather and confronts the risk of fighting Odium directly."
+    ],
+    [
+     7131,
+     "Forges a pact with the people who become the Heralds."
+    ],
+    [
+     7140,
+     "Loses Honor’s power after his betrayal of Ba-Ado-Mishram."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 7116
+  },
+  {
+   "id": "cultivation",
+   "name": "Cultivation",
+   "role": "Rosharan deity",
+   "facts": [
+    [
+     4128,
+     "Takes Dalinar’s memories of Evi’s death for a time."
+    ],
+    [
+     7018,
+     "Points Dalinar toward Honor’s power."
+    ],
+    [
+     7037,
+     "Shows Taravangian other gods and worlds to argue for coexistence."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 4060
+  },
+  {
+   "id": "hauka",
+   "name": "Hauka",
+   "role": "Yeddaw guard",
+   "from": 3003,
+   "facts": [
+    [
+     3003,
+     "Tries to stop Lift after finding her concealed in a grain cart."
+    ],
+    [
+     3014,
+     "Her suspicions about the Stump's sphere exchanges surface in the archive search."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "mik",
+   "name": "Mik",
+   "role": "Orphanage child",
+   "from": 3010,
+   "facts": [
+    [
+     3010,
+     "Recovers from the condition that brought him to the orphanage."
+    ],
+    [
+     3020,
+     "The Stump recognizes that she Healed him."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "tiqqa",
+   "name": "Tiqqa",
+   "role": "Yeddaw child",
+   "from": 3008,
+   "facts": [
+    [
+     3008,
+     "Is caught stealing fruit in the market."
+    ],
+    [
+     3008,
+     "Lift tries to Heal her after Darkness strikes her."
+    ]
+   ],
+   "main": false,
+   "dead": 3008,
+   "rename": []
+  },
+  {
+   "id": "yalb",
+   "name": "Yalb",
+   "role": "Sailor",
+   "from": 1004,
+   "facts": [
+    [
+     1004,
+     "Takes Shallan to the Conclave in Kharbranth."
+    ],
+    [
+     2006,
+     "Serves on the Wind's Pleasure during Shallan's voyage."
+    ],
+    [
+     5000,
+     "Is alive after the sinking and boards the drifting First Dreams."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "smta",
+   "name": "Smta",
+   "role": "Ship captain",
+   "from": 5000,
+   "facts": [
+    [
+     5000,
+     "Commands the ship on which Yalb now sails."
+    ],
+    [
+     5000,
+     "Has the drifting First Dreams investigated."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "drlwan",
+   "name": "Drlwan",
+   "role": "Wandersail captain",
+   "from": 5004,
+   "facts": [
+    [
+     5004,
+     "Is unhappy with Rysn's presence on the quarterdeck."
+    ],
+    [
+     5006,
+     "Brings the ship to the nomads so the spoiled provisions can be traded."
+    ],
+    [
+     5020,
+     "Offers Rysn the helm for her next expedition."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "talik",
+   "name": "Talik",
+   "role": "Reshi trader",
+   "from": 2015,
+   "facts": [
+    [
+     2015,
+     "Deals with Rysn on a Reshi greatshell."
+    ],
+    [
+     5001,
+     "Suggests bringing Chiri-Chiri to Akinah."
+    ],
+    [
+     5003,
+     "Tells Lopen about the abilities the Reshi king has begun to show."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "chiri-chiri",
+   "name": "Chiri-Chiri",
+   "role": "Larkin",
+   "from": 2015,
+   "facts": [
+    [
+     2015,
+     "Is given to Rysn after her negotiations with the Reshi."
+    ],
+    [
+     5001,
+     "Is unwell, prompting Rysn to consider the Akinah voyage."
+    ],
+    [
+     5012,
+     "Takes flight and dives after the luckspren."
+    ],
+    [
+     5019,
+     "Reaches Rysn during the confrontation with the Sleepless."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "vstim",
+   "name": "Vstim",
+   "role": "Merchant mentor",
+   "from": 1033,
+   "facts": [
+    [
+     1033,
+     "Teaches Rysn how to approach bargaining in Shinovar."
+    ],
+    [
+     5006,
+     "Rysn uses what he taught her to deal with the loss of the grain."
+    ],
+    [
+     5017,
+     "His lessons inform the offer Rysn makes to the Sleepless."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "rua",
+   "name": "Rua",
+   "role": "Lopen's spren",
+   "from": 5011,
+   "facts": [
+    [
+     5011,
+     "Draws Lopen's attention to a large shape underwater."
+    ],
+    [
+     5020,
+     "Takes blade form after Lopen speaks his Third Ideal."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "nissiqqan",
+   "name": "Nissiqqan",
+   "role": "Immigration scribe",
+   "from": 3003,
+   "facts": [
+    [
+     3003,
+     "Reviews the grain carrier’s documents with Hauka."
+    ],
+    [
+     3003,
+     "Proposes a higher tariff to help pay for food for the refugees."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "rez",
+   "name": "Rez",
+   "role": "Yeddaw guard",
+   "from": 3003,
+   "facts": [
+    [
+     3003,
+     "Tries to catch Lift in the guardhouse."
+    ],
+    [
+     3003,
+     "Takes over immigration duty when Hauka steps away."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "ghenna",
+   "name": "Ghenna",
+   "role": "Yeddaw liaison scribe",
+   "from": 3014,
+   "facts": [
+    [
+     3014,
+     "Tells Lift about the reports arriving from places affected by the Everstorm."
+    ],
+    [
+     3015,
+     "Directs Lift to the room used by a woman who previously hired scribes to investigate."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "nightblood",
+   "name": "Szeth’s sword",
+   "role": "Sentient sword",
+   "from": 2102,
+   "facts": [
+    [
+     2102,
+     "Speaks into Szeth’s mind after Nale gives him the weapon."
+    ],
+    [
+     3015,
+     "Makes Lift feel ill when Szeth draws it partway."
+    ],
+    [
+     6125,
+     "Is used by Taravangian to kill Rayse."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "skybreaker-woman",
+   "name": "Skybreaker woman",
+   "role": "Skybreaker initiate",
+   "from": 3009,
+   "facts": [
+    [
+     3009,
+     "Is sent with the other initiate to find a Radiant in Yeddaw."
+    ],
+    [
+     3018,
+     "Lift finds her body while searching for the initiates."
+    ]
+   ],
+   "main": false,
+   "dead": 3018,
+   "rename": []
+  },
+  {
+   "id": "skybreaker-man",
+   "name": "Skybreaker man",
+   "role": "Skybreaker initiate",
+   "from": 3009,
+   "facts": [
+    [
+     3009,
+     "Receives orders from Darkness to search Yeddaw for a Radiant."
+    ],
+    [
+     3018,
+     "Lift identifies his body during a flash of lightning."
+    ]
+   ],
+   "main": false,
+   "dead": 3018,
+   "rename": []
   }
  ],
  "links": [
@@ -11085,6 +11777,156 @@
    "fen",
    "taravangian",
    7130
+  ],
+  [
+   "sigzil",
+   "kaladin",
+   2012
+  ],
+  [
+   "skar",
+   "kaladin",
+   1056
+  ],
+  [
+   "drehy",
+   "kaladin",
+   1056
+  ],
+  [
+   "ialai",
+   "sadeas",
+   2033
+  ],
+  [
+   "rushu",
+   "rysn",
+   5005
+  ],
+  [
+   "rushu",
+   "huio",
+   5007
+  ],
+  [
+   "gavinor",
+   "elhokar",
+   4090
+  ],
+  [
+   "gavinor",
+   "dalinar",
+   6060
+  ],
+  [
+   "timbre",
+   "venli",
+   4098
+  ],
+  [
+   "ishar",
+   "dalinar",
+   6123
+  ],
+  [
+   "moss",
+   "szeth",
+   7080
+  ],
+  [
+   "tanavast",
+   "cultivation",
+   7116
+  ],
+  [
+   "sigzil",
+   "wit",
+   7164
+  ],
+  [
+   "hauka",
+   "lift",
+   3003
+  ],
+  [
+   "mik",
+   "stump",
+   3010
+  ],
+  [
+   "tiqqa",
+   "lift",
+   3008
+  ],
+  [
+   "talik",
+   "rysn",
+   2015
+  ],
+  [
+   "chiri-chiri",
+   "rysn",
+   2015
+  ],
+  [
+   "vstim",
+   "rysn",
+   1033
+  ],
+  [
+   "smta",
+   "yalb",
+   5000
+  ],
+  [
+   "drlwan",
+   "rysn",
+   5004
+  ],
+  [
+   "rua",
+   "lopen",
+   5011
+  ],
+  [
+   "nissiqqan",
+   "hauka",
+   3003
+  ],
+  [
+   "rez",
+   "hauka",
+   3003
+  ],
+  [
+   "skybreaker-woman",
+   "nale",
+   3009
+  ],
+  [
+   "skybreaker-man",
+   "nale",
+   3009
+  ],
+  [
+   "ghenna",
+   "lift",
+   3014
+  ],
+  [
+   "nightblood",
+   "szeth",
+   2102
+  ],
+  [
+   "arclo",
+   "skybreaker-woman",
+   3018
+  ],
+  [
+   "arclo",
+   "skybreaker-man",
+   3018
   ]
  ],
  "kids": [
@@ -11127,6 +11969,11 @@
    "lin-davar",
    "helaran",
    2023
+  ],
+  [
+   "elhokar",
+   "gavinor",
+   4090
   ]
  ],
  "couples": [
@@ -11141,6 +11988,12 @@
    "adolin",
    2057,
    null
+  ],
+  [
+   "ialai",
+   "sadeas",
+   2033,
+   2103
   ]
  ]
 }

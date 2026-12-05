@@ -5,283 +5,240 @@
  "unit": "Chapter",
  "theme": {
   "colors": [
-   "#10191B",
-   "#344B43",
-   "#922D32",
-   "#C5A675"
+   "#161d20",
+   "#3c6154",
+   "#b35239",
+   "#c3c0ac"
   ],
   "motif": "spiral"
- },
- "notes": {
-  "scope": "Complete original main campaign, including the opening prologue and all Return and Initiation chapters. Night Springs, The Lake House and the alternative New Game Plus ending in The Final Draft are excluded.",
-  "ordering": "The chapters follow one valid interleaved progression through Saga's and Alan's campaigns. Return 7 briefly intersects with Initiation 9.",
-  "spoiler_safety": "Positions represent completed chapters. Because players can switch between protagonists, exact spoiler protection for other play orders requires individual chapter-completion tracking.",
-  "ambiguity": "Supernatural identities, apparent deaths, fictional counterparts and rewritten memories are distinguished from confirmed events. Warlin Door's suspected relationship to Saga is not recorded as confirmed parentage.",
-  "sources": [
-   "https://alanwake.fandom.com/wiki/Alan_Wake_2",
-   "https://www.powerpyx.com/alan-wake-2-all-collectible-locations-guide/",
-   "https://gamefaqs.gamespot.com/ps5/344537-alan-wake-ii/faqs/81253/introduction",
-   "https://en.wikipedia.org/wiki/Alan_Wake_2"
-  ]
  },
  "steps": [
   [
    1,
    "Return 0: The Cult",
-   "A disoriented naked man emerges from Cauldron Lake and wanders through the surrounding forest. He is captured and killed by a group wearing ceremonial deer masks.",
+   "A man emerges from Cauldron Lake and tries to escape through the woods. A masked group catches him and kills him.",
    [
     "Cauldron Lake",
     "Forest",
+    "Masked Group",
     "Ritual",
-    "Deer masks",
-    "Victim",
-    "Cult"
+    "Victim"
    ]
   ],
   [
    2,
    "Return 1: Invitation",
-   "FBI agents Saga Anderson and Alex Casey arrive in Bright Falls to investigate the latest in a series of ritualistic murders. Their examination identifies the victim as former FBI agent Robert Nightingale, whose corpse unexpectedly reanimates during the autopsy.",
+   "Saga Anderson and Alex Casey examine the body at Cauldron Lake and learn it belongs to former FBI agent Robert Nightingale. In the morgue, Nightingale rises and Sheriff Breaker vanishes.",
    [
-    "Saga Anderson",
-    "Alex Casey",
-    "Robert Nightingale",
-    "Bright Falls",
-    "Cult of the Tree",
-    "Manuscript",
+    "Saga",
+    "Casey",
+    "Nightingale",
+    "Morgue",
     "Tim Breaker"
    ]
   ],
   [
    3,
    "Return 2: The Heart",
-   "Saga follows mysterious manuscript pages that describe events surrounding the investigation and pursues Nightingale into an unnatural region of the forest. After defeating him, she discovers the long-missing novelist Alan Wake on the shore of Cauldron Lake.",
+   "Saga uses Nightingale's heart to open an Overlap at the lake and defeats him there. When she returns to the shore she finds Alan Wake.",
    [
+    "Saga",
     "Nightingale",
-    "Alan Wake",
-    "Cauldron Lake",
-    "Overlap",
     "Heart",
-    "Taken",
-    "Manuscript"
+    "Overlap",
+    "Alan"
    ]
   ],
   [
    4,
    "Initiation 1: Late Night",
-   "Alan finds himself appearing on a television talk show hosted by the mysterious Warlin Door. His attempts to leave the studio expose a repeating sequence of events, while a janitor named Ahti offers guidance.",
+   "Alan appears on Warlin Door's talk show and struggles to remember the manuscript they discuss. He leaves the studio using a lamp that can move light between locations.",
    [
-    "Alan Wake",
-    "Warlin Door",
-    "Ahti",
-    "Talk show",
-    "Writer's Room",
-    "Initiation",
-    "Sam Lake"
+    "Alan",
+    "Door",
+    "Talk Show",
+    "Angel Lamp",
+    "Dark Place"
    ]
   ],
   [
    5,
    "Initiation 2: Casey",
-   "Alan explores a distorted version of New York City shaped by his detective fiction. Following visions involving Alex Casey and a murderous cult, he discovers that altering his written narrative can change the environment around him.",
+   "Alan follows a case through the subway and encounters a version of Alex Casey drawn from his writing. By rewriting scenes he opens a path through the station and finds a murder site.",
    [
-    "Dark Place",
-    "Alex Casey",
-    "Cult of the Word",
+    "Alan",
+    "Casey",
     "Subway",
-    "Angel Lamp",
     "Plot Board",
-    "New York"
+    "Dark Place"
    ]
   ],
   [
    6,
    "Initiation 3: Haunting",
-   "Alan reaches an unsettling recreation of his former apartment and discovers recordings made by Alice. Her account describes frightening experiences involving someone resembling Alan, raising concerns about the consequences of his imprisonment.",
+   "A telephone call sends Alan to Parliament Tower. In the apartment he finds recordings made by Alice about what has been happening to her there.",
    [
+    "Alice",
+    "Alan",
     "Parliament Tower",
-    "Alice Wake",
-    "Alan Wake",
-    "Photographs",
-    "Apartment",
+    "Recordings",
     "Dark Place"
    ]
   ],
   [
    7,
    "Return 3: Local Girl",
-   "Saga investigates Watery after Alan explains the danger associated with Scratch and an object known as the Clicker. She discovers that local residents remember a different version of her life, then confronts two corrupted deputies and recovers the Clicker.",
+   "Saga visits Watery, where residents insist she used to live there, and follows the case through Coffee World. She confronts Mulligan and Thornton in an Overlap and retrieves the Clicker.",
    [
     "Watery",
     "Coffee World",
-    "Logan",
     "Clicker",
-    "Koskela brothers",
     "Mulligan",
-    "Thornton",
-    "Trailer park"
+    "Thornton"
    ]
   ],
   [
    8,
-   "Initiation 4: We Sing",
-   "Alan returns to Door's television studio and experiences an elaborate musical interpretation of his personal history. The performance connects his career, disappearance and continuing struggle to escape the Dark Place.",
+   "Return 4: No Chance",
+   "At the lodge, Alan fights off an attack as events around the manuscript turn against the investigators. Saga follows the Anderson family's trail toward Valhalla Nursing Home.",
    [
-    "Warlin Door",
-    "Old Gods of Asgard",
-    "Alan Wake",
-    "Musical",
-    "Talk show",
-    "Dark Place"
+    "Alan",
+    "Lodge",
+    "Saga",
+    "Manuscript",
+    "Valhalla"
    ]
   ],
   [
    9,
-   "Initiation 5: Room 665",
-   "Alan visits the Oceanview Hotel and meets a filmmaker named Thomas Zane, who claims to have collaborated with him. Another investigation involving fictional detective Casey supplies material Alan can use to advance his escape narrative.",
+   "Return 5: Old Gods",
+   "Saga investigates Tor's disappearance at Valhalla and uses an Old Gods of Asgard song to open another Overlap. She defeats Cynthia there and gets Tor out.",
    [
-    "Thomas Zane",
-    "Oceanview Hotel",
-    "Room 665",
-    "Alex Casey",
-    "Cult of the Word",
-    "Film"
+    "Saga",
+    "Tor",
+    "Cynthia",
+    "Valhalla",
+    "Anger's Remorse"
    ]
   ],
   [
    10,
-   "Return 4: No Chance",
-   "A supernatural attack disrupts Alan and Casey's stay at the Elderwood Palace Lodge. Saga returns with the Clicker, but agents from the Federal Bureau of Control intervene and take Alan and the Koskela brothers into custody.",
+   "Return 6: Scratch",
+   "Saga returns to the sheriff's station and learns that Agent Estevez has taken charge of the scene. Light drives back Scratch during a confrontation outside the station.",
    [
-    "Elderwood Palace Lodge",
-    "Alan Wake",
-    "Alex Casey",
-    "Kiran Estevez",
-    "FBC",
-    "Ilmo",
-    "Jaakko"
+    "Saga",
+    "Estevez",
+    "Scratch",
+    "Sheriff's Station",
+    "Light"
    ]
   ],
   [
    11,
-   "Return 5: Old Gods",
-   "Saga visits the Valhalla Nursing Home to question Tor and Odin Anderson about her altered family history. After rescuing Tor from the corrupted Cynthia Weaver, she learns that the Anderson brothers are her relatives and share her unusual intuitive abilities.",
+   "Initiation 4: We Sing",
+   "Door draws Alan into a musical account of his past. Alan follows the performance through the studio and returns to his search for a way out.",
    [
-    "Valhalla Nursing Home",
-    "Tor",
-    "Odin",
-    "Cynthia Weaver",
-    "Rose",
-    "Clicker",
-    "Family"
+    "Alan",
+    "Door",
+    "Musical",
+    "Studio",
+    "Dark Place"
    ]
   ],
   [
    12,
-   "Initiation 6: Return",
-   "Alan revisits Parliament Tower and examines additional recordings documenting Alice's encounters with a threatening presence. His investigation increasingly suggests that his repeated journeys through the Dark Place are affecting events beyond his immediate surroundings.",
+   "Initiation 5: Room 665",
+   "Alan reaches the Oceanview Hotel and meets Thomas Zane. He rewrites scenes in the hotel to reach another murder site.",
    [
-    "Alice Wake",
-    "Parliament Tower",
-    "Photographs",
-    "Haunting",
-    "Alan Wake",
-    "Return"
+    "Alan",
+    "Zane",
+    "Oceanview Hotel",
+    "Plot Board",
+    "Murder Site"
    ]
   ],
   [
    13,
-   "Return 6: Scratch",
-   "At the Bright Falls sheriff's station, the apparently rescued Alan becomes violent, kills Jaakko and attacks Saga. After repelling him with assistance from Estevez, Saga learns the actual purpose of the Cult of the Tree from Ilmo.",
+   "Initiation 6: Return",
+   "Back at Parliament Tower, Alan sees recordings and images showing how badly Alice was frightened by a figure resembling him. He believes she has died and rushes back to the Writer's Room.",
    [
-    "Scratch",
-    "Jaakko Koskela",
-    "Ilmo Koskela",
-    "Sheriff's station",
-    "Kiran Estevez",
-    "FBC",
-    "Cult of the Tree"
+    "Alice",
+    "Alan",
+    "Parliament Tower",
+    "Writer's Room",
+    "Photographs"
    ]
   ],
   [
    14,
    "Initiation 7: Masks",
-   "Alan encounters Door again and receives increasingly direct criticism of the rules governing his escape attempts. Ahti directs him toward photographs left for him, while further clues lead back to Thomas Zane.",
+   "Alan meets Door again and searches the studio basement for the photographs Alice left for him. Ahti directs him toward what he needs to find.",
    [
-    "Warlin Door",
+    "Alan",
+    "Door",
     "Ahti",
-    "Shoebox",
-    "Alice",
-    "Thomas Zane",
-    "Oceanview Hotel"
+    "Photographs",
+    "Studio"
    ]
   ],
   [
    15,
    "Initiation 8: Zane's Film",
-   "Alan searches a cinema showing material associated with Thomas Zane and reconstructs another fictional murder investigation. His confrontation with Zane exposes further uncertainty about their collaboration and the creation of his escape narrative.",
+   "Alan follows Zane's work into Poet's Cinema and changes the scenes there to reach the murder site. The screening gives him another view of the story being written around him.",
    [
+    "Alan",
+    "Zane",
     "Poet's Cinema",
-    "Thomas Zane",
-    "Yötön Yö",
-    "Alex Casey",
     "Film",
-    "Cult of the Word"
+    "Murder Site"
    ]
   ],
   [
    16,
    "Return 7: Summoning",
-   "Saga, Casey, Estevez and the Anderson brothers perform a ritual at Cauldron Lake intended to bring Alan back. The ritual's consequences reveal that the Darkness has been concealed within Alan, and it subsequently takes control of Casey and sends Saga into the Dark Place.",
+   "At Cauldron Lake, Saga and the Old Gods of Asgard use the Clicker and a performance to call Alan out. The Dark Presence leaves Alan and takes Casey, and Saga is pulled into the lake.",
    [
-    "Cauldron Lake",
-    "Summoning",
-    "Old Gods of Asgard",
+    "Saga",
+    "Alan",
+    "Casey",
     "Clicker",
-    "Scratch",
-    "Alex Casey",
-    "Dark Place"
+    "Old Gods"
    ]
   ],
   [
    17,
    "Initiation 9: Gone",
-   "Alan discovers material suggesting that Alice has taken her own life and returns to the Writer's Room in anger. After shooting the person he believes is Scratch, he realizes that he has killed an earlier version of himself and perpetuated his repeated nightmare.",
+   "Alan delivers Alice's photographs to Parliament Tower. In the Writer's Room, he realizes whose work he interrupted and how the different drafts have overlapped.",
    [
-    "Alice Wake",
-    "Writer's Room",
-    "Scratch",
-    "Alan Wake",
-    "Time loop",
-    "Manuscript"
+    "Alan",
+    "Alice",
+    "Photographs",
+    "Parliament Tower",
+    "Writer's Room"
    ]
   ],
   [
    18,
    "Return 8: Deerfest",
-   "Alan enters a distorted version of Bright Falls celebrating the publication of Return. He seeks access to the Writer's Room inside Valhalla Nursing Home so that he can change the disastrous ending of the manuscript.",
+   "Alan reaches a Bright Falls transformed into a celebration of the manuscript. He takes a copy and reaches the Writer's Room to work on a different ending.",
    [
+    "Alan",
     "Deerfest",
     "Bright Falls",
-    "Return",
-    "Valhalla Nursing Home",
-    "Writer's Room",
-    "Rose"
+    "Manuscript",
+    "Writer's Room"
    ]
   ],
   [
    19,
    "Return 9: Come Home",
-   "Saga escapes the psychological traps of the Dark Place and obtains objects that allow her to help Alan rewrite the ending. Together they free Casey from the Darkness, after which Saga shoots Alan with the Bullet of Light and attempts to contact Logan. Alice's final recording reveals that her apparent death was part of an effort to help Alan escape his repeating predicament.",
+   "Saga works through the Dark Place's version of her doubts and reaches Alan with the items needed for the ending. She frees Casey from the Dark Presence by using the rewritten ending and shoots Alan with the Bullet of Light.",
    [
     "Saga",
     "Alan",
-    "Alice",
-    "Logan",
-    "Bullet of Light",
+    "Casey",
     "Clicker",
-    "Writer's Room",
-    "Spiral"
+    "Bullet of Light"
    ]
   ]
  ],
@@ -289,268 +246,167 @@
   {
    "id": "saga",
    "name": "Saga Anderson",
-   "role": "FBI special agent",
+   "role": "FBI agent",
    "from": 2,
    "facts": [
     [
      2,
-     "Investigates ritualistic murders alongside Alex Casey."
-    ],
-    [
-     2,
-     "Has a daughter named Logan."
-    ],
-    [
-     2,
-     "Uses an internal mental space to organize evidence and profile suspects."
-    ],
-    [
-     3,
-     "Defeats the reanimated Robert Nightingale and discovers Alan Wake."
+     "Investigates Nightingale's murder with Casey."
     ],
     [
      7,
-     "Discovers that local residents remember Logan having drowned."
+     "Finds that locals remember a life she does not remember living."
     ],
     [
-     11,
-     "Learns that Tor Anderson is her grandfather and that she shares his supernatural abilities."
-    ],
-    [
-     16,
-     "Is forced into the Dark Place after the summoning ritual."
+     9,
+     "Rescues Tor and learns about her Anderson family ties."
     ],
     [
      19,
-     "Helps Alan write a new ending and attempts to contact Logan."
+     "Helps Alan put the revised ending into effect."
     ]
    ],
    "main": true,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "alan",
    "name": "Alan Wake",
-   "role": "Missing novelist",
+   "role": "Missing writer",
    "from": 3,
    "facts": [
     [
      3,
-     "Disappeared thirteen years before Saga's investigation."
-    ],
-    [
-     3,
-     "Is discovered on the shore of Cauldron Lake."
-    ],
-    [
-     4,
-     "Is experiencing repeated events inside a supernatural realm."
+     "Appears on the shore after Saga returns from the Overlap."
     ],
     [
      5,
-     "Can alter his surroundings by rewriting elements of his story."
-    ],
-    [
-     6,
-     "Is married to Alice Wake."
-    ],
-    [
-     13,
-     "Becomes a vessel for a hostile supernatural presence."
+     "Rewrites scenes to change the subway route."
     ],
     [
      17,
-     "Discovers that he has repeatedly mistaken an earlier version of himself for Scratch."
+     "Recognizes what happened in the Writer's Room."
     ],
     [
      19,
-     "Realizes that his predicament involves a spiral rather than an identical repeating cycle."
+     "Is struck by the Bullet of Light."
     ]
    ],
    "main": true,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "casey",
    "name": "Alex Casey",
-   "role": "FBI special agent",
+   "role": "FBI agent",
    "from": 2,
    "facts": [
     [
      2,
-     "Works alongside Saga Anderson as her FBI partner."
-    ],
-    [
-     2,
-     "Investigates ritualistic killings associated with Bright Falls."
-    ],
-    [
-     7,
-     "Previously investigated a New York cult connected to Alan Wake's fiction."
-    ],
-    [
-     10,
-     "Survives a supernatural attack at the Elderwood Palace Lodge."
+     "Works with Saga on the case at Cauldron Lake."
     ],
     [
      16,
-     "Participates in the ritual intended to retrieve Alan from the Dark Place."
-    ],
-    [
-     16,
-     "Becomes possessed by the Dark Presence."
+     "Is taken over by the Dark Presence."
     ],
     [
      19,
-     "Is freed from the supernatural possession."
+     "Is released during the revised ending."
     ]
    ],
    "main": true,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "nightingale",
    "name": "Robert Nightingale",
-   "role": "Former FBI agent",
+   "role": "Murder victim",
    "from": 2,
    "facts": [
     [
      2,
-     "Is identified as the victim discovered near Cauldron Lake."
+     "The FBI identifies him as the man killed in the opening ritual."
     ],
     [
      2,
-     "Previously worked for the FBI."
-    ],
-    [
-     2,
-     "Disappeared during the events surrounding Alan Wake in 2010."
-    ],
-    [
-     2,
-     "Reanimates during the examination of his corpse."
+     "His body reanimates at the sheriff's station."
     ],
     [
      3,
-     "Has become a hostile supernatural creature known as a Taken."
-    ],
-    [
-     3,
-     "Is defeated by Saga inside an Overlap."
+     "Saga defeats him in the Overlap."
     ]
    ],
-   "main": true,
-   "dead": 3
+   "main": false,
+   "dead": 2,
+   "rename": []
   },
   {
    "id": "alice",
    "name": "Alice Wake",
-   "role": "Photographer",
+   "role": "Alan's wife",
    "from": 6,
    "facts": [
     [
      6,
-     "Is Alan Wake's wife."
-    ],
-    [
-     6,
-     "Has recorded accounts of disturbing experiences in their apartment."
-    ],
-    [
-     6,
-     "Believes a threatening figure resembling Alan has been appearing around her."
-    ],
-    [
-     12,
-     "Documents her experiences through photographic and video material."
-    ],
-    [
-     17,
-     "Appears to have taken her own life according to material discovered by Alan."
-    ],
-    [
-     19,
-     "Reveals that her apparent death was deliberately staged."
-    ],
-    [
-     19,
-     "Has entered the Dark Place to assist Alan in escaping his predicament."
-    ]
-   ],
-   "main": true,
-   "dead": null
-  },
-  {
-   "id": "scratch",
-   "name": "Mr. Scratch",
-   "role": "Mysterious hostile double",
-   "from": 3,
-   "facts": [
-    [
-     3,
-     "Is described by Alan as a dangerous figure resembling him."
-    ],
-    [
-     7,
-     "Is accused by Alan of interfering with the Return manuscript."
-    ],
-    [
-     7,
-     "Seeks possession of the Clicker."
+     "Her recordings describe disturbances in the apartment."
     ],
     [
      13,
-     "Manifests through Alan's body and kills Jaakko Koskela."
-    ],
-    [
-     16,
-     "Is revealed to be a manifestation of the Dark Presence possessing Alan."
-    ],
-    [
-     16,
-     "Transfers from Alan into Alex Casey."
+     "Alan sees her account of the figure that has been visiting her."
     ],
     [
      19,
-     "Returns to Alan's body during the final confrontation."
+     "Her final message changes how Alan understands her disappearance."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "scratch",
+   "name": "Scratch",
+   "role": "Hostile presence",
+   "from": 10,
+   "facts": [
+    [
+     10,
+     "Attacks at the sheriff's station and retreats under intense light."
+    ],
+    [
+     16,
+     "Transfers from Alan to Casey at the lake."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "door",
    "name": "Warlin Door",
-   "role": "Mysterious television host",
+   "role": "Talk show host",
    "from": 4,
    "facts": [
     [
      4,
-     "Hosts a television program on which Alan repeatedly appears."
+     "Interviews Alan in the Dark Place."
     ],
     [
-     4,
-     "Appears to possess knowledge beyond Alan's immediate recollection."
-    ],
-    [
-     8,
-     "Orchestrates a musical presentation of Alan's personal history."
+     11,
+     "Leads Alan through a musical retelling."
     ],
     [
      14,
-     "Challenges Alan's understanding of the restrictions governing the Dark Place."
-    ],
-    [
-     14,
-     "Indicates that Alan has involved someone important to him in the story."
-    ],
-    [
-     19,
-     "Possesses knowledge of methods for traveling through the Dark Place."
+     "Warns Alan that his actions have drawn others into the story."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "ahti",
@@ -560,31 +416,16 @@
    "facts": [
     [
      4,
-     "Works as a janitor within the television studio encountered by Alan."
-    ],
-    [
-     4,
-     "Provides Alan with assistance navigating the building."
-    ],
-    [
-     7,
-     "Can be encountered in Watery."
-    ],
-    [
-     11,
-     "Has connections to the Valhalla Nursing Home."
+     "Speaks to Alan at the talk show studio."
     ],
     [
      14,
-     "Directs Alan toward photographs left inside a shoebox."
-    ],
-    [
-     18,
-     "Can appear within the distorted version of Bright Falls."
+     "Gives Alan directions in the studio."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "tim",
@@ -594,65 +435,35 @@
    "facts": [
     [
      2,
-     "Serves as the sheriff of Bright Falls."
-    ],
-    [
-     2,
-     "Assists the FBI agents during their initial investigation."
-    ],
-    [
-     2,
-     "Unexpectedly disappears during events at the sheriff's station."
+     "Vanishes from the morgue during the investigation."
     ],
     [
      5,
-     "Can be encountered by Alan within the Dark Place."
-    ],
-    [
-     5,
-     "Investigates unusual visions and a mysterious man connected to his disappearance."
-    ],
-    [
-     19,
-     "Provides Saga with information that helps her navigate the Dark Place."
+     "Alan can find him investigating the Dark Place."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "estevez",
    "name": "Kiran Estevez",
-   "role": "FBC field agent",
+   "role": "Federal agent",
    "from": 10,
    "facts": [
     [
      10,
-     "Leads a Federal Bureau of Control response to the supernatural events in Bright Falls."
-    ],
-    [
-     10,
-     "Takes Alan Wake and the Koskela brothers into custody."
-    ],
-    [
-     13,
-     "Uses specialized equipment against supernatural threats at the sheriff's station."
-    ],
-    [
-     13,
-     "Cooperates with Saga following Scratch's attack."
+     "Briefs Saga at the sheriff's station and helps fight Scratch."
     ],
     [
      16,
-     "Participates in the operation at Cauldron Lake."
-    ],
-    [
-     16,
-     "Helps Saga repel the Dark Presence during the summoning incident."
+     "Helps hold the shore during the summoning."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "logan",
@@ -662,31 +473,16 @@
    "facts": [
     [
      2,
-     "Is the daughter of Saga Anderson."
-    ],
-    [
-     2,
-     "Speaks with Saga by telephone during the journey to Cauldron Lake."
+     "Calls Saga while Saga is working the case."
     ],
     [
      7,
-     "Is described as having drowned in a version of reality remembered by Watery residents."
-    ],
-    [
-     7,
-     "Her alleged death contradicts Saga's own memories."
-    ],
-    [
-     19,
-     "Is the subject of Saga's attempt to correct the altered narrative."
-    ],
-    [
-     19,
-     "Does not provide an audible answer before the original ending cuts away."
+     "Saga hears a claim that Logan drowned and disputes it."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "david",
@@ -696,435 +492,209 @@
    "facts": [
     [
      7,
-     "Is married to Saga Anderson."
-    ],
-    [
-     7,
-     "Is Logan's father."
-    ],
-    [
-     7,
-     "Communicates with Saga by telephone."
-    ],
-    [
-     7,
-     "Expresses memories inconsistent with Saga's recollection of their daughter's circumstances."
+     "His conversation with Saga deepens her concern about what the story has done to Logan."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "rose",
    "name": "Rose Marigold",
-   "role": "Diner waitress",
+   "role": "Bright Falls waitress",
    "from": 2,
    "facts": [
     [
      2,
-     "Works at the Oh Deer Diner in Bright Falls."
+     "Speaks to the investigators at the Oh Deer Diner."
     ],
     [
-     2,
-     "Recognizes Saga despite Saga not remembering a previous meeting."
-    ],
-    [
-     2,
-     "Is an enthusiastic admirer of Alan Wake's writing."
-    ],
-    [
-     11,
-     "Also works at the Valhalla Nursing Home."
-    ],
-    [
-     11,
-     "Believes Alan has been sending her messages requesting assistance."
-    ],
-    [
-     11,
-     "Provides Saga with assistance during her search for Tor."
-    ],
-    [
-     18,
-     "Helps Alan reach the Writer's Room."
+     9,
+     "Lets Saga into Valhalla and gives her a manuscript page that helps her reach Tor."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "ilmo",
    "name": "Ilmo Koskela",
-   "role": "Watery entrepreneur",
+   "role": "Watery businessman",
    "from": 2,
    "facts": [
     [
      2,
-     "Appears in advertisements promoting businesses operated with his brother."
+     "Appears in a local commercial."
     ],
     [
      7,
-     "Operates businesses in Watery alongside Jaakko."
-    ],
-    [
-     7,
-     "Is associated with the Coffee World amusement park and a motorcycle workshop."
-    ],
-    [
-     10,
-     "Is revealed to be one of the leaders of the Cult of the Tree."
-    ],
-    [
-     10,
-     "Is taken into custody by the Federal Bureau of Control."
-    ],
-    [
-     13,
-     "Loses his brother during Scratch's attack."
-    ],
-    [
-     13,
-     "Explains that the cult was formed to protect the community from supernatural threats."
+     "Talks to Saga in Watery and directs her toward the trailer park."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "jaakko",
    "name": "Jaakko Koskela",
-   "role": "Watery entrepreneur",
+   "role": "Watery businessman",
    "from": 2,
    "facts": [
     [
      2,
-     "Appears alongside his brother Ilmo in local television advertisements."
-    ],
-    [
-     7,
-     "Helps operate several businesses in Watery."
-    ],
-    [
-     7,
-     "Works closely with Ilmo at their motorcycle workshop."
+     "Appears in a local commercial with his brother."
     ],
     [
      10,
-     "Is revealed to be involved in leading the Cult of the Tree."
-    ],
-    [
-     10,
-     "Is taken into custody alongside Ilmo."
-    ],
-    [
-     13,
-     "Is killed by the possessed Alan Wake."
+     "Scratch kills him during the confrontation at the sheriff's station."
     ]
    ],
-   "main": true,
-   "dead": 13
+   "main": false,
+   "dead": 10,
+   "rename": []
   },
   {
    "id": "mulligan",
-   "name": "Deputy Mulligan",
+   "name": "Mulligan",
    "role": "Sheriff's deputy",
    "from": 2,
    "facts": [
     [
      2,
-     "Works as a deputy in Bright Falls."
-    ],
-    [
-     2,
-     "Participates in the initial murder investigation."
+     "Is part of the local response to the Cauldron Lake investigation."
     ],
     [
      7,
-     "Is revealed to be associated with the Cult of the Tree."
-    ],
-    [
-     7,
-     "Has been corrupted by the Dark Presence."
-    ],
-    [
-     7,
-     "Confronts Saga alongside Thornton inside an Overlap."
-    ],
-    [
-     7,
-     "Is defeated by Saga."
+     "Attacks Saga with Thornton in the Overlap."
     ]
    ],
    "main": false,
-   "dead": 7
+   "dead": 7,
+   "rename": []
   },
   {
    "id": "thornton",
-   "name": "Deputy Thornton",
+   "name": "Thornton",
    "role": "Sheriff's deputy",
    "from": 2,
    "facts": [
     [
      2,
-     "Works alongside Deputy Mulligan in Bright Falls."
-    ],
-    [
-     2,
-     "Assists with the investigation near Cauldron Lake."
+     "Is part of the local response to the Cauldron Lake investigation."
     ],
     [
      7,
-     "Is revealed to have participated in the Cult of the Tree's activities."
-    ],
-    [
-     7,
-     "Has become corrupted by supernatural darkness."
-    ],
-    [
-     7,
-     "Confronts Saga alongside Mulligan."
-    ],
-    [
-     7,
-     "Is defeated during the confrontation."
+     "Fights Saga alongside Mulligan in the Overlap."
     ]
    ],
    "main": false,
-   "dead": 7
+   "dead": 7,
+   "rename": []
   },
   {
    "id": "tor",
    "name": "Tor Anderson",
-   "role": "Retired rock musician",
+   "role": "Old Gods musician",
    "from": 7,
    "facts": [
     [
-     7,
-     "Is an elderly musician encountered in Watery."
-    ],
-    [
-     7,
-     "Is the brother of Odin Anderson."
-    ],
-    [
-     7,
-     "Insists that he knows Saga despite her unfamiliarity with him."
-    ],
-    [
-     11,
-     "Is revealed to be Saga's maternal grandfather."
-    ],
-    [
-     11,
-     "Possesses supernatural abilities connected to perception and creativity."
-    ],
-    [
-     11,
-     "Is rescued by Saga after being manipulated by Cynthia Weaver."
+     9,
+     "Saga rescues him from the Valhalla Overlap and learns he is her grandfather."
     ],
     [
      16,
-     "Participates in the musical ritual intended to retrieve Alan from the Dark Place."
-    ],
-    [
-     19,
-     "Can be encountered within the Dark Place alongside Odin."
+     "Plays at Cauldron Lake to help summon Alan."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "odin",
    "name": "Odin Anderson",
-   "role": "Retired rock musician",
+   "role": "Old Gods musician",
    "from": 7,
    "facts": [
     [
-     7,
-     "Is Tor Anderson's brother."
-    ],
-    [
-     7,
-     "Was a member of the band Old Gods of Asgard."
-    ],
-    [
-     7,
-     "Appears familiar with Saga's identity and history."
-    ],
-    [
-     11,
-     "Is revealed to be Saga's great-uncle."
-    ],
-    [
-     11,
-     "Possesses supernatural perception that allows him to recognize changes to reality."
-    ],
-    [
-     11,
-     "Provides information about the Clicker's relationship to artistic creation."
+     9,
+     "Talks with Saga at Valhalla about her family and Tor."
     ],
     [
      16,
-     "Performs with Tor during the summoning ritual."
-    ],
-    [
-     19,
-     "Can be encountered with Tor inside the Dark Place."
+     "Performs with Tor at the lake."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "cynthia",
    "name": "Cynthia Weaver",
-   "role": "Nursing home resident",
-   "from": 11,
+   "role": "Valhalla resident",
+   "from": 9,
    "facts": [
     [
-     11,
-     "Lives at the Valhalla Nursing Home."
-    ],
-    [
-     11,
-     "Previously maintained protective sources of light against supernatural darkness."
-    ],
-    [
-     11,
-     "Had a longstanding emotional attachment to Thomas Zane."
-    ],
-    [
-     11,
-     "Has become vulnerable following the disappearance of her protective lamp."
-    ],
-    [
-     11,
-     "Is corrupted by the Dark Presence."
-    ],
-    [
-     11,
-     "Lures Tor Anderson into an Overlap."
-    ],
-    [
-     11,
-     "Is defeated by Saga during Tor's rescue."
+     9,
+     "Saga meets her at the nursing home and later faces her in the Overlap."
     ]
    ],
-   "main": true,
-   "dead": 11
+   "main": false,
+   "dead": 9,
+   "rename": []
   },
   {
    "id": "zane",
    "name": "Thomas Zane",
    "role": "Filmmaker",
-   "from": 9,
+   "from": 12,
    "facts": [
     [
-     9,
-     "Resides within the Oceanview Hotel in the Dark Place."
-    ],
-    [
-     9,
-     "Bears a striking physical resemblance to Alan Wake."
-    ],
-    [
-     9,
-     "Claims to have collaborated with Alan on a creative project."
-    ],
-    [
-     9,
-     "Presents himself as a Finnish filmmaker."
-    ],
-    [
-     11,
-     "Is connected to Cynthia Weaver's personal history."
+     12,
+     "Meets Alan in Room 665 and discusses their work."
     ],
     [
      15,
-     "Is associated with a film titled Yötön Yö."
-    ],
-    [
-     15,
-     "Is confronted by Alan over their collaboration and the manuscript."
-    ],
-    [
-     15,
-     "Remains an unreliable source of information concerning Alan's predicament."
+     "His film gives Alan a route through Poet's Cinema."
     ]
    ],
-   "main": true,
+   "main": false,
    "dead": null,
-   "rename": [
-    [
-     9,
-     "Thomas Seine"
-    ]
-   ]
+   "rename": []
   },
   {
    "id": "fictional-casey",
-   "name": "Detective Alex Casey",
-   "role": "Fictional homicide detective",
-   "from": 4,
+   "name": "Alex Casey",
+   "role": "Fictional detective",
+   "from": 5,
    "facts": [
     [
-     4,
-     "Is the central detective character in a series of novels written by Alan Wake."
-    ],
-    [
-     4,
-     "Is portrayed by an actor named Sam Lake in a film adaptation discussed on Door's show."
-    ],
-    [
      5,
-     "Appears within the Dark Place's recreation of New York City."
-    ],
-    [
-     5,
-     "Investigates ritualistic murders associated with the Cult of the Word."
-    ],
-    [
-     5,
-     "Resembles Saga's FBI partner Alex Casey."
-    ],
-    [
-     9,
-     "Appears in a fictional investigation involving the Oceanview Hotel."
-    ],
-    [
-     15,
-     "Is associated with Thomas Zane's film and another ritual murder narrative."
+     "Appears in the Dark Place investigation Alan follows through the subway."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "sam",
    "name": "Sam Lake",
-   "role": "Fictional film actor",
+   "role": "Actor",
    "from": 4,
    "facts": [
     [
      4,
-     "Appears as a guest on Warlin Door's television program."
-    ],
-    [
-     4,
-     "Portrays Alex Casey in an adaptation of Alan Wake's detective fiction."
-    ],
-    [
-     4,
-     "Physically resembles the detective portrayed in Alan's stories."
-    ],
-    [
-     8,
-     "Participates in the musical performance depicting Alan's history."
+     "Appears beside Alan on Door's show and is introduced as the actor playing Casey."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "ed",
@@ -1134,303 +704,174 @@
    "facts": [
     [
      2,
-     "Visits Bright Falls with Tammy Booker."
-    ],
-    [
-     2,
-     "Can be encountered near the town's diner."
-    ],
-    [
-     2,
-     "Is interested in creative work and writing."
-    ],
-    [
-     9,
-     "Has a counterpart appearing in the Dark Place's Oceanview Hotel narrative."
+     "Is interviewed about being in the woods around the time of the killing."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "tammy",
    "name": "Tammy Booker",
-   "role": "Writer's wife",
+   "role": "Writer",
    "from": 2,
    "facts": [
     [
      2,
-     "Is married to Ed Booker."
-    ],
-    [
-     2,
-     "Visits Bright Falls alongside her husband."
-    ],
-    [
-     2,
-     "Is interested in the disappearance of Alan Wake and the surrounding mystery."
-    ],
-    [
-     9,
-     "Has a counterpart associated with the fictional murder investigation at the Oceanview Hotel."
+     "Is interviewed with Ed about what they saw at Cauldron Lake."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "freya",
    "name": "Freya Anderson",
    "role": "Saga's mother",
-   "from": 11,
+   "from": 9,
    "facts": [
     [
-     11,
-     "Is the mother of Saga Anderson."
-    ],
-    [
-     11,
-     "Is the daughter of Tor Anderson."
-    ],
-    [
-     11,
-     "Separated herself from the Anderson family."
-    ],
-    [
-     11,
-     "Her departure explains Saga's unfamiliarity with her grandfather and great-uncle."
+     9,
+     "Saga learns more about her mother's connection to Tor and the Andersons."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "vladimir",
    "name": "Vladimir Blum",
-   "role": "Nursing home employee",
-   "from": 7,
+   "role": "Valhalla employee",
+   "from": 9,
    "facts": [
     [
-     7,
-     "Works at the Valhalla Nursing Home."
-    ],
-    [
-     7,
-     "Can be encountered near the Elderwood Palace Lodge."
-    ],
-    [
-     11,
-     "Is responsible for assisting residents of the nursing home."
-    ],
-    [
-     11,
-     "Provides information concerning the disturbances affecting the facility."
+     9,
+     "His computer provides access to parts of the Wellness Center."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "pat",
    "name": "Pat Maine",
-   "role": "Local radio presenter",
-   "from": 11,
+   "role": "Radio host",
+   "from": 9,
    "facts": [
     [
-     11,
-     "Is associated with local radio broadcasts in Bright Falls."
-    ],
-    [
-     11,
-     "Lives at the Valhalla Nursing Home."
-    ],
-    [
-     11,
-     "Displays confusion concerning people and events from the town's past."
-    ],
-    [
-     11,
-     "Continues presenting radio material connected to the local community."
+     9,
+     "Saga can find him among the Valhalla residents and hear his reports."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "norman",
-   "name": "Norman",
-   "role": "Nursing home resident",
-   "from": 11,
+   "name": "Norman MacDonald",
+   "role": "Local resident",
+   "from": 7,
    "facts": [
     [
-     11,
-     "Lives at the Valhalla Nursing Home."
-    ],
-    [
-     11,
-     "Spends time with another resident named Mandy-May."
-    ],
-    [
-     11,
-     "Provides information about daily life and recent disturbances at the facility."
+     9,
+     "Talks with Saga at Valhalla alongside Mandy-May."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "mandy-may",
    "name": "Mandy-May",
-   "role": "Nursing home resident",
-   "from": 11,
+   "role": "Valhalla resident",
+   "from": 9,
    "facts": [
     [
-     11,
-     "Lives at the Valhalla Nursing Home."
-    ],
-    [
-     11,
-     "Is acquainted with Norman and the other residents."
-    ],
-    [
-     11,
-     "Can speak to Saga during her investigation of the facility."
+     9,
+     "Speaks with Saga about what has been happening at the home."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "barry",
    "name": "Barry Wheeler",
-   "role": "Alan's literary agent",
-   "from": 11,
+   "role": "Alan's former agent",
+   "from": 13,
    "facts": [
     [
-     11,
-     "Previously worked as Alan Wake's literary agent."
-    ],
-    [
-     11,
-     "Maintained connections to Tor and Odin Anderson."
-    ],
-    [
-     11,
-     "Was involved in establishing the Valhalla Nursing Home for aging artists."
-    ],
-    [
-     11,
-     "Is not present at the nursing home during Saga's investigation."
+     13,
+     "Material in the apartment mentions him in connection with Alice and Alan."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "cult-of-tree",
-   "name": "The Cult of the Tree",
-   "role": "Masked local organization",
+   "name": "Cult of the Tree",
+   "role": "Masked group",
    "from": 1,
    "facts": [
     [
-     1,
-     "Its members wear ceremonial deer masks."
-    ],
-    [
-     1,
-     "Its members participate in killing a man near Cauldron Lake."
-    ],
-    [
      2,
-     "Is associated with a series of deaths investigated by the FBI."
-    ],
-    [
-     7,
-     "Maintains facilities and hidden supplies around Watery and Bright Falls."
+     "Investigators link the masked group to the ritual at the lake."
     ],
     [
      10,
-     "Is led by Ilmo and Jaakko Koskela."
-    ],
-    [
-     13,
-     "Was established to protect local communities from the Taken."
-    ],
-    [
-     13,
-     "Its apparent ritual murders were connected to efforts to destroy corrupted individuals."
+     "The investigation shows the group was trying to stop people returning from the lake as Taken."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "cult-of-word",
-   "name": "The Cult of the Word",
+   "name": "Cult of the Word",
    "role": "Dark Place cult",
    "from": 5,
    "facts": [
     [
      5,
-     "Appears in the detective narrative explored by Alan."
-    ],
-    [
-     5,
-     "Is associated with fictional ritualistic murders in New York City."
-    ],
-    [
-     5,
-     "Uses symbolism connected to writing and authorship."
-    ],
-    [
-     9,
-     "Its activities influence the fictional events inside the Oceanview Hotel."
-    ],
-    [
-     15,
-     "Is connected to the narrative reconstructed at the Poet's Cinema."
+     "Its activity is part of the case Alan reconstructs in the subway."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "dark-presence",
    "name": "The Dark Presence",
-   "role": "Supernatural hostile entity",
-   "from": 3,
+   "role": "Hostile force",
+   "from": 5,
    "facts": [
     [
-     3,
-     "Is associated with supernatural corruption around Cauldron Lake."
-    ],
-    [
-     3,
-     "Can transform affected individuals into Taken."
-    ],
-    [
      5,
-     "Influences the hostile manifestations encountered by Alan in the Dark Place."
-    ],
-    [
-     7,
-     "Seeks to exploit the reality-altering effects of creative works."
-    ],
-    [
-     13,
-     "Can manifest through Alan's body."
+     "Pursues Alan through the Dark Place."
     ],
     [
      16,
-     "Transfers its influence from Alan to Alex Casey."
+     "Possesses Casey when driven out of Alan."
     ],
     [
      19,
-     "Is drawn back into Alan before Saga uses the Bullet of Light."
+     "Is forced out of Casey before Saga fires at Alan."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   }
  ],
  "links": [
@@ -1441,7 +882,7 @@
   ],
   [
    "saga",
-   "nightingale",
+   "tim",
    2
   ],
   [
@@ -1451,8 +892,33 @@
   ],
   [
    "saga",
-   "tim",
-   2
+   "alan",
+   3
+  ],
+  [
+   "alan",
+   "door",
+   4
+  ],
+  [
+   "alan",
+   "sam",
+   4
+  ],
+  [
+   "alan",
+   "fictional-casey",
+   5
+  ],
+  [
+   "alan",
+   "alice",
+   6
+  ],
+  [
+   "saga",
+   "david",
+   7
   ],
   [
    "saga",
@@ -1460,414 +926,394 @@
    2
   ],
   [
-   "saga",
-   "mulligan",
-   2
-  ],
-  [
-   "saga",
-   "thornton",
-   2
-  ],
-  [
-   "saga",
-   "cult-of-tree",
-   2
-  ],
-  [
-   "casey",
-   "nightingale",
-   2
-  ],
-  [
-   "casey",
-   "tim",
-   2
-  ],
-  [
-   "casey",
-   "cult-of-tree",
-   2
-  ],
-  [
-   "nightingale",
-   "cult-of-tree",
-   2
-  ],
-  [
-   "tim",
-   "mulligan",
-   2
-  ],
-  [
-   "tim",
-   "thornton",
-   2
-  ],
-  [
-   "mulligan",
-   "thornton",
-   2
-  ],
-  [
    "ilmo",
    "jaakko",
+   7
+  ],
+  [
+   "mulligan",
+   "thornton",
    2
-  ],
-  [
-   "ed",
-   "tammy",
-   2
-  ],
-  [
-   "saga",
-   "alan",
-   3
-  ],
-  [
-   "alan",
-   "scratch",
-   3
-  ],
-  [
-   "alan",
-   "dark-presence",
-   3
-  ],
-  [
-   "saga",
-   "dark-presence",
-   3
-  ],
-  [
-   "nightingale",
-   "dark-presence",
-   3
-  ],
-  [
-   "saga",
-   "scratch",
-   3
-  ],
-  [
-   "alan",
-   "door",
-   4
-  ],
-  [
-   "alan",
-   "ahti",
-   4
-  ],
-  [
-   "alan",
-   "fictional-casey",
-   4
-  ],
-  [
-   "alan",
-   "sam",
-   4
-  ],
-  [
-   "door",
-   "sam",
-   4
-  ],
-  [
-   "sam",
-   "fictional-casey",
-   4
-  ],
-  [
-   "alan",
-   "tim",
-   5
-  ],
-  [
-   "alan",
-   "cult-of-word",
-   5
-  ],
-  [
-   "fictional-casey",
-   "cult-of-word",
-   5
-  ],
-  [
-   "fictional-casey",
-   "casey",
-   5
-  ],
-  [
-   "alan",
-   "alice",
-   6
-  ],
-  [
-   "alice",
-   "scratch",
-   6
-  ],
-  [
-   "saga",
-   "david",
-   7
-  ],
-  [
-   "david",
-   "logan",
-   7
-  ],
-  [
-   "saga",
-   "ilmo",
-   7
-  ],
-  [
-   "saga",
-   "jaakko",
-   7
   ],
   [
    "saga",
    "tor",
-   7
-  ],
-  [
-   "saga",
-   "odin",
-   7
-  ],
-  [
-   "saga",
-   "ahti",
-   7
-  ],
-  [
-   "saga",
-   "vladimir",
-   7
+   9
   ],
   [
    "tor",
    "odin",
    7
-  ],
-  [
-   "casey",
-   "alan",
-   7
-  ],
-  [
-   "casey",
-   "cult-of-word",
-   7
-  ],
-  [
-   "mulligan",
-   "cult-of-tree",
-   7
-  ],
-  [
-   "thornton",
-   "cult-of-tree",
-   7
-  ],
-  [
-   "mulligan",
-   "dark-presence",
-   7
-  ],
-  [
-   "thornton",
-   "dark-presence",
-   7
-  ],
-  [
-   "alan",
-   "tor",
-   8
-  ],
-  [
-   "alan",
-   "odin",
-   8
-  ],
-  [
-   "door",
-   "tor",
-   8
-  ],
-  [
-   "door",
-   "odin",
-   8
-  ],
-  [
-   "alan",
-   "zane",
-   9
-  ],
-  [
-   "zane",
-   "fictional-casey",
-   9
-  ],
-  [
-   "fictional-casey",
-   "ed",
-   9
-  ],
-  [
-   "fictional-casey",
-   "tammy",
-   9
-  ],
-  [
-   "saga",
-   "estevez",
-   10
-  ],
-  [
-   "casey",
-   "estevez",
-   10
-  ],
-  [
-   "alan",
-   "estevez",
-   10
-  ],
-  [
-   "estevez",
-   "ilmo",
-   10
-  ],
-  [
-   "estevez",
-   "jaakko",
-   10
-  ],
-  [
-   "estevez",
-   "cult-of-tree",
-   10
-  ],
-  [
-   "ilmo",
-   "cult-of-tree",
-   10
-  ],
-  [
-   "jaakko",
-   "cult-of-tree",
-   10
-  ],
-  [
-   "saga",
-   "cynthia",
-   11
   ],
   [
    "saga",
    "freya",
+   9
+  ],
+  [
+   "alan",
+   "zane",
+   12
+  ],
+  [
+   "saga",
+   "estevez",
+   10
+  ],
+  [
+   "casey",
+   "dark-presence",
+   16
+  ],
+  [
+   "saga",
+   "nightingale",
+   2
+  ],
+  [
+   "saga",
+   "mulligan",
+   2
+  ],
+  [
+   "saga",
+   "thornton",
+   2
+  ],
+  [
+   "saga",
+   "cult-of-tree",
+   2
+  ],
+  [
+   "casey",
+   "nightingale",
+   2
+  ],
+  [
+   "casey",
+   "tim",
+   2
+  ],
+  [
+   "casey",
+   "cult-of-tree",
+   2
+  ],
+  [
+   "nightingale",
+   "cult-of-tree",
+   2
+  ],
+  [
+   "tim",
+   "mulligan",
+   2
+  ],
+  [
+   "tim",
+   "thornton",
+   2
+  ],
+  [
+   "ed",
+   "tammy",
+   2
+  ],
+  [
+   "alan",
+   "scratch",
+   10
+  ],
+  [
+   "alan",
+   "dark-presence",
+   5
+  ],
+  [
+   "saga",
+   "dark-presence",
+   5
+  ],
+  [
+   "nightingale",
+   "dark-presence",
+   5
+  ],
+  [
+   "saga",
+   "scratch",
+   10
+  ],
+  [
+   "alan",
+   "ahti",
+   4
+  ],
+  [
+   "door",
+   "sam",
+   4
+  ],
+  [
+   "sam",
+   "fictional-casey",
+   5
+  ],
+  [
+   "alan",
+   "tim",
+   5
+  ],
+  [
+   "alan",
+   "cult-of-word",
+   5
+  ],
+  [
+   "fictional-casey",
+   "cult-of-word",
+   5
+  ],
+  [
+   "fictional-casey",
+   "casey",
+   5
+  ],
+  [
+   "alice",
+   "scratch",
+   10
+  ],
+  [
+   "david",
+   "logan",
+   10
+  ],
+  [
+   "saga",
+   "ilmo",
+   10
+  ],
+  [
+   "saga",
+   "jaakko",
+   10
+  ],
+  [
+   "saga",
+   "odin",
+   10
+  ],
+  [
+   "saga",
+   "ahti",
+   10
+  ],
+  [
+   "saga",
+   "vladimir",
+   10
+  ],
+  [
+   "casey",
+   "alan",
+   10
+  ],
+  [
+   "casey",
+   "cult-of-word",
+   10
+  ],
+  [
+   "mulligan",
+   "cult-of-tree",
+   10
+  ],
+  [
+   "thornton",
+   "cult-of-tree",
+   10
+  ],
+  [
+   "mulligan",
+   "dark-presence",
+   10
+  ],
+  [
+   "thornton",
+   "dark-presence",
+   10
+  ],
+  [
+   "alan",
+   "tor",
    11
+  ],
+  [
+   "alan",
+   "odin",
+   11
+  ],
+  [
+   "door",
+   "tor",
+   11
+  ],
+  [
+   "door",
+   "odin",
+   11
+  ],
+  [
+   "zane",
+   "fictional-casey",
+   12
+  ],
+  [
+   "fictional-casey",
+   "ed",
+   7
+  ],
+  [
+   "fictional-casey",
+   "tammy",
+   7
+  ],
+  [
+   "casey",
+   "estevez",
+   10
+  ],
+  [
+   "alan",
+   "estevez",
+   10
+  ],
+  [
+   "estevez",
+   "ilmo",
+   10
+  ],
+  [
+   "estevez",
+   "jaakko",
+   10
+  ],
+  [
+   "estevez",
+   "cult-of-tree",
+   10
+  ],
+  [
+   "ilmo",
+   "cult-of-tree",
+   8
+  ],
+  [
+   "jaakko",
+   "cult-of-tree",
+   8
+  ],
+  [
+   "saga",
+   "cynthia",
+   12
   ],
   [
    "saga",
    "pat",
-   11
+   12
   ],
   [
    "saga",
    "norman",
-   11
+   12
   ],
   [
    "saga",
    "mandy-may",
-   11
+   12
   ],
   [
    "tor",
    "freya",
-   11
+   12
   ],
   [
    "odin",
    "freya",
-   11
+   12
   ],
   [
    "freya",
    "logan",
-   11
+   12
   ],
   [
    "tor",
    "logan",
-   11
+   12
   ],
   [
    "tor",
    "cynthia",
-   11
+   12
   ],
   [
    "cynthia",
    "zane",
-   11
+   12
   ],
   [
    "cynthia",
    "dark-presence",
-   11
+   12
   ],
   [
    "rose",
    "tor",
-   11
+   12
   ],
   [
    "rose",
    "odin",
-   11
+   12
   ],
   [
    "rose",
    "alan",
-   11
+   12
   ],
   [
    "rose",
    "cynthia",
-   11
+   12
   ],
   [
    "rose",
    "vladimir",
-   11
+   12
   ],
   [
    "norman",
    "mandy-may",
-   11
+   12
   ],
   [
    "barry",
    "alan",
-   11
+   13
   ],
   [
    "barry",
    "tor",
-   11
+   13
   ],
   [
    "barry",
    "odin",
-   11
+   13
   ],
   [
    "scratch",
@@ -1925,11 +1371,6 @@
    16
   ],
   [
-   "casey",
-   "dark-presence",
-   16
-  ],
-  [
    "saga",
    "door",
    19
@@ -1956,18 +1397,6 @@
    "alice",
    6,
    null
-  ],
-  [
-   "saga",
-   "david",
-   7,
-   null
-  ],
-  [
-   "ed",
-   "tammy",
-   2,
-   null
   ]
  ],
  "kids": [
@@ -1977,19 +1406,25 @@
    2
   ],
   [
-   "david",
-   "logan",
-   7
+   "freya",
+   "saga",
+   9
   ],
   [
    "tor",
    "freya",
-   11
-  ],
-  [
-   "freya",
-   "saga",
-   11
+   9
   ]
- ]
+ ],
+ "notes": {
+  "sources": [
+   "https://www.dawnborn.com/game-transcripts/alan-wake-2-game-transcript-all-dialogues/",
+   "https://www.powerpyx.com/alan-wake-2-trophy-guide-roadmap/",
+   "https://www.gamespot.com/articles/how-long-is-alan-wake-2-mission-list-and-switching-realities-explained/1100-6518738/",
+   "https://gamefaqs.gamespot.com/ps5/344537-alan-wake-ii/faqs/81253/return-5-old-gods",
+   "https://gamefaqs.gamespot.com/pc/436977-alan-wake-ii-lake-house-expansion/faqs/81253/return-6-scratch",
+   "https://alanwake.fandom.com/wiki/Barry_Wheeler"
+  ],
+  "scope": "Original campaign. Positions count completed chapters in the route printed here, with Return 0 at position 1. Return 3–6 and Initiation 4–8 can be interleaved differently. A single completed-chapter count is safe only when the player follows this route; other routes require the actual completed chapter IDs. The Final Draft and expansions are outside this sequence."
+ }
 }

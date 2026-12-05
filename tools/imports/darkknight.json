@@ -6,283 +6,733 @@
  "parts": [
   {
    "n": "1. Batman Begins",
-   "short": "Batman Begins"
+   "short": "Begins"
   },
   {
    "n": "2. The Dark Knight",
-   "short": "The Dark Knight"
+   "short": "Dark Knight"
   },
   {
    "n": "3. The Dark Knight Rises",
-   "short": "The Dark Knight Rises"
+   "short": "Rises"
   }
  ],
  "theme": {
   "colors": [
-   "#15191F",
-   "#36434E",
-   "#927B55",
-   "#B8BBC0"
+   "#14191f",
+   "#3e4b58",
+   "#7a6962",
+   "#d2c3ad"
   ],
-  "motif": "bats"
- },
- "notes": {
-  "scope": "Original theatrical trilogy in release order.",
-  "ordering": "Film index × 1000 + estimated elapsed minute. Steps are labeled scene groups, not official chapter titles.",
-  "spoiler_safety": "Approximate conservative scene-group endpoints; not verified against timecoded playback. Facts and relationships are tied to the end of a scene group. Exact minute-level spoiler safety is not guaranteed.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Batman_Begins",
-   "https://en.wikipedia.org/wiki/The_Dark_Knight",
-   "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises",
-   "https://www.dcwatchlist.com/universes/dark-knight/"
-  ]
+  "motif": "shadow"
  },
  "steps": [
   [
-   1018,
-   "A childhood wound",
-   "Bruce Wayne recalls a frightening childhood accident and the loss of his parents. Years later, a mysterious mentor offers him a way to confront his fear.",
+   1007,
+   "The Well and the Prison",
+   "As a child Bruce falls into a well and develops a fear of bats. Years later, a man calling himself Ducard approaches him in a foreign prison.",
    [
     "Bruce",
+    "Rachel",
+    "Well",
+    "Bats",
+    "Ducard"
+   ]
+  ],
+  [
+   1014,
+   "The Wayne Family",
+   "Bruce reaches the mountain refuge where Ducard trains him. Memories of his parents take him back to the night they left an opera early.",
+   [
+    "Bruce",
+    "Ducard",
     "Thomas",
     "Martha",
+    "Opera"
+   ]
+  ],
+  [
+   1021,
+   "The Murder and the Choice",
+   "Joe Chill kills Bruce's parents, and Gordon comforts the boy. At the refuge, Ducard teaches the adult Bruce to use fear and concealment.",
+   [
+    "Joe Chill",
+    "Thomas",
+    "Martha",
+    "Gordon",
+    "Ducard"
+   ]
+  ],
+  [
+   1028,
+   "Chill's Hearing",
+   "Bruce returns for Chill's hearing and brings a gun. Someone else kills Chill outside court, and Rachel confronts Bruce over his intention to take revenge.",
+   [
+    "Bruce",
     "Chill",
+    "Rachel",
+    "Court",
+    "Falcone"
+   ]
+  ],
+  [
+   1035,
+   "Falcone and the League",
+   "Falcone shows Bruce how little his wealth means against organized crime. Bruce's training in the mountains leads to a final test by the League.",
+   [
+    "Falcone",
+    "Bruce",
     "Ducard",
+    "League",
+    "Mountains"
+   ]
+  ],
+  [
+   1042,
+   "Bruce Returns",
+   "Bruce refuses to execute a prisoner and the refuge burns. He saves Ducard and calls Alfred to take him home.",
+   [
+    "Bruce",
+    "Ducard",
+    "Alfred",
+    "League",
+    "Refuge"
+   ]
+  ],
+  [
+   1049,
+   "Gotham's Institutions",
+   "Bruce learns how the city's institutions protect Falcone. At Wayne Enterprises he begins looking for resources he can use outside the public eye.",
+   [
+    "Bruce",
+    "Rachel",
+    "Falcone",
+    "Wayne Enterprises",
     "Gotham"
    ]
   ],
   [
-   1045,
-   "The League and the past",
-   "Bruce remembers the collapse of his plan for revenge and his encounter with Gotham's criminal elite. He rejects the League's demand for unquestioning obedience and returns home.",
-   [
-    "Ducard",
-    "League",
-    "Falcone",
-    "Rachel",
-    "Alfred",
-    "Bruce"
-   ]
-  ],
-  [
-   1067,
-   "A symbol for Gotham",
-   "Bruce recruits help from his family's company and identifies an honest police officer. He begins confronting organized crime under a masked identity.",
+   1056,
+   "Applied Sciences",
+   "Lucius Fox introduces Bruce to equipment that the company has set aside. Bruce prepares a concealed base while Rachel continues investigating the city's criminals.",
    [
     "Fox",
-    "Gordon",
-    "Alfred",
-    "Batman",
-    "Falcone",
+    "Bruce",
+    "Rachel",
+    "Equipment",
     "Wayne Enterprises"
    ]
   ],
   [
-   1091,
-   "The fear investigation",
-   "Batman investigates a connection between Gotham's underworld and Arkham Asylum. Rachel's investigation places her in danger and Bruce seeks help countering the threat.",
+   1063,
+   "The Shipment",
+   "Bruce takes the equipment into the field and goes after Falcone's shipment. Gordon and Rachel receive evidence that gives them a way to act against Falcone.",
    [
-    "Crane",
-    "Rachel",
-    "Arkham",
+    "Bruce",
     "Falcone",
-    "Fox",
-    "Fear"
+    "Gordon",
+    "Rachel",
+    "Docks"
    ]
   ],
   [
-   1113,
-   "The birthday revelation",
-   "Bruce encounters his former mentor at Wayne Manor and learns the true nature of the League's leadership. Gotham faces a coordinated threat while Alfred helps Bruce recover.",
+   1070,
+   "A New Figure in Gotham",
+   "Falcone is found tied up and the city begins to hear about Batman. Bruce and Alfred deal with the practical effects of his new role.",
    [
-    "Ducard",
-    "Ras al Ghul",
-    "Wayne Manor",
+    "Batman",
+    "Falcone",
     "Alfred",
-    "League",
+    "Gordon",
     "Gotham"
    ]
   ],
   [
-   1135,
-   "Gotham survives",
-   "Batman and Gordon cooperate to stop the League's plan. Rachel recognizes the significance of Bruce's new identity, and Gordon warns Batman about a new criminal.",
+   1077,
+   "The Narrows",
+   "Rachel continues after Falcone's associates. Batman's investigation takes him into the Narrows, where Crane exposes him to a hallucinogen.",
    [
-    "Batman",
-    "Gordon",
     "Rachel",
-    "League",
-    "Joker",
-    "Wayne Tower"
+    "Crane",
+    "Batman",
+    "Narrows",
+    "Toxin"
    ]
   ],
   [
-   2020,
-   "A new criminal landscape",
-   "A masked robber emerges as Gotham's criminal organizations face increasing pressure. Batman, Gordon and district attorney Harvey Dent pursue different parts of the same campaign.",
+   1084,
+   "The Antidote",
+   "Alfred brings Bruce home, and Fox develops a way to counter Crane's chemical. Rachel goes to the asylum and finds something more than criminal confinement.",
+   [
+    "Bruce",
+    "Alfred",
+    "Fox",
+    "Rachel",
+    "Asylum"
+   ]
+  ],
+  [
+   1091,
+   "Arkham",
+   "Crane exposes Rachel to the toxin. Batman takes her out of the asylum and escapes the police before her condition becomes irreversible.",
+   [
+    "Crane",
+    "Rachel",
+    "Batman",
+    "Arkham",
+    "Toxin"
+   ]
+  ],
+  [
+   1098,
+   "The Escape",
+   "Batman gets Rachel to safety and arranges for Gordon to receive the antidote. The search for the source of the toxin leads back toward the city's infrastructure.",
+   [
+    "Batman",
+    "Rachel",
+    "Gordon",
+    "Antidote",
+    "Water"
+   ]
+  ],
+  [
+   1105,
+   "Wayne Manor's Guest",
+   "Ducard comes to Bruce's party and reveals who he really is. Bruce clears the guests from the house as the League moves against him.",
+   [
+    "Bruce",
+    "Ducard",
+    "League",
+    "Wayne Manor",
+    "Party"
+   ]
+  ],
+  [
+   1112,
+   "The Plan for Gotham",
+   "The League burns Wayne Manor and moves its equipment through Gotham. Alfred helps Bruce escape the wreckage so he can return to the city.",
+   [
+    "Alfred",
+    "Bruce",
+    "League",
+    "Manor",
+    "Gotham"
+   ]
+  ],
+  [
+   1119,
+   "The Narrows in Panic",
+   "The League uses the stolen emitter to spread fear through the Narrows. Batman pursues the train while Gordon takes the Tumbler to intercept it.",
+   [
+    "Batman",
+    "Gordon",
+    "Narrows",
+    "Train",
+    "Emitter"
+   ]
+  ],
+  [
+   1126,
+   "The Train",
+   "Gordon destroys the track as Batman confronts Ra's aboard the train. Batman gets clear before it crashes.",
+   [
+    "Batman",
+    "Gordon",
+    "Ra's al Ghul",
+    "Train",
+    "Track"
+   ]
+  ],
+  [
+   1133,
+   "The Signal",
+   "Bruce takes control of Wayne Enterprises after the crisis. Gordon signals Batman again and tells him about a new criminal who leaves a playing card.",
+   [
+    "Bruce",
+    "Fox",
+    "Gordon",
+    "Bat-Signal",
+    "Card"
+   ]
+  ],
+  [
+   2007,
+   "The Bank Robbery",
+   "Masked robbers steal from a mob bank and turn on one another. The final robber reveals his face as he leaves.",
    [
     "Joker",
-    "Dent",
-    "Gordon",
+    "Bank",
+    "Mob",
+    "Robbery",
+    "Masks"
+   ]
+  ],
+  [
+   2014,
+   "Batman, Gordon and Dent",
+   "Batman interferes with a drug deal and faces imitators. Gotham's new district attorney, Harvey Dent, starts working with Gordon against organized crime.",
+   [
     "Batman",
-    "Banks",
+    "Gordon",
+    "Dent",
+    "Scarecrow",
+    "Crime"
+   ]
+  ],
+  [
+   2021,
+   "A Common Target",
+   "Bruce backs Dent's work and meets him with Rachel. Batman and Gordon explore how to reach the mob's finances.",
+   [
+    "Bruce",
+    "Dent",
+    "Rachel",
+    "Gordon",
     "Mob"
    ]
   ],
   [
-   2045,
-   "The alliance",
-   "Dent and Gordon obtain evidence against the mob with Batman's help. The Joker offers the criminals a solution and begins undermining the city's confidence.",
+   2028,
+   "The Mob's Offer",
+   "The Joker approaches Gotham's mob leaders while Lau moves beyond their enemies' reach. Batman looks for a way to bring Lau back.",
+   [
+    "Joker",
+    "Lau",
+    "Mob",
+    "Hong Kong",
+    "Batman"
+   ]
+  ],
+  [
+   2035,
+   "The Capture",
+   "Batman takes Lau out of Hong Kong. With Lau back in Gotham, Dent gains a way to pursue the mob's members together.",
    [
     "Lau",
-    "Maroni",
+    "Batman",
     "Dent",
-    "Rachel",
+    "Hong Kong",
+    "Mob"
+   ]
+  ],
+  [
+   2042,
+   "The Joker's Ultimatum",
+   "The Joker attacks people connected to the city's crackdown and demands that Batman take off his mask. Bruce throws a fundraiser for Dent.",
+   [
     "Joker",
-    "Gordon"
+    "Dent",
+    "Bruce",
+    "Fundraiser",
+    "Ultimatum"
+   ]
+  ],
+  [
+   2049,
+   "The Fundraiser",
+   "The Joker crashes the event and threatens Rachel. Batman saves her, but the Joker keeps his campaign against the city going.",
+   [
+    "Joker",
+    "Rachel",
+    "Batman",
+    "Dent",
+    "Fundraiser"
+   ]
+  ],
+  [
+   2056,
+   "The Threat to the Mayor",
+   "The Joker targets the mayor at a public ceremony. Gordon is believed dead after the attack, and the police investigate the people left behind.",
+   [
+    "Joker",
+    "Gordon",
+    "Mayor",
+    "Police",
+    "Ceremony"
+   ]
+  ],
+  [
+   2063,
+   "The Choice to Come Forward",
+   "Bruce considers answering the Joker's demand. Dent publicly claims to be Batman and is taken into custody.",
+   [
+    "Bruce",
+    "Dent",
+    "Joker",
+    "Press Conference",
+    "Custody"
    ]
   ],
   [
    2070,
-   "The public challenge",
-   "The Joker escalates his campaign against Gotham's institutions. Dent offers himself as the apparent Batman, leading to a confrontation that ends with the Joker in police custody.",
+   "The Convoy",
+   "The police move Dent, and the Joker attacks the convoy. Batman intervenes while the police struggle to keep the route open.",
    [
     "Dent",
     "Joker",
+    "Batman",
+    "Convoy",
+    "Gotham"
+   ]
+  ],
+  [
+   2077,
+   "The Arrest",
+   "The convoy chase ends with the Joker in custody. Gordon reveals he survived and is placed in charge of the department.",
+   [
+    "Joker",
     "Gordon",
     "Batman",
-    "Rachel",
+    "Dent",
     "Police"
    ]
   ],
   [
-   2098,
-   "The terrible choice",
-   "Batman learns that Rachel and Dent are in danger and attempts a rescue. Rachel dies, Dent survives with devastating injuries, and the Joker escapes custody.",
+   2084,
+   "The Missing Prisoners",
+   "The Joker is in custody after the convoy attack. Gordon takes charge while the police try to account for Dent and Rachel.",
    [
-    "Rachel",
     "Dent",
-    "Batman",
-    "Joker",
+    "Rachel",
     "Gordon",
-    "Hospital"
+    "Joker",
+    "Custody"
    ]
   ],
   [
-   2125,
-   "Harvey's fall",
-   "The Joker encourages Dent to abandon his faith in justice. Gotham's citizens face a new moral test as Batman works to locate the Joker.",
+   2091,
+   "The Interrogation",
+   "Batman questions the Joker and learns where Dent and Rachel have been taken. Batman and the police race to separate addresses.",
    [
     "Dent",
-    "Two-Face",
+    "Rachel",
+    "Joker",
+    "Batman",
+    "Interrogation"
+   ]
+  ],
+  [
+   2098,
+   "The Rescue Fails",
+   "Batman reaches Dent rather than Rachel, who dies in the other explosion. The Joker escapes with Lau.",
+   [
+    "Joker",
+    "Lau",
+    "Rachel",
+    "Dent",
+    "Explosion"
+   ]
+  ],
+  [
+   2105,
+   "Dent in the Hospital",
+   "The Joker confronts Dent and encourages him to take revenge. Gotham tries to evacuate a hospital the Joker has threatened.",
+   [
+    "Joker",
+    "Dent",
+    "Hospital",
+    "Evacuation",
+    "Coin"
+   ]
+  ],
+  [
+   2112,
+   "The City Is Held",
+   "The Joker destroys the hospital and threatens people who try to leave Gotham. Dent pursues those he blames for Rachel's death.",
+   [
+    "Joker",
+    "Dent",
+    "Gotham",
+    "Hospital",
+    "Revenge"
+   ]
+  ],
+  [
+   2119,
+   "The Ferries",
+   "Two ferries discover they have been given control over one another's fate. Batman and Fox use a surveillance system to locate the Joker.",
+   [
+    "Ferries",
+    "Batman",
+    "Fox",
+    "Joker",
+    "Surveillance"
+   ]
+  ],
+  [
+   2126,
+   "The Hostages",
+   "Batman intervenes when police mistake hostages for armed men. The passengers on the ferries consider what the Joker is asking of them.",
+   [
+    "Batman",
+    "Hostages",
+    "Ferries",
+    "Joker",
+    "Police"
+   ]
+  ],
+  [
+   2133,
+   "The Joker's Defeat",
+   "Neither ferry destroys the other, and Batman leaves the Joker for the police. He learns that Dent is still pursuing his own revenge.",
+   [
+    "Batman",
     "Joker",
     "Ferries",
-    "Fox",
+    "Dent",
+    "Police"
+   ]
+  ],
+  [
+   2140,
+   "Dent's Fall",
+   "Dent threatens Gordon's family and falls during Batman's intervention. Batman takes the blame for Dent's crimes to preserve the prosecutions.",
+   [
+    "Dent",
+    "Gordon",
+    "Batman",
+    "Gordon Family",
+    "Fall"
+   ]
+  ],
+  [
+   3008,
+   "The Extraction",
+   "Bane takes a nuclear scientist from a plane. In Gotham, the city marks Harvey Dent's legacy while Bruce remains out of public view.",
+   [
+    "Bane",
+    "Pavel",
+    "Plane",
+    "Dent",
     "Gotham"
    ]
   ],
   [
-   2148,
-   "The city's lie",
-   "The Joker is captured, but Dent threatens Gordon's family in a final confrontation. Batman takes responsibility for Dent's crimes to preserve the public's faith in him.",
+   3016,
+   "A Theft at Wayne Manor",
+   "Selina steals Bruce's fingerprints during an event at Wayne Manor. Blake asks questions about children disappearing into the city's underground tunnels.",
    [
-    "Dent",
-    "Gordon",
-    "Batman",
-    "Joker",
-    "Family",
-    "Legacy"
+    "Selina",
+    "Bruce",
+    "Blake",
+    "Fingerprints",
+    "Manor"
    ]
   ],
   [
-   3025,
-   "Eight years later",
-   "Bruce lives in seclusion while Gotham celebrates a period of relative peace. A mysterious mercenary and a skilled thief emerge as new forces in the city.",
+   3024,
+   "The Sewers",
+   "Selina's dealings bring police to the sewers, where Gordon encounters Bane. Gordon escapes wounded, and Blake goes to Bruce for help.",
+   [
+    "Gordon",
+    "Bane",
+    "Blake",
+    "Selina",
+    "Sewers"
+   ]
+  ],
+  [
+   3032,
+   "Bruce Investigates",
+   "Bruce considers a return to the streets while Blake tells him what he has worked out. Lucius discusses the company's shelved energy project and shows Bruce new equipment.",
    [
     "Bruce",
-    "Bane",
-    "Selina",
-    "Gordon",
     "Blake",
-    "Dent Act"
+    "Fox",
+    "Reactor",
+    "Equipment"
    ]
   ],
   [
-   3055,
-   "Return of the vigilante",
-   "A financial attack damages Bruce's position and prompts his return as Batman. Alfred leaves after failing to persuade Bruce to abandon his self-destructive course.",
+   3040,
+   "The Exchange",
+   "Bane and his men attack the stock exchange. Bruce returns as Batman and pursues them through Gotham.",
    [
     "Bane",
-    "Selina",
-    "Alfred",
-    "Fox",
+    "Batman",
+    "Stock Exchange",
+    "Police",
+    "Motorcycle"
+   ]
+  ],
+  [
+   3048,
+   "Wayne Enterprises",
+   "Bruce learns that transactions made in his name have ruined him. He asks Miranda Tate to take responsibility for the energy project.",
+   [
+    "Bruce",
     "Miranda",
-    "Stock exchange"
+    "Fox",
+    "Wayne Enterprises",
+    "Reactor"
+   ]
+  ],
+  [
+   3056,
+   "The Cost of Returning",
+   "Alfred questions Bruce about what returning as Batman is costing him. Bruce has to decide who can keep the energy project out of his rivals' hands.",
+   [
+    "Alfred",
+    "Bruce",
+    "Miranda",
+    "Wayne Enterprises",
+    "Reactor"
+   ]
+  ],
+  [
+   3064,
+   "Alfred Leaves",
+   "Alfred tells Bruce the truth about Rachel's letter and leaves rather than watch him resume his old life. Bruce turns to Miranda.",
+   [
+    "Alfred",
+    "Bruce",
+    "Rachel",
+    "Letter",
+    "Miranda"
+   ]
+  ],
+  [
+   3072,
+   "Bane's Trap",
+   "Selina takes Batman into the sewers and leaves him trapped with Bane. Bane defeats him.",
+   [
+    "Selina",
+    "Batman",
+    "Bane",
+    "Sewers",
+    "Trap"
    ]
   ],
   [
    3080,
-   "Defeat underground",
-   "Selina brings Batman into contact with Bane, who defeats him and removes him from Gotham. Bruce awakens in a prison while Bane's organization moves against the city.",
+   "The Prison and the Reactor",
+   "Bruce wakes in a pit prison far from Gotham. In the city Bane goes after the reactor while the police enter the tunnels.",
+   [
+    "Bruce",
+    "Bane",
+    "Reactor",
+    "Prison",
+    "Tunnels"
+   ]
+  ],
+  [
+   3088,
+   "The City's Traps",
+   "Bane's men trap the police underground and begin cutting off Gotham's escape routes. Blake tries to find a way to respond.",
    [
     "Bane",
-    "Bruce",
-    "Selina",
-    "Prison",
-    "Fox",
+    "Police",
+    "Blake",
+    "Tunnels",
     "Gotham"
    ]
   ],
   [
-   3108,
-   "Gotham under siege",
-   "Bane isolates Gotham and exposes the truth behind Harvey Dent's public reputation. Inside the prison, Bruce learns of a child who once escaped and begins recovering his resolve.",
+   3096,
+   "The Dent Lie",
+   "Bane reads Gordon's account of what Harvey Dent did. Prisoners are released and Bane's supporters take control of more of Gotham.",
    [
     "Bane",
     "Gordon",
-    "Blake",
-    "Prison",
     "Dent",
-    "Reactor"
+    "Blackgate",
+    "Gotham"
    ]
   ],
   [
-   3135,
-   "The return",
-   "Bruce escapes the prison and returns to Gotham. Batman reunites with his allies, who prepare to challenge Bane and save the city.",
+   3104,
+   "The Child in the Pit",
+   "Bruce hears how a child escaped the prison and struggles to climb out himself. In Gotham, the occupation establishes its own courts.",
    [
-    "Batman",
-    "Selina",
+    "Bruce",
+    "Prison",
+    "Climb",
+    "Child",
+    "Occupation"
+   ]
+  ],
+  [
+   3112,
+   "Out of the Pit",
+   "Bruce changes how he approaches the climb and escapes without the rope. In Gotham, Gordon and Blake continue preparing to resist.",
+   [
+    "Bruce",
+    "Climb",
     "Gordon",
     "Blake",
-    "Fox",
-    "Resistance"
+    "Gotham"
    ]
   ],
   [
-   3155,
-   "The final sacrifice",
-   "Miranda reveals her true identity and connection to Bane. Batman and his allies prevent the destruction of Gotham, apparently at the cost of his life.",
+   3120,
+   "Searching for the Bomb",
+   "Gordon's group tries to identify which truck holds the bomb. The occupation makes communication with the trapped police dangerous.",
    [
-    "Talia",
+    "Gordon",
+    "Police",
+    "Truck",
+    "Bomb",
+    "Occupation"
+   ]
+  ],
+  [
+   3128,
+   "Back in Gotham",
+   "Bruce asks Selina to help him get to Fox. He rejoins the effort to free the trapped police and find the bomb.",
+   [
+    "Bruce",
+    "Selina",
+    "Fox",
+    "Police",
+    "Bomb"
+   ]
+  ],
+  [
+   3136,
+   "The Battle for Gotham",
+   "The police advance on Bane's men. Batman confronts Bane again while others pursue the vehicle carrying the reactor core.",
+   [
+    "Batman",
+    "Bane",
+    "Police",
+    "Bomb",
+    "Streets"
+   ]
+  ],
+  [
+   3144,
+   "Miranda's Identity",
+   "Miranda reveals her father and her role in Bane's plan. Selina intervenes against Bane, and Batman follows the bomb through the city.",
+   [
+    "Miranda",
     "Bane",
     "Selina",
     "Batman",
-    "Gordon",
-    "Reactor"
+    "Bomb"
    ]
   ],
   [
-   3163,
-   "A different future",
-   "Gotham commemorates Batman while Bruce's friends discover signs that his sacrifice may not have been fatal. Blake receives a clue leading him to Bruce's former sanctuary.",
+   3152,
+   "The Flight",
+   "The attempt to return the bomb to the reactor fails. Batman takes it out over the bay before it explodes.",
+   [
+    "Batman",
+    "Bomb",
+    "Bat",
+    "Gordon",
+    "Bay"
+   ]
+  ],
+  [
+   3160,
+   "A New Beginning",
+   "Gotham honors Batman and Bruce's estate is settled. Alfred sees Bruce and Selina in Florence, while Blake discovers the cave.",
    [
     "Alfred",
     "Bruce",
     "Selina",
     "Blake",
-    "Batcave",
-    "Gotham"
+    "Cave"
    ]
   ]
  ],
@@ -290,219 +740,142 @@
   {
    "id": "bruce",
    "name": "Bruce Wayne",
-   "role": "Wayne family heir",
+   "role": "Wayne heir",
+   "from": 1002,
    "facts": [
     [
-     1018,
-     "Lost his parents as a child."
+     1021,
+     "Loses his parents to Joe Chill."
     ],
     [
-     1045,
-     "Rejects the League's methods."
+     1063,
+     "Moves against Falcone's shipment in disguise."
     ],
     [
-     1067,
-     "Adopts a masked vigilante identity."
-    ],
-    [
-     1113,
-     "Discovers his mentor's deception."
-    ],
-    [
-     2148,
+     2140,
      "Accepts blame for Dent's crimes."
     ],
     [
-     3080,
-     "Is defeated by Bane."
-    ],
-    [
-     3155,
-     "Carries the threat away from Gotham."
-    ],
-    [
-     3163,
-     "Is seen alive abroad."
+     3160,
+     "Is seen alive in Florence."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 1018,
-   "rename": [
-    [
-     1067,
-     "Batman"
-    ]
-   ]
+   "rename": []
   },
   {
    "id": "alfred",
    "name": "Alfred Pennyworth",
    "role": "Wayne family butler",
+   "from": 1014,
    "facts": [
     [
-     1045,
-     "Remains loyal to Bruce."
+     1042,
+     "Helps Bruce return home."
     ],
     [
-     1067,
-     "Assists Bruce's secret work."
+     3059,
+     "Leaves after telling Bruce about Rachel's letter."
     ],
     [
-     1113,
-     "Helps Bruce survive the manor's destruction."
-    ],
-    [
-     2098,
-     "Supports Bruce after Rachel's loss."
-    ],
-    [
-     3055,
-     "Leaves Bruce's service after a disagreement."
-    ],
-    [
-     3163,
-     "Sees Bruce alive in Florence."
+     3160,
+     "Sees Bruce in Florence."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 1045
+   "rename": []
   },
   {
    "id": "rachel",
    "name": "Rachel Dawes",
-   "role": "Gotham prosecutor",
+   "role": "Bruce's childhood friend",
+   "from": 1002,
    "facts": [
     [
-     1045,
-     "Is Bruce's childhood friend."
+     1028,
+     "Challenges Bruce's plan for revenge."
     ],
     [
-     1045,
-     "Challenges his pursuit of revenge."
+     1084,
+     "Pursues the investigation into Arkham."
     ],
     [
-     1091,
-     "Investigates corruption linked to Arkham."
-    ],
-    [
-     1135,
-     "Learns Bruce's secret identity."
-    ],
-    [
-     2045,
-     "Is romantically involved with Dent."
-    ],
-    [
-     2098,
-     "Dies before Batman can save her."
+     2021,
+     "Is with Dent when Bruce meets him."
     ]
    ],
    "main": true,
-   "dead": 2098,
-   "from": 1045
+   "dead": 2094,
+   "rename": []
   },
   {
    "id": "gordon",
    "name": "James Gordon",
    "role": "Gotham police officer",
+   "from": 1021,
    "facts": [
     [
-     1067,
-     "Is an honest officer in a corrupt department."
+     1063,
+     "Receives evidence against Falcone."
     ],
     [
-     1135,
-     "Helps Batman stop the League."
+     2077,
+     "Survives the attack and becomes commissioner."
     ],
     [
-     2070,
-     "Survives an apparent death and takes the Joker into custody."
-    ],
-    [
-     2148,
-     "Conceals the truth about Dent."
-    ],
-    [
-     3108,
-     "His secret account of Dent is exposed."
-    ],
-    [
-     3155,
-     "Helps save Gotham."
+     3128,
+     "Works to stop the bomb."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 1067
+   "rename": []
   },
   {
    "id": "fox",
    "name": "Lucius Fox",
-   "role": "Wayne Enterprises engineer",
+   "role": "Wayne Enterprises researcher",
+   "from": 1056,
    "facts": [
     [
-     1067,
-     "Provides Bruce with experimental technology."
+     1056,
+     "Gives Bruce access to Applied Sciences equipment."
     ],
     [
-     1091,
-     "Helps counter Crane's chemical threat."
+     2119,
+     "Helps use the surveillance system."
     ],
     [
-     1135,
-     "Becomes head of Wayne Enterprises."
-    ],
-    [
-     2125,
-     "Objects to Batman's surveillance system."
-    ],
-    [
-     3055,
-     "Helps Bruce regain access to equipment."
-    ],
-    [
-     3163,
-     "Discovers Bruce repaired the aircraft's autopilot."
+     3128,
+     "Is needed to help stop the reactor bomb."
     ]
    ],
-   "main": true,
+   "main": false,
    "dead": null,
-   "from": 1067
+   "rename": []
   },
   {
    "id": "ducard",
    "name": "Henri Ducard",
    "role": "Bruce's mentor",
+   "from": 1007,
    "facts": [
     [
-     1018,
-     "Offers Bruce training."
+     1042,
+     "Bruce saves him at the burning refuge."
     ],
     [
-     1045,
-     "Is affiliated with the League of Shadows."
-    ],
-    [
-     1113,
-     "Is the real leader behind the League's plan."
-    ],
-    [
-     1135,
-     "Dies during the defeat of his plan."
-    ],
-    [
-     3155,
-     "Is revealed to be Talia's father."
+     1105,
+     "Reveals himself as Ra's al Ghul."
     ]
    ],
-   "main": true,
-   "dead": 1135,
-   "from": 1018,
+   "main": false,
+   "dead": 1126,
    "rename": [
     [
-     1113,
+     1105,
      "Ra's al Ghul"
     ]
    ]
@@ -511,520 +884,356 @@
    "id": "thomas",
    "name": "Thomas Wayne",
    "role": "Bruce's father",
+   "from": 1014,
    "facts": [
     [
-     1018,
-     "Is a wealthy physician."
-    ],
-    [
-     1018,
-     "Attempts to reassure Bruce after his childhood accident."
-    ],
-    [
-     1018,
-     "Is killed alongside his wife."
+     1014,
+     "Takes his family to the opera."
     ]
    ],
    "main": false,
-   "dead": 1018,
-   "from": 1018
+   "dead": 1021,
+   "rename": []
   },
   {
    "id": "martha",
    "name": "Martha Wayne",
    "role": "Bruce's mother",
+   "from": 1014,
    "facts": [
     [
-     1018,
-     "Is married to Thomas Wayne."
-    ],
-    [
-     1018,
-     "Is Bruce's mother."
-    ],
-    [
-     1018,
-     "Dies alongside Thomas."
+     1014,
+     "Goes to the opera with Thomas and Bruce."
     ]
    ],
    "main": false,
-   "dead": 1018,
-   "from": 1018
+   "dead": 1021,
+   "rename": []
   },
   {
    "id": "chill",
    "name": "Joe Chill",
-   "role": "Gotham robber",
+   "role": "Gunman",
+   "from": 1021,
    "facts": [
     [
-     1018,
-     "Kills Bruce's parents during a robbery."
+     1021,
+     "Kills Bruce's parents."
     ],
     [
-     1045,
-     "Agrees to testify against Falcone."
-    ],
-    [
-     1045,
-     "Is killed before Bruce can carry out his revenge."
+     1028,
+     "Is shot after the hearing."
     ]
    ],
    "main": false,
-   "dead": 1045,
-   "from": 1018
+   "dead": 1028,
+   "rename": []
   },
   {
    "id": "falcone",
    "name": "Carmine Falcone",
    "role": "Gotham crime boss",
+   "from": 1028,
    "facts": [
     [
-     1045,
-     "Controls a powerful criminal organization."
+     1035,
+     "Explains how his influence protects him."
     ],
     [
-     1045,
-     "Dismisses Bruce's understanding of crime."
-    ],
-    [
-     1067,
-     "Is captured by Batman."
-    ],
-    [
-     1091,
-     "Is incapacitated by Crane's fear chemical."
+     1070,
+     "Is publicly captured by Batman."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 1045
+   "rename": []
   },
   {
    "id": "crane",
    "name": "Jonathan Crane",
    "role": "Arkham psychiatrist",
+   "from": 1049,
    "facts": [
     [
-     1091,
-     "Uses a chemical that induces fear."
+     1077,
+     "Exposes Batman to the compound."
     ],
     [
-     1091,
-     "Is connected to Falcone's organization."
-    ],
-    [
-     1113,
-     "Is part of the League's operation."
-    ],
-    [
-     2020,
-     "Is encountered again by Batman."
-    ],
-    [
-     3108,
-     "Presides over a tribunal in occupied Gotham."
+     3104,
+     "Presides over the occupation's court."
     ]
    ],
-   "main": true,
+   "main": false,
    "dead": null,
-   "from": 1091,
-   "rename": [
-    [
-     1091,
-     "Scarecrow"
-    ]
-   ]
+   "rename": []
   },
   {
    "id": "earle",
    "name": "William Earle",
    "role": "Wayne Enterprises executive",
+   "from": 1014,
    "facts": [
     [
-     1067,
-     "Runs the company during Bruce's absence."
-    ],
-    [
-     1067,
-     "Has relegated Fox to Applied Sciences."
-    ],
-    [
-     1135,
-     "Loses control of the company when Bruce returns to its leadership."
+     1133,
+     "Loses control of the company when Bruce returns to its boardroom."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 1067
+   "rename": []
   },
   {
    "id": "league",
    "name": "League of Shadows",
    "role": "Secret organization",
+   "from": 1014,
    "facts": [
     [
-     1045,
-     "Trains Bruce in combat and deception."
+     1042,
+     "Tries to make Bruce carry out an execution."
     ],
     [
-     1045,
-     "Demands obedience to its judgment."
-    ],
-    [
-     1113,
-     "Plans Gotham's destruction."
-    ],
-    [
-     3155,
-     "Its mission is continued by Talia and Bane."
+     1119,
+     "Spreads the toxin through Gotham."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 1045
+   "rename": []
   },
   {
    "id": "joker",
    "name": "The Joker",
-   "role": "Unknown criminal",
+   "role": "Bank robber",
+   "from": 2007,
    "facts": [
     [
-     1135,
-     "Is mentioned by Gordon as an emerging criminal."
-    ],
-    [
-     2020,
-     "Conducts a robbery involving the mob's money."
-    ],
-    [
-     2045,
-     "Offers to eliminate Batman."
+     2028,
+     "Offers to kill Batman for the mob."
     ],
     [
      2098,
-     "Causes Rachel's death and Dent's injuries."
+     "Escapes from custody with Lau."
     ],
     [
-     2125,
-     "Attempts to undermine Gotham's moral resolve."
-    ],
-    [
-     2148,
-     "Is captured by Batman."
+     2133,
+     "Is defeated and left for police."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 1135
+   "rename": []
   },
   {
    "id": "dent",
    "name": "Harvey Dent",
    "role": "District attorney",
+   "from": 2014,
    "facts": [
     [
-     2020,
-     "Leads a legal campaign against organized crime."
+     2035,
+     "Uses Lau's testimony against the mob."
     ],
     [
-     2045,
-     "Is dating Rachel."
+     2094,
+     "Survives the explosion that kills Rachel."
     ],
     [
-     2070,
-     "Claims to be Batman to protect the investigation."
-    ],
-    [
-     2098,
-     "Survives the incident that kills Rachel."
-    ],
-    [
-     2125,
-     "Abandons his previous commitment to justice."
-    ],
-    [
-     2148,
-     "Dies after threatening Gordon's family."
+     2140,
+     "Threatens Gordon's family before falling."
     ]
    ],
    "main": true,
-   "dead": 2148,
-   "from": 2020,
-   "rename": [
-    [
-     2125,
-     "Two-Face"
-    ]
-   ]
+   "dead": 2140,
+   "rename": []
   },
   {
    "id": "maroni",
    "name": "Sal Maroni",
    "role": "Mob leader",
+   "from": 2014,
    "facts": [
     [
-     2045,
-     "Is one of the organized crime figures targeted by Dent."
+     2028,
+     "Hears the Joker's proposal."
     ],
     [
-     2045,
-     "Works with other criminals against Batman's campaign."
-    ],
-    [
-     2125,
-     "Is confronted by the injured Dent."
+     2112,
+     "Dent confronts him in his car."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 2045
+   "rename": []
   },
   {
    "id": "lau",
    "name": "Lau",
-   "role": "Mob financial adviser",
+   "role": "Mob accountant",
+   "from": 2028,
    "facts": [
     [
-     2045,
-     "Controls funds belonging to Gotham's criminals."
+     2035,
+     "Is brought back to Gotham by Batman."
     ],
     [
-     2045,
-     "Is returned from Hong Kong to face prosecution."
-    ],
-    [
-     2125,
-     "Is killed by the Joker."
+     2098,
+     "Is taken by the Joker during the escape."
     ]
    ],
    "main": false,
-   "dead": 2125,
-   "from": 2045
+   "dead": 2112,
+   "rename": []
   },
   {
    "id": "gamble",
    "name": "Gambol",
    "role": "Mob leader",
+   "from": 2028,
    "facts": [
     [
-     2020,
-     "Belongs to Gotham's criminal leadership."
-    ],
-    [
-     2045,
-     "Rejects the Joker's proposal and offers a reward for his death."
-    ],
-    [
-     2045,
-     "Is killed by the Joker."
+     2028,
+     "Rejects the Joker at the mob meeting."
     ]
    ],
    "main": false,
-   "dead": 2045,
-   "from": 2020
+   "dead": 2035,
+   "rename": []
   },
   {
    "id": "ramirez",
    "name": "Anna Ramirez",
-   "role": "Gotham police detective",
+   "role": "Gotham detective",
+   "from": 2014,
    "facts": [
     [
-     2020,
-     "Works in Gordon's department."
-    ],
-    [
-     2098,
-     "Is implicated in the abduction of Rachel and Dent."
-    ],
-    [
-     2148,
-     "Helps Dent obtain access to Gordon's family."
+     2140,
+     "Dent coerces her into calling Gordon's family."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 2020
+   "rename": []
   },
   {
    "id": "barbara",
    "name": "Barbara Gordon",
    "role": "Gordon's wife",
+   "from": 2056,
    "facts": [
     [
-     2070,
-     "Believes her husband has died."
+     2056,
+     "Is told Gordon is believed dead."
     ],
     [
-     2070,
-     "Is reunited with him after his survival is revealed."
-    ],
-    [
-     2148,
-     "Is threatened alongside her children by Dent."
+     2140,
+     "Is taken hostage with her family."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 2070
+   "rename": []
   },
   {
    "id": "son",
    "name": "James Gordon Jr.",
    "role": "Gordon's son",
+   "from": 2056,
    "facts": [
     [
-     2070,
-     "Is part of Gordon's family."
-    ],
-    [
-     2148,
-     "Is taken hostage by Dent."
-    ],
-    [
-     2148,
-     "Survives the confrontation through Batman's intervention."
+     2140,
+     "Is threatened by Dent."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 2070
+   "rename": []
   },
   {
    "id": "bane",
    "name": "Bane",
-   "role": "Masked mercenary",
+   "role": "Mercenary",
+   "from": 3008,
    "facts": [
     [
-     3025,
-     "Leads a mysterious armed organization."
+     3072,
+     "Defeats Batman under Gotham."
     ],
     [
-     3055,
-     "Targets Gotham's financial system."
+     3088,
+     "Cuts the city off and shows it the bomb."
     ],
     [
-     3080,
-     "Defeats Batman and imprisons Bruce."
-    ],
-    [
-     3108,
-     "Controls Gotham through fear."
-    ],
-    [
-     3155,
-     "Is revealed to have protected Talia in prison."
-    ],
-    [
-     3155,
-     "Is killed by Selina."
+     3143,
+     "Selina intervenes before he can finish Batman."
     ]
    ],
    "main": true,
-   "dead": 3155,
-   "from": 3025
+   "dead": 3143,
+   "rename": []
   },
   {
    "id": "selina",
    "name": "Selina Kyle",
    "role": "Thief",
+   "from": 3016,
    "facts": [
     [
-     3025,
-     "Steals from Bruce during a gathering."
+     3016,
+     "Takes Bruce's fingerprints."
     ],
     [
-     3055,
-     "Seeks a means to erase her criminal record."
+     3128,
+     "Agrees to help Bruce reach Fox."
     ],
     [
-     3080,
-     "Leads Batman to Bane."
-    ],
-    [
-     3135,
-     "Agrees to assist Bruce's return."
-    ],
-    [
-     3155,
-     "Stops Bane and helps save Gotham."
-    ],
-    [
-     3163,
-     "Is seen with Bruce abroad."
+     3160,
+     "Is seen with Bruce in Florence."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 3025
+   "rename": []
   },
   {
    "id": "blake",
    "name": "John Blake",
-   "role": "Gotham police officer",
+   "role": "Gotham officer",
+   "from": 3016,
    "facts": [
     [
-     3025,
-     "Is a young officer who recognizes Bruce's secret."
+     3024,
+     "Seeks Bruce's help when Gordon is wounded."
     ],
     [
-     3055,
-     "Works with Gordon's investigation."
-    ],
-    [
-     3108,
-     "Attempts to protect Gotham's residents."
-    ],
-    [
-     3155,
-     "Helps children during the crisis."
-    ],
-    [
-     3163,
-     "Leaves the police and discovers the Batcave."
+     3160,
+     "Finds the cave."
     ]
    ],
-   "main": true,
+   "main": false,
    "dead": null,
-   "from": 3025,
-   "rename": [
-    [
-     3163,
-     "Robin John Blake"
-    ]
-   ]
+   "rename": []
   },
   {
    "id": "miranda",
    "name": "Miranda Tate",
    "role": "Wayne Enterprises investor",
+   "from": 3016,
    "facts": [
     [
-     3055,
-     "Becomes involved with Bruce's energy project."
+     3048,
+     "Takes responsibility for the energy project."
     ],
     [
-     3080,
-     "Is among those affected by Bane's takeover."
-    ],
-    [
-     3155,
-     "Is revealed to be Ra's al Ghul's daughter."
-    ],
-    [
-     3155,
-     "Has been working with Bane to fulfill her father's mission."
-    ],
-    [
-     3155,
-     "Dies during the final confrontation."
+     3140,
+     "Reveals her family and her role in the plan."
     ]
    ],
-   "main": true,
-   "dead": 3155,
-   "from": 3055,
+   "main": false,
+   "dead": 3152,
    "rename": [
     [
-     3155,
+     3140,
      "Talia al Ghul"
     ]
    ]
@@ -1032,92 +1241,124 @@
   {
    "id": "daggett",
    "name": "John Daggett",
-   "role": "Business rival",
+   "role": "Businessman",
+   "from": 3024,
    "facts": [
     [
-     3055,
-     "Seeks control over Wayne Enterprises."
-    ],
-    [
-     3055,
-     "Has dealings with Bane."
-    ],
-    [
-     3080,
-     "Is killed after losing control of their arrangement."
+     3048,
+     "Seeks control of Wayne Enterprises."
     ]
    ],
    "main": false,
-   "dead": 3080,
-   "from": 3055
+   "dead": null,
+   "rename": []
   },
   {
    "id": "foley",
    "name": "Peter Foley",
-   "role": "Senior police officer",
+   "role": "Deputy commissioner",
+   "from": 3024,
    "facts": [
     [
-     3055,
-     "Exercises authority within Gotham's police."
-    ],
-    [
-     3108,
-     "Initially avoids joining Gordon's resistance."
-    ],
-    [
-     3135,
-     "Returns to active duty."
-    ],
-    [
-     3155,
-     "Dies during the battle for Gotham."
+     3128,
+     "Joins the freed Gotham police for the fight."
     ]
    ],
    "main": false,
-   "dead": 3155,
-   "from": 3055
+   "dead": 3136,
+   "rename": []
   }
  ],
  "links": [
   [
    "bruce",
-   "thomas",
-   1018
-  ],
-  [
-   "bruce",
-   "martha",
-   1018
-  ],
-  [
-   "thomas",
-   "martha",
-   1018
-  ],
-  [
-   "chill",
-   "thomas",
-   1018
-  ],
-  [
-   "chill",
-   "martha",
-   1018
-  ],
-  [
-   "bruce",
-   "ducard",
-   1018
+   "rachel",
+   1002
   ],
   [
    "bruce",
    "alfred",
-   1045
+   1014
   ],
   [
    "bruce",
-   "rachel",
-   1045
+   "ducard",
+   1007
+  ],
+  [
+   "bruce",
+   "fox",
+   1056
+  ],
+  [
+   "bruce",
+   "gordon",
+   1021
+  ],
+  [
+   "bruce",
+   "falcone",
+   1035
+  ],
+  [
+   "ducard",
+   "league",
+   1014
+  ],
+  [
+   "dent",
+   "gordon",
+   2014
+  ],
+  [
+   "dent",
+   "joker",
+   2084
+  ],
+  [
+   "joker",
+   "lau",
+   2098
+  ],
+  [
+   "selina",
+   "bruce",
+   3016
+  ],
+  [
+   "blake",
+   "gordon",
+   3024
+  ],
+  [
+   "miranda",
+   "bane",
+   3140
+  ],
+  [
+   "bruce",
+   "thomas",
+   1018
+  ],
+  [
+   "bruce",
+   "martha",
+   1018
+  ],
+  [
+   "thomas",
+   "martha",
+   1018
+  ],
+  [
+   "chill",
+   "thomas",
+   1021
+  ],
+  [
+   "chill",
+   "martha",
+   1021
   ],
   [
    "bruce",
@@ -1125,11 +1366,6 @@
    1045
   ],
   [
-   "bruce",
-   "falcone",
-   1045
-  ],
-  [
    "rachel",
    "falcone",
    1045
@@ -1138,21 +1374,6 @@
    "bruce",
    "league",
    1045
-  ],
-  [
-   "ducard",
-   "league",
-   1045
-  ],
-  [
-   "bruce",
-   "gordon",
-   1067
-  ],
-  [
-   "bruce",
-   "fox",
-   1067
   ],
   [
    "alfred",
@@ -1192,16 +1413,11 @@
   [
    "gordon",
    "joker",
-   1135
+   2007
   ],
   [
    "bruce",
    "joker",
-   2020
-  ],
-  [
-   "gordon",
-   "dent",
    2020
   ],
   [
@@ -1230,11 +1446,6 @@
    2045
   ],
   [
-   "joker",
-   "lau",
-   2045
-  ],
-  [
    "lau",
    "maroni",
    2045
@@ -1262,11 +1473,6 @@
   [
    "barbara",
    "son",
-   2070
-  ],
-  [
-   "joker",
-   "dent",
    2070
   ],
   [
@@ -1301,16 +1507,6 @@
   ],
   [
    "bruce",
-   "selina",
-   3025
-  ],
-  [
-   "bruce",
-   "blake",
-   3025
-  ],
-  [
-   "gordon",
    "blake",
    3025
   ],
@@ -1360,11 +1556,6 @@
    3108
   ],
   [
-   "bane",
-   "miranda",
-   3155
-  ],
-  [
    "miranda",
    "ducard",
    3155
@@ -1389,19 +1580,25 @@
   [
    "thomas",
    "martha",
-   1018,
-   1018
+   1014,
+   1021
   ],
   [
-   "dent",
    "rachel",
-   2045,
-   2098
+   "dent",
+   2021,
+   2094
+  ],
+  [
+   "gordon",
+   "barbara",
+   2056,
+   null
   ],
   [
    "bruce",
    "selina",
-   3163,
+   3160,
    null
   ]
  ],
@@ -1409,27 +1606,45 @@
   [
    "thomas",
    "bruce",
-   1018
+   1014
   ],
   [
    "martha",
    "bruce",
-   1018
+   1014
   ],
   [
    "gordon",
    "son",
-   2070
+   2056
   ],
   [
    "barbara",
    "son",
-   2070
+   2056
   ],
   [
    "ducard",
    "miranda",
-   3155
+   3144
   ]
- ]
+ ],
+ "notes": {
+  "sources": [
+   "https://services.phaidra.univie.ac.at/api/object/o%3A1313828/get#page=154",
+   "https://clip.cafe/the-dark-knight-rises-2012/goodbye-s22/",
+   "https://clip.cafe/the-dark-knight-rises-2012/he-trying-kill-millions-of-innocent-people-s1/",
+   "https://clip.cafe/the-dark-knight-rises-2012/about-the-whole-no-guns-thing-s1/",
+   "https://thediscdb.nuro.dev/movies/batman-begins-2005",
+   "https://thediscdb.nuro.dev/movies/the-dark-knight-rises-2012",
+   "https://www.subzin.com/movie/batman-begins-2005",
+   "https://www.subzin.com/movie/the-dark-knight-2008"
+  ],
+  "status": "timing review pending",
+  "timing": "Whole elapsed minutes, encoded as film × 1000 + minute. Reviewed dialogue anchors are rounded up and grouped scene summaries may be delayed. Unreviewed positions remain estimates and require reference-cut playback before spoiler-safe production use.",
+  "timing_review": [
+   "The Dark Knight: the interrogation runs to roughly 01:30:40 on the cited timing reference. The rescue result and associated cards use later checkpoints pending exact explosion playback.",
+   "The Dark Knight Rises: the identity reveal and explanation run through the 02:18–02:19 clips. Selina’s intervention is confirmed by the 02:22:51 clip."
+  ]
+ }
 }

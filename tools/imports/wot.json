@@ -9269,6 +9269,10 @@
     [
      14047,
      "She and Nynaeve bring Moridin into the circle with Rand."
+    ],
+    [
+     3055,
+     "Kills Be’lal with balefire in the Stone of Tear."
     ]
    ],
    "main": true,
@@ -9353,6 +9357,10 @@
     [
      14050,
      "He finds Faile alive after the battle."
+    ],
+    [
+     14013,
+     "Has Rand open a gateway into the World of Dreams so he and Gaul can hunt Slayer."
     ]
    ],
    "main": true,
@@ -9401,6 +9409,10 @@
     [
      14037,
      "She creates the Flame of Tar Valon and dies defeating Taim."
+    ],
+    [
+     13036,
+     "Proposes exchanges among Aes Sedai, Wise Ones and Windfinders."
     ]
    ],
    "main": true,
@@ -9449,6 +9461,10 @@
     [
      14047,
      "She and Moiraine use Callandor to control Moridin’s link."
+    ],
+    [
+     5010,
+     "Is unable to channel after drinking the seamstress’s forkroot tea."
     ]
    ],
    "main": true,
@@ -9539,6 +9555,10 @@
     [
      14044,
      "He kills Jeaine Caide while guarding the entrance to the Pit of Doom."
+    ],
+    [
+     3052,
+     "Receives treatment from Mother Guenna when Mat brings him to her in Tear."
     ]
    ],
    "main": true,
@@ -9755,6 +9775,10 @@
     [
      14048,
      "He saves refugees and breaks the seals at the signal."
+    ],
+    [
+     5026,
+     "Reaches the rebel Aes Sedai at Salidar with Siuan and Leane."
     ]
    ],
    "main": true,
@@ -9807,6 +9831,10 @@
     [
      14039,
      "Birgitte returns after the Horn sounds and saves her from Hanlon."
+    ],
+    [
+     11016,
+     "Sets a cutpurse supplied by Halwin Norry to follow Mellar."
     ]
    ],
    "main": true,
@@ -10101,6 +10129,10 @@
     [
      14037,
      "She dies during the attack on the Seanchan command party."
+    ],
+    [
+     3014,
+     "Asks Egwene and Nynaeve to investigate the Black Ajah after Liandrin flees."
     ]
    ],
    "main": true,
@@ -10409,6 +10441,10 @@
     [
      14039,
      "She returns as a Hero of the Horn and saves Elayne."
+    ],
+    [
+     10010,
+     "Struggles with her responsibilities in Caemlyn while Elayne tries to manage the succession crisis."
     ]
    ],
    "main": true,
@@ -10505,6 +10541,10 @@
     [
      14048,
      "She finds that Hessalam’s Compulsion has rebounded on its caster."
+    ],
+    [
+     5005,
+     "Asks Egwene about sister-wives after hearing what Melaine intends to do."
     ]
    ],
    "main": true,
@@ -11207,6 +11247,10 @@
     [
      12023,
      "Rand banishes her after Semirhage obtains the Domination Band."
+    ],
+    [
+     10024,
+     "Sends Samitsu back to Cairhien to deal with tensions among the sisters."
     ]
    ],
    "main": true,
@@ -11379,6 +11423,10 @@
     [
      14037,
      "He steals the seals from Taim while in disguise."
+    ],
+    [
+     14030,
+     "Opens a gateway to Dragonmount during the battle at Cairhien."
     ]
    ],
    "main": false,
@@ -11421,6 +11469,10 @@
     [
      14050,
      "She tells Mat she is pregnant."
+    ],
+    [
+     14027,
+     "Recognizes Min as a Doomseer and gives her a place at court."
     ]
    ],
    "main": true,
@@ -11457,6 +11509,10 @@
     [
      13021,
      "He gets his surviving men inside Maradon after Saldaean riders come to their aid."
+    ],
+    [
+     14031,
+     "Is stopped by Elyas just as he is struggling against the urge to order a retreat."
     ]
    ],
    "main": false,
@@ -11483,6 +11539,660 @@
    ],
    "main": false,
    "dead": null
+  },
+  {
+   "id": "elyas",
+   "name": "Elyas Machera",
+   "role": "Wilderness traveler",
+   "facts": [
+    [
+     1023,
+     "Explains to Perrin that he can speak with wolves too."
+    ],
+    [
+     1025,
+     "Guides Perrin and Egwene to a camp of Traveling People."
+    ],
+    [
+     8010,
+     "Rejoins Perrin and offers advice about Faile."
+    ],
+    [
+     14031,
+     "Stops Ituralde from ordering a retreat under Compulsion."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 1023
+  },
+  {
+   "id": "aram",
+   "name": "Aram",
+   "role": "Traveling People youth",
+   "facts": [
+    [
+     1025,
+     "Meets Egwene at his grandfather’s camp."
+    ],
+    [
+     1027,
+     "Dances with Egwene before she leaves the camp."
+    ],
+    [
+     4045,
+     "Takes up a sword after the attack on his people."
+    ],
+    [
+     11030,
+     "Turns against Perrin during the fighting at Malden."
+    ]
+   ],
+   "main": false,
+   "dead": 11030,
+   "rename": [],
+   "from": 1025
+  },
+  {
+   "id": "agelmar",
+   "name": "Agelmar Jagad",
+   "role": "Lord of Fal Dara",
+   "facts": [
+    [
+     1046,
+     "Receives Moiraine’s party at Fal Dara as his forces prepare to fight."
+    ],
+    [
+     14018,
+     "Keeps Lan’s confidence despite Lan’s doubts about his orders."
+    ],
+    [
+     14029,
+     "Lan places him under guard after questioning his judgment."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 1046
+  },
+  {
+   "id": "hurin",
+   "name": "Hurin",
+   "role": "Shienaran sniffer",
+   "facts": [
+    [
+     2010,
+     "Tracks violence by scent for the party hunting Fain."
+    ],
+    [
+     2013,
+     "Can still smell the trail in the world beyond the Portal Stone."
+    ],
+    [
+     2019,
+     "Helps Rand and Loial recover the Horn and the dagger."
+    ],
+    [
+     2031,
+     "Follows Fain’s trail to Barthanes’s manor."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 2010
+  },
+  {
+   "id": "ingtar",
+   "name": "Ingtar Shinowa",
+   "role": "Shienaran officer",
+   "facts": [
+    [
+     1046,
+     "Brings Moiraine’s party to Lord Agelmar."
+    ],
+    [
+     2010,
+     "Leads the party sent after the Horn of Valere."
+    ],
+    [
+     2011,
+     "Names Rand as his successor if he falls."
+    ],
+    [
+     2046,
+     "Tells Rand he served the Shadow and stays behind to cover the escape."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 1046
+  },
+  {
+   "id": "gaul",
+   "name": "Gaul",
+   "role": "Aiel warrior",
+   "facts": [
+    [
+     3034,
+     "Fights Whitecloaks alongside Perrin after Perrin frees him."
+    ],
+    [
+     4027,
+     "Helps Perrin fight through Shadowspawn to reach the Waygate."
+    ],
+    [
+     4044,
+     "Sets out with Loial to close the Waygate."
+    ],
+    [
+     14013,
+     "Joins Perrin’s hunt for Slayer in the World of Dreams."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 3034
+  },
+  {
+   "id": "amys",
+   "name": "Amys",
+   "role": "Aiel Wise One",
+   "facts": [
+    [
+     4011,
+     "Tells Egwene to seek her at Cold Rocks Hold."
+    ],
+    [
+     4034,
+     "Tells Rand about his birth parents."
+    ],
+    [
+     12003,
+     "Asks Aviendha to assess the crisis facing Domani refugees."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 4011
+  },
+  {
+   "id": "uno",
+   "name": "Uno Nomesta",
+   "role": "Shienaran soldier",
+   "facts": [
+    [
+     2009,
+     "Rides out from Fal Dara with the party hunting Fain."
+    ],
+    [
+     5038,
+     "Explains to Nynaeve who the Prophet is and offers to take her to him."
+    ],
+    [
+     5040,
+     "Accepts Nynaeve’s terms for traveling with her party."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 2009
+  },
+  {
+   "id": "alliandre",
+   "name": "Alliandre Maritha Kigarin",
+   "role": "Queen of Ghealdan",
+   "facts": [
+    [
+     5039,
+     "Comes to pay her respects to Masema."
+    ],
+    [
+     8010,
+     "Swears fealty to Perrin and through him to Rand."
+    ],
+    [
+     9004,
+     "Therava orders her to spy on Sevanna alongside Faile and Maighdin."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 5039
+  },
+  {
+   "id": "talmanes",
+   "name": "Talmanes Delovinde",
+   "role": "Band officer",
+   "facts": [
+    [
+     8018,
+     "Tells Egwene how Roedran means to use the Band to unite Murandy."
+    ],
+    [
+     11025,
+     "Warns Mat that the Seanchan have made his intended route unsafe."
+    ],
+    [
+     14000,
+     "Fights to get the dragons out of Caemlyn."
+    ],
+    [
+     14001,
+     "Receives Healing from Nynaeve after the attack."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 8018
+  },
+  {
+   "id": "mellar",
+   "name": "Doilin Mellar",
+   "role": "Andoran soldier",
+   "facts": [
+    [
+     9010,
+     "Elayne promotes him to captain of her personal guard."
+    ],
+    [
+     10011,
+     "Elayne reprimands him for leading a sortie without permission."
+    ],
+    [
+     10015,
+     "Reports to Shiaine in secret."
+    ],
+    [
+     13023,
+     "Wounds Elayne and takes a copy of the foxhead medallion."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 9010
+  },
+  {
+   "id": "vandene",
+   "name": "Vandene Namelle",
+   "role": "Aes Sedai",
+   "facts": [
+    [
+     2022,
+     "Hosts Moiraine while she studies old records."
+    ],
+    [
+     9008,
+     "Takes charge of teaching two women at Nynaeve’s request."
+    ],
+    [
+     11031,
+     "Identifies Careane as Adeleas’s murderer and kills her."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 2022
+  },
+  {
+   "id": "tylee",
+   "name": "Tylee Khirgan",
+   "role": "Seanchan officer",
+   "facts": [
+    [
+     12019,
+     "Brings Tuon evidence of Trollocs in Altara."
+    ],
+    [
+     14027,
+     "Her cavalry is dispatched in response to a request for help."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [],
+   "from": 12019
+  },
+  {
+   "id": "slayer",
+   "name": "Slayer",
+   "role": "Dream hunter",
+   "facts": [
+    [
+     4039,
+     "Nearly catches Nynaeve in the Two Rivers within the World of Dreams."
+    ],
+    [
+     13005,
+     "Moridin assigns him to help Graendal deal with Perrin."
+    ],
+    [
+     13035,
+     "Fights Perrin as Perrin takes the dreamspike."
+    ],
+    [
+     14045,
+     "Attacks near the cavern at Shayol Ghul."
+    ]
+   ],
+   "main": false,
+   "dead": 14046,
+   "rename": [],
+   "from": 4039
+  },
+  {
+   "id": "liandrin",
+   "name": "Liandrin",
+   "role": "Aes Sedai",
+   "from": 2005,
+   "facts": [
+    [
+     2039,
+     "Leads Egwene and the others out of the Tower through a Waygate."
+    ],
+    [
+     2040,
+     "Hands the women over to the Seanchan party."
+    ],
+    [
+     3014,
+     "Siuan tells Egwene and Nynaeve that Liandrin and her companions fled the Tower."
+    ],
+    [
+     5018,
+     "Receives new orders from Moghedien."
+    ],
+    [
+     5034,
+     "Is punished by Moghedien after trying to attack her."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "juilin",
+   "name": "Juilin Sandar",
+   "role": "Thief-catcher",
+   "from": 3049,
+   "facts": [
+    [
+     3049,
+     "Is introduced to Nynaeve in Tear."
+    ],
+    [
+     3051,
+     "Leads Nynaeve into the Black Ajah's trap while under its influence."
+    ],
+    [
+     3055,
+     "Helps Mat reach the prisoners in the Stone."
+    ],
+    [
+     5010,
+     "Helps rescue Nynaeve and Elayne from the seamstress."
+    ],
+    [
+     5035,
+     "Brings the unconscious Birgitte to Elayne and Nynaeve."
+    ],
+    [
+     10003,
+     "Scouts the area around Valan Luca's circus."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "pedron-niall",
+   "name": "Pedron Niall",
+   "role": "Whitecloak commander",
+   "from": 3000,
+   "facts": [
+    [
+     3000,
+     "Hears Byar's report about the battle at Falme."
+    ],
+    [
+     3000,
+     "Orders Carridin to keep Rand alive."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "carridin",
+   "name": "Jaichim Carridin",
+   "role": "Whitecloak Inquisitor",
+   "from": 3000,
+   "facts": [
+    [
+     3000,
+     "Receives conflicting instructions about Rand from Niall and a Myrddraal."
+    ],
+    [
+     4038,
+     "Recognizes that Liandrin knows his secret identity and is ordered to place Whitecloaks in the Panarch's Palace."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "leane",
+   "name": "Leane Sharif",
+   "role": "Keeper of the Chronicles",
+   "from": 2002,
+   "facts": [
+    [
+     4047,
+     "Escapes the Tower with fellow prisoners following the coup."
+    ],
+    [
+     5001,
+     "Agrees to repay the damage from a fire through work, then leaves with Siuan's party."
+    ],
+    [
+     5026,
+     "Reaches the rebel Aes Sedai in Salidar."
+    ],
+    [
+     12006,
+     "Is imprisoned when the walls and bars of her cell begin to soften."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "tallanvor",
+   "name": "Martyn Tallanvor",
+   "role": "Andoran officer",
+   "from": 3046,
+   "facts": [
+    [
+     3046,
+     "Escorts Mat to Morgase after finding him in the palace grounds."
+    ],
+    [
+     5019,
+     "Helps Morgase arrange her escape from Caemlyn."
+    ],
+    [
+     10027,
+     "Reports the presence of a nearby Seanchan army to Perrin."
+    ],
+    [
+     13044,
+     "Marries Morgase."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "aludra",
+   "name": "Aludra",
+   "role": "Illuminator",
+   "from": 3040,
+   "facts": [
+    [
+     3040,
+     "Gives Mat fireworks after he helps her escape her pursuers."
+    ],
+    [
+     5033,
+     "Shows Nynaeve a device for making fire."
+    ],
+    [
+     11008,
+     "Agrees to work with Mat on the weapons she calls dragons."
+    ],
+    [
+     13029,
+     "Her progress on the dragons gives Andor new options."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "asmodean",
+   "name": "Jasin Natael",
+   "role": "Traveling gleeman",
+   "from": 4058,
+   "facts": [
+    [
+     4058,
+     "Rand discovers that the gleeman is Asmodean, and Lanfear shields him."
+    ],
+    [
+     5003,
+     "Is pressed by Rand to teach him about channeling and the Forsaken."
+    ],
+    [
+     5055,
+     "Returns to life when Rand erases Rahvin's attack with balefire."
+    ]
+   ],
+   "main": false,
+   "dead": 5056,
+   "rename": []
+  },
+  {
+   "id": "guenna",
+   "name": "Mother Guenna",
+   "role": "Herbalist",
+   "from": 3048,
+   "facts": [
+    [
+     3048,
+     "Gives the three women lodging in Tear."
+    ],
+    [
+     3049,
+     "Puts them in contact with Juilin."
+    ],
+    [
+     3052,
+     "Tells Mat where the women have been taken."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "dobraine",
+   "name": "Dobraine Taborwin",
+   "role": "Cairhienin noble",
+   "from": 5045,
+   "facts": [
+    [
+     5046,
+     "Swears fealty to Rand with the Cairhienin nobles."
+    ],
+    [
+     10001,
+     "Is found wounded after attackers search his rooms."
+    ],
+    [
+     10001,
+     "His case resembles the attack on Bashere's quarters."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "anaiya",
+   "name": "Anaiya",
+   "role": "Aes Sedai",
+   "from": 2002,
+   "facts": [
+    [
+     2004,
+     "Accompanies Liandrin to summon Moiraine to an audience."
+    ],
+    [
+     3018,
+     "Helps Heal Mat in the White Tower."
+    ],
+    [
+     5027,
+     "Is among the sisters leading the rebels at Salidar."
+    ],
+    [
+     10020,
+     "Is reported killed alongside her Warder."
+    ]
+   ],
+   "main": false,
+   "dead": 10020,
+   "rename": []
+  },
+  {
+   "id": "samitsu",
+   "name": "Samitsu Tamagowa",
+   "role": "Aes Sedai",
+   "from": 7035,
+   "facts": [
+    [
+     7036,
+     "Heals Rand after Fain wounds him with the ruby dagger."
+    ],
+    [
+     10000,
+     "Heals the critically wounded Dobraine in Cairhien."
+    ],
+    [
+     10024,
+     "Reports to Cadsuane and is sent back to Cairhien."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
   }
  ],
  "links": [
@@ -12360,6 +13070,136 @@
    "olver",
    "noal",
    14039
+  ],
+  [
+   "elyas",
+   "perrin",
+   1023
+  ],
+  [
+   "aram",
+   "egwene",
+   1025
+  ],
+  [
+   "aram",
+   "perrin",
+   4045
+  ],
+  [
+   "ingtar",
+   "moiraine",
+   1046
+  ],
+  [
+   "ingtar",
+   "rand",
+   2010
+  ],
+  [
+   "hurin",
+   "rand",
+   2010
+  ],
+  [
+   "uno",
+   "ingtar",
+   2009
+  ],
+  [
+   "gaul",
+   "perrin",
+   3034
+  ],
+  [
+   "amys",
+   "egwene",
+   4011
+  ],
+  [
+   "alliandre",
+   "perrin",
+   8010
+  ],
+  [
+   "talmanes",
+   "egwene",
+   8018
+  ],
+  [
+   "mellar",
+   "elayne",
+   9010
+  ],
+  [
+   "mellar",
+   "shiaine",
+   10015
+  ],
+  [
+   "vandene",
+   "moiraine",
+   2022
+  ],
+  [
+   "tylee",
+   "tuon",
+   12019
+  ],
+  [
+   "juilin",
+   "nynaeve",
+   3049
+  ],
+  [
+   "juilin",
+   "liandrin",
+   3051
+  ],
+  [
+   "leane",
+   "siuan",
+   4047
+  ],
+  [
+   "pedron-niall",
+   "carridin",
+   3000
+  ],
+  [
+   "tallanvor",
+   "morgase",
+   3046
+  ],
+  [
+   "aludra",
+   "mat",
+   3040
+  ],
+  [
+   "asmodean",
+   "rand",
+   4058
+  ],
+  [
+   "guenna",
+   "nynaeve",
+   3048
+  ],
+  [
+   "dobraine",
+   "rand",
+   5046
+  ],
+  [
+   "anaiya",
+   "moiraine",
+   2004
+  ],
+  [
+   "samitsu",
+   "dobraine",
+   10000
   ]
  ],
  "couples": [
@@ -12422,6 +13262,11 @@
    "moiraine",
    13057,
    null
+  ],
+  [
+   "tallanvor",
+   "morgase",
+   13044
   ]
  ],
  "kids": [

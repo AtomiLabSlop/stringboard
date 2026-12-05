@@ -1,266 +1,594 @@
 {
  "id": "bttf",
- "title": "Back to the Future Trilogy",
+ "title": "Back to the Future",
  "type": "movie",
  "unit": "Minute",
  "parts": [
   {
    "n": "1. Back to the Future",
-   "short": "Back to the Future"
+   "short": "BTTF"
   },
   {
    "n": "2. Back to the Future Part II",
-   "short": "Back to the Future Part II"
+   "short": "Part II"
   },
   {
    "n": "3. Back to the Future Part III",
-   "short": "Back to the Future Part III"
+   "short": "Part III"
   }
  ],
  "theme": {
   "colors": [
-   "#182638",
-   "#315C78",
-   "#E29048",
-   "#C8D1CD"
+   "#162f46",
+   "#ba3e2d",
+   "#db9a43",
+   "#e2ddd0"
   ],
   "motif": "clock"
  },
- "notes": {
-  "scope": "Original theatrical trilogy in release order.",
-  "ordering": "Film index × 1000 + estimated elapsed minute. Steps are labeled scene groups, not official chapter titles.",
-  "spoiler_safety": "Approximate conservative scene-group endpoints; not verified against timecoded playback. Facts and relationships are tied to the end of a scene group. Exact minute-level spoiler safety is not guaranteed.",
-  "sources": [
-   "https://preview.universalpicturesathome.com/movies/back-to-the-future-trilogy",
-   "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_II",
-   "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_III",
-   "https://www.backtothefuture.com/movies/backtothefuture3?itemId=2196-10717a-z882e-t3lle-behc8"
-  ]
- },
  "steps": [
   [
-   1020,
-   "Life in Hill Valley",
-   "Marty McFly struggles with school, his family's circumstances and his musical ambitions. His friend Doc Brown asks him to meet later that night.",
+   1007,
+   "Doc's Workshop",
+   "Marty visits Doc Brown's workshop and heads to school after learning the clocks there have been set slow.",
+   [
+    "Marty",
+    "Doc",
+    "Clocks",
+    "Workshop",
+    "School"
+   ]
+  ],
+  [
+   1014,
+   "The McFly Household",
+   "After a disappointing audition Marty heads home, where Biff blames George for the damage to the family car.",
    [
     "Marty",
     "Jennifer",
     "George",
-    "Lorraine",
     "Biff",
-    "Doc",
-    "Hill Valley"
+    "Car"
    ]
   ],
   [
-   1040,
-   "The experiment",
-   "Doc demonstrates a time machine built from a DeLorean. When trouble interrupts the experiment, Marty escapes in the car and unexpectedly arrives in 1955.",
+   1021,
+   "Twin Pines Mall",
+   "After dinner with his family, Marty meets Doc in a mall parking lot and prepares to film his experiment.",
+   [
+    "Lorraine",
+    "Doc",
+    "Marty",
+    "Einstein",
+    "Mall"
+   ]
+  ],
+  [
+   1028,
+   "The First Test",
+   "Doc sends Einstein one minute into the future and explains the DeLorean's time circuits and fuel supply.",
    [
     "Doc",
     "Einstein",
     "DeLorean",
     "Plutonium",
-    "1955",
-    "Marty"
+    "Time Circuits"
    ]
   ],
   [
-   1060,
-   "Meeting the parents",
-   "Marty encounters his teenage father and accidentally interferes with the circumstances that originally brought his parents together. The younger Doc agrees to help him restore his history and return home.",
+   1035,
+   "The Wrong Year",
+   "Attackers shoot Doc, and Marty escapes in the DeLorean. He reaches a farm where the mall should be and realizes something has changed.",
    [
-    "George",
-    "Lorraine",
+    "Marty",
     "Doc",
-    "Biff",
-    "Photograph",
-    "Clock tower"
+    "DeLorean",
+    "Farm",
+    "1955"
    ]
   ],
   [
-   1080,
-   "A plan for the dance",
-   "Marty encourages George to approach Lorraine while Doc prepares a way to send the DeLorean back to the future. Their plans converge on the school dance.",
+   1042,
+   "Hill Valley in 1955",
+   "Marty explores the town square and sees younger versions of George and Biff in a diner.",
    [
     "Marty",
     "George",
-    "Lorraine",
     "Biff",
+    "Hill Valley",
+    "Diner"
+   ]
+  ],
+  [
+   1049,
+   "The Baines Family",
+   "Marty takes George's place in an accident and wakes in Lorraine's house. Lorraine becomes interested in the stranger she calls Calvin.",
+   [
+    "Lorraine",
+    "George",
+    "Marty",
+    "Baines House",
+    "Calvin"
+   ]
+  ],
+  [
+   1056,
+   "A Way Home",
+   "The younger Doc accepts Marty's story and uses a flyer to work out when lightning will strike the clock tower. Marty's interference has put his parents' meeting at risk.",
+   [
     "Doc",
+    "Flyer",
+    "Clock Tower",
+    "Lightning",
+    "Photograph"
+   ]
+  ],
+  [
+   1063,
+   "George's Invitation",
+   "Marty tries to get George to invite Lorraine to the dance. When George refuses, Marty uses a costume and the tape player to frighten him into changing his mind.",
+   [
+    "George",
+    "Lorraine",
+    "Marty",
+    "Dance",
+    "Tape Player"
+   ]
+  ],
+  [
+   1070,
+   "The Skateboard Chase",
+   "George attempts to speak to Lorraine, but Biff intervenes and chases Marty. The chase ends with Biff's car in a manure truck.",
+   [
+    "Biff",
+    "Marty",
+    "Lorraine",
+    "George",
+    "Skateboard"
+   ]
+  ],
+  [
+   1077,
+   "The Dance Plan",
+   "Marty tells George how to stage a rescue at the dance and writes a letter warning Doc about what will happen in 1985.",
+   [
+    "Marty",
+    "George",
+    "Doc",
+    "Letter",
     "Dance"
    ]
   ],
   [
-   1100,
-   "Restoring the future",
-   "George finally stands up to Biff, and Marty sees his family photograph recover as his parents grow closer. Doc uses the predicted lightning strike to send Marty home.",
+   1084,
+   "George Stands Up",
+   "Biff interrupts the staged encounter and threatens Lorraine. George stands his ground and strikes Biff.",
    [
     "George",
-    "Lorraine",
     "Biff",
-    "Marvin",
+    "Lorraine",
+    "Marty",
+    "Parking Lot"
+   ]
+  ],
+  [
+   1091,
+   "Enchantment Under the Sea",
+   "Marty helps the band keep playing until George and Lorraine kiss. The photograph shows that his family is safe again.",
+   [
     "Dance",
-    "Lightning",
-    "Clock tower"
-   ]
-  ],
-  [
-   1114,
-   "A changed home",
-   "Marty discovers that his actions have improved his family's circumstances and that Doc survived the earlier danger. Doc returns with an urgent request involving Marty's future family.",
-   [
-    "Marty",
-    "Doc",
-    "Jennifer",
+    "Marvin",
     "George",
     "Lorraine",
-    "Biff",
-    "1985"
+    "Photograph"
    ]
   ],
   [
-   2025,
-   "Hill Valley in 2015",
-   "Doc brings Marty and Jennifer into the future to prevent trouble involving their children. Marty encounters unfamiliar versions of his family and Biff's grandson Griff.",
+   1098,
+   "The Clock Tower",
+   "Doc tries to reconnect the cables while Marty prepares the DeLorean. The approaching storm leaves them little time to get the timing right.",
    [
-    "2015",
-    "Marty Jr",
-    "Griff",
-    "Jennifer",
-    "Doc",
-    "Hoverboard"
-   ]
-  ],
-  [
-   2045,
-   "The stolen future",
-   "Marty buys a sports almanac, but Doc objects to using time travel for personal profit. An elderly Biff takes the book and secretly uses the DeLorean.",
-   [
-    "Almanac",
-    "Biff",
     "Doc",
     "Marty",
+    "Lightning",
+    "Clock Tower",
+    "DeLorean"
+   ]
+  ],
+  [
+   1105,
+   "Back at the Mall",
+   "Lightning powers Marty's return to 1985. At the mall he discovers that Doc read his warning and wore protection.",
+   [
+    "Marty",
+    "Doc",
+    "Mall",
+    "Letter",
+    "Lightning"
+   ]
+  ],
+  [
+   1112,
+   "A Different Morning",
+   "Marty finds his family's life has changed, then Doc arrives and takes him and Jennifer into the future.",
+   [
+    "Marty",
+    "Jennifer",
+    "Doc",
+    "George",
+    "Lorraine"
+   ]
+  ],
+  [
+   2008,
+   "Arrival in 2015",
+   "Doc brings Marty and Jennifer to 2015. He keeps Jennifer out of the way while he explains what Marty must do.",
+   [
+    "Doc",
+    "Marty",
+    "Jennifer",
     "DeLorean",
     "2015"
    ]
   ],
   [
-   2065,
-   "A different 1985",
-   "Marty and Doc return to an unfamiliar version of Hill Valley in which Biff is wealthy and powerful. They discover that Biff received information about future sporting results in 1955.",
+   2016,
+   "The Café of the Future",
+   "Marty changes clothes to pass for his son and heads to the café.",
+   [
+    "Marty",
+    "Marty Jr.",
+    "Café",
+    "Doc",
+    "2015"
+   ]
+  ],
+  [
+   2024,
+   "The Hoverboard Chase",
+   "After Griff confronts him in the café, Marty flees on a hoverboard. The chase ends when Griff’s gang crashes into the courthouse.",
+   [
+    "Griff",
+    "Marty",
+    "Hoverboard",
+    "Courthouse",
+    "Police"
+   ]
+  ],
+  [
+   2030,
+   "The Almanac",
+   "Marty buys an almanac, but Doc objects to using time travel for profit. While they are distracted, police find Jennifer and take her to her future address.",
+   [
+    "Almanac",
+    "Marty",
+    "Doc",
+    "Jennifer",
+    "Police"
+   ]
+  ],
+  [
+   2038,
+   "The Future McFlys",
+   "Jennifer hides in her future home and sees Marty's family and a call that costs him his job. Old Biff takes the unattended DeLorean.",
+   [
+    "Jennifer",
+    "Marlene",
+    "Needles",
+    "Future Marty",
+    "Biff"
+   ]
+  ],
+  [
+   2043,
+   "The Wrong 1985",
+   "Doc and Marty bring Jennifer back to 1985. Marty returns to his street and discovers that his home and neighborhood are different.",
+   [
+    "1985",
+    "Jennifer",
+    "Marty",
+    "Doc",
+    "Hill Valley"
+   ]
+  ],
+  [
+   2049,
+   "Biff's Hill Valley",
+   "Marty learns how wealthy Biff became and finds Lorraine living in his casino hotel. He discovers she is now married to Biff.",
    [
     "Biff",
     "Lorraine",
-    "George",
+    "Casino",
     "Alternate 1985",
+    "Marty"
+   ]
+  ],
+  [
+   2056,
+   "The Time Rift",
+   "Doc explains the alternate timeline at his workshop. He uses clues from the DeLorean to show how old Biff changed the past.",
+   [
+    "Doc",
+    "Workshop",
     "Almanac",
+    "Biff",
+    "Timeline"
+   ]
+  ],
+  [
+   2063,
+   "Back to 1955",
+   "Biff identifies when he received the book, and Doc helps Marty escape the hotel. They head back to the day of the school dance.",
+   [
+    "Biff",
+    "Doc",
+    "Marty",
+    "Almanac",
+    "1955"
+   ]
+  ],
+  [
+   2070,
+   "Two Biffs",
+   "Marty follows young Biff and sees the older Biff give him the almanac. He must recover it without interfering with his earlier visit.",
+   [
+    "Biff",
+    "Marty",
+    "Almanac",
+    "Garage",
+    "1955"
+   ]
+  ],
+  [
+   2077,
+   "The Dance Again",
+   "Marty tracks Biff to the dance, where Strickland takes the book Biff has been carrying. Doc avoids drawing attention to himself while preparing for the next move.",
+   [
+    "Dance",
+    "Strickland",
+    "Biff",
+    "Marty",
     "Doc"
    ]
   ],
   [
-   2085,
-   "Back to 1955",
-   "Marty and Doc return to the day of the school dance to retrieve the almanac without interfering with their earlier selves. Marty follows Biff as the book repeatedly changes hands.",
+   2084,
+   "The Wrong Cover",
+   "Marty discovers why the confiscated book is useless and takes the real almanac from Biff. He tries to escape while the first Marty is still at the dance.",
    [
-    "1955",
-    "Biff",
     "Almanac",
-    "Dance",
     "Marty",
-    "Doc"
+    "Biff",
+    "Dance",
+    "1955"
+   ]
+  ],
+  [
+   2092,
+   "The Road Chase",
+   "Biff takes back the almanac. Doc and Marty pursue him and make another attempt to recover it on the road.",
+   [
+    "Biff",
+    "Marty",
+    "Doc",
+    "Hoverboard",
+    "Almanac"
+   ]
+  ],
+  [
+   2100,
+   "The Lightning Strike",
+   "Marty burns the book and checks that the timeline has changed. After lightning hits the DeLorean, a courier arrives with a letter.",
+   [
+    "Almanac",
+    "Lightning",
+    "Letter",
+    "DeLorean",
+    "Marty"
    ]
   ],
   [
    2105,
-   "A letter from the past",
-   "Marty destroys the almanac, undoing the altered future. A storm sends Doc and the DeLorean to an unknown destination, but a letter reveals that Doc is living in 1885.",
+   "Back to the Clock Tower",
+   "Doc’s letter says he survived and is living in 1885. Marty finds the younger Doc after his earlier trip back to 1985.",
    [
-    "Almanac",
-    "Lightning",
-    "DeLorean",
+    "Marty",
+    "Doc",
     "Letter",
-    "Western Union",
+    "Clock Tower",
     "1885"
    ]
   ],
   [
-   3020,
-   "A troubling discovery",
-   "Marty and the younger Doc recover the DeLorean hidden since 1885. Discovering evidence of Doc's impending death, Marty decides to travel further into the past.",
+   3007,
+   "Doc's Letter",
+   "Marty shows the 1955 Doc the letter that arrived from the past. They learn where the older Doc left the DeLorean.",
    [
-    "Doc",
     "Marty",
-    "Mine",
-    "Tombstone",
-    "1885",
+    "Doc",
+    "Letter",
+    "1955",
     "DeLorean"
    ]
   ],
   [
-   3040,
-   "The Old West",
-   "Marty reaches the frontier town and encounters members of his own family as well as a dangerous ancestor of Biff. He reunites with Doc, but damage to the DeLorean complicates their return.",
+   3014,
+   "The Mine and the Grave",
+   "They find the buried car and a gravestone that gives Doc's death date. Marty decides to go back and intervene.",
    [
-    "Seamus",
-    "Maggie",
-    "Buford",
+    "Mine",
+    "Gravestone",
     "Doc",
     "Marty",
-    "1885"
+    "DeLorean"
    ]
   ],
   [
-   3060,
-   "A new attachment",
-   "Doc and Marty work on a method of returning home using a locomotive. Doc meets Clara Clayton and develops feelings that make leaving the nineteenth century difficult.",
+   3021,
+   "Back to 1885",
+   "Marty drives the repaired DeLorean into the past and hides it after the fuel line is damaged. He is taken in by the McFly family.",
+   [
+    "1885",
+    "Marty",
+    "DeLorean",
+    "Seamus",
+    "Farm"
+   ]
+  ],
+  [
+   3028,
+   "The McFly Farm",
+   "Marty meets Seamus and Maggie and sees their infant son. He leaves for Hill Valley to find Doc.",
+   [
+    "Seamus",
+    "Maggie",
+    "William",
+    "Marty",
+    "Hill Valley"
+   ]
+  ],
+  [
+   3035,
+   "Mad Dog",
+   "In town Marty runs afoul of Buford Tannen. Doc saves him and takes him away from the crowd.",
+   [
+    "Buford",
+    "Marty",
+    "Doc",
+    "Saloon",
+    "Hill Valley"
+   ]
+  ],
+  [
+   3042,
+   "A Problem with Fuel",
+   "Marty tells Doc about the gravestone and shows him the damaged car. They start looking for a way to get the DeLorean up to speed.",
+   [
+    "Gravestone",
+    "Doc",
+    "DeLorean",
+    "Marty",
+    "Fuel"
+   ]
+  ],
+  [
+   3049,
+   "The Ravine",
+   "While inspecting the rail route, Doc rescues a teacher named Clara Clayton from a runaway wagon. Her survival changes the story Marty remembers about the ravine.",
+   [
+    "Clara",
+    "Doc",
+    "Ravine",
+    "Wagon",
+    "Railroad"
+   ]
+  ],
+  [
+   3056,
+   "The Town Festival",
+   "At the festival Doc and Clara grow closer. Buford challenges Marty to a showdown after their next confrontation.",
+   [
+    "Festival",
+    "Clara",
+    "Doc",
+    "Buford",
+    "Marty"
+   ]
+  ],
+  [
+   3063,
+   "A Railway Solution",
+   "Doc and Marty develop a plan to use a locomotive to push the time machine. Doc's attachment to Clara makes leaving harder.",
+   [
+    "Locomotive",
+    "Doc",
+    "Marty",
+    "Clara",
+    "DeLorean"
+   ]
+  ],
+  [
+   3070,
+   "Clara and Doc",
+   "Doc tells Clara why he must leave, but she does not believe his explanation. They part, and he goes to the saloon.",
+   [
+    "Clara",
+    "Doc",
+    "Saloon",
+    "Time Travel",
+    "Departure"
+   ]
+  ],
+  [
+   3077,
+   "The Morning of the Duel",
+   "Marty and the townspeople try to get Doc back on his feet. Buford arrives to settle the dispute with Marty.",
+   [
+    "Marty",
+    "Doc",
+    "Buford",
+    "Saloon",
+    "Showdown"
+   ]
+  ],
+  [
+   3084,
+   "Marty Faces Buford",
+   "Marty survives Buford's shot with a concealed shield and defeats him. The law takes Buford away, freeing Marty and Doc to pursue the train.",
+   [
+    "Marty",
+    "Buford",
+    "Shield",
+    "Marshal",
+    "Train"
+   ]
+  ],
+  [
+   3091,
+   "Clara Turns Back",
+   "Clara overhears evidence that Doc told her the truth and turns back to find him. Doc and Marty take control of a locomotive.",
    [
     "Clara",
     "Doc",
     "Marty",
     "Locomotive",
-    "Ravine",
-    "Time travel"
+    "Railroad"
    ]
   ],
   [
-   3085,
-   "A choice about the future",
-   "Doc struggles to explain his predicament to Clara while Marty faces a challenge from Buford. Marty begins to reconsider his habit of accepting dangerous provocations.",
+   3098,
+   "The Run to the Ravine",
+   "The locomotive pushes the DeLorean toward the unfinished bridge. Clara catches up to the train, forcing Doc to choose between the car and helping her.",
    [
     "Clara",
-    "Buford",
-    "Marty",
     "Doc",
-    "Festival",
-    "Challenge"
+    "Marty",
+    "DeLorean",
+    "Ravine"
    ]
   ],
   [
-   3108,
-   "The journey home",
-   "Marty survives the confrontation with Buford, and he and Doc attempt to send the DeLorean back to 1985. Doc remains behind with Clara after helping Marty complete the journey.",
-   [
-    "Marty",
-    "Doc",
-    "Clara",
-    "Buford",
-    "Train",
-    "DeLorean"
-   ]
-  ],
-  [
-   3116,
-   "A future unwritten",
-   "Marty returns home and avoids a decision that would have damaged his future. Doc arrives with Clara and their children in a new time machine, assuring Marty and Jennifer that their lives are not predetermined.",
+   3105,
+   "The Return to 1985",
+   "Marty makes it home, where a train destroys the DeLorean. He goes to find Jennifer.",
    [
     "Marty",
     "Jennifer",
+    "DeLorean",
+    "Needles",
+    "Train"
+   ]
+  ],
+  [
+   3113,
+   "Doc's New Train",
+   "Marty avoids a street race that would have caused a crash. Doc arrives with Clara and their sons aboard a new time machine and the families say goodbye.",
+   [
     "Doc",
     "Clara",
     "Jules",
     "Verne",
-    "1985"
+    "Locomotive"
    ]
   ]
  ],
@@ -269,667 +597,476 @@
    "id": "marty",
    "name": "Marty McFly",
    "role": "High school student",
+   "from": 1004,
    "facts": [
     [
-     1020,
-     "Plays guitar and hopes to become a musician."
+     1032,
+     "Reaches 1955 in the DeLorean."
     ],
     [
-     1020,
-     "Is dating Jennifer Parker."
+     1105,
+     "Returns to 1985 after the lightning strike."
     ],
     [
-     1040,
-     "Accidentally travels to 1955 in Doc's time machine."
-    ],
-    [
-     1060,
-     "Interferes with his parents' first meeting."
-    ],
-    [
-     1100,
-     "Restores the circumstances of his own birth."
-    ],
-    [
-     2065,
-     "Discovers that a changed past can create an unfamiliar present."
-    ],
-    [
-     2105,
-     "Destroys the sports almanac."
-    ],
-    [
-     3116,
-     "Chooses not to participate in a street race that would harm his future."
+     3108,
+     "Declines the race that would have led to a collision."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "doc",
    "name": "Emmett Brown",
    "role": "Inventor",
+   "from": 1005,
    "facts": [
     [
-     1020,
-     "Is Marty's eccentric scientist friend."
+     1024,
+     "Uses the DeLorean to send Einstein into the future."
     ],
     [
-     1040,
-     "Invents a time machine using a DeLorean."
+     1105,
+     "Survives because he read Marty's warning."
     ],
     [
-     1060,
-     "His younger self helps Marty in 1955."
-    ],
-    [
-     1114,
-     "Survives after taking precautions based on Marty's warning."
-    ],
-    [
-     2105,
-     "Is transported to 1885 by lightning."
-    ],
-    [
-     3060,
-     "Develops feelings for Clara Clayton."
-    ],
-    [
-     3108,
-     "Remains in 1885 with Clara."
-    ],
-    [
-     3116,
-     "Returns with his family in a new time machine."
+     3110,
+     "Returns with a locomotive time machine."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "jennifer",
    "name": "Jennifer Parker",
    "role": "Marty's girlfriend",
+   "from": 1009,
    "facts": [
     [
-     1020,
-     "Is in a romantic relationship with Marty."
+     2036,
+     "Sees her future family and learns about Marty's job."
     ],
     [
-     1114,
-     "Accompanies Marty and Doc toward the future."
-    ],
-    [
-     2045,
-     "Encounters her older self in 2015."
-    ],
-    [
-     2065,
-     "Is left safely at her home while Marty and Doc investigate the changed present."
-    ],
-    [
-     3116,
-     "Learns that the future shown to her is not inevitable."
+     3108,
+     "Sees evidence that the future they visited has changed."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "george",
    "name": "George McFly",
    "role": "Marty's father",
+   "from": 1014,
    "facts": [
     [
-     1020,
-     "Is frequently intimidated by his supervisor Biff."
+     1084,
+     "Defends Lorraine against Biff."
     ],
     [
-     1060,
-     "His teenage self is shy and interested in science fiction."
-    ],
-    [
-     1100,
-     "Defends Lorraine against Biff and wins her affection."
-    ],
-    [
-     1114,
+     1110,
      "Has become a successful writer in the altered present."
-    ],
-    [
-     2065,
-     "Is revealed to have been killed in the alternate history created by the almanac."
-    ],
-    [
-     2105,
-     "The altered history involving his murder is undone."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "lorraine",
    "name": "Lorraine McFly",
    "role": "Marty's mother",
+   "from": 1017,
    "facts": [
     [
-     1020,
-     "Is married to George and has three children."
+     1049,
+     "Mistakes Marty for someone named Calvin."
     ],
     [
-     1060,
-     "As a teenager, becomes attracted to Marty after he interferes with her first meeting with George."
+     1087,
+     "Kisses George at the dance."
     ],
     [
-     1100,
-     "Develops a relationship with George at the school dance."
-    ],
-    [
-     1114,
-     "Has a happier family life in the restored present."
-    ],
-    [
-     2065,
-     "Is married to Biff in the alternate history."
-    ],
-    [
-     2105,
-     "The history of her marriage to Biff is undone."
+     2049,
+     "Is married to Biff in the alternate 1985."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "biff",
    "name": "Biff Tannen",
    "role": "George's supervisor",
+   "from": 1014,
    "facts": [
     [
-     1020,
-     "Frequently intimidates George."
+     1084,
+     "Is punched by George at the dance."
     ],
     [
-     1060,
-     "His teenage self bullies George and pursues Lorraine."
-    ],
-    [
-     1100,
-     "Is confronted and defeated by George."
-    ],
-    [
-     1114,
-     "Runs a car detailing business in the changed present."
-    ],
-    [
-     2045,
-     "His elderly self steals the sports almanac and travels into the past."
-    ],
-    [
-     2065,
-     "Becomes wealthy and powerful in the altered history."
-    ],
-    [
-     2105,
-     "Loses the advantage created by the almanac when Marty destroys it."
+     2070,
+     "Gives his younger self the almanac."
     ]
    ],
    "main": true,
    "dead": null,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "dave",
    "name": "Dave McFly",
-   "role": "Marty's older brother",
+   "role": "Marty's brother",
+   "from": 1017,
    "facts": [
     [
-     1020,
-     "Is one of George and Lorraine's children."
-    ],
-    [
-     1020,
-     "Works in a fast-food restaurant in the original present."
-    ],
-    [
-     1114,
-     "Has a more successful professional life in the restored present."
+     1110,
+     "Has a different job in the altered present."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "linda",
    "name": "Linda McFly",
-   "role": "Marty's older sister",
+   "role": "Marty's sister",
+   "from": 1017,
    "facts": [
     [
-     1020,
-     "Is one of George and Lorraine's children."
-    ],
-    [
-     1020,
-     "Shares the McFly family home."
-    ],
-    [
-     1114,
-     "Her circumstances improve in the altered present."
+     1110,
+     "Appears more socially confident in the changed present."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "strickland",
    "name": "Mr. Strickland",
    "role": "School administrator",
+   "from": 1008,
    "facts": [
     [
-     1020,
-     "Criticizes Marty for his conduct at school."
-    ],
-    [
-     1080,
-     "Works at the same school in 1955."
-    ],
-    [
-     2065,
-     "Protects his property in the violent alternate 1985."
+     2077,
+     "Confiscates the book Biff has at the dance."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "einstein",
    "name": "Einstein",
    "role": "Doc's dog",
+   "from": 1021,
    "facts": [
     [
-     1040,
-     "Is Doc's pet in 1985."
-    ],
-    [
-     1040,
-     "Travels briefly into the future during the time machine demonstration."
-    ],
-    [
-     1114,
-     "Is present in the restored version of Doc's life."
+     1024,
+     "Travels one minute into the future during Doc's test."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 1040
+   "rename": []
   },
   {
    "id": "marvin",
    "name": "Marvin Berry",
    "role": "Band leader",
+   "from": 1084,
    "facts": [
     [
-     1100,
-     "Performs at the school dance in 1955."
-    ],
-    [
-     1100,
-     "Injures his hand, prompting Marty to play guitar with his band."
-    ],
-    [
-     1100,
-     "Telephones his cousin Chuck after hearing Marty's performance."
+     1091,
+     "Lets Marty take over guitar after hurting his hand."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 1100
+   "rename": []
   },
   {
    "id": "sam",
    "name": "Sam Baines",
    "role": "Lorraine's father",
+   "from": 1049,
    "facts": [
     [
-     1060,
-     "Heads the Baines household in 1955."
-    ],
-    [
-     1060,
-     "Accidentally strikes Marty with his car after Marty pushes George out of danger."
-    ],
-    [
-     1060,
-     "Brings Marty into the family home."
+     1049,
+     "Brings Marty home after the accident."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 1060
+   "rename": []
   },
   {
    "id": "stella",
    "name": "Stella Baines",
    "role": "Lorraine's mother",
+   "from": 1049,
    "facts": [
     [
-     1060,
-     "Is married to Sam Baines."
-    ],
-    [
-     1060,
-     "Is Lorraine's mother."
-    ],
-    [
-     1060,
-     "Helps care for Marty after his accident."
+     1049,
+     "Receives Marty at the Baines home."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 1060
+   "rename": []
   },
   {
    "id": "griff",
    "name": "Griff Tannen",
-   "role": "Future gang leader",
+   "role": "Teen gang leader",
+   "from": 2017,
    "facts": [
     [
      2025,
-     "Is Biff's grandson."
-    ],
-    [
-     2025,
-     "Pressures Marty McFly Jr. into participating in a crime."
-    ],
-    [
-     2025,
-     "Is arrested after a confrontation with Marty."
+     "Is arrested after his gang crashes into the courthouse."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "marty-jr",
    "name": "Marty McFly Jr.",
-   "role": "Marty's future son",
+   "role": "Marty's son",
+   "from": 2017,
    "facts": [
     [
-     2025,
-     "Is the teenage son of Marty and Jennifer in the future Doc visits."
-    ],
-    [
-     2025,
-     "Is vulnerable to pressure from Griff."
-    ],
-    [
-     2025,
-     "Avoids an expected criminal conviction after Marty intervenes."
+     2017,
+     "Is pressured by Griff at the café."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "marlene",
    "name": "Marlene McFly",
-   "role": "Marty's future daughter",
+   "role": "Marty's daughter",
+   "from": 2030,
    "facts": [
     [
-     2025,
-     "Is the daughter of Marty and Jennifer in the future Doc visits."
-    ],
-    [
-     2045,
-     "Shares the future McFly household."
-    ],
-    [
-     2045,
-     "Is Marty Jr.'s sister."
+     2030,
+     "Is seen in the future McFly household."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "needles",
    "name": "Douglas Needles",
    "role": "Marty's acquaintance",
+   "from": 2035,
    "facts": [
     [
-     2045,
-     "Works with the older Marty in 2015."
+     2035,
+     "Pressures future Marty into a scheme at work."
     ],
     [
-     2045,
-     "Persuades him to participate in an unauthorized business transaction."
-    ],
-    [
-     3116,
-     "Challenges the younger Marty to a street race, which Marty declines."
+     3108,
+     "Tries to draw Marty into a street race."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 2045
+   "rename": []
   },
   {
    "id": "seamus",
    "name": "Seamus McFly",
-   "role": "Frontier farmer",
+   "role": "Hill Valley farmer",
+   "from": 3021,
    "facts": [
     [
-     3040,
-     "Is a McFly ancestor living in 1885."
-    ],
-    [
-     3040,
-     "Provides shelter to Marty following his arrival."
-    ],
-    [
-     3085,
-     "Encourages Marty not to allow insults to dictate his decisions."
+     3028,
+     "Gives Marty shelter with his family."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 3040
+   "rename": []
   },
   {
    "id": "maggie",
    "name": "Maggie McFly",
-   "role": "Frontier resident",
+   "role": "Hill Valley farmer",
+   "from": 3021,
    "facts": [
     [
-     3040,
-     "Is married to Seamus McFly."
-    ],
-    [
-     3040,
-     "Is the mother of their infant William."
-    ],
-    [
-     3040,
-     "Helps care for Marty after his arrival in 1885."
+     3028,
+     "Meets Marty at the farm where she lives with Seamus."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 3040
+   "rename": []
   },
   {
    "id": "william",
    "name": "William McFly",
-   "role": "McFly family infant",
+   "role": "McFly infant",
+   "from": 3028,
    "facts": [
     [
-     3040,
-     "Is the infant son of Seamus and Maggie."
-    ],
-    [
-     3040,
-     "Belongs to the McFly family in 1885."
-    ],
-    [
-     3040,
-     "Is encountered by his future descendant Marty."
+     3028,
+     "Is the son of Seamus and Maggie."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 3040
+   "rename": []
   },
   {
    "id": "buford",
    "name": "Buford Tannen",
-   "role": "Frontier outlaw",
+   "role": "Outlaw",
+   "from": 3035,
    "facts": [
     [
-     3040,
-     "Is a Tannen ancestor living in Hill Valley."
+     3035,
+     "Threatens Marty in town."
     ],
     [
-     3040,
-     "Threatens Marty and has a dispute with Doc."
-    ],
-    [
-     3085,
-     "Challenges Marty to a confrontation."
-    ],
-    [
-     3108,
-     "Is defeated by Marty and arrested."
+     3084,
+     "Is defeated and taken into custody."
     ]
    ],
-   "main": true,
+   "main": false,
    "dead": null,
-   "from": 3040
+   "rename": []
   },
   {
    "id": "clara",
    "name": "Clara Clayton",
    "role": "Schoolteacher",
+   "from": 3049,
    "facts": [
     [
-     3060,
-     "Is a schoolteacher who arrives in Hill Valley in 1885."
+     3049,
+     "Doc saves her from the runaway wagon."
     ],
     [
-     3060,
-     "Survives a dangerous accident through Doc's intervention."
-    ],
-    [
-     3060,
-     "Develops a romantic relationship with Doc."
-    ],
-    [
-     3085,
-     "Initially rejects Doc's explanation of his origins."
-    ],
-    [
-     3108,
-     "Rejoins Doc during the attempt to return to the future."
-    ],
-    [
-     3116,
-     "Has two children with Doc and travels with him in a new time machine."
-    ]
-   ],
-   "main": true,
-   "dead": null,
-   "from": 3060
-  },
-  {
-   "id": "marshal",
-   "name": "Marshal James Strickland",
-   "role": "Frontier lawman",
-   "facts": [
-    [
-     3040,
-     "Maintains order in Hill Valley in 1885."
-    ],
-    [
-     3040,
-     "Confronts Buford's disruptive behavior."
-    ],
-    [
-     3085,
-     "Represents local law enforcement during the growing conflict."
+     3110,
+     "Returns with him and their children."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 3040
+   "rename": []
+  },
+  {
+   "id": "marshal",
+   "name": "Marshal Strickland",
+   "role": "Hill Valley marshal",
+   "from": 3056,
+   "facts": [
+    [
+     3084,
+     "Takes Buford into custody after the duel."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "jules",
    "name": "Jules Brown",
    "role": "Doc's son",
+   "from": 3110,
    "facts": [
     [
-     3116,
-     "Is the son of Doc and Clara."
-    ],
-    [
-     3116,
-     "Has a brother named Verne."
-    ],
-    [
-     3116,
-     "Travels with his parents in their time machine."
+     3110,
+     "Arrives with his family aboard the locomotive."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 3116
+   "rename": []
   },
   {
    "id": "verne",
    "name": "Verne Brown",
    "role": "Doc's son",
+   "from": 3110,
    "facts": [
     [
-     3116,
-     "Is the son of Doc and Clara."
-    ],
-    [
-     3116,
-     "Has a brother named Jules."
-    ],
-    [
-     3116,
-     "Travels with his family in their time machine."
+     3110,
+     "Is introduced with his brother Jules."
     ]
    ],
    "main": false,
    "dead": null,
-   "from": 3116
+   "rename": []
   }
  ],
  "links": [
   [
    "marty",
    "doc",
-   1020
+   1005
   ],
   [
    "marty",
    "jennifer",
-   1020
+   1009
+  ],
+  [
+   "biff",
+   "george",
+   1014
+  ],
+  [
+   "marty",
+   "dave",
+   1017
+  ],
+  [
+   "marty",
+   "linda",
+   1017
+  ],
+  [
+   "doc",
+   "einstein",
+   1021
+  ],
+  [
+   "marty",
+   "marvin",
+   1091
+  ],
+  [
+   "griff",
+   "biff",
+   2025
+  ],
+  [
+   "doc",
+   "clara",
+   3049
+  ],
+  [
+   "marty",
+   "buford",
+   3035
   ],
   [
    "marty",
@@ -939,16 +1076,6 @@
   [
    "marty",
    "lorraine",
-   1020
-  ],
-  [
-   "marty",
-   "dave",
-   1020
-  ],
-  [
-   "marty",
-   "linda",
    1020
   ],
   [
@@ -963,11 +1090,6 @@
   ],
   [
    "george",
-   "biff",
-   1020
-  ],
-  [
-   "george",
    "dave",
    1020
   ],
@@ -990,11 +1112,6 @@
    "dave",
    "linda",
    1020
-  ],
-  [
-   "doc",
-   "einstein",
-   1040
   ],
   [
    "marty",
@@ -1038,17 +1155,7 @@
   ],
   [
    "marty",
-   "marvin",
-   1100
-  ],
-  [
-   "marty",
    "griff",
-   2025
-  ],
-  [
-   "griff",
-   "biff",
    2025
   ],
   [
@@ -1069,17 +1176,17 @@
   [
    "marty",
    "marlene",
-   2025
+   2030
   ],
   [
    "jennifer",
    "marlene",
-   2025
+   2030
   ],
   [
    "marty-jr",
    "marlene",
-   2025
+   2030
   ],
   [
    "marty",
@@ -1122,11 +1229,6 @@
    3040
   ],
   [
-   "marty",
-   "buford",
-   3040
-  ],
-  [
    "buford",
    "doc",
    3040
@@ -1134,17 +1236,12 @@
   [
    "buford",
    "marshal",
-   3040
+   3056
   ],
   [
    "marty",
    "marshal",
-   3040
-  ],
-  [
-   "doc",
-   "clara",
-   3060
+   3056
   ],
   [
    "marty",
@@ -1191,31 +1288,25 @@
   [
    "marty",
    "jennifer",
-   1020,
+   1009,
    null
   ],
   [
    "george",
    "lorraine",
-   1020,
-   null
-  ],
-  [
-   "sam",
-   "stella",
-   1060,
+   1017,
    null
   ],
   [
    "seamus",
    "maggie",
-   3040,
+   3028,
    null
   ],
   [
    "doc",
    "clara",
-   3060,
+   3110,
    null
   ]
  ],
@@ -1223,92 +1314,109 @@
   [
    "george",
    "marty",
-   1020
+   1017
   ],
   [
    "lorraine",
    "marty",
-   1020
+   1017
   ],
   [
    "george",
    "dave",
-   1020
-  ],
-  [
-   "lorraine",
-   "dave",
-   1020
-  ],
-  [
-   "george",
-   "linda",
-   1020
+   1017
   ],
   [
    "lorraine",
    "linda",
-   1020
+   1017
   ],
   [
    "sam",
    "lorraine",
-   1060
+   1049
   ],
   [
    "stella",
    "lorraine",
-   1060
+   1049
   ],
   [
    "marty",
    "marty-jr",
-   2025
-  ],
-  [
-   "jennifer",
-   "marty-jr",
-   2025
+   2017
   ],
   [
    "marty",
    "marlene",
-   2025
+   2030
   ],
   [
    "jennifer",
    "marlene",
-   2025
+   2030
   ],
   [
    "seamus",
    "william",
-   3040
+   3028
   ],
   [
    "maggie",
    "william",
-   3040
+   3028
   ],
   [
    "doc",
    "jules",
-   3116
+   3110
   ],
   [
    "clara",
    "jules",
-   3116
+   3110
   ],
   [
    "doc",
    "verne",
-   3116
+   3110
   ],
   [
    "clara",
    "verne",
-   3116
+   3110
+  ],
+  [
+   "lorraine",
+   "dave",
+   1020
+  ],
+  [
+   "george",
+   "linda",
+   1020
+  ],
+  [
+   "jennifer",
+   "marty-jr",
+   2025
   ]
- ]
+ ],
+ "notes": {
+  "sources": [
+   "https://www.subtitlecat.com/subs/627/Back.to.the.Future.Part.II.1989.REMASTERED.1080p.10bit.BluRay.6CH.x265-HEVC-PSA.html",
+   "https://clip.cafe/back-the-future-part-iii-1990/meet-the-family/t/8",
+   "https://sceneclip.com/back-to-the-future/",
+   "https://thediscdb.nuro.dev/boxsets/2020-the-ultimate-trilogy-4k",
+   "https://www.1lou.me/thread-673008.htm",
+   "https://www.subtitlecat.com/subs/871/Back.to.the.Future.Part.III.1990.REMASTERED.1080p.BluRay.MGL%20-%20Copy.html",
+   "https://catalog.afi.com/Film/58401-BACK-TOTHEFUTUREPARTIII"
+  ],
+  "status": "timing review pending",
+  "timing": "Whole elapsed minutes, encoded as film × 1000 + minute. Reviewed dialogue anchors are rounded up and grouped scene summaries may be delayed. Unreviewed positions remain estimates and require reference-cut playback before spoiler-safe production use.",
+  "timing_review": [
+   "Part II: cafe confrontation around 00:16, Griff’s jail outcome at 00:24, future household and Needles from 00:29 through 00:37, workshop explanation at 00:53, courier delivery at 01:38–01:39, 1885 confirmation at 01:40 and return to Doc at 01:41–01:42.",
+   "Part III: Doc introduces the children about 01:49:44 on the cited clip alignment."
+  ]
+ }
 }

@@ -652,6 +652,10 @@
     [
      5012,
      "Takes Geralt and Yennefer away from Rivia before continuing her own journey."
+    ],
+    [
+     5005,
+     "Escapes from Tir ná Lia on Kelpie with Ihuarraquax’s help."
     ]
    ],
    "main": true,
@@ -700,6 +704,10 @@
     [
      5012,
      "Is gravely wounded during the pogrom in Rivia."
+    ],
+    [
+     5003,
+     "Overhears Stefan Skellen identify where Vilgefortz is keeping Yennefer."
     ]
    ],
    "main": true,
@@ -744,6 +752,10 @@
     [
      5012,
      "Collapses after attempting to save Geralt in Rivia."
+    ],
+    [
+     5011,
+     "Takes Ciri to face the Lodge at Montecalvo."
     ]
    ],
    "main": true,
@@ -1176,6 +1188,10 @@
     [
      5009,
      "Dies during the fighting at Stygga."
+    ],
+    [
+     4003,
+     "Leaves Meve’s army with the rest of the company."
     ]
    ],
    "main": true,
@@ -1198,6 +1214,10 @@
     [
      5006,
      "Meets Jarre as part of the forces heading toward Brenna."
+    ],
+    [
+     5008,
+     "Fights on the Northern side at Brenna."
     ]
    ],
    "main": false,
@@ -1506,6 +1526,512 @@
    ],
    "main": false,
    "dead": null
+  },
+  {
+   "id": "lambert",
+   "name": "Lambert",
+   "role": "Kaer Morhen witcher",
+   "from": 1002,
+   "facts": [
+    [
+     1002,
+     "Helps train Ciri at the keep."
+    ],
+    [
+     1002,
+     "Initially sees little reason to train her differently from a boy."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "eskel",
+   "name": "Eskel",
+   "role": "Kaer Morhen witcher",
+   "from": 1002,
+   "facts": [
+    [
+     1002,
+     "Helps care for and train Ciri."
+    ],
+    [
+     1002,
+     "Defers to Triss’s expertise when the witchers discuss Ciri’s needs."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "coen",
+   "name": "Coën",
+   "role": "Witcher at Kaer Morhen",
+   "from": 1002,
+   "facts": [
+    [
+     1002,
+     "Winters with the witchers at Kaer Morhen."
+    ],
+    [
+     1003,
+     "Trains alongside Ciri as she learns to use a sword."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "wenck",
+   "name": "Vilfrid Wenck",
+   "role": "Caravan commissar",
+   "from": 1004,
+   "facts": [
+    [
+     1004,
+     "Leads the caravan that Yarpen asks to take in Geralt’s group."
+    ],
+    [
+     1004,
+     "The journey puts his party in the path of a Scoia’tael ambush."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "linus",
+   "name": "Linus Pitt",
+   "role": "Naturalist on the barge",
+   "from": 1005,
+   "facts": [
+    [
+     1005,
+     "Travels on the vessel where Geralt has taken work."
+    ],
+    [
+     1005,
+     "Tries to classify the creature Geralt encounters."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "myhrman",
+   "name": "Myhrman",
+   "role": "Oxenfurt supplier",
+   "from": 1006,
+   "facts": [
+    [
+     1006,
+     "Is recognized by Shani as someone who has entertained Rience."
+    ],
+    [
+     1006,
+     "Philippa extracts information from his mind when he refuses to talk."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "codringher",
+   "name": "Codringher",
+   "role": "Investigator in Dorian",
+   "from": 2001,
+   "facts": [
+    [
+     2001,
+     "Geralt hires him to look into the hunt for Ciri."
+    ],
+    [
+     2001,
+     "Suggests using another girl to send Ciri’s pursuers in the wrong direction."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "fenn",
+   "name": "Fenn",
+   "role": "Researcher in Dorian",
+   "from": 2001,
+   "facts": [
+    [
+     2001,
+     "Works with Codringher when Geralt consults them."
+    ],
+    [
+     2001,
+     "Connects the Child of Elder Blood to a prophecy."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "giancardi",
+   "name": "Molnar Giancardi",
+   "role": "Gors Velen banker",
+   "from": 2002,
+   "facts": [
+    [
+     2002,
+     "Handles financial arrangements for Yennefer."
+    ],
+    [
+     2002,
+     "Lets his clerk escort Ciri through the town."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "fabio",
+   "name": "Fabio Sachs",
+   "role": "Bank clerk",
+   "from": 2002,
+   "facts": [
+    [
+     2002,
+     "Accompanies Ciri around Gors Velen."
+    ],
+    [
+     2002,
+     "Shows her Thanedd from the city wall."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "margarita",
+   "name": "Margarita Laux-Antille",
+   "role": "Aretuza sorceress",
+   "from": 2002,
+   "facts": [
+    [
+     2002,
+     "Meets Ciri in Gors Velen and learns she is traveling with Yennefer."
+    ],
+    [
+     3001,
+     "Takes part in Philippa’s first steps toward a new gathering of sorceresses."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "francesca",
+   "name": "Francesca Findabair",
+   "role": "Elven sorceress",
+   "from": 2004,
+   "facts": [
+    [
+     2004,
+     "Is caught up in the arrests on Thanedd before fighting breaks out."
+    ],
+    [
+     2005,
+     "Has become queen of Dol Blathanna."
+    ],
+    [
+     3006,
+     "Helps restore Yennefer from the jade statuette."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "kayleigh",
+   "name": "Kayleigh",
+   "role": "Member of the Rats",
+   "from": 2007,
+   "facts": [
+    [
+     2007,
+     "Ciri frees him during the fighting at Glyswen."
+    ],
+    [
+     4002,
+     "Dies with the other Rats at Jealousy."
+    ]
+   ],
+   "main": false,
+   "dead": 4002,
+   "rename": []
+  },
+  {
+   "id": "vissegerd",
+   "name": "Marshal Vissegerd",
+   "role": "Temerian commander",
+   "from": 3004,
+   "facts": [
+    [
+     3004,
+     "Has Geralt and Dandelion taken to him."
+    ],
+    [
+     3004,
+     "Accuses Geralt of giving Ciri to Nilfgaard."
+    ],
+    [
+     3005,
+     "Loses his prisoners after Regis helps them escape."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "assire",
+   "name": "Assire var Anahid",
+   "role": "Nilfgaardian sorceress",
+   "from": 3005,
+   "facts": [
+    [
+     3005,
+     "Discusses the false Ciri with Fringilla."
+    ],
+    [
+     3006,
+     "Helps disclose what they learned to the Lodge."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "ida",
+   "name": "Ida Emean",
+   "role": "Elven sorceress",
+   "from": 3006,
+   "facts": [
+    [
+     3006,
+     "Assists Francesca in restoring Yennefer."
+    ],
+    [
+     3006,
+     "Is involved in the discussions at Montecalvo about Ciri’s future."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "hotspurn",
+   "name": "Hotspurn",
+   "role": "Rats’ acquaintance",
+   "from": 4002,
+   "facts": [
+    [
+     4002,
+     "Tells Ciri about both the supposed princess and the bounty hunter in Jealousy."
+    ],
+    [
+     4002,
+     "Is mortally wounded before Ciri takes his mare."
+    ]
+   ],
+   "main": false,
+   "dead": 4002,
+   "rename": []
+  },
+  {
+   "id": "fulko",
+   "name": "Fulko Artevelde",
+   "role": "Nilfgaardian prefect",
+   "from": 4005,
+   "facts": [
+    [
+     4005,
+     "Offers passage to Geralt if he acts against Nightingale."
+    ],
+    [
+     4005,
+     "Releases Angoulême into Geralt’s care as part of the arrangement."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "esterad",
+   "name": "Esterad Thyssen",
+   "role": "King of Kovir",
+   "from": 4008,
+   "facts": [
+    [
+     4008,
+     "Hears Dijkstra’s request for aid."
+    ],
+    [
+     4008,
+     "Arranges indirect assistance in spite of public neutrality."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "zuleyka",
+   "name": "Queen Zuleyka",
+   "role": "Queen of Kovir",
+   "from": 4008,
+   "facts": [
+    [
+     4008,
+     "Discusses the request for help with Esterad."
+    ],
+    [
+     4008,
+     "Gives him an example that helps him find a compromise."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "crach",
+   "name": "Crach an Craite",
+   "role": "Skellige lord",
+   "from": 4009,
+   "facts": [
+    [
+     4009,
+     "Gives Yennefer freedom to pursue her investigation on the islands."
+    ],
+    [
+     4009,
+     "Provides information about the place where Ciri’s parents disappeared."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "anna-henrietta",
+   "name": "Anna Henrietta",
+   "role": "Duchess of Toussaint",
+   "from": 5003,
+   "facts": [
+    [
+     5003,
+     "Takes up with Dandelion while the company spends the winter in Toussaint."
+    ],
+    [
+     5010,
+     "Dandelion is banished from her court after his infidelity comes to light."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "auberon",
+   "name": "Auberon Muircetach",
+   "role": "Aen Elle king",
+   "from": 5005,
+   "facts": [
+    [
+     5005,
+     "The Aen Elle demand that Ciri have a child with him."
+    ],
+    [
+     5005,
+     "Dies after taking a potion."
+    ]
+   ],
+   "main": false,
+   "dead": 5005,
+   "rename": []
+  },
+  {
+   "id": "eredin",
+   "name": "Eredin Bréacc Glas",
+   "role": "Aen Elle commander",
+   "from": 5005,
+   "facts": [
+    [
+     5005,
+     "Helps enforce the conditions placed on Ciri’s departure."
+    ],
+    [
+     5005,
+     "Opposes Ciri’s escape on the River Easnadh."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "ihuarr",
+   "name": "Ihuarraquax",
+   "role": "Unicorn",
+   "from": 2006,
+   "facts": [
+    [
+     2006,
+     "Helps Ciri survive in the Korath Desert."
+    ],
+    [
+     5005,
+     "Helps Ciri escape from Tir ná Lia."
+    ],
+    [
+     5006,
+     "Travels with Ciri as she moves between worlds."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "rusty",
+   "name": "Milo Vanderbeck",
+   "role": "Field surgeon",
+   "from": 5008,
+   "facts": [
+    [
+     5008,
+     "Treats casualties at Brenna alongside Shani and other medics."
+    ],
+    [
+     5008,
+     "The emergency brings wounded people with very different experiences of the battle to his field station."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
   }
  ],
  "links": [
@@ -1838,6 +2364,166 @@
    "ciri",
    "philippa",
    5011
+  ],
+  [
+   "lambert",
+   "ciri",
+   1002
+  ],
+  [
+   "eskel",
+   "ciri",
+   1002
+  ],
+  [
+   "coen",
+   "ciri",
+   1002
+  ],
+  [
+   "wenck",
+   "yarpen",
+   1004
+  ],
+  [
+   "linus",
+   "geralt",
+   1005
+  ],
+  [
+   "myhrman",
+   "shani",
+   1006
+  ],
+  [
+   "myhrman",
+   "philippa",
+   1006
+  ],
+  [
+   "codringher",
+   "geralt",
+   2001
+  ],
+  [
+   "fenn",
+   "codringher",
+   2001
+  ],
+  [
+   "giancardi",
+   "yennefer",
+   2002
+  ],
+  [
+   "fabio",
+   "giancardi",
+   2002
+  ],
+  [
+   "fabio",
+   "ciri",
+   2002
+  ],
+  [
+   "margarita",
+   "ciri",
+   2002
+  ],
+  [
+   "francesca",
+   "tissaia",
+   2004
+  ],
+  [
+   "kayleigh",
+   "ciri",
+   2007
+  ],
+  [
+   "kayleigh",
+   "bonhart",
+   4002
+  ],
+  [
+   "vissegerd",
+   "geralt",
+   3004
+  ],
+  [
+   "assire",
+   "fringilla",
+   3005
+  ],
+  [
+   "ida",
+   "francesca",
+   3006
+  ],
+  [
+   "ida",
+   "yennefer",
+   3006
+  ],
+  [
+   "hotspurn",
+   "ciri",
+   4002
+  ],
+  [
+   "fulko",
+   "geralt",
+   4005
+  ],
+  [
+   "fulko",
+   "angouleme",
+   4005
+  ],
+  [
+   "esterad",
+   "dijkstra",
+   4008
+  ],
+  [
+   "esterad",
+   "zuleyka",
+   4008
+  ],
+  [
+   "crach",
+   "yennefer",
+   4009
+  ],
+  [
+   "anna-henrietta",
+   "dandelion",
+   5003
+  ],
+  [
+   "auberon",
+   "ciri",
+   5005
+  ],
+  [
+   "auberon",
+   "eredin",
+   5005
+  ],
+  [
+   "eredin",
+   "ciri",
+   5005
+  ],
+  [
+   "ihuarr",
+   "ciri",
+   2006
+  ],
+  [
+   "rusty",
+   "shani",
+   5008
   ]
  ],
  "couples": [
@@ -1852,6 +2538,17 @@
    "fringilla",
    5003,
    5004
+  ],
+  [
+   "esterad",
+   "zuleyka",
+   4008
+  ],
+  [
+   "anna-henrietta",
+   "dandelion",
+   5003,
+   5010
   ]
  ],
  "kids": [

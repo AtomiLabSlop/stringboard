@@ -1,47 +1,47 @@
 {
  "id": "harrypotter",
- "title": "Harry Potter (all seven books)",
+ "title": "Harry Potter",
  "type": "book",
  "background": "assets/bg/harrypotter.webp",
- "unit": "Chapter",
- "partLabel": "Book",
  "parts": [
   {
-   "n": "1. Philosopher's Stone",
+   "n": "Philosopher's Stone",
    "short": "Philosopher's Stone",
    "chapters": 17
   },
   {
-   "n": "2. Chamber of Secrets",
+   "n": "Chamber of Secrets",
    "short": "Chamber of Secrets",
    "chapters": 18
   },
   {
-   "n": "3. Prisoner of Azkaban",
+   "n": "Prisoner of Azkaban",
    "short": "Prisoner of Azkaban",
    "chapters": 22
   },
   {
-   "n": "4. Goblet of Fire",
+   "n": "Goblet of Fire",
    "short": "Goblet of Fire",
    "chapters": 37
   },
   {
-   "n": "5. Order of the Phoenix",
+   "n": "Order of the Phoenix",
    "short": "Order of the Phoenix",
    "chapters": 38
   },
   {
-   "n": "6. Half-Blood Prince",
+   "n": "Half-Blood Prince",
    "short": "Half-Blood Prince",
    "chapters": 30
   },
   {
-   "n": "7. Deathly Hallows",
+   "n": "Deathly Hallows",
    "short": "Deathly Hallows",
-   "chapters": 36
+   "chapters": 37
   }
  ],
+ "unit": "Chapter",
+ "partLabel": "Book",
  "matcher": {
   "model": "Xenova/all-MiniLM-L6-v2",
   "sizeMB": 23,
@@ -51,591 +51,2392 @@
   {
    "ch": 1001,
    "title": "The Boy Who Lived",
-   "text": "Baby Harry survives Voldemort's attack and is left with his aunt and uncle, the Dursleys.",
+   "text": "The Dursleys notice strange activity as the wizarding world celebrates Voldemort's disappearance. Dumbledore, McGonagall and Hagrid leave the orphaned Harry at Privet Drive.",
    "kw": [
-    "dursleys",
-    "privet drive",
-    "scar",
-    "baby",
-    "doorstep"
+    "Privet Drive",
+    "Dursleys",
+    "Harry",
+    "Dumbledore",
+    "McGonagall",
+    "Hagrid"
+   ]
+  },
+  {
+   "ch": 1002,
+   "title": "The Vanishing Glass",
+   "text": "Harry accompanies the Dursleys to the zoo. A boa appears to understand him, and the glass of its enclosure vanishes.",
+   "kw": [
+    "Zoo",
+    "Harry",
+    "Dudley",
+    "boa",
+    "glass"
+   ]
+  },
+  {
+   "ch": 1003,
+   "title": "The Letters from No One",
+   "text": "Letters addressed to Harry keep arriving despite Vernon's attempts to intercept them. The family retreats to a hut offshore.",
+   "kw": [
+    "Letters",
+    "Harry",
+    "Vernon",
+    "Privet Drive",
+    "hut"
    ]
   },
   {
    "ch": 1004,
    "title": "The Keeper of the Keys",
-   "text": "On his eleventh birthday the giant Hagrid tells Harry he is a wizard.",
+   "text": "Hagrid arrives on Harry's birthday and tells him he is a wizard. Harry learns how his parents died and that he has a place at Hogwarts.",
    "kw": [
-    "hagrid",
-    "you're a wizard",
+    "Hagrid",
+    "Harry",
+    "Hogwarts",
     "letter",
-    "birthday",
-    "hut on the rock"
+    "Voldemort"
+   ]
+  },
+  {
+   "ch": 1005,
+   "title": "Diagon Alley",
+   "text": "Hagrid takes Harry shopping for school supplies and picks up a package from a Gringotts vault. Harry buys a wand whose core is linked to Voldemort's.",
+   "kw": [
+    "Diagon Alley",
+    "Gringotts",
+    "Hagrid",
+    "Ollivander",
+    "wand"
    ]
   },
   {
    "ch": 1006,
-   "title": "Platform Nine and Three-Quarters",
-   "text": "On the Hogwarts Express Harry befriends Ron Weasley, meets Hermione Granger and turns down Draco Malfoy.",
+   "title": "The Journey from Platform Nine and Three-Quarters",
+   "text": "The Weasleys help Harry find his train. He befriends Ron, meets Hermione and refuses Draco's offer of friendship.",
    "kw": [
-    "train",
-    "platform",
-    "ron",
-    "hermione",
-    "draco",
-    "chocolate frog"
+    "Hogwarts Express",
+    "Ron",
+    "Hermione",
+    "Draco",
+    "Weasleys"
    ]
   },
   {
    "ch": 1007,
    "title": "The Sorting Hat",
-   "text": "Harry, Ron and Hermione are sorted into Gryffindor.",
+   "text": "The Sorting Hat puts Harry, Ron and Hermione in Gryffindor, while Draco joins Slytherin. Harry notices Professor Snape watching him during the feast.",
    "kw": [
-    "sorting hat",
-    "gryffindor",
+    "Sorting Hat",
+    "Gryffindor",
+    "Slytherin",
+    "Snape",
     "feast"
+   ]
+  },
+  {
+   "ch": 1008,
+   "title": "The Potions Master",
+   "text": "Snape singles Harry out during Potions. At Hagrid's hut, Harry reads about an attempted break-in at Gringotts.",
+   "kw": [
+    "Snape",
+    "Potions",
+    "Hagrid",
+    "Gringotts",
+    "break-in"
+   ]
+  },
+  {
+   "ch": 1009,
+   "title": "The Midnight Duel",
+   "text": "Harry shows a talent for flying and is recruited for Quidditch. A nighttime trip ends with the children finding a three-headed dog guarding a trapdoor.",
+   "kw": [
+    "Flying",
+    "Quidditch",
+    "Draco",
+    "Neville",
+    "trapdoor"
    ]
   },
   {
    "ch": 1010,
    "title": "Hallowe'en",
-   "text": "After Harry and Ron save Hermione from a troll, the three become friends.",
+   "text": "A troll gets into Hogwarts while Hermione is alone in a bathroom. Harry and Ron help save her, and the three become friends.",
    "kw": [
-    "troll",
-    "halloween",
-    "bathroom",
-    "friends"
+    "Troll",
+    "Hermione",
+    "Harry",
+    "Ron",
+    "bathroom"
+   ]
+  },
+  {
+   "ch": 1011,
+   "title": "Quidditch",
+   "text": "Harry's broom bucks during his first match, and Hermione interrupts Snape, whom she suspects of jinxing it. Hagrid lets slip that Nicolas Flamel is involved with what the dog guards.",
+   "kw": [
+    "Quidditch",
+    "broom",
+    "Snape",
+    "Hermione",
+    "Flamel"
+   ]
+  },
+  {
+   "ch": 1012,
+   "title": "The Mirror of Erised",
+   "text": "Harry receives an Invisibility Cloak and discovers a mirror that shows him his family. Dumbledore explains what the mirror reflects and asks him to stop visiting it.",
+   "kw": [
+    "Cloak",
+    "mirror",
+    "Harry",
+    "Dumbledore",
+    "Christmas"
    ]
   },
   {
    "ch": 1013,
    "title": "Nicolas Flamel",
-   "text": "The friends learn the three-headed dog guards the Philosopher's Stone, made by Nicolas Flamel.",
+   "text": "The trio identifies Flamel as the maker of the Philosopher's Stone. Harry later overhears Snape questioning Quirrell in the Forbidden Forest.",
    "kw": [
-    "flamel",
-    "philosopher's stone",
-    "fluffy",
-    "elixir"
+    "Flamel",
+    "Stone",
+    "Snape",
+    "Quirrell",
+    "forest"
+   ]
+  },
+  {
+   "ch": 1014,
+   "title": "Norbert the Norwegian Ridgeback",
+   "text": "Hagrid hatches a dragon. Harry and Hermione arrange to hand it over, but they are caught on their way back through the castle.",
+   "kw": [
+    "Hagrid",
+    "Norbert",
+    "dragon",
+    "Charlie",
+    "tower"
+   ]
+  },
+  {
+   "ch": 1015,
+   "title": "The Forbidden Forest",
+   "text": "During detention, Harry finds a hooded figure drinking unicorn blood. Firenze carries him to safety and explains what such blood can do.",
+   "kw": [
+    "Detention",
+    "unicorn",
+    "Firenze",
+    "forest",
+    "Harry"
+   ]
+  },
+  {
+   "ch": 1016,
+   "title": "Through the Trapdoor",
+   "text": "Harry, Ron and Hermione get past the dog and tackle the protections under the trapdoor. Harry goes on alone after the chess and potion trials.",
+   "kw": [
+    "Trapdoor",
+    "Fluffy",
+    "chess",
+    "potions",
+    "Stone"
    ]
   },
   {
    "ch": 1017,
    "title": "The Man with Two Faces",
-   "text": "Quirrell, not Snape, wanted the Stone; Voldemort lives on the back of his head. Quirrell dies and the Stone is destroyed.",
+   "text": "Harry finds Quirrell with Voldemort beneath the school. He obtains the Stone through the mirror and later learns from Dumbledore why Quirrell could not touch him.",
    "kw": [
-    "quirrell",
-    "two faces",
+    "Quirrell",
+    "Voldemort",
     "mirror",
-    "stone destroyed"
+    "Stone",
+    "Dumbledore"
+   ]
+  },
+  {
+   "ch": 2001,
+   "title": "The Worst Birthday",
+   "text": "Harry spends his birthday at Privet Drive without hearing from his friends. A visitor appears in his bedroom while Vernon entertains guests.",
+   "kw": [
+    "Harry",
+    "birthday",
+    "Dursleys",
+    "Privet Drive",
+    "bedroom"
    ]
   },
   {
    "ch": 2002,
    "title": "Dobby's Warning",
-   "text": "The house-elf Dobby warns Harry not to go back to Hogwarts.",
+   "text": "Dobby says Harry must stay away from Hogwarts and admits holding back his letters. After Dobby disrupts the dinner, the Dursleys lock Harry in his room.",
    "kw": [
-    "dobby",
-    "pudding",
-    "warning",
-    "house-elf"
+    "Dobby",
+    "Harry",
+    "letters",
+    "dinner",
+    "warning"
+   ]
+  },
+  {
+   "ch": 2003,
+   "title": "The Burrow",
+   "text": "Ron, Fred and George free Harry with a flying car. Harry stays with the Weasleys and meets their family at home.",
+   "kw": [
+    "Ron",
+    "Fred",
+    "George",
+    "flying car",
+    "Burrow"
+   ]
+  },
+  {
+   "ch": 2004,
+   "title": "At Flourish and Blotts",
+   "text": "A Floo Powder mishap lands Harry in Knockturn Alley. At a book signing he meets Lockhart, and Lucius Malfoy quarrels with Arthur Weasley.",
+   "kw": [
+    "Floo Powder",
+    "Knockturn Alley",
+    "Lockhart",
+    "Lucius",
+    "bookshop"
+   ]
+  },
+  {
+   "ch": 2005,
+   "title": "The Whomping Willow",
+   "text": "Harry and Ron cannot get through the barrier to the train. They fly to Hogwarts and crash into a tree that strikes back.",
+   "kw": [
+    "Barrier",
+    "flying car",
+    "Willow",
+    "Hogwarts",
+    "Ron"
+   ]
+  },
+  {
+   "ch": 2006,
+   "title": "Gilderoy Lockhart",
+   "text": "Ron receives a Howler, and Lockhart releases Cornish pixies during his first lesson. Hermione gets the creatures under control.",
+   "kw": [
+    "Lockhart",
+    "pixies",
+    "Howler",
+    "Ron",
+    "Hermione"
+   ]
+  },
+  {
+   "ch": 2007,
+   "title": "Mudbloods and Murmurs",
+   "text": "Draco insults Hermione at Quidditch practice, and Ron's retaliatory spell backfires. Later Harry hears a voice while serving detention with Lockhart.",
+   "kw": [
+    "Draco",
+    "Hermione",
+    "Ron",
+    "detention",
+    "voice"
+   ]
+  },
+  {
+   "ch": 2008,
+   "title": "The Deathday Party",
+   "text": "Harry and his friends attend Nearly Headless Nick's party. They find Mrs Norris petrified beside a message about the Chamber of Secrets.",
+   "kw": [
+    "Nick",
+    "deathday",
+    "Mrs Norris",
+    "Chamber",
+    "message"
    ]
   },
   {
    "ch": 2009,
    "title": "The Writing on the Wall",
-   "text": "The caretaker's cat is found petrified: the Chamber of Secrets has been opened.",
+   "text": "Professor Binns recounts the legend of the Chamber and Slytherin's heir. The trio considers using Polyjuice Potion to question Draco.",
    "kw": [
-    "chamber of secrets",
-    "mrs norris",
-    "petrified",
-    "writing"
+    "Binns",
+    "Slytherin",
+    "Chamber",
+    "Draco",
+    "Polyjuice"
+   ]
+  },
+  {
+   "ch": 2010,
+   "title": "The Rogue Bludger",
+   "text": "A Bludger targets Harry during a match, and Lockhart removes the bones from his injured arm. Dobby visits the hospital wing, where another petrified student is soon brought in.",
+   "kw": [
+    "Quidditch",
+    "Bludger",
+    "Dobby",
+    "Lockhart",
+    "Colin"
    ]
   },
   {
    "ch": 2011,
    "title": "The Duelling Club",
-   "text": "Harry speaks Parseltongue and the school suspects he is Slytherin's heir.",
+   "text": "Harry speaks to a snake at the Duelling Club, alarming other students. He later comes upon Justin and Nearly Headless Nick after an attack.",
    "kw": [
-    "duelling club",
-    "parseltongue",
-    "snake",
-    "heir"
+    "Duelling",
+    "Parseltongue",
+    "Justin",
+    "Nick",
+    "Harry"
+   ]
+  },
+  {
+   "ch": 2012,
+   "title": "The Polyjuice Potion",
+   "text": "Harry and Ron disguise themselves as Slytherin students and learn that Draco does not know who the heir is. Hermione's ingredient mix leaves her with feline features.",
+   "kw": [
+    "Polyjuice",
+    "Draco",
+    "Harry",
+    "Ron",
+    "Hermione"
+   ]
+  },
+  {
+   "ch": 2013,
+   "title": "The Very Secret Diary",
+   "text": "Harry discovers that a blank diary answers him in writing. Tom Riddle shows him a memory in which Hagrid is blamed for opening the Chamber.",
+   "kw": [
+    "Diary",
+    "Tom Riddle",
+    "Hagrid",
+    "memory",
+    "Chamber"
    ]
   },
   {
    "ch": 2014,
    "title": "Cornelius Fudge",
-   "text": "Hagrid is sent to Azkaban and Dumbledore is removed from the school.",
+   "text": "Hermione and Penelope Clearwater are petrified. Fudge takes Hagrid to Azkaban, and Lucius brings an order suspending Dumbledore.",
    "kw": [
-    "fudge",
-    "azkaban",
-    "hagrid arrested",
-    "lucius"
+    "Hermione",
+    "Fudge",
+    "Hagrid",
+    "Dumbledore",
+    "Lucius"
+   ]
+  },
+  {
+   "ch": 2015,
+   "title": "Aragog",
+   "text": "Harry and Ron follow spiders into the forest. Aragog tells them Hagrid did not open the Chamber and that a girl died in a bathroom.",
+   "kw": [
+    "Aragog",
+    "forest",
+    "spiders",
+    "Hagrid",
+    "bathroom"
+   ]
+  },
+  {
+   "ch": 2016,
+   "title": "The Chamber of Secrets",
+   "text": "A clue from Hermione identifies the monster, and Ginny is taken into the Chamber. Harry and Ron bring Lockhart to its entrance in Myrtle's bathroom.",
+   "kw": [
+    "Basilisk",
+    "Ginny",
+    "Myrtle",
+    "Lockhart",
+    "Chamber"
    ]
   },
   {
    "ch": 2017,
    "title": "The Heir of Slytherin",
-   "text": "Ginny was taken into the Chamber. Tom Riddle's diary memory is Voldemort; Harry kills the basilisk and destroys the diary.",
+   "text": "In the Chamber, Riddle identifies himself as Voldemort and explains how he used Ginny. Harry kills the basilisk and destroys the diary, freeing her.",
    "kw": [
-    "tom riddle",
-    "diary",
+    "Riddle",
+    "Voldemort",
+    "Ginny",
+    "Fawkes",
     "basilisk",
-    "sword",
-    "fawkes"
+    "diary"
    ]
   },
   {
    "ch": 2018,
    "title": "Dobby's Reward",
-   "text": "Harry tricks Lucius Malfoy into freeing Dobby.",
+   "text": "Dumbledore explains Harry's connection to Voldemort. Harry tricks Lucius into handing Dobby a sock and frees him.",
    "kw": [
-    "sock",
-    "freed",
-    "lucius"
+    "Dumbledore",
+    "Harry",
+    "Lucius",
+    "Dobby",
+    "sock"
+   ]
+  },
+  {
+   "ch": 3001,
+   "title": "Owl Post",
+   "text": "Harry secretly studies under his covers during the holidays. Birthday parcels and letters reach him from his friends.",
+   "kw": [
+    "Harry",
+    "Hedwig",
+    "birthday",
+    "letters",
+    "Privet Drive"
+   ]
+  },
+  {
+   "ch": 3002,
+   "title": "Aunt Marge's Big Mistake",
+   "text": "Marge insults Harry's parents during dinner and inflates after he loses his temper. Harry leaves Privet Drive with his trunk.",
+   "kw": [
+    "Marge",
+    "Harry",
+    "Dursleys",
+    "magic",
+    "trunk"
    ]
   },
   {
    "ch": 3003,
    "title": "The Knight Bus",
-   "text": "Sirius Black, said to be Voldemort's follower, has escaped from Azkaban.",
+   "text": "Harry spots a large black dog and boards the Knight Bus. He learns about Sirius Black's escape and meets Fudge at the Leaky Cauldron.",
    "kw": [
-    "sirius black",
-    "escaped",
-    "knight bus",
-    "azkaban"
+    "Black dog",
+    "Knight Bus",
+    "Sirius",
+    "Fudge",
+    "Leaky Cauldron"
+   ]
+  },
+  {
+   "ch": 3004,
+   "title": "The Leaky Cauldron",
+   "text": "Harry spends the remaining holiday in Diagon Alley and reunites with Ron and Hermione. He overhears the Weasley parents discussing whether to warn him about Black.",
+   "kw": [
+    "Diagon Alley",
+    "Ron",
+    "Hermione",
+    "Crookshanks",
+    "Sirius"
    ]
   },
   {
    "ch": 3005,
    "title": "The Dementor",
-   "text": "Dementors guard the school. Remus Lupin is the new Defence teacher.",
+   "text": "A Dementor searches the Hogwarts Express, and Harry collapses. Professor Lupin drives it away and gives Harry chocolate.",
    "kw": [
-    "dementor",
-    "lupin",
-    "train",
-    "chocolate"
+    "Dementor",
+    "Lupin",
+    "Harry",
+    "chocolate",
+    "Hogwarts Express"
+   ]
+  },
+  {
+   "ch": 3006,
+   "title": "Talons and Tea Leaves",
+   "text": "Trelawney reads danger in Harry's tea leaves. In Hagrid's first lesson, Buckbeak injures Draco after Draco insults him.",
+   "kw": [
+    "Trelawney",
+    "Grim",
+    "Buckbeak",
+    "Hagrid",
+    "Draco"
+   ]
+  },
+  {
+   "ch": 3007,
+   "title": "The Boggart in the Wardrobe",
+   "text": "Lupin teaches the class how to repel a boggart. Neville begins by facing a boggart that takes Snape's form.",
+   "kw": [
+    "Lupin",
+    "boggart",
+    "Neville",
+    "Snape",
+    "wardrobe"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "Flight of the Fat Lady",
+   "text": "Harry stays behind during the Hogsmeade outing and visits Lupin. After the Halloween feast, the students discover that the Fat Lady's portrait has been slashed.",
+   "kw": [
+    "Hogsmeade",
+    "Lupin",
+    "Harry",
+    "Fat Lady",
+    "Halloween"
+   ]
+  },
+  {
+   "ch": 3009,
+   "title": "Grim Defeat",
+   "text": "Dementors interrupt a Quidditch match, and Harry falls from his broom. His Nimbus is carried into the Whomping Willow and destroyed.",
+   "kw": [
+    "Quidditch",
+    "Dementors",
+    "Harry",
+    "Nimbus",
+    "Willow"
    ]
   },
   {
    "ch": 3010,
    "title": "The Marauder's Map",
-   "text": "Harry learns Black was his parents' friend and is said to have betrayed them.",
+   "text": "Fred and George give Harry a map with a passage to Hogsmeade. There he overhears adults say Black was his father's friend and is his godfather.",
    "kw": [
-    "marauder's map",
-    "betrayed",
-    "godfather",
-    "hogsmeade"
+    "Map",
+    "twins",
+    "Hogsmeade",
+    "Sirius",
+    "James"
+   ]
+  },
+  {
+   "ch": 3011,
+   "title": "The Firebolt",
+   "text": "Harry receives a Firebolt from an unknown sender. Hermione reports it to McGonagall, who takes it for inspection.",
+   "kw": [
+    "Firebolt",
+    "Christmas",
+    "Hermione",
+    "McGonagall",
+    "Harry"
+   ]
+  },
+  {
+   "ch": 3012,
+   "title": "The Patronus",
+   "text": "Lupin begins teaching Harry to repel Dementors with a Patronus. The practice forces Harry to confront the memories he hears around them.",
+   "kw": [
+    "Lupin",
+    "Harry",
+    "Patronus",
+    "Dementors",
+    "boggart"
+   ]
+  },
+  {
+   "ch": 3013,
+   "title": "Gryffindor versus Ravenclaw",
+   "text": "Harry rides the returned Firebolt against Ravenclaw. When figures dressed as Dementors approach, he casts a Patronus and catches the Snitch.",
+   "kw": [
+    "Firebolt",
+    "Ravenclaw",
+    "Patronus",
+    "Snitch",
+    "Quidditch"
+   ]
+  },
+  {
+   "ch": 3014,
+   "title": "Snape's Grudge",
+   "text": "Harry sneaks back to Hogsmeade and is caught after Draco sees him. Snape questions him about the map, and Lupin takes it away.",
+   "kw": [
+    "Hogsmeade",
+    "Snape",
+    "Lupin",
+    "map",
+    "Draco"
+   ]
+  },
+  {
+   "ch": 3015,
+   "title": "The Quidditch Final",
+   "text": "Hermione lashes out at Draco as the dispute over Buckbeak continues. Harry helps Gryffindor win the Quidditch Cup against Slytherin.",
+   "kw": [
+    "Hermione",
+    "Draco",
+    "Buckbeak",
+    "Quidditch",
+    "Cup"
+   ]
+  },
+  {
+   "ch": 3016,
+   "title": "Professor Trelawney's Prediction",
+   "text": "Trelawney makes an unexpected prediction during Harry's exam. The trio visits Hagrid before Buckbeak's scheduled execution, and Hermione finds Scabbers there.",
+   "kw": [
+    "Trelawney",
+    "exam",
+    "Hagrid",
+    "Buckbeak",
+    "Scabbers"
+   ]
+  },
+  {
+   "ch": 3017,
+   "title": "Cat, Rat and Dog",
+   "text": "A large dog drags Ron into a tunnel beneath the Whomping Willow. Harry and Hermione follow to the Shrieking Shack and encounter Sirius Black.",
+   "kw": [
+    "Ron",
+    "dog",
+    "Willow",
+    "Shack",
+    "Sirius"
+   ]
+  },
+  {
+   "ch": 3018,
+   "title": "Moony, Wormtail, Padfoot and Prongs",
+   "text": "Lupin explains that he is a werewolf and that his school friends learned to transform into animals. He and Sirius insist Scabbers is Peter Pettigrew.",
+   "kw": [
+    "Lupin",
+    "Sirius",
+    "Scabbers",
+    "Pettigrew",
+    "Marauders"
    ]
   },
   {
    "ch": 3019,
    "title": "The Servant of Lord Voldemort",
-   "text": "Ron's rat is Peter Pettigrew, the real traitor. Sirius is innocent and is Harry's godfather.",
+   "text": "Sirius and Lupin force Pettigrew to take human form. Harry stops them from killing him and chooses to take him back to the castle.",
    "kw": [
-    "scabbers",
-    "pettigrew",
-    "shrieking shack",
-    "innocent",
-    "wormtail"
+    "Pettigrew",
+    "Sirius",
+    "Lupin",
+    "Harry",
+    "Shack"
+   ]
+  },
+  {
+   "ch": 3020,
+   "title": "The Dementor's Kiss",
+   "text": "Lupin transforms in the moonlight, and Pettigrew escapes. Dementors threaten Harry and Sirius by the lake until a Patronus drives them back.",
+   "kw": [
+    "Lupin",
+    "Pettigrew",
+    "Sirius",
+    "Dementors",
+    "lake"
    ]
   },
   {
    "ch": 3021,
    "title": "Hermione's Secret",
-   "text": "With a Time-Turner, Harry and Hermione save Sirius and Buckbeak. Pettigrew escapes.",
+   "text": "Hermione uses her Time-Turner to take Harry back several hours. They save Buckbeak, Harry casts the Patronus he saw earlier, and Sirius escapes.",
    "kw": [
-    "time-turner",
-    "buckbeak",
-    "patronus",
-    "escape"
+    "Time-Turner",
+    "Hermione",
+    "Harry",
+    "Buckbeak",
+    "Sirius"
+   ]
+  },
+  {
+   "ch": 3022,
+   "title": "Owl Post Again",
+   "text": "Lupin resigns and returns Harry's map. Sirius sends Harry a letter giving him permission to visit Hogsmeade and confirms that he sent the Firebolt.",
+   "kw": [
+    "Lupin",
+    "map",
+    "Sirius",
+    "Firebolt",
+    "letter"
    ]
   },
   {
    "ch": 4001,
    "title": "The Riddle House",
-   "text": "Voldemort, Wormtail and Nagini plot in an old house; they kill a caretaker who overhears.",
+   "text": "Frank Bryce investigates a light in the deserted Riddle house. He overhears Voldemort and Wormtail discussing a plan and is killed.",
    "kw": [
-    "riddle house",
-    "frank bryce",
-    "nagini",
-    "plot"
+    "Frank Bryce",
+    "Riddle house",
+    "Voldemort",
+    "Wormtail",
+    "Nagini"
+   ]
+  },
+  {
+   "ch": 4002,
+   "title": "The Scar",
+   "text": "Harry wakes with his scar hurting after dreaming about the Riddle house. He writes to Sirius for advice.",
+   "kw": [
+    "Harry",
+    "scar",
+    "dream",
+    "Sirius",
+    "letter"
+   ]
+  },
+  {
+   "ch": 4003,
+   "title": "The Invitation",
+   "text": "The Weasleys invite Harry to the Quidditch World Cup. Vernon agrees to let him leave after Harry mentions Sirius.",
+   "kw": [
+    "Weasleys",
+    "World Cup",
+    "Vernon",
+    "Harry",
+    "invitation"
+   ]
+  },
+  {
+   "ch": 4004,
+   "title": "Back to the Burrow",
+   "text": "The Weasleys arrive through the Dursleys' fireplace and find it blocked. Dudley's tongue swells after he eats a sweet Fred dropped.",
+   "kw": [
+    "Fireplace",
+    "Floo Powder",
+    "Dudley",
+    "Fred",
+    "sweet"
+   ]
+  },
+  {
+   "ch": 4005,
+   "title": "Weasleys' Wizard Wheezes",
+   "text": "Harry settles in at the Burrow and meets Bill and Charlie. Molly objects to the twins' plans for a joke business.",
+   "kw": [
+    "Bill",
+    "Charlie",
+    "Molly",
+    "twins",
+    "Burrow"
+   ]
+  },
+  {
+   "ch": 4006,
+   "title": "The Portkey",
+   "text": "The group walks to Stoatshead Hill and meets Amos and Cedric Diggory. A boot transports them to the World Cup campsite.",
+   "kw": [
+    "Portkey",
+    "boot",
+    "Amos",
+    "Cedric",
+    "World Cup"
+   ]
+  },
+  {
+   "ch": 4007,
+   "title": "Bagman and Crouch",
+   "text": "Harry encounters Ministry officials Ludo Bagman and Barty Crouch near the campsite. The twins bet on a narrow combination of results in the final.",
+   "kw": [
+    "Bagman",
+    "Crouch",
+    "twins",
+    "bet",
+    "campsite"
+   ]
+  },
+  {
+   "ch": 4008,
+   "title": "The Quidditch World Cup",
+   "text": "Ireland wins the final even though Bulgaria's Viktor Krum catches the Snitch. Harry also encounters Winky, who is holding a seat for Crouch.",
+   "kw": [
+    "Ireland",
+    "Bulgaria",
+    "Krum",
+    "Snitch",
+    "Winky"
    ]
   },
   {
    "ch": 4009,
    "title": "The Dark Mark",
-   "text": "After the Quidditch World Cup, someone casts the Dark Mark into the sky.",
+   "text": "Masked figures terrorize the camp after the match. The Dark Mark appears above the woods, and Winky is found with Harry's missing wand.",
    "kw": [
-    "world cup",
-    "dark mark",
-    "winky",
-    "krum"
+    "Dark Mark",
+    "Winky",
+    "wand",
+    "woods",
+    "World Cup"
+   ]
+  },
+  {
+   "ch": 4010,
+   "title": "Mayhem at the Ministry",
+   "text": "The group returns to the Burrow, where Molly has been following the news. Arthur goes to help the Ministry deal with the aftermath.",
+   "kw": [
+    "Ministry",
+    "Molly",
+    "Arthur",
+    "Burrow",
+    "newspaper"
+   ]
+  },
+  {
+   "ch": 4011,
+   "title": "Aboard the Hogwarts Express",
+   "text": "Arthur leaves to help with a disturbance at Alastor Moody's home. On the train, Draco hints that Hogwarts is hosting something unusual.",
+   "kw": [
+    "Moody",
+    "Arthur",
+    "Draco",
+    "Hogwarts Express",
+    "rumors"
+   ]
+  },
+  {
+   "ch": 4012,
+   "title": "The Triwizard Tournament",
+   "text": "Dumbledore announces that Hogwarts will host the Triwizard Tournament and that only students aged seventeen or older may enter. A man introduced as Moody arrives to teach Defence Against the Dark Arts.",
+   "kw": [
+    "Tournament",
+    "Dumbledore",
+    "age limit",
+    "Hogwarts",
+    "Moody"
+   ]
+  },
+  {
+   "ch": 4013,
+   "title": "Mad-Eye Moody",
+   "text": "The new Defence professor turns Draco into a ferret after Draco tries to curse Harry from behind. McGonagall stops the punishment.",
+   "kw": [
+    "Moody",
+    "Draco",
+    "ferret",
+    "McGonagall",
+    "Harry"
+   ]
+  },
+  {
+   "ch": 4014,
+   "title": "The Unforgivable Curses",
+   "text": "The new Defence professor demonstrates three curses on spiders. Hermione notices how badly the demonstration affects Neville.",
+   "kw": [
+    "Defence",
+    "spiders",
+    "Neville",
+    "Hermione",
+    "curses"
+   ]
+  },
+  {
+   "ch": 4015,
+   "title": "Beauxbatons and Durmstrang",
+   "text": "The two visiting schools arrive at Hogwarts for the tournament. Harry recognizes Krum among the Durmstrang students.",
+   "kw": [
+    "Beauxbatons",
+    "Durmstrang",
+    "Krum",
+    "carriage",
+    "ship"
+   ]
+  },
+  {
+   "ch": 4016,
+   "title": "The Goblet of Fire",
+   "text": "The Goblet selects Fleur, Krum and Cedric as champions, then produces a fourth name. Harry is called forward despite being underage.",
+   "kw": [
+    "Goblet",
+    "Fleur",
+    "Krum",
+    "Cedric",
+    "Harry"
    ]
   },
   {
    "ch": 4017,
    "title": "The Four Champions",
-   "text": "The Goblet of Fire picks Harry as a fourth Triwizard champion, next to Cedric, Fleur and Krum.",
+   "text": "The judges question Harry and decide the Goblet's contract requires him to compete. Ron doubts Harry's account of how his name was entered.",
    "kw": [
-    "goblet of fire",
-    "champions",
-    "cedric",
-    "fleur",
-    "krum"
+    "Champions",
+    "contract",
+    "Harry",
+    "Ron",
+    "judges"
+   ]
+  },
+  {
+   "ch": 4018,
+   "title": "The Weighing of the Wands",
+   "text": "Rita Skeeter interviews Harry before Ollivander inspects the champions' wands. Harry sends Sirius news of what has happened.",
+   "kw": [
+    "Ollivander",
+    "wands",
+    "Rita",
+    "Harry",
+    "champions"
+   ]
+  },
+  {
+   "ch": 4019,
+   "title": "The Hungarian Horntail",
+   "text": "Hagrid shows Harry the dragons intended for the first task. Sirius warns Harry about Karkaroff and tries to advise him before Ron interrupts.",
+   "kw": [
+    "Hagrid",
+    "dragons",
+    "Horntail",
+    "Sirius",
+    "Karkaroff"
    ]
   },
   {
    "ch": 4020,
    "title": "The First Task",
-   "text": "Harry gets past a dragon.",
+   "text": "Harry summons his broom and flies around the Horntail to collect a golden egg. Ron recognizes the danger Harry faced, and the friends reconcile.",
    "kw": [
-    "dragon",
-    "first task",
-    "horntail",
-    "accio"
+    "Horntail",
+    "broom",
+    "golden egg",
+    "Ron",
+    "first task"
+   ]
+  },
+  {
+   "ch": 4021,
+   "title": "The House-Elf Liberation Front",
+   "text": "Hermione takes Harry and Ron to the Hogwarts kitchens. They meet Dobby, now employed by Hogwarts, and find Winky distressed about losing her position.",
+   "kw": [
+    "Hermione",
+    "Dobby",
+    "Winky",
+    "kitchens",
+    "house-elves"
+   ]
+  },
+  {
+   "ch": 4022,
+   "title": "The Unexpected Task",
+   "text": "Students learn that the champions must open the Yule Ball. Harry asks Cho, who already has a partner, and eventually arranges to go with Parvati.",
+   "kw": [
+    "Yule Ball",
+    "Cho",
+    "Harry",
+    "Parvati",
+    "champions"
    ]
   },
   {
    "ch": 4023,
    "title": "The Yule Ball",
-   "text": "The Yule Ball; Hagrid is revealed to be half-giant.",
+   "text": "The champions open the dance, and Hermione arrives with Krum. Harry and Ron overhear Hagrid tell Madame Maxime about his giant mother.",
    "kw": [
-    "yule ball",
-    "dance",
-    "half-giant",
-    "parvati"
+    "Ball",
+    "Krum",
+    "Hermione",
+    "Hagrid",
+    "Maxime"
+   ]
+  },
+  {
+   "ch": 4024,
+   "title": "Rita Skeeter's Scoop",
+   "text": "Rita publishes an article about Hagrid's ancestry, and he withdraws from teaching. Dumbledore supports him when Harry and his friends visit.",
+   "kw": [
+    "Rita",
+    "Hagrid",
+    "Dumbledore",
+    "giants",
+    "article"
+   ]
+  },
+  {
+   "ch": 4025,
+   "title": "The Egg and the Eye",
+   "text": "Harry follows Cedric's advice and opens the egg underwater. On his way back, he sees Barty Crouch's name on the map in Snape's office.",
+   "kw": [
+    "Golden egg",
+    "prefects' bathroom",
+    "Myrtle",
+    "map",
+    "Crouch"
+   ]
+  },
+  {
+   "ch": 4026,
+   "title": "The Second Task",
+   "text": "Dobby gives Harry gillyweed so he can search the lake. Harry brings Ron back and also rescues Fleur's sister when she fails to reach her.",
+   "kw": [
+    "Lake",
+    "gillyweed",
+    "Dobby",
+    "Ron",
+    "Gabrielle"
+   ]
+  },
+  {
+   "ch": 4027,
+   "title": "Padfoot Returns",
+   "text": "Sirius meets the trio in a cave near Hogsmeade. He tells them about Crouch's career and the conviction of Crouch's son.",
+   "kw": [
+    "Sirius",
+    "cave",
+    "Crouch",
+    "Azkaban",
+    "Hogsmeade"
    ]
   },
   {
    "ch": 4028,
    "title": "The Madness of Mr Crouch",
-   "text": "Barty Crouch Sr appears raving in the forest, then vanishes.",
+   "text": "Harry and Krum encounter a disoriented Crouch near the forest. Harry returns with Dumbledore to find Krum stunned and Crouch gone.",
    "kw": [
-    "crouch",
-    "forest",
-    "madness",
-    "krum stunned"
+    "Crouch",
+    "Krum",
+    "Harry",
+    "Dumbledore",
+    "forest"
+   ]
+  },
+  {
+   "ch": 4029,
+   "title": "The Dream",
+   "text": "Harry dreams of Voldemort punishing Wormtail and goes to tell Dumbledore. He finds the headmaster discussing the disappearance with Ministry officials.",
+   "kw": [
+    "Dream",
+    "Voldemort",
+    "Wormtail",
+    "Dumbledore",
+    "Ministry"
+   ]
+  },
+  {
+   "ch": 4030,
+   "title": "The Pensieve",
+   "text": "Harry enters Dumbledore's memories and watches several hearings, including the sentencing of Crouch's son. Dumbledore later discusses the memory and Harry's dream.",
+   "kw": [
+    "Pensieve",
+    "Crouch",
+    "trial",
+    "Karkaroff",
+    "Dumbledore"
+   ]
+  },
+  {
+   "ch": 4031,
+   "title": "The Third Task",
+   "text": "The champions enter a maze in pursuit of the Cup. Harry and Cedric reach it together and agree to take it at the same time.",
+   "kw": [
+    "Maze",
+    "Cup",
+    "Harry",
+    "Cedric",
+    "champions"
    ]
   },
   {
    "ch": 4032,
    "title": "Flesh, Blood and Bone",
-   "text": "The cup is a Portkey to a graveyard. Wormtail kills Cedric, and Voldemort returns to a body using Harry's blood.",
+   "text": "The Cup transports Harry and Cedric to a graveyard, where Wormtail kills Cedric. Wormtail uses a ritual to restore Voldemort to a body.",
    "kw": [
+    "Graveyard",
+    "Wormtail",
+    "Cedric",
+    "Voldemort",
+    "ritual"
+   ]
+  },
+  {
+   "ch": 4033,
+   "title": "The Death Eaters",
+   "text": "Voldemort summons the Death Eaters and recounts how he survived. He unties Harry and makes him prepare to duel.",
+   "kw": [
+    "Voldemort",
+    "Death Eaters",
+    "Harry",
     "graveyard",
-    "cedric dies",
-    "voldemort returns",
-    "portkey"
+    "Dark Mark"
+   ]
+  },
+  {
+   "ch": 4034,
+   "title": "Priori Incantatem",
+   "text": "Harry's wand locks with Voldemort's, producing echoes of some of Voldemort's victims. Harry breaks away, retrieves Cedric and reaches the Cup.",
+   "kw": [
+    "Wands",
+    "Harry",
+    "Voldemort",
+    "Cedric",
+    "Cup"
    ]
   },
   {
    "ch": 4035,
    "title": "Veritaserum",
-   "text": "'Moody' is Barty Crouch Jr in disguise; he killed his father and set up Harry's path.",
+   "text": "The Defence professor takes Harry away from the grounds and exposes his involvement. Dumbledore's group rescues Harry, discovers the real Moody and questions Barty Crouch Jr.",
    "kw": [
-    "veritaserum",
-    "crouch junior",
-    "fake moody",
-    "polyjuice"
+    "Crouch Jr.",
+    "Moody",
+    "Veritaserum",
+    "Polyjuice",
+    "Dumbledore"
    ]
   },
   {
    "ch": 4036,
    "title": "The Parting of the Ways",
-   "text": "Fudge refuses to believe Voldemort is back.",
+   "text": "Harry recounts the graveyard events. Fudge refuses to accept Voldemort's return, and Dumbledore begins organizing a response.",
    "kw": [
-    "fudge",
-    "denial",
-    "order",
-    "parting"
+    "Fudge",
+    "Dumbledore",
+    "Harry",
+    "Sirius",
+    "Ministry"
+   ]
+  },
+  {
+   "ch": 4037,
+   "title": "The Beginning",
+   "text": "Dumbledore tells the school how Cedric died. Hermione reveals Rita's means of spying, and Harry gives his prize money to Fred and George.",
+   "kw": [
+    "Cedric",
+    "Dumbledore",
+    "Rita",
+    "twins",
+    "prize money"
    ]
   },
   {
    "ch": 5001,
    "title": "Dudley Demented",
-   "text": "Dementors attack Harry and Dudley in Little Whinging.",
+   "text": "Dementors attack Harry and Dudley near Privet Drive. Harry drives them away with a Patronus and helps Dudley home.",
    "kw": [
-    "dementors",
-    "dudley",
-    "underage magic",
-    "alley"
+    "Harry",
+    "Dudley",
+    "Dementors",
+    "Patronus",
+    "Privet Drive"
+   ]
+  },
+  {
+   "ch": 5002,
+   "title": "A Peck of Owls",
+   "text": "Ministry letters threaten Harry's schooling and warn of a hearing. A Howler addressed to Petunia persuades her to keep Harry in the house.",
+   "kw": [
+    "Owls",
+    "Ministry",
+    "Petunia",
+    "Howler",
+    "hearing"
+   ]
+  },
+  {
+   "ch": 5003,
+   "title": "The Advance Guard",
+   "text": "A group of witches and wizards collects Harry from Privet Drive. Tonks and Moody help escort him by broom to a concealed address.",
+   "kw": [
+    "Tonks",
+    "Moody",
+    "Harry",
+    "brooms",
+    "advance guard"
    ]
   },
   {
    "ch": 5004,
    "title": "Number Twelve, Grimmauld Place",
-   "text": "The Order of the Phoenix meets at Sirius's family house.",
+   "text": "Harry reunites with Ron and Hermione at the Order's headquarters. He is angry that they have been unable to tell him much over the summer.",
    "kw": [
-    "grimmauld place",
-    "order of the phoenix",
-    "kreacher",
-    "tonks"
+    "Harry",
+    "Ron",
+    "Hermione",
+    "Grimmauld Place",
+    "Order"
+   ]
+  },
+  {
+   "ch": 5005,
+   "title": "The Order of the Phoenix",
+   "text": "Sirius and the adults explain what the Order has been doing since Voldemort's return. Harry learns the Ministry is resisting Dumbledore's warnings.",
+   "kw": [
+    "Sirius",
+    "Order",
+    "Ministry",
+    "Dumbledore",
+    "Voldemort"
+   ]
+  },
+  {
+   "ch": 5006,
+   "title": "The Noble and Most Ancient House of Black",
+   "text": "The group cleans Sirius's family home and encounters Kreacher. Sirius explains the family tapestry and his break with his relatives.",
+   "kw": [
+    "Sirius",
+    "Kreacher",
+    "tapestry",
+    "Black family",
+    "Grimmauld Place"
+   ]
+  },
+  {
+   "ch": 5007,
+   "title": "The Ministry of Magic",
+   "text": "Arthur takes Harry to the Ministry for his hearing. They discover it has been moved and hurry to the courtroom.",
+   "kw": [
+    "Arthur",
+    "Harry",
+    "Ministry",
+    "hearing",
+    "courtroom"
+   ]
+  },
+  {
+   "ch": 5008,
+   "title": "The Hearing",
+   "text": "Fudge presides over Harry's hearing, and Dumbledore brings Mrs Figg as a witness. The court clears Harry of the charges.",
+   "kw": [
+    "Fudge",
+    "Dumbledore",
+    "Mrs Figg",
+    "Harry",
+    "hearing"
+   ]
+  },
+  {
+   "ch": 5009,
+   "title": "The Woes of Mrs Weasley",
+   "text": "Ron and Hermione receive prefect badges. Harry later finds Molly facing a boggart that shows her loved ones dead.",
+   "kw": [
+    "Ron",
+    "Hermione",
+    "prefects",
+    "Molly",
+    "boggart"
+   ]
+  },
+  {
+   "ch": 5010,
+   "title": "Luna Lovegood",
+   "text": "Harry meets Luna on the Hogwarts Express. At school he sees creatures pulling the carriages that most of his friends cannot see.",
+   "kw": [
+    "Luna",
+    "Neville",
+    "Harry",
+    "carriages",
+    "Hogwarts Express"
+   ]
+  },
+  {
+   "ch": 5011,
+   "title": "The Sorting Hat's New Song",
+   "text": "The Sorting Hat urges cooperation between the houses. The new teacher, Dolores Umbridge, interrupts Dumbledore with a speech about Ministry policy.",
+   "kw": [
+    "Sorting Hat",
+    "Umbridge",
+    "Dumbledore",
+    "feast",
+    "Hogwarts"
    ]
   },
   {
    "ch": 5012,
    "title": "Professor Umbridge",
-   "text": "Ministry official Dolores Umbridge takes over Defence teaching.",
+   "text": "Umbridge insists on teaching Defence from a book without practical work. Harry disputes her account of Voldemort and receives detention.",
    "kw": [
-    "umbridge",
-    "detention",
+    "Umbridge",
+    "Defence",
+    "Harry",
+    "textbook",
+    "detention"
+   ]
+  },
+  {
+   "ch": 5013,
+   "title": "Detention with Dolores",
+   "text": "Umbridge makes Harry write lines using a quill that cuts the words into his hand. Harry has difficulty telling his friends what the detention involves.",
+   "kw": [
+    "Umbridge",
+    "Harry",
     "quill",
-    "ministry"
+    "detention",
+    "scar"
+   ]
+  },
+  {
+   "ch": 5014,
+   "title": "Percy and Padfoot",
+   "text": "Percy urges Ron to distance himself from Harry. Sirius contacts the trio through the common-room fire and discusses Umbridge and the Ministry.",
+   "kw": [
+    "Percy",
+    "Ron",
+    "Sirius",
+    "fireplace",
+    "Umbridge"
+   ]
+  },
+  {
+   "ch": 5015,
+   "title": "The Hogwarts High Inquisitor",
+   "text": "Ministry decrees give Umbridge power to inspect other teachers. Hermione suggests that Harry teach practical defence to interested students.",
+   "kw": [
+    "Umbridge",
+    "inspections",
+    "decrees",
+    "Hermione",
+    "Defence"
+   ]
+  },
+  {
+   "ch": 5016,
+   "title": "In the Hog's Head",
+   "text": "Students gather in Hogsmeade to ask Harry to teach them. Hermione has the volunteers sign a list.",
+   "kw": [
+    "Hog's Head",
+    "Hermione",
+    "Harry",
+    "students",
+    "list"
+   ]
+  },
+  {
+   "ch": 5017,
+   "title": "Educational Decree Number Twenty-Four",
+   "text": "Umbridge bans unapproved student groups after the meeting. Harry finds that the ban reaches school clubs and the Quidditch teams.",
+   "kw": [
+    "Umbridge",
+    "decree",
+    "clubs",
+    "Quidditch",
+    "students"
    ]
   },
   {
    "ch": 5018,
    "title": "Dumbledore's Army",
-   "text": "Harry teaches a secret defence group.",
+   "text": "Dobby tells Harry about the Room of Requirement. The students meet there, name their group and begin practising Disarming Charms.",
    "kw": [
-    "dumbledore's army",
-    "room of requirement",
-    "da",
-    "coins"
+    "Dobby",
+    "Room of Requirement",
+    "DA",
+    "Harry",
+    "Disarming Charm"
+   ]
+  },
+  {
+   "ch": 5019,
+   "title": "The Lion and the Serpent",
+   "text": "Gryffindor beats Slytherin, but Draco provokes a fight after the match. Umbridge bans Harry and the twins from playing, and Hagrid returns.",
+   "kw": [
+    "Quidditch",
+    "Draco",
+    "Harry",
+    "twins",
+    "Hagrid"
+   ]
+  },
+  {
+   "ch": 5020,
+   "title": "Hagrid's Tale",
+   "text": "Hagrid tells Harry, Ron and Hermione about his mission with Madame Maxime to contact the giants. He explains how the meeting with their leaders went wrong.",
+   "kw": [
+    "Hagrid",
+    "Maxime",
+    "giants",
+    "mission",
+    "Order"
+   ]
+  },
+  {
+   "ch": 5021,
+   "title": "The Eye of the Snake",
+   "text": "Harry has a private moment with Cho after a meeting. Later he sees a snake attack Arthur in a vision and tells the adults what he saw.",
+   "kw": [
+    "Cho",
+    "Harry",
+    "Arthur",
+    "snake",
+    "vision"
    ]
   },
   {
    "ch": 5022,
-   "title": "St Mungo's",
-   "text": "Harry dreams a snake attacks Mr Weasley, and it's real.",
+   "title": "St Mungo's Hospital for Magical Maladies and Injuries",
+   "text": "Dumbledore verifies Harry's warning and arranges help for Arthur. Harry joins the Weasleys and visits Arthur in hospital.",
    "kw": [
-    "snake",
-    "arthur",
-    "st mungo's",
+    "Dumbledore",
+    "Arthur",
+    "Weasleys",
+    "St Mungo's",
     "vision"
+   ]
+  },
+  {
+   "ch": 5023,
+   "title": "Christmas on the Closed Ward",
+   "text": "The group visits Arthur over Christmas and finds Lockhart on another ward. Harry's friends see Neville visiting his parents.",
+   "kw": [
+    "St Mungo's",
+    "Lockhart",
+    "Neville",
+    "Longbottoms",
+    "Christmas"
+   ]
+  },
+  {
+   "ch": 5024,
+   "title": "Occlumency",
+   "text": "Snape says Harry must learn to close his mind against intrusion. Their first lessons expose memories Harry would rather keep private.",
+   "kw": [
+    "Snape",
+    "Harry",
+    "Occlumency",
+    "memories",
+    "Voldemort"
+   ]
+  },
+  {
+   "ch": 5025,
+   "title": "The Beetle at Bay",
+   "text": "News arrives of a mass escape from Azkaban. In Hogsmeade, Hermione and Luna arrange for Harry to tell his story to Rita Skeeter.",
+   "kw": [
+    "Azkaban",
+    "Luna",
+    "Hermione",
+    "Rita",
+    "Hogsmeade"
+   ]
+  },
+  {
+   "ch": 5026,
+   "title": "Seen and Unforeseen",
+   "text": "Harry's interview appears in The Quibbler, and Umbridge bans it. Umbridge sacks Trelawney, but Dumbledore appoints Firenze in her place.",
+   "kw": [
+    "Quibbler",
+    "Umbridge",
+    "Trelawney",
+    "Firenze",
+    "Dumbledore"
    ]
   },
   {
    "ch": 5027,
    "title": "The Centaur and the Sneak",
-   "text": "The DA is betrayed; Dumbledore escapes rather than be arrested.",
+   "text": "Marietta exposes the defence group. Dumbledore takes responsibility for the meetings and escapes rather than let the Ministry arrest him.",
    "kw": [
-    "betrayed",
-    "marietta",
-    "dumbledore escapes",
-    "fawkes"
+    "Marietta",
+    "DA",
+    "Umbridge",
+    "Dumbledore",
+    "Fawkes"
+   ]
+  },
+  {
+   "ch": 5028,
+   "title": "Snape's Worst Memory",
+   "text": "During Occlumency, Harry looks into the Pensieve and sees James and Sirius humiliating Snape at school. Snape discovers him and ends the lesson.",
+   "kw": [
+    "Snape",
+    "Pensieve",
+    "James",
+    "Sirius",
+    "Harry"
+   ]
+  },
+  {
+   "ch": 5029,
+   "title": "Career Advice",
+   "text": "Harry discusses becoming an Auror with McGonagall and speaks to Sirius and Lupin about his father's behavior. Fred and George leave Hogwarts after creating a disturbance for Umbridge.",
+   "kw": [
+    "Auror",
+    "McGonagall",
+    "Umbridge",
+    "twins",
+    "Sirius"
+   ]
+  },
+  {
+   "ch": 5030,
+   "title": "Grawp",
+   "text": "Hagrid leads Harry and Hermione into the forest and introduces them to his giant half-brother. He asks them to check on Grawp if he has to leave.",
+   "kw": [
+    "Hagrid",
+    "Grawp",
+    "Hermione",
+    "Harry",
+    "forest"
+   ]
+  },
+  {
+   "ch": 5031,
+   "title": "O.W.L.s",
+   "text": "The fifth-years sit their exams. Harry sees Hagrid attacked during a nighttime test and later has a vision of Sirius in danger.",
+   "kw": [
+    "Exams",
+    "Hagrid",
+    "McGonagall",
+    "Sirius",
+    "vision"
+   ]
+  },
+  {
+   "ch": 5032,
+   "title": "Out of the Fire",
+   "text": "Harry tries to check on Sirius through Umbridge's fireplace, and Kreacher says Sirius is gone. Umbridge catches the students, and Hermione claims they are hiding a weapon.",
+   "kw": [
+    "Kreacher",
+    "Sirius",
+    "fireplace",
+    "Umbridge",
+    "Hermione"
+   ]
+  },
+  {
+   "ch": 5033,
+   "title": "Fight and Flight",
+   "text": "Hermione leads Umbridge into the forest, where centaurs carry her away. Harry and his friends fly to London on Thestrals.",
+   "kw": [
+    "Umbridge",
+    "centaurs",
+    "forest",
+    "Thestrals",
+    "London"
+   ]
+  },
+  {
+   "ch": 5034,
+   "title": "The Department of Mysteries",
+   "text": "The students search the Department of Mysteries for Sirius and find a prophecy labeled for Harry. Death Eaters appear and demand that he hand it over.",
+   "kw": [
+    "Department",
+    "prophecy",
+    "Harry",
+    "Death Eaters",
+    "Ministry"
    ]
   },
   {
    "ch": 5035,
    "title": "Beyond the Veil",
-   "text": "A trap at the Department of Mysteries. Bellatrix kills Sirius.",
+   "text": "The students and members of the Order fight the Death Eaters. Bellatrix strikes Sirius, who falls through the veil.",
    "kw": [
-    "department of mysteries",
+    "Sirius",
+    "Bellatrix",
     "veil",
-    "sirius dies",
-    "prophecy"
+    "Order",
+    "Death Eaters"
+   ]
+  },
+  {
+   "ch": 5036,
+   "title": "The Only One He Ever Feared",
+   "text": "Dumbledore duels Voldemort at the Ministry. Ministry officials see Voldemort before he disappears and can no longer dismiss Harry's account.",
+   "kw": [
+    "Dumbledore",
+    "Voldemort",
+    "Fudge",
+    "duel",
+    "Ministry"
    ]
   },
   {
    "ch": 5037,
    "title": "The Lost Prophecy",
-   "text": "Dumbledore tells Harry the prophecy: one must kill the other.",
+   "text": "Dumbledore tells Harry what the prophecy said and explains the role Kreacher played in the trap. He tells Harry why he has lived with Petunia.",
    "kw": [
-    "prophecy",
-    "neither can live",
-    "dumbledore",
-    "neville"
+    "Prophecy",
+    "Kreacher",
+    "Petunia",
+    "Dumbledore",
+    "Harry"
+   ]
+  },
+  {
+   "ch": 5038,
+   "title": "The Second War Begins",
+   "text": "The Ministry publicly acknowledges Voldemort's return. Harry leaves Hogwarts grieving Sirius and finds members of the Order waiting at the station.",
+   "kw": [
+    "Ministry",
+    "Sirius",
+    "Order",
+    "Hogwarts",
+    "station"
+   ]
+  },
+  {
+   "ch": 6001,
+   "title": "The Other Minister",
+   "text": "The British Prime Minister recalls his meetings with Fudge. Fudge introduces his successor, Rufus Scrimgeour, as attacks in both worlds increase.",
+   "kw": [
+    "Prime Minister",
+    "Fudge",
+    "Scrimgeour",
+    "Ministry",
+    "attacks"
    ]
   },
   {
    "ch": 6002,
    "title": "Spinner's End",
-   "text": "Snape makes an Unbreakable Vow to help Draco with a task from Voldemort.",
+   "text": "Narcissa visits Snape with Bellatrix and asks him to help Draco. Snape makes an Unbreakable Vow to protect Draco and finish his task if necessary.",
    "kw": [
-    "spinner's end",
-    "unbreakable vow",
-    "narcissa",
-    "bellatrix"
+    "Narcissa",
+    "Snape",
+    "Bellatrix",
+    "Draco",
+    "Vow"
+   ]
+  },
+  {
+   "ch": 6003,
+   "title": "Will and Won't",
+   "text": "Dumbledore collects Harry from Privet Drive and tells him what he inherited from Sirius. Harry orders Kreacher to work at Hogwarts.",
+   "kw": [
+    "Dumbledore",
+    "Harry",
+    "Sirius",
+    "will",
+    "Kreacher"
+   ]
+  },
+  {
+   "ch": 6004,
+   "title": "Horace Slughorn",
+   "text": "Dumbledore brings Harry to meet a former Hogwarts professor. Slughorn agrees to come out of retirement after speaking with Harry.",
+   "kw": [
+    "Slughorn",
+    "Dumbledore",
+    "Harry",
+    "Hogwarts",
+    "retirement"
+   ]
+  },
+  {
+   "ch": 6005,
+   "title": "An Excess of Phlegm",
+   "text": "Harry arrives at the Burrow, where Fleur is staying with the Weasleys. Harry, Ron and Hermione receive their O.W.L. results.",
+   "kw": [
+    "Burrow",
+    "Fleur",
+    "Weasleys",
+    "results",
+    "Harry"
+   ]
+  },
+  {
+   "ch": 6006,
+   "title": "Draco's Detour",
+   "text": "The trio follows Draco into Knockturn Alley and overhears part of his conversation at Borgin and Burkes. Harry suspects Draco is carrying out a job for Voldemort.",
+   "kw": [
+    "Draco",
+    "Borgin",
+    "Knockturn Alley",
+    "Harry",
+    "shop"
+   ]
+  },
+  {
+   "ch": 6007,
+   "title": "The Slug Club",
+   "text": "Slughorn invites selected students to lunch on the train. Harry later hides in Draco's compartment, but Draco discovers him and leaves him immobilized.",
+   "kw": [
+    "Slughorn",
+    "train",
+    "Draco",
+    "Harry",
+    "cloak"
+   ]
+  },
+  {
+   "ch": 6008,
+   "title": "Snape Victorious",
+   "text": "Tonks finds Harry and helps him reach the castle. At the feast, Harry learns that Snape will teach Defence and Slughorn will teach Potions.",
+   "kw": [
+    "Tonks",
+    "Harry",
+    "Snape",
+    "Slughorn",
+    "feast"
    ]
   },
   {
    "ch": 6009,
    "title": "The Half-Blood Prince",
-   "text": "Harry's second-hand potions book has notes from the 'Half-Blood Prince'.",
+   "text": "Harry uses notes in a borrowed textbook to win a vial of Felix Felicis in Potions. An inscription identifies the former owner as the Half-Blood Prince.",
    "kw": [
-    "half-blood prince",
-    "potions book",
-    "slughorn",
-    "notes"
+    "Potions",
+    "textbook",
+    "Prince",
+    "Felix Felicis",
+    "Slughorn"
+   ]
+  },
+  {
+   "ch": 6010,
+   "title": "The House of Gaunt",
+   "text": "Dumbledore shows Harry a memory of the Gaunt family. They discuss Merope, her father and brother, and how Tom Riddle came to be born.",
+   "kw": [
+    "Dumbledore",
+    "Pensieve",
+    "Gaunts",
+    "Merope",
+    "Riddle"
+   ]
+  },
+  {
+   "ch": 6011,
+   "title": "Hermione's Helping Hand",
+   "text": "Harry chooses the Gryffindor Quidditch team with Ron as Keeper. Hermione admits using a spell to interfere with another player's trial.",
+   "kw": [
+    "Quidditch",
+    "Ron",
+    "Hermione",
+    "McLaggen",
+    "tryouts"
+   ]
+  },
+  {
+   "ch": 6012,
+   "title": "Silver and Opals",
+   "text": "Katie Bell touches a cursed necklace on the way back from Hogsmeade. Harry suspects Draco, but McGonagall points out that Draco was at Hogwarts.",
+   "kw": [
+    "Katie",
+    "necklace",
+    "curse",
+    "Draco",
+    "Hogsmeade"
+   ]
+  },
+  {
+   "ch": 6013,
+   "title": "The Secret Riddle",
+   "text": "Dumbledore shows Harry his first meeting with Tom Riddle at an orphanage. The young Riddle already knows he can use his abilities to frighten and hurt others.",
+   "kw": [
+    "Riddle",
+    "orphanage",
+    "Dumbledore",
+    "Pensieve",
+    "Harry"
+   ]
+  },
+  {
+   "ch": 6014,
+   "title": "Felix Felicis",
+   "text": "Harry lets Ron think he has taken luck potion before a Quidditch match. Ron plays well and later kisses Lavender, upsetting Hermione.",
+   "kw": [
+    "Felix Felicis",
+    "Ron",
+    "Lavender",
+    "Hermione",
+    "Quidditch"
+   ]
+  },
+  {
+   "ch": 6015,
+   "title": "The Unbreakable Vow",
+   "text": "Harry attends Slughorn's party with Luna. He follows Snape and Draco out and hears Snape refer to a vow and offer Draco help.",
+   "kw": [
+    "Slughorn",
+    "Luna",
+    "Snape",
+    "Draco",
+    "Vow"
+   ]
+  },
+  {
+   "ch": 6016,
+   "title": "A Very Frosty Christmas",
+   "text": "At the Burrow, Scrimgeour visits and asks Harry to be seen supporting the Ministry. Harry refuses after questioning what the Ministry has done.",
+   "kw": [
+    "Burrow",
+    "Scrimgeour",
+    "Ministry",
+    "Harry",
+    "Christmas"
+   ]
+  },
+  {
+   "ch": 6017,
+   "title": "A Sluggish Memory",
+   "text": "Dumbledore shows Harry a memory connecting Riddle to the Gaunts' deaths and an altered memory of a conversation with Slughorn. He asks Harry to obtain the original.",
+   "kw": [
+    "Dumbledore",
+    "Riddle",
+    "Slughorn",
+    "Gaunts",
+    "memory"
+   ]
+  },
+  {
+   "ch": 6018,
+   "title": "Birthday Surprises",
+   "text": "Ron eats sweets containing a love potion. After Slughorn treats him, Ron drinks poisoned mead, and Harry saves him with a bezoar.",
+   "kw": [
+    "Ron",
+    "love potion",
+    "Slughorn",
+    "mead",
+    "bezoar"
+   ]
+  },
+  {
+   "ch": 6019,
+   "title": "Elf Tails",
+   "text": "Ron recovers in the hospital wing. Harry asks Dobby and Kreacher to follow Draco after resolving to find out what he has been doing.",
+   "kw": [
+    "Ron",
+    "Dobby",
+    "Kreacher",
+    "Draco",
+    "hospital wing"
+   ]
+  },
+  {
+   "ch": 6020,
+   "title": "Lord Voldemort's Request",
+   "text": "Dumbledore shows Harry memories of Riddle visiting Hepzibah Smith and later returning to Hogwarts to seek a teaching post. The memories draw attention to two objects from the school's founders.",
+   "kw": [
+    "Hepzibah",
+    "Riddle",
+    "cup",
+    "locket",
+    "Dumbledore"
+   ]
+  },
+  {
+   "ch": 6021,
+   "title": "The Unknowable Room",
+   "text": "The elves report that Draco has been using the Room of Requirement. Harry tries to enter without knowing how Draco asks the room to open.",
+   "kw": [
+    "Draco",
+    "Room of Requirement",
+    "Harry",
+    "Dobby",
+    "Kreacher"
+   ]
+  },
+  {
+   "ch": 6022,
+   "title": "After the Burial",
+   "text": "Harry takes Felix Felicis and goes to Hagrid's for Aragog's burial. He persuades Slughorn to give him the original memory.",
+   "kw": [
+    "Aragog",
+    "Hagrid",
+    "Slughorn",
+    "Felix Felicis",
+    "memory"
    ]
   },
   {
    "ch": 6023,
    "title": "Horcruxes",
-   "text": "Voldemort split his soul into Horcruxes. Two are already destroyed: the diary and the ring.",
+   "text": "Slughorn's memory explains what Voldemort asked about dividing his soul. Dumbledore and Harry discuss the objects Voldemort may have chosen and how many might remain.",
    "kw": [
-    "horcrux",
-    "soul",
-    "memory",
-    "slughorn",
-    "seven"
+    "Horcruxes",
+    "Slughorn",
+    "Voldemort",
+    "Dumbledore",
+    "soul"
    ]
   },
   {
    "ch": 6024,
    "title": "Sectumsempra",
-   "text": "Harry nearly kills Draco with a spell from the Prince's book. Harry and Ginny get together.",
+   "text": "Harry uses an unfamiliar spell against Draco, and Snape treats the wounds. After Gryffindor wins the Cup, Harry and Ginny kiss.",
    "kw": [
-    "sectumsempra",
-    "bathroom",
-    "ginny",
-    "kiss"
+    "Draco",
+    "Snape",
+    "Sectumsempra",
+    "Ginny",
+    "Quidditch"
+   ]
+  },
+  {
+   "ch": 6025,
+   "title": "The Seer Overheard",
+   "text": "Harry learns that Snape carried part of the prophecy to Voldemort. Dumbledore invites Harry to accompany him to a possible hiding place for a Horcrux.",
+   "kw": [
+    "Snape",
+    "prophecy",
+    "Trelawney",
+    "Dumbledore",
+    "Horcrux"
+   ]
+  },
+  {
+   "ch": 6026,
+   "title": "The Cave",
+   "text": "Dumbledore and Harry reach an underground lake and retrieve a locket from a basin. Harry gets the weakened headmaster away from the Inferi.",
+   "kw": [
+    "Cave",
+    "locket",
+    "basin",
+    "Inferi",
+    "Dumbledore"
    ]
   },
   {
    "ch": 6027,
    "title": "The Lightning-Struck Tower",
-   "text": "On the tower, Draco can't do it; Snape kills Dumbledore.",
+   "text": "Draco disarms Dumbledore after the two return to Hogwarts. Snape arrives with Death Eaters on the tower and kills Dumbledore.",
    "kw": [
+    "Draco",
+    "Dumbledore",
+    "Snape",
     "tower",
-    "snape kills",
-    "dumbledore dies",
-    "death eaters"
+    "Death Eaters"
    ]
   },
   {
    "ch": 6028,
    "title": "Flight of the Prince",
-   "text": "Snape is the Half-Blood Prince. The locket they fought for is a fake left by 'R.A.B.'",
+   "text": "Harry pursues Snape and tries spells from the marked textbook. Snape identifies himself as the Half-Blood Prince before escaping.",
    "kw": [
-    "prince",
-    "r.a.b.",
-    "fake locket",
-    "chase"
+    "Snape",
+    "Harry",
+    "Prince",
+    "textbook",
+    "Hogwarts"
+   ]
+  },
+  {
+   "ch": 6029,
+   "title": "The Phoenix Lament",
+   "text": "Those at Hogwarts mourn Dumbledore and account for the wounded. Harry discovers the cave locket is a substitute left by someone signing as R.A.B.",
+   "kw": [
+    "Dumbledore",
+    "Fawkes",
+    "locket",
+    "R.A.B.",
+    "hospital wing"
+   ]
+  },
+  {
+   "ch": 6030,
+   "title": "The White Tomb",
+   "text": "Hogwarts holds Dumbledore's funeral. Harry decides to continue the search for Horcruxes, and Ron and Hermione say they will go with him.",
+   "kw": [
+    "Funeral",
+    "Harry",
+    "Ron",
+    "Hermione",
+    "Horcruxes"
+   ]
+  },
+  {
+   "ch": 7001,
+   "title": "The Dark Lord Ascending",
+   "text": "Voldemort discusses the planned interception of Harry at Malfoy Manor. He takes Lucius's wand and kills Charity Burbage.",
+   "kw": [
+    "Voldemort",
+    "Malfoy Manor",
+    "Lucius",
+    "wand",
+    "Burbage"
+   ]
+  },
+  {
+   "ch": 7002,
+   "title": "In Memoriam",
+   "text": "Harry reads Dumbledore's obituary and an interview about Rita Skeeter's upcoming biography. He prepares to leave Privet Drive.",
+   "kw": [
+    "Harry",
+    "Dumbledore",
+    "obituary",
+    "Rita",
+    "Privet Drive"
+   ]
+  },
+  {
+   "ch": 7003,
+   "title": "The Dursleys Departing",
+   "text": "The Dursleys leave with Order escorts to go into hiding. Dudley surprises Harry by expressing concern for him.",
+   "kw": [
+    "Dursleys",
+    "Dudley",
+    "Harry",
+    "Order",
+    "departure"
+   ]
+  },
+  {
+   "ch": 7004,
+   "title": "The Seven Potters",
+   "text": "Six volunteers disguise themselves as Harry before the group leaves Privet Drive. Death Eaters intercept them, and Hedwig is killed.",
+   "kw": [
+    "Polyjuice",
+    "Hedwig",
+    "Harry",
+    "Hagrid",
+    "Death Eaters"
    ]
   },
   {
    "ch": 7005,
    "title": "Fallen Warrior",
-   "text": "The Order moves Harry with seven decoys. Hedwig and Mad-Eye Moody die.",
+   "text": "The escorts return separately to the Burrow, some injured. The group learns that Moody was killed during the flight.",
    "kw": [
-    "seven potters",
-    "hedwig",
-    "mad-eye",
-    "escape"
+    "Moody",
+    "George",
+    "Burrow",
+    "Order",
+    "ambush"
+   ]
+  },
+  {
+   "ch": 7006,
+   "title": "The Ghoul in Pyjamas",
+   "text": "Harry, Ron and Hermione prepare to leave without telling the rest of the Weasleys their plans. Ron shows Harry how a ghoul will stand in for him.",
+   "kw": [
+    "Ghoul",
+    "Ron",
+    "Hermione",
+    "Burrow",
+    "preparations"
+   ]
+  },
+  {
+   "ch": 7007,
+   "title": "The Will of Albus Dumbledore",
+   "text": "Scrimgeour delivers three objects Dumbledore left Harry, Ron and Hermione. The Ministry withholds the sword named in Harry's bequest.",
+   "kw": [
+    "Scrimgeour",
+    "will",
+    "Snitch",
+    "Deluminator",
+    "book",
+    "sword"
+   ]
+  },
+  {
+   "ch": 7008,
+   "title": "The Wedding",
+   "text": "Bill and Fleur marry at the Burrow. A Patronus interrupts the reception to report that the Ministry has fallen.",
+   "kw": [
+    "Bill",
+    "Fleur",
+    "Burrow",
+    "wedding",
+    "Patronus"
    ]
   },
   {
    "ch": 7009,
    "title": "A Place to Hide",
-   "text": "The Ministry falls during Bill and Fleur's wedding; the trio go on the run.",
+   "text": "The trio escapes to London and is attacked in a café. They go to Grimmauld Place for shelter.",
    "kw": [
-    "wedding",
-    "ministry falls",
-    "on the run",
-    "tottenham"
+    "London",
+    "café",
+    "Death Eaters",
+    "Disapparition",
+    "Grimmauld Place"
+   ]
+  },
+  {
+   "ch": 7010,
+   "title": "Kreacher's Tale",
+   "text": "Harry connects R.A.B. to Regulus Black. Kreacher describes the cave, the substitution of the locket and its later theft.",
+   "kw": [
+    "Kreacher",
+    "Regulus",
+    "locket",
+    "cave",
+    "Mundungus"
+   ]
+  },
+  {
+   "ch": 7011,
+   "title": "The Bribe",
+   "text": "Lupin offers to join the trio, and Harry argues that Lupin should stay with his family. Mundungus tells them Umbridge took the locket.",
+   "kw": [
+    "Lupin",
+    "Tonks",
+    "Mundungus",
+    "Umbridge",
+    "locket"
+   ]
+  },
+  {
+   "ch": 7012,
+   "title": "Magic Is Might",
+   "text": "The trio impersonates Ministry employees and enters the building. They find it under new management and see how Muggle-born people are being targeted.",
+   "kw": [
+    "Ministry",
+    "Polyjuice",
+    "regime",
+    "Harry",
+    "registration"
    ]
   },
   {
    "ch": 7013,
-   "title": "The Muggle-born Registration Commission",
-   "text": "Disguised, the trio steal the locket Horcrux from Umbridge.",
+   "title": "The Muggle-Born Registration Commission",
+   "text": "Harry and Hermione find Umbridge interrogating Muggle-born people. The trio takes the locket and escapes the Ministry with several prisoners.",
    "kw": [
+    "Umbridge",
     "locket",
-    "ministry",
-    "polyjuice",
-    "umbridge"
+    "Dementors",
+    "commission",
+    "escape"
+   ]
+  },
+  {
+   "ch": 7014,
+   "title": "The Thief",
+   "text": "The trio moves to a woodland campsite after losing access to Grimmauld Place. Harry sees Voldemort questioning Gregorovitch about a theft.",
+   "kw": [
+    "Campsite",
+    "Gregorovitch",
+    "vision",
+    "Voldemort",
+    "locket"
+   ]
+  },
+  {
+   "ch": 7015,
+   "title": "The Goblin's Revenge",
+   "text": "The trio overhears a group of fugitives discussing the sword of Gryffindor. Ron argues with Harry and leaves the camp.",
+   "kw": [
+    "Goblin",
+    "sword",
+    "Ron",
+    "Harry",
+    "locket"
+   ]
+  },
+  {
+   "ch": 7016,
+   "title": "Godric's Hollow",
+   "text": "Harry and Hermione travel to Godric's Hollow. They visit the graveyard and find the Potters' graves.",
+   "kw": [
+    "Godric's Hollow",
+    "Harry",
+    "Hermione",
+    "graveyard",
+    "Potters"
+   ]
+  },
+  {
+   "ch": 7017,
+   "title": "Bathilda's Secret",
+   "text": "A woman Harry believes is Bathilda leads them into her house. Nagini attacks, and Harry's wand is damaged during the escape.",
+   "kw": [
+    "Bathilda",
+    "Nagini",
+    "Harry",
+    "Hermione",
+    "wand"
+   ]
+  },
+  {
+   "ch": 7018,
+   "title": "The Life and Lies of Albus Dumbledore",
+   "text": "Harry and Hermione read Rita's account of Dumbledore's youth. Harry learns about his friendship with Grindelwald and questions how well he knew him.",
+   "kw": [
+    "Dumbledore",
+    "Grindelwald",
+    "Rita",
+    "biography",
+    "Harry"
    ]
   },
   {
    "ch": 7019,
    "title": "The Silver Doe",
-   "text": "Ron returns and destroys the locket with the sword of Gryffindor.",
+   "text": "A doe Patronus leads Harry to a frozen pool containing the sword. Ron returns, saves Harry from drowning and destroys the locket.",
    "kw": [
-    "silver doe",
+    "Doe",
+    "Harry",
+    "Ron",
     "sword",
-    "frozen pool",
-    "locket destroyed"
+    "locket"
+   ]
+  },
+  {
+   "ch": 7020,
+   "title": "Xenophilius Lovegood",
+   "text": "The trio visits Luna's father to ask about a symbol in Dumbledore's book. He identifies it as the sign of the Deathly Hallows.",
+   "kw": [
+    "Xenophilius",
+    "Luna",
+    "symbol",
+    "book",
+    "Hallows"
+   ]
+  },
+  {
+   "ch": 7021,
+   "title": "The Tale of the Three Brothers",
+   "text": "Hermione reads the tale associated with the Hallows. Xenophilius summons Death Eaters hoping to recover Luna, and the trio escapes.",
+   "kw": [
+    "Three Brothers",
+    "Hallows",
+    "Xenophilius",
+    "Luna",
+    "Death Eaters"
+   ]
+  },
+  {
+   "ch": 7022,
+   "title": "The Deathly Hallows",
+   "text": "Harry considers whether the three Hallows exist and how they relate to what he already knows. News on Potterwatch briefly lifts the group's spirits before Harry says Voldemort's name.",
+   "kw": [
+    "Hallows",
+    "Potterwatch",
+    "Taboo",
+    "Ron",
+    "Harry"
    ]
   },
   {
    "ch": 7023,
    "title": "Malfoy Manor",
-   "text": "Captured and taken to Malfoy Manor; Dobby rescues them and is killed by Bellatrix.",
+   "text": "Snatchers take the trio to Malfoy Manor, where Bellatrix interrogates Hermione. Dobby helps the prisoners escape but is mortally wounded.",
    "kw": [
-    "malfoy manor",
-    "dobby dies",
-    "bellatrix",
-    "cellar"
+    "Snatchers",
+    "Bellatrix",
+    "Hermione",
+    "Dobby",
+    "Malfoy Manor"
+   ]
+  },
+  {
+   "ch": 7024,
+   "title": "The Wandmaker",
+   "text": "Harry buries Dobby at Shell Cottage. He questions Griphook about the Lestrange vault and Ollivander about the Elder Wand.",
+   "kw": [
+    "Dobby",
+    "Shell Cottage",
+    "Griphook",
+    "Ollivander",
+    "Elder Wand"
+   ]
+  },
+  {
+   "ch": 7025,
+   "title": "Shell Cottage",
+   "text": "Griphook agrees to help break into Gringotts in exchange for the sword. Lupin visits to announce the birth of his son and asks Harry to be godfather.",
+   "kw": [
+    "Griphook",
+    "sword",
+    "Gringotts",
+    "Lupin",
+    "Teddy"
    ]
   },
   {
    "ch": 7026,
    "title": "Gringotts",
-   "text": "They break into Bellatrix's vault for the cup and escape on a dragon.",
+   "text": "The trio breaks into the Lestrange vault and takes a cup. Griphook departs with the sword, and the trio escapes on a dragon.",
    "kw": [
-    "gringotts",
+    "Gringotts",
+    "vault",
     "cup",
-    "dragon",
-    "griphook"
+    "Griphook",
+    "dragon"
+   ]
+  },
+  {
+   "ch": 7027,
+   "title": "The Final Hiding Place",
+   "text": "Voldemort discovers the bank theft. Through their connection Harry learns that an object is hidden at Hogwarts and heads for Hogsmeade.",
+   "kw": [
+    "Harry",
+    "Voldemort",
+    "Horcrux",
+    "Hogwarts",
+    "Hogsmeade"
+   ]
+  },
+  {
+   "ch": 7028,
+   "title": "The Missing Mirror",
+   "text": "Aberforth shelters the trio and explains what happened to his sister Ariana. He shows them a route into Hogwarts, and Neville comes to meet them.",
+   "kw": [
+    "Aberforth",
+    "Ariana",
+    "mirror",
+    "Neville",
+    "passage"
+   ]
+  },
+  {
+   "ch": 7029,
+   "title": "The Lost Diadem",
+   "text": "Neville leads the trio into the Room of Requirement, where students have been hiding. Harry asks them about Ravenclaw's diadem.",
+   "kw": [
+    "Neville",
+    "Room of Requirement",
+    "Ravenclaw",
+    "diadem",
+    "students"
+   ]
+  },
+  {
+   "ch": 7030,
+   "title": "The Sacking of Severus Snape",
+   "text": "Minerva McGonagall confronts Snape, who flees Hogwarts. The professors prepare to defend the school while Harry searches for the diadem.",
+   "kw": [
+    "McGonagall",
+    "Snape",
+    "Hogwarts",
+    "defence",
+    "diadem"
    ]
   },
   {
    "ch": 7031,
    "title": "The Battle of Hogwarts",
-   "text": "The battle begins. Ron and Hermione kiss. Fred, Lupin and Tonks die.",
+   "text": "Harry obtains a clue about the diadem from the Grey Lady. The trio reaches it before a magical fire destroys it, and Fred is killed during the battle.",
    "kw": [
-    "battle",
+    "Grey Lady",
     "diadem",
-    "fred",
-    "kiss",
-    "room of requirement"
+    "Fiendfyre",
+    "Fred",
+    "Hogwarts"
    ]
   },
   {
    "ch": 7032,
    "title": "The Elder Wand",
-   "text": "Voldemort has Nagini kill Snape, believing that will make the Elder Wand his.",
+   "text": "Harry follows Voldemort to the Shrieking Shack. Voldemort has Nagini attack Snape, who gives Harry memories before dying.",
    "kw": [
-    "elder wand",
-    "shrieking shack",
-    "snape dies",
-    "nagini"
+    "Voldemort",
+    "Nagini",
+    "Snape",
+    "Elder Wand",
+    "memories"
    ]
   },
   {
    "ch": 7033,
    "title": "The Prince's Tale",
-   "text": "Snape's memories: he loved Lily, worked for Dumbledore, and Harry himself is a Horcrux.",
+   "text": "Harry sees Snape's friendship with Lily and his arrangement with Dumbledore. He learns what Voldemort left inside him and realizes he must face him in the forest.",
    "kw": [
-    "prince's tale",
-    "always",
-    "lily",
-    "horcrux",
-    "memories"
+    "Snape",
+    "Lily",
+    "Dumbledore",
+    "memories",
+    "Harry"
+   ]
+  },
+  {
+   "ch": 7034,
+   "title": "The Forest Again",
+   "text": "Harry opens the Snitch and uses the stone within it to summon companions for his walk into the forest. He lets Voldemort strike him without raising his wand.",
+   "kw": [
+    "Snitch",
+    "stone",
+    "forest",
+    "Voldemort",
+    "Harry"
    ]
   },
   {
    "ch": 7035,
    "title": "King's Cross",
-   "text": "Harry lets Voldemort strike him and wakes in a white place with Dumbledore.",
+   "text": "Harry speaks with Dumbledore in a place that resembles King's Cross. He learns what the curse destroyed and decides to go back.",
    "kw": [
-    "king's cross",
-    "forest",
-    "resurrection stone",
-    "limbo"
+    "King's Cross",
+    "Harry",
+    "Dumbledore",
+    "soul",
+    "choice"
    ]
   },
   {
    "ch": 7036,
    "title": "The Flaw in the Plan",
-   "text": "Neville kills Nagini, Molly kills Bellatrix, and Voldemort's curse rebounds and kills him.",
+   "text": "Harry returns to the fighting after Narcissa tells Voldemort he is dead. Neville kills Nagini, and Harry defeats Voldemort by explaining where the Elder Wand's allegiance lies.",
    "kw": [
-    "flaw in the plan",
-    "nagini killed",
-    "voldemort dies",
-    "elder wand"
+    "Narcissa",
+    "Neville",
+    "Nagini",
+    "Elder Wand",
+    "Voldemort"
    ]
   },
   {
    "ch": 7037,
    "title": "Nineteen Years Later",
-   "text": "Platform nine and three-quarters, nineteen years on.",
+   "text": "Harry, Ginny, Ron and Hermione bring their children to King's Cross. Harry reassures Albus before he boards the Hogwarts Express.",
    "kw": [
-    "epilogue",
-    "nineteen years",
-    "albus severus"
+    "King's Cross",
+    "Albus",
+    "Ginny",
+    "Harry",
+    "Hogwarts Express"
    ]
   }
  ],
@@ -643,38 +2444,34 @@
   {
    "id": "harry",
    "n": "Harry Potter",
-   "r": "The boy who lived",
+   "r": "Orphan",
    "a": 0,
    "x": 485,
    "y": 420,
    "f": [
     [
      0,
-     "Survived Voldemort's curse as a baby."
+     "The Dursleys take him in after his parents die."
     ],
     [
      3,
-     "Sorted into Gryffindor."
+     "Hagrid tells him he is a wizard."
     ],
     [
-     9,
-     "Can speak Parseltongue."
+     44,
+     "He learns Sirius is his godfather."
     ],
     [
-     20,
-     "Made a Triwizard champion."
+     130,
+     "He hears the full prophecy from Dumbledore."
     ],
     [
-     30,
-     "Leads Dumbledore's Army."
+     194,
+     "He learns that Voldemort left a piece of his soul inside him."
     ],
     [
-     49,
-     "Is himself a Horcrux."
-    ],
-    [
-     51,
-     "Defeats Voldemort."
+     197,
+     "He defeats Voldemort in the Great Hall."
     ]
    ],
    "main": true
@@ -682,111 +2479,127 @@
   {
    "id": "ron",
    "n": "Ron Weasley",
-   "r": "Harry's best friend",
-   "a": 2,
+   "r": "Hogwarts student",
+   "a": 5,
    "x": 504,
    "y": 240,
    "f": [
     [
-     2,
-     "Meets Harry on the train."
+     5,
+     "He befriends Harry on the train."
     ],
     [
-     44,
-     "Returns and destroys the locket."
+     15,
+     "He plays the chess trial to get Harry and Hermione through."
     ],
     [
-     47,
-     "Kisses Hermione."
+     155,
+     "His sister and Harry kiss after the Quidditch final."
+    ],
+    [
+     176,
+     "He leaves the hunt after an argument."
+    ],
+    [
+     180,
+     "He returns and destroys the locket."
     ]
-   ]
+   ],
+   "main": true
   },
   {
    "id": "hermione",
    "n": "Hermione Granger",
-   "r": "Harry's friend",
-   "a": 2,
-   "x": 936,
-   "y": 38,
-   "f": [
-    [
-     2,
-     "Brilliant Muggle-born witch."
-    ],
-    [
-     4,
-     "Becomes friends after the troll."
-    ],
-    [
-     17,
-     "Used a Time-Turner all year."
-    ]
-   ]
-  },
-  {
-   "id": "dumbledore",
-   "n": "Albus Dumbledore",
-   "r": "Headmaster",
-   "a": 0,
-   "x": 768,
-   "y": 267,
-   "f": [
-    [
-     0,
-     "Headmaster of Hogwarts."
-    ],
-    [
-     10,
-     "Removed from the school for a while."
-    ],
-    [
-     32,
-     "Escapes arrest."
-    ],
-    [
-     34,
-     "Tells Harry the prophecy."
-    ],
-    [
-     37,
-     "Teaches Harry about Horcruxes."
-    ],
-    [
-     39,
-     "Killed by Snape."
-    ],
-    [
-     49,
-     "Had planned his own death with Snape."
-    ]
-   ],
-   "dead": 39
-  },
-  {
-   "id": "hagrid",
-   "n": "Rubeus Hagrid",
-   "r": "Gamekeeper",
-   "a": 0,
+   "r": "Hogwarts student",
+   "a": 5,
    "x": 455,
    "y": 975,
    "f": [
     [
-     1,
-     "Tells Harry he's a wizard."
+     9,
+     "She becomes friends with Harry and Ron after the troll attack."
     ],
     [
-     10,
-     "Sent to Azkaban."
+     32,
+     "Her research identifies the basilisk."
     ],
     [
-     22,
-     "Revealed to be half-giant."
+     55,
+     "She shows Harry the Time-Turner she has been using."
+    ],
+    [
+     109,
+     "She organizes the gathering that becomes the defence group."
+    ],
+    [
+     192,
+     "She destroys the cup with a basilisk fang."
     ]
-   ]
+   ],
+   "main": true
+  },
+  {
+   "id": "dumbledore",
+   "n": "Albus Dumbledore",
+   "r": "Hogwarts headmaster",
+   "a": 0,
+   "x": 643,
+   "y": 595,
+   "f": [
+    [
+     0,
+     "He arranges for Harry to live at Privet Drive."
+    ],
+    [
+     11,
+     "He explains the Mirror of Erised."
+    ],
+    [
+     130,
+     "He tells Harry what the prophecy said."
+    ],
+    [
+     154,
+     "He explains his suspicions about Voldemort's Horcruxes."
+    ],
+    [
+     194,
+     "Snape’s memories reveal that Dumbledore arranged his death with him."
+    ]
+   ],
+   "main": true,
+   "dead": 158
+  },
+  {
+   "id": "hagrid",
+   "n": "Rubeus Hagrid",
+   "r": "Hogwarts groundskeeper",
+   "a": 0,
+   "x": 55,
+   "y": -18,
+   "f": [
+    [
+     0,
+     "He brings Harry to Privet Drive."
+    ],
+    [
+     3,
+     "He delivers Harry's Hogwarts letter."
+    ],
+    [
+     29,
+     "Riddle's memory shows Hagrid being accused of opening the Chamber."
+    ],
+    [
+     123,
+     "He introduces Harry and Hermione to Grawp."
+    ]
+   ],
+   "main": true
   },
   {
    "id": "voldemort",
-   "n": "Lord Voldemort",
+   "n": "Voldemort",
    "r": "Dark wizard",
    "a": 0,
    "x": 374,
@@ -794,143 +2607,179 @@
    "f": [
     [
      0,
-     "Killed Harry's parents."
+     "He disappears after attacking Harry's family."
     ],
     [
-     6,
-     "Lives on the back of Quirrell's head."
+     16,
+     "He has been sharing Quirrell's body."
     ],
     [
-     11,
-     "Was once the student Tom Riddle."
+     33,
+     "Tom Riddle identifies himself as Voldemort."
     ],
     [
-     24,
-     "Returns to a body."
+     88,
+     "Wormtail restores him to bodily form."
     ],
     [
-     37,
-     "Split his soul into Horcruxes."
+     154,
+     "The diary is identified as one of his Horcruxes."
     ],
     [
-     51,
-     "Killed by his own rebounding curse."
+     197,
+     "His curse rebounds on him during the final duel."
     ]
    ],
-   "dead": 51
+   "main": true,
+   "dead": 197
   },
   {
    "id": "snape",
    "n": "Severus Snape",
    "r": "Potions master",
-   "a": 3,
-   "x": 643,
-   "y": 595,
+   "a": 6,
+   "x": 190,
+   "y": 376,
    "f": [
     [
-     4,
-     "Seems to hate Harry."
+     7,
+     "He singles Harry out in Potions."
     ],
     [
-     6,
-     "Was protecting Harry all along."
+     16,
+     "Quirrell reveals Snape tried to protect Harry during the match."
     ],
     [
-     39,
-     "Kills Dumbledore."
+     139,
+     "He becomes the Defence Against the Dark Arts teacher."
     ],
     [
-     40,
-     "Is the Half-Blood Prince."
+     158,
+     "He kills Dumbledore on the tower."
     ],
     [
-     48,
-     "Killed by Nagini."
-    ],
-    [
-     49,
-     "Loved Lily and worked for Dumbledore."
+     194,
+     "His memories reveal his work for Dumbledore."
     ]
    ],
-   "dead": 48
+   "main": true,
+   "dead": 193
   },
   {
    "id": "draco",
-   "n": "Draco Malfoy",
-   "r": "Slytherin rival",
-   "a": 2,
-   "x": 302,
-   "y": 121,
+   "n": "Boy at the robe shop",
+   "r": "Hogwarts student",
+   "a": 4,
+   "x": 884,
+   "y": 544,
    "f": [
     [
-     2,
-     "Harry turns down his friendship."
+     5,
+     "He offers Harry his friendship and is turned down."
     ],
     [
-     35,
-     "Given a task by Voldemort."
+     6,
+     "He is sorted into Slytherin."
     ],
     [
-     39,
-     "Can't kill Dumbledore."
+     28,
+     "He admits he does not know who the heir is."
+    ],
+    [
+     158,
+     "He disarms Dumbledore and says he repaired the Vanishing Cabinet."
+    ],
+    [
+     192,
+     "Harry and his friends rescue him from the fire."
+    ]
+   ],
+   "rs": [
+    [
+     5,
+     "Draco Malfoy"
     ]
    ]
   },
   {
    "id": "mcgonagall",
    "n": "Minerva McGonagall",
-   "r": "Head of Gryffindor",
+   "r": "Hogwarts professor",
    "a": 0,
    "x": 1179,
    "y": 147,
    "f": [
     [
      0,
-     "Transfiguration teacher."
+     "She waits in cat form at Privet Drive."
     ],
     [
-     47,
-     "Leads the castle's defence."
+     8,
+     "She recruits Harry for Gryffindor's Quidditch team."
+    ],
+    [
+     122,
+     "She gives Harry advice about becoming an Auror."
+    ],
+    [
+     191,
+     "She helps organize the defence of Hogwarts after Snape flees."
     ]
    ]
   },
   {
    "id": "neville",
    "n": "Neville Longbottom",
-   "r": "Gryffindor",
-   "a": 2,
-   "x": 35,
-   "y": 199,
+   "r": "Hogwarts student",
+   "a": 5,
+   "x": 1013,
+   "y": 321,
    "f": [
     [
-     2,
-     "Shy and forgetful."
+     5,
+     "He is looking for a lost toad."
     ],
     [
-     34,
-     "The prophecy could have meant him."
+     16,
+     "Dumbledore awards him points for standing up to his friends."
     ],
     [
-     51,
-     "Kills Nagini."
+     41,
+     "He confronts a boggart in Lupin's class."
+    ],
+    [
+     116,
+     "His friends see him visiting his parents at St Mungo's."
+    ],
+    [
+     197,
+     "He kills Nagini with Gryffindor's sword."
     ]
    ]
   },
   {
    "id": "ginny",
    "n": "Ginny Weasley",
-   "r": "Ron's sister",
-   "a": 2,
-   "x": 884,
-   "y": 544,
+   "r": "Weasley child",
+   "a": 5,
+   "x": 69,
+   "y": 566,
    "f": [
     [
-     11,
-     "Taken into the Chamber by Riddle's diary."
+     5,
+     "She accompanies her family to the platform."
     ],
     [
-     38,
-     "Gets together with Harry."
+     33,
+     "Harry learns Riddle used the diary to control her."
+    ],
+    [
+     111,
+     "She suggests the group call itself Dumbledore's Army."
+    ],
+    [
+     155,
+     "She kisses Harry after Gryffindor wins the Cup."
     ]
    ]
   },
@@ -944,361 +2793,488 @@
    "f": [
     [
      0,
-     "Vernon, Petunia and Dudley; they mistreat Harry."
+     "Vernon and Petunia live at Privet Drive with Dudley."
     ],
     [
-     27,
-     "Dudley is attacked by dementors."
+     2,
+     "Vernon tries to keep Harry from receiving his letters."
+    ],
+    [
+     95,
+     "Petunia insists Harry must be allowed to stay after receiving a Howler."
+    ],
+    [
+     164,
+     "The family goes into hiding with Order escorts."
     ]
-   ],
-   "grp": true
+   ]
   },
   {
    "id": "weasleys",
-   "n": "Arthur & Molly Weasley",
-   "r": "Ron's parents",
-   "a": 2,
-   "x": 1013,
-   "y": 321,
+   "n": "The Weasleys",
+   "r": "Wizarding family",
+   "a": 5,
+   "x": 162,
+   "y": 810,
    "f": [
     [
-     2,
-     "A big, warm, poor wizarding family."
+     5,
+     "Molly shows Harry how to reach the platform."
     ],
     [
-     31,
-     "Arthur is attacked by Nagini."
+     19,
+     "Harry stays with them at the Burrow."
     ],
     [
-     51,
-     "Molly kills Bellatrix."
+     115,
+     "They visit Arthur after the snake attack."
+    ],
+    [
+     169,
+     "They host Bill and Fleur's wedding at the Burrow."
     ]
-   ],
-   "grp": true
+   ]
   },
   {
    "id": "twins",
-   "n": "Fred & George",
+   "n": "Fred and George Weasley",
    "r": "Weasley twins",
-   "a": 2,
+   "a": 5,
    "x": 216,
    "y": -215,
    "f": [
     [
-     2,
-     "Pranksters."
+     19,
+     "They help Ron rescue Harry in the flying car."
     ],
     [
-     47,
-     "Fred is killed in the battle."
+     44,
+     "They give Harry the Marauder's Map."
+    ],
+    [
+     122,
+     "They leave Hogwarts after confronting Umbridge."
+    ],
+    [
+     192,
+     "Fred dies in an explosion during the battle."
     ]
-   ],
-   "grp": true
+   ]
   },
   {
    "id": "quirrell",
    "n": "Quirinus Quirrell",
    "r": "Defence teacher",
-   "a": 3,
-   "x": 55,
-   "y": -18,
+   "a": 4,
+   "x": 1166,
+   "y": 498,
    "f": [
     [
-     3,
-     "Stammering Defence teacher."
+     4,
+     "Harry meets him in the Leaky Cauldron."
     ],
     [
-     6,
-     "Carried Voldemort; dies."
+     16,
+     "He admits trying to throw Harry off his broom."
+    ],
+    [
+     16,
+     "Voldemort is attached to the back of his head."
     ]
    ],
-   "dead": 6
+   "dead": 16
   },
   {
    "id": "dobby",
    "n": "Dobby",
    "r": "House-elf",
-   "a": 7,
-   "x": 162,
-   "y": 810,
+   "a": 18,
+   "x": 410,
+   "y": -70,
    "f": [
     [
-     7,
-     "Malfoy family's elf who tries to protect Harry."
+     18,
+     "He warns Harry against going back to Hogwarts."
     ],
     [
-     12,
-     "Freed."
+     34,
+     "Harry tricks Lucius into giving Dobby a sock."
     ],
     [
-     45,
-     "Killed by Bellatrix."
+     77,
+     "Dobby takes paid work at Hogwarts."
+    ],
+    [
+     111,
+     "He tells Harry how to find the Room of Requirement."
+    ],
+    [
+     184,
+     "He frees the prisoners at Malfoy Manor and dies after the escape."
     ]
    ],
-   "dead": 45
+   "dead": 184
   },
   {
    "id": "lucius",
    "n": "Lucius Malfoy",
    "r": "Draco's father",
-   "a": 10,
-   "x": 410,
-   "y": -70,
+   "a": 20,
+   "x": 944,
+   "y": 749,
    "f": [
     [
-     10,
-     "Gets Dumbledore removed."
+     20,
+     "He quarrels with Arthur Weasley at the bookshop."
     ],
     [
-     11,
-     "Slipped Riddle's diary to Ginny."
+     34,
+     "He loses Dobby after handing him Harry's sock."
     ],
     [
-     33,
-     "Leads the Death Eaters at the Ministry."
+     127,
+     "He leads the group seeking the prophecy."
+    ],
+    [
+     162,
+     "Voldemort takes his wand."
     ]
    ]
   },
   {
    "id": "sirius",
    "n": "Sirius Black",
-   "r": "Harry's godfather",
-   "a": 13,
+   "r": "Hagrid's acquaintance",
+   "a": 0,
    "x": 390,
    "y": 722,
    "f": [
     [
-     13,
-     "Escaped prisoner, said to be Voldemort's man."
+     0,
+     "Hagrid says Sirius lent him the motorbike."
     ],
     [
-     16,
-     "Innocent; Harry's godfather."
+     44,
+     "Harry learns Sirius is his godfather."
     ],
     [
-     28,
-     "Lends his house to the Order."
+     53,
+     "Sirius and Lupin establish that Pettigrew is alive."
     ],
     [
-     33,
-     "Killed by Bellatrix."
+     55,
+     "Sirius escapes on Buckbeak."
+    ],
+    [
+     128,
+     "Bellatrix strikes him and he falls through the veil."
     ]
    ],
-   "dead": 33
+   "dead": 128
   },
   {
    "id": "lupin",
    "n": "Remus Lupin",
-   "r": "Defence teacher",
-   "a": 14,
-   "x": 944,
-   "y": 749,
+   "r": "Hogwarts professor",
+   "a": 39,
+   "x": 686,
+   "y": 55,
    "f": [
     [
-     14,
-     "Kind Defence teacher."
+     39,
+     "He repels a Dementor aboard the train."
     ],
     [
-     16,
-     "A werewolf and an old friend of Harry's father."
+     46,
+     "He starts teaching Harry the Patronus Charm."
     ],
     [
-     41,
-     "Together with Tonks."
+     52,
+     "He tells Harry he is a werewolf."
     ],
     [
-     47,
-     "Dies in the battle."
+     186,
+     "He asks Harry to be Teddy's godfather."
+    ],
+    [
+     195,
+     "His echo tells Harry he died trying to build a better world for his son."
     ]
    ],
-   "dead": 47
+   "dead": 195
   },
   {
    "id": "pettigrew",
-   "n": "Peter Pettigrew",
-   "r": "Wormtail",
-   "a": 16,
-   "x": 69,
-   "y": 566,
+   "n": "Scabbers",
+   "r": "Ron's rat",
+   "a": 5,
+   "x": 302,
+   "y": 121,
    "f": [
     [
-     16,
-     "Hid for years as Ron's rat; betrayed Harry's parents."
+     5,
+     "Ron brings him onto the Hogwarts Express."
     ],
     [
-     24,
-     "Brings Voldemort back."
+     53,
+     "He is forced to assume his human form as Peter Pettigrew."
     ],
     [
-     45,
-     "Dies at Malfoy Manor."
+     54,
+     "He escapes after Lupin transforms."
+    ],
+    [
+     88,
+     "He restores Voldemort to a body."
+    ],
+    [
+     184,
+     "His silver hand kills him after he hesitates to kill Harry."
     ]
    ],
-   "dead": 45
+   "dead": 184,
+   "rs": [
+    [
+     53,
+     "Peter Pettigrew"
+    ]
+   ]
   },
   {
    "id": "cedric",
    "n": "Cedric Diggory",
-   "r": "Hogwarts champion",
-   "a": 20,
-   "x": 1166,
-   "y": 498,
-   "f": [
-    [
-     20,
-     "Hufflepuff Triwizard champion."
-    ],
-    [
-     24,
-     "Killed by Wormtail."
-    ]
-   ],
-   "dead": 24
-  },
-  {
-   "id": "crouchjr",
-   "n": "Barty Crouch Jr",
-   "r": "Death Eater",
-   "a": 25,
+   "r": "Hufflepuff Seeker",
+   "a": 43,
    "x": -92,
    "y": 762,
    "f": [
     [
-     25,
-     "Impersonated Moody all year."
+     43,
+     "He catches the Snitch after Harry falls and offers to replay the match."
     ],
     [
-     26,
-     "Kissed by a dementor."
+     72,
+     "The Goblet selects him as the Hogwarts champion."
+    ],
+    [
+     81,
+     "His advice helps Harry understand the egg."
+    ],
+    [
+     88,
+     "Wormtail kills him in the graveyard."
+    ]
+   ],
+   "dead": 88
+  },
+  {
+   "id": "crouchjr",
+   "n": "Barty Crouch's son",
+   "r": "Convicted wizard",
+   "a": 83,
+   "x": 643,
+   "y": -177,
+   "f": [
+    [
+     83,
+     "Sirius says he was sent to Azkaban and reportedly died there."
+    ],
+    [
+     86,
+     "Harry sees his trial in a memory."
+    ],
+    [
+     91,
+     "He admits impersonating Moody and entering Harry in the tournament."
+    ]
+   ],
+   "rs": [
+    [
+     91,
+     "Barty Crouch Jr."
     ]
    ]
   },
   {
    "id": "moody",
    "n": "Alastor Moody",
-   "r": "Auror",
-   "a": 25,
+   "r": "Retired Auror",
+   "a": 67,
    "x": 1200,
    "y": 739,
    "f": [
     [
-     25,
-     "The real Moody was locked in a trunk all year."
+     67,
+     "Arthur goes to investigate a disturbance at Moody's home."
     ],
     [
-     41,
-     "Dies moving Harry."
+     91,
+     "The real Moody is found imprisoned in a trunk."
+    ],
+    [
+     96,
+     "He helps escort Harry from Privet Drive."
+    ],
+    [
+     166,
+     "The escorts report that he was killed during the flight."
     ]
    ],
-   "dead": 41
+   "dead": 166
   },
   {
    "id": "umbridge",
    "n": "Dolores Umbridge",
    "r": "Ministry official",
-   "a": 29,
-   "x": 643,
-   "y": -177,
+   "a": 101,
+   "x": 850,
+   "y": 962,
    "f": [
     [
-     29,
-     "Takes over Hogwarts for the Ministry."
+     101,
+     "She participates in Harry's hearing."
     ],
     [
-     43,
-     "Runs the Muggle-born commission."
+     104,
+     "She addresses the school at the feast."
+    ],
+    [
+     108,
+     "She gains the power to inspect Hogwarts teachers."
+    ],
+    [
+     174,
+     "Harry takes the locket she is wearing at the Ministry."
     ]
    ]
   },
   {
    "id": "luna",
    "n": "Luna Lovegood",
-   "r": "Ravenclaw",
-   "a": 30,
+   "r": "Hogwarts student",
+   "a": 103,
    "x": -309,
    "y": 598,
    "f": [
     [
-     30,
-     "Dreamy Ravenclaw in the DA."
+     103,
+     "She meets Harry on the train and can see the carriage creatures."
+    ],
+    [
+     118,
+     "She helps arrange Harry's interview with Rita."
+    ],
+    [
+     127,
+     "She goes to the Department of Mysteries with Harry."
+    ],
+    [
+     184,
+     "Dobby helps free her from Malfoy Manor."
     ]
    ]
   },
   {
    "id": "tonks",
    "n": "Nymphadora Tonks",
-   "r": "Auror",
-   "a": 28,
+   "r": "Order escort",
+   "a": 96,
    "x": 937,
    "y": -177,
    "f": [
     [
-     28,
-     "Young Auror in the Order who changes her looks."
+     96,
+     "She helps collect Harry from the Dursleys' house."
     ],
     [
-     41,
-     "Together with Lupin."
+     139,
+     "She finds Harry on the Hogwarts Express after Draco attacks him."
     ],
     [
-     47,
-     "Dies in the battle."
+     161,
+     "Her relationship with Lupin is made explicit at the funeral."
     ]
    ],
-   "dead": 47
+   "dead": 194
   },
   {
    "id": "bellatrix",
-   "n": "Bellatrix Lestrange",
-   "r": "Death Eater",
-   "a": 33,
-   "x": 190,
-   "y": 376,
+   "n": "Woman in the Pensieve",
+   "r": "Convicted witch",
+   "a": 86,
+   "x": 768,
+   "y": 267,
    "f": [
     [
-     33,
-     "Kills Sirius."
+     86,
+     "Harry sees her declare her loyalty to Voldemort during sentencing."
     ],
     [
-     45,
-     "Kills Dobby."
+     118,
+     "She escapes from Azkaban."
     ],
     [
-     51,
-     "Killed by Molly Weasley."
+     128,
+     "She strikes Sirius during the battle."
+    ],
+    [
+     197,
+     "Molly Weasley kills her."
     ]
    ],
-   "dead": 51
+   "dead": 197,
+   "rs": [
+    [
+     99,
+     "Bellatrix Lestrange"
+    ]
+   ]
   },
   {
    "id": "kreacher",
    "n": "Kreacher",
-   "r": "Black family elf",
-   "a": 28,
+   "r": "Black family house-elf",
+   "a": 99,
    "x": 629,
    "y": 1131,
    "f": [
     [
-     28,
-     "Bitter elf of the Black house."
+     99,
+     "He lives at Grimmauld Place and resents Sirius."
+    ],
+    [
+     130,
+     "Dumbledore explains how he helped mislead Harry."
+    ],
+    [
+     134,
+     "Harry inherits him from Sirius."
+    ],
+    [
+     171,
+     "He tells Harry what Regulus did at the cave."
     ]
    ]
   },
   {
    "id": "slughorn",
    "n": "Horace Slughorn",
-   "r": "Potions teacher",
-   "a": 36,
-   "x": 850,
-   "y": 962,
+   "r": "Retired professor",
+   "a": 135,
+   "x": -133,
+   "y": 442,
    "f": [
     [
-     36,
-     "Returns to teach Potions."
+     135,
+     "He agrees to return to Hogwarts."
     ],
     [
-     37,
-     "Gives up the true Horcrux memory."
+     139,
+     "He takes over Potions."
+    ],
+    [
+     153,
+     "He gives Harry his unaltered memory of Riddle."
     ]
    ]
   },
@@ -1306,58 +3282,74 @@
    "id": "nagini",
    "n": "Nagini",
    "r": "Voldemort's snake",
-   "a": 18,
-   "x": 686,
-   "y": 55,
+   "a": 57,
+   "x": 634,
+   "y": 823,
    "f": [
     [
-     18,
-     "Voldemort's snake."
+     57,
+     "She alerts Voldemort to Frank Bryce's presence."
     ],
     [
-     31,
-     "Attacks Mr Weasley."
+     154,
+     "Dumbledore suspects Voldemort used her as a Horcrux."
     ],
     [
-     48,
-     "Kills Snape."
+     178,
+     "She attacks Harry at Bathilda's house."
     ],
     [
-     51,
-     "Killed by Neville."
+     197,
+     "Neville kills her."
     ]
    ],
-   "dead": 51
+   "dead": 197
   },
   {
    "id": "fudge",
    "n": "Cornelius Fudge",
    "r": "Minister for Magic",
-   "a": 10,
+   "a": 30,
    "x": -230,
    "y": 226,
    "f": [
     [
-     10,
-     "Minister for Magic."
+     30,
+     "He takes Hagrid to Azkaban."
     ],
     [
-     26,
-     "Refuses to believe Voldemort is back."
+     92,
+     "He refuses to accept Voldemort's return."
+    ],
+    [
+     129,
+     "He sees Voldemort at the Ministry."
+    ],
+    [
+     132,
+     "Scrimgeour succeeds him."
     ]
    ]
   },
   {
    "id": "griphook",
    "n": "Griphook",
-   "r": "Goblin",
-   "a": 46,
+   "r": "Gringotts goblin",
+   "a": 4,
    "x": -196,
    "y": -28,
    "f": [
     [
-     46,
-     "Helps break into Gringotts, then betrays them."
+     4,
+     "He takes Harry and Hagrid to their vaults."
+    ],
+    [
+     186,
+     "He agrees to help Harry break into the bank."
+    ],
+    [
+     187,
+     "He takes the sword and leaves after the vault is opened."
     ]
    ]
   },
@@ -1366,16 +3358,20 @@
    "n": "Lily Potter",
    "r": "Harry's mother",
    "a": 0,
-   "x": -133,
-   "y": 442,
+   "x": 936,
+   "y": 38,
    "f": [
     [
      0,
-     "Died protecting Harry."
+     "She died when Voldemort attacked her family."
     ],
     [
-     49,
-     "Snape loved her."
+     16,
+     "Dumbledore explains that her sacrifice protected Harry."
+    ],
+    [
+     194,
+     "Snape's memories show that they knew each other as children."
     ]
    ],
    "dead": 0
@@ -1383,32 +3379,41 @@
   {
    "id": "horcruxes",
    "n": "Horcruxes",
-   "r": "Pieces of a soul",
-   "a": 37,
-   "x": 634,
-   "y": 823,
+   "r": "Dark magical vessels",
+   "a": 154,
+   "x": 35,
+   "y": 199,
    "f": [
     [
-     37,
-     "Diary and ring already destroyed."
+     154,
+     "A Horcrux holds a piece of its maker's soul."
     ],
     [
-     44,
-     "Locket destroyed."
+     180,
+     "Ron destroys the locket with Gryffindor's sword."
     ],
     [
-     47,
-     "Cup and diadem destroyed."
+     192,
+     "The cup and diadem are destroyed."
     ],
     [
-     51,
-     "Last one, Nagini, destroyed."
+     196,
+     "Dumbledore explains what happened to the fragment inside Harry."
     ]
-   ],
-   "note": true
+   ]
   }
  ],
  "links": [
+  [
+   "harry",
+   "hagrid",
+   0
+  ],
+  [
+   "harry",
+   "dumbledore",
+   0
+  ],
   [
    "harry",
    "dursleys",
@@ -1416,320 +3421,327 @@
   ],
   [
    "harry",
-   "dumbledore",
-   0
-  ],
-  [
-   "harry",
-   "voldemort",
-   0
-  ],
-  [
-   "harry",
-   "lily",
-   0
-  ],
-  [
-   "voldemort",
-   "lily",
-   0
-  ],
-  [
-   "harry",
-   "hagrid",
-   1
-  ],
-  [
-   "harry",
    "ron",
-   2
+   5
+  ],
+  [
+   "ron",
+   "hermione",
+   9
   ],
   [
    "harry",
    "hermione",
-   2
+   9
   ],
   [
    "harry",
    "draco",
-   2
-  ],
-  [
-   "ron",
-   "weasleys",
-   2
-  ],
-  [
-   "ron",
-   "twins",
-   2
-  ],
-  [
-   "ron",
-   "ginny",
-   2
-  ],
-  [
-   "harry",
-   "neville",
-   2
+   5
   ],
   [
    "harry",
    "snape",
-   4
+   7
   ],
   [
    "harry",
    "mcgonagall",
-   3
+   8
   ],
   [
-   "ron",
-   "hermione",
+   "harry",
+   "quirrell",
    4
   ],
   [
    "quirrell",
    "voldemort",
-   6
+   16
   ],
   [
-   "harry",
-   "quirrell",
-   6
-  ],
-  [
-   "harry",
    "dobby",
-   7
+   "harry",
+   18
+  ],
+  [
+   "dobby",
+   "lucius",
+   34
   ],
   [
    "lucius",
    "draco",
-   10
+   20
   ],
   [
-   "lucius",
-   "dobby",
-   10
+   "harry",
+   "sirius",
+   44
   ],
   [
-   "fudge",
-   "hagrid",
-   10
+   "sirius",
+   "lupin",
+   52
   ],
   [
-   "ginny",
+   "lupin",
+   "pettigrew",
+   53
+  ],
+  [
    "voldemort",
-   11
-  ],
-  [
-   "lucius",
-   "ginny",
-   11
-  ],
-  [
-   "harry",
-   "sirius",
-   16
-  ],
-  [
-   "sirius",
-   "lupin",
-   16
-  ],
-  [
-   "sirius",
    "pettigrew",
-   16
-  ],
-  [
-   "pettigrew",
-   "ron",
-   16
-  ],
-  [
-   "harry",
-   "lupin",
-   14
+   57
   ],
   [
    "voldemort",
    "nagini",
-   18
-  ],
-  [
-   "voldemort",
-   "pettigrew",
-   18
+   57
   ],
   [
    "harry",
    "cedric",
-   20
-  ],
-  [
-   "pettigrew",
-   "cedric",
-   24
+   73
   ],
   [
    "crouchjr",
    "moody",
-   25
-  ],
-  [
-   "crouchjr",
-   "voldemort",
-   25
-  ],
-  [
-   "fudge",
-   "dumbledore",
-   26
+   91
   ],
   [
    "sirius",
    "kreacher",
-   28
-  ],
-  [
-   "tonks",
-   "lupin",
-   28
-  ],
-  [
-   "harry",
-   "umbridge",
-   29
-  ],
-  [
-   "harry",
-   "luna",
-   30
-  ],
-  [
-   "nagini",
-   "weasleys",
-   31
+   99
   ],
   [
    "bellatrix",
    "sirius",
-   33
-  ],
-  [
-   "bellatrix",
-   "voldemort",
-   33
-  ],
-  [
-   "neville",
-   "bellatrix",
-   33
-  ],
-  [
-   "snape",
-   "draco",
-   35
-  ],
-  [
-   "snape",
-   "bellatrix",
-   35
+   99
   ],
   [
    "harry",
-   "slughorn",
-   36
-  ],
-  [
-   "slughorn",
-   "voldemort",
-   37
-  ],
-  [
-   "dumbledore",
-   "horcruxes",
-   37
-  ],
-  [
-   "voldemort",
-   "horcruxes",
-   37
-  ],
-  [
-   "harry",
-   "ginny",
-   38
-  ],
-  [
-   "snape",
-   "dumbledore",
-   39
-  ],
-  [
-   "draco",
-   "dumbledore",
-   39
+   "luna",
+   103
   ],
   [
    "umbridge",
-   "horcruxes",
-   43
+   "harry",
+   101
   ],
   [
-   "ron",
-   "horcruxes",
-   44
+   "dumbledore",
+   "slughorn",
+   135
   ],
   [
-   "bellatrix",
-   "dobby",
-   45
+   "voldemort",
+   "horcruxes",
+   154
   ],
   [
    "griphook",
    "harry",
-   46
-  ],
-  [
-   "nagini",
-   "snape",
-   48
+   4
   ],
   [
    "snape",
    "lily",
-   49
+   194
+  ],
+  [
+   "harry",
+   "voldemort",
+   0
+  ],
+  [
+   "harry",
+   "lily",
+   0
+  ],
+  [
+   "voldemort",
+   "lily",
+   0
+  ],
+  [
+   "ron",
+   "weasleys",
+   5
+  ],
+  [
+   "ron",
+   "twins",
+   5
+  ],
+  [
+   "ron",
+   "ginny",
+   5
+  ],
+  [
+   "harry",
+   "neville",
+   5
+  ],
+  [
+   "fudge",
+   "hagrid",
+   30
+  ],
+  [
+   "ginny",
+   "voldemort",
+   33
+  ],
+  [
+   "lucius",
+   "ginny",
+   33
+  ],
+  [
+   "sirius",
+   "pettigrew",
+   53
+  ],
+  [
+   "pettigrew",
+   "ron",
+   53
+  ],
+  [
+   "harry",
+   "lupin",
+   39
+  ],
+  [
+   "pettigrew",
+   "cedric",
+   88
+  ],
+  [
+   "crouchjr",
+   "voldemort",
+   91
+  ],
+  [
+   "fudge",
+   "dumbledore",
+   92
+  ],
+  [
+   "tonks",
+   "lupin",
+   97
+  ],
+  [
+   "nagini",
+   "weasleys",
+   115
+  ],
+  [
+   "bellatrix",
+   "voldemort",
+   128
+  ],
+  [
+   "neville",
+   "bellatrix",
+   128
+  ],
+  [
+   "snape",
+   "draco",
+   133
+  ],
+  [
+   "snape",
+   "bellatrix",
+   133
+  ],
+  [
+   "harry",
+   "slughorn",
+   140
+  ],
+  [
+   "slughorn",
+   "voldemort",
+   154
+  ],
+  [
+   "dumbledore",
+   "horcruxes",
+   154
+  ],
+  [
+   "harry",
+   "ginny",
+   155
+  ],
+  [
+   "snape",
+   "dumbledore",
+   158
+  ],
+  [
+   "draco",
+   "dumbledore",
+   158
+  ],
+  [
+   "umbridge",
+   "horcruxes",
+   174
+  ],
+  [
+   "ron",
+   "horcruxes",
+   180
+  ],
+  [
+   "bellatrix",
+   "dobby",
+   184
+  ],
+  [
+   "nagini",
+   "snape",
+   193
   ],
   [
    "neville",
    "nagini",
-   51
+   197
   ],
   [
    "weasleys",
    "bellatrix",
-   51
+   197
   ]
  ],
  "couples": [
   [
    "harry",
    "ginny",
-   38
+   155,
+   161
+  ],
+  [
+   "harry",
+   "ginny",
+   198
   ],
   [
    "ron",
    "hermione",
-   47
+   192
   ],
   [
    "lupin",
    "tonks",
-   41
+   161,
+   194
   ]
  ],
  "kids": [
@@ -1741,17 +3753,17 @@
   [
    "weasleys",
    "ron",
-   2
+   5
   ],
   [
    "weasleys",
    "ginny",
-   2
+   5
   ],
   [
    "weasleys",
    "twins",
-   2
+   5
   ]
  ]
 }

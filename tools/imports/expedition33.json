@@ -5,103 +5,300 @@
  "unit": "Chapter",
  "theme": {
   "colors": [
-   "#191A21",
-   "#B59A65",
-   "#762F3C",
-   "#DDD1B8"
+   "#1e2427",
+   "#a38954",
+   "#533d57",
+   "#d2c5b9"
   ],
-  "motif": "chiaroscuro"
- },
- "notes": {
-  "scope": "Complete main story, including the prologue, three acts, the Alicia interlude and both alternative endings.",
-  "ordering": "The chapter titled Epilogue: Alicia occurs between Act II and Act III and is therefore assigned position 4.",
-  "spoiler_safety": "Positions represent completed chapters. Painted counterparts and their real-world counterparts have separate character cards where appropriate. Their relationships are revealed only after their nature becomes known.",
-  "branching": "Both endings are described as alternative outcomes. Characters who die and subsequently return through painting or Gestral reincarnation have those events recorded in their facts. The death field records their first established death or erasure.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Clair_Obscur:_Expedition_33",
-   "https://clairobscur.wiki.gg/wiki/Clair_Obscur:_Expedition_33_timeline",
-   "https://clairobscur.wiki.gg/wiki/Verso",
-   "https://clairobscur.wiki.gg/wiki/Maelle",
-   "https://clairobscur.wiki.gg/wiki/Sciel",
-   "https://clairobscur.wiki.gg/wiki/Gustave",
-   "https://expedition33.gg/clair-obscur-expedition-33-complete-walkthrough/",
-   "https://www.gamesradar.com/games/rpg/clair-obscur-expedition-33-endings-and-story-explained-from-doppelgangers-to-the-true-purpose-of-the-gommage/"
-  ]
+  "motif": "canvas"
  },
  "steps": [
   [
    1,
-   "Prologue: Lumière",
-   "Gustave spends his final hours with Sophie before the annual disappearance of Lumière's oldest inhabitants. Following the Gommage, Gustave and his fellow volunteers prepare to depart on an expedition intended to end the recurring catastrophe.",
+   "Lumière: The Gommage",
+   "Gustave spends the day with Sophie as Lumière prepares for the annual Gommage. When the Paintress lowers the number on the Monolith, Sophie and the others marked by it disappear.",
    [
     "Lumière",
     "Gustave",
     "Sophie",
-    "Gommage",
     "Paintress",
-    "Monolith",
-    "Expedition 33",
-    "Festival"
+    "Monolith"
    ]
   ],
   [
    2,
-   "Act I: Gustave",
-   "A white-haired stranger devastates the expedition shortly after its arrival on the Continent, leaving Gustave to search for survivors. Reunited with Lune, Maelle and Sciel, he obtains assistance from the Gestrals and Esquie, but dies protecting Maelle during another encounter with the stranger.",
+   "Lumière: The Departure",
+   "Expedition 33 gathers at the harbor. Gustave and Maelle leave with the expedition to reach the Monolith.",
    [
-    "Dark Shores",
-    "Flying Waters",
-    "Gestral Village",
-    "Esquie",
-    "Stone Wave Cliffs",
-    "Renoir",
+    "Harbor",
+    "Expedition 33",
+    "Maelle",
     "Gustave",
-    "Verso"
+    "Lumière"
    ]
   ],
   [
    3,
-   "Act II: Verso",
-   "Verso joins the remaining expeditioners, revealing a personal history with Renoir and guiding the group toward the Monolith. After recruiting Monoco and overcoming the Axons, the expedition defeats Renoir and the Paintress, only for the Curator to erase Lumière's population during their celebration.",
+   "The Landing",
+   "The expedition lands on the Continent, where a white-haired man attacks the landing party. Gustave makes it away from the beach and searches for survivors.",
    [
-    "Verso",
-    "Monoco",
-    "Old Lumière",
-    "Visages",
-    "Sirène",
-    "Paintress",
-    "Curator",
-    "Gommage"
+    "Beach",
+    "Continent",
+    "Gustave",
+    "Expedition 33",
+    "White-haired Man"
    ]
   ],
   [
    4,
-   "Epilogue: Alicia",
-   "The narrative shifts to the Dessendre household outside the painted world, revealing a family divided by the death of their son and the grief that followed. Alicia's decision to enter her brother's Canvas explains her forgotten identity as Maelle and the true conflict behind Lumière's destruction.",
+   "Spring Meadows",
+   "Gustave finds Lune alive. They travel through Spring Meadows together and defeat the keeper blocking the route out.",
    [
-    "Alicia Dessendre",
-    "Aline",
-    "Renoir Dessendre",
-    "Clea",
-    "Verso Dessendre",
-    "Canvas",
-    "Painters",
-    "Writers"
+    "Gustave",
+    "Lune",
+    "Spring Meadows",
+    "Évêque",
+    "Nevrons"
    ]
   ],
   [
    5,
-   "Act III: Maelle",
-   "Maelle returns to the Canvas with her memories and abilities restored, bringing back several companions and confronting her father over the fate of Lumière. After Renoir withdraws, Maelle and Verso disagree over whether the painted world should survive, and their confrontation determines which future becomes reality.",
+   "Flying Waters",
+   "Following signs of another survivor, Gustave and Lune search the flooded ruins. They find Maelle alive and meet the Curator who helped her.",
+   [
+    "Flying Waters",
+    "Maelle",
+    "Curator",
+    "Gustave",
+    "Lune"
+   ]
+  ],
+  [
+   6,
+   "Ancient Sanctuary",
+   "The survivors cross the sanctuary on the way to a Gestral settlement. They fight through its Nevrons and reach the route to the village.",
+   [
+    "Ancient Sanctuary",
+    "Gestrals",
+    "Nevrons",
+    "Expedition",
+    "Route"
+   ]
+  ],
+  [
+   7,
+   "Gestral Village",
+   "The expedition enters the Gestral tournament and reunites with Sciel. Chief Golgra grants help, and Noco offers to guide the party.",
+   [
+    "Golgra",
+    "Sciel",
+    "Noco",
+    "Tournament",
+    "Gestrals"
+   ]
+  ],
+  [
+   8,
+   "Esquie's Nest",
+   "The party meets Esquie and helps him recover a stone from François. Esquie joins the group and carries it beyond obstacles on the Continent.",
+   [
+    "Esquie",
+    "François",
+    "Stone",
+    "Nest",
+    "Travel"
+   ]
+  ],
+  [
+   9,
+   "Stone Wave Cliffs",
+   "The group defeats the Lampmaster at the cliffs but is confronted again by the white-haired man. Gustave dies defending Maelle, and a stranger intervenes.",
+   [
+    "Stone Wave Cliffs",
+    "Lampmaster",
+    "Gustave",
+    "Maelle",
+    "Stranger"
+   ]
+  ],
+  [
+   10,
+   "A New Expeditioner",
+   "Verso introduces himself and offers to help the survivors continue. The party leaves the cliffs and heads toward the Forgotten Battlefield.",
+   [
+    "Verso",
+    "Maelle",
+    "Expedition 33",
+    "Camp",
+    "Continent"
+   ]
+  ],
+  [
+   11,
+   "Forgotten Battlefield",
+   "The expedition crosses a field filled with evidence of earlier fighting and defeats the Dualliste. Verso leads the survivors onward toward Monoco's Station.",
+   [
+    "Forgotten Battlefield",
+    "Dualliste",
+    "Verso",
+    "Trenches",
+    "Monoco's Station"
+   ]
+  ],
+  [
+   12,
+   "Monoco's Station",
+   "Verso finds Monoco at the station. The Gestral joins the group after their encounter, and the expedition continues to Old Lumière.",
+   [
+    "Monoco",
+    "Verso",
+    "Station",
+    "Gestrals",
+    "Old Lumière"
+   ]
+  ],
+  [
+   13,
+   "Old Lumière",
+   "The expedition splits up in the ruins and reaches the manor gardens. They confront the man Verso knows as Renoir and recover a record left by Expedition 58.",
+   [
+    "Old Lumière",
+    "Manor Gardens",
+    "Renoir",
+    "Verso",
+    "Expedition 58"
+   ]
+  ],
+  [
+   14,
+   "Visages",
+   "The expedition enters a region divided into valleys of masks and emotions. It defeats the Mask Keeper and takes the power needed for the barrier at the Monolith.",
+   [
+    "Visages",
+    "Mask Keeper",
+    "Masks",
+    "Axon",
+    "Chroma"
+   ]
+  ],
+  [
+   15,
+   "Sirène",
+   "The group crosses Sirène's domain and confronts the Axon at its center. The expedition returns with the power needed to finish preparing for the Monolith.",
+   [
+    "Sirène",
+    "Axon",
+    "Dance",
+    "Chroma",
+    "Monolith"
+   ]
+  ],
+  [
+   16,
+   "Breaking the Barrier",
+   "The Curator uses what the expedition brought from the Axons to help it overcome the barrier. The group enters the Monolith to confront the Paintress.",
+   [
+    "Curator",
+    "Barrier",
+    "Monolith",
+    "Axons",
+    "Expedition"
+   ]
+  ],
+  [
+   17,
+   "The Monolith",
+   "The travelers cross distorted versions of places on the Continent and fight Renoir on the ascent. At the summit they defeat the Paintress, and the number disappears.",
+   [
+    "Monolith",
+    "Renoir",
+    "Paintress",
+    "Summit",
+    "Gommage"
+   ]
+  ],
+  [
+   18,
+   "The Manor",
+   "A scene outside the expedition's world introduces the Dessendre family and explains the Canvas. Maelle remembers the life she had as Alicia and learns what happened to the family's son Verso.",
+   [
+    "Manor",
+    "Alicia",
+    "Dessendre",
+    "Canvas",
+    "Verso"
+   ]
+  ],
+  [
+   19,
+   "Return to the Continent",
+   "Maelle brings back Lune and Sciel after the destruction that follows the Paintress's defeat. The party prepares to return to Lumière and face the force undoing the Canvas.",
    [
     "Maelle",
-    "Verso",
-    "Renoir Dessendre",
+    "Lune",
+    "Sciel",
     "Lumière",
-    "Chroma",
+    "Canvas"
+   ]
+  ],
+  [
+   20,
+   "The Reacher",
+   "Maelle follows the masked woman's trail with Verso. At the summit, the group confronts the painted Alicia and faces a decision about her future.",
+   [
+    "Reacher",
+    "Maelle",
+    "Verso",
+    "Alicia",
+    "Canvas"
+   ]
+  ],
+  [
+   21,
+   "Flying Manor",
+   "The party passes the manor's guardians and finds a painted version of Clea in its depths. They defeat her and learn more about what was done to her.",
+   [
+    "Flying Manor",
+    "Clea",
+    "Guardians",
     "Canvas",
-    "Family",
-    "Final choice"
+    "Nevrons"
+   ]
+  ],
+  [
+   22,
+   "The Abyss",
+   "In the depths of Renoir's Drafts, the group meets Simon. Defeating him opens a record of the earlier expeditioner's experiences.",
+   [
+    "Abyss",
+    "Simon",
+    "Renoir's Drafts",
+    "Journal",
+    "Expedition"
+   ]
+  ],
+  [
+   23,
+   "Lumière: The Last Fight",
+   "The party returns to Lumière and reaches Renoir. Maelle and her companions fight him over the fate of the Canvas.",
+   [
+    "Lumière",
+    "Renoir",
+    "Maelle",
+    "Canvas",
+    "Expedition"
+   ]
+  ],
+  [
+   24,
+   "Epilogue: The Choice",
+   "Verso and Maelle reach the source of the Canvas and disagree about whether it should persist. The player chooses which of them to control in the final duel, determining the ending.",
+   [
+    "Verso",
+    "Maelle",
+    "Canvas",
+    "Duel",
+    "Choice"
    ]
   ]
  ],
@@ -114,84 +311,45 @@
    "facts": [
     [
      1,
-     "Is a thirty-two-year-old engineer living in Lumière."
+     "Spends the Gommage with Sophie."
     ],
     [
-     1,
-     "Uses a mechanical prosthetic arm."
+     4,
+     "Joins Lune after surviving the landing."
     ],
     [
-     1,
-     "Previously shared a romantic relationship with Sophie."
-    ],
-    [
-     1,
-     "Is Emma's twin brother and helps raise Maelle."
-    ],
-    [
-     1,
-     "Joins Expedition 33 after witnessing Sophie's Gommage."
-    ],
-    [
-     2,
-     "Reunites surviving members of the expedition following the disastrous landing."
-    ],
-    [
-     2,
-     "Is killed by the white-haired man while protecting Maelle."
-    ],
-    [
-     5,
-     "Is restored to life in the alternative ending where Maelle preserves the Canvas."
+     9,
+     "Dies defending Maelle."
     ]
    ],
    "main": true,
-   "dead": 2
+   "dead": 9,
+   "rename": []
   },
   {
    "id": "maelle",
    "name": "Maelle",
-   "role": "Young expeditioner",
-   "from": 1,
+   "role": "Young expedition member",
+   "from": 2,
    "facts": [
     [
-     1,
-     "Is a sixteen-year-old orphan raised by Gustave and Emma."
-    ],
-    [
-     1,
-     "Chooses to join Expedition 33 despite being considerably younger than the other expeditioners."
-    ],
-    [
      2,
-     "Is troubled by visions of a mysterious masked woman."
-    ],
-    [
-     2,
-     "Survives the encounter in which Gustave is killed."
-    ],
-    [
-     3,
-     "Disappears during the final Gommage after the expedition defeats the Paintress."
-    ],
-    [
-     4,
-     "Is revealed to be Alicia Dessendre, who entered the Canvas and lost her original memories."
+     "Leaves Lumière with Gustave."
     ],
     [
      5,
-     "Returns with the ability to restore individuals through painting."
+     "Is found alive after the landing."
     ],
     [
-     5,
-     "Must decide whether to preserve the Canvas despite the consequences for her real-world life."
+     18,
+     "Recovers her memories as Alicia Dessendre."
     ]
    ],
    "main": true,
    "dead": null,
    "rename": [
     [
-     4,
+     18,
      "Alicia Dessendre"
     ]
    ]
@@ -199,86 +357,40 @@
   {
    "id": "lune",
    "name": "Lune",
-   "role": "Scholar and mage",
-   "from": 1,
+   "role": "Expedition scholar",
+   "from": 3,
    "facts": [
     [
-     1,
-     "Is a member of Expedition 33."
+     4,
+     "Rejoins Gustave in Spring Meadows."
     ],
     [
-     1,
-     "Has devoted much of her life to researching the world's mysteries."
-    ],
-    [
-     2,
-     "Survives the expedition's arrival on the Continent."
-    ],
-    [
-     2,
-     "Helps Gustave locate other surviving expeditioners."
-    ],
-    [
-     3,
-     "Develops the plan to use the Axons' hearts against the barrier protecting the Monolith."
-    ],
-    [
-     3,
-     "Is erased during the Gommage following the expedition's victory over the Paintress."
-    ],
-    [
-     5,
-     "Is restored by Maelle and rejoins the expedition."
-    ],
-    [
-     5,
-     "Can complete an optional investigation into the fate of her parents' expedition."
+     19,
+     "Returns after Maelle restores her."
     ]
    ],
    "main": true,
-   "dead": 3
+   "dead": null,
+   "rename": []
   },
   {
    "id": "sciel",
    "name": "Sciel",
-   "role": "Teacher and expeditioner",
-   "from": 1,
+   "role": "Expedition member",
+   "from": 7,
    "facts": [
     [
-     1,
-     "Previously worked as a farmer before becoming a teacher."
+     7,
+     "Reunites with the group at the Gestral tournament."
     ],
     [
-     1,
-     "Is a friend of Gustave, Sophie and Lune."
-    ],
-    [
-     2,
-     "Survives the expedition's landing and becomes a champion in the Gestral arena."
-    ],
-    [
-     2,
-     "Rejoins Gustave's group after their encounter at the tournament."
-    ],
-    [
-     3,
-     "Has experienced the deaths of her husband Pierre and their unborn child."
-    ],
-    [
-     3,
-     "Is erased during the final Gommage in Lumière."
-    ],
-    [
-     5,
-     "Is restored to life by Maelle."
-    ],
-    [
-     5,
-     "Can reunite with Pierre if Maelle preserves the Canvas."
+     19,
+     "Returns after Maelle restores her."
     ]
    ],
    "main": true,
-   "dead": 3
+   "dead": null,
+   "rename": []
   },
   {
    "id": "sophie",
@@ -288,330 +400,167 @@
    "facts": [
     [
      1,
-     "Is thirty-three years old when the story begins."
-    ],
-    [
-     1,
-     "Previously worked alongside Gustave and Sciel."
-    ],
-    [
-     1,
-     "Previously shared a romantic relationship with Gustave."
-    ],
-    [
-     1,
-     "Spends her final hours visiting familiar people and places in Lumière."
-    ],
-    [
-     1,
-     "Disappears during the Gommage when the Paintress changes the number to thirty-three."
-    ],
-    [
-     2,
-     "Remains an important emotional memory for Gustave."
-    ],
-    [
-     5,
-     "Returns alongside Gustave in the ending where Maelle restores Lumière's inhabitants."
+     "Spends her last day with Gustave before the Gommage."
     ]
    ],
-   "main": true,
-   "dead": 1
+   "main": false,
+   "dead": 1,
+   "rename": []
   },
   {
    "id": "emma",
    "name": "Emma",
-   "role": "Lumière chief councillor",
-   "from": 1,
+   "role": "Lumière official",
+   "from": 2,
    "facts": [
     [
-     1,
-     "Holds a senior leadership position in Lumière."
-    ],
-    [
-     1,
-     "Is Gustave's twin sister."
-    ],
-    [
-     1,
-     "Has helped raise Maelle alongside Gustave."
-    ],
-    [
-     1,
-     "Disagrees with Gustave's decision to allow Maelle to join the expedition."
-    ],
-    [
-     1,
-     "Remains in Lumière while Expedition 33 departs."
-    ],
-    [
-     3,
-     "Is among the inhabitants affected by the Curator's final Gommage."
+     2,
+     "Sees Gustave's expedition off from Lumière."
     ]
    ],
    "main": false,
-   "dead": 3
+   "dead": null,
+   "rename": []
   },
   {
    "id": "alan",
    "name": "Alan",
    "role": "Expedition commander",
-   "from": 1,
-   "facts": [
-    [
-     1,
-     "Commands Expedition 33."
-    ],
-    [
-     1,
-     "Participates in the expedition's preparations before departure."
-    ],
-    [
-     2,
-     "Is present during the disastrous landing on the Continent."
-    ],
-    [
-     2,
-     "Is killed during the attack that destroys most of the expedition."
-    ]
-   ],
-   "main": false,
-   "dead": 2
-  },
-  {
-   "id": "lucien",
-   "name": "Lucien",
-   "role": "Expedition 33 member",
-   "from": 1,
-   "facts": [
-    [
-     1,
-     "Is a member of Expedition 33."
-    ],
-    [
-     1,
-     "Is acquainted with Gustave and the other volunteers."
-    ],
-    [
-     1,
-     "Participates in the farewell celebrations before departure."
-    ],
-    [
-     2,
-     "Is among the expeditioners lost following the landing on the Continent."
-    ]
-   ],
-   "main": false,
-   "dead": 2
-  },
-  {
-   "id": "catherine",
-   "name": "Catherine",
-   "role": "Expedition 33 member",
-   "from": 1,
-   "facts": [
-    [
-     1,
-     "Belongs to Expedition 33."
-    ],
-    [
-     1,
-     "Celebrates with Gustave and other expedition members before departure."
-    ],
-    [
-     2,
-     "Participates in the expedition's disastrous journey to the Continent."
-    ],
-    [
-     2,
-     "Does not survive the destruction of the expedition's main force."
-    ]
-   ],
-   "main": false,
-   "dead": 2
-  },
-  {
-   "id": "paintress",
-   "name": "The Paintress",
-   "role": "Mysterious giant figure",
-   "from": 1,
-   "facts": [
-    [
-     1,
-     "Appears annually beside the distant Monolith."
-    ],
-    [
-     1,
-     "Paints a descending number associated with the Gommage."
-    ],
-    [
-     1,
-     "Is believed by Lumière's inhabitants to be responsible for their recurring disappearance."
-    ],
-    [
-     3,
-     "Is protected by a powerful barrier surrounding the Monolith."
-    ],
-    [
-     3,
-     "Is defeated by Expedition 33, allowing the Curator to resume his activities."
-    ],
-    [
-     4,
-     "Is revealed to be Aline Dessendre, a grieving mother living inside her son's Canvas."
-    ],
-    [
-     4,
-     "Was attempting to delay the destruction caused by her husband rather than initiate the Gommage."
-    ],
-    [
-     5,
-     "Helps Maelle oppose Renoir before eventually leaving the Canvas."
-    ]
-   ],
-   "main": true,
-   "dead": null,
-   "rename": [
-    [
-     4,
-     "Aline Dessendre"
-    ]
-   ]
-  },
-  {
-   "id": "white-haired-man",
-   "name": "White-haired Man",
-   "role": "Mysterious hostile warrior",
    "from": 2,
    "facts": [
     [
      2,
-     "Attacks Expedition 33 when it arrives on the Continent."
-    ],
-    [
-     2,
-     "Is unusually old compared with the human inhabitants of Lumière."
-    ],
-    [
-     2,
-     "Possesses supernatural combat abilities."
-    ],
-    [
-     2,
-     "Kills Gustave during their confrontation at Stone Wave Cliffs."
-    ],
-    [
-     3,
-     "Is identified as Renoir, the father of Verso and the masked woman."
-    ],
-    [
-     3,
-     "Attempts to prevent the expedition from defeating the Paintress."
-    ],
-    [
-     3,
-     "Is defeated during the expedition's assault on the Monolith."
-    ],
-    [
-     4,
-     "Is revealed to be a painted representation of Aline's real husband."
+     "Joins the expedition departing from Lumière."
     ]
    ],
-   "main": true,
-   "dead": 3,
-   "rename": [
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "lucien",
+   "name": "Lucien",
+   "role": "Expedition member",
+   "from": 2,
+   "facts": [
     [
-     3,
-     "Renoir"
+     2,
+     "Joins the expedition departing from Lumière."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "catherine",
+   "name": "Catherine",
+   "role": "Expedition member",
+   "from": 2,
+   "facts": [
+    [
+     2,
+     "Joins the expedition departing from Lumière."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "paintress",
+   "name": "The Paintress",
+   "role": "Monolith painter",
+   "from": 1,
+   "facts": [
+    [
+     1,
+     "Paints a new number at the Monolith."
     ],
     [
-     4,
-     "Painted Renoir"
+     17,
+     "Is defeated at its summit."
+    ],
+    [
+     18,
+     "The Dessendre scenes explain her connection to Aline."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "white-haired-man",
+   "name": "White-haired man",
+   "role": "Attacker",
+   "from": 3,
+   "facts": [
+    [
+     3,
+     "Attacks the party at the landing."
+    ],
+    [
+     9,
+     "Kills Gustave."
+    ],
+    [
+     13,
+     "Verso identifies him as Renoir."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [
+    [
+     13,
+     "Renoir"
     ]
    ]
   },
   {
    "id": "verso",
    "name": "Verso",
-   "role": "Mysterious swordsman",
-   "from": 2,
+   "role": "Expedition ally",
+   "from": 9,
    "facts": [
     [
-     2,
-     "Observes and assists the expedition following its disastrous landing."
+     10,
+     "Offers to guide the surviving expeditioners."
     ],
     [
-     2,
-     "Intervenes after Gustave is killed, allowing Maelle and the others to escape."
+     13,
+     "Knows the man the group has been fighting."
     ],
     [
-     3,
-     "Claims to have participated in Expedition Zero."
-    ],
-    [
-     3,
-     "Is revealed to be Renoir's son and the masked woman's brother."
-    ],
-    [
-     3,
-     "Possesses immortality and wishes to end his prolonged existence."
-    ],
-    [
-     3,
-     "Withholds information concerning the consequences of defeating the Paintress."
-    ],
-    [
-     4,
-     "Is revealed to be a painted counterpart of the deceased Verso Dessendre."
-    ],
-    [
-     5,
-     "Opposes Maelle's intention to preserve the Canvas and seeks to bring its existence to an end."
-    ]
-   ],
-   "main": true,
-   "dead": null
-  },
-  {
-   "id": "masked-woman",
-   "name": "Masked Woman",
-   "role": "Mysterious silent figure",
-   "from": 2,
-   "facts": [
-    [
-     2,
-     "Appears in unsettling visions experienced by Maelle."
-    ],
-    [
-     2,
-     "Conceals much of her face behind a mask."
-    ],
-    [
-     3,
-     "Is identified as Alicia, the sister of Verso and daughter of Renoir."
-    ],
-    [
-     3,
-     "Delivers a letter containing information concerning the true nature of the conflict."
-    ],
-    [
-     4,
-     "Is revealed to be Aline's painted representation of her younger daughter."
-    ],
-    [
-     5,
-     "Can be encountered in an optional confrontation connected to Maelle's personal story."
+     24,
+     "Opposes Maelle's plan for the Canvas."
     ]
    ],
    "main": true,
    "dead": null,
-   "rename": [
+   "rename": []
+  },
+  {
+   "id": "masked-woman",
+   "name": "Masked woman",
+   "role": "Unknown figure",
+   "from": 8,
+   "facts": [
     [
-     3,
-     "Alicia"
+     13,
+     "Her connection to Verso becomes clearer in Old Lumière."
     ],
     [
-     4,
+     20,
+     "Is confronted at the Reacher."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": [
+    [
+     20,
      "Painted Alicia"
     ]
    ]
@@ -619,702 +568,325 @@
   {
    "id": "curator",
    "name": "The Curator",
-   "role": "Mysterious expedition ally",
-   "from": 2,
+   "role": "Expedition helper",
+   "from": 5,
    "facts": [
     [
-     2,
-     "Provides assistance to Maelle following the expedition's landing."
-    ],
-    [
-     2,
-     "Offers services to the expeditioners at their camp."
-    ],
-    [
-     3,
-     "Can use chroma and materials recovered by the expedition to strengthen its equipment."
-    ],
-    [
-     3,
-     "Creates a weapon from the Axons' hearts capable of overcoming the Monolith's barrier."
-    ],
-    [
-     3,
-     "Erases Lumière's inhabitants after the Paintress is defeated."
-    ],
-    [
-     4,
-     "Is revealed to be Renoir Dessendre, the real-world husband of Aline."
-    ],
-    [
-     4,
-     "Entered the Canvas to remove Aline from the world she created around her grief."
-    ],
-    [
      5,
-     "Eventually withdraws from the Canvas after confronting Maelle and her companions."
+     "Helps Maelle survive after the landing."
+    ],
+    [
+     16,
+     "Helps the group breach the Monolith barrier."
     ]
    ],
-   "main": true,
+   "main": false,
    "dead": null,
-   "rename": [
-    [
-     4,
-     "Renoir Dessendre"
-    ]
-   ]
+   "rename": []
   },
   {
    "id": "esquie",
    "name": "Esquie",
-   "role": "Mythical traveling companion",
-   "from": 2,
+   "role": "Gestral ally",
+   "from": 8,
    "facts": [
     [
-     2,
-     "Is a large friendly creature living in a secluded nest on the Continent."
-    ],
-    [
-     2,
-     "Possesses extraordinary physical abilities despite his gentle personality."
-    ],
-    [
-     2,
-     "Agrees to help Expedition 33 travel across otherwise inaccessible regions."
-    ],
-    [
-     2,
-     "Lives near a temperamental creature named François."
-    ],
-    [
-     3,
-     "Is revealed to have a longstanding friendship with Verso and Monoco."
-    ],
-    [
-     4,
-     "Originates from the imaginary world created by the real Verso Dessendre."
-    ],
-    [
-     5,
-     "Continues helping Maelle and her companions travel throughout the Canvas."
+     8,
+     "Carries the party once his stone is recovered."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "golgra",
    "name": "Golgra",
-   "role": "Gestral village chief",
-   "from": 2,
+   "role": "Gestral chief",
+   "from": 7,
    "facts": [
     [
-     2,
-     "Leads the Gestral community encountered by Expedition 33."
-    ],
-    [
-     2,
-     "Values strength and combat skill."
-    ],
-    [
-     2,
-     "Requires the expeditioners to prove themselves in a tournament before seeking Esquie's help."
-    ],
-    [
-     3,
-     "Has a complicated history with Monoco and his disregard for Gestral traditions."
-    ],
-    [
-     5,
-     "Can confront Monoco and Verso over their attempt to restore Noco at the Sacred River."
-    ],
-    [
-     5,
-     "Can permit Noco's reincarnation following an optional challenge."
+     7,
+     "Oversees the tournament and helps the expedition."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "francois",
    "name": "François",
    "role": "Esquie's neighbor",
-   "from": 2,
+   "from": 8,
    "facts": [
     [
-     2,
-     "Resides near Esquie's home."
-    ],
-    [
-     2,
-     "Resembles a large turtle."
-    ],
-    [
-     2,
-     "Dislikes intruders disturbing his surroundings."
-    ],
-    [
-     2,
-     "Challenges the expeditioners during their visit to Esquie's Nest."
+     8,
+     "Keeps the stone Esquie needs in his cave."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "noco",
    "name": "Noco",
-   "role": "Gestral merchant",
-   "from": 2,
+   "role": "Gestral guide",
+   "from": 7,
    "facts": [
     [
-     2,
-     "Is a Gestral who assists the expeditioners during their journey."
-    ],
-    [
-     3,
-     "Has a close familial relationship with Monoco."
-    ],
-    [
-     3,
-     "Accompanies the expeditioners during their investigation of Old Lumière."
-    ],
-    [
-     3,
-     "Is killed during the confrontation involving Renoir."
-    ],
-    [
-     5,
-     "Can be restored through an optional journey to the Sacred River."
-    ],
-    [
-     5,
-     "Retains very little of his previous memories after reincarnation."
+     7,
+     "Helps guide the expedition toward Esquie."
     ]
    ],
    "main": false,
-   "dead": 3
+   "dead": null,
+   "rename": []
   },
   {
    "id": "monoco",
    "name": "Monoco",
-   "role": "Gestral warrior",
-   "from": 3,
+   "role": "Gestral fighter",
+   "from": 12,
    "facts": [
     [
-     3,
-     "Lives near a station on the Continent."
-    ],
-    [
-     3,
-     "Is an old friend of Verso and Esquie."
-    ],
-    [
-     3,
-     "Joins the expedition after being reunited with Verso."
-    ],
-    [
-     3,
-     "Can imitate abilities used by Nevrons."
-    ],
-    [
-     3,
-     "Acts as a father figure to Noco."
-    ],
-    [
-     3,
-     "Loses Noco during the encounter with Renoir in Old Lumière."
-    ],
-    [
-     5,
-     "Can seek to restore Noco through the Gestral reincarnation tradition."
-    ],
-    [
-     5,
-     "Continues assisting Maelle during the final stage of the expedition."
+     12,
+     "Joins the expedition at the station."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "visages",
    "name": "Visages",
-   "role": "Powerful Axon",
-   "from": 3,
+   "role": "Axon",
+   "from": 14,
    "facts": [
     [
-     3,
-     "Is one of the powerful beings known as Axons."
-    ],
-    [
-     3,
-     "Resides in an environment dominated by faces and masks."
-    ],
-    [
-     3,
-     "Uses supernatural manifestations connected to emotions and identity."
-    ],
-    [
-     3,
-     "Is defeated by the expeditioners, with Sciel playing an important role in the confrontation."
-    ],
-    [
-     3,
-     "Its heart is used in the creation of a weapon capable of breaching the Monolith's barrier."
+     14,
+     "Its domain is divided into valleys associated with masks."
     ]
    ],
    "main": false,
-   "dead": 3
+   "dead": null,
+   "rename": []
   },
   {
    "id": "sirene",
    "name": "Sirène",
-   "role": "Powerful Axon",
-   "from": 3,
+   "role": "Axon",
+   "from": 15,
    "facts": [
     [
-     3,
-     "Is one of the Axons sought by Expedition 33."
-    ],
-    [
-     3,
-     "Presides over a region associated with dance and music."
-    ],
-    [
-     3,
-     "Creates illusions drawing upon the expeditioners' emotions and memories."
-    ],
-    [
-     3,
-     "Is defeated so that her heart can be recovered."
-    ],
-    [
-     3,
-     "Her recovered chroma contributes to the weapon forged by the Curator."
+     15,
+     "Confronts the expedition in her domain."
     ]
    ],
    "main": false,
-   "dead": 3
+   "dead": null,
+   "rename": []
   },
   {
    "id": "pierre",
    "name": "Pierre",
-   "role": "Sciel's late husband",
-   "from": 3,
+   "role": "Sciel's husband",
+   "from": 19,
    "facts": [
     [
-     3,
-     "Was married to Sciel before the events of Expedition 33."
-    ],
-    [
-     3,
-     "Previously worked with teams operating outside Lumière's protective boundary."
-    ],
-    [
-     3,
-     "Died in an accident several years before the expedition."
-    ],
-    [
-     3,
-     "Appears in an illusion experienced by Sciel during the encounter with Sirène."
-    ],
-    [
-     5,
-     "Is restored in the ending where Maelle recreates the lost inhabitants of Lumière."
+     19,
+     "Sciel can speak about losing him at camp if her relationship scenes are advanced."
     ]
    ],
    "main": false,
-   "dead": 3
+   "dead": null,
+   "rename": []
   },
   {
    "id": "real-verso",
    "name": "Verso Dessendre",
-   "role": "Deceased Dessendre son",
-   "from": 4,
+   "role": "Dessendre family member",
+   "from": 18,
    "facts": [
     [
-     4,
-     "Was the son of Aline and Renoir Dessendre."
-    ],
-    [
-     4,
-     "Was the brother of Clea and Alicia Dessendre."
-    ],
-    [
-     4,
-     "Possessed the supernatural creative abilities of the Painters."
-    ],
-    [
-     4,
-     "Created the Canvas containing the world inhabited by Expedition 33."
-    ],
-    [
-     4,
-     "Died in a fire connected to the conflict between Painters and Writers."
-    ],
-    [
-     4,
-     "His death motivated Aline to retreat into his Canvas and recreate her family."
-    ],
-    [
-     5,
-     "A surviving fragment of his soul continues sustaining the painted world."
+     18,
+     "The family's past reveals how they lost him."
     ]
    ],
-   "main": true,
-   "dead": 4
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "clea",
    "name": "Clea Dessendre",
-   "role": "Painter",
-   "from": 4,
+   "role": "Dessendre family member",
+   "from": 18,
    "facts": [
     [
-     4,
-     "Is the eldest child of Aline and Renoir Dessendre."
-    ],
-    [
-     4,
-     "Is the older sister of Verso and Alicia."
-    ],
-    [
-     4,
-     "Possesses exceptional abilities as a Painter."
-    ],
-    [
-     4,
-     "Opposes Aline's decision to remain inside Verso's Canvas."
-    ],
-    [
-     4,
-     "Created Nevrons to interfere with Aline's control over chroma."
-    ],
-    [
-     4,
-     "Encourages Alicia to enter the Canvas and assist their father."
-    ],
-    [
-     5,
-     "Can be encountered through further optional exploration connected to the Dessendre family's history."
+     18,
+     "Speaks to Alicia about the Canvas and their family."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "painted-clea",
    "name": "Painted Clea",
-   "role": "Altered painted counterpart",
-   "from": 5,
+   "role": "Manor inhabitant",
+   "from": 21,
    "facts": [
     [
-     5,
-     "Is a painted counterpart of Clea Dessendre created within the Canvas."
-    ],
-    [
-     5,
-     "Was subsequently altered by the real Clea."
-    ],
-    [
-     5,
-     "Can be discovered during the optional exploration of the Flying Manor."
-    ],
-    [
-     5,
-     "Is connected to the disappearance and suffering of Simon."
-    ],
-    [
-     5,
-     "Can be confronted and released from her imposed condition."
+     21,
+     "Is found and defeated in the Flying Manor."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "simon",
    "name": "Simon",
-   "role": "Former expeditioner",
-   "from": 5,
+   "role": "Earlier expeditioner",
+   "from": 22,
    "facts": [
     [
-     5,
-     "Previously participated in Expedition Zero."
-    ],
-    [
-     5,
-     "Had a close relationship with the painted Clea."
-    ],
-    [
-     5,
-     "Was manipulated into pursuing objectives connected to the conflict between the Painters."
-    ],
-    [
-     5,
-     "Previously confronted the forces responsible for the Canvas's continuing instability."
-    ],
-    [
-     5,
-     "Can be discovered in an optional area known as the Abyss."
-    ],
-    [
-     5,
-     "Can be defeated during an optional confrontation."
+     22,
+     "Is found in the Abyss beneath Renoir's Drafts."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "verso-fragment",
-   "name": "Young Verso",
-   "role": "Surviving soul fragment",
-   "from": 5,
+   "name": "Verso's fragment",
+   "role": "Child in the Canvas",
+   "from": 24,
    "facts": [
     [
-     5,
-     "Appears in the form of a young boy within the heart of the Canvas."
-    ],
-    [
-     5,
-     "Represents a surviving part of the deceased Verso Dessendre."
-    ],
-    [
-     5,
-     "Continues painting to sustain the existence of the Canvas."
-    ],
-    [
-     5,
-     "Is approached by the adult painted Verso during the final confrontation."
-    ],
-    [
-     5,
-     "Can be allowed to stop painting if Verso's preferred ending is selected."
+     24,
+     "Continues to paint at the source of the Canvas."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "expedition-33",
    "name": "Expedition 33",
    "role": "Lumière expedition",
-   "from": 1,
+   "from": 2,
    "facts": [
     [
-     1,
-     "Is the latest expedition organized to confront the Paintress."
-    ],
-    [
-     1,
-     "Consists primarily of inhabitants approaching their final year before the Gommage."
-    ],
-    [
      2,
-     "Loses most of its members shortly after reaching the Continent."
-    ],
-    [
-     2,
-     "Continues through the efforts of a small group of survivors."
+     "Departs for the Continent."
     ],
     [
      3,
-     "Successfully reaches and defeats the Paintress."
-    ],
-    [
-     3,
-     "Discovers that its apparent victory has enabled another catastrophe."
-    ],
-    [
-     5,
-     "Its restored members assist Maelle in determining the Canvas's future."
+     "Suffers heavy losses soon after landing."
     ]
    ],
-   "main": true,
-   "dead": null
+   "main": false,
+   "dead": null,
+   "rename": []
   },
   {
    "id": "expedition-zero",
    "name": "Expedition Zero",
-   "role": "Original expedition",
-   "from": 3,
+   "role": "Earlier expedition",
+   "from": 10,
    "facts": [
     [
-     3,
-     "Was an expedition organized during the early history of Lumière's separation from the Continent."
-    ],
-    [
-     3,
-     "Included Verso and Renoir."
-    ],
-    [
-     3,
-     "Its surviving members possess knowledge unavailable to later expeditioners."
-    ],
-    [
-     4,
-     "Its history is connected to the conflict that caused the Fracture."
-    ],
-    [
-     5,
-     "Further evidence concerning its members can be recovered through optional exploration."
+     10,
+     "Verso speaks of his experience with the first expedition."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "expedition-58",
    "name": "Expedition 58",
-   "role": "Previous Lumière expedition",
-   "from": 3,
+   "role": "Earlier expedition",
+   "from": 13,
    "facts": [
     [
-     3,
-     "Was one of the expeditions sent to investigate the Paintress."
-    ],
-    [
-     3,
-     "Previously traveled with assistance from Verso."
-    ],
-    [
-     3,
-     "Left records that reveal important information about Verso's relationship with Renoir."
-    ],
-    [
-     3,
-     "Developed ideas that contribute to Expedition 33's plan to confront the Axons."
+     13,
+     "Its record is recovered in Old Lumière."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "gestrals",
-   "name": "The Gestrals",
+   "name": "Gestrals",
    "role": "Continent inhabitants",
-   "from": 2,
+   "from": 6,
    "facts": [
     [
-     2,
-     "Are wooden beings inhabiting communities throughout the Continent."
-    ],
-    [
-     2,
-     "Maintain traditions emphasizing combat and competition."
-    ],
-    [
-     2,
-     "Are not affected by the Gommage in the same manner as Lumière's human inhabitants."
-    ],
-    [
-     3,
-     "Possess a form of reincarnation associated with the Sacred River."
-    ],
-    [
-     4,
-     "Were originally created within the Canvas by the real Verso Dessendre."
-    ],
-    [
-     5,
-     "Their continued existence depends on the fate of the Canvas."
+     7,
+     "Run an arena tournament under Golgra."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "nevrons",
-   "name": "The Nevrons",
-   "role": "Hostile Continent creatures",
-   "from": 2,
+   "name": "Nevrons",
+   "role": "Continent creatures",
+   "from": 4,
    "facts": [
     [
-     2,
-     "Populate the Continent and frequently attack human expeditioners."
-    ],
-    [
-     2,
-     "Appear in numerous forms with different supernatural abilities."
-    ],
-    [
-     2,
-     "Some unusual individuals can communicate and cooperate with the expeditioners."
-    ],
-    [
      4,
-     "Were created by Clea Dessendre to disrupt Aline's control over chroma."
-    ],
-    [
-     4,
-     "Their role is connected to the conflict between the Painters rather than the apparent purpose of the Gommage."
+     "Attack the survivors in Spring Meadows."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
   },
   {
    "id": "painters",
-   "name": "The Painters",
-   "role": "Supernatural creative faction",
-   "from": 4,
+   "name": "Painters",
+   "role": "Canvas creators",
+   "from": 18,
    "facts": [
     [
-     4,
-     "Possess the ability to create inhabitable worlds through painting."
-    ],
-    [
-     4,
-     "Include members of the Dessendre family."
-    ],
-    [
-     4,
-     "Use a creative substance or energy known as chroma."
-    ],
-    [
-     4,
-     "Are involved in a conflict with another faction known as the Writers."
-    ],
-    [
-     4,
-     "Can suffer physical deterioration from remaining inside a Canvas for extended periods."
-    ],
-    [
-     5,
-     "Can alter, restore or destroy elements of painted worlds."
-    ]
-   ],
-   "main": true,
-   "dead": null
-  },
-  {
-   "id": "writers",
-   "name": "The Writers",
-   "role": "Rival creative faction",
-   "from": 4,
-   "facts": [
-    [
-     4,
-     "Exist outside the world inhabited by Expedition 33."
-    ],
-    [
-     4,
-     "Are involved in a broader conflict with the Painters."
-    ],
-    [
-     4,
-     "Are associated with the fire that killed Verso Dessendre and severely injured Alicia."
-    ],
-    [
-     4,
-     "Their conflict with the Painters contributes to Clea's urgency in resolving the family's internal crisis."
+     18,
+     "The manor scenes show how their abilities shape a Canvas."
     ]
    ],
    "main": false,
-   "dead": null
+   "dead": null,
+   "rename": []
+  },
+  {
+   "id": "writers",
+   "name": "Writers",
+   "role": "Painters' rivals",
+   "from": 18,
+   "facts": [
+    [
+     18,
+     "The family's discussion connects them to the events before Alicia entered the Canvas."
+    ]
+   ],
+   "main": false,
+   "dead": null,
+   "rename": []
   }
  ],
  "links": [
@@ -1326,672 +898,150 @@
   [
    "gustave",
    "maelle",
-   1
-  ],
-  [
-   "gustave",
-   "emma",
-   1
+   2
   ],
   [
    "gustave",
    "lune",
-   1
-  ],
-  [
-   "gustave",
-   "sciel",
-   1
-  ],
-  [
-   "gustave",
-   "alan",
-   1
-  ],
-  [
-   "gustave",
-   "lucien",
-   1
-  ],
-  [
-   "gustave",
-   "catherine",
-   1
-  ],
-  [
-   "emma",
-   "maelle",
-   1
-  ],
-  [
-   "sophie",
-   "sciel",
-   1
-  ],
-  [
-   "sophie",
-   "paintress",
-   1
-  ],
-  [
-   "gustave",
-   "expedition-33",
-   1
-  ],
-  [
-   "maelle",
-   "expedition-33",
-   1
-  ],
-  [
-   "lune",
-   "expedition-33",
-   1
-  ],
-  [
-   "sciel",
-   "expedition-33",
-   1
-  ],
-  [
-   "alan",
-   "expedition-33",
-   1
-  ],
-  [
-   "lucien",
-   "expedition-33",
-   1
-  ],
-  [
-   "catherine",
-   "expedition-33",
-   1
-  ],
-  [
-   "expedition-33",
-   "paintress",
-   1
-  ],
-  [
-   "emma",
-   "expedition-33",
-   1
-  ],
-  [
-   "gustave",
-   "white-haired-man",
-   2
-  ],
-  [
-   "maelle",
-   "white-haired-man",
-   2
-  ],
-  [
-   "white-haired-man",
-   "expedition-33",
-   2
-  ],
-  [
-   "white-haired-man",
-   "alan",
-   2
-  ],
-  [
-   "gustave",
-   "esquie",
-   2
-  ],
-  [
-   "gustave",
-   "golgra",
-   2
-  ],
-  [
-   "gustave",
-   "francois",
-   2
-  ],
-  [
-   "gustave",
-   "noco",
-   2
-  ],
-  [
-   "maelle",
-   "lune",
-   2
-  ],
-  [
-   "maelle",
-   "sciel",
-   2
-  ],
-  [
-   "lune",
-   "sciel",
-   2
-  ],
-  [
-   "maelle",
-   "masked-woman",
-   2
+   4
   ],
   [
    "maelle",
    "curator",
-   2
-  ],
-  [
-   "maelle",
-   "esquie",
-   2
-  ],
-  [
-   "lune",
-   "esquie",
-   2
+   5
   ],
   [
    "sciel",
-   "esquie",
-   2
+   "expedition-33",
+   7
+  ],
+  [
+   "noco",
+   "golgra",
+   7
   ],
   [
    "esquie",
    "francois",
-   2
+   8
   ],
   [
-   "golgra",
-   "esquie",
-   2
-  ],
-  [
-   "golgra",
-   "gestrals",
-   2
-  ],
-  [
-   "noco",
-   "gestrals",
-   2
-  ],
-  [
-   "expedition-33",
-   "gestrals",
-   2
-  ],
-  [
-   "expedition-33",
-   "nevrons",
-   2
-  ],
-  [
-   "expedition-33",
-   "curator",
-   2
-  ],
-  [
-   "expedition-33",
-   "esquie",
-   2
-  ],
-  [
-   "verso",
-   "white-haired-man",
-   2
-  ],
-  [
-   "verso",
-   "maelle",
-   2
-  ],
-  [
-   "verso",
    "gustave",
-   2
-  ],
-  [
-   "verso",
-   "expedition-33",
-   2
-  ],
-  [
-   "verso",
-   "lune",
-   3
-  ],
-  [
-   "verso",
-   "sciel",
-   3
-  ],
-  [
-   "verso",
-   "masked-woman",
-   3
-  ],
-  [
-   "verso",
-   "paintress",
-   3
-  ],
-  [
-   "verso",
-   "esquie",
-   3
+   "white-haired-man",
+   9
   ],
   [
    "verso",
    "monoco",
-   3
+   12
   ],
   [
    "verso",
-   "curator",
-   3
-  ],
-  [
-   "verso",
-   "expedition-zero",
-   3
-  ],
-  [
-   "verso",
-   "expedition-58",
-   3
-  ],
-  [
    "white-haired-man",
-   "masked-woman",
-   3
-  ],
-  [
-   "white-haired-man",
-   "paintress",
-   3
-  ],
-  [
-   "white-haired-man",
-   "noco",
-   3
-  ],
-  [
-   "white-haired-man",
-   "expedition-zero",
-   3
+   13
   ],
   [
    "white-haired-man",
    "expedition-58",
-   3
-  ],
-  [
-   "masked-woman",
-   "paintress",
-   3
-  ],
-  [
-   "monoco",
-   "noco",
-   3
-  ],
-  [
-   "monoco",
-   "esquie",
-   3
-  ],
-  [
-   "monoco",
-   "golgra",
-   3
-  ],
-  [
-   "monoco",
-   "gestrals",
-   3
-  ],
-  [
-   "monoco",
-   "expedition-33",
-   3
-  ],
-  [
-   "monoco",
-   "maelle",
-   3
-  ],
-  [
-   "monoco",
-   "white-haired-man",
-   3
-  ],
-  [
-   "monoco",
-   "nevrons",
-   3
-  ],
-  [
-   "lune",
-   "monoco",
-   3
-  ],
-  [
-   "sciel",
-   "monoco",
-   3
-  ],
-  [
-   "sciel",
-   "pierre",
-   3
-  ],
-  [
-   "sciel",
-   "visages",
-   3
-  ],
-  [
-   "sciel",
-   "sirene",
-   3
-  ],
-  [
-   "sirene",
-   "pierre",
-   3
-  ],
-  [
-   "curator",
-   "visages",
-   3
-  ],
-  [
-   "curator",
-   "sirene",
-   3
-  ],
-  [
-   "curator",
-   "paintress",
-   3
-  ],
-  [
-   "curator",
-   "lune",
-   3
-  ],
-  [
-   "curator",
-   "sciel",
-   3
-  ],
-  [
-   "curator",
-   "emma",
-   3
-  ],
-  [
-   "expedition-33",
-   "visages",
-   3
-  ],
-  [
-   "expedition-33",
-   "sirene",
-   3
-  ],
-  [
-   "expedition-33",
-   "expedition-58",
-   3
-  ],
-  [
-   "expedition-33",
-   "expedition-zero",
-   3
-  ],
-  [
-   "real-verso",
-   "paintress",
-   4
-  ],
-  [
-   "real-verso",
-   "curator",
-   4
-  ],
-  [
-   "real-verso",
-   "clea",
-   4
-  ],
-  [
-   "real-verso",
-   "maelle",
-   4
-  ],
-  [
-   "real-verso",
-   "verso",
-   4
-  ],
-  [
-   "real-verso",
-   "esquie",
-   4
-  ],
-  [
-   "real-verso",
-   "gestrals",
-   4
-  ],
-  [
-   "real-verso",
-   "painters",
-   4
-  ],
-  [
-   "real-verso",
-   "writers",
-   4
-  ],
-  [
-   "paintress",
-   "clea",
-   4
-  ],
-  [
-   "paintress",
-   "maelle",
-   4
-  ],
-  [
-   "paintress",
-   "painters",
-   4
-  ],
-  [
-   "curator",
-   "clea",
-   4
-  ],
-  [
-   "curator",
-   "white-haired-man",
-   4
-  ],
-  [
-   "curator",
-   "painters",
-   4
-  ],
-  [
-   "maelle",
-   "clea",
-   4
-  ],
-  [
-   "maelle",
-   "painters",
-   4
-  ],
-  [
-   "maelle",
-   "writers",
-   4
+   13
   ],
   [
    "clea",
-   "painters",
-   4
-  ],
-  [
-   "clea",
-   "writers",
-   4
-  ],
-  [
-   "clea",
-   "nevrons",
-   4
-  ],
-  [
-   "painters",
-   "writers",
-   4
-  ],
-  [
-   "maelle",
-   "gustave",
-   5
+   "real-verso",
+   18
   ],
   [
    "maelle",
    "sophie",
-   5
+   24
   ],
   [
    "maelle",
    "pierre",
-   5
+   24
   ],
   [
    "clea",
    "painted-clea",
-   5
+   24
   ],
   [
    "paintress",
    "painted-clea",
-   5
+   24
   ],
   [
    "painted-clea",
    "simon",
-   5
+   24
   ],
   [
    "clea",
    "simon",
-   5
+   24
   ],
   [
    "verso",
    "simon",
-   5
+   24
   ],
   [
    "simon",
    "expedition-zero",
-   5
+   24
   ],
   [
    "simon",
    "paintress",
-   5
+   24
   ],
   [
    "simon",
    "curator",
-   5
+   24
   ],
   [
    "verso-fragment",
    "real-verso",
-   5
+   24
   ],
   [
    "verso-fragment",
    "verso",
-   5
+   24
   ],
   [
    "verso-fragment",
    "maelle",
-   5
+   24
   ],
   [
    "verso-fragment",
    "paintress",
-   5
+   24
   ],
   [
    "verso-fragment",
    "curator",
-   5
+   24
   ]
  ],
- "couples": [
-  [
-   "paintress",
-   "curator",
-   4,
-   null
+ "couples": [],
+ "kids": [],
+ "notes": {
+  "sources": [
+   "https://www.expedition33.com/overview/characters",
+   "https://expedition33.wiki/walkthrough",
+   "https://clairobscur.wiki.gg/wiki/Clair_Obscur%3A_Expedition_33_timeline",
+   "https://www.powerpyx.com/clair-obscur-expedition-33-all-journal-locations/",
+   "https://clair-obscur.fandom.com/wiki/Prologue",
+   "https://www.dawnborn.com/game-transcripts/clair-obscur-expedition-33-game-transcript-all-dialogues/sciel-romance/"
+  ],
+  "scope": "Reference route through the launch campaign. The game numbers acts, so these chapter positions index story areas and selected companion encounters. This route visits Visages before Sirène and assumes The Reacher, Flying Manor and the Abyss are completed before the finale. Optional camp dialogue requires the corresponding relationship scenes. A chapter count from another route is insufficient to unlock those entries safely.",
+  "optional_steps": [
+   20,
+   21,
+   22
   ]
- ],
- "kids": [
-  [
-   "white-haired-man",
-   "verso",
-   3
-  ],
-  [
-   "white-haired-man",
-   "masked-woman",
-   3
-  ],
-  [
-   "paintress",
-   "real-verso",
-   4
-  ],
-  [
-   "curator",
-   "real-verso",
-   4
-  ],
-  [
-   "paintress",
-   "clea",
-   4
-  ],
-  [
-   "curator",
-   "clea",
-   4
-  ],
-  [
-   "paintress",
-   "maelle",
-   4
-  ],
-  [
-   "curator",
-   "maelle",
-   4
-  ]
- ]
+ }
 }
