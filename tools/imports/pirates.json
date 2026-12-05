@@ -6,7 +6,7 @@
  "parts": [
   {
    "n": "1. Pirates of the Caribbean: The Curse of the Black Pearl",
-   "short": "The Curse of the Black Pearl"
+   "short": "Black Pearl"
   },
   {
    "n": "2. Pirates of the Caribbean: Dead Man’s Chest",
@@ -27,435 +27,1069 @@
  ],
  "theme": {
   "colors": [
-   "#182b30",
-   "#466769",
-   "#b48d51",
-   "#e1d3ac"
+   "#17242b",
+   "#3e5855",
+   "#a2723d",
+   "#ded0a6"
   ],
   "motif": "compass"
  },
- "notes": {
-  "scope": "Five released theatrical feature films; television, games, shorts and alternate cuts excluded.",
-  "ordering": "Release order. Position = film index * 1000 + estimated elapsed minute.",
-  "spoiler_safety": "Positions are estimated ends of broad story segments, not verified playback timestamps. Use as a draft; exact minute-level spoiler safety requires checking the theatrical cuts. Character death records reflect the first confirmed death, with later returns described in facts where applicable.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean_(film_series)",
-   "https://en.wikipedia.org/wiki/List_of_Pirates_of_the_Caribbean_characters",
-   "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_At_World%27s_End",
-   "https://pirates.fandom.com/wiki/Pirates_of_the_Caribbean_(film_series)"
-  ]
- },
  "steps": [
   [
-   1030,
-   "Port Royal",
-   "Elizabeth Swann encounters the eccentric pirate Jack Sparrow after he saves her from drowning. Jack is arrested following a confrontation with blacksmith Will Turner.",
+   1008,
+   "A Boy at Sea",
+   "Elizabeth Swann's ship finds a boy named Will Turner after a wreck. She hides a medallion he was wearing before the adults see it.",
    [
     "Elizabeth",
-    "Jack",
     "Will",
-    "Port Royal",
-    "Norrington",
-    "Medallion"
+    "medallion",
+    "wreck",
+    "ship"
    ]
   ],
   [
-   1055,
-   "The Black Pearl",
-   "Barbossa's crew attacks Port Royal and takes Elizabeth aboard the Black Pearl. Will frees Jack and sets out to rescue her, recruiting a crew in Tortuga.",
+   1016,
+   "Port Royal",
+   "Years later, Norrington is promoted and Jack Sparrow comes to Port Royal. Jack rescues Elizabeth when she falls into the harbor.",
+   [
+    "Jack",
+    "Elizabeth",
+    "Norrington",
+    "Port Royal",
+    "harbor"
+   ]
+  ],
+  [
+   1024,
+   "The Blacksmith's Shop",
+   "Jack flees the soldiers and meets Will in a blacksmith's shop. They duel before the authorities imprison Jack.",
+   [
+    "Jack",
+    "Will",
+    "blacksmith",
+    "duel",
+    "prison"
+   ]
+  ],
+  [
+   1032,
+   "The Black Pearl Attacks",
+   "Pirates raid Port Royal and take Elizabeth aboard the Black Pearl. She invokes parley and gives Barbossa the name Turner.",
+   [
+    "Elizabeth",
+    "Barbossa",
+    "Black Pearl",
+    "parley",
+    "medallion"
+   ]
+  ],
+  [
+   1040,
+   "The Interceptor",
+   "Will releases Jack so they can rescue Elizabeth. They get a ship away from the Royal Navy and sail for Tortuga.",
+   [
+    "Will",
+    "Jack",
+    "Interceptor",
+    "Navy",
+    "Tortuga"
+   ]
+  ],
+  [
+   1048,
+   "A Crew in Tortuga",
+   "Jack recruits Gibbs and a crew, including Anamaria. Gibbs tells Will about Jack's connection to the Black Pearl.",
+   [
+    "Jack",
+    "Will",
+    "Gibbs",
+    "Anamaria",
+    "Tortuga"
+   ]
+  ],
+  [
+   1056,
+   "The Pirates' Curse",
+   "Barbossa explains why his crew needs the medallion back. Elizabeth sees what moonlight reveals about the pirates.",
    [
     "Barbossa",
     "Elizabeth",
+    "medallion",
+    "moonlight",
+    "curse"
+   ]
+  ],
+  [
+   1064,
+   "Isla de Muerta",
+   "The crew tries to end its curse with Elizabeth's blood. Will takes her away after the ritual fails.",
+   [
+    "Elizabeth",
+    "Will",
+    "Barbossa",
+    "Isla de Muerta",
+    "curse"
+   ]
+  ],
+  [
+   1072,
+   "Will's Father",
+   "The pirates realize they need blood from Will's family. Jack tries to use what he knows about Will's father to negotiate with Barbossa.",
+   [
     "Jack",
     "Will",
-    "Tortuga",
-    "Gibbs"
+    "Barbossa",
+    "Bootstrap Bill",
+    "curse"
    ]
   ],
   [
    1080,
-   "The cursed treasure",
-   "Elizabeth learns that Barbossa's crew is afflicted by a supernatural curse. Will's connection to a former member of the crew becomes central to their attempt to lift it.",
+   "The Chase",
+   "The Black Pearl pursues the Interceptor. Fighting between the ships puts Elizabeth and Will back in danger.",
    [
-    "Aztec gold",
-    "Bootstrap Bill",
-    "Curse",
-    "Barbossa",
+    "Black Pearl",
+    "Interceptor",
+    "Elizabeth",
     "Will",
-    "Isla de Muerta"
+    "cannons"
    ]
   ],
   [
-   1105,
-   "The island and the navy",
-   "Barbossa strands Jack and Elizabeth on an island while taking Will back to the treasure cave. Elizabeth arranges for the navy to rescue them and persuades Norrington to pursue the pirates.",
+   1088,
+   "Will's Bargain",
+   "Will tells Barbossa his real name and threatens to deny him the blood he needs. Barbossa takes Will and leaves Jack and Elizabeth on an island.",
    [
-    "Island",
-    "Norrington",
+    "Will",
+    "Barbossa",
+    "Jack",
+    "Elizabeth",
+    "island"
+   ]
+  ],
+  [
+   1096,
+   "A Signal",
+   "Elizabeth sets a fire that brings Norrington's ship. She persuades him to help rescue Will from Isla de Muerta.",
+   [
     "Elizabeth",
     "Jack",
+    "Norrington",
+    "signal",
     "Will"
    ]
   ],
   [
-   1127,
-   "The curse broken",
-   "Will returns the missing gold with his blood as Jack confronts Barbossa. The curse ends and Barbossa dies from his wound, allowing the navy to overcome the formerly immortal pirates.",
+   1104,
+   "Back to the Cave",
+   "Jack returns to Barbossa and proposes a different plan. Elizabeth tries to free Jack's crew while the Navy waits outside.",
    [
-    "Barbossa",
-    "Will",
     "Jack",
-    "Gold",
-    "Curse",
-    "Black Pearl"
+    "Barbossa",
+    "Elizabeth",
+    "Navy",
+    "cave"
    ]
   ],
   [
-   1133,
-   "A pirate escapes",
-   "Will interrupts Jack's planned execution and Elizabeth openly supports him. Jack returns to the Black Pearl while Will and Elizabeth remain in Port Royal.",
+   1112,
+   "The Battle in Moonlight",
+   "The pirates attack the Navy while Jack fights Barbossa inside. Jack reveals he took a coin and can withstand a wound the same way Barbossa can.",
    [
-    "Port Royal",
     "Jack",
+    "Barbossa",
+    "coin",
+    "curse",
+    "Navy"
+   ]
+  ],
+  [
+   1120,
+   "Breaking the Curse",
+   "Will returns the remaining coins with the blood needed to end the curse. Barbossa dies from the shot Jack fired.",
+   [
+    "Will",
+    "Jack",
+    "Barbossa",
+    "coins",
+    "curse"
+   ]
+  ],
+  [
+   1128,
+   "The Sentence",
+   "Jack is brought to be hanged in Port Royal. Will intervenes, and Elizabeth stands with him when the soldiers surround them.",
+   [
+    "Jack",
+    "Will",
+    "Elizabeth",
+    "Norrington",
+    "Port Royal"
+   ]
+  ],
+  [
+   1136,
+   "Free to Sail",
+   "Norrington allows Jack time to escape. Jack returns to the Black Pearl as Will and Elizabeth stay in Port Royal.",
+   [
+    "Jack",
+    "Black Pearl",
     "Will",
     "Elizabeth",
     "Norrington"
    ]
   ],
   [
-   2030,
-   "A debt comes due",
-   "Cutler Beckett arrests Will and Elizabeth over Jack's escape, offering Will a chance to obtain pardons in exchange for Jack's compass. Jack learns from Bootstrap Bill that Davy Jones is demanding repayment of an old debt.",
+   2008,
+   "A Wedding Interrupted",
+   "Beckett arrests Will and Elizabeth over Jack's escape. He offers Will a way to help Elizabeth by retrieving Jack's compass.",
    [
     "Beckett",
     "Will",
     "Elizabeth",
-    "Jack",
-    "Bootstrap Bill",
-    "Davy Jones"
+    "wedding",
+    "compass"
    ]
   ],
   [
-   2060,
-   "Seeking the chest",
-   "After escaping an island where Jack's crew is in danger, the companions visit Tia Dalma. Will encounters Davy Jones and his father aboard the Flying Dutchman.",
+   2016,
+   "The Mark",
+   "Bootstrap Bill tells Jack that Davy Jones is coming to collect his debt. Jack asks the crew to make for land.",
    [
-    "Tia Dalma",
-    "Pelegostos",
+    "Jack",
+    "Bootstrap Bill",
+    "Jones",
+    "debt",
+    "Black Pearl"
+   ]
+  ],
+  [
+   2024,
+   "The Island",
+   "Will tracks the Black Pearl to an island and discovers that its crew has been captured. Jack has his own reasons for trying to get away.",
+   [
+    "Will",
+    "Jack",
+    "Gibbs",
+    "island",
+    "captives"
+   ]
+  ],
+  [
+   2032,
+   "Getting Back to the Pearl",
+   "Jack and the crew escape the island and get back to their ship. Will asks Jack to hand over the compass.",
+   [
     "Jack",
     "Will",
+    "Gibbs",
+    "Black Pearl",
+    "compass"
+   ]
+  ],
+  [
+   2040,
+   "Tia Dalma's Story",
+   "Tia Dalma explains the story of Davy Jones's heart and the chest that holds it. Jack finds out how the key figures into his plan.",
+   [
+    "Tia Dalma",
+    "Jack",
+    "Will",
+    "Jones",
+    "chest"
+   ]
+  ],
+  [
+   2048,
+   "The Flying Dutchman",
+   "Will goes aboard another ship and encounters Jones and his crew. Jack bargains to postpone his debt, leaving Will with Jones.",
+   [
+    "Will",
+    "Jack",
+    "Jones",
+    "Flying Dutchman",
+    "debt"
+   ]
+  ],
+  [
+   2056,
+   "Will and Bootstrap",
+   "Will recognizes Bootstrap Bill as his father aboard the Dutchman. He sees the terms of service that bind the crew.",
+   [
+    "Will",
     "Bootstrap Bill",
+    "Jones",
+    "Dutchman",
+    "crew"
+   ]
+  ],
+  [
+   2064,
+   "Elizabeth Gets Away",
+   "Elizabeth escapes Beckett's custody and makes for Tortuga. Norrington, now out of the Navy, joins the search for Jack.",
+   [
+    "Elizabeth",
+    "Beckett",
+    "Norrington",
+    "Tortuga",
+    "Jack"
+   ]
+  ],
+  [
+   2072,
+   "The Compass",
+   "Elizabeth finds Jack and tries to use the compass to locate what they need. The search brings her into Jack and Norrington's competing plans.",
+   [
+    "Elizabeth",
+    "Jack",
+    "Norrington",
+    "compass",
+    "chest"
+   ]
+  ],
+  [
+   2080,
+   "The Key",
+   "Will uses a game aboard the Dutchman to learn where Jones keeps the key. He takes it and gets onto another ship.",
+   [
+    "Will",
+    "Jones",
+    "Bootstrap Bill",
+    "key",
     "Dutchman"
    ]
   ],
   [
-   2090,
-   "A dangerous bargain",
-   "Jack seeks additional sailors to satisfy Jones's demands while Elizabeth escapes custody and finds him in Tortuga. Will discovers more about Jones's heart and the key to its chest.",
+   2088,
+   "The Kraken",
+   "Jones sends the Kraken after the ship carrying Will. Will survives the attack and gets closer to rejoining the others.",
+   [
+    "Will",
+    "Jones",
+    "Kraken",
+    "ship",
+    "key"
+   ]
+  ],
+  [
+   2096,
+   "The Chest Found",
+   "Jack's group reaches Isla Cruces and digs up the chest. Will arrives with the key just as their aims begin to collide.",
    [
     "Jack",
+    "Will",
     "Elizabeth",
     "Norrington",
+    "chest",
+    "Isla Cruces"
+   ]
+  ],
+  [
+   2104,
+   "Three Men and a Key",
+   "Jack, Will and Norrington fight over the key and chest. They each want the heart for a different reason.",
+   [
+    "Jack",
     "Will",
-    "Davy Jones",
-    "Key"
+    "Norrington",
+    "key",
+    "chest"
+   ]
+  ],
+  [
+   2112,
+   "The Heart Changes Hands",
+   "Jones's crew joins the fight, and the survivors race back to the Pearl. Norrington escapes with the heart.",
+   [
+    "Jones",
+    "Norrington",
+    "heart",
+    "Black Pearl",
+    "beach"
    ]
   ],
   [
    2120,
-   "The chest recovered",
-   "The competing parties converge on Isla Cruces, where the chest becomes the object of a struggle. Norrington acquires its contents and leaves the others behind.",
+   "The Pearl Under Attack",
+   "The Kraken catches the Black Pearl. The crew tries to fight it off and prepare to abandon the ship.",
    [
-    "Isla Cruces",
-    "Chest",
-    "Heart",
-    "Norrington",
+    "Kraken",
+    "Black Pearl",
     "Jack",
-    "Will"
+    "Will",
+    "Elizabeth"
    ]
   ],
   [
-   2140,
-   "The Kraken",
-   "The Flying Dutchman pursues the Black Pearl and the Kraken attacks. Elizabeth restrains Jack aboard the ship to allow the survivors to escape, and he is dragged beneath the sea.",
+   2128,
+   "Jack Stays Behind",
+   "Elizabeth chains Jack to the ship to keep the Kraken from following the others. Jack faces the creature as the Pearl is pulled down.",
    [
-    "Kraken",
-    "Jack",
     "Elizabeth",
+    "Jack",
+    "Kraken",
     "Black Pearl",
-    "Will",
-    "Davy Jones"
+    "escape"
+   ]
+  ],
+  [
+   2136,
+   "New Leverage",
+   "Norrington brings the heart to Beckett. The survivors turn to Tia Dalma, who says there is a way to bring Jack back.",
+   [
+    "Norrington",
+    "Beckett",
+    "heart",
+    "Tia Dalma",
+    "Jack"
    ]
   ],
   [
    2144,
-   "A return from death",
-   "Norrington delivers the heart to Beckett, giving the company leverage over Jones. The surviving pirates seek help from Tia Dalma and discover that Barbossa has returned to life.",
+   "The Returning Captain",
+   "Tia Dalma introduces the captain who can lead the rescue. Barbossa appears alive and asks about his ship.",
    [
-    "Beckett",
-    "Norrington",
-    "Heart",
-    "Tia Dalma",
     "Barbossa",
-    "Rescue"
+    "Tia Dalma",
+    "Jack",
+    "crew",
+    "Black Pearl"
    ]
   ],
   [
-   3035,
-   "Voyage to the Locker",
-   "Barbossa, Will and Elizabeth obtain charts from Sao Feng in Singapore and sail into the realm holding Jack. They discover Jack and the Black Pearl stranded in a strange landscape.",
+   3008,
+   "The Signal to the Brethren",
+   "Beckett's authorities execute prisoners accused of piracy. In Singapore, Barbossa and Elizabeth seek help from Sao Feng.",
    [
-    "Sao Feng",
+    "Beckett",
     "Barbossa",
-    "Will",
     "Elizabeth",
-    "Jack",
+    "Sao Feng",
+    "Singapore"
+   ]
+  ],
+  [
+   3016,
+   "The Singapore Bargain",
+   "Will's attempt to take charts complicates the meeting with Sao Feng. Fighting breaks out and the rescue party gets what it needs to sail.",
+   [
+    "Will",
+    "Sao Feng",
+    "charts",
+    "Singapore",
+    "Barbossa"
+   ]
+  ],
+  [
+   3024,
+   "Beyond the World's End",
+   "Barbossa takes the crew into dangerous waters using the charts. They go over a waterfall on the way to Davy Jones's Locker.",
+   [
+    "Barbossa",
+    "crew",
+    "charts",
+    "waterfall",
     "Locker"
    ]
   ],
   [
-   3060,
-   "Return to the living",
-   "Jack works out a way for the ship to return to the living world. Meanwhile the East India Trading Company uses its control of Davy Jones to suppress piracy.",
+   3032,
+   "Jack in the Locker",
+   "Jack suffers through isolation aboard a marooned Black Pearl. The ship is carried to the coast, where the rescue party finds him.",
    [
-    "Black Pearl",
     "Jack",
-    "Davy Jones",
-    "Beckett",
-    "Company",
-    "Ocean"
+    "Black Pearl",
+    "Locker",
+    "crew",
+    "beach"
    ]
   ],
   [
-   3090,
-   "Shifting allegiances",
-   "Sao Feng takes Elizabeth aboard his ship, mistaking her for a goddess, and later names her his successor before dying. Norrington helps Elizabeth escape the Dutchman at the cost of his own life.",
+   3040,
+   "A Way Back",
+   "The company studies the charts and turns the Pearl over at sunset. The maneuver brings the ship back to the living world.",
+   [
+    "Jack",
+    "Barbossa",
+    "charts",
+    "Black Pearl",
+    "sunset"
+   ]
+  ],
+  [
+   3048,
+   "Beckett's Terms",
+   "Will and Jack pursue separate bargains as Beckett uses the Dutchman to suppress piracy. The crew discovers signs of what Beckett's control has cost.",
+   [
+    "Will",
+    "Jack",
+    "Beckett",
+    "Dutchman",
+    "Jones"
+   ]
+  ],
+  [
+   3056,
+   "Sao Feng's Claim",
+   "Sao Feng takes Elizabeth aboard his ship. He believes she is a being whose power could help the pirates.",
    [
     "Sao Feng",
     "Elizabeth",
-    "Norrington",
-    "Dutchman",
-    "Calypso",
-    "Will"
+    "ship",
+    "pirates",
+    "crew"
    ]
   ],
   [
-   3118,
-   "The Brethren Court",
-   "The pirate lords gather at Shipwreck Cove and elect Elizabeth their king. Revelations about Tia Dalma's identity and Jones's role in her imprisonment divide the allies over their next move.",
+   3064,
+   "A New Captain",
+   "Sao Feng is mortally wounded when his ship is attacked. Before dying, he names Elizabeth captain and gives her the sign of his place among the pirate lords.",
    [
-    "Brethren Court",
+    "Sao Feng",
+    "Elizabeth",
+    "Dutchman",
+    "captain",
+    "piece of eight"
+   ]
+  ],
+  [
+   3072,
+   "The Dutchman's Prisoners",
+   "Elizabeth's crew is taken aboard the Dutchman. Norrington helps Elizabeth escape and is killed by Bootstrap Bill.",
+   [
+    "Elizabeth",
+    "Norrington",
+    "Bootstrap Bill",
+    "Dutchman",
+    "escape"
+   ]
+  ],
+  [
+   3080,
+   "A Debt from the Past",
+   "Davy Jones confronts Tia Dalma, and their conversation exposes their past. The pirates' council becomes the focus of competing plans for Calypso.",
+   [
+    "Jones",
+    "Tia Dalma",
+    "Calypso",
+    "council",
+    "Black Pearl"
+   ]
+  ],
+  [
+   3088,
+   "Shipwreck Cove",
+   "The pirate lords gather at Shipwreck Cove. Barbossa argues that releasing Calypso could change their chances against Beckett.",
+   [
+    "Barbossa",
+    "pirate lords",
+    "Calypso",
+    "Shipwreck Cove",
+    "Beckett"
+   ]
+  ],
+  [
+   3096,
+   "The Pirate King",
+   "The lords dispute whether to fight or retreat. Jack votes for Elizabeth, who is elected and calls for battle.",
+   [
+    "Jack",
+    "Elizabeth",
+    "pirate lords",
+    "Shipwreck Cove",
+    "battle"
+   ]
+  ],
+  [
+   3104,
+   "Parley",
+   "Representatives of the two fleets meet before battle. An exchange puts Jack aboard the Dutchman while the pirates prepare to fight.",
+   [
     "Elizabeth",
     "Jack",
-    "Barbossa",
-    "Calypso",
-    "Davy Jones"
+    "Will",
+    "Beckett",
+    "parley"
    ]
   ],
   [
-   3148,
-   "The maelstrom",
-   "Calypso is released and a storm surrounds the battle between the pirate and company fleets. Will is fatally wounded, but becomes the Dutchman's new captain after Jones's heart is pierced.",
+   3112,
+   "Calypso Released",
+   "Barbossa gathers the tokens and performs the rite to release Calypso. Tia Dalma transforms and disappears into the sea.",
    [
+    "Barbossa",
     "Calypso",
-    "Maelstrom",
+    "Tia Dalma",
+    "tokens",
+    "sea"
+   ]
+  ],
+  [
+   3120,
+   "The Maelstrom",
+   "A whirlpool rises between the Pearl and the Dutchman. The two ships enter it as their crews fight across the decks.",
+   [
+    "Black Pearl",
+    "Dutchman",
+    "maelstrom",
+    "Jack",
+    "Jones"
+   ]
+  ],
+  [
+   3128,
+   "A Wedding in Battle",
+   "Will and Elizabeth ask Barbossa to marry them while the battle continues. Jack tries to reach the chest aboard the Dutchman.",
+   [
     "Will",
     "Elizabeth",
-    "Davy Jones",
+    "Barbossa",
+    "Jack",
+    "chest"
+   ]
+  ],
+  [
+   3136,
+   "Jones's Heart",
+   "Jones mortally wounds Will. Jack helps Will pierce Jones's heart, and Jones falls from the Dutchman.",
+   [
+    "Jones",
+    "Will",
+    "Jack",
+    "heart",
     "Dutchman"
    ]
   ],
   [
-   3160,
-   "A new captain",
-   "The Black Pearl and Flying Dutchman defeat Beckett's flagship. Will and Elizabeth spend a brief time together before his duties separate them, and Jack sets out to seek another legendary treasure.",
+   3144,
+   "Against the Endeavour",
+   "The Dutchman rises under Will's command and joins the Pearl against Beckett. Beckett's flagship is destroyed between them.",
    [
+    "Will",
+    "Black Pearl",
+    "Dutchman",
     "Beckett",
+    "Endeavour"
+   ]
+  ],
+  [
+   3152,
+   "One Day Ashore",
+   "Will and Elizabeth have a day together before he must return to the Dutchman. He leaves his heart in her care.",
+   [
     "Will",
     "Elizabeth",
-    "Black Pearl",
+    "Dutchman",
+    "chest",
+    "shore"
+   ]
+  ],
+  [
+   3160,
+   "A New Course",
+   "Barbossa takes the Pearl, but Jack leaves with part of the charts. Jack sets out in a small boat toward another destination.",
+   [
+    "Jack",
     "Barbossa",
-    "Fountain"
+    "Black Pearl",
+    "charts",
+    "Fountain of Youth"
    ]
   ],
   [
    3168,
-   "Ten years later",
-   "A post-credits scene shows Elizabeth waiting with her young son. The Flying Dutchman returns to the coast after its long absence.",
+   "Ten Years Later",
+   "Elizabeth waits with her son on a coast. Will's ship appears offshore at sunset.",
    [
     "Elizabeth",
     "Will",
-    "Son",
+    "son",
     "Dutchman",
-    "Reunion"
+    "sunset"
    ]
   ],
   [
-   4030,
-   "A royal expedition",
-   "Jack learns that the British crown intends to send an expedition to the Fountain of Youth under Barbossa. He encounters Angelica, an acquaintance from his past, and is taken aboard Blackbeard's ship.",
+   4008,
+   "A Survivor and a Trial",
+   "A survivor recovered at sea gives the Spanish authorities a reason to search for the Fountain of Youth. In London, Jack tries to keep Gibbs from being condemned.",
+   [
+    "Jack",
+    "Gibbs",
+    "London",
+    "Spain",
+    "Fountain of Youth"
+   ]
+  ],
+  [
+   4016,
+   "The King's Expedition",
+   "The king wants Jack to guide a British party to the Fountain ahead of Spain. Jack learns that Barbossa is serving the Crown and escapes.",
    [
     "Jack",
     "Barbossa",
-    "Angelica",
-    "Blackbeard",
+    "Crown",
     "London",
     "Fountain"
    ]
   ],
   [
-   4060,
-   "Blackbeard's quest",
-   "Blackbeard compels his crew to seek the fountain, fearing a prophecy about his death. Angelica explains her relationship with him, while Jack learns about the ritual required to use the fountain.",
+   4024,
+   "The Other Jack",
+   "Jack investigates reports of someone recruiting in his name. He finds Angelica behind the deception, and their confrontation puts him aboard another ship.",
    [
+    "Jack",
+    "Angelica",
+    "London",
+    "crew",
+    "ship"
+   ]
+  ],
+  [
+   4032,
+   "The Queen Anne's Revenge",
+   "Jack finds himself on Blackbeard's ship and learns that Angelica is his daughter. Blackbeard is seeking the Fountain before a prophecy can come true.",
+   [
+    "Jack",
     "Blackbeard",
     "Angelica",
-    "Jack",
-    "Queen Anne's Revenge",
-    "Prophecy",
-    "Chalices"
+    "prophecy",
+    "Queen Anne's Revenge"
    ]
   ],
   [
-   4085,
-   "The mermaid",
-   "Blackbeard's expedition captures a mermaid named Syrena, whose tears are needed for the ritual. The missionary Philip attempts to protect her while Barbossa and Gibbs pursue the expedition.",
+   4040,
+   "The Mutiny",
+   "Jack attempts to turn members of the crew against their captain. Blackbeard regains control and shows how much power he has aboard his ship.",
    [
+    "Jack",
+    "Blackbeard",
+    "mutiny",
+    "crew",
+    "ship"
+   ]
+  ],
+  [
+   4048,
+   "The Fountain's Conditions",
+   "The journey continues as Jack and Angelica discuss what the Fountain requires. The competing expeditions need chalices and a mermaid's tear.",
+   [
+    "Jack",
+    "Angelica",
+    "chalices",
+    "tear",
+    "Fountain"
+   ]
+  ],
+  [
+   4056,
+   "Whitecap Bay",
+   "Blackbeard's crew attempts to capture a mermaid. The encounter becomes a fight, and the crew takes a captive called Syrena.",
+   [
+    "Blackbeard",
     "Syrena",
     "Philip",
-    "Blackbeard",
-    "Barbossa",
-    "Gibbs",
-    "Mermaids"
+    "Whitecap Bay",
+    "mermaids"
    ]
   ],
   [
-   4107,
-   "The stolen chalices",
-   "Jack and Barbossa recover the silver chalices required for the ritual. Barbossa reveals his desire to avenge the loss of his ship and leg at Blackbeard's hands.",
+   4064,
+   "Across the Island",
+   "The expeditions continue inland. Philip attends to Syrena as Blackbeard's men try to keep her alive long enough to get the tear.",
    [
-    "Chalices",
+    "Philip",
+    "Syrena",
+    "Blackbeard",
+    "island",
+    "tear"
+   ]
+  ],
+  [
+   4072,
+   "The Wreck",
+   "Jack and Barbossa reach the wreck where they expected to find the chalices. They discover that the Spanish expedition has taken them.",
+   [
+    "Jack",
+    "Barbossa",
+    "chalices",
+    "Spanish expedition",
+    "wreck"
+   ]
+  ],
+  [
+   4080,
+   "Barbossa's Reason",
+   "Barbossa tells Jack what happened when Blackbeard took the Pearl. The two work toward getting the chalices from the Spanish camp.",
+   [
+    "Barbossa",
+    "Jack",
+    "Blackbeard",
+    "Pearl",
+    "Spanish camp"
+   ]
+  ],
+  [
+   4088,
+   "The Tear",
+   "Blackbeard's crew uses Philip to draw a tear from Syrena. After obtaining it, they leave her behind and press on toward the Fountain.",
+   [
+    "Blackbeard",
+    "Philip",
+    "Syrena",
+    "tear",
+    "Fountain"
+   ]
+  ],
+  [
+   4096,
+   "The Fountain Found",
+   "The parties reach the Fountain of Youth. Barbossa moves against Blackbeard while Jack tries to keep track of the chalices.",
+   [
     "Jack",
     "Barbossa",
     "Blackbeard",
     "Fountain",
-    "Spanish expedition"
+    "chalices"
+   ]
+  ],
+  [
+   4104,
+   "The Spanish Intervention",
+   "The Spaniard's party enters the site to destroy the Fountain. Fighting spreads through the site, and Blackbeard and Angelica are wounded.",
+   [
+    "Spaniard",
+    "Fountain",
+    "Blackbeard",
+    "Angelica",
+    "Barbossa"
+   ]
+  ],
+  [
+   4112,
+   "The Two Cups",
+   "Jack gives the wounded pair the chalices. The cup Angelica drinks from saves her at Blackbeard's expense.",
+   [
+    "Jack",
+    "Angelica",
+    "Blackbeard",
+    "chalices",
+    "Fountain"
+   ]
+  ],
+  [
+   4120,
+   "Separating Paths",
+   "Syrena comes back for Philip, and Barbossa claims Blackbeard's ship. Jack takes Angelica to an island and leaves her there.",
+   [
+    "Syrena",
+    "Philip",
+    "Barbossa",
+    "Jack",
+    "Angelica"
    ]
   ],
   [
    4128,
-   "The fountain",
-   "Rival expeditions converge at the fountain and the Spanish attempt to destroy it. Jack uses the ritual to save Angelica rather than Blackbeard, while Barbossa takes possession of Blackbeard's ship.",
-   [
-    "Fountain",
-    "Angelica",
-    "Blackbeard",
-    "Barbossa",
-    "Jack",
-    "Syrena"
-   ]
-  ],
-  [
-   4135,
-   "Separate departures",
-   "Jack leaves Angelica on an island and reunites with Gibbs, who has recovered Blackbeard's collection of bottled ships. Syrena takes the wounded Philip beneath the water, leaving his fate uncertain.",
+   "The Pearl in the Bottle",
+   "Jack reunites with Gibbs, who has recovered the Pearl in its bottle. They consider how they might get the ship out again.",
    [
     "Jack",
-    "Angelica",
     "Gibbs",
     "Black Pearl",
-    "Philip",
-    "Syrena"
+    "bottle",
+    "ship"
    ]
   ],
   [
-   5025,
-   "Henry's promise",
-   "Henry Turner seeks a way to release his father from the Dutchman's curse. Years later, a naval encounter with the ghostly Captain Salazar leaves Henry with a message intended for Jack Sparrow.",
+   4136,
+   "A Figure on the Island",
+   "Angelica remains on the island. A small figure made to resemble Jack washes ashore where she can reach it.",
+   [
+    "Angelica",
+    "island",
+    "shore",
+    "Jack",
+    "figure"
+   ]
+  ],
+  [
+   5008,
+   "Henry's Promise",
+   "Henry Turner visits his father aboard the Flying Dutchman. He believes the Trident of Poseidon could break the curse that keeps them apart.",
    [
     "Henry",
     "Will",
     "Dutchman",
+    "Trident",
+    "curse"
+   ]
+  ],
+  [
+   5016,
+   "The Devil's Triangle",
+   "Years later, Henry survives an encounter with Salazar's crew. Salazar orders him to carry a message to Jack Sparrow.",
+   [
+    "Henry",
     "Salazar",
     "Devil's Triangle",
+    "Jack",
+    "crew"
+   ]
+  ],
+  [
+   5024,
+   "A Robbery and an Escape",
+   "Jack and his crew attempt a bank robbery. Elsewhere, Carina tries to elude authorities who accuse her of witchcraft.",
+   [
+    "Jack",
+    "Carina",
+    "Scrum",
+    "bank",
+    "authorities"
+   ]
+  ],
+  [
+   5032,
+   "Condemned",
+   "Henry contacts Jack, and Carina's knowledge gives them a reason to work together. Jack and Carina face execution before their allies intervene.",
+   [
+    "Henry",
+    "Jack",
+    "Carina",
+    "execution",
+    "escape"
+   ]
+  ],
+  [
+   5040,
+   "A Ship for the Search",
+   "The fugitives leave with a crew and start looking for the Trident. Carina connects the route to a diary she has carried for years.",
+   [
+    "Jack",
+    "Henry",
+    "Carina",
+    "diary",
     "Trident"
    ]
   ],
   [
    5048,
-   "A new alliance",
-   "Jack's fortunes have declined and Carina Smyth faces accusations over her scientific interests. Henry helps the two escape and joins them in pursuing the Trident of Poseidon.",
+   "Barbossa's Bargain",
+   "Barbossa seeks an explanation for the attacks on his fleet. Shansa tells him about the danger, and he makes a deal with Salazar.",
+   [
+    "Barbossa",
+    "Shansa",
+    "Salazar",
+    "fleet",
+    "bargain"
+   ]
+  ],
+  [
+   5056,
+   "How Salazar Was Trapped",
+   "Salazar recounts how the young Jack led his ship into the Devil's Triangle. He intends to pursue Jack now that he can leave it.",
+   [
+    "Salazar",
+    "Jack",
+    "Devil's Triangle",
+    "ship",
+    "past"
+   ]
+  ],
+  [
+   5064,
+   "Pursuit at Sea",
+   "Salazar's crew closes in on Jack's ship. Jack, Henry and Carina get away from the immediate attack and try to keep searching.",
    [
     "Jack",
     "Henry",
     "Carina",
-    "Compass",
-    "Diary",
-    "Trident"
+    "Salazar",
+    "pursuit"
    ]
   ],
   [
-   5070,
-   "Salazar's revenge",
-   "Salazar's pursuit of Jack is explained through a flashback to their earlier encounter at sea. Barbossa bargains with Salazar and subsequently restores the Black Pearl from its bottled state.",
+   5072,
+   "The Black Pearl Returns",
+   "Barbossa joins Jack's group and helps restore the Black Pearl. Carina uses her observations to keep the ship on course.",
    [
-    "Salazar",
-    "Jack",
     "Barbossa",
+    "Jack",
+    "Carina",
     "Black Pearl",
-    "Silent Mary",
-    "Compass"
+    "course"
    ]
   ],
   [
-   5095,
-   "The map in the stars",
-   "Carina interprets her inherited diary to locate the island connected to the trident. Barbossa recognizes the diary and realizes that Carina is his daughter.",
+   5080,
+   "Carina's Diary",
+   "Barbossa recognizes a connection between Carina and the diary. Carina continues following its clues toward the island she seeks.",
+   [
+    "Barbossa",
+    "Carina",
+    "diary",
+    "island",
+    "clues"
+   ]
+  ],
+  [
+   5088,
+   "The Island and the Trident",
+   "Carina finds the island's clue, and the sea opens a route toward the Trident. Salazar gains a way to follow the others into the passage.",
    [
     "Carina",
-    "Barbossa",
-    "Diary",
-    "Stars",
     "Henry",
+    "Jack",
+    "Salazar",
     "Trident"
    ]
   ],
   [
-   5115,
-   "Breaking the curses",
-   "The trident is destroyed, ending the supernatural curses afflicting the sea. Barbossa sacrifices himself while protecting Carina from the now-mortal Salazar, who falls with him.",
+   5096,
+   "Breaking the Trident",
+   "The struggle for the Trident ends when Henry breaks it. The act removes the curses at sea as the passage starts to close.",
    [
-    "Trident",
-    "Salazar",
-    "Barbossa",
-    "Carina",
     "Henry",
-    "Jack"
+    "Carina",
+    "Jack",
+    "Trident",
+    "curses"
    ]
   ],
   [
-   5123,
-   "The Turners reunited",
-   "Will returns to land free of the Dutchman's curse and reunites with Elizabeth. Henry and Carina begin a life together while Jack sails away aboard the Black Pearl.",
+   5104,
+   "Barbossa's Choice",
+   "Barbossa saves Carina and lets himself fall with Salazar. Carina realizes her relationship to Barbossa as the others escape the closing passage.",
    [
+    "Barbossa",
+    "Carina",
+    "Salazar",
+    "anchor",
+    "sea"
+   ]
+  ],
+  [
+   5112,
+   "Home from the Sea",
+   "Henry sees Will return free of the Dutchman's curse. Will reunites with Elizabeth while Jack returns to command the Pearl.",
+   [
+    "Henry",
     "Will",
     "Elizabeth",
-    "Henry",
-    "Carina",
     "Jack",
     "Black Pearl"
    ]
   ],
   [
-   5128,
-   "An unsettling dream",
-   "A post-credits scene suggests that Will's history with Davy Jones may not be entirely over. Physical traces leave the meaning of the encounter unresolved.",
+   5120,
+   "An Unsettling Night",
+   "Will wakes beside Elizabeth after a disturbing dream. A trace left in the room keeps the closing scene ambiguous.",
    [
     "Will",
     "Elizabeth",
-    "Davy Jones",
-    "Dutchman",
-    "Dream"
+    "night",
+    "dream",
+    "room"
    ]
   ]
  ],
@@ -464,498 +1098,368 @@
    "id": "jack",
    "name": "Jack Sparrow",
    "role": "Pirate captain",
-   "facts": [
-    [
-     1030,
-     "Rescues Elizabeth and is arrested in Port Royal."
-    ],
-    [
-     1055,
-     "Seeks to reclaim the Black Pearl from Barbossa."
-    ],
-    [
-     1127,
-     "Helps Will end the curse on the pirates."
-    ],
-    [
-     2030,
-     "Owes Davy Jones a debt for his ship."
-    ],
-    [
-     2140,
-     "Is dragged into the sea by the Kraken."
-    ],
-    [
-     3035,
-     "Is found alive in Davy Jones's Locker."
-    ],
-    [
-     4128,
-     "Saves Angelica at Blackbeard's expense."
-    ],
-    [
-     5123,
-     "Retains the restored Black Pearl."
-    ]
-   ],
+   "from": 1016,
    "main": true,
    "dead": null,
-   "from": 1030
+   "facts": [
+    [
+     1016,
+     "He rescues Elizabeth from the harbor."
+    ],
+    [
+     1048,
+     "Gibbs tells Will that Jack used to command the Pearl."
+    ],
+    [
+     1120,
+     "He shoots Barbossa before the curse ends."
+    ],
+    [
+     2128,
+     "He remains aboard the Pearl as the Kraken takes it down."
+    ],
+    [
+     3032,
+     "The rescue party finds him in the Locker."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "will",
    "name": "Will Turner",
-   "role": "Blacksmith",
-   "facts": [
-    [
-     1030,
-     "Works as a blacksmith and knows Elizabeth from childhood."
-    ],
-    [
-     1055,
-     "Frees Jack to help rescue Elizabeth."
-    ],
-    [
-     1080,
-     "Learns that his father was Bootstrap Bill."
-    ],
-    [
-     2060,
-     "Finds his father serving aboard the Dutchman."
-    ],
-    [
-     3148,
-     "Becomes the captain of the Flying Dutchman after being mortally wounded."
-    ],
-    [
-     3160,
-     "Is separated from Elizabeth by his new duties."
-    ],
-    [
-     5025,
-     "Has a son named Henry."
-    ],
-    [
-     5123,
-     "Reunites with Elizabeth after the curse ends."
-    ]
-   ],
+   "role": "Survivor of a wreck",
+   "from": 1008,
    "main": true,
    "dead": null,
-   "from": 1030
+   "facts": [
+    [
+     1024,
+     "He fights Jack at the blacksmith's shop."
+    ],
+    [
+     1072,
+     "He learns about his father's part in the curse."
+    ],
+    [
+     2056,
+     "He recognizes his father aboard the Dutchman."
+    ],
+    [
+     3128,
+     "Barbossa marries him and Elizabeth during battle."
+    ],
+    [
+     3144,
+     "The Dutchman returns with him in command."
+    ],
+    [
+     5112,
+     "The breaking of the Trident frees him from the Dutchman's curse."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "elizabeth",
    "name": "Elizabeth Swann",
    "role": "Governor's daughter",
-   "facts": [
-    [
-     1030,
-     "Possesses a medallion taken from Will when they were children."
-    ],
-    [
-     1055,
-     "Is taken captive by Barbossa's crew."
-    ],
-    [
-     1133,
-     "Publicly declares her affection for Will."
-    ],
-    [
-     2140,
-     "Leaves Jack aboard the Black Pearl during the Kraken attack."
-    ],
-    [
-     3090,
-     "Becomes Sao Feng's successor as pirate lord."
-    ],
-    [
-     3118,
-     "Is elected pirate king."
-    ],
-    [
-     3148,
-     "Marries Will during the battle."
-    ],
-    [
-     5123,
-     "Reunites with Will after his curse is broken."
-    ]
-   ],
+   "from": 1008,
    "main": true,
    "dead": null,
-   "from": 1030
+   "facts": [
+    [
+     1008,
+     "She takes the medallion from Will to keep the crew from seeing it."
+    ],
+    [
+     1032,
+     "She invokes parley to speak to Barbossa."
+    ],
+    [
+     2128,
+     "She chains Jack to the Pearl to protect the escaping crew."
+    ],
+    [
+     3096,
+     "The pirate lords elect her Pirate King."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "barbossa",
    "name": "Hector Barbossa",
-   "role": "Pirate captain",
+   "role": "Captain of the Pearl",
+   "from": 1032,
+   "main": true,
+   "dead": 5104,
    "facts": [
     [
-     1055,
-     "Commands the Black Pearl after taking it from Jack."
+     1056,
+     "He explains the curse to Elizabeth."
     ],
     [
-     1080,
-     "His crew is cursed by stolen gold."
-    ],
-    [
-     1127,
-     "Dies after the curse is lifted."
+     1120,
+     "Jack's shot kills him once the curse is lifted."
     ],
     [
      2144,
-     "Returns to life through Tia Dalma's intervention."
+     "He reappears alive at Tia Dalma's house."
     ],
     [
-     3118,
-     "Seeks to release Calypso."
+     3112,
+     "He performs the rite to release Calypso."
     ],
     [
-     4107,
-     "Seeks revenge on Blackbeard."
+     4080,
+     "He tells Jack how Blackbeard took the Pearl."
     ],
     [
-     5115,
-     "Reveals that Carina is his daughter."
-    ],
-    [
-     5115,
-     "Sacrifices himself to save her."
+     5104,
+     "He sacrifices himself to save Carina."
     ]
    ],
-   "main": true,
-   "dead": 1127,
-   "from": 1055
+   "rename": []
   },
   {
    "id": "norrington",
    "name": "James Norrington",
    "role": "Royal Navy officer",
+   "from": 1016,
+   "main": false,
+   "dead": 3072,
    "facts": [
     [
-     1030,
-     "Commands British naval forces and wishes to marry Elizabeth."
+     1016,
+     "He is promoted in Port Royal."
     ],
     [
-     1105,
-     "Agrees to pursue the Black Pearl to rescue Will."
+     1136,
+     "He lets Jack get away."
     ],
     [
-     1133,
-     "Allows Will and Elizabeth to remain together."
+     2136,
+     "He delivers the heart to Beckett."
     ],
     [
-     2090,
-     "Has lost his naval position and joins Jack's crew."
-    ],
-    [
-     2120,
-     "Takes possession of Davy Jones's heart."
-    ],
-    [
-     2144,
-     "Delivers it to Beckett."
-    ],
-    [
-     3090,
-     "Dies after helping Elizabeth escape the Dutchman."
+     3072,
+     "Bootstrap Bill kills him as he helps Elizabeth escape."
     ]
    ],
-   "main": true,
-   "dead": 3090,
-   "from": 1030
+   "rename": []
   },
   {
    "id": "swann",
-   "name": "Weatherby Swann",
-   "role": "Colonial governor",
+   "name": "Governor Weatherby Swann",
+   "role": "Governor of Port Royal",
+   "from": 1008,
+   "main": false,
+   "dead": null,
    "facts": [
     [
-     1030,
-     "Is Elizabeth's father and governor of Port Royal."
+     1008,
+     "He is aboard the ship that rescues Will."
     ],
     [
-     1055,
-     "Attempts to secure Elizabeth's return after her abduction."
+     2008,
+     "Elizabeth's arrest threatens his family."
     ],
     [
-     2030,
-     "Is pressured by Beckett over Elizabeth's arrest."
-    ],
-    [
-     3118,
-     "Is revealed to have died while under the company's authority."
+     3040,
+     "Elizabeth sees him on the water near the Locker."
     ]
    ],
-   "main": false,
-   "dead": 3118,
-   "from": 1030
+   "rename": []
   },
   {
    "id": "gibbs",
    "name": "Joshamee Gibbs",
-   "role": "Experienced sailor",
+   "role": "Sailor",
+   "from": 1008,
+   "main": false,
+   "dead": null,
    "facts": [
     [
-     1055,
-     "Helps recruit a crew for Jack in Tortuga."
+     1048,
+     "Jack recruits him in Tortuga."
     ],
     [
-     1080,
-     "Knows stories about the cursed Black Pearl."
-    ],
-    [
-     2140,
-     "Survives the Kraken attack."
-    ],
-    [
-     3035,
-     "Joins the expedition to recover Jack."
-    ],
-    [
-     4030,
-     "Is held by the British authorities in London."
-    ],
-    [
-     4135,
-     "Recovers the collection of bottled ships."
+     3040,
+     "He helps the others get the Pearl back to the world of the living."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 1055
+   "rename": []
   },
   {
    "id": "bootstrap",
    "name": "Bootstrap Bill Turner",
-   "role": "Former Black Pearl pirate",
+   "role": "Pirate named by Jack",
+   "from": 1072,
+   "main": false,
+   "dead": null,
    "facts": [
     [
-     1080,
-     "Is revealed to be Will's father and a former member of Barbossa's crew."
+     1072,
+     "Jack links him to Will and the curse."
     ],
     [
-     2030,
-     "Delivers Jones's warning to Jack."
+     2016,
+     "He brings Jones's warning to Jack."
     ],
     [
-     2060,
-     "Reunites with Will aboard the Dutchman."
+     2056,
+     "Will sees him aboard the Dutchman."
     ],
     [
-     3148,
-     "Helps Will take over the Dutchman after Jones's death."
+     3072,
+     "He kills Norrington during Elizabeth's escape."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 1080
+   "rename": []
   },
   {
    "id": "pintel",
    "name": "Pintel",
-   "role": "Black Pearl pirate",
-   "facts": [
-    [
-     1055,
-     "Serves with Barbossa's crew."
-    ],
-    [
-     1080,
-     "Is affected by the curse on the gold."
-    ],
-    [
-     1127,
-     "Survives the lifting of the curse."
-    ],
-    [
-     2120,
-     "Participates in the search for Jones's chest."
-    ],
-    [
-     3035,
-     "Joins the expedition to the Locker."
-    ]
-   ],
+   "role": "Pearl crew member",
+   "from": 1032,
    "main": false,
    "dead": null,
-   "from": 1055
+   "facts": [
+    [
+     1032,
+     "He takes part in the attack on Port Royal."
+    ],
+    [
+     2112,
+     "He tries to get away with the chest during the fight on Isla Cruces."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "ragetti",
    "name": "Ragetti",
-   "role": "Black Pearl pirate",
-   "facts": [
-    [
-     1055,
-     "Works alongside Pintel as part of Barbossa's crew."
-    ],
-    [
-     1080,
-     "Shares the curse afflicting the stolen gold."
-    ],
-    [
-     2120,
-     "Accompanies the crew to Isla Cruces."
-    ],
-    [
-     3148,
-     "Helps perform the ritual freeing Calypso."
-    ]
-   ],
+   "role": "Pearl crew member",
+   "from": 1032,
    "main": false,
    "dead": null,
-   "from": 1055
+   "facts": [
+    [
+     1032,
+     "He takes part in the attack on Port Royal."
+    ],
+    [
+     3112,
+     "He helps complete the rite that releases Calypso."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "anamaria",
    "name": "Anamaria",
-   "role": "Pirate sailor",
-   "facts": [
-    [
-     1055,
-     "Has a grievance against Jack over a boat he previously took."
-    ],
-    [
-     1055,
-     "Joins Jack's recruited crew in Tortuga."
-    ],
-    [
-     1133,
-     "Serves aboard the Black Pearl after Jack's escape."
-    ]
-   ],
+   "role": "Sailor in Tortuga",
+   "from": 1048,
    "main": false,
    "dead": null,
-   "from": 1055
+   "facts": [
+    [
+     1048,
+     "She joins Jack's crew after confronting him about her boat."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "marty",
    "name": "Marty",
-   "role": "Pirate crew member",
-   "facts": [
-    [
-     1055,
-     "Joins the crew assembled in Tortuga."
-    ],
-    [
-     2140,
-     "Survives the loss of the Black Pearl."
-    ],
-    [
-     3035,
-     "Participates in the expedition to recover Jack."
-    ],
-    [
-     5123,
-     "Serves on the restored Black Pearl."
-    ]
-   ],
+   "role": "Pearl crew member",
+   "from": 1048,
    "main": false,
    "dead": null,
-   "from": 1055
+   "facts": [
+    [
+     1048,
+     "He is among the crew assembled in Tortuga."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "beckett",
    "name": "Cutler Beckett",
    "role": "Trading company official",
+   "from": 2008,
+   "main": false,
+   "dead": 3144,
    "facts": [
     [
-     2030,
-     "Uses Will and Elizabeth's arrest to obtain Jack's compass."
+     2008,
+     "He arrests Will and Elizabeth to pressure Will into getting the compass."
     ],
     [
-     2144,
-     "Gains possession of Davy Jones's heart."
+     2136,
+     "Norrington gives him Jones's heart."
     ],
     [
-     3060,
-     "Uses the Dutchman against pirates."
-    ],
-    [
-     3118,
-     "Commands a fleet opposing the Brethren Court."
-    ],
-    [
-     3160,
-     "Dies when his flagship is destroyed."
+     3144,
+     "His flagship is destroyed between the two pirate ships."
     ]
    ],
-   "main": true,
-   "dead": 3160,
-   "from": 2030
+   "rename": []
   },
   {
    "id": "jones",
    "name": "Davy Jones",
    "role": "Dutchman captain",
+   "from": 2016,
+   "main": true,
+   "dead": 3136,
    "facts": [
     [
-     2030,
-     "Demands repayment of Jack's old debt."
+     2016,
+     "Bootstrap tells Jack that Jones means to collect his debt."
     ],
     [
-     2060,
-     "Commands the Flying Dutchman and its supernatural crew."
+     2048,
+     "He takes Will aboard the Dutchman."
     ],
     [
-     2090,
-     "His heart is kept outside his body in a chest."
+     3080,
+     "His past with Tia Dalma becomes clear."
     ],
     [
-     2140,
-     "Sends the Kraken against the Black Pearl."
-    ],
-    [
-     3118,
-     "Previously helped imprison Calypso."
-    ],
-    [
-     3148,
-     "Dies when his heart is pierced."
-    ],
-    [
-     5128,
-     "An ambiguous post-credits scene suggests a possible return."
+     3136,
+     "Will pierces his heart with Jack's help."
     ]
    ],
-   "main": true,
-   "dead": 3148,
-   "from": 2030
+   "rename": []
   },
   {
    "id": "tia",
    "name": "Tia Dalma",
-   "role": "Mystical adviser",
+   "role": "Mystic",
+   "from": 2040,
+   "main": false,
+   "dead": null,
    "facts": [
     [
-     2060,
-     "Provides Jack and his companions with supernatural guidance."
+     2040,
+     "She tells Jack's crew about Jones and the chest."
     ],
     [
      2144,
-     "Has restored Barbossa to life."
+     "She introduces Barbossa as their guide to the Locker."
     ],
     [
-     3035,
-     "Joins the expedition to rescue Jack."
-    ],
-    [
-     3118,
-     "Is revealed to be the sea goddess Calypso."
-    ],
-    [
-     3148,
-     "Is freed from her human form during the pirates' ritual."
+     3112,
+     "The rite releases her as Calypso."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 2060,
    "rename": [
     [
-     3118,
+     3112,
      "Calypso"
     ]
    ]
@@ -963,442 +1467,459 @@
   {
    "id": "sao",
    "name": "Sao Feng",
-   "role": "Singapore pirate lord",
+   "role": "Pirate lord in Singapore",
+   "from": 3008,
+   "main": false,
+   "dead": 3064,
    "facts": [
     [
-     3035,
-     "Controls charts needed to reach the Locker."
+     3016,
+     "The rescue party seeks charts from him."
     ],
     [
-     3090,
-     "Names Elizabeth his successor before dying."
-    ],
-    [
-     3090,
-     "Takes Elizabeth aboard his vessel believing she is Calypso."
+     3064,
+     "He names Elizabeth his successor before dying."
     ]
    ],
-   "main": false,
-   "dead": 3090,
-   "from": 3035
+   "rename": []
   },
   {
    "id": "mercer",
    "name": "Ian Mercer",
    "role": "Beckett's agent",
+   "from": 2064,
+   "main": false,
+   "dead": 3136,
    "facts": [
     [
-     2030,
-     "Assists Beckett in enforcing company authority."
+     2064,
+     "He works for Beckett in Port Royal."
     ],
     [
-     3060,
-     "Helps maintain control over the Dutchman."
-    ],
-    [
-     3148,
-     "Is killed by Davy Jones during the battle."
+     3136,
+     "Jones kills him aboard the Dutchman during the battle."
     ]
    ],
-   "main": false,
-   "dead": 3148,
-   "from": 2030
+   "rename": []
   },
   {
    "id": "teague",
    "name": "Captain Teague",
-   "role": "Pirate code keeper",
-   "facts": [
-    [
-     3118,
-     "Is Jack's father."
-    ],
-    [
-     3118,
-     "Maintains the authority of the pirate code."
-    ],
-    [
-     4030,
-     "Warns Jack about the dangers of the fountain."
-    ]
-   ],
+   "role": "Keeper of the Code",
+   "from": 3096,
    "main": false,
    "dead": null,
-   "from": 3118
+   "facts": [
+    [
+     3096,
+     "He brings the Pirate Code into the dispute among the lords."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "blackbeard",
-   "name": "Blackbeard",
-   "role": "Feared pirate captain",
+   "name": "Edward “Blackbeard” Teach",
+   "role": "Pirate captain",
+   "from": 4032,
+   "main": false,
+   "dead": 4112,
    "facts": [
     [
-     4030,
-     "Commands the Queen Anne's Revenge."
+     4032,
+     "He seeks the Fountain after hearing a prophecy of his death."
     ],
     [
-     4060,
-     "Is Angelica's father."
+     4040,
+     "He stops the mutiny aboard his ship."
     ],
     [
-     4060,
-     "Seeks the fountain to escape a predicted death."
-    ],
-    [
-     4107,
-     "Previously attacked Barbossa and captured the Black Pearl."
-    ],
-    [
-     4128,
-     "Dies after drinking from the wrong chalice."
+     4112,
+     "He dies when Angelica receives the benefit from the chalices."
     ]
    ],
-   "main": true,
-   "dead": 4128,
-   "from": 4030
+   "rename": []
   },
   {
    "id": "angelica",
    "name": "Angelica",
-   "role": "Pirate and impostor",
-   "facts": [
-    [
-     4030,
-     "Brings Jack aboard Blackbeard's ship."
-    ],
-    [
-     4030,
-     "Has a prior romantic history with Jack."
-    ],
-    [
-     4060,
-     "Is Blackbeard's daughter."
-    ],
-    [
-     4128,
-     "Is saved by Jack during the fountain ritual."
-    ],
-    [
-     4135,
-     "Is left on an island by Jack."
-    ]
-   ],
+   "role": "Jack's former associate",
+   "from": 4024,
    "main": true,
    "dead": null,
-   "from": 4030
+   "facts": [
+    [
+     4024,
+     "She recruits a crew using Jack's name."
+    ],
+    [
+     4032,
+     "She is Blackbeard's daughter."
+    ],
+    [
+     4112,
+     "Jack saves her with one of the cups."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "philip",
    "name": "Philip Swift",
    "role": "Missionary",
-   "facts": [
-    [
-     4060,
-     "Is held aboard Blackbeard's ship."
-    ],
-    [
-     4085,
-     "Protects Syrena after her capture."
-    ],
-    [
-     4128,
-     "Is wounded during the conflict at the fountain."
-    ],
-    [
-     4135,
-     "Is taken underwater by Syrena and his fate remains unclear."
-    ]
-   ],
+   "from": 4032,
    "main": false,
    "dead": null,
-   "from": 4060
+   "facts": [
+    [
+     4064,
+     "He helps the captive mermaid Syrena."
+    ],
+    [
+     4120,
+     "Syrena returns for him near the Fountain."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "syrena",
    "name": "Syrena",
-   "role": "Captured mermaid",
-   "facts": [
-    [
-     4085,
-     "Develops a bond with Philip."
-    ],
-    [
-     4085,
-     "Is captured by Blackbeard's expedition."
-    ],
-    [
-     4128,
-     "Provides tears used in the fountain ritual."
-    ],
-    [
-     4135,
-     "Carries Philip into the water."
-    ]
-   ],
+   "role": "Captive mermaid",
+   "from": 4056,
    "main": false,
    "dead": null,
-   "from": 4085
+   "facts": [
+    [
+     4056,
+     "Blackbeard's crew takes her at Whitecap Bay."
+    ],
+    [
+     4088,
+     "Blackbeard obtains one of her tears."
+    ],
+    [
+     4120,
+     "She comes back for Philip."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "groves",
    "name": "Theodore Groves",
    "role": "Royal Navy officer",
+   "from": 1104,
+   "main": false,
+   "dead": 4104,
    "facts": [
     [
-     1030,
-     "Serves with Norrington in Port Royal."
+     4008,
+     "He sails with the British expedition."
     ],
     [
-     3060,
-     "Serves aboard the company's fleet."
-    ],
-    [
-     4030,
-     "Joins Barbossa's expedition under British authority."
-    ],
-    [
-     4128,
-     "Is killed during the confrontation at the fountain."
+     4104,
+     "He is shot during the confrontation with the Spaniards."
     ]
    ],
-   "main": false,
-   "dead": 4128,
-   "from": 1030
+   "rename": []
   },
   {
    "id": "spaniard",
    "name": "The Spaniard",
    "role": "Spanish expedition leader",
-   "facts": [
-    [
-     4030,
-     "Leads a competing expedition to the fountain."
-    ],
-    [
-     4107,
-     "His party obtains the chalices sought by the pirates."
-    ],
-    [
-     4128,
-     "Orders the destruction of the fountain."
-    ]
-   ],
+   "from": 4008,
    "main": false,
    "dead": null,
-   "from": 4030
+   "facts": [
+    [
+     4104,
+     "He orders the Fountain destroyed."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "henry",
-   "name": "Will and Elizabeth’s Son",
-   "role": "Young boy",
-   "facts": [
-    [
-     3168,
-     "Appears as Elizabeth and Will's young son in the post-credits scene."
-    ],
-    [
-     5025,
-     "Seeks to free his father from the Dutchman's curse."
-    ],
-    [
-     5048,
-     "Joins Jack and Carina to seek the trident."
-    ],
-    [
-     5115,
-     "Helps destroy the trident."
-    ],
-    [
-     5123,
-     "Reunites with his parents and remains with Carina."
-    ]
-   ],
+   "name": "Henry Turner",
+   "role": "Will's son",
+   "from": 5008,
    "main": true,
    "dead": null,
-   "from": 3168,
-   "rename": [
+   "facts": [
     [
-     5025,
-     "Henry Turner"
+     5008,
+     "He tells Will he is looking for a way to break the curse."
+    ],
+    [
+     5096,
+     "He breaks the Trident."
     ]
-   ]
+   ],
+   "rename": []
   },
   {
    "id": "carina",
    "name": "Carina Smyth",
    "role": "Astronomer",
-   "facts": [
-    [
-     5048,
-     "Escapes with Henry and Jack."
-    ],
-    [
-     5048,
-     "Uses scientific knowledge to interpret an inherited diary."
-    ],
-    [
-     5095,
-     "Discovers the island associated with the trident through astronomy."
-    ],
-    [
-     5115,
-     "Learns that Barbossa is her father."
-    ],
-    [
-     5123,
-     "Remains with Henry."
-    ]
-   ],
+   "from": 5024,
    "main": true,
    "dead": null,
-   "from": 5048
+   "facts": [
+    [
+     5040,
+     "Her diary gives the crew a route to the Trident."
+    ],
+    [
+     5104,
+     "She learns that Barbossa is her father."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "salazar",
    "name": "Armando Salazar",
-   "role": "Ghostly naval captain",
+   "role": "Captain from the Triangle",
+   "from": 5016,
+   "main": false,
+   "dead": 5104,
    "facts": [
     [
-     5025,
-     "Commands a supernatural crew trapped in the Devil's Triangle."
+     5016,
+     "He tells Henry to warn Jack."
     ],
     [
-     5025,
-     "Seeks revenge on Jack Sparrow."
+     5056,
+     "He recounts how Jack led his ship into the Devil's Triangle."
     ],
     [
-     5070,
-     "Was led into the Triangle by a young Jack."
-    ],
-    [
-     5115,
-     "Becomes mortal when the trident is destroyed and dies during the confrontation."
+     5104,
+     "He falls into the closing passage when Barbossa intervenes."
     ]
    ],
-   "main": true,
-   "dead": 5115,
-   "from": 5025
+   "rename": []
   },
   {
    "id": "shansa",
    "name": "Shansa",
-   "role": "Mystical adviser",
-   "facts": [
-    [
-     5070,
-     "Explains the danger presented by Salazar's escape."
-    ],
-    [
-     5070,
-     "Has knowledge of the compass and the curse."
-    ],
-    [
-     5070,
-     "Provides supernatural advice to Barbossa."
-    ]
-   ],
+   "role": "Mystic",
+   "from": 5048,
    "main": false,
    "dead": null,
-   "from": 5070
+   "facts": [
+    [
+     5048,
+     "Barbossa consults her about the danger to his fleet."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "scarfield",
    "name": "Lieutenant Scarfield",
    "role": "British naval officer",
-   "facts": [
-    [
-     5048,
-     "Pursues Carina and the fugitives."
-    ],
-    [
-     5070,
-     "Consults Shansa in his investigation."
-    ],
-    [
-     5095,
-     "His ship is destroyed by Salazar's forces."
-    ]
-   ],
+   "from": 5024,
    "main": false,
    "dead": null,
-   "from": 5048
+   "facts": [
+    [
+     5024,
+     "The authorities under him pursue Carina."
+    ],
+    [
+     5088,
+     "His pursuit brings his ship into the dangerous waters near the Trident."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "scrum",
    "name": "Scrum",
-   "role": "Pirate sailor",
-   "facts": [
-    [
-     4030,
-     "Serves aboard Blackbeard's ship."
-    ],
-    [
-     4060,
-     "Participates in the crew's activities during the voyage."
-    ],
-    [
-     5048,
-     "Is a member of Jack's impoverished crew."
-    ],
-    [
-     5123,
-     "Returns to the Black Pearl."
-    ]
-   ],
+   "role": "Sailor",
+   "from": 4032,
    "main": false,
    "dead": null,
-   "from": 4030
+   "facts": [
+    [
+     4040,
+     "He is aboard Blackbeard's ship during the mutiny."
+    ],
+    [
+     5024,
+     "He serves with Jack's crew during the robbery."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "kraken",
    "name": "The Kraken",
-   "role": "Supernatural sea creature",
+   "role": "Sea creature",
+   "from": 2088,
+   "main": false,
+   "dead": 3048,
    "facts": [
     [
-     2060,
-     "Acts under Davy Jones's authority."
+     2088,
+     "Jones sends it after the ship carrying Will."
     ],
     [
-     2140,
-     "Attacks the Black Pearl and drags Jack beneath the sea."
+     2128,
+     "It drags the Pearl down."
     ],
     [
-     3060,
-     "Is found dead after Beckett gains control of Jones."
+     3048,
+     "The crew sees its body ashore."
     ]
    ],
-   "main": false,
-   "dead": 3060,
-   "from": 2060
+   "rename": []
   }
  ],
  "links": [
   [
-   "jack",
    "elizabeth",
-   1030
-  ],
-  [
-   "jack",
    "will",
-   1030
-  ],
-  [
-   "will",
-   "elizabeth",
-   1030
+   1008
   ],
   [
    "elizabeth",
    "swann",
+   1008
+  ],
+  [
+   "jack",
+   "norrington",
+   1016
+  ],
+  [
+   "jack",
+   "will",
+   1024
+  ],
+  [
+   "barbossa",
+   "elizabeth",
+   1032
+  ],
+  [
+   "pintel",
+   "ragetti",
+   1032
+  ],
+  [
+   "jack",
+   "gibbs",
+   1048
+  ],
+  [
+   "jack",
+   "anamaria",
+   1048
+  ],
+  [
+   "jack",
+   "marty",
+   1048
+  ],
+  [
+   "barbossa",
+   "bootstrap",
+   1072
+  ],
+  [
+   "jack",
+   "barbossa",
+   1104
+  ],
+  [
+   "beckett",
+   "will",
+   2008
+  ],
+  [
+   "jack",
+   "jones",
+   2016
+  ],
+  [
+   "jack",
+   "tia",
+   2040
+  ],
+  [
+   "beckett",
+   "mercer",
+   2064
+  ],
+  [
+   "jones",
+   "kraken",
+   2088
+  ],
+  [
+   "beckett",
+   "norrington",
+   2136
+  ],
+  [
+   "elizabeth",
+   "sao",
+   3008
+  ],
+  [
+   "jones",
+   "tia",
+   3080
+  ],
+  [
+   "teague",
+   "jack",
+   3096
+  ],
+  [
+   "jack",
+   "angelica",
+   4024
+  ],
+  [
+   "jack",
+   "blackbeard",
+   4032
+  ],
+  [
+   "philip",
+   "syrena",
+   4064
+  ],
+  [
+   "barbossa",
+   "blackbeard",
+   4080
+  ],
+  [
+   "henry",
+   "carina",
+   5040
+  ],
+  [
+   "barbossa",
+   "shansa",
+   5048
+  ],
+  [
+   "jack",
+   "salazar",
+   5056
+  ],
+  [
+   "jack",
+   "elizabeth",
    1030
   ],
   [
    "elizabeth",
-   "norrington",
-   1030
-  ],
-  [
-   "jack",
    "norrington",
    1030
   ],
@@ -1410,22 +1931,7 @@
   [
    "norrington",
    "groves",
-   1030
-  ],
-  [
-   "jack",
-   "barbossa",
-   1055
-  ],
-  [
-   "barbossa",
-   "elizabeth",
-   1055
-  ],
-  [
-   "jack",
-   "gibbs",
-   1055
+   1104
   ],
   [
    "barbossa",
@@ -1435,21 +1941,6 @@
   [
    "barbossa",
    "ragetti",
-   1055
-  ],
-  [
-   "pintel",
-   "ragetti",
-   1055
-  ],
-  [
-   "jack",
-   "anamaria",
-   1055
-  ],
-  [
-   "jack",
-   "marty",
    1055
   ],
   [
@@ -1464,11 +1955,6 @@
   ],
   [
    "will",
-   "bootstrap",
-   1080
-  ],
-  [
-   "barbossa",
    "bootstrap",
    1080
   ],
@@ -1489,11 +1975,6 @@
   ],
   [
    "beckett",
-   "will",
-   2030
-  ],
-  [
-   "beckett",
    "elizabeth",
    2030
   ],
@@ -1508,26 +1989,11 @@
    2030
   ],
   [
-   "beckett",
-   "mercer",
-   2030
-  ],
-  [
-   "jack",
-   "jones",
-   2030
-  ],
-  [
    "jones",
    "bootstrap",
    2030
   ],
   [
-   "jack",
-   "tia",
-   2060
-  ],
-  [
    "will",
    "jones",
    2060
@@ -1535,11 +2001,6 @@
   [
    "will",
    "tia",
-   2060
-  ],
-  [
-   "jones",
-   "kraken",
    2060
   ],
   [
@@ -1553,11 +2014,6 @@
    2140
   ],
   [
-   "norrington",
-   "beckett",
-   2144
-  ],
-  [
    "barbossa",
    "tia",
    2144
@@ -1578,24 +2034,9 @@
    3035
   ],
   [
-   "elizabeth",
-   "sao",
-   3090
-  ],
-  [
    "jones",
    "norrington",
    3090
-  ],
-  [
-   "tia",
-   "jones",
-   3118
-  ],
-  [
-   "jack",
-   "teague",
-   3118
   ],
   [
    "barbossa",
@@ -1610,27 +2051,17 @@
   [
    "will",
    "henry",
-   3168
+   5008
   ],
   [
    "elizabeth",
    "henry",
-   3168
-  ],
-  [
-   "jack",
-   "angelica",
-   4030
-  ],
-  [
-   "jack",
-   "blackbeard",
-   4030
+   5008
   ],
   [
    "jack",
    "scrum",
-   4030
+   4032
   ],
   [
    "barbossa",
@@ -1643,11 +2074,6 @@
    4107
   ],
   [
-   "barbossa",
-   "blackbeard",
-   4107
-  ],
-  [
    "blackbeard",
    "angelica",
    4060
@@ -1656,11 +2082,6 @@
    "blackbeard",
    "philip",
    4060
-  ],
-  [
-   "philip",
-   "syrena",
-   4085
   ],
   [
    "blackbeard",
@@ -1688,11 +2109,6 @@
    5048
   ],
   [
-   "henry",
-   "carina",
-   5048
-  ],
-  [
    "jack",
    "carina",
    5048
@@ -1703,18 +2119,8 @@
    5048
   ],
   [
-   "jack",
-   "salazar",
-   5070
-  ],
-  [
    "barbossa",
    "salazar",
-   5070
-  ],
-  [
-   "barbossa",
-   "shansa",
    5070
   ],
   [
@@ -1742,19 +2148,7 @@
   [
    "will",
    "elizabeth",
-   1133,
-   null
-  ],
-  [
-   "philip",
-   "syrena",
-   4085,
-   null
-  ],
-  [
-   "henry",
-   "carina",
-   5123,
+   1128,
    null
   ]
  ],
@@ -1762,37 +2156,51 @@
   [
    "swann",
    "elizabeth",
-   1030
+   1008
   ],
   [
    "bootstrap",
    "will",
-   1080
+   1072
+  ],
+  [
+   "blackbeard",
+   "angelica",
+   4032
+  ],
+  [
+   "will",
+   "henry",
+   5008
+  ],
+  [
+   "elizabeth",
+   "henry",
+   5008
+  ],
+  [
+   "barbossa",
+   "carina",
+   5104
   ],
   [
    "teague",
    "jack",
    3118
-  ],
-  [
-   "will",
-   "henry",
-   3168
-  ],
-  [
-   "elizabeth",
-   "henry",
-   3168
-  ],
-  [
-   "blackbeard",
-   "angelica",
-   4060
-  ],
-  [
-   "barbossa",
-   "carina",
-   5115
   ]
- ]
+ ],
+ "notes": {
+  "sources": [
+   "https://movies.disney.com/pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "https://movies.disney.com/pirates-of-the-caribbean-dead-mans-chest",
+   "https://movies.disney.com/pirates-of-the-caribbean-at-worlds-end",
+   "https://movies.disney.com/pirates-of-the-caribbean-on-stranger-tides",
+   "https://movies.disney.com/pirates-of-the-caribbean-dead-men-tell-no-tales",
+   "https://clip.cafe/pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003/you-all-remember-captain-jack-sparrow/"
+  ],
+  "status": "all films included; timing review pending",
+  "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute of the theatrical cut.",
+  "timing": "The scene order and selected reveals were checked against the cited films, transcripts or released-film accounts. Most minute positions are provisional estimates; playback review is required before spoiler-safe production use.",
+  "continuity": "Release order includes the post-credits story scenes where used. Barbossa’s first death and return are dated facts; his final sacrifice uses the dead field. Will’s transformation and return are dated facts."
+ }
 }

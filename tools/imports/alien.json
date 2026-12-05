@@ -18,7 +18,7 @@
   },
   {
    "n": "4. Alien Resurrection (1997)",
-   "short": "Alien Resurrection"
+   "short": "Resurrection"
   },
   {
    "n": "5. Prometheus (2012)",
@@ -26,382 +26,1125 @@
   },
   {
    "n": "6. Alien: Covenant (2017)",
-   "short": "Alien: Covenant"
+   "short": "Covenant"
   },
   {
    "n": "7. Alien: Romulus (2024)",
-   "short": "Alien: Romulus"
+   "short": "Romulus"
   }
  ],
  "theme": {
   "colors": [
-   "#151B19",
-   "#465950",
-   "#A1B3A0",
-   "#C7A47D"
+   "#182423",
+   "#405854",
+   "#8b9977",
+   "#c8c0a3"
   ],
-  "motif": "biomechanics"
- },
- "notes": {
-  "scope": "Seven core Alien feature films. Alien vs. Predator crossovers, shorts and Alien: Earth are excluded.",
-  "ordering": "Theatrical releases in publication order. Film index * 1000 + approximate elapsed minute.",
-  "spoiler_safety": "Approximate scene-end positions based on narrative order and plot knowledge, not checked against video timecodes. Use film-completion gating if strict spoiler protection is required. Later prequel revelations do not change earlier cards.",
-  "sources": [
-   "https://www.hulu.com/guides/alien-movies-in-order",
-   "https://en.wikipedia.org/wiki/Alien_(franchise)",
-   "https://en.wikipedia.org/wiki/List_of_Alien_(franchise)_characters"
-  ]
+  "motif": "quarantine"
  },
  "steps": [
   [
-   1025,
-   "The Nostromo's detour",
-   "A commercial towing vessel interrupts its return to Earth to investigate a signal. Dallas, Kane and Lambert encounter a derelict spacecraft on a remote planetoid.",
+   1008,
+   "The Crew Wakes",
+   "The Nostromo's crew wakes from hypersleep and discovers the ship has stopped before reaching Earth. Dallas consults the ship's computer about the interruption.",
    [
     "Nostromo",
     "Dallas",
+    "crew",
+    "Mother",
+    "hypersleep"
+   ]
+  ],
+  [
+   1016,
+   "A Signal",
+   "The crew learns that it must investigate a transmission from a nearby moon. The Nostromo's landing damages the ship.",
+   [
+    "Nostromo",
+    "signal",
+    "moon",
+    "landing",
+    "damage"
+   ]
+  ],
+  [
+   1024,
+   "The Derelict",
+   "Dallas, Kane and Lambert find an enormous derelict spacecraft. They enter and discover the remains of a large alien pilot.",
+   [
+    "Dallas",
     "Kane",
     "Lambert",
-    "signal",
+    "derelict",
+    "pilot"
+   ]
+  ],
+  [
+   1032,
+   "The Eggs",
+   "Kane descends into a chamber filled with eggs. A creature leaps out and attaches itself to his face.",
+   [
+    "Kane",
+    "egg",
+    "chamber",
+    "creature",
     "derelict"
    ]
   ],
   [
-   1050,
-   "An unwanted passenger",
-   "Kane is brought aboard with an organism attached to him, against Ripley's quarantine objections. His apparent recovery ends with the emergence of a creature during a meal.",
+   1040,
+   "Quarantine",
+   "Ripley refuses to let the party bring Kane aboard without quarantine. Ash opens the hatch, and examination of the creature reveals its blood is corrosive.",
    [
-    "Kane",
     "Ripley",
     "Ash",
+    "Kane",
     "quarantine",
+    "acid"
+   ]
+  ],
+  [
+   1048,
+   "Kane Wakes",
+   "The creature detaches and is later found dead. Kane recovers consciousness and joins the crew for a meal.",
+   [
+    "Kane",
+    "crew",
+    "meal",
     "creature",
-    "meal"
+    "recovery"
+   ]
+  ],
+  [
+   1056,
+   "The Meal",
+   "A creature erupts from Kane's chest and escapes into the ship. The crew begins trying to locate it.",
+   [
+    "Kane",
+    "creature",
+    "Nostromo",
+    "meal",
+    "search"
+   ]
+  ],
+  [
+   1064,
+   "Looking for Jones",
+   "The crew searches with tracking equipment. Brett follows the ship's cat into a chamber where the creature finds him.",
+   [
+    "Brett",
+    "Jones",
+    "tracker",
+    "creature",
+    "Nostromo"
+   ]
+  ],
+  [
+   1072,
+   "In the Ducts",
+   "Dallas enters the ship's ducts to attempt to drive the creature out. He disappears after encountering it.",
+   [
+    "Dallas",
+    "ducts",
+    "tracker",
+    "crew",
+    "creature"
    ]
   ],
   [
    1080,
-   "The hunt",
-   "The creature grows rapidly while the crew searches the ship. Brett and Dallas disappear, and Ripley takes command as the survivors struggle to contain the threat.",
+   "Special Order 937",
+   "Ripley learns that the company ordered the crew to bring back the creature even if the humans die. Ash attacks her when she discovers the order.",
    [
-    "Brett",
-    "Dallas",
-    "Parker",
     "Ripley",
-    "Jones",
-    "air shafts"
+    "company",
+    "Ash",
+    "Mother",
+    "order"
    ]
   ],
   [
-   1100,
-   "Company priorities",
-   "Ripley discovers that the company's orders prioritize the organism over the crew. Ash attacks her and is exposed as an artificial person before the surviving crew decides to abandon the ship.",
+   1088,
+   "Ash's Instructions",
+   "Parker and Lambert stop Ash and expose him as an android. The survivors learn more about his orders and decide to abandon the Nostromo.",
    [
     "Ash",
-    "Ripley",
     "Parker",
     "Lambert",
-    "Mother",
-    "special order"
+    "Ripley",
+    "android"
    ]
   ],
   [
-   1116,
-   "The shuttle",
-   "The remaining crew is lost as Ripley prepares to escape. She destroys the Nostromo and expels the creature from the shuttle, then enters stasis with Jones.",
+   1096,
+   "The Escape Route",
+   "Parker and Lambert gather supplies for evacuation and are killed by the creature. Ripley activates the ship's self-destruct sequence.",
+   [
+    "Parker",
+    "Lambert",
+    "Ripley",
+    "Nostromo",
+    "self-destruct"
+   ]
+  ],
+  [
+   1103,
+   "Leaving the Nostromo",
+   "Ripley reaches the shuttle with Jones. The Nostromo is destroyed after she launches.",
    [
     "Ripley",
     "Jones",
     "shuttle",
     "Nostromo",
-    "escape",
-    "stasis"
+    "explosion"
    ]
   ],
   [
-   2025,
-   "A second expedition",
-   "Ripley is recovered after decades in stasis and learns that the site of the earlier encounter has been colonized. When communications cease, she agrees to accompany a military expedition.",
+   1109,
+   "One More Passenger",
+   "Ripley discovers the creature aboard the shuttle. She puts on a pressure suit and gets it out through the airlock.",
+   [
+    "Ripley",
+    "creature",
+    "shuttle",
+    "airlock",
+    "Jones"
+   ]
+  ],
+  [
+   1115,
+   "Final Report",
+   "Ripley records what happened to the Nostromo and its crew. She prepares to return to hypersleep with Jones.",
+   [
+    "Ripley",
+    "Jones",
+    "report",
+    "shuttle",
+    "hypersleep"
+   ]
+  ],
+  [
+   2008,
+   "Rescue in Deep Space",
+   "A salvage crew recovers Ripley's shuttle. Ripley wakes in a hospital and learns that decades have passed.",
    [
     "Ripley",
     "Burke",
-    "Gorman",
-    "Bishop",
-    "Hadley's Hope",
-    "LV-426"
+    "hospital",
+    "shuttle",
+    "time"
    ]
   ],
   [
-   2055,
-   "Hadley's Hope",
-   "The marines find the colony devastated and discover a surviving child named Newt. Searching for the colonists leads them into a nest, where the expedition suffers catastrophic losses.",
+   2016,
+   "The Inquiry",
+   "Company representatives question Ripley's account of the Nostromo. They tell her families now live on the moon she described.",
    [
-    "Newt",
+    "Ripley",
+    "company",
+    "colony",
+    "moon",
+    "inquiry"
+   ]
+  ],
+  [
+   2024,
+   "A Return to the Moon",
+   "The company loses contact with the colony. Burke and the military ask Ripley to accompany a rescue team, and she eventually agrees.",
+   [
+    "Ripley",
+    "Burke",
+    "marines",
+    "colony",
+    "rescue"
+   ]
+  ],
+  [
+   2032,
+   "The Sulaco",
+   "Ripley travels with Colonial Marines and learns that Bishop is an android. The team prepares to land at the colony.",
+   [
+    "Ripley",
+    "Bishop",
     "Hicks",
-    "Hudson",
-    "Vasquez",
     "Apone",
-    "colonists"
-   ]
-  ],
-  [
-   2090,
-   "A desperate defense",
-   "Ripley and the surviving marines regroup and attempt to arrange evacuation. Burke's private interests become clear when Ripley and Newt are endangered by captive organisms.",
-   [
-    "Burke",
-    "Ripley",
-    "Newt",
-    "Hicks",
-    "Bishop",
-    "facehuggers"
-   ]
-  ],
-  [
-   2120,
-   "The colony falls",
-   "The survivors lose their defensive position and Newt is taken. Ripley returns to rescue her and discovers the enormous creature responsible for laying eggs.",
-   [
-    "Newt",
-    "Ripley",
-    "Queen",
-    "Hudson",
-    "Vasquez",
-    "Gorman"
-   ]
-  ],
-  [
-   2137,
-   "Escape from LV-426",
-   "Bishop evacuates the remaining survivors before the colony is destroyed. Ripley confronts the queen aboard the Sulaco, then enters stasis alongside Newt and Hicks.",
-   [
-    "Queen",
-    "Bishop",
-    "Ripley",
-    "Hicks",
-    "Newt",
     "Sulaco"
    ]
   ],
   [
-   3025,
-   "Fiorina 161",
-   "An escape capsule crashes near a prison colony, leaving Ripley as the only surviving human passenger. She learns that Hicks and Newt are dead and meets the colony's doctor and religious community.",
+   2040,
+   "Hadley's Hope",
+   "The marines reach a colony that appears abandoned. They search the buildings for survivors and signs of what happened.",
+   [
+    "Marines",
+    "Hadley's Hope",
+    "Gorman",
+    "search",
+    "colony"
+   ]
+  ],
+  [
+   2048,
+   "Newt",
+   "The team finds a child hiding in the colony. Ripley gains her trust as the marines locate a signal from the missing colonists.",
    [
     "Ripley",
-    "Clemens",
-    "Dillon",
-    "Andrews",
     "Newt",
-    "Hicks"
+    "marines",
+    "colony",
+    "signal"
    ]
   ],
   [
-   3060,
-   "A creature in the prison",
-   "Deaths in the prison reveal that an alien has arrived with Ripley. Clemens is killed and the prisoners must confront a threat without conventional weapons.",
+   2056,
+   "The Processing Station",
+   "The marines go beneath the processing station and discover colonists trapped in a nest. The creatures ambush the team.",
    [
-    "Clemens",
-    "Dillon",
-    "Andrews",
-    "prisoners",
-    "alien",
-    "Fiorina"
+    "Marines",
+    "Apone",
+    "nest",
+    "colonists",
+    "ambush"
    ]
   ],
   [
-   3090,
-   "The queen within",
-   "Ripley discovers that she carries an alien embryo and that the company intends to recover it. The prisoners organize a final effort to destroy the creature before outside help arrives.",
+   2064,
+   "Retreat",
+   "Ripley drives in to get the surviving marines out. Their evacuation plan fails when the dropship crashes.",
+   [
+    "Ripley",
+    "Hicks",
+    "Hudson",
+    "Vasquez",
+    "dropship"
+   ]
+  ],
+  [
+   2072,
+   "A New Plan",
+   "The survivors fortify the colony and learn that the damaged processing station will explode. Bishop volunteers to reach a transmitter and bring down the other dropship.",
+   [
+    "Bishop",
+    "Ripley",
+    "Hicks",
+    "colony",
+    "transmitter"
+   ]
+  ],
+  [
+   2080,
+   "What Burke Wanted",
+   "Ripley discovers Burke's connection to the settlers' encounter. She and Newt are later trapped in a room with live specimens.",
+   [
+    "Ripley",
+    "Newt",
+    "Burke",
+    "specimens",
+    "infirmary"
+   ]
+  ],
+  [
+   2088,
+   "The Breach",
+   "The marines rescue Ripley and Newt, but the creatures enter the colony's defenses. Burke leaves the group and runs into a creature.",
+   [
+    "Ripley",
+    "Newt",
+    "Burke",
+    "Hudson",
+    "breach"
+   ]
+  ],
+  [
+   2096,
+   "Through the Vents",
+   "The survivors try to reach Bishop through the vents. Gorman and Vasquez are cut off and detonate a grenade as creatures approach.",
+   [
+    "Gorman",
+    "Vasquez",
+    "Hicks",
+    "vents",
+    "grenade"
+   ]
+  ],
+  [
+   2104,
+   "Newt Is Taken",
+   "Newt falls away from the others and is taken. Ripley gets the injured Hicks to the dropship and goes back for Newt.",
+   [
+    "Newt",
+    "Ripley",
+    "Hicks",
+    "Bishop",
+    "dropship"
+   ]
+  ],
+  [
+   2112,
+   "The Queen",
+   "Ripley finds Newt in the nest and encounters the creature laying the eggs. She destroys the eggs before trying to escape with Newt.",
+   [
+    "Ripley",
+    "Newt",
+    "queen",
+    "eggs",
+    "nest"
+   ]
+  ],
+  [
+   2120,
+   "Escape from the Station",
+   "Bishop collects Ripley and Newt before the station explodes. Back aboard the Sulaco, the queen emerges from the dropship.",
+   [
+    "Ripley",
+    "Newt",
+    "Bishop",
+    "queen",
+    "Sulaco"
+   ]
+  ],
+  [
+   2128,
+   "The Loading Bay",
+   "The queen tears Bishop apart. Ripley fights it using a loading machine and expels it through the ship's airlock.",
    [
     "Ripley",
     "queen",
+    "Bishop",
+    "loader",
+    "airlock"
+   ]
+  ],
+  [
+   2136,
+   "Hypersleep",
+   "Ripley and Newt settle into hypersleep alongside Hicks. The surviving group prepares for the journey away from the colony.",
+   [
+    "Ripley",
+    "Newt",
+    "Hicks",
+    "Sulaco",
+    "hypersleep"
+   ]
+  ],
+  [
+   3008,
+   "The Crash",
+   "An emergency aboard the Sulaco sends the escape vehicle to a prison colony. Ripley wakes under the care of Clemens and learns that others aboard did not survive.",
+   [
+    "Ripley",
+    "Clemens",
+    "prison",
+    "escape vehicle",
+    "crash"
+   ]
+  ],
+  [
+   3016,
+   "The Examination",
+   "Ripley insists on examining Newt's body because she fears what may have come aboard. The prison administrators want her gone as soon as possible.",
+   [
+    "Ripley",
+    "Newt",
+    "Clemens",
+    "Andrews",
+    "prison"
+   ]
+  ],
+  [
+   3024,
+   "The Funeral",
+   "The prisoners hold a funeral for Newt and Hicks. Elsewhere in the complex, a creature emerges after the crash.",
+   [
+    "Newt",
+    "Hicks",
+    "Dillon",
+    "prison",
+    "creature"
+   ]
+  ],
+  [
+   3032,
+   "An Unexplained Death",
+   "A prisoner dies in the complex, and the administrators initially treat the event as an accident. Ripley becomes more concerned that something followed her.",
+   [
+    "Ripley",
+    "prisoners",
+    "Andrews",
+    "death",
+    "complex"
+   ]
+  ],
+  [
+   3040,
+   "The Remains of Bishop",
+   "Ripley activates the damaged Bishop and checks the record of what happened aboard the Sulaco. She learns that a creature reached the escape vehicle.",
+   [
+    "Ripley",
+    "Bishop",
+    "Sulaco",
+    "record",
+    "creature"
+   ]
+  ],
+  [
+   3048,
+   "Clemens",
+   "Clemens tells Ripley how he came to live at the prison. The creature attacks and kills him but leaves Ripley alive.",
+   [
+    "Clemens",
+    "Ripley",
+    "prison",
+    "creature",
+    "infirmary"
+   ]
+  ],
+  [
+   3056,
+   "Andrews's Announcement",
+   "The prisoners gather as Andrews tries to manage the situation. The creature takes him in front of the group.",
+   [
+    "Andrews",
+    "Ripley",
+    "Dillon",
+    "prison",
+    "creature"
+   ]
+  ],
+  [
+   3064,
+   "Improvising a Trap",
+   "The survivors try to use the prison's layout to contain the creature. The attempt costs lives and leaves them looking for a new plan.",
+   [
+    "Ripley",
+    "Dillon",
+    "prisoners",
+    "trap",
+    "fire"
+   ]
+  ],
+  [
+   3072,
+   "Ripley's Scan",
+   "Ripley uses the escape vehicle's equipment to examine herself. The scan reveals an alien embryo inside her.",
+   [
+    "Ripley",
+    "embryo",
+    "scan",
+    "escape vehicle",
+    "Dillon"
+   ]
+  ],
+  [
+   3080,
+   "Help from Dillon",
+   "Ripley asks Dillon for help preventing the company from acquiring what is inside her. Dillon insists that they first deal with the creature already in the prison.",
+   [
+    "Ripley",
     "Dillon",
     "company",
-    "Morse",
-    "furnace"
+    "embryo",
+    "prison"
    ]
   ],
   [
-   3114,
-   "The final refusal",
-   "The prisoners destroy the alien at great cost. Ripley refuses the company's offer of rescue and sacrifices herself to prevent it from obtaining the queen.",
+   3088,
+   "The Foundry Plan",
+   "The survivors coordinate a route to the foundry. They intend to lure the creature into a place where they can destroy it.",
    [
     "Ripley",
     "Dillon",
     "Morse",
-    "Bishop II",
-    "queen",
+    "foundry",
+    "plan"
+   ]
+  ],
+  [
+   3096,
+   "The Running Fight",
+   "Prisoners try to guide the creature through the passages toward the foundry. The group suffers losses as the creature follows them.",
+   [
+    "Prisoners",
+    "Dillon",
+    "Morse",
+    "foundry",
+    "pursuit"
+   ]
+  ],
+  [
+   3103,
+   "Molten Lead",
+   "Dillon keeps the creature in place as the trap is sprung. Ripley uses water after the creature survives the molten lead, killing it.",
+   [
+    "Dillon",
+    "Ripley",
+    "creature",
+    "lead",
+    "water"
+   ]
+  ],
+  [
+   3110,
+   "The Company's Offer",
+   "A company team arrives with a man who resembles Bishop. He offers to remove the embryo, but Ripley refuses and falls into the furnace.",
+   [
+    "Ripley",
+    "company",
+    "Bishop look-alike",
+    "embryo",
     "furnace"
    ]
   ],
   [
-   4025,
-   "The eighth clone",
-   "Military scientists aboard the Auriga create a clone of Ripley and remove a queen embryo from her body. A crew of independent smugglers arrives carrying human captives.",
+   3115,
+   "Leaving the Prison",
+   "Morse is taken away and the prison is shut down. Ripley's earlier report is heard again as the story closes.",
    [
-    "Ripley 8",
-    "Wren",
-    "Call",
-    "Johner",
-    "Elgyn",
-    "Auriga"
+    "Morse",
+    "prison",
+    "company",
+    "Ripley",
+    "report"
    ]
   ],
   [
-   4055,
-   "Containment fails",
-   "The aliens escape from their laboratory and spread through the ship. Ripley joins the smugglers and surviving personnel as they seek a route to safety.",
+   4007,
+   "Aboard the Auriga",
+   "A military team operates on a woman aboard the Auriga and removes a creature from her chest.",
    [
-    "Ripley 8",
-    "Call",
-    "Wren",
-    "Christie",
-    "Purvis",
-    "aliens"
+    "Auriga",
+    "surgery",
+    "doctors",
+    "creature",
+    "patient"
    ]
   ],
   [
-   4085,
-   "The queen's offspring",
-   "The survivors discover the consequences of genetic mixing, while Call's artificial nature becomes known. A new creature rejects the queen and responds to Ripley as a parent.",
+   4014,
+   "The Eighth Specimen",
+   "The scientists observe the woman's unusual recovery. The operation has yielded a queen whose eggs they can study.",
    [
-    "Call",
-    "Ripley 8",
-    "Newborn",
+    "Ripley",
     "queen",
-    "genetics",
-    "Betty"
+    "cloning",
+    "Auriga",
+    "experiment"
    ]
   ],
   [
-   4109,
-   "Return to Earth",
-   "The remaining group escapes aboard the Betty as the Auriga is destroyed. Ripley eliminates the Newborn before the survivors reach Earth.",
+   4021,
+   "The Betty Arrives",
+   "A freighter crew docks and delivers people in hypersleep to the military team.",
    [
-    "Ripley 8",
-    "Call",
-    "Johner",
-    "Vriess",
-    "Newborn",
-    "Earth"
+    "Betty",
+    "Elgyn",
+    "Auriga",
+    "cargo",
+    "hypersleep"
    ]
   ],
   [
-   5025,
-   "Seeking the makers",
-   "Elizabeth Shaw and Charlie Holloway pursue evidence linking ancient civilizations to a distant destination. Their expedition aboard the Prometheus is funded by the Weyland corporation.",
+   4028,
+   "An Intruder",
+   "Call goes looking for Ripley and discovers her alive. The ship's personnel confront the freighter crew.",
+   [
+    "Call",
+    "Ripley",
+    "Betty",
+    "Auriga",
+    "crew"
+   ]
+  ],
+  [
+   4035,
+   "Containment Fails",
+   "Creatures use the acid from one of their own to escape confinement. The military begins evacuating.",
+   [
+    "creatures",
+    "acid",
+    "cage",
+    "Auriga",
+    "evacuation"
+   ]
+  ],
+  [
+   4042,
+   "The Route to the Betty",
+   "Ripley joins the surviving crew members as they try to reach the freighter. They find one of the people brought aboard as cargo.",
+   [
+    "Ripley",
+    "Purvis",
+    "Betty",
+    "Auriga",
+    "survivors"
+   ]
+  ],
+  [
+   4049,
+   "The Earlier Experiments",
+   "Ripley finds the laboratory where the earlier attempts to clone her were kept. She burns the specimens after finding one still alive.",
+   [
+    "Ripley",
+    "clones",
+    "laboratory",
+    "fire",
+    "specimens"
+   ]
+  ],
+  [
+   4056,
+   "The Ship's Course",
+   "The group learns that the Auriga is returning to Earth. Getting to the Betty becomes their way off the ship.",
+   [
+    "Earth",
+    "Auriga",
+    "Betty",
+    "course",
+    "crew"
+   ]
+  ],
+  [
+   4063,
+   "The Flooded Passage",
+   "The survivors swim through a submerged compartment and encounter creatures beneath the water.",
+   [
+    "water",
+    "creatures",
+    "survivors",
+    "Ripley",
+    "passage"
+   ]
+  ],
+  [
+   4070,
+   "The Ladder",
+   "The group tries to climb out of the flooded area. Wren turns on Call during the escape.",
+   [
+    "Wren",
+    "Call",
+    "ladder",
+    "water",
+    "crew"
+   ]
+  ],
+  [
+   4077,
+   "Call's Access",
+   "Call survives the shooting and uses her connection to the ship to change its destination.",
+   [
+    "Call",
+    "Auriga",
+    "computer",
+    "Earth",
+    "course"
+   ]
+  ],
+  [
+   4084,
+   "The Queen's Offspring",
+   "Ripley is taken into the nest and sees the queen give birth. The offspring turns on the queen.",
+   [
+    "Ripley",
+    "nest",
+    "queen",
+    "offspring",
+    "hybrid"
+   ]
+  ],
+  [
+   4091,
+   "The Freighter",
+   "The survivors reach the Betty. Purvis's condition ends the confrontation with Wren.",
+   [
+    "Betty",
+    "Purvis",
+    "Wren",
+    "crew",
+    "escape"
+   ]
+  ],
+  [
+   4098,
+   "Hull Breach",
+   "The offspring follows Ripley aboard. Ripley uses her blood to open a hole in the window and the creature is drawn through it.",
+   [
+    "Ripley",
+    "Betty",
+    "offspring",
+    "acid",
+    "window"
+   ]
+  ],
+  [
+   4105,
+   "Above Earth",
+   "The Auriga crashes as the Betty reaches Earth. Ripley and Call look out together.",
+   [
+    "Earth",
+    "Betty",
+    "Auriga",
+    "Ripley",
+    "Call"
+   ]
+  ],
+  [
+   5008,
+   "A Pattern in the Caves",
+   "Shaw and Holloway find a cave image that matches markings from other sites.",
    [
     "Shaw",
     "Holloway",
-    "David",
-    "Vickers",
+    "cave",
+    "image",
+    "stars"
+   ]
+  ],
+  [
+   5016,
+   "Arrival Briefing",
+   "The Prometheus arrives near its destination. A recorded briefing explains the expedition's purpose.",
+   [
+    "Prometheus",
+    "Shaw",
     "Weyland",
+    "David",
+    "expedition"
+   ]
+  ],
+  [
+   5024,
+   "The Structure",
+   "Janek brings the ship down near a large structure. The ground team enters and begins mapping it.",
+   [
+    "Janek",
+    "Prometheus",
+    "structure",
+    "survey",
+    "mapping"
+   ]
+  ],
+  [
+   5032,
+   "Remains in the Chamber",
+   "The team finds the remains of a large humanoid. David examines the containers in the chamber.",
+   [
+    "David",
+    "Shaw",
+    "remains",
+    "containers",
+    "chamber"
+   ]
+  ],
+  [
+   5040,
+   "The Storm",
+   "The expedition rushes back before a storm arrives. Two crew members remain inside the structure.",
+   [
+    "storm",
+    "Prometheus",
+    "Shaw",
+    "structure",
+    "crew"
+   ]
+  ],
+  [
+   5048,
+   "The Sample",
+   "David studies material he brought back and puts a drop into Holloway's drink.",
+   [
+    "David",
+    "Holloway",
+    "sample",
+    "drink",
     "Prometheus"
    ]
   ],
   [
-   5055,
-   "The installation",
-   "The explorers enter an ancient structure and find evidence of an extinct or endangered civilization. David secretly investigates its biological material, while two separated crew members encounter danger.",
+   5056,
+   "Inside Overnight",
+   "The stranded crew members encounter a life form among the containers. Holloway notices a change in his eye.",
    [
-    "Engineers",
-    "David",
-    "black liquid",
-    "Milburn",
-    "Fifield",
-    "installation"
+    "Holloway",
+    "structure",
+    "containers",
+    "creature",
+    "eye"
    ]
   ],
   [
-   5085,
-   "The infection",
-   "Holloway becomes dangerously ill after David contaminates his drink. Shaw discovers an abnormal pregnancy and survives its removal, while the expedition's hidden purpose begins to emerge.",
+   5064,
+   "Back at the Ramp",
+   "Holloway becomes visibly ill. Vickers refuses him entry and uses a flamethrower at the ship's ramp.",
+   [
+    "Holloway",
+    "Vickers",
+    "Shaw",
+    "ramp",
+    "flamethrower"
+   ]
+  ],
+  [
+   5072,
+   "Shaw's Scan",
+   "David tells Shaw that a scan has detected a rapidly developing organism. She escapes to the medical pod.",
    [
     "Shaw",
-    "Holloway",
     "David",
-    "Vickers",
-    "pregnancy",
-    "Weyland"
+    "scan",
+    "organism",
+    "medical pod"
    ]
   ],
   [
-   5110,
-   "The last Engineer",
-   "Weyland reveals his search for extended life and approaches a surviving Engineer. The encounter ends violently and Shaw realizes that the Engineer's ship threatens Earth.",
+   5080,
+   "Emergency Procedure",
+   "Shaw removes the organism using the pod. She finds Weyland aboard and learns that he intends to meet a living Engineer.",
    [
+    "Shaw",
+    "Weyland",
+    "medical pod",
+    "David",
+    "Engineer"
+   ]
+  ],
+  [
+   5088,
+   "What the Structure Holds",
+   "Janek shares his theory about the site. Weyland's party heads back to the structure.",
+   [
+    "Janek",
+    "Shaw",
+    "Weyland",
+    "structure",
+    "expedition"
+   ]
+  ],
+  [
+   5096,
+   "Waking the Engineer",
+   "David addresses the Engineer after the group wakes it. The Engineer attacks the expedition members.",
+   [
+    "David",
     "Weyland",
     "Engineer",
     "Shaw",
-    "David",
-    "Janek",
-    "Earth"
+    "chamber"
    ]
   ],
   [
-   5124,
-   "A different destination",
-   "Janek and his crew stop the departing vessel at the cost of their lives. Shaw survives and leaves with David's remains to seek the Engineers' home, while another organism emerges.",
+   5104,
+   "A Ship Takes Off",
+   "The Engineer's craft begins to rise. Shaw asks Janek to stop it from leaving for Earth.",
+   [
+    "Shaw",
+    "Janek",
+    "Engineer",
+    "Earth",
+    "Prometheus"
+   ]
+  ],
+  [
+   5112,
+   "Collision",
+   "Janek and his crew ram the other ship. Vickers and Shaw run as the wreckage comes down.",
+   [
+    "Janek",
+    "Vickers",
+    "Shaw",
+    "collision",
+    "wreckage"
+   ]
+  ],
+  [
+   5120,
+   "Another Departure",
+   "Shaw escapes the Engineer and retrieves David's remains. They leave aboard another ship bound for the Engineers' home.",
    [
     "Shaw",
     "David",
-    "Janek",
-    "Vickers",
     "Engineer",
+    "ship",
     "departure"
    ]
   ],
   [
-   6025,
-   "An unexpected signal",
-   "The colony ship Covenant suffers a disaster during its journey. Its new captain Oram chooses to investigate a nearby planet after the crew detects a human transmission.",
+   6008,
+   "The Covenant's Mission",
+   "An earlier meeting shows Weyland questioning David. Years later Walter tends the Covenant as it carries colonists in hypersleep.",
+   [
+    "Weyland",
+    "David",
+    "Walter",
+    "Covenant",
+    "colonists"
+   ]
+  ],
+  [
+   6016,
+   "The Signal",
+   "An accident damages the ship and kills its captain. The crew detects a transmission from a nearby planet.",
    [
     "Covenant",
     "Daniels",
-    "Walter",
     "Oram",
     "signal",
     "planet"
    ]
   ],
   [
-   6055,
-   "The landing party",
-   "The explorers encounter deadly biological contamination and suffer severe losses. A mysterious figure rescues survivors and takes them to a ruined city.",
+   6024,
+   "Changing Course",
+   "Oram chooses to investigate the planet over Daniels's objections. A landing party descends while Tennessee remains in orbit.",
+   [
+    "Oram",
+    "Daniels",
+    "Tennessee",
+    "planet",
+    "lander"
+   ]
+  ],
+  [
+   6032,
+   "The Landing Party",
+   "The crew finds cultivated plants and follows the transmission inland. Members of the party disturb material on the ground.",
+   [
+    "landing party",
+    "plants",
+    "transmission",
+    "spores",
+    "planet"
+   ]
+  ],
+  [
+   6040,
+   "A Ship in the Hills",
+   "The search leads to a wrecked vessel. Members of the party begin falling ill.",
    [
     "Daniels",
-    "Oram",
-    "Karine",
-    "Ledward",
+    "wreck",
+    "transmission",
+    "illness",
+    "lander"
+   ]
+  ],
+  [
+   6048,
+   "The Lander Is Lost",
+   "Creatures emerge from infected crew members. The lander is destroyed during the struggle.",
+   [
+    "lander",
+    "creatures",
+    "crew",
+    "explosion",
+    "infection"
+   ]
+  ],
+  [
+   6056,
+   "A Guide in the City",
+   "A figure leads the survivors into a ruined city. Walter encounters David there.",
+   [
+    "Walter",
     "David",
+    "city",
+    "ruins",
+    "survivors"
+   ]
+  ],
+  [
+   6064,
+   "David's Story",
+   "David describes coming to the planet with Shaw. Walter sees how David lives among the ruins.",
+   [
+    "David",
+    "Shaw",
+    "Walter",
+    "ruins",
+    "planet"
+   ]
+  ],
+  [
+   6072,
+   "The Creature in the City",
+   "A creature kills one of the survivors. Oram confronts David and follows him to his workroom.",
+   [
+    "Oram",
+    "David",
+    "creature",
+    "city",
+    "workroom"
+   ]
+  ],
+  [
+   6080,
+   "The Egg Chamber",
+   "David shows Oram the results of his work. Oram approaches an egg and a creature attaches to him.",
+   [
+    "David",
+    "Oram",
+    "eggs",
+    "experiment",
+    "chamber"
+   ]
+  ],
+  [
+   6088,
+   "What Happened to Shaw",
+   "Walter confronts David over Shaw. Daniels discovers what David has been doing and is attacked.",
+   [
+    "Walter",
+    "David",
+    "Shaw",
+    "Daniels",
+    "workroom"
+   ]
+  ],
+  [
+   6096,
+   "Extraction",
+   "Tennessee brings the rescue craft down while the surviving crew flee. A creature climbs aboard as they lift off.",
+   [
+    "Tennessee",
+    "Daniels",
+    "rescue craft",
+    "creature",
     "city"
    ]
   ],
   [
-   6085,
-   "David's experiments",
-   "The rescuer is revealed as David, who has experimented with organisms on the planet. Walter challenges David's motives, and Oram falls victim to one of David's creations.",
+   6104,
+   "Back in Orbit",
+   "The survivors return to the Covenant and discover another creature aboard the ship.",
    [
-    "David",
-    "Walter",
-    "Oram",
-    "Shaw",
-    "eggs",
-    "experiments"
+    "Covenant",
+    "Daniels",
+    "Tennessee",
+    "creature",
+    "orbit"
    ]
   ],
   [
-   6122,
-   "The wrong android",
-   "The surviving crew escapes the planet and confronts an alien aboard the Covenant. As Daniels enters stasis, she realizes that David has replaced Walter and now controls the colonists' fate.",
+   6112,
+   "The Cargo Bay",
+   "Daniels and Tennessee lure the creature into a cargo area and eject it from the ship.",
+   [
+    "Daniels",
+    "Tennessee",
+    "cargo bay",
+    "creature",
+    "Covenant"
+   ]
+  ],
+  [
+   6120,
+   "The Wrong Synthetic",
+   "Daniels realizes who is putting her back into hypersleep. David conceals alien embryos among the ship's cargo.",
    [
     "Daniels",
     "David",
-    "Walter",
-    "Tennessee",
-    "Covenant",
-    "stasis"
+    "hypersleep",
+    "embryos",
+    "Covenant"
    ]
   ],
   [
@@ -461,1036 +1204,871 @@
   {
    "id": "ripley",
    "name": "Ellen Ripley",
-   "role": "Warrant officer",
+   "role": "Nostromo officer",
+   "from": 1008,
+   "dead": 3110,
+   "main": true,
    "facts": [
     [
-     1025,
-     "Serves aboard the Nostromo."
+     1040,
+     "She applies the quarantine rule when Kane is brought back."
     ],
     [
-     1050,
-     "Objects to breaking quarantine."
+     1080,
+     "She discovers the company's order."
     ],
     [
-     1100,
-     "Uncovers the company's secret orders."
+     1115,
+     "She survives the destruction of the Nostromo and the attack aboard the shuttle."
     ],
     [
-     1116,
-     "Escapes with Jones."
+     2048,
+     "She gains Newt's trust."
     ],
     [
-     2025,
-     "Returns to LV-426 with the marines."
+     2128,
+     "She expels the queen through the airlock."
     ],
     [
-     2137,
-     "Rescues Newt and defeats the queen."
-    ],
-    [
-     3090,
-     "Discovers that she carries a queen embryo."
-    ],
-    [
-     3114,
-     "Sacrifices herself to deny the company its specimen."
+     3110,
+     "She refuses the company's offer and falls into the furnace."
     ]
    ],
-   "main": true,
-   "dead": 3114,
-   "from": 1025
+   "rename": []
   },
   {
    "id": "dallas",
-   "name": "Dallas",
+   "name": "Arthur Dallas",
    "role": "Nostromo captain",
+   "from": 1008,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     1025,
-     "Commands the Nostromo."
+     1024,
+     "He enters the derelict with Kane and Lambert."
     ],
     [
-     1025,
-     "Investigates the derelict."
-    ],
-    [
-     1080,
-     "Disappears during the search for the creature."
+     1072,
+     "He disappears after confronting the creature in the ducts."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 1025
+   "rename": []
   },
   {
    "id": "kane",
-   "name": "Kane",
-   "role": "Executive officer",
+   "name": "Gilbert Kane",
+   "role": "Nostromo crew member",
+   "from": 1008,
+   "dead": 1056,
+   "main": false,
    "facts": [
     [
-     1025,
-     "Explores the derelict."
+     1032,
+     "A creature attaches itself to him after he approaches an egg."
     ],
     [
-     1050,
-     "Returns with an attached organism."
-    ],
-    [
-     1050,
-     "Dies when a creature emerges from his body."
+     1056,
+     "He dies when a creature erupts from his chest."
     ]
    ],
-   "main": false,
-   "dead": 1050,
-   "from": 1025
+   "rename": []
   },
   {
    "id": "lambert",
-   "name": "Lambert",
-   "role": "Navigator",
+   "name": "Joan Lambert",
+   "role": "Nostromo navigator",
+   "from": 1008,
+   "dead": 1096,
+   "main": false,
    "facts": [
     [
-     1025,
-     "Accompanies Dallas and Kane."
+     1024,
+     "She enters the derelict with Dallas and Kane."
     ],
     [
-     1080,
-     "Remains aboard during the search."
-    ],
-    [
-     1116,
-     "Is killed before the evacuation."
+     1096,
+     "The creature kills her during preparations to evacuate."
     ]
    ],
-   "main": false,
-   "dead": 1116,
-   "from": 1025
+   "rename": []
   },
   {
    "id": "ash",
    "name": "Ash",
-   "role": "Science officer",
+   "role": "Nostromo science officer",
+   "from": 1008,
+   "dead": 1088,
+   "main": false,
    "facts": [
     [
-     1025,
-     "Serves as science officer."
+     1040,
+     "He overrides Ripley's quarantine decision."
     ],
     [
-     1050,
-     "Allows Kane aboard despite quarantine."
-    ],
-    [
-     1100,
-     "Is revealed as an artificial person with secret instructions."
+     1088,
+     "The crew learns he is an android following company orders."
     ]
    ],
-   "main": true,
-   "dead": 1100,
-   "from": 1025
+   "rename": []
   },
   {
    "id": "parker",
-   "name": "Parker",
-   "role": "Chief engineer",
+   "name": "Dennis Parker",
+   "role": "Nostromo engineer",
+   "from": 1008,
+   "dead": 1096,
+   "main": false,
    "facts": [
     [
-     1025,
-     "Works in engineering."
+     1088,
+     "He helps stop Ash."
     ],
     [
-     1100,
-     "Helps overpower Ash."
-    ],
-    [
-     1116,
-     "Is killed while preparing to abandon ship."
+     1096,
+     "The creature kills him while he is preparing supplies."
     ]
    ],
-   "main": false,
-   "dead": 1116,
-   "from": 1025
+   "rename": []
   },
   {
    "id": "brett",
-   "name": "Brett",
-   "role": "Engineering technician",
+   "name": "Samuel Brett",
+   "role": "Nostromo technician",
+   "from": 1008,
+   "dead": 1064,
+   "main": false,
    "facts": [
     [
-     1025,
-     "Works with Parker."
-    ],
-    [
-     1080,
-     "Searches for the ship's cat."
-    ],
-    [
-     1080,
-     "Is taken by the alien."
+     1064,
+     "The creature takes him while he is looking for Jones."
     ]
    ],
-   "main": false,
-   "dead": 1080,
-   "from": 1025
+   "rename": []
   },
   {
    "id": "jones",
    "name": "Jones",
-   "role": "Ship's cat",
+   "role": "Nostromo cat",
+   "from": 1064,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     1025,
-     "Lives aboard the Nostromo."
+     1064,
+     "Brett looks for him during the crew's search."
     ],
     [
-     1080,
-     "Is sought by Brett."
-    ],
-    [
-     1116,
-     "Escapes with Ripley."
-    ],
-    [
-     2025,
-     "Remains behind when Ripley joins the expedition."
+     1103,
+     "Ripley gets him aboard the shuttle."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 1025
+   "rename": []
   },
   {
    "id": "company",
    "name": "The Company",
-   "role": "Corporate employer",
+   "role": "Nostromo operator",
+   "from": 1016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     1025,
-     "Employs the Nostromo crew."
+     1080,
+     "Its order gives priority to recovering the creature."
     ],
     [
-     1100,
-     "Prioritizes recovering the organism."
+     2080,
+     "Burke's actions reveal how far he is willing to go to obtain a specimen."
     ],
     [
-     2090,
-     "Burke attempts to exploit the creatures for corporate gain."
-    ],
-    [
-     3114,
-     "Attempts to obtain the queen embryo from Ripley."
-    ],
-    [
-     5025,
-     "Funds an earlier expedition through Weyland."
+     3110,
+     "A company team arrives to take the embryo."
     ],
     [
      7090,
      "Conducted biological research aboard Renaissance."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 1025
+   "rename": []
   },
   {
    "id": "burke",
    "name": "Carter Burke",
    "role": "Company representative",
+   "from": 2008,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2025,
-     "Encourages Ripley to join the expedition."
+     2024,
+     "He asks Ripley to return to the colony."
     ],
     [
-     2090,
-     "Attempts to arrange infection of Ripley and Newt."
+     2080,
+     "Ripley finds evidence of his involvement in the colonists' investigation."
     ],
     [
-     2120,
-     "Is taken by an alien during the colony's fall."
+     2088,
+     "A creature intercepts him after he leaves the group."
     ]
    ],
-   "main": true,
-   "dead": 2120,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "newt",
    "name": "Newt",
    "role": "Colony survivor",
+   "from": 2048,
+   "dead": 3008,
+   "main": true,
    "facts": [
     [
-     2055,
-     "Is found hiding in Hadley's Hope."
+     2048,
+     "The marines find her hiding at the colony."
     ],
     [
-     2090,
-     "Develops trust in Ripley."
+     2112,
+     "Ripley brings her out of the nest."
     ],
     [
-     2120,
-     "Is taken to the nest."
-    ],
-    [
-     2137,
-     "Escapes with Ripley."
-    ],
-    [
-     3025,
-     "Is revealed to have died in the capsule crash."
+     3008,
+     "Ripley learns she did not survive the crash."
     ]
    ],
-   "main": true,
-   "dead": 3025,
-   "from": 2055
+   "rename": []
   },
   {
    "id": "hicks",
    "name": "Dwayne Hicks",
-   "role": "Colonial marine",
+   "role": "Colonial Marine",
+   "from": 2032,
+   "dead": 3008,
+   "main": true,
    "facts": [
     [
-     2025,
-     "Joins the expedition."
+     2064,
+     "He survives the ambush and retreat."
     ],
     [
-     2055,
-     "Assumes greater responsibility after the ambush."
+     2104,
+     "Ripley gets him to the dropship after he is injured."
     ],
     [
-     2090,
-     "Helps Ripley organize the defense."
-    ],
-    [
-     2137,
-     "Escapes in stasis."
-    ],
-    [
-     3025,
-     "Is revealed to have died in the crash."
+     3008,
+     "He dies in the escape vehicle crash."
     ]
    ],
-   "main": true,
-   "dead": 3025,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "bishop",
    "name": "Bishop",
-   "role": "Synthetic crew member",
+   "role": "Sulaco android",
+   "from": 2032,
+   "dead": null,
+   "main": true,
    "facts": [
     [
-     2025,
-     "Serves the expedition as an android."
+     2072,
+     "He offers to bring down the other dropship."
     ],
     [
-     2090,
-     "Works to arrange evacuation."
+     2128,
+     "The queen tears him apart."
     ],
     [
-     2137,
-     "Pilots the dropship and is severely damaged by the queen."
-    ],
-    [
-     3090,
-     "Provides Ripley with information from his recovered memory."
+     3040,
+     "Ripley reactivates what remains of him to check the ship's record."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "gorman",
    "name": "Lieutenant Gorman",
    "role": "Marine commander",
+   "from": 2040,
+   "dead": 2096,
+   "main": false,
    "facts": [
     [
-     2025,
-     "Commands the marine expedition."
+     2056,
+     "The ambush undermines his command of the rescue mission."
     ],
     [
-     2055,
-     "Struggles during the nest encounter."
-    ],
-    [
-     2120,
-     "Dies alongside Vasquez."
+     2096,
+     "He dies beside Vasquez in the vents."
     ]
    ],
-   "main": false,
-   "dead": 2120,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "vasquez",
-   "name": "Vasquez",
-   "role": "Colonial marine",
+   "name": "Jenette Vasquez",
+   "role": "Colonial Marine",
+   "from": 2032,
+   "dead": 2096,
+   "main": false,
    "facts": [
     [
-     2025,
-     "Serves with the marines."
+     2056,
+     "She takes part in the fight at the station."
     ],
     [
-     2055,
-     "Survives the initial nest encounter."
-    ],
-    [
-     2120,
-     "Dies alongside Gorman."
+     2096,
+     "She dies when she and Gorman detonate a grenade."
     ]
    ],
-   "main": false,
-   "dead": 2120,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "hudson",
-   "name": "Hudson",
-   "role": "Colonial marine",
+   "name": "William Hudson",
+   "role": "Colonial Marine",
+   "from": 2032,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2025,
-     "Joins the expedition."
+     2064,
+     "He gets out of the station with the survivors."
     ],
     [
-     2090,
-     "Assists the survivors with their defense."
-    ],
-    [
-     2120,
-     "Is taken during the final attack."
+     2088,
+     "The creatures drag him away during the breach."
     ]
    ],
-   "main": false,
-   "dead": 2120,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "apone",
    "name": "Sergeant Apone",
-   "role": "Marine squad leader",
+   "role": "Marine sergeant",
+   "from": 2032,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2025,
-     "Leads the squad under Gorman."
-    ],
-    [
-     2055,
-     "Is taken during the encounter in the nest."
-    ],
-    [
-     2055,
-     "His loss leaves the surviving marines without their sergeant."
+     2056,
+     "He is taken during the ambush beneath the station."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "queen",
-   "name": "Alien Queen",
-   "role": "Egg-laying creature",
+   "name": "Alien queen",
+   "role": "Creature in the nest",
+   "from": 2112,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2120,
-     "Guards a nest containing Newt."
+     2112,
+     "Ripley finds her laying eggs."
     ],
     [
-     2137,
-     "Reaches the Sulaco aboard the dropship."
-    ],
-    [
-     2137,
-     "Is expelled into space by Ripley."
+     2128,
+     "Ripley expels her through the airlock."
     ]
    ],
-   "main": true,
-   "dead": 2137,
-   "from": 2120
+   "rename": []
   },
   {
    "id": "clemens",
    "name": "Jonathan Clemens",
-   "role": "Prison doctor",
+   "role": "Prison physician",
+   "from": 3008,
+   "dead": 3048,
+   "main": false,
    "facts": [
     [
-     3025,
-     "Treats Ripley after the crash."
+     3008,
+     "He treats Ripley after the crash."
     ],
     [
-     3025,
-     "Helps investigate Newt's death."
-    ],
-    [
-     3060,
-     "Is killed by the creature."
+     3048,
+     "The creature kills him in the infirmary."
     ]
    ],
-   "main": false,
-   "dead": 3060,
-   "from": 3025
+   "rename": []
   },
   {
    "id": "dillon",
-   "name": "Dillon",
-   "role": "Prison religious leader",
+   "name": "Leonard Dillon",
+   "role": "Prisoner and leader",
+   "from": 3024,
+   "dead": 3103,
+   "main": true,
    "facts": [
     [
-     3025,
-     "Leads the prisoners' religious community."
+     3024,
+     "He leads the funeral service."
     ],
     [
-     3090,
-     "Helps organize the confrontation."
+     3080,
+     "He urges Ripley to help stop the creature first."
     ],
     [
-     3114,
-     "Remains behind to help destroy the alien."
+     3103,
+     "He dies while keeping the creature in the trap."
     ]
    ],
-   "main": true,
-   "dead": 3114,
-   "from": 3025
+   "rename": []
   },
   {
    "id": "andrews",
-   "name": "Superintendent Andrews",
-   "role": "Prison administrator",
+   "name": "Harold Andrews",
+   "role": "Prison superintendent",
+   "from": 3016,
+   "dead": 3056,
+   "main": false,
    "facts": [
     [
-     3025,
-     "Runs the prison facility."
+     3016,
+     "He intends to have Ripley removed from the facility."
     ],
     [
-     3025,
-     "Attempts to maintain order after Ripley's arrival."
-    ],
-    [
-     3060,
-     "Is killed by the alien."
+     3056,
+     "The creature takes him in front of the prisoners."
     ]
    ],
-   "main": false,
-   "dead": 3060,
-   "from": 3025
+   "rename": []
   },
   {
    "id": "morse",
-   "name": "Morse",
-   "role": "Prison inmate",
+   "name": "Robert Morse",
+   "role": "Prisoner",
+   "from": 3088,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     3025,
-     "Belongs to the prison community."
+     3103,
+     "He helps Ripley at the foundry."
     ],
     [
-     3090,
-     "Participates in the plan against the creature."
-    ],
-    [
-     3114,
-     "Survives and helps Ripley reach the furnace."
+     3115,
+     "The company team takes him away."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 3025
+   "rename": []
   },
   {
    "id": "bishop-ii",
-   "name": "Bishop II",
-   "role": "Company emissary",
+   "name": "Man resembling Bishop",
+   "role": "Company representative",
+   "from": 3110,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     3114,
-     "Arrives with a company recovery team."
-    ],
-    [
-     3114,
-     "Resembles the synthetic Bishop."
-    ],
-    [
-     3114,
-     "Fails to persuade Ripley to surrender."
+     3110,
+     "He offers to remove the embryo from Ripley."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 3114
+   "rename": []
   },
   {
    "id": "ripley8",
-   "name": "Ripley 8",
-   "role": "Laboratory clone",
+   "name": "Ripley",
+   "role": "Laboratory patient",
+   "from": 4007,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Is created from Ripley's genetic material."
+     4014,
+     "She is the eighth clone and the military has extracted a queen from her."
     ],
     [
-     4025,
-     "Has an alien queen removed from her body."
+     4049,
+     "She destroys the previous specimens."
     ],
     [
-     4085,
-     "Discovers other failed clones and the Newborn's attachment to her."
-    ],
-    [
-     4109,
-     "Escapes to Earth with Call and the surviving smugglers."
+     4098,
+     "She opens a breach in the Betty to expel the offspring."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 4025
+   "rename": []
   },
   {
    "id": "call",
    "name": "Annalee Call",
-   "role": "Smuggler crew member",
+   "role": "Freighter crew member",
+   "from": 4021,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Arrives aboard the Auriga with the Betty crew."
+     4028,
+     "She enters Ripley's room."
     ],
     [
-     4055,
-     "Works with Ripley to escape."
-    ],
-    [
-     4085,
-     "Is revealed to be an artificial person."
-    ],
-    [
-     4109,
-     "Reaches Earth with the survivors."
+     4077,
+     "The group learns she is synthetic when she survives a shooting and interfaces with the ship."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 4025
+   "rename": []
   },
   {
    "id": "wren",
    "name": "Dr. Wren",
    "role": "Military scientist",
+   "from": 4007,
+   "dead": 4091,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Works on the cloning project."
+     4070,
+     "He shoots Call during the escape."
     ],
     [
-     4055,
-     "Joins the survivors after containment fails."
-    ],
-    [
-     4109,
-     "Is killed when Purvis turns his infection against him."
+     4091,
+     "He dies when Purvis brings him within reach of the emerging creature."
     ]
    ],
-   "main": false,
-   "dead": 4109,
-   "from": 4025
+   "rename": []
   },
   {
    "id": "johner",
-   "name": "Johner",
-   "role": "Smuggler",
+   "name": "Ron Johner",
+   "role": "Freighter crew member",
+   "from": 4021,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Serves aboard the Betty."
-    ],
-    [
-     4055,
-     "Joins the escape attempt."
-    ],
-    [
-     4109,
-     "Survives and reaches Earth."
+     4105,
+     "He survives the escape aboard the Betty."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 4025
+   "rename": []
   },
   {
    "id": "vriess",
-   "name": "Vriess",
-   "role": "Smuggler technician",
+   "name": "John Vriess",
+   "role": "Freighter mechanic",
+   "from": 4021,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Works aboard the Betty."
-    ],
-    [
-     4055,
-     "Escapes the laboratory crisis with the group."
-    ],
-    [
-     4109,
-     "Survives the journey to Earth."
+     4063,
+     "He joins the group crossing the flooded passage."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 4025
+   "rename": []
   },
   {
    "id": "elgyn",
-   "name": "Elgyn",
-   "role": "Smuggler captain",
+   "name": "Frank Elgyn",
+   "role": "Freighter captain",
+   "from": 4021,
+   "dead": 4042,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Commands the Betty."
+     4021,
+     "He delivers the sleeping cargo to the Auriga."
     ],
     [
-     4025,
-     "Delivers captives to the Auriga."
-    ],
-    [
-     4055,
-     "Is killed during the alien outbreak."
+     4042,
+     "A creature kills him as the crew tries to escape."
     ]
    ],
-   "main": false,
-   "dead": 4055,
-   "from": 4025
+   "rename": []
   },
   {
    "id": "christie",
-   "name": "Christie",
-   "role": "Smuggler",
+   "name": "Gary Christie",
+   "role": "Freighter crew member",
+   "from": 4021,
+   "dead": 4070,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Serves with Elgyn."
-    ],
-    [
-     4055,
-     "Helps the group escape."
-    ],
-    [
-     4085,
-     "Dies while helping Vriess survive."
+     4070,
+     "He falls during the escape from the flooded section."
     ]
    ],
-   "main": false,
-   "dead": 4085,
-   "from": 4025
+   "rename": []
   },
   {
    "id": "purvis",
    "name": "Larry Purvis",
-   "role": "Abducted civilian",
+   "role": "Abducted passenger",
+   "from": 4042,
+   "dead": 4091,
+   "main": false,
    "facts": [
     [
-     4055,
-     "Is found alive after being used as a host."
+     4042,
+     "The group finds him after the creatures escape."
     ],
     [
-     4055,
-     "Joins the escape group."
-    ],
-    [
-     4109,
-     "Dies while attacking Wren."
+     4091,
+     "The creature growing inside him emerges."
     ]
    ],
-   "main": false,
-   "dead": 4109,
-   "from": 4055
+   "rename": []
   },
   {
    "id": "newborn",
-   "name": "Newborn",
-   "role": "Hybrid creature",
+   "name": "The Offspring",
+   "role": "Creature born aboard",
+   "from": 4084,
+   "dead": 4098,
+   "main": false,
    "facts": [
     [
-     4085,
-     "Emerges from the laboratory queen."
+     4084,
+     "It kills the queen after being born."
     ],
     [
-     4085,
-     "Kills the queen and recognizes Ripley 8 as a parent."
-    ],
-    [
-     4109,
-     "Is expelled from the Betty."
+     4098,
+     "Ripley forces it out of the Betty."
     ]
    ],
-   "main": true,
-   "dead": 4109,
-   "from": 4085
+   "rename": []
   },
   {
    "id": "shaw",
    "name": "Elizabeth Shaw",
    "role": "Archaeologist",
+   "from": 5008,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     5025,
-     "Interprets ancient evidence with Holloway."
+     5008,
+     "She finds another version of the star pattern."
     ],
     [
-     5085,
-     "Survives an abnormal pregnancy."
+     5080,
+     "She removes the organism growing inside her."
     ],
     [
-     5110,
-     "Discovers the threat posed by the Engineer."
+     5120,
+     "She leaves with David."
     ],
     [
-     5124,
-     "Leaves with David to seek answers."
-    ],
-    [
-     6085,
-     "Her fate is connected to David's experiments on the planet."
+     6088,
+     "Walter learns what David did to her."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 5025
+   "rename": []
   },
   {
    "id": "holloway",
    "name": "Charlie Holloway",
    "role": "Archaeologist",
+   "from": 5008,
+   "dead": 5064,
+   "main": false,
    "facts": [
     [
-     5025,
-     "Works with Shaw on the expedition."
+     5008,
+     "He works with Shaw."
     ],
     [
-     5055,
-     "Receives contaminated material from David without knowing it."
+     5048,
+     "David puts a sample into his drink."
     ],
     [
-     5085,
-     "Dies after developing severe symptoms."
+     5064,
+     "Vickers kills him at the ramp."
     ]
    ],
-   "main": false,
-   "dead": 5085,
-   "from": 5025
+   "rename": []
   },
   {
    "id": "david",
    "name": "David",
-   "role": "Synthetic expedition assistant",
+   "role": "Expedition synthetic",
+   "from": 5016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     5025,
-     "Serves aboard the Prometheus."
+     5048,
+     "He exposes Holloway to the sample."
     ],
     [
-     5055,
-     "Secretly investigates the installation's material."
+     5120,
+     "Shaw retrieves him for departure."
     ],
     [
-     5085,
-     "Experiments on Holloway."
+     6080,
+     "He leads Oram to an egg."
     ],
     [
-     5124,
-     "Departs with Shaw despite losing his body."
-    ],
-    [
-     6085,
-     "Has pursued biological experiments on the planet."
-    ],
-    [
-     6122,
-     "Replaces Walter and assumes control of the Covenant."
+     6120,
+     "He is aboard the Covenant with embryos."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 5025
+   "rename": []
   },
   {
    "id": "vickers",
    "name": "Meredith Vickers",
-   "role": "Corporate supervisor",
+   "role": "Expedition supervisor",
+   "from": 5016,
+   "dead": 5112,
+   "main": false,
    "facts": [
     [
-     5025,
-     "Supervises the expedition for Weyland."
+     5064,
+     "She refuses to allow Holloway aboard."
     ],
     [
-     5110,
-     "Is revealed as Weyland's daughter."
-    ],
-    [
-     5124,
-     "Dies during the Engineer ship's crash."
+     5112,
+     "She is crushed by the falling ship."
     ]
    ],
-   "main": false,
-   "dead": 5124,
-   "from": 5025
+   "rename": []
   },
   {
    "id": "weyland",
    "name": "Peter Weyland",
-   "role": "Corporate founder",
+   "role": "Expedition sponsor",
+   "from": 5016,
+   "dead": 5096,
+   "main": false,
    "facts": [
     [
-     5025,
-     "Funds the Prometheus expedition."
+     5016,
+     "A recording introduces him as the sponsor."
     ],
     [
-     5110,
-     "Is revealed to have traveled secretly aboard the ship."
+     5080,
+     "Shaw discovers that he is alive aboard the ship."
     ],
     [
-     5110,
-     "Is killed after seeking help from an Engineer."
+     5096,
+     "The Engineer kills him."
     ]
    ],
-   "main": true,
-   "dead": 5110,
-   "from": 5025
+   "rename": []
   },
   {
    "id": "janek",
    "name": "Janek",
    "role": "Prometheus captain",
+   "from": 5016,
+   "dead": 5112,
+   "main": false,
    "facts": [
     [
-     5025,
-     "Commands the Prometheus."
+     5024,
+     "He lands the Prometheus near the structure."
     ],
     [
-     5110,
-     "Accepts Shaw's warning about the Engineer ship."
-    ],
-    [
-     5124,
-     "Sacrifices himself and his vessel to stop it."
+     5112,
+     "He rams the departing spacecraft."
     ]
    ],
-   "main": false,
-   "dead": 5124,
-   "from": 5025
+   "rename": []
   },
   {
    "id": "engineers",
-   "name": "The Engineers",
-   "role": "Ancient civilization",
+   "name": "Engineers",
+   "role": "Possible human ancestors",
+   "from": 5016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     5055,
-     "Are associated with the installation and its remains."
+     5032,
+     "The team finds remains in the structure."
     ],
     [
-     5110,
-     "A surviving member attacks the expedition."
-    ],
-    [
-     5124,
-     "Their technology allows Shaw and David to depart."
-    ],
-    [
-     6085,
-     "David's account connects his activities to a devastated city."
+     5096,
+     "A living Engineer attacks the expedition."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 5055
+   "rename": []
   },
   {
    "id": "walter",
    "name": "Walter",
-   "role": "Synthetic crew member",
+   "role": "Colony ship synthetic",
+   "from": 6008,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     6025,
-     "Serves aboard the Covenant."
+     6056,
+     "He meets David in the city."
     ],
     [
-     6085,
-     "Challenges David over his treatment of living beings."
-    ],
-    [
-     6122,
-     "Is replaced by David; his ultimate fate is not established."
+     6088,
+     "He confronts David over Shaw."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 6025
+   "rename": []
   },
   {
    "id": "daniels",
    "name": "Daniels",
-   "role": "Terraforming specialist",
+   "role": "Colony ship officer",
+   "from": 6016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     6025,
-     "Loses her husband during the ship's emergency."
+     6024,
+     "She objects to changing course."
     ],
     [
-     6055,
-     "Joins the planetary expedition."
+     6112,
+     "She helps eject the creature."
     ],
     [
-     6122,
-     "Survives the alien encounter and discovers David's deception as she enters stasis."
+     6120,
+     "She discovers David has taken Walter's place."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 6025
+   "rename": []
   },
   {
    "id": "oram",
    "name": "Christopher Oram",
-   "role": "Covenant captain",
+   "role": "Colony ship officer",
+   "from": 6016,
+   "dead": 6088,
+   "main": false,
    "facts": [
     [
-     6025,
-     "Assumes command after the emergency."
+     6024,
+     "He orders the landing party to investigate."
     ],
     [
-     6025,
-     "Chooses to investigate the transmission."
-    ],
-    [
-     6085,
-     "Dies after encountering David's egg specimen."
+     6080,
+     "David leads him to the egg chamber."
     ]
    ],
-   "main": false,
-   "dead": 6085,
-   "from": 6025
+   "rename": []
   },
   {
    "id": "tennessee",
    "name": "Tennessee",
-   "role": "Covenant pilot",
+   "role": "Colony ship pilot",
+   "from": 6016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     6025,
-     "Works as a pilot aboard the Covenant."
+     6096,
+     "He flies down to retrieve the crew."
     ],
     [
-     6055,
-     "Coordinates with the landing party."
-    ],
-    [
-     6122,
-     "Helps Daniels survive the final confrontation."
+     6112,
+     "He helps Daniels eject the creature."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 6025
+   "rename": []
   },
   {
    "id": "rain",
@@ -1680,323 +2258,153 @@
  "links": [
   [
    "ripley",
-   "dallas",
-   1025
-  ],
-  [
-   "ripley",
-   "kane",
-   1025
-  ],
-  [
-   "ripley",
-   "lambert",
-   1025
-  ],
-  [
-   "ripley",
    "ash",
-   1025
-  ],
-  [
-   "ripley",
-   "parker",
-   1025
-  ],
-  [
-   "parker",
-   "brett",
-   1025
-  ],
-  [
-   "kane",
-   "dallas",
-   1025
-  ],
-  [
-   "kane",
-   "lambert",
-   1025
+   1040
   ],
   [
    "ripley",
    "company",
-   1025
-  ],
-  [
-   "ripley",
-   "jones",
-   1025
-  ],
-  [
-   "brett",
-   "jones",
    1080
   ],
   [
    "ash",
    "company",
-   1100
+   1088
   ],
   [
    "ripley",
-   "burke",
-   2025
+   "jones",
+   1103
   ],
   [
    "burke",
-   "company",
-   2025
+   "ripley",
+   2008
+  ],
+  [
+   "ripley",
+   "newt",
+   2048
   ],
   [
    "ripley",
    "hicks",
-   2025
+   2064
   ],
   [
    "ripley",
    "bishop",
-   2025
+   2072
   ],
   [
-   "hicks",
-   "gorman",
-   2025
-  ],
-  [
-   "hicks",
-   "vasquez",
-   2025
-  ],
-  [
-   "hicks",
-   "hudson",
-   2025
-  ],
-  [
-   "gorman",
-   "apone",
-   2025
-  ],
-  [
-   "ripley",
    "newt",
-   2055
-  ],
-  [
-   "hicks",
-   "newt",
-   2055
-  ],
-  [
-   "burke",
-   "newt",
-   2090
-  ],
-  [
-   "burke",
-   "bishop",
-   2090
-  ],
-  [
-   "ripley",
    "queen",
-   2120
-  ],
-  [
-   "queen",
-   "newt",
-   2120
-  ],
-  [
-   "gorman",
-   "vasquez",
-   2120
-  ],
-  [
-   "bishop",
-   "queen",
-   2137
+   2112
   ],
   [
    "ripley",
    "clemens",
-   3025
+   3008
   ],
   [
    "ripley",
    "dillon",
-   3025
-  ],
-  [
-   "ripley",
-   "andrews",
-   3025
-  ],
-  [
-   "dillon",
-   "morse",
-   3025
-  ],
-  [
-   "ripley",
-   "morse",
-   3090
+   3080
   ],
   [
    "ripley",
    "bishop-ii",
-   3114
-  ],
-  [
-   "bishop-ii",
-   "company",
-   3114
-  ],
-  [
-   "ripley8",
-   "ripley",
-   4025
+   3110
   ],
   [
    "ripley8",
    "wren",
-   4025
+   4007
   ],
   [
    "call",
    "elgyn",
-   4025
+   4021
   ],
   [
-   "johner",
-   "elgyn",
-   4025
-  ],
-  [
-   "vriess",
-   "elgyn",
-   4025
-  ],
-  [
-   "christie",
-   "elgyn",
-   4025
-  ],
-  [
-   "ripley8",
    "call",
-   4055
-  ],
-  [
    "ripley8",
-   "johner",
-   4055
+   4028
   ],
   [
    "ripley8",
    "purvis",
-   4055
-  ],
-  [
-   "christie",
-   "vriess",
-   4085
+   4042
   ],
   [
    "ripley8",
    "newborn",
-   4085
-  ],
-  [
-   "purvis",
-   "wren",
-   4109
+   4084
   ],
   [
    "shaw",
    "holloway",
-   5025
+   5008
+  ],
+  [
+   "david",
+   "weyland",
+   5016
   ],
   [
    "shaw",
-   "david",
-   5025
+   "engineers",
+   5032
   ],
   [
+   "david",
    "holloway",
-   "david",
-   5025
-  ],
-  [
-   "david",
-   "weyland",
-   5025
+   5048
   ],
   [
    "vickers",
-   "weyland",
-   5025
-  ],
-  [
-   "janek",
-   "vickers",
-   5025
+   "holloway",
+   5064
   ],
   [
    "shaw",
-   "company",
-   5025
-  ],
-  [
-   "shaw",
-   "engineers",
-   5055
-  ],
-  [
    "david",
-   "engineers",
-   5055
-  ],
-  [
-   "weyland",
-   "engineers",
-   5110
+   5072
   ],
   [
    "shaw",
    "janek",
-   5124
+   5104
+  ],
+  [
+   "walter",
+   "daniels",
+   6024
   ],
   [
    "daniels",
    "oram",
-   6025
+   6024
   ],
   [
-   "daniels",
    "walter",
-   6025
+   "david",
+   6056
+  ],
+  [
+   "oram",
+   "david",
+   6080
   ],
   [
    "daniels",
    "tennessee",
-   6025
-  ],
-  [
-   "oram",
-   "david",
-   6085
-  ],
-  [
-   "walter",
-   "david",
-   6085
+   6096
   ],
   [
    "daniels",
    "david",
-   6122
+   6120
   ],
   [
    "rain",
@@ -2047,26 +2455,232 @@
    "rain",
    "offspring",
    7118
-  ]
- ],
- "couples": [
+  ],
+  [
+   "ripley",
+   "dallas",
+   1025
+  ],
+  [
+   "ripley",
+   "kane",
+   1025
+  ],
+  [
+   "ripley",
+   "lambert",
+   1025
+  ],
+  [
+   "ripley",
+   "parker",
+   1025
+  ],
+  [
+   "parker",
+   "brett",
+   1025
+  ],
+  [
+   "kane",
+   "dallas",
+   1025
+  ],
+  [
+   "kane",
+   "lambert",
+   1025
+  ],
+  [
+   "brett",
+   "jones",
+   1080
+  ],
+  [
+   "burke",
+   "company",
+   2025
+  ],
+  [
+   "hicks",
+   "gorman",
+   2040
+  ],
+  [
+   "hicks",
+   "vasquez",
+   2032
+  ],
+  [
+   "hicks",
+   "hudson",
+   2032
+  ],
+  [
+   "gorman",
+   "apone",
+   2040
+  ],
+  [
+   "hicks",
+   "newt",
+   2055
+  ],
+  [
+   "burke",
+   "newt",
+   2090
+  ],
+  [
+   "burke",
+   "bishop",
+   2090
+  ],
+  [
+   "ripley",
+   "queen",
+   2120
+  ],
+  [
+   "gorman",
+   "vasquez",
+   2120
+  ],
+  [
+   "bishop",
+   "queen",
+   2137
+  ],
+  [
+   "ripley",
+   "andrews",
+   3025
+  ],
+  [
+   "dillon",
+   "morse",
+   3088
+  ],
+  [
+   "ripley",
+   "morse",
+   3090
+  ],
+  [
+   "bishop-ii",
+   "company",
+   3114
+  ],
+  [
+   "ripley8",
+   "ripley",
+   4025
+  ],
+  [
+   "johner",
+   "elgyn",
+   4025
+  ],
+  [
+   "vriess",
+   "elgyn",
+   4025
+  ],
+  [
+   "christie",
+   "elgyn",
+   4025
+  ],
+  [
+   "ripley8",
+   "johner",
+   4055
+  ],
+  [
+   "christie",
+   "vriess",
+   4085
+  ],
+  [
+   "purvis",
+   "wren",
+   4109
+  ],
+  [
+   "vickers",
+   "weyland",
+   5025
+  ],
+  [
+   "janek",
+   "vickers",
+   5025
+  ],
   [
    "shaw",
-   "holloway",
-   5025,
-   5085
-  ]
- ],
- "kids": [
+   "company",
+   5025
+  ],
+  [
+   "david",
+   "engineers",
+   5055
+  ],
   [
    "weyland",
-   "vickers",
+   "engineers",
    5110
-  ],
+  ]
+ ],
+ "couples": [],
+ "kids": [
   [
    "kay",
    "offspring",
    7118
+  ],
+  [
+   "weyland",
+   "vickers",
+   5110
   ]
- ]
+ ],
+ "notes": {
+  "status": "partial rebuild; timing review pending",
+  "coverage": {
+   "included_parts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "pending_parts": [
+    7
+   ],
+   "pending_character_ids": [
+    "rain",
+    "andy",
+    "tyler",
+    "kay",
+    "bjorn",
+    "navarro",
+    "rook",
+    "offspring"
+   ]
+  },
+  "integration": "This partial rebuild covers parts 1–6 and is not a full replacement for any series JSON. This package supersedes package 16 for these titles. Preserve existing later-part content and merge cards using their exact IDs. Pending cards have no placeholder visibility position.",
+  "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute. Parts retain all original film numbers so the remaining films can be appended without renumbering.",
+  "timing": "Provisional minutes. Reference-cut playback is required before spoiler-safe production use.",
+  "timing_review": "The theatrical story is the reference, including the theatrical cut of Alien 3. Minute assignments are estimates. The three added films also use estimated minute positions. For prequels, death markers refer to release-order reveals. The prequel summaries use the names spoken in those films.",
+  "sources": [
+   "https://catalog.afi.com/Film/53908-Alien",
+   "https://catalog.afi.com/Film/68347-ALIENS",
+   "https://catalog.afi.com/Catalog/moviedetails/59175",
+   "https://www.20thcenturystudios.com/movies/alien-resurrection",
+   "https://www.20thcenturystudios.com/movies/prometheus",
+   "https://www.20thcenturystudios.com/movies/alien-covenant"
+  ]
+ }
 }

@@ -1,6 +1,6 @@
 {
  "id": "hobbit",
- "title": "The Hobbit Trilogy",
+ "title": "The Hobbit",
  "type": "movie",
  "parts": [
   {
@@ -25,199 +25,386 @@
  },
  "steps": [
   {
-   "ch": 1015,
-   "title": "The lost kingdom",
-   "text": "An elderly Bilbo begins recording his adventure for Frodo. His account describes the prosperity of Erebor and its destruction at the arrival of Smaug.",
+   "ch": 1008,
+   "title": "Erebor Remembered",
+   "text": "An older Bilbo begins writing about Erebor and the wealth of its dwarf kings. His account shows Smaug attacking Dale and driving the dwarves from the Lonely Mountain.",
+   "kw": [
+    "Bilbo",
+    "Erebor",
+    "Thrór",
+    "Dale",
+    "Smaug"
+   ]
+  },
+  {
+   "ch": 1016,
+   "title": "A Visitor at Bag End",
+   "text": "Frodo asks Bilbo about his writing before going to meet Gandalf. Bilbo remembers the day Gandalf came to Bag End and proposed an adventure.",
    "kw": [
     "Bilbo",
     "Frodo",
-    "Erebor",
-    "Thrór",
-    "Thorin",
-    "Smaug",
-    "Dale"
+    "Gandalf",
+    "Bag End",
+    "Shire"
    ]
   },
   {
-   "ch": 1045,
-   "title": "An unexpected company",
-   "text": "Gandalf visits a younger Bilbo and arranges for Thorin's company to gather at Bag End. The dwarves explain their expedition and Bilbo eventually decides to join them.",
+   "ch": 1024,
+   "title": "Unexpected Guests",
+   "text": "Dwarves arrive at Bag End and make themselves at home. Bilbo tries to understand why Gandalf has brought them to his house.",
    "kw": [
     "Bilbo",
     "Gandalf",
-    "Thorin",
-    "Balin",
-    "Dwalin",
+    "dwarves",
     "Bag End",
-    "Contract"
+    "supper"
    ]
   },
   {
-   "ch": 1065,
-   "title": "The road east",
-   "text": "Thorin's history of conflict with Azog is recalled during the journey. The company encounters trolls and discovers a cache of ancient weapons after escaping them.",
+   "ch": 1032,
+   "title": "The Map and the Key",
+   "text": "Thorin and the company discuss the prospect of reclaiming Erebor. Gandalf produces a map and key and proposes that Bilbo go with them as their burglar.",
    "kw": [
-    "Azog",
     "Thorin",
-    "Trolls",
-    "Sting",
-    "Glamdring",
-    "Orcrist"
+    "Gandalf",
+    "Bilbo",
+    "map",
+    "key",
+    "Erebor"
    ]
   },
   {
-   "ch": 1090,
-   "title": "Rivendell",
-   "text": "Radagast warns Gandalf of unsettling developments in the forest. The company escapes pursuing orcs and reaches Rivendell, where Elrond interprets the writing on Thorin's map.",
+   "ch": 1040,
+   "title": "The Decision to Leave",
+   "text": "The dwarves sing of the homeland they lost. Bilbo listens after turning down the contract.",
+   "kw": [
+    "Bilbo",
+    "Thorin",
+    "contract",
+    "song",
+    "Shire"
+   ]
+  },
+  {
+   "ch": 1048,
+   "title": "The Road East",
+   "text": "Bilbo changes his mind and runs after Thorin's company, carrying the signed contract. The dwarves give him a pony for the journey.",
+   "kw": [
+    "Bilbo",
+    "dwarves",
+    "road",
+    "camp",
+    "ponies"
+   ]
+  },
+  {
+   "ch": 1056,
+   "title": "Azog and Oakenshield",
+   "text": "Balin tells Bilbo how Thorin stood against Azog in a battle for Moria. The story explains Thorin's makeshift shield and the loss of Thrór.",
+   "kw": [
+    "Balin",
+    "Bilbo",
+    "Thorin",
+    "Azog",
+    "Moria",
+    "Thrór"
+   ]
+  },
+  {
+   "ch": 1064,
+   "title": "The Missing Ponies",
+   "text": "Bilbo investigates when ponies go missing and finds three trolls. The dwarves come after him, and the trolls overpower members of the company.",
+   "kw": [
+    "Bilbo",
+    "Fíli",
+    "Kíli",
+    "trolls",
+    "ponies"
+   ]
+  },
+  {
+   "ch": 1072,
+   "title": "Until Sunrise",
+   "text": "Bilbo stalls the trolls until Gandalf exposes them to daylight. In their cave the company finds old weapons, and Gandalf gives Bilbo a small blade.",
+   "kw": [
+    "Bilbo",
+    "Gandalf",
+    "trolls",
+    "daylight",
+    "swords"
+   ]
+  },
+  {
+   "ch": 1080,
+   "title": "Radagast's Warning",
+   "text": "Radagast brings news of a dark presence at Dol Guldur. He draws pursuing wargs away while the company seeks shelter.",
    "kw": [
     "Radagast",
+    "Dol Guldur",
+    "Gandalf",
+    "wargs",
+    "pursuit"
+   ]
+  },
+  {
+   "ch": 1088,
+   "title": "Rivendell",
+   "text": "The passage brings the company to Rivendell. Elrond receives them and examines the blades found in the trolls' cave.",
+   "kw": [
     "Elrond",
     "Rivendell",
-    "Map",
-    "Orcs",
-    "Gandalf"
+    "Gandalf",
+    "Thorin",
+    "blades"
    ]
   },
   {
-   "ch": 1105,
-   "title": "The White Council",
-   "text": "Gandalf discusses the disturbing evidence with Galadriel, Elrond and Saruman. Thorin and the dwarves continue their expedition despite the council's reservations.",
+   "ch": 1096,
+   "title": "The Hidden Writing",
+   "text": "Elrond reads moon-letters on the map and explains when and where the hidden entrance can be found. Gandalf discusses the rising danger with Elrond, Galadriel and Saruman.",
    "kw": [
-    "Gandalf",
-    "Galadriel",
-    "Saruman",
     "Elrond",
-    "Dol Guldur",
-    "Necromancer"
+    "map",
+    "moon-letters",
+    "Galadriel",
+    "Saruman"
    ]
   },
   {
-   "ch": 1125,
-   "title": "Beneath the mountains",
-   "text": "The company takes shelter during a clash between stone giants and is captured by goblins. Bilbo becomes separated from the others and discovers a mysterious ring underground.",
+   "ch": 1104,
+   "title": "Leaving Rivendell",
+   "text": "Gandalf discusses Radagast's evidence in Rivendell. The dwarves set out without him, pressing on toward the mountains.",
    "kw": [
-    "Bilbo",
-    "Goblin King",
-    "Gollum",
-    "Ring",
-    "Misty Mountains",
-    "Thorin"
-   ]
-  },
-  {
-   "ch": 1145,
-   "title": "Riddles and escape",
-   "text": "Bilbo engages Gollum in a contest and discovers that the ring makes him invisible. Gandalf rescues the dwarves from the goblin kingdom, and Bilbo rejoins them after choosing to spare Gollum.",
-   "kw": [
-    "Bilbo",
-    "Gollum",
-    "Ring",
     "Gandalf",
-    "Goblin King",
-    "Thorin"
+    "Radagast",
+    "Rivendell",
+    "Thorin",
+    "mountains"
    ]
   },
   {
-   "ch": 1162,
-   "title": "Out of the frying pan",
-   "text": "Azog and his forces trap the company before Bilbo intervenes to defend Thorin. Eagles carry the travelers to safety, and Thorin finally acknowledges Bilbo's courage.",
+   "ch": 1112,
+   "title": "Stone Giants",
+   "text": "A storm catches the company on a mountain path, where stone giants hurl boulders at one another. The travellers barely survive and take shelter in a cave.",
    "kw": [
-    "Azog",
+    "Stone giants",
+    "storm",
     "Bilbo",
     "Thorin",
+    "cave"
+   ]
+  },
+  {
+   "ch": 1120,
+   "title": "Taken Underground",
+   "text": "A trap opens beneath the sleepers and goblins carry away the dwarves. Bilbo falls to a lower cavern and encounters Gollum's territory.",
+   "kw": [
+    "Goblins",
+    "cave",
+    "Bilbo",
+    "Gollum",
+    "dwarves"
+   ]
+  },
+  {
+   "ch": 1128,
+   "title": "The Goblin King",
+   "text": "The Goblin King questions Thorin and the company. Elsewhere, Bilbo picks up an object dropped in the darkness and faces the creature who calls the cavern home.",
+   "kw": [
+    "Goblin King",
+    "Thorin",
+    "Bilbo",
+    "Gollum",
+    "ring"
+   ]
+  },
+  {
+   "ch": 1136,
+   "title": "Riddles in the Dark",
+   "text": "Bilbo and Gollum trade riddles, with Bilbo's chance to escape depending on the contest. Bilbo discovers that the ring makes him invisible.",
+   "kw": [
+    "Bilbo",
+    "Gollum",
+    "riddles",
+    "ring",
+    "invisibility"
+   ]
+  },
+  {
+   "ch": 1144,
+   "title": "Out of Goblin-town",
+   "text": "Gandalf helps the dwarves escape the Goblin King and his followers. Bilbo spares Gollum and rejoins the company outside.",
+   "kw": [
+    "Gandalf",
+    "Goblin King",
+    "Bilbo",
+    "Gollum",
+    "escape"
+   ]
+  },
+  {
+   "ch": 1152,
+   "title": "The Trees on the Ridge",
+   "text": "Azog and his riders pursue the company to a wooded cliff. Thorin goes out to face him and Bilbo intervenes when Thorin is brought down.",
+   "kw": [
+    "Azog",
+    "Thorin",
+    "Bilbo",
+    "wargs",
+    "cliff"
+   ]
+  },
+  {
+   "ch": 1160,
+   "title": "A View of the Mountain",
+   "text": "Eagles carry the company to safety, and Thorin acknowledges what Bilbo did for him. The travellers see Erebor in the distance as something stirs beneath its gold.",
+   "kw": [
     "Eagles",
-    "Carrock",
+    "Thorin",
+    "Bilbo",
     "Erebor",
     "Smaug"
    ]
   },
   {
-   "ch": 2025,
-   "title": "The skin-changer",
-   "text": "Following a flashback to Thorin's meeting with Gandalf, the company escapes its pursuers and takes refuge with Beorn. The skin-changer provides help before they enter Mirkwood.",
+   "ch": 2008,
+   "title": "The Meeting at Bree",
+   "text": "A flashback shows Gandalf encouraging Thorin to reclaim Erebor. Back on the road, the company looks for somewhere to evade its pursuers.",
    "kw": [
+    "Bree",
     "Thorin",
     "Gandalf",
+    "Erebor",
+    "pursuit"
+   ]
+  },
+  {
+   "ch": 2016,
+   "title": "Beorn's House",
+   "text": "The company takes refuge in a house near the forest. Beorn talks to them of Azog and helps them reach the edge of Mirkwood.",
+   "kw": [
     "Beorn",
+    "Thorin",
     "Azog",
     "Mirkwood",
-    "Bree"
+    "refuge"
    ]
   },
   {
-   "ch": 2045,
-   "title": "Spiders and woodland elves",
-   "text": "Gandalf leaves the company to investigate another matter, and the dwarves become trapped by giant spiders. Bilbo uses the ring to help free them before the company is captured by woodland elves.",
+   "ch": 2024,
+   "title": "The Forest Path",
+   "text": "Gandalf leaves the company at Mirkwood with instructions to stay on the path. Inside, the dwarves lose their bearings and Bilbo climbs above the canopy.",
+   "kw": [
+    "Gandalf",
+    "Mirkwood",
+    "Bilbo",
+    "dwarves",
+    "path"
+   ]
+  },
+  {
+   "ch": 2032,
+   "title": "The Spiders",
+   "text": "Spiders capture the dwarves. Bilbo fights to free them, and his reaction when he drops the ring unsettles him.",
    "kw": [
     "Bilbo",
-    "Ring",
-    "Spiders",
-    "Legolas",
-    "Tauriel",
-    "Mirkwood"
+    "spiders",
+    "ring",
+    "Mirkwood",
+    "dwarves"
    ]
   },
   {
-   "ch": 2060,
+   "ch": 2040,
    "title": "The Woodland Realm",
-   "text": "Thranduil attempts to negotiate with Thorin, who refuses his terms. Tauriel grows curious about Kíli, while Bilbo plans an escape from the imprisoned company's predicament.",
+   "text": "Legolas and Tauriel intervene in the forest and bring the dwarves to Thranduil's halls. Thorin refuses the king's offer to secure their release in exchange for a share of Erebor's wealth.",
    "kw": [
+    "Legolas",
+    "Tauriel",
     "Thranduil",
     "Thorin",
-    "Kíli",
+    "prison"
+   ]
+  },
+  {
+   "ch": 2048,
+   "title": "The Barrel Plan",
+   "text": "Tauriel talks with Kíli while the dwarves are held in the cells. Bilbo finds a route through the cellars and gets the company into empty barrels.",
+   "kw": [
     "Tauriel",
+    "Kíli",
+    "Bilbo",
+    "barrels",
+    "cellars"
+   ]
+  },
+  {
+   "ch": 2056,
+   "title": "The River Escape",
+   "text": "The barrels carry the company into a fight between pursuing Orcs and woodland elves. Kíli opens the gate but is wounded by an arrow.",
+   "kw": [
+    "Barrels",
+    "Kíli",
+    "Bolg",
     "Legolas",
-    "Elvenking"
+    "Tauriel",
+    "river"
+   ]
+  },
+  {
+   "ch": 2064,
+   "title": "A Bargeman",
+   "text": "Gandalf's inquiries lead him and Radagast to emptied tombs. The dwarves meet Bard, who agrees to take them toward Lake-town.",
+   "kw": [
+    "Gandalf",
+    "Radagast",
+    "tombs",
+    "Bard",
+    "Lake-town"
+   ]
+  },
+  {
+   "ch": 2072,
+   "title": "Lake-town",
+   "text": "Bard hides the dwarves aboard his barge and helps them through the tollgate. The company's arrival creates new problems for him and his family.",
+   "kw": [
+    "Bard",
+    "barge",
+    "Lake-town",
+    "tollgate",
+    "family"
    ]
   },
   {
    "ch": 2080,
-   "title": "Escape by river",
-   "text": "Bilbo helps the dwarves escape through the waterways of the elven stronghold. Kíli is injured during the pursuit, and the travelers encounter Bard, who agrees to take them toward Lake-town.",
+   "title": "Bard's Warning",
+   "text": "Bard shelters the company and recalls the history of the dragon's attack. He tries to dissuade the dwarves from a quest that could endanger the town.",
    "kw": [
-    "Bilbo",
     "Bard",
-    "Kíli",
-    "Tauriel",
-    "Legolas",
-    "Barrels",
-    "Bolg"
+    "Smaug",
+    "Lake-town",
+    "Thorin",
+    "dragon"
    ]
   },
   {
-   "ch": 2105,
-   "title": "Lake-town",
-   "text": "Bard hides the dwarves despite the authorities' interest in their presence. Thorin promises the town a share of Erebor's wealth and obtains support to continue toward the mountain.",
+   "ch": 2088,
+   "title": "The Master's Decision",
+   "text": "The dwarves are caught trying to get weapons. Thorin makes his case for reclaiming the mountain, and the Master lets the company go with supplies.",
    "kw": [
-    "Bard",
+    "Thorin",
     "Master",
     "Alfrid",
-    "Thorin",
-    "Lake-town",
-    "Kíli"
+    "Bard",
+    "Lake-town"
    ]
   },
   {
-   "ch": 2120,
-   "title": "The hidden door",
-   "text": "The company reaches Erebor and discovers the entrance identified on Thorin's map. Meanwhile Gandalf investigates Dol Guldur and learns the true identity of the Necromancer.",
+   "ch": 2096,
+   "title": "Those Who Remain",
+   "text": "Thorin's party leaves for Erebor while several dwarves stay behind with the injured Kíli. Tauriel and Legolas follow the threat beyond the woodland border.",
    "kw": [
-    "Bilbo",
     "Thorin",
-    "Erebor",
-    "Durin's Day",
-    "Gandalf",
-    "Sauron"
-   ]
-  },
-  {
-   "ch": 2140,
-   "title": "Inside the mountain",
-   "text": "Bilbo encounters Smaug in the treasure chamber while searching for the Arkenstone. In Lake-town, Tauriel helps the injured Kíli as Legolas pursues the attacking orcs.",
-   "kw": [
-    "Bilbo",
-    "Smaug",
-    "Arkenstone",
     "Kíli",
     "Tauriel",
     "Legolas",
@@ -225,114 +412,292 @@
    ]
   },
   {
-   "ch": 2155,
-   "title": "The dragon awakens",
-   "text": "The dwarves try to stop Smaug inside Erebor, but their efforts fail. Smaug leaves the mountain to attack Lake-town, threatening the people who helped the expedition.",
+   "ch": 2104,
+   "title": "The Hidden Door",
+   "text": "The company searches the slopes for the secret entrance. The last light shows where the keyhole is, and Thorin opens the way into Erebor.",
    "kw": [
-    "Smaug",
     "Thorin",
     "Bilbo",
     "Erebor",
-    "Lake-town",
-    "Gold"
+    "key",
+    "hidden door"
    ]
   },
   {
-   "ch": 3018,
-   "title": "Fire over the lake",
-   "text": "Smaug attacks Lake-town and Bard manages to kill the dragon. Survivors flee the ruined settlement, and the death of Smaug leaves Erebor's treasure open to competing claims.",
+   "ch": 2112,
+   "title": "The Treasure Hall",
+   "text": "Thorin sends Bilbo into Erebor to look for the Arkenstone. Bilbo navigates the gold hoard and realizes that the dragon is close.",
+   "kw": [
+    "Bilbo",
+    "Thorin",
+    "Erebor",
+    "Arkenstone",
+    "treasure"
+   ]
+  },
+  {
+   "ch": 2120,
+   "title": "Bilbo and Smaug",
+   "text": "Smaug speaks to Bilbo inside the mountain and tries to learn who sent him. Bilbo studies the dragon as he tries to keep his purpose hidden.",
    "kw": [
     "Smaug",
+    "Bilbo",
+    "Arkenstone",
+    "treasure",
+    "Erebor"
+   ]
+  },
+  {
+   "ch": 2128,
+   "title": "The Power in Dol Guldur",
+   "text": "Gandalf confronts the shadow in Dol Guldur and learns the power behind it. In Lake-town, pursuers threaten those who stayed behind.",
+   "kw": [
+    "Gandalf",
+    "Dol Guldur",
+    "Necromancer",
+    "Lake-town",
+    "Orcs"
+   ]
+  },
+  {
+   "ch": 2136,
+   "title": "The Company Enters Erebor",
+   "text": "The dwarves go inside the mountain and face Smaug with Bilbo. In Lake-town, Tauriel helps the wounded Kíli while Legolas pursues Bolg.",
+   "kw": [
+    "Bilbo",
+    "Thorin",
+    "Smaug",
+    "Tauriel",
+    "Kíli",
+    "Bolg"
+   ]
+  },
+  {
+   "ch": 2144,
+   "title": "The Forges",
+   "text": "Thorin leads the company through the old forges in an attempt to defeat Smaug. The dwarves prepare a trap using the machinery and molten gold.",
+   "kw": [
+    "Thorin",
+    "Smaug",
+    "Erebor",
+    "forges",
+    "gold"
+   ]
+  },
+  {
+   "ch": 2152,
+   "title": "Fire over the Lake",
+   "text": "Smaug breaks free of the dwarves' trap. Convinced that Bilbo's party had help from Lake-town, he flies toward it.",
+   "kw": [
+    "Smaug",
+    "Bilbo",
+    "Thorin",
+    "Lake-town",
+    "gold"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "The Burning Town",
+   "text": "Smaug attacks Lake-town as its residents try to escape. Bard gets to a tower and, with Bain's help, fires the black arrow that kills the dragon.",
+   "kw": [
     "Bard",
     "Bain",
+    "Smaug",
     "Lake-town",
-    "Black Arrow",
-    "Survivors"
+    "black arrow"
    ]
   },
   {
-   "ch": 3035,
-   "title": "A gathering storm",
-   "text": "Thorin becomes increasingly consumed by his recovered treasure and searches for the Arkenstone. Elsewhere the White Council rescues Gandalf from Dol Guldur and confronts the shadow rising there.",
-   "kw": [
-    "Thorin",
-    "Arkenstone",
-    "Bilbo",
-    "Gandalf",
-    "Galadriel",
-    "Sauron",
-    "Dol Guldur"
-   ]
-  },
-  {
-   "ch": 3055,
-   "title": "Claims upon Erebor",
-   "text": "Bard leads survivors to Dale and seeks the aid promised by Thorin, while Thranduil arrives with an army. Bilbo secretly offers the Arkenstone to the other leaders to encourage a settlement.",
+   "ch": 3016,
+   "title": "Survivors on Shore",
+   "text": "The survivors gather on the shore and reckon with the town's destruction. Bard urges them to find shelter in Dale.",
    "kw": [
     "Bard",
-    "Thranduil",
-    "Thorin",
-    "Bilbo",
-    "Arkenstone",
+    "shore",
     "Dale",
-    "Erebor"
+    "refugees",
+    "Lake-town"
    ]
   },
   {
-   "ch": 3075,
-   "title": "The armies arrive",
-   "text": "Thorin's cousin Dáin arrives with reinforcements, and the confrontation over the treasure is interrupted by Azog's approaching army. The defenders must unite against the greater threat.",
+   "ch": 3024,
+   "title": "Gold and Ruin",
+   "text": "The Lake-town dwarves rejoin Thorin inside Erebor. Thorin demands that the company search for the Arkenstone, while the survivors begin settling in Dale.",
    "kw": [
-    "Dáin",
     "Thorin",
-    "Azog",
+    "Arkenstone",
+    "Erebor",
+    "Dale",
+    "dwarves"
+   ]
+  },
+  {
+   "ch": 3032,
+   "title": "Dol Guldur",
+   "text": "Galadriel arrives to rescue Gandalf, and Elrond and Saruman help confront the forces around him. Galadriel drives Sauron from Dol Guldur.",
+   "kw": [
+    "Galadriel",
+    "Gandalf",
+    "Elrond",
+    "Saruman",
+    "Sauron"
+   ]
+  },
+  {
+   "ch": 3040,
+   "title": "The Treasure and the Wall",
+   "text": "Thorin's obsession with the hoard shapes how he treats the others. The company fortifies the entrance as more people gather outside the mountain.",
+   "kw": [
+    "Thorin",
+    "Erebor",
+    "treasure",
+    "wall",
+    "company"
+   ]
+  },
+  {
+   "ch": 3048,
+   "title": "An Offer in Dale",
+   "text": "Thranduil brings supplies and soldiers to Dale and joins Bard in pressing a claim on Erebor. Bard asks Thorin to honor his pledge to Lake-town, and Thorin refuses.",
+   "kw": [
+    "Thranduil",
+    "Bard",
+    "Dale",
+    "Erebor",
+    "pledge"
+   ]
+  },
+  {
+   "ch": 3056,
+   "title": "Signs of War",
+   "text": "Gandalf reaches Dale and warns that the Orcs are a danger to everyone there. Legolas and Tauriel discover signs of an additional force moving from the north.",
+   "kw": [
+    "Gandalf",
+    "Dale",
+    "Legolas",
+    "Tauriel",
+    "Orcs"
+   ]
+  },
+  {
+   "ch": 3064,
+   "title": "Bilbo's Bargain",
+   "text": "Bilbo takes the Arkenstone to Bard and Thranduil to give them leverage in their talks with Thorin. He returns to Erebor despite the risk.",
+   "kw": [
+    "Bilbo",
+    "Arkenstone",
     "Bard",
     "Thranduil",
-    "Orcs",
     "Erebor"
    ]
   },
   {
-   "ch": 3090,
-   "title": "The king's decision",
-   "text": "Thorin breaks free from his obsession and leads his company into battle. He and several companions head toward Ravenhill in an effort to stop the enemy command.",
+   "ch": 3072,
+   "title": "At the Gate",
+   "text": "Bard shows Thorin the Arkenstone and asks him to negotiate. Thorin turns on Bilbo after learning who handed it over, and Dáin arrives with a dwarf army.",
    "kw": [
+    "Bard",
     "Thorin",
-    "Dwalin",
-    "Fíli",
-    "Kíli",
-    "Ravenhill",
-    "Azog",
-    "Battle"
+    "Bilbo",
+    "Arkenstone",
+    "Dáin"
    ]
   },
   {
-   "ch": 3125,
-   "title": "Loss on Ravenhill",
-   "text": "Fíli and Kíli die during the fighting, while Legolas defeats Bolg. Thorin kills Azog but is mortally wounded and reconciles with Bilbo before dying.",
+   "ch": 3080,
+   "title": "A Common Enemy",
+   "text": "Azog's forces emerge as the armies confront one another. The fighting spreads toward Dale, where Bard tries to protect the people who took refuge there.",
    "kw": [
-    "Fíli",
-    "Kíli",
+    "Azog",
+    "Dale",
+    "Bard",
+    "Dáin",
+    "battle"
+   ]
+  },
+  {
+   "ch": 3088,
+   "title": "Thorin's Decision",
+   "text": "Thorin turns away from the hoard's hold over him and leads his company out. Their charge helps the dwarves rally against the Orcs.",
+   "kw": [
     "Thorin",
+    "company",
+    "Dáin",
+    "Erebor",
+    "charge"
+   ]
+  },
+  {
+   "ch": 3096,
+   "title": "Ravenhill",
+   "text": "Thorin takes a small group to Ravenhill to reach Azog. Bilbo follows with a warning that Bolg's force is approaching.",
+   "kw": [
+    "Thorin",
+    "Bilbo",
     "Azog",
     "Bolg",
-    "Legolas",
-    "Bilbo",
-    "Tauriel"
+    "Ravenhill"
    ]
   },
   {
-   "ch": 3138,
-   "title": "Homeward",
-   "text": "The battle ends and the surviving companions bid farewell to Bilbo. He returns to the Shire to find his possessions being sold, and the story eventually reconnects with the elderly Bilbo's birthday.",
+   "ch": 3104,
+   "title": "Azog's Trap",
+   "text": "Azog captures and kills Fíli in sight of the others. The company breaks apart during the fighting on Ravenhill.",
+   "kw": [
+    "Azog",
+    "Fíli",
+    "Thorin",
+    "Kíli",
+    "Ravenhill"
+   ]
+  },
+  {
+   "ch": 3112,
+   "title": "Fighting on Ravenhill",
+   "text": "Bolg kills Kíli when Kíli tries to protect Tauriel, and Legolas kills Bolg. Thorin continues his fight with Azog as the battle turns.",
+   "kw": [
+    "Kíli",
+    "Tauriel",
+    "Bolg",
+    "Legolas",
+    "Thorin"
+   ]
+  },
+  {
+   "ch": 3120,
+   "title": "Thorin's Farewell",
+   "text": "Thorin kills Azog but is mortally wounded. Bilbo stays with Thorin, who makes peace with him before dying.",
+   "kw": [
+    "Thorin",
+    "Azog",
+    "Bilbo",
+    "Ravenhill",
+    "parting"
+   ]
+  },
+  {
+   "ch": 3128,
+   "title": "Farewell to the Company",
+   "text": "The fighting ends, and Bilbo says goodbye to the dwarves. He and Gandalf set out for the Shire.",
    "kw": [
     "Bilbo",
     "Gandalf",
+    "dwarves",
+    "Erebor",
+    "journey"
+   ]
+  },
+  {
+   "ch": 3136,
+   "title": "Home Again",
+   "text": "Bilbo reaches Bag End to find his possessions being sold. He reclaims his home, and the story returns to Bilbo in his old age.",
+   "kw": [
+    "Bilbo",
     "Bag End",
+    "auction",
     "Shire",
-    "Thranduil",
-    "Tauriel",
-    "Legolas"
+    "Gandalf"
    ]
   }
  ],
@@ -340,42 +705,38 @@
   {
    "id": "bilbo",
    "n": "Bilbo Baggins",
-   "r": "Hobbit burglar",
+   "r": "Hobbit of Bag End",
    "a": 0,
    "x": 374,
    "y": 506,
    "f": [
     [
      0,
-     "Begins recording his adventure for Frodo."
+     "As an older hobbit, he writes down the story of Erebor and the dragon."
     ],
     [
-     1,
-     "Joins Thorin's expedition as its burglar."
+     5,
+     "He joins Thorin's company on the road."
     ],
     [
-     2,
-     "Acquires an elven blade."
+     16,
+     "He discovers the ring can make him invisible."
     ],
     [
-     6,
-     "Finds a ring with the power of invisibility and spares Gollum."
+     17,
+     "He spares Gollum and rejoins the company."
     ],
     [
-     7,
-     "Earns Thorin's respect by defending him."
+     34,
+     "He speaks with Smaug in the treasure hall."
     ],
     [
-     14,
-     "Enters the treasure chamber and encounters Smaug."
+     46,
+     "He gives Bard and Thranduil the Arkenstone to avert a battle."
     ],
     [
-     18,
-     "Offers the Arkenstone as a means of negotiation."
-    ],
-    [
-     22,
-     "Returns to Bag End after the battle."
+     55,
+     "He reaches Bag End during an auction of his possessions."
     ]
    ],
    "main": true
@@ -383,60 +744,44 @@
   {
    "id": "frodo",
    "n": "Frodo Baggins",
-   "r": "Bilbo's young relative",
-   "a": 0,
+   "r": "Hobbit at Bag End",
+   "a": 1,
    "x": -309,
    "y": 598,
    "f": [
     [
-     0,
-     "Helps Bilbo prepare for his birthday."
-    ],
-    [
-     0,
-     "Is Bilbo's younger relative."
-    ],
-    [
-     0,
-     "Is the intended reader of Bilbo's account."
+     1,
+     "He speaks with the older Bilbo about his writing and goes to meet Gandalf."
     ]
    ]
   },
   {
    "id": "gandalf",
-   "n": "Gandalf the Grey",
+   "n": "Gandalf",
    "r": "Wizard",
    "a": 1,
    "x": 504,
    "y": 240,
    "f": [
     [
-     1,
-     "Arranges Bilbo's involvement in Thorin's quest."
+     3,
+     "He proposes that Bilbo join Thorin's company."
     ],
     [
-     2,
-     "Helps rescue the company from trolls."
+     8,
+     "He gives Bilbo a blade from the trolls' cave."
     ],
     [
-     4,
-     "Investigates a possible return of evil with the White Council."
+     11,
+     "He discusses the danger with the council at Rivendell."
     ],
     [
-     6,
-     "Rescues the company from the goblins."
+     35,
+     "He confronts the shadow at Dol Guldur."
     ],
     [
-     13,
-     "Discovers Sauron at Dol Guldur and is imprisoned."
-    ],
-    [
-     17,
-     "Is rescued by the White Council."
-    ],
-    [
-     22,
-     "Travels back toward the Shire with Bilbo."
+     42,
+     "Galadriel and the others help rescue him."
     ]
    ],
    "main": true
@@ -444,485 +789,361 @@
   {
    "id": "thorin",
    "n": "Thorin Oakenshield",
-   "r": "Exiled dwarf prince",
+   "r": "Dwarf heir",
    "a": 0,
    "x": 485,
    "y": 420,
    "f": [
     [
      0,
-     "Survives the destruction of his ancestral kingdom."
+     "He survives the dragon's attack on Erebor."
     ],
     [
-     1,
-     "Leads the expedition to reclaim Erebor."
+     6,
+     "Balin tells Bilbo how he fought Azog using an oak branch for a shield."
     ],
     [
-     2,
-     "Has a longstanding conflict with Azog."
+     32,
+     "He uses the key to open Erebor's hidden door."
     ],
     [
-     7,
-     "Recognizes Bilbo's loyalty."
+     47,
+     "He learns Bilbo handed over the Arkenstone."
     ],
     [
-     10,
-     "Refuses Thranduil's proposed agreement."
+     49,
+     "He leads the company out of Erebor to aid Dáin."
     ],
     [
-     17,
-     "Becomes consumed by the treasure and the search for the Arkenstone."
-    ],
-    [
-     20,
-     "Rejects his obsession and joins the battle."
-    ],
-    [
-     21,
-     "Dies after reconciling with Bilbo."
+     53,
+     "He makes peace with Bilbo before dying."
     ]
    ],
    "main": true,
-   "dead": 21
+   "dead": 53
   },
   {
    "id": "thror",
    "n": "Thrór",
-   "r": "King of Erebor",
+   "r": "King under the Mountain",
    "a": 0,
    "x": 1013,
    "y": 321,
    "f": [
     [
      0,
-     "Rules Erebor before Smaug's arrival."
+     "He once ruled the dwarves of Erebor."
     ],
     [
-     0,
-     "Is Thorin's grandfather."
-    ],
-    [
-     2,
-     "Is shown being killed by Azog during the conflict outside Moria."
+     6,
+     "Balin recounts how Azog killed him in the battle at Moria."
     ]
    ],
-   "dead": 2
+   "dead": 6
   },
   {
    "id": "thrain",
    "n": "Thráin",
    "r": "Thorin's father",
-   "a": 0,
+   "a": 6,
    "x": 1166,
    "y": 498,
    "f": [
     [
-     0,
-     "Is the son of Thrór and father of Thorin."
+     6,
+     "Balin says that Thorin's father disappeared during the battle at Moria."
     ],
     [
-     2,
-     "Disappears during the battle at Moria."
-    ],
-    [
-     8,
-     "His absence is discussed during Thorin's meeting with Gandalf."
+     20,
+     "Gandalf and Thorin discuss him during their meeting at Bree."
     ]
    ]
   },
   {
    "id": "smaug",
    "n": "Smaug",
-   "r": "Dragon of Erebor",
+   "r": "Dragon",
    "a": 0,
    "x": 162,
    "y": 810,
    "f": [
     [
      0,
-     "Destroys Dale and takes possession of Erebor."
+     "He drives the dwarves out of Erebor."
     ],
     [
-     0,
-     "Forces its dwarven inhabitants into exile."
+     34,
+     "He confronts Bilbo in the treasure hall."
     ],
     [
-     14,
-     "Discovers Bilbo among the treasure."
+     38,
+     "He breaks away from the forges and flies toward Lake-town."
     ],
     [
-     15,
-     "Leaves Erebor to attack Lake-town."
-    ],
-    [
-     16,
-     "Is killed by Bard."
+     39,
+     "Bard kills him with the black arrow."
     ]
    ],
    "main": true,
-   "dead": 16
+   "dead": 39
   },
   {
    "id": "balin",
    "n": "Balin",
-   "r": "Veteran dwarf adviser",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": 937,
    "y": -177,
    "f": [
     [
-     1,
-     "Joins Thorin's company and understands its history."
+     6,
+     "He recounts Thorin's fight with Azog at Moria."
     ],
     [
-     2,
-     "Recounts Thorin's fight against Azog."
+     33,
+     "He explains the Arkenstone's importance when Bilbo goes into the mountain."
     ],
     [
-     7,
-     "Witnesses Bilbo earn Thorin's trust."
-    ],
-    [
-     17,
-     "Expresses concern about Thorin's obsession with gold."
-    ],
-    [
-     21,
-     "Survives the fighting in Erebor."
+     43,
+     "He warns Bilbo about the hold the treasure has over Thorin."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "dwalin",
    "n": "Dwalin",
-   "r": "Dwarf warrior",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": 629,
    "y": 1131,
    "f": [
     [
-     1,
-     "Joins the company as a loyal warrior."
+     2,
+     "He is among the first dwarves to enter Bilbo's house."
     ],
     [
-     6,
-     "Fights his way out of the goblin kingdom."
-    ],
-    [
-     17,
-     "Witnesses Thorin's growing obsession."
-    ],
-    [
-     20,
-     "Challenges Thorin's behavior and accompanies him toward Ravenhill."
-    ],
-    [
-     21,
-     "Survives the fighting."
+     50,
+     "He goes with Thorin to Ravenhill."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "fili",
    "n": "Fíli",
-   "r": "Young dwarf warrior",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": 410,
    "y": -70,
    "f": [
     [
-     1,
-     "Joins the company with his brother Kíli."
+     7,
+     "He and Kíli send Bilbo to investigate the missing ponies."
     ],
     [
-     1,
-     "Is one of Thorin's nephews."
+     31,
+     "He stays in Lake-town with the wounded Kíli."
     ],
     [
-     12,
-     "Remains concerned about his injured brother."
-    ],
-    [
-     20,
-     "Accompanies Thorin toward Ravenhill."
-    ],
-    [
-     21,
-     "Is killed by Azog."
+     51,
+     "Azog kills him on Ravenhill."
     ]
    ],
-   "main": true,
-   "dead": 21
+   "dead": 51
   },
   {
    "id": "kili",
    "n": "Kíli",
-   "r": "Young dwarf archer",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": 69,
    "y": 566,
    "f": [
     [
-     1,
-     "Is Fíli's brother and Thorin's nephew."
+     7,
+     "He spots trouble near the camp with Fíli."
     ],
     [
-     10,
-     "Forms a bond with Tauriel during his captivity."
+     25,
+     "He talks with Tauriel while held in the elven cells."
     ],
     [
-     11,
-     "Is wounded during the company's escape."
+     26,
+     "He is wounded attempting to open the river gate."
     ],
     [
-     14,
-     "Receives treatment from Tauriel in Lake-town."
+     36,
+     "Tauriel helps him recover in Lake-town."
     ],
     [
-     21,
-     "Is killed by Bolg while defending Tauriel."
+     52,
+     "Bolg kills him when he tries to protect Tauriel."
     ]
    ],
-   "main": true,
-   "dead": 21
+   "dead": 52
   },
   {
    "id": "bofur",
    "n": "Bofur",
-   "r": "Dwarf expedition member",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": -92,
    "y": 762,
    "f": [
     [
-     1,
-     "Joins Thorin's company at Bag End."
-    ],
-    [
-     5,
-     "Speaks with Bilbo when the hobbit considers leaving."
-    ],
-    [
-     12,
-     "Remains in Lake-town with some of the company."
-    ],
-    [
      14,
-     "Helps obtain supplies for Kíli's treatment."
+     "He speaks to Bilbo when Bilbo considers leaving the company in the mountain cave."
+    ],
+    [
+     31,
+     "He misses the departure and stays in Lake-town."
     ]
    ]
   },
   {
    "id": "bombur",
    "n": "Bombur",
-   "r": "Dwarf expedition member",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": -196,
    "y": -28,
    "f": [
     [
-     1,
-     "Joins the expedition at Bag End."
-    ],
-    [
-     6,
-     "Escapes the goblin kingdom with the company."
-    ],
-    [
-     11,
-     "Participates in the escape from the woodland elves."
+     26,
+     "His barrel carries him through the running fight on the river."
     ]
    ]
   },
   {
    "id": "bifur",
    "n": "Bifur",
-   "r": "Dwarf expedition member",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": 1357,
    "y": 359,
    "f": [
     [
-     1,
-     "Is part of Thorin's company."
-    ],
-    [
-     6,
-     "Survives the escape from the goblin kingdom."
-    ],
-    [
-     20,
-     "Joins the fighting to defend Erebor."
+     2,
+     "He joins the gathering at Bag End."
     ]
    ]
   },
   {
    "id": "ori",
    "n": "Ori",
-   "r": "Dwarf expedition member",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": -118,
    "y": 974,
    "f": [
     [
-     1,
-     "Joins the company at Bag End."
-    ],
-    [
-     6,
-     "Escapes the goblin kingdom with the other dwarves."
-    ],
-    [
-     20,
-     "Participates in the defense of Erebor."
+     3,
+     "He volunteers to face the dragon along with the other dwarves at Bag End."
     ]
    ]
   },
   {
    "id": "nori",
    "n": "Nori",
-   "r": "Dwarf expedition member",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": 489,
    "y": -345,
    "f": [
     [
-     1,
-     "Joins Thorin's company."
-    ],
-    [
-     6,
-     "Survives the company's captivity beneath the mountains."
-    ],
-    [
-     20,
-     "Fights with the company in defense of Erebor."
+     15,
+     "He is among the dwarves brought before the Goblin King."
     ]
    ]
   },
   {
    "id": "dori",
    "n": "Dori",
-   "r": "Dwarf expedition member",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": 1098,
    "y": 994,
    "f": [
     [
-     1,
-     "Joins the gathering at Bag End."
-    ],
-    [
-     6,
-     "Escapes with the dwarves from the goblin kingdom."
-    ],
-    [
-     20,
-     "Participates in the defense of Erebor."
+     2,
+     "He joins the other dwarves for the gathering at Bag End."
     ]
    ]
   },
   {
    "id": "oin",
    "n": "Óin",
-   "r": "Dwarf expedition member",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": 643,
    "y": -177,
    "f": [
     [
-     1,
-     "Joins Thorin's expedition."
-    ],
-    [
-     12,
-     "Remains behind with the injured Kíli in Lake-town."
-    ],
-    [
-     14,
-     "Witnesses Tauriel's treatment of Kíli."
+     31,
+     "He remains in Lake-town with the injured Kíli."
     ]
    ]
   },
   {
    "id": "gloin",
    "n": "Glóin",
-   "r": "Dwarf expedition member",
-   "a": 1,
+   "r": "Dwarf companion",
+   "a": 2,
    "x": 850,
    "y": 962,
    "f": [
     [
-     1,
-     "Joins the company seeking to reclaim Erebor."
-    ],
-    [
-     10,
-     "Carries a portrait of his family while held by the woodland elves."
-    ],
-    [
-     20,
-     "Fights in the defense of Erebor."
+     24,
+     "Legolas examines a picture of his family after capturing him."
     ]
    ]
   },
   {
    "id": "azog",
    "n": "Azog",
-   "r": "Orc war leader",
-   "a": 2,
+   "r": "Orc leader",
+   "a": 6,
    "x": 190,
    "y": 376,
    "f": [
     [
-     2,
-     "Kills Thrór and loses a hand fighting Thorin."
+     6,
+     "Balin says he killed Thrór, and Thorin cut off his arm."
     ],
     [
-     7,
-     "Pursues Thorin's company and nearly kills him."
+     18,
+     "He confronts Thorin on the ridge."
     ],
     [
-     8,
-     "Receives orders connected to a gathering enemy force."
+     51,
+     "He kills Fíli on Ravenhill."
     ],
     [
-     19,
-     "Leads an army against Erebor."
-    ],
-    [
-     21,
-     "Kills Fíli and is killed by Thorin."
+     53,
+     "Thorin kills him after their fight on the ice."
     ]
    ],
    "main": true,
-   "dead": 21
+   "dead": 53
   },
   {
    "id": "radagast",
-   "n": "Radagast the Brown",
-   "r": "Woodland wizard",
-   "a": 3,
+   "n": "Radagast",
+   "r": "Wizard",
+   "a": 9,
    "x": -230,
    "y": 226,
    "f": [
     [
-     3,
-     "Discovers unnatural corruption affecting the forest."
+     9,
+     "He warns Gandalf after discovering a dark presence at Dol Guldur."
     ],
     [
-     3,
-     "Warns Gandalf and helps distract pursuing enemies."
+     27,
+     "He helps Gandalf investigate the opened tombs."
     ],
     [
-     4,
-     "His discoveries contribute to the White Council's discussions."
-    ],
-    [
-     17,
-     "Helps remove Gandalf from danger at Dol Guldur."
+     42,
+     "He helps get Gandalf out of Dol Guldur."
     ]
    ]
   },
@@ -930,143 +1151,112 @@
    "id": "elrond",
    "n": "Elrond",
    "r": "Lord of Rivendell",
-   "a": 3,
+   "a": 10,
    "x": 768,
    "y": 267,
    "f": [
     [
-     3,
-     "Welcomes the company and deciphers Thorin's map."
+     10,
+     "He receives the company and identifies the weapons they found."
     ],
     [
-     4,
-     "Participates in the White Council's discussion."
+     11,
+     "He reads the map's moon-letters."
     ],
     [
-     17,
-     "Helps confront the forces at Dol Guldur."
+     42,
+     "He fights the forces holding Gandalf at Dol Guldur."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "galadriel",
    "n": "Galadriel",
-   "r": "Elven lady",
-   "a": 4,
+   "r": "Elf at the council",
+   "a": 11,
    "x": 686,
    "y": 55,
    "f": [
     [
-     4,
-     "Discusses the threat with Gandalf at Rivendell."
+     11,
+     "She speaks with Gandalf at the council in Rivendell."
     ],
     [
-     4,
-     "Offers Gandalf support in his investigation."
-    ],
-    [
-     17,
-     "Rescues Gandalf and confronts Sauron's presence."
+     42,
+     "She rescues Gandalf and banishes the shadow at Dol Guldur."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "saruman",
-   "n": "Saruman the White",
+   "n": "Saruman",
    "r": "Wizard",
-   "a": 4,
+   "a": 11,
    "x": 634,
    "y": 823,
    "f": [
     [
-     4,
-     "Participates in the White Council at Rivendell."
+     11,
+     "He doubts Gandalf's interpretation of the threat at the council."
     ],
     [
-     4,
-     "Questions the evidence of a returning dark power."
-    ],
-    [
-     17,
-     "Helps confront the Nazgûl at Dol Guldur."
+     42,
+     "He fights beside Elrond at Dol Guldur."
     ]
    ]
   },
   {
    "id": "gollum",
    "n": "Gollum",
-   "r": "Underground dweller",
-   "a": 5,
+   "r": "Cavern dweller",
+   "a": 14,
    "x": -436,
    "y": 348,
    "f": [
     [
-     5,
-     "Encounters Bilbo beneath the Misty Mountains."
+     15,
+     "He meets Bilbo below Goblin-town and starts a riddle contest."
     ],
     [
-     6,
-     "Challenges Bilbo to a contest of riddles."
+     16,
+     "He searches for his missing ring while Bilbo is trying to get out."
     ],
     [
-     6,
-     "Discovers that his precious ring is missing and pursues Bilbo."
-    ],
-    [
-     6,
-     "Is spared when Bilbo escapes."
+     17,
+     "Bilbo has a chance to kill him but lets him live."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "goblin-king",
-   "n": "The Great Goblin",
-   "r": "Goblin ruler",
-   "a": 5,
+   "n": "The Goblin King",
+   "r": "Ruler of Goblin-town",
+   "a": 15,
    "x": 1179,
    "y": 147,
    "f": [
     [
-     5,
-     "Captures Thorin's company beneath the mountains."
+     15,
+     "He questions the captured dwarf company."
     ],
     [
-     6,
-     "Recognizes Thorin and his enemies."
-    ],
-    [
-     6,
-     "Is killed by Gandalf during the company's escape."
+     17,
+     "Gandalf kills him during the escape."
     ]
    ],
-   "dead": 6
+   "dead": 17
   },
   {
    "id": "beorn",
    "n": "Beorn",
-   "r": "Skin-changing guardian",
-   "a": 8,
+   "r": "Skin-changer",
+   "a": 21,
    "x": 184,
    "y": 1031,
    "f": [
     [
-     8,
-     "Provides shelter to Thorin's company."
-    ],
-    [
-     8,
-     "Can assume the form of a large bear and distrusts orcs."
-    ],
-    [
-     8,
-     "Helps the travelers reach Mirkwood."
-    ],
-    [
      21,
-     "Joins the battle against the orcs."
+     "He gives the company shelter and helps them reach Mirkwood."
     ]
    ]
   },
@@ -1080,89 +1270,59 @@
    "f": [
     [
      0,
-     "Appears during the account of the fall of Erebor."
+     "He is seen during Bilbo's account of Erebor's past."
     ],
     [
-     10,
-     "Imprisons Thorin and attempts to negotiate with him."
+     24,
+     "He offers Thorin a bargain in exchange for his freedom."
     ],
     [
-     11,
-     "His prisoners escape the Woodland Realm."
-    ],
-    [
-     18,
-     "Leads an army toward Erebor to claim jewels."
-    ],
-    [
-     21,
-     "Survives the battle and acknowledges Tauriel's grief."
+     44,
+     "He brings troops and supplies to Dale while pursuing his claim on Erebor."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "legolas",
    "n": "Legolas",
-   "r": "Woodland elf warrior",
-   "a": 9,
+   "r": "Woodland elf",
+   "a": 24,
    "x": 35,
    "y": 199,
    "f": [
     [
-     9,
-     "Helps capture the dwarves in Mirkwood."
+     24,
+     "He is among the elves who take the company captive."
     ],
     [
-     10,
-     "Is Thranduil's son and has a close association with Tauriel."
+     30,
+     "He and Tauriel are drawn beyond the woodland border."
     ],
     [
-     11,
-     "Pursues orcs following the company's escape."
-    ],
-    [
-     14,
-     "Fights orcs in Lake-town."
-    ],
-    [
-     21,
-     "Defeats Bolg on Ravenhill."
-    ],
-    [
-     22,
-     "Decides to leave his father's realm."
+     52,
+     "He kills Bolg on Ravenhill."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "tauriel",
    "n": "Tauriel",
    "r": "Woodland guard captain",
-   "a": 9,
+   "a": 24,
    "x": 302,
    "y": 121,
    "f": [
     [
-     9,
-     "Helps confront the spiders and capture the dwarves."
+     25,
+     "She speaks with Kíli while he is in prison."
     ],
     [
-     10,
-     "Develops a personal attachment to Kíli."
+     36,
+     "She treats Kíli after the Orc attack in Lake-town."
     ],
     [
-     11,
-     "Follows the conflict beyond the Woodland Realm."
-    ],
-    [
-     14,
-     "Treats Kíli's injury in Lake-town."
-    ],
-    [
-     21,
-     "Mourns Kíli after his death."
+     52,
+     "She is with Kíli when Bolg kills him."
     ]
    ],
    "main": true
@@ -1171,53 +1331,48 @@
    "id": "bolg",
    "n": "Bolg",
    "r": "Orc commander",
-   "a": 11,
+   "a": 26,
    "x": 944,
    "y": 749,
    "f": [
     [
-     11,
-     "Leads orcs pursuing the escaped company."
+     26,
+     "His force pursues the company as it escapes downriver."
     ],
     [
-     14,
-     "Confronts Legolas during the conflict in Lake-town."
+     36,
+     "Legolas pursues him during the fighting in Lake-town."
     ],
     [
-     21,
-     "Kills Kíli and is subsequently killed by Legolas."
+     52,
+     "Legolas kills him after his attack on Kíli and Tauriel."
     ]
    ],
-   "main": true,
-   "dead": 21
+   "dead": 52
   },
   {
    "id": "bard",
    "n": "Bard",
-   "r": "Lake-town boatman",
-   "a": 11,
+   "r": "Bargeman",
+   "a": 27,
    "x": 643,
    "y": 595,
    "f": [
     [
-     11,
-     "Agrees to carry the dwarves toward Lake-town."
+     27,
+     "He agrees to carry the dwarves toward Lake-town."
     ],
     [
-     12,
-     "Attempts to warn his people about the danger of Smaug."
+     29,
+     "He warns that waking Smaug could destroy the town."
     ],
     [
-     16,
-     "Kills Smaug with help from Bain."
+     39,
+     "With Bain's help, he kills Smaug."
     ],
     [
-     18,
-     "Leads the survivors to Dale and seeks Thorin's promised aid."
-    ],
-    [
-     21,
-     "Helps defend his people from the attacking army."
+     44,
+     "He asks Thorin to honor his pledge to Lake-town."
     ]
    ],
    "main": true
@@ -1226,25 +1381,17 @@
    "id": "bain",
    "n": "Bain",
    "r": "Bard's son",
-   "a": 12,
+   "a": 29,
    "x": -133,
    "y": 442,
    "f": [
     [
-     12,
-     "Lives with Bard and his sisters in Lake-town."
+     29,
+     "He is with Bard when Bard shelters the dwarves."
     ],
     [
-     14,
-     "Helps his family during the turmoil in town."
-    ],
-    [
-     16,
-     "Assists his father during the confrontation with Smaug."
-    ],
-    [
-     21,
-     "Survives the battle in Dale."
+     39,
+     "He helps Bard use the black arrow against Smaug."
     ]
    ]
   },
@@ -1252,120 +1399,99 @@
    "id": "sigrid",
    "n": "Sigrid",
    "r": "Bard's daughter",
-   "a": 12,
+   "a": 29,
    "x": 936,
    "y": 38,
    "f": [
     [
-     12,
-     "Lives in Lake-town with her father and siblings."
+     29,
+     "She is with Bard's family when the dwarves stay at his house."
     ],
     [
-     16,
-     "Escapes the destruction of the town."
-    ],
-    [
-     21,
-     "Survives the attack on Dale."
+     48,
+     "She helps look after family during the fighting in Dale."
     ]
    ]
   },
   {
    "id": "tilda",
    "n": "Tilda",
-   "r": "Bard's youngest daughter",
-   "a": 12,
+   "r": "Bard's daughter",
+   "a": 29,
    "x": 455,
    "y": 975,
    "f": [
     [
-     12,
-     "Is part of Bard's household in Lake-town."
-    ],
-    [
-     16,
-     "Escapes the destruction of Lake-town."
-    ],
-    [
-     21,
-     "Survives the fighting in Dale."
+     29,
+     "She is with Bard and her siblings when the company reaches his house."
     ]
    ]
   },
   {
    "id": "master",
    "n": "Master of Lake-town",
-   "r": "Town ruler",
-   "a": 12,
+   "r": "Lake-town ruler",
+   "a": 30,
    "x": 55,
    "y": -18,
    "f": [
     [
-     12,
-     "Rules Lake-town with assistance from Alfrid."
+     30,
+     "He provides for Thorin's expedition after Thorin promises a share of the treasure."
     ],
     [
-     12,
-     "Supports Thorin's expedition after hearing promises of wealth."
-    ],
-    [
-     16,
-     "Attempts to escape with treasure and dies during Smaug's attack."
+     39,
+     "Smaug falls on his boat during the attack."
     ]
    ],
-   "dead": 16
+   "dead": 39
   },
   {
    "id": "alfrid",
    "n": "Alfrid Lickspittle",
-   "r": "Master's assistant",
-   "a": 12,
+   "r": "Master's aide",
+   "a": 28,
    "x": 216,
    "y": -215,
    "f": [
     [
-     12,
-     "Serves the Master of Lake-town."
+     28,
+     "He monitors who comes into Lake-town."
     ],
     [
-     12,
-     "Helps monitor Bard's activities."
+     40,
+     "He survives the dragon attack."
     ],
     [
-     18,
-     "Survives the town's destruction and seeks protection among its survivors."
-    ],
-    [
-     21,
-     "Attempts to avoid fighting during the battle."
+     49,
+     "He dresses in women's clothes to get away from the fighting in Dale."
     ]
    ]
   },
   {
    "id": "necromancer",
    "n": "The Necromancer",
-   "r": "Mysterious dark presence",
-   "a": 4,
+   "r": "Dol Guldur presence",
+   "a": 9,
    "x": 884,
    "y": 544,
    "f": [
     [
-     4,
-     "Is associated with the troubling discoveries at Dol Guldur."
+     9,
+     "Radagast reports what he encountered at Dol Guldur."
     ],
     [
-     13,
-     "Reveals himself to Gandalf as Sauron."
+     35,
+     "Gandalf recognizes the shadow as Sauron."
     ],
     [
-     17,
-     "Is driven away during the White Council's confrontation."
+     42,
+     "Galadriel drives him out of Dol Guldur."
     ]
    ],
-   "main": true,
    "rs": [
     [
-     13,
+     35,
      "Sauron"
     ]
    ]
@@ -1374,56 +1500,26 @@
    "id": "dain",
    "n": "Dáin Ironfoot",
    "r": "Dwarf army leader",
-   "a": 19,
+   "a": 47,
    "x": 1200,
    "y": 739,
    "f": [
     [
-     19,
-     "Is Thorin's cousin and arrives with a dwarf army."
+     47,
+     "He arrives with an army from the Iron Hills to help Thorin."
     ],
     [
-     19,
-     "Joins the conflict against the attacking orcs."
-    ],
-    [
-     21,
-     "Survives the battle for Erebor."
+     49,
+     "He fights with the company when Thorin comes out of the mountain."
     ]
-   ],
-   "main": true
+   ]
   }
  ],
  "links": [
   [
    "bilbo",
    "frodo",
-   0
-  ],
-  [
-   "thorin",
-   "thror",
-   0
-  ],
-  [
-   "thorin",
-   "thrain",
-   0
-  ],
-  [
-   "thror",
-   "thrain",
-   0
-  ],
-  [
-   "thorin",
-   "smaug",
-   0
-  ],
-  [
-   "thorin",
-   "thranduil",
-   0
+   1
   ],
   [
    "bilbo",
@@ -1431,329 +1527,354 @@
    1
   ],
   [
+   "thorin",
    "bilbo",
-   "thorin",
-   1
-  ],
-  [
-   "gandalf",
-   "thorin",
-   1
+   3
   ],
   [
    "thorin",
    "balin",
-   1
+   3
   ],
   [
    "thorin",
    "dwalin",
-   1
-  ],
-  [
-   "thorin",
-   "fili",
-   1
-  ],
-  [
-   "thorin",
-   "kili",
-   1
+   3
   ],
   [
    "fili",
    "kili",
-   1
+   7
   ],
   [
-   "bilbo",
-   "bofur",
-   1
-  ],
-  [
-   "thorin",
-   "bofur",
-   1
-  ],
-  [
-   "thorin",
-   "bombur",
-   1
-  ],
-  [
-   "thorin",
-   "bifur",
-   1
-  ],
-  [
-   "thorin",
-   "ori",
-   1
-  ],
-  [
-   "thorin",
-   "nori",
-   1
-  ],
-  [
-   "thorin",
-   "dori",
-   1
-  ],
-  [
-   "thorin",
-   "oin",
-   1
-  ],
-  [
-   "thorin",
-   "gloin",
-   1
-  ],
-  [
-   "azog",
-   "thror",
-   2
-  ],
-  [
-   "azog",
-   "thorin",
-   2
+   "gandalf",
+   "radagast",
+   9
   ],
   [
    "radagast",
-   "gandalf",
-   3
-  ],
-  [
-   "elrond",
-   "gandalf",
-   3
+   "necromancer",
+   9
   ],
   [
    "elrond",
    "thorin",
-   3
-  ],
-  [
-   "galadriel",
-   "gandalf",
-   4
-  ],
-  [
-   "saruman",
-   "gandalf",
-   4
-  ],
-  [
-   "galadriel",
-   "elrond",
-   4
-  ],
-  [
-   "saruman",
-   "elrond",
-   4
-  ],
-  [
-   "saruman",
-   "galadriel",
-   4
+   11
   ],
   [
    "gandalf",
-   "necromancer",
-   4
+   "galadriel",
+   11
+  ],
+  [
+   "gandalf",
+   "saruman",
+   11
   ],
   [
    "bilbo",
    "gollum",
-   6
+   15
+  ],
+  [
+   "goblin-king",
+   "thorin",
+   15
   ],
   [
    "thorin",
-   "goblin-king",
-   6
-  ],
-  [
-   "gandalf",
-   "goblin-king",
-   6
-  ],
-  [
-   "bilbo",
    "azog",
-   7
+   6
+  ],
+  [
+   "thror",
+   "azog",
+   6
   ],
   [
    "beorn",
+   "thorin",
+   21
+  ],
+  [
+   "thranduil",
+   "thorin",
+   24
+  ],
+  [
+   "legolas",
+   "tauriel",
+   24
+  ],
+  [
+   "tauriel",
+   "kili",
+   25
+  ],
+  [
+   "bolg",
+   "kili",
+   26
+  ],
+  [
+   "bard",
+   "bilbo",
+   27
+  ],
+  [
+   "alfrid",
+   "master",
+   30
+  ],
+  [
+   "bilbo",
+   "smaug",
+   34
+  ],
+  [
    "gandalf",
-   8
-  ],
-  [
-   "beorn",
-   "thorin",
-   8
-  ],
-  [
-   "legolas",
-   "tauriel",
-   9
-  ],
-  [
-   "thranduil",
-   "legolas",
-   10
-  ],
-  [
-   "thranduil",
-   "tauriel",
-   10
-  ],
-  [
-   "kili",
-   "tauriel",
-   10
-  ],
-  [
-   "legolas",
-   "gloin",
-   10
-  ],
-  [
-   "bolg",
-   "kili",
-   11
-  ],
-  [
-   "bolg",
-   "legolas",
-   11
-  ],
-  [
-   "bard",
-   "thorin",
-   11
-  ],
-  [
-   "bard",
-   "bilbo",
-   11
-  ],
-  [
-   "bard",
-   "bain",
-   12
-  ],
-  [
-   "bard",
-   "sigrid",
-   12
-  ],
-  [
-   "bard",
-   "tilda",
-   12
-  ],
-  [
-   "bain",
-   "sigrid",
-   12
-  ],
-  [
-   "bain",
-   "tilda",
-   12
-  ],
-  [
-   "sigrid",
-   "tilda",
-   12
-  ],
-  [
-   "master",
-   "alfrid",
-   12
-  ],
-  [
-   "master",
-   "bard",
-   12
-  ],
-  [
-   "master",
-   "thorin",
-   12
-  ],
-  [
-   "alfrid",
-   "bard",
-   12
-  ],
-  [
-   "bilbo",
-   "smaug",
-   14
-  ],
-  [
-   "tauriel",
-   "oin",
-   14
+   "necromancer",
+   35
   ],
   [
    "bard",
    "smaug",
-   16
+   39
   ],
   [
    "galadriel",
    "necromancer",
-   17
-  ],
-  [
-   "elrond",
-   "necromancer",
-   17
-  ],
-  [
-   "saruman",
-   "necromancer",
-   17
-  ],
-  [
-   "radagast",
-   "necromancer",
-   17
+   42
   ],
   [
    "bard",
    "thranduil",
-   18
-  ],
-  [
-   "bilbo",
-   "thranduil",
-   18
+   44
   ],
   [
    "thorin",
    "dain",
-   19
-  ],
-  [
-   "dain",
-   "azog",
-   19
+   47
   ],
   [
    "azog",
    "fili",
-   21
+   51
+  ],
+  [
+   "legolas",
+   "bolg",
+   52
+  ],
+  [
+   "thorin",
+   "thror",
+   1
+  ],
+  [
+   "thorin",
+   "thrain",
+   6
+  ],
+  [
+   "thror",
+   "thrain",
+   6
+  ],
+  [
+   "thorin",
+   "smaug",
+   1
+  ],
+  [
+   "gandalf",
+   "thorin",
+   5
+  ],
+  [
+   "thorin",
+   "fili",
+   5
+  ],
+  [
+   "thorin",
+   "kili",
+   5
+  ],
+  [
+   "bilbo",
+   "bofur",
+   5
+  ],
+  [
+   "thorin",
+   "bofur",
+   5
+  ],
+  [
+   "thorin",
+   "bombur",
+   5
+  ],
+  [
+   "thorin",
+   "bifur",
+   5
+  ],
+  [
+   "thorin",
+   "ori",
+   5
+  ],
+  [
+   "thorin",
+   "nori",
+   5
+  ],
+  [
+   "thorin",
+   "dori",
+   5
+  ],
+  [
+   "thorin",
+   "oin",
+   5
+  ],
+  [
+   "thorin",
+   "gloin",
+   5
+  ],
+  [
+   "elrond",
+   "gandalf",
+   11
+  ],
+  [
+   "galadriel",
+   "elrond",
+   13
+  ],
+  [
+   "saruman",
+   "elrond",
+   13
+  ],
+  [
+   "saruman",
+   "galadriel",
+   13
+  ],
+  [
+   "gandalf",
+   "goblin-king",
+   18
+  ],
+  [
+   "bilbo",
+   "azog",
+   20
+  ],
+  [
+   "beorn",
+   "gandalf",
+   23
+  ],
+  [
+   "thranduil",
+   "legolas",
+   27
+  ],
+  [
+   "thranduil",
+   "tauriel",
+   27
+  ],
+  [
+   "legolas",
+   "gloin",
+   27
+  ],
+  [
+   "bard",
+   "thorin",
+   29
+  ],
+  [
+   "bard",
+   "bain",
+   33
+  ],
+  [
+   "bard",
+   "sigrid",
+   33
+  ],
+  [
+   "bard",
+   "tilda",
+   33
+  ],
+  [
+   "bain",
+   "sigrid",
+   33
+  ],
+  [
+   "bain",
+   "tilda",
+   33
+  ],
+  [
+   "sigrid",
+   "tilda",
+   33
+  ],
+  [
+   "master",
+   "bard",
+   33
+  ],
+  [
+   "master",
+   "thorin",
+   33
+  ],
+  [
+   "alfrid",
+   "bard",
+   33
+  ],
+  [
+   "tauriel",
+   "oin",
+   37
+  ],
+  [
+   "elrond",
+   "necromancer",
+   43
+  ],
+  [
+   "saruman",
+   "necromancer",
+   43
+  ],
+  [
+   "bilbo",
+   "thranduil",
+   45
+  ],
+  [
+   "dain",
+   "azog",
+   48
   ],
   [
    "bolg",
    "tauriel",
-   21
+   54
   ]
  ],
  "couples": [],
@@ -1761,32 +1882,32 @@
   [
    "thror",
    "thrain",
-   0
+   6
   ],
   [
    "thrain",
    "thorin",
-   0
-  ],
-  [
-   "thranduil",
-   "legolas",
-   10
+   6
   ],
   [
    "bard",
    "bain",
-   12
+   29
   ],
   [
    "bard",
    "sigrid",
-   12
+   29
   ],
   [
    "bard",
    "tilda",
-   12
+   29
+  ],
+  [
+   "thranduil",
+   "legolas",
+   36
   ]
  ]
 }

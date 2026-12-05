@@ -43,416 +43,1164 @@
  ],
  "theme": {
   "colors": [
-   "#101622",
-   "#D6B65C",
-   "#41668E",
-   "#A53C40"
+   "#202337",
+   "#505f73",
+   "#ad7b53",
+   "#e5d09c"
   ],
-  "motif": "lightsaber"
- },
- "notes": {
-  "scope": "Nine numbered live-action films only; no anthology films, television, novels or deleted scenes.",
-  "ordering": "Release order IV, V, VI, I, II, III, VII, VIII, IX. The part index, not the episode numeral, is used for position = part index * 1000 + minute.",
-  "timing": "Approximate elapsed-minute checkpoints based on narrative order and theatrical-length versions, not measured timestamps. Use completed checkpoints and preferably film completion for guaranteed protection; alternate cuts may differ.",
-  "identity": "Anakin and Vader share one card. Death denotes first known death in release order, not chronological time; prequel appearances and later returns do not reset it. Some historical relationships are first disclosed after their end.",
-  "sources": [
-   "https://www.starwars.com/films/",
-   "https://www.starwars.com/news/from-a-certain-point-of-view-what-is-the-best-star-wars-viewing-order",
-   "https://www.starwars.com/films/star-wars-episode-2-attack-of-the-clones-story-gallery",
-   "https://www.starwars.com/films/star-wars-episode-3-revenge-of-the-sith-story-gallery",
-   "https://www.starwars.com/films/star-wars-episode-ix-the-rise-of-skywalker",
-   "https://www.disneyplus.com/en-gb/explore/articles/star-wars-movies-in-order"
-  ]
+  "motif": "force"
  },
  "steps": [
   [
-   1015,
-   "The stolen plans",
-   "Imperial forces capture a rebel princess while two droids escape to Tatooine with a secret mission. They are taken by Jawas and sold to a farming household.",
+   1008,
+   "Boarding Action",
+   "Imperial troops board a Rebel ship. Two droids escape in a pod after Leia places something inside R2-D2.",
    [
     "Leia",
+    "Vader",
     "R2-D2",
     "C-3PO",
-    "Vader",
-    "Tatooine",
-    "Empire"
+    "escape pod"
    ]
   ],
   [
-   1045,
-   "A message from Leia",
-   "Luke discovers the droid's message and meets Ben Kenobi, who introduces him to the Force. After finding his home destroyed, Luke agrees to accompany Ben to Alderaan.",
+   1016,
+   "Across the Desert",
+   "Jawas capture the droids on Tatooine. They bring them to a farm where Luke lives with Owen and Beru.",
+   [
+    "Tatooine",
+    "Jawas",
+    "Luke",
+    "Owen",
+    "Beru"
+   ]
+  ],
+  [
+   1024,
+   "A Fragment of the Message",
+   "Luke sees part of a recording of Leia while cleaning R2-D2. The droid leaves the farm to look for someone named Obi-Wan Kenobi.",
+   [
+    "Luke",
+    "Leia",
+    "R2-D2",
+    "message",
+    "Tatooine"
+   ]
+  ],
+  [
+   1032,
+   "Ben Kenobi",
+   "Ben helps Luke after an attack in the desert. He explains something of the Jedi and gives Luke a lightsaber that belonged to his father.",
    [
     "Luke",
     "Ben",
-    "Force",
-    "Owen",
-    "Beru",
+    "lightsaber",
+    "Jedi",
+    "Sand People"
+   ]
+  ],
+  [
+   1040,
+   "The Decision to Leave",
+   "R2-D2 delivers Leia's request to Ben. Luke returns to find the farm destroyed and decides to go with him.",
+   [
+    "Luke",
+    "Ben",
+    "Leia",
+    "farm",
     "Alderaan"
    ]
   ],
   [
-   1065,
-   "Passage to Alderaan",
-   "Han Solo and Chewbacca agree to transport Luke and his companions. The Empire destroys Alderaan, and the Millennium Falcon is drawn into the Death Star.",
+   1048,
+   "Mos Eisley",
+   "Luke and Ben seek passage in a spaceport. Han Solo and Chewbacca agree to take them aboard the Millennium Falcon.",
    [
     "Han",
     "Chewbacca",
-    "Falcon",
-    "Tarkin",
-    "Death Star",
-    "Alderaan"
-   ]
-  ],
-  [
-   1090,
-   "Escape from the Death Star",
-   "Luke and Han rescue Leia from captivity while Ben confronts Vader. Ben falls in the duel, and the others escape aboard the Falcon.",
-   [
-    "Leia",
     "Luke",
-    "Han",
-    "Vader",
-    "Ben",
+    "Kenobi",
     "Falcon"
    ]
   ],
   [
-   1121,
-   "The Battle of Yavin",
-   "The rebels analyze the plans and launch an attack on the Death Star. Han returns to assist Luke, who uses the Force to destroy the station before it can destroy the rebel base.",
+   1056,
+   "Alderaan",
+   "Tarkin destroys Alderaan while Leia watches. The Falcon reaches the region and is drawn toward the station.",
    [
-    "Yavin",
-    "Luke",
-    "Han",
-    "Rebellion",
+    "Tarkin",
+    "Leia",
+    "Alderaan",
     "Death Star",
-    "Force"
+    "Falcon"
    ]
   ],
   [
-   2025,
-   "The ice base",
-   "Luke survives an encounter on Hoth with Han's help. The Empire discovers the rebel base, forcing its defenders to evacuate.",
+   1064,
+   "Inside the Death Star",
+   "The group hides from an Imperial search and takes over a control room. Ben leaves to disable the tractor beam.",
    [
-    "Hoth",
-    "Luke",
-    "Han",
-    "Leia",
-    "Vader",
-    "Rebellion"
-   ]
-  ],
-  [
-   2050,
-   "Separate journeys",
-   "Luke travels to Dagobah and encounters an unusual inhabitant. Han and Leia flee Imperial pursuit aboard the Falcon while Vader receives instructions from the Emperor.",
-   [
-    "Dagobah",
-    "Yoda",
-    "Falcon",
-    "Emperor",
-    "Han",
-    "Leia"
-   ]
-  ],
-  [
-   2075,
-   "Lessons and pursuit",
-   "Yoda trains Luke, challenging his assumptions about the Force. Han and Leia grow closer while the Falcon's crew seeks refuge with Lando Calrissian.",
-   [
-    "Yoda",
-    "Luke",
-    "Han",
-    "Leia",
-    "Lando",
-    "Cloud City"
-   ]
-  ],
-  [
-   2095,
-   "Cloud City",
-   "Lando's arrangement with the Empire leaves Han and his companions captive. Han is frozen in carbonite and handed over to the bounty hunter Boba Fett.",
-   [
-    "Lando",
-    "Boba Fett",
-    "Han",
-    "Leia",
-    "Vader",
-    "Carbonite"
-   ]
-  ],
-  [
-   2124,
-   "The revelation",
-   "Luke confronts Vader, who claims to be his father. Luke escapes with Leia's help, and the survivors regroup while planning Han's rescue.",
-   [
-    "Luke",
-    "Vader",
-    "Leia",
-    "Father",
-    "Cloud City",
-    "Lando"
-   ]
-  ],
-  [
-   3035,
-   "Jabba's palace",
-   "Luke and his companions attempt to free Han from Jabba the Hutt. Their confrontation ends with Jabba's death and the group's escape from Tatooine.",
-   [
-    "Jabba",
-    "Han",
-    "Leia",
-    "Luke",
-    "Boba Fett",
-    "Tatooine"
-   ]
-  ],
-  [
-   3050,
-   "Return to Dagobah",
-   "Yoda confirms Luke's parentage before dying. Ben's spirit explains that Leia is Luke's sister, while the rebels prepare their attack on the new Death Star.",
-   [
-    "Yoda",
+    "Death Star",
+    "tractor beam",
     "Ben",
-    "Luke",
     "Leia",
-    "Rebellion",
+    "Falcon"
+   ]
+  ],
+  [
+   1072,
+   "The Detention Block",
+   "Luke and Han reach Leia's cell. The group escapes the guards through a chute into a compactor.",
+   [
+    "Luke",
+    "Han",
+    "Leia",
+    "cell",
+    "compactor"
+   ]
+  ],
+  [
+   1080,
+   "Escape Routes",
+   "The droids help the group survive the compactor. Ben disables the tractor beam as the others try to reach the hangar.",
+   [
+    "droids",
+    "compactor",
+    "tractor beam",
+    "hangar",
+    "Kenobi"
+   ]
+  ],
+  [
+   1088,
+   "The Duel",
+   "Vader confronts Ben on the station. Luke sees Ben fall before the group escapes aboard the Falcon.",
+   [
+    "Vader",
+    "Kenobi",
+    "Luke",
+    "Falcon",
     "Death Star"
    ]
   ],
   [
-   3080,
-   "The forest moon",
-   "The rebel team reaches Endor and gains the cooperation of its Ewok inhabitants. Luke reveals his relationship with Leia and surrenders to Vader.",
+   1096,
+   "At the Rebel Base",
+   "Leia brings the plans to the Rebels. The briefing identifies a vulnerable exhaust port on the Death Star.",
    [
-    "Endor",
-    "Ewoks",
+    "Leia",
+    "Rebels",
+    "Yavin",
+    "plans",
+    "exhaust port"
+   ]
+  ],
+  [
+   1104,
+   "The Trench",
+   "Rebel fighters attack the station as it approaches firing range. Several pilots fall during attempts to reach the exhaust port.",
+   [
+    "Luke",
+    "Rebels",
+    "Death Star",
+    "Vader",
+    "trench"
+   ]
+  ],
+  [
+   1112,
+   "The Final Run",
+   "Han returns as Vader closes in on Luke. Luke fires into the exhaust port and destroys the station.",
+   [
+    "Luke",
+    "Han",
+    "Vader",
+    "Force",
+    "Death Star"
+   ]
+  ],
+  [
+   1120,
+   "The Ceremony",
+   "Luke and Han receive medals at the Rebel base. Chewbacca stands beside them during the ceremony.",
+   [
+    "Luke",
+    "Han",
+    "Leia",
+    "Chewbacca",
+    "medals"
+   ]
+  ],
+  [
+   2008,
+   "Lost on Hoth",
+   "Luke is attacked while on patrol and taken to a cave. Han leaves the base to look for him.",
+   [
+    "Luke",
+    "Han",
+    "Hoth",
+    "patrol",
+    "cave"
+   ]
+  ],
+  [
+   2016,
+   "Shelter in the Snow",
+   "Luke escapes and sees an image of Ben, who directs him to Dagobah. Han finds Luke and keeps him alive until rescue arrives.",
+   [
+    "Luke",
+    "Han",
+    "Ben",
+    "Dagobah",
+    "snow"
+   ]
+  ],
+  [
+   2024,
+   "The Probe",
+   "The Rebels discover an Imperial probe. The fleet approaches Hoth and the base prepares to evacuate.",
+   [
+    "Hoth",
+    "probe",
+    "Imperial fleet",
+    "Rebels",
+    "evacuation"
+   ]
+  ],
+  [
+   2032,
+   "The Battle of Hoth",
+   "Imperial walkers attack the base. Rebel pilots slow them down long enough for transports to leave.",
+   [
+    "Hoth",
+    "walkers",
+    "speeders",
+    "Vader",
+    "transports"
+   ]
+  ],
+  [
+   2040,
+   "Two Destinations",
+   "The Falcon escapes with Leia aboard. Luke takes R2-D2 toward Dagobah instead of rejoining the fleet.",
+   [
+    "Leia",
+    "Han",
+    "Falcon",
+    "Luke",
+    "Dagobah"
+   ]
+  ],
+  [
+   2048,
+   "The Swamp",
+   "Luke crashes in a swamp and meets a small stranger. The Falcon takes shelter among asteroids.",
+   [
+    "Luke",
+    "R2-D2",
+    "Dagobah",
+    "stranger",
+    "asteroids"
+   ]
+  ],
+  [
+   2056,
+   "The Jedi Teacher",
+   "Luke learns that the stranger is Yoda. A conversation between Vader and the Emperor turns to Luke.",
+   [
+    "Luke",
+    "Yoda",
+    "Kenobi",
+    "Vader",
+    "Emperor"
+   ]
+  ],
+  [
+   2064,
+   "The Cave",
+   "Yoda begins training Luke, who encounters a disturbing vision in a cave. Vader hires bounty hunters to find the Falcon.",
+   [
+    "Luke",
+    "Yoda",
+    "cave",
+    "Vader",
+    "bounty hunters"
+   ]
+  ],
+  [
+   2072,
+   "Getting Clear",
+   "Yoda raises Luke's fighter from the swamp. The Falcon uses the movement of the Imperial fleet to get away.",
+   [
+    "Yoda",
+    "Luke",
+    "Force",
+    "Falcon",
+    "fleet"
+   ]
+  ],
+  [
+   2080,
+   "Cloud City",
+   "Han takes the Falcon to Bespin, where Lando welcomes him. Luke sees his friends in danger during training.",
+   [
+    "Lando",
+    "Han",
+    "Bespin",
+    "Luke",
+    "vision"
+   ]
+  ],
+  [
+   2088,
+   "The Trap",
+   "The visitors discover Vader waiting for them. Luke leaves Dagobah despite warnings from Yoda and Ben.",
+   [
+    "Vader",
+    "Lando",
+    "Leia",
+    "Luke",
+    "Dagobah"
+   ]
+  ],
+  [
+   2096,
+   "Carbon Freezing",
+   "Vader tests the chamber on Han. The bounty hunter takes custody of Han after he survives the process.",
+   [
+    "Han",
+    "Vader",
+    "Leia",
+    "carbonite",
+    "bounty hunter"
+   ]
+  ],
+  [
+   2104,
+   "The Duel on Bespin",
+   "Luke confronts Vader while Lando helps Leia and Chewbacca escape. Vader forces Luke out onto a narrow gantry.",
+   [
+    "Luke",
+    "Vader",
+    "Lando",
+    "Leia",
+    "gantry"
+   ]
+  ],
+  [
+   2112,
+   "Vader's Claim",
+   "Vader claims to be Luke's father. Luke lets himself fall and reaches out to Leia for help.",
+   [
+    "Luke",
+    "Vader",
+    "Leia",
+    "Bespin",
+    "Force"
+   ]
+  ],
+  [
+   2120,
+   "The Fleet",
+   "The Falcon escapes and Luke receives a replacement hand. Lando and Chewbacca leave to search for Han.",
+   [
+    "Luke",
+    "Leia",
+    "Lando",
+    "Chewbacca",
+    "Han"
+   ]
+  ],
+  [
+   3008,
+   "A Second Station",
+   "Vader arrives at an unfinished Death Star. Elsewhere, the two droids approach Jabba's palace.",
+   [
+    "Vader",
+    "Death Star",
+    "Jabba",
+    "R2-D2",
+    "C-3PO"
+   ]
+  ],
+  [
+   3016,
+   "The Palace Bargain",
+   "Jabba keeps the droids after hearing Luke's message. A bounty hunter brings Chewbacca into the palace.",
+   [
+    "Jabba",
+    "Chewbacca",
+    "droids",
+    "palace",
+    "bounty hunter"
+   ]
+  ],
+  [
+   3024,
+   "Freeing Han",
+   "The bounty hunter reveals herself as Leia after freeing Han from carbonite. Jabba captures both of them.",
+   [
+    "Leia",
+    "Han",
+    "Jabba",
+    "carbonite",
+    "palace"
+   ]
+  ],
+  [
+   3032,
+   "Jabba's Sentence",
+   "Luke survives the creature beneath Jabba's throne room. Jabba sends the prisoners to the Sarlacc pit.",
+   [
+    "Luke",
+    "Jabba",
+    "rancor",
+    "Sarlacc",
+    "prisoners"
+   ]
+  ],
+  [
+   3040,
+   "The Sail Barge",
+   "Luke fights Jabba's guards while Leia kills Jabba. The group escapes the barge and leaves Tatooine.",
+   [
     "Luke",
     "Leia",
     "Han",
-    "Vader"
+    "Jabba",
+    "sail barge"
    ]
   ],
   [
-   3110,
-   "The Emperor's trap",
-   "The Emperor attempts to turn Luke against his father while the rebel fleet faces an ambush. Han and Leia's team battles to disable the station's protection.",
+   3048,
+   "Back on Dagobah",
+   "Yoda confirms Vader's relationship to Luke before dying. Ben tells Luke that Leia is his twin sister.",
+   [
+    "Luke",
+    "Yoda",
+    "Kenobi",
+    "Leia",
+    "Dagobah"
+   ]
+  ],
+  [
+   3056,
+   "The Endor Plan",
+   "Rebel leaders explain how to attack the station. Han's team takes a stolen shuttle to the moon that protects it.",
+   [
+    "Mon Mothma",
+    "Ackbar",
+    "Han",
+    "Endor",
+    "shield"
+   ]
+  ],
+  [
+   3064,
+   "Through the Forest",
+   "Luke and Leia pursue Imperial scouts on speeder bikes. Separated from the others, Leia meets a forest inhabitant.",
+   [
+    "Luke",
+    "Leia",
+    "Wicket",
+    "Endor",
+    "speeders"
+   ]
+  ],
+  [
+   3072,
+   "The Village",
+   "The Ewoks capture several members of the team and bring them to their village. A demonstration helps win their cooperation.",
+   [
+    "Ewoks",
+    "C-3PO",
+    "Luke",
+    "Han",
+    "village"
+   ]
+  ],
+  [
+   3080,
+   "Luke Surrenders",
+   "Luke tells Leia about their family. He surrenders to Vader in the hope of reaching him.",
+   [
+    "Luke",
+    "Leia",
+    "Vader",
+    "Endor",
+    "family"
+   ]
+  ],
+  [
+   3088,
+   "The Emperor's Trap",
+   "The Emperor reveals that the Rebels are expected. The Imperial fleet blocks their retreat while troops move against the ground team.",
    [
     "Emperor",
+    "Luke",
+    "Rebels",
+    "fleet",
+    "Endor"
+   ]
+  ],
+  [
+   3096,
+   "Fighting on Two Fronts",
+   "The Ewoks intervene on the ground. In orbit, the Rebels learn the station's main weapon already works.",
+   [
+    "Ewoks",
+    "Ackbar",
+    "Lando",
+    "Death Star",
+    "shield"
+   ]
+  ],
+  [
+   3104,
+   "Lowering the Shield",
+   "The Rebels regain access to the bunker. Vader draws Luke out of hiding by threatening Leia.",
+   [
+    "Luke",
+    "Vader",
+    "Leia",
+    "Han",
+    "bunker"
+   ]
+  ],
+  [
+   3112,
+   "At the Reactor",
+   "The fleet attacks through the opening created when the shield falls. Luke refuses to finish Vader and the Emperor turns on him.",
+   [
+    "Lando",
+    "reactor",
+    "Luke",
+    "Vader",
+    "Emperor"
+   ]
+  ],
+  [
+   3120,
+   "Leaving the Station",
+   "Vader saves Luke by throwing the Emperor down a shaft. Luke takes Vader to the hangar before the station is destroyed.",
+   [
     "Vader",
     "Luke",
-    "Endor",
-    "Rebellion",
-    "Lando"
+    "Emperor",
+    "hangar",
+    "Death Star"
    ]
   ],
   [
-   3131,
-   "A father's choice",
-   "Vader turns against the Emperor to save Luke and dies after their escape from the throne room. The rebels destroy the station and celebrate their victory.",
+   3127,
+   "Endor Celebration",
+   "Luke burns his father's armor on a pyre. The Rebels and Ewoks celebrate together.",
    [
     "Luke",
-    "Anakin",
-    "Emperor",
+    "Vader",
+    "Leia",
     "Endor",
-    "Death Star",
-    "Victory"
+    "Ewoks"
    ]
   ],
   [
-   4025,
-   "The Naboo blockade",
-   "Two Jedi negotiate with the Trade Federation but encounter hostility. They escape with Jar Jar Binks and help Queen Amidala leave Naboo.",
+   4008,
+   "Negotiations Fail",
+   "Qui-Gon and Obi-Wan arrive to negotiate over Naboo. The Trade Federation attempts to kill them and prepares an invasion.",
    [
     "Qui-Gon",
     "Obi-Wan",
-    "Jar Jar",
     "Naboo",
-    "Amidala",
-    "Federation"
+    "Federation",
+    "blockade"
    ]
   ],
   [
-   4065,
-   "The boy on Tatooine",
-   "The travelers meet Anakin Skywalker and his mother Shmi. Qui-Gon secures the boy's freedom after a race, and Anakin leaves his mother behind.",
+   4016,
+   "Underwater City",
+   "The Jedi meet Jar Jar, who takes them to the Gungan city. Boss Nass gives them a transport through the planet's core.",
+   [
+    "Jar Jar",
+    "Boss Nass",
+    "Gungans",
+    "Naboo",
+    "transport"
+   ]
+  ],
+  [
+   4024,
+   "Escape from Naboo",
+   "The Jedi help the queen escape from Theed. Her ship is damaged getting through the blockade.",
+   [
+    "Theed",
+    "queen",
+    "Jedi",
+    "blockade",
+    "starship"
+   ]
+  ],
+  [
+   4032,
+   "Watto's Shop",
+   "The party lands on Tatooine for repairs. Qui-Gon meets Anakin while negotiating for parts.",
+   [
+    "Qui-Gon",
+    "Anakin",
+    "Watto",
+    "Tatooine",
+    "parts"
+   ]
+  ],
+  [
+   4040,
+   "Shelter from the Storm",
+   "Anakin takes the visitors home, where they meet Shmi. The group looks for a way to pay for the repairs.",
    [
     "Anakin",
     "Shmi",
-    "Watto",
+    "storm",
     "Qui-Gon",
-    "Podrace",
     "Tatooine"
    ]
   ],
   [
-   4090,
-   "The Senate and Council",
-   "Amidala seeks help from the Republic while Qui-Gon presents Anakin to the Jedi Council. The queen chooses to return to Naboo after political assistance proves inadequate.",
+   4048,
+   "The Bet",
+   "Qui-Gon arranges a wager with Watto. Anakin prepares the racer he built.",
    [
-    "Coruscant",
-    "Palpatine",
-    "Amidala",
+    "Qui-Gon",
+    "Watto",
     "Anakin",
-    "Yoda",
-    "Council"
+    "wager",
+    "podracer"
    ]
   ],
   [
-   4105,
-   "An alliance on Naboo",
-   "Amidala reveals her disguise and negotiates with the Gungans. Her allies coordinate efforts to liberate the planet from the Trade Federation.",
+   4056,
+   "The Race Begins",
+   "Anakin starts behind the pack and tries to catch up on the desert course.",
+   [
+    "Anakin",
+    "Podrace",
+    "desert",
+    "course",
+    "podracer"
+   ]
+  ],
+  [
+   4064,
+   "Winning the Race",
+   "Anakin wins the race. Qui-Gon uses the wager to obtain the parts and free him.",
+   [
+    "Anakin",
+    "Qui-Gon",
+    "Watto",
+    "race",
+    "freedom"
+   ]
+  ],
+  [
+   4072,
+   "Leaving Tatooine",
+   "Anakin says goodbye to Shmi. A lightsaber-wielding attacker intercepts Qui-Gon before the ship leaves.",
+   [
+    "Anakin",
+    "Shmi",
+    "Qui-Gon",
+    "lightsaber",
+    "Tatooine"
+   ]
+  ],
+  [
+   4080,
+   "The Senate",
+   "The queen takes Naboo's case to the Senate. Palpatine tells her how she can challenge the chancellor.",
+   [
+    "queen",
+    "Senate",
+    "Palpatine",
+    "Valorum",
+    "Naboo"
+   ]
+  ],
+  [
+   4088,
+   "The Council",
+   "The Jedi Council tests Anakin and questions whether he should be trained. The queen decides to return to Naboo.",
+   [
+    "Anakin",
+    "Jedi",
+    "Council",
+    "queen",
+    "Naboo"
+   ]
+  ],
+  [
+   4096,
+   "Asking the Gungans",
+   "Padmé reveals that she is the queen and appeals directly to Boss Nass. The two sides agree to work together.",
    [
     "Padmé",
     "Boss Nass",
     "Gungans",
     "Naboo",
-    "Federation",
-    "Jar Jar"
+    "alliance"
    ]
   ],
   [
-   4136,
-   "The liberation of Naboo",
-   "The coalition defeats the occupation, but Qui-Gon dies fighting Darth Maul. Obi-Wan defeats Maul and undertakes Anakin's training, while Palpatine becomes Chancellor.",
+   4104,
+   "The Counterattack",
+   "The Gungans draw the droid army into battle. The queen's group enters Theed while the Jedi encounter the attacker again.",
    [
-    "Maul",
+    "Gungans",
+    "Theed",
+    "queen",
+    "Jedi",
+    "droids"
+   ]
+  ],
+  [
+   4112,
+   "Separated in the Duel",
+   "Energy barriers divide the Jedi during the fight. Anakin takes off in a starfighter.",
+   [
     "Qui-Gon",
     "Obi-Wan",
+    "Maul",
     "Anakin",
-    "Palpatine",
-    "Naboo"
+    "starfighter"
    ]
   ],
   [
-   5030,
-   "A threatened senator",
-   "An assassination attempt against Padmé brings Anakin and Obi-Wan back into her life. Obi-Wan investigates the attackers while Anakin is assigned to protect her.",
+   4120,
+   "The Blockade Breaks",
+   "Anakin destroys the control ship and the droid army shuts down. Qui-Gon is mortally wounded before Obi-Wan defeats his opponent.",
+   [
+    "Anakin",
+    "control ship",
+    "Qui-Gon",
+    "Obi-Wan",
+    "Maul"
+   ]
+  ],
+  [
+   4128,
+   "The Promise",
+   "Obi-Wan takes responsibility for Anakin's training. Naboo and the Gungans celebrate together.",
+   [
+    "Obi-Wan",
+    "Anakin",
+    "Naboo",
+    "Gungans",
+    "parade"
+   ]
+  ],
+  [
+   5008,
+   "Attack on the Landing Pad",
+   "A bomb strikes a ship carrying the senator's party. The Jedi are asked to protect Padmé.",
+   [
+    "Padmé",
+    "Coruscant",
+    "bomb",
+    "Jedi",
+    "landing pad"
+   ]
+  ],
+  [
+   5016,
+   "The Second Attempt",
+   "A second attack targets Padmé in her room. Anakin and Obi-Wan chase the attacker through the city.",
    [
     "Padmé",
     "Anakin",
     "Obi-Wan",
-    "Coruscant",
-    "Palpatine",
-    "Senate"
+    "assassin",
+    "Coruscant"
    ]
   ],
   [
-   5065,
-   "Kamino and Naboo",
-   "Obi-Wan discovers an army of clones and meets its genetic template, Jango Fett. Anakin and Padmé grow closer while taking refuge on Naboo.",
+   5024,
+   "The Dart",
+   "The attacker dies before answering the Jedi's questions. Obi-Wan takes a dart as evidence.",
    [
+    "Obi-Wan",
+    "Anakin",
+    "dart",
+    "assassin",
+    "evidence"
+   ]
+  ],
+  [
+   5032,
+   "Separate Assignments",
+   "Anakin escorts Padmé to Naboo. Obi-Wan seeks help identifying the dart.",
+   [
+    "Anakin",
+    "Padmé",
+    "Obi-Wan",
+    "Naboo",
+    "dart"
+   ]
+  ],
+  [
+   5040,
+   "A Missing Planet",
+   "Obi-Wan finds that a planet associated with the dart is missing from the archives. He follows its gravitational evidence.",
+   [
+    "Obi-Wan",
+    "archives",
     "Kamino",
+    "gravity",
+    "dart"
+   ]
+  ],
+  [
+   5048,
+   "The Clone Army",
+   "On Kamino, Obi-Wan discovers an army being made for the Republic. He meets the man used as its template.",
+   [
+    "Obi-Wan",
+    "Kamino",
+    "clones",
     "Jango",
-    "Boba",
-    "Clones",
+    "Republic"
+   ]
+  ],
+  [
+   5056,
+   "On Naboo",
+   "Anakin and Padmé grow closer while staying out of sight. They discuss their conflicting obligations.",
+   [
+    "Anakin",
+    "Padmé",
+    "Naboo",
+    "refuge",
+    "obligations"
+   ]
+  ],
+  [
+   5064,
+   "A Fight on Kamino",
+   "Obi-Wan tries to stop Jango from leaving and places a tracker on his ship.",
+   [
+    "Obi-Wan",
+    "Jango",
+    "Kamino",
+    "tracker",
+    "ship"
+   ]
+  ],
+  [
+   5072,
+   "Back to Tatooine",
+   "Anakin searches for Shmi and reaches the Lars farm. He learns that she was taken by Tusken Raiders.",
+   [
+    "Anakin",
+    "Shmi",
+    "Cliegg",
+    "Tatooine",
+    "raiders"
+   ]
+  ],
+  [
+   5080,
+   "The Camp",
+   "Anakin finds Shmi in the raiders' camp. She dies after he reaches her.",
+   [
+    "Anakin",
+    "Shmi",
+    "raiders",
+    "camp",
+    "Tatooine"
+   ]
+  ],
+  [
+   5088,
+   "What Anakin Did",
+   "Anakin tells Padmé what he did after Shmi died. Obi-Wan's investigation leads him to a gathering on Geonosis.",
+   [
+    "Anakin",
+    "Padmé",
+    "Shmi",
+    "Obi-Wan",
+    "Geonosis"
+   ]
+  ],
+  [
+   5096,
+   "A Warning from Geonosis",
+   "Obi-Wan sends a warning about the Separatists before he is captured. Anakin and Padmé decide to help him.",
+   [
+    "Obi-Wan",
+    "Separatists",
+    "Geonosis",
     "Anakin",
     "Padmé"
    ]
   ],
   [
-   5090,
-   "Loss on Tatooine",
-   "Anakin returns to Tatooine in search of Shmi and finds her gravely injured. Her death leads him to retaliate against the Tusken community, an act he later confesses to Padmé.",
+   5104,
+   "Emergency Powers",
+   "The Senate grants emergency powers to Palpatine. On Geonosis, the rescue attempt leads to another capture.",
    [
-    "Shmi",
-    "Anakin",
-    "Padmé",
-    "Cliegg",
-    "Owen",
-    "Tatooine"
-   ]
-  ],
-  [
-   5110,
-   "The Separatist meeting",
-   "Obi-Wan tracks Jango to Geonosis and discovers Count Dooku's Separatist coalition. He is captured, and Dooku attempts to persuade him that the Republic is compromised.",
-   [
-    "Dooku",
-    "Obi-Wan",
-    "Jango",
+    "Senate",
+    "Palpatine",
     "Geonosis",
-    "Separatists",
-    "Sidious"
+    "clones",
+    "factory"
    ]
   ],
   [
-   5142,
-   "The Clone Wars begin",
-   "The Jedi and clone army intervene on Geonosis, and Dooku escapes after fighting Anakin and Obi-Wan. Anakin and Padmé marry in secret as the Republic enters a wider war.",
+   5112,
+   "The Arena",
+   "Padmé, Anakin and Obi-Wan are sent into an arena. Jedi arrive and fight their way toward them.",
+   [
+    "Padmé",
+    "Anakin",
+    "Obi-Wan",
+    "arena",
+    "Jedi"
+   ]
+  ],
+  [
+   5120,
+   "The Clones Arrive",
+   "Clone troops enter the battle and evacuate the surviving Jedi. The fighting spreads across Geonosis.",
+   [
+    "clones",
+    "Jedi",
+    "Geonosis",
+    "Yoda",
+    "droids"
+   ]
+  ],
+  [
+   5128,
+   "Dooku's Escape",
+   "Dooku injures Anakin and Obi-Wan. Yoda confronts him and is forced to choose between pursuit and saving the Jedi.",
    [
     "Dooku",
     "Yoda",
-    "Clones",
     "Anakin",
-    "Padmé",
-    "War"
+    "Obi-Wan",
+    "hangar"
    ]
   ],
   [
-   6025,
-   "Rescue above Coruscant",
-   "Anakin and Obi-Wan rescue Chancellor Palpatine from Separatist custody. Anakin kills Dooku at Palpatine's urging, and General Grievous escapes.",
+   5136,
+   "A Secret Wedding",
+   "The Republic deploys its new army. Anakin and Padmé marry on Naboo.",
+   [
+    "Republic",
+    "clones",
+    "Anakin",
+    "Padmé",
+    "Naboo"
+   ]
+  ],
+  [
+   6008,
+   "Above Coruscant",
+   "Anakin and Obi-Wan enter a battle to retrieve the chancellor from a Separatist ship.",
    [
     "Anakin",
     "Obi-Wan",
     "Palpatine",
+    "Coruscant",
+    "starfighters"
+   ]
+  ],
+  [
+   6016,
+   "The Captive Chancellor",
+   "The Jedi reach Palpatine and fight Dooku. Anakin kills Dooku at Palpatine's urging.",
+   [
+    "Anakin",
     "Dooku",
-    "Grievous",
+    "Palpatine",
+    "Obi-Wan",
+    "ship"
+   ]
+  ],
+  [
+   6024,
+   "Back on Coruscant",
+   "The Jedi bring Palpatine home. Padmé tells Anakin she is pregnant.",
+   [
+    "Palpatine",
+    "Anakin",
+    "Padmé",
+    "Coruscant",
+    "pregnancy"
+   ]
+  ],
+  [
+   6032,
+   "A Disturbing Dream",
+   "Anakin has a vision of Padmé dying. He seeks advice about what he has seen.",
+   [
+    "Anakin",
+    "Padmé",
+    "vision",
+    "Yoda",
     "Coruscant"
    ]
   ],
   [
-   6050,
-   "Fear and ambition",
-   "Padmé reveals her pregnancy, while Anakin experiences frightening visions about her future. Palpatine exploits Anakin's anxiety and encourages his distrust of the Jedi Council.",
+   6040,
+   "The Council's Request",
+   "The Council asks Anakin to report privately on Palpatine. Anakin is upset by how the Council treats his appointment.",
    [
-    "Padmé",
     "Anakin",
+    "Council",
     "Palpatine",
+    "Obi-Wan",
+    "Jedi"
+   ]
+  ],
+  [
+   6048,
+   "The Opera",
+   "Palpatine tells Anakin a story about a Sith who sought power over death.",
+   [
+    "Palpatine",
+    "Anakin",
+    "opera",
+    "Sith",
+    "death"
+   ]
+  ],
+  [
+   6056,
+   "Utapau",
+   "Obi-Wan finds Grievous on Utapau. He confronts the general as clone forces approach.",
+   [
+    "Obi-Wan",
+    "Grievous",
+    "Utapau",
+    "clones",
+    "hangar"
+   ]
+  ],
+  [
+   6064,
+   "Palpatine's Disclosure",
+   "Palpatine tells Anakin about his knowledge of the dark side. Anakin reports what he has learned to Mace Windu.",
+   [
+    "Palpatine",
+    "Anakin",
     "Mace",
-    "Jedi",
-    "Visions"
+    "Sith",
+    "Jedi"
+   ]
+  ],
+  [
+   6072,
+   "The Arrest",
+   "Mace and other Jedi go to arrest Palpatine. Anakin intervenes as Mace gains the upper hand.",
+   [
+    "Mace",
+    "Palpatine",
+    "Anakin",
+    "arrest",
+    "lightsabers"
    ]
   ],
   [
    6080,
-   "The Chancellor's secret",
-   "Obi-Wan confronts Grievous while Anakin learns Palpatine's true allegiance. Anakin intervenes when Mace Windu attempts to arrest Palpatine, and the Chancellor takes him as a Sith apprentice.",
+   "A New Apprentice",
+   "Palpatine makes Anakin his new apprentice and names him Darth Vader. Clone forces turn on their Jedi commanders.",
    [
-    "Grievous",
     "Palpatine",
-    "Sidious",
-    "Mace",
-    "Anakin",
-    "Vader"
+    "Vader",
+    "clones",
+    "Jedi",
+    "Order 66"
    ]
   ],
   [
-   6105,
-   "The end of the Republic",
-   "Palpatine establishes the Empire and orders the elimination of the Jedi. Obi-Wan and Yoda discover the extent of Anakin's involvement and decide to confront their former allies.",
+   6088,
+   "The Temple Attack",
+   "Vader leads troops into the Jedi Temple. Bail Organa witnesses part of the assault and leaves Coruscant.",
    [
-    "Empire",
+    "Vader",
+    "Bail",
     "Jedi",
-    "Anakin",
+    "Temple",
+    "clones"
+   ]
+  ],
+  [
+   6096,
+   "The Empire",
+   "Palpatine announces a new government. Obi-Wan and Yoda return to the Temple and see evidence of Anakin's actions.",
+   [
+    "Palpatine",
+    "Empire",
     "Obi-Wan",
     "Yoda",
-    "Palpatine"
+    "Temple"
    ]
   ],
   [
-   6140,
-   "Mustafar and the twins",
-   "Obi-Wan defeats Anakin on Mustafar, while Yoda fails to overcome Sidious. Padmé dies after giving birth to Luke and Leia, who are placed with separate families; Anakin survives in Vader's armor.",
+   6104,
+   "Mustafar",
+   "Vader kills the Separatist leaders, and Padmé follows him to Mustafar. Obi-Wan emerges from her ship, and Anakin turns on them.",
    [
+    "Padmé",
+    "Anakin",
+    "Obi-Wan",
     "Mustafar",
+    "ship"
+   ]
+  ],
+  [
+   6112,
+   "Two Duels",
+   "Obi-Wan fights Anakin on Mustafar. Yoda confronts the Emperor in the Senate chamber.",
+   [
+    "Obi-Wan",
+    "Anakin",
+    "Mustafar",
+    "Yoda",
+    "Emperor"
+   ]
+  ],
+  [
+   6120,
+   "The Lava Bank",
+   "Obi-Wan leaves Anakin badly injured. Palpatine reaches Mustafar and has Anakin taken for treatment.",
+   [
+    "Obi-Wan",
+    "Anakin",
+    "Palpatine",
+    "Mustafar",
+    "lava"
+   ]
+  ],
+  [
+   6128,
+   "The Twins",
+   "Padmé gives birth to Luke and Leia and dies. Anakin wakes after receiving his life-support armor.",
+   [
     "Padmé",
     "Luke",
     "Leia",
-    "Vader",
-    "Obi-Wan"
+    "Anakin",
+    "armor"
+   ]
+  ],
+  [
+   6136,
+   "Separate Homes",
+   "Bail takes Leia to Alderaan. Obi-Wan brings Luke to Owen and Beru on Tatooine.",
+   [
+    "Bail",
+    "Leia",
+    "Luke",
+    "Owen",
+    "Beru"
    ]
   ],
   [
@@ -655,32 +1403,30 @@
   {
    "id": "luke",
    "name": "Luke Skywalker",
-   "role": "Farmhand",
-   "from": 1045,
+   "role": "Farm worker",
+   "from": 1016,
+   "dead": 8152,
+   "main": true,
    "facts": [
     [
-     1045,
-     "Leaves with Ben Kenobi to help Leia."
+     1032,
+     "Ben gives him his father's lightsaber."
     ],
     [
-     1045,
-     "Lives with Owen and Beru on Tatooine."
+     1112,
+     "He destroys the Death Star."
     ],
     [
-     1121,
-     "Uses the Force to destroy the Death Star."
+     2112,
+     "Vader claims to be his father."
     ],
     [
-     2124,
-     "Learns Vader claims to be his father."
+     3048,
+     "He learns Leia is his twin."
     ],
     [
-     3050,
-     "Learns Leia is his twin sister."
-    ],
-    [
-     3131,
-     "Helps his father return to the light."
+     3120,
+     "His father saves him."
     ],
     [
      8095,
@@ -691,34 +1437,31 @@
      "Dies after projecting himself to Crait."
     ]
    ],
-   "main": true,
-   "dead": 8152
+   "rename": []
   },
   {
    "id": "leia",
-   "name": "Princess Leia Organa",
-   "role": "Rebel leader",
-   "from": 1015,
+   "name": "Princess Leia",
+   "role": "Rebel agent",
+   "from": 1008,
+   "dead": 9090,
+   "main": true,
    "facts": [
     [
-     1015,
-     "Hides stolen Imperial plans in R2-D2."
+     1024,
+     "Luke finds part of her message."
     ],
     [
-     1065,
-     "Witnesses the destruction of Alderaan."
+     1056,
+     "She witnesses Alderaan's destruction."
     ],
     [
-     1090,
-     "Is rescued by Luke and Han."
-    ],
-    [
-     2095,
-     "Expresses her love for Han."
+     1088,
+     "She escapes the Death Star."
     ],
     [
      3080,
-     "Learns Luke is her twin brother."
+     "Luke tells her Vader is their father."
     ],
     [
      7100,
@@ -733,38 +1476,31 @@
      "Dies after reaching out to her son through the Force."
     ]
    ],
-   "main": true,
-   "dead": 9090
+   "rename": []
   },
   {
    "id": "han",
    "name": "Han Solo",
-   "role": "Smuggler",
-   "from": 1065,
+   "role": "Freighter pilot",
+   "from": 1048,
+   "dead": 7138,
+   "main": true,
    "facts": [
     [
-     1065,
-     "Captains the Millennium Falcon with Chewbacca."
+     1048,
+     "He agrees to carry Luke and Ben."
     ],
     [
-     1090,
-     "Helps rescue Leia."
+     1112,
+     "He returns to help Luke."
     ],
     [
-     1121,
-     "Returns to help Luke attack the Death Star."
+     2096,
+     "Vader freezes him in carbonite."
     ],
     [
-     2095,
-     "Is frozen in carbonite and taken by Boba Fett."
-    ],
-    [
-     3035,
-     "Is freed by his friends."
-    ],
-    [
-     3131,
-     "Fights alongside Leia on Endor."
+     3024,
+     "Leia releases him."
     ],
     [
      7100,
@@ -775,26 +1511,23 @@
      "Is killed by his son."
     ]
    ],
-   "main": true,
-   "dead": 7138
+   "rename": []
   },
   {
    "id": "chewie",
    "name": "Chewbacca",
-   "role": "Smuggler's copilot",
-   "from": 1065,
+   "role": "Freighter copilot",
+   "from": 1048,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     1065,
-     "Travels with Han aboard the Falcon."
+     1048,
+     "He helps arrange passage on the Falcon."
     ],
     [
-     1090,
-     "Helps the others escape the Death Star."
-    ],
-    [
-     3035,
-     "Participates in Han's rescue."
+     2120,
+     "He leaves with Lando to look for Han."
     ],
     [
      7138,
@@ -805,53 +1538,52 @@
      "Is revealed alive after Rey fears she killed him."
     ]
    ],
-   "main": true,
-   "dead": null
+   "rename": []
   },
   {
    "id": "vader",
    "name": "Darth Vader",
    "role": "Imperial enforcer",
-   "from": 1015,
+   "from": 1008,
+   "dead": 3120,
+   "main": true,
    "facts": [
     [
-     1015,
-     "Captures Leia's ship."
+     1008,
+     "He boards Leia's ship."
     ],
     [
-     1090,
-     "Kills Ben Kenobi in a duel."
+     1088,
+     "He confronts Ben on the Death Star."
     ],
     [
-     2124,
-     "Reveals himself as Luke's father."
+     2112,
+     "He claims to be Luke's father."
     ],
     [
-     3050,
-     "Is confirmed to have once been Anakin Skywalker."
+     3048,
+     "Ben confirms his former identity as Anakin Skywalker."
     ],
     [
-     3131,
-     "Saves Luke from the Emperor and dies."
+     3120,
+     "He saves Luke from the Emperor and dies after asking Luke to remove his mask."
     ],
     [
-     4065,
-     "Is shown as a child freed from slavery."
+     4032,
+     "Qui-Gon meets him as a child working in Watto's shop."
     ],
     [
-     5142,
-     "Marries Padmé in secret."
+     5136,
+     "He marries Padmé in secret."
     ],
     [
      6080,
-     "Becomes Palpatine's Sith apprentice."
+     "Palpatine makes him a Sith apprentice and names him Darth Vader."
     ]
    ],
-   "main": true,
-   "dead": 3131,
    "rename": [
     [
-     3050,
+     3048,
      "Anakin Skywalker"
     ]
    ]
@@ -859,39 +1591,39 @@
   {
    "id": "obi",
    "name": "Ben Kenobi",
-   "role": "Hermit and mentor",
-   "from": 1045,
+   "role": "Tatooine hermit",
+   "from": 1032,
+   "dead": 1088,
+   "main": true,
    "facts": [
     [
-     1045,
-     "Introduces Luke to the Force and gives him a lightsaber."
+     1032,
+     "He gives Luke a lightsaber."
     ],
     [
-     1090,
-     "Dies confronting Vader."
+     1088,
+     "Vader strikes him during their duel."
     ],
     [
-     3050,
-     "Explains the relationship between Luke and Leia."
+     2016,
+     "He appears to Luke on Hoth."
     ],
     [
-     4025,
-     "Is shown as Qui-Gon's apprentice."
+     3048,
+     "He tells Luke about Leia."
     ],
     [
-     4136,
-     "Promises to train Anakin."
+     4128,
+     "He undertakes Anakin's training."
     ],
     [
-     6140,
-     "Defeats Anakin and takes Luke to Tatooine."
+     6120,
+     "He leaves Anakin badly injured on Mustafar."
     ]
    ],
-   "main": true,
-   "dead": 1090,
    "rename": [
     [
-     1045,
+     1032,
      "Obi-Wan Kenobi"
     ]
    ]
@@ -900,217 +1632,183 @@
    "id": "r2",
    "name": "R2-D2",
    "role": "Astromech droid",
-   "from": 1015,
+   "from": 1008,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     1015,
-     "Carries the stolen plans and Leia's message."
+     1024,
+     "He carries Leia's recording."
     ],
     [
-     1121,
-     "Assists Luke during the attack on the Death Star."
+     1080,
+     "He helps the group escape the compactor."
     ],
     [
-     3035,
-     "Helps rescue Han."
+     2040,
+     "He goes with Luke to Dagobah."
     ],
     [
-     4025,
-     "Serves aboard the queen's starship."
+     4120,
+     "He is with Anakin when the control ship is destroyed."
     ],
     [
      7138,
      "Provides the missing section of Luke's map."
     ]
    ],
-   "main": true,
-   "dead": null
+   "rename": []
   },
   {
    "id": "threepio",
    "name": "C-3PO",
    "role": "Protocol droid",
-   "from": 1015,
+   "from": 1008,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     1015,
-     "Escapes with R2-D2 to Tatooine."
+     1016,
+     "Jawas take him to Owen's farm."
     ],
     [
-     1090,
-     "Assists the rescue party from a control room."
+     1080,
+     "He helps coordinate the rescue from the compactor."
     ],
     [
-     3080,
-     "Helps communicate with the Ewoks."
-    ],
-    [
-     4065,
-     "Is shown being built by Anakin."
-    ],
-    [
-     6140,
-     "Has his memory erased."
+     3072,
+     "The Ewoks take special interest in him."
     ],
     [
      9060,
      "Undergoes a memory reset to translate a Sith inscription."
     ]
    ],
-   "main": true,
-   "dead": null
+   "rename": []
   },
   {
    "id": "owen",
    "name": "Owen Lars",
    "role": "Moisture farmer",
-   "from": 1015,
+   "from": 1016,
+   "dead": 1040,
+   "main": false,
    "facts": [
     [
-     1015,
-     "Purchases droids for his farm."
+     1016,
+     "Luke works at his farm."
     ],
     [
-     1045,
-     "Is killed along with Beru by Imperial forces."
-    ],
-    [
-     5090,
-     "Is shown as Shmi's step-son."
-    ],
-    [
-     6140,
-     "Accepts the infant Luke into his household."
+     1040,
+     "Luke discovers he was killed."
     ]
    ],
-   "main": false,
-   "dead": 1045
+   "rename": []
   },
   {
    "id": "beru",
    "name": "Beru Lars",
-   "role": "Moisture farmer",
-   "from": 1015,
+   "role": "Farm resident",
+   "from": 1016,
+   "dead": 1040,
+   "main": false,
    "facts": [
     [
-     1015,
-     "Helps raise Luke on Tatooine."
+     1016,
+     "She lives with Owen and Luke."
     ],
     [
-     1045,
-     "Is killed alongside Owen."
-    ],
-    [
-     5090,
-     "Is introduced in the Lars household in the earlier era."
-    ],
-    [
-     6140,
-     "Receives the infant Luke with Owen."
+     1040,
+     "Luke discovers she was killed."
     ]
    ],
-   "main": false,
-   "dead": 1045
+   "rename": []
   },
   {
    "id": "tarkin",
    "name": "Grand Moff Tarkin",
-   "role": "Imperial governor",
-   "from": 1065,
+   "role": "Imperial commander",
+   "from": 1056,
+   "dead": 1112,
+   "main": false,
    "facts": [
     [
-     1065,
-     "Commands the Death Star."
+     1056,
+     "He orders the destruction of Alderaan."
     ],
     [
-     1065,
-     "Orders Alderaan's destruction."
-    ],
-    [
-     1121,
-     "Dies when the station is destroyed."
+     1112,
+     "He dies when the station explodes."
     ]
    ],
-   "main": false,
-   "dead": 1121
+   "rename": []
   },
   {
    "id": "jabba",
    "name": "Jabba the Hutt",
-   "role": "Crime lord",
-   "from": 1065,
+   "role": "Palace ruler",
+   "from": 3016,
+   "dead": 3040,
+   "main": false,
    "facts": [
     [
-     1065,
-     "Is the creditor Han is trying to repay."
+     3016,
+     "He keeps the droids when they deliver Luke's message."
     ],
     [
-     2095,
-     "Is the intended recipient of the frozen Han."
-    ],
-    [
-     3035,
-     "Captures Han's rescuers and is killed by Leia."
+     3040,
+     "Leia kills him on the barge."
     ]
    ],
-   "main": false,
-   "dead": 3035
+   "rename": []
   },
   {
    "id": "yoda",
-   "name": "Yoda",
-   "role": "Jedi master",
-   "from": 2050,
+   "name": "Swamp resident",
+   "role": "Dagobah resident",
+   "from": 2048,
+   "dead": 3048,
+   "main": true,
    "facts": [
     [
-     2050,
-     "Meets Luke on Dagobah."
+     2056,
+     "Luke learns he is the Jedi teacher Ben sent him to find."
     ],
     [
-     2075,
-     "Trains Luke in the Force."
+     2072,
+     "He raises the sunken fighter."
     ],
     [
-     3050,
-     "Confirms Luke's parentage and dies."
-    ],
-    [
-     4090,
-     "Serves on the earlier Jedi Council."
-    ],
-    [
-     5142,
-     "Leads clone forces to Geonosis."
-    ],
-    [
-     6140,
-     "Survives his confrontation with Sidious and goes into exile."
+     3048,
+     "He confirms Vader's relationship to Luke before dying."
     ]
    ],
-   "main": true,
-   "dead": 3050
+   "rename": [
+    [
+     2056,
+     "Yoda"
+    ]
+   ]
   },
   {
    "id": "lando",
    "name": "Lando Calrissian",
    "role": "Cloud City administrator",
-   "from": 2075,
+   "from": 2080,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2075,
-     "Is an old acquaintance of Han."
+     2080,
+     "He welcomes Han to Cloud City."
     ],
     [
-     2095,
-     "Cooperates with Vader under pressure before helping Leia escape."
+     2104,
+     "He helps Leia and Chewbacca escape."
     ],
     [
-     3035,
-     "Helps free Han from Jabba."
-    ],
-    [
-     3131,
-     "Leads the attack inside the second Death Star."
+     3120,
+     "He flies the Falcon out of the exploding station."
     ],
     [
      9060,
@@ -1121,60 +1819,63 @@
      "Returns with reinforcements at Exegol."
     ]
    ],
-   "main": true,
-   "dead": null
+   "rename": []
   },
   {
    "id": "boba",
-   "name": "Boba Fett",
+   "name": "Armored bounty hunter",
    "role": "Bounty hunter",
-   "from": 2095,
+   "from": 2064,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2095,
-     "Takes the frozen Han from Cloud City."
+     2096,
+     "He receives Han from Vader."
     ],
     [
-     3035,
-     "Falls into the Sarlacc pit during the rescue attempt; no later fate is confirmed within these nine films."
+     3040,
+     "He falls into the Sarlacc pit."
     ],
     [
-     5065,
-     "Is shown as Jango Fett's clone son."
-    ],
-    [
-     5142,
-     "Witnesses Jango's death."
+     5064,
+     "As a child, he leaves Kamino with Jango."
     ]
    ],
-   "main": false,
-   "dead": null
+   "rename": [
+    [
+     3040,
+     "Boba Fett"
+    ]
+   ]
   },
   {
    "id": "emperor",
    "name": "The Emperor",
    "role": "Imperial ruler",
-   "from": 2050,
+   "from": 2056,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2050,
-     "Orders Vader to deal with Luke."
+     2056,
+     "He speaks with Vader about Luke."
     ],
     [
-     3110,
-     "Tries to turn Luke against his father."
+     3088,
+     "He tells Luke he expected the attack."
     ],
     [
-     3131,
-     "Is thrown into the reactor shaft by Vader."
-    ],
-    [
-     4090,
-     "Is shown as Senator Palpatine in the earlier era."
+     3120,
+     "Vader throws him down a shaft."
     ],
     [
      6080,
-     "Is revealed as Darth Sidious to Anakin."
+     "He takes Anakin as a Sith apprentice."
+    ],
+    [
+     6096,
+     "He proclaims the Galactic Empire."
     ],
     [
      9030,
@@ -1189,15 +1890,9 @@
      "Is defeated again by Rey."
     ]
    ],
-   "main": true,
-   "dead": 3131,
    "rename": [
     [
-     4090,
-     "Palpatine"
-    ],
-    [
-     6080,
+     6064,
      "Darth Sidious"
     ]
    ]
@@ -1206,134 +1901,175 @@
    "id": "ackbar",
    "name": "Admiral Ackbar",
    "role": "Rebel fleet commander",
-   "from": 3050,
+   "from": 3056,
+   "dead": 8030,
+   "main": false,
    "facts": [
     [
-     3050,
-     "Helps plan the assault on the second Death Star."
+     3056,
+     "He briefs the fleet about its attack."
     ],
     [
-     3110,
-     "Recognizes the fleet has entered a trap."
-    ],
-    [
-     3131,
-     "Survives the battle at Endor."
+     3096,
+     "He realizes the station is operational."
     ],
     [
      8030,
      "Dies during the Resistance retreat."
     ]
    ],
-   "main": false,
-   "dead": 8030
+   "rename": []
   },
   {
    "id": "mon",
    "name": "Mon Mothma",
    "role": "Rebel leader",
-   "from": 3050,
+   "from": 3056,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     3050,
-     "Briefs the rebel fleet about its mission."
-    ],
-    [
-     3110,
-     "Her briefing identified the Emperor as present on the station."
-    ],
-    [
-     3131,
-     "The Alliance she leads wins at Endor."
+     3056,
+     "She introduces the attack plan."
     ]
    ],
-   "main": false,
-   "dead": null
+   "rename": []
   },
   {
    "id": "wicket",
-   "name": "Wicket",
-   "role": "Ewok scout",
-   "from": 3080,
+   "name": "Ewok scout",
+   "role": "Forest inhabitant",
+   "from": 3064,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     3080,
-     "Encounters Leia on Endor."
-    ],
-    [
-     3110,
-     "Belongs to the Ewoks who help the rebel team."
-    ],
-    [
-     3131,
-     "Joins the celebration after the battle."
+     3064,
+     "He meets Leia after the chase."
     ]
    ],
+   "rename": []
+  },
+  {
+   "id": "empire",
+   "name": "Galactic Empire",
+   "role": "Ruling power",
+   "from": 1008,
+   "dead": null,
    "main": false,
-   "dead": null
+   "facts": [
+    [
+     1008,
+     "Its forces seize Leia's ship."
+    ],
+    [
+     1056,
+     "Its station destroys Alderaan."
+    ],
+    [
+     3120,
+     "Its second Death Star is destroyed."
+    ]
+   ],
+   "rename": []
+  },
+  {
+   "id": "rebels",
+   "name": "Rebel Alliance",
+   "role": "Resistance movement",
+   "from": 1008,
+   "dead": null,
+   "main": false,
+   "facts": [
+    [
+     1008,
+     "Its agents have obtained Imperial plans."
+    ],
+    [
+     1096,
+     "It prepares to attack the station."
+    ],
+    [
+     3056,
+     "It plans a strike at Endor."
+    ]
+   ],
+   "rename": []
+  },
+  {
+   "id": "jedi",
+   "name": "Jedi",
+   "role": "Force tradition",
+   "from": 1032,
+   "dead": null,
+   "main": false,
+   "facts": [
+    [
+     1032,
+     "Ben tells Luke about the Jedi."
+    ],
+    [
+     2056,
+     "Yoda agrees to teach Luke."
+    ],
+    [
+     8152,
+     "Luke's final act inspires the Resistance."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "quigon",
    "name": "Qui-Gon Jinn",
-   "role": "Jedi knight",
-   "from": 4025,
+   "role": "Jedi negotiator",
+   "from": 4008,
+   "dead": 4120,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Is Obi-Wan's teacher and accompanies him to Naboo."
+     4032,
+     "He meets Anakin on Tatooine."
     ],
     [
-     4065,
-     "Discovers Anakin and secures his freedom."
+     4064,
+     "He secures Anakin's freedom."
     ],
     [
-     4090,
-     "Argues that Anakin should be trained."
-    ],
-    [
-     4136,
-     "Is killed fighting Maul."
+     4120,
+     "He is mortally wounded during the duel."
     ]
    ],
-   "main": true,
-   "dead": 4136
+   "rename": []
   },
   {
    "id": "padme",
-   "name": "Queen Amidala",
-   "role": "Queen of Naboo",
-   "from": 4025,
+   "name": "Naboo handmaiden",
+   "role": "Royal attendant",
+   "from": 4024,
+   "dead": 6128,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Escapes the occupation of Naboo."
+     4096,
+     "Padmé reveals she is Queen Amidala."
     ],
     [
-     4090,
-     "Appeals to the Republic Senate."
+     5136,
+     "She marries Anakin in secret."
     ],
     [
-     4105,
-     "Reveals herself as Padmé after posing as a handmaiden."
+     6024,
+     "She tells Anakin she is pregnant."
     ],
     [
-     5142,
-     "Marries Anakin in secret."
-    ],
-    [
-     6050,
-     "Reveals her pregnancy."
-    ],
-    [
-     6140,
-     "Gives birth to Luke and Leia and dies."
+     6128,
+     "She gives birth to twins and dies."
     ]
    ],
-   "main": true,
-   "dead": 6140,
    "rename": [
     [
-     4105,
+     4096,
      "Padmé Amidala"
     ]
    ]
@@ -1341,304 +2077,260 @@
   {
    "id": "jarjar",
    "name": "Jar Jar Binks",
-   "role": "Gungan outcast",
-   "from": 4025,
+   "role": "Gungan guide",
+   "from": 4016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Guides the Jedi to the Gungan city."
+     4016,
+     "He guides the Jedi to the Gungan city."
     ],
     [
-     4105,
-     "Helps negotiate the alliance with the Naboo."
-    ],
-    [
-     4136,
-     "Takes part in the liberation of Naboo."
-    ],
-    [
-     5030,
-     "Serves as a political representative during the Republic crisis."
+     5104,
+     "He proposes emergency powers for Palpatine."
     ]
    ],
-   "main": false,
-   "dead": null
+   "rename": []
   },
   {
    "id": "shmi",
    "name": "Shmi Skywalker",
-   "role": "Enslaved mother",
-   "from": 4065,
+   "role": "Anakin's mother",
+   "from": 4040,
+   "dead": 5080,
+   "main": false,
    "facts": [
     [
-     4065,
-     "Is Anakin's mother and lives under Watto's control."
+     4072,
+     "She says goodbye before Anakin leaves."
     ],
     [
-     4065,
-     "Remains on Tatooine when Anakin is freed."
-    ],
-    [
-     5090,
-     "Is found by Anakin after being abducted and dies in his arms."
+     5080,
+     "She dies after Anakin finds her."
     ]
    ],
-   "main": false,
-   "dead": 5090
+   "rename": []
   },
   {
    "id": "watto",
    "name": "Watto",
-   "role": "Scrap dealer",
-   "from": 4065,
+   "role": "Parts dealer",
+   "from": 4032,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4065,
-     "Owns Anakin and Shmi."
+     4048,
+     "He accepts Qui-Gon's wager."
     ],
     [
-     4065,
-     "Loses his claim to Anakin after the race."
-    ],
-    [
-     5090,
-     "Tells Anakin that Shmi was sold and later freed by Cliegg Lars."
+     5072,
+     "He tells Anakin where to look for Shmi."
     ]
    ],
-   "main": false,
-   "dead": null
+   "rename": []
   },
   {
    "id": "maul",
-   "name": "Darth Maul",
-   "role": "Sith warrior",
-   "from": 4065,
+   "name": "Dark-side warrior",
+   "role": "Lightsaber fighter",
+   "from": 4072,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4065,
-     "Confronts Qui-Gon on Tatooine."
+     4072,
+     "He attacks Qui-Gon on Tatooine."
     ],
     [
-     4105,
-     "Works against the queen's allies on Naboo."
-    ],
-    [
-     4136,
-     "Kills Qui-Gon and falls after Obi-Wan defeats him; his ultimate fate is not established by these films."
+     4120,
+     "Obi-Wan cuts him down during the duel."
     ]
    ],
-   "main": false,
-   "dead": null
+   "rename": []
   },
   {
    "id": "mace",
    "name": "Mace Windu",
-   "role": "Jedi council member",
-   "from": 4090,
+   "role": "Jedi councillor",
+   "from": 4088,
+   "dead": 6072,
+   "main": false,
    "facts": [
     [
-     4090,
-     "Questions Qui-Gon's proposal to train Anakin."
+     4088,
+     "He participates in Anakin's examination."
     ],
     [
-     5142,
-     "Leads Jedi to rescue their companions on Geonosis."
-    ],
-    [
-     6080,
-     "Confronts Palpatine and dies after Anakin intervenes."
+     6072,
+     "He confronts Palpatine and falls from the window after Anakin intervenes."
     ]
    ],
-   "main": false,
-   "dead": 6080
+   "rename": []
   },
   {
    "id": "bossnass",
    "name": "Boss Nass",
    "role": "Gungan leader",
-   "from": 4025,
+   "from": 4016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Rules the Gungan city."
-    ],
-    [
-     4105,
-     "Accepts Amidala's appeal for cooperation."
-    ],
-    [
-     4136,
-     "Celebrates the liberation of Naboo."
+     4096,
+     "He agrees to an alliance with the Naboo."
     ]
    ],
-   "main": false,
-   "dead": null
+   "rename": []
   },
   {
    "id": "nute",
    "name": "Nute Gunray",
-   "role": "Trade Federation leader",
-   "from": 4025,
+   "role": "Federation leader",
+   "from": 4008,
+   "dead": 6104,
+   "main": false,
    "facts": [
     [
-     4025,
-     "Directs the blockade of Naboo."
+     4008,
+     "He oversees the blockade."
     ],
     [
-     4136,
-     "Is captured following the liberation of Naboo."
-    ],
-    [
-     5110,
-     "Works with the Separatist coalition."
-    ],
-    [
-     6105,
-     "Is killed along with the Separatist leadership."
+     6104,
+     "Vader kills the Separatist leaders on Mustafar."
     ]
    ],
-   "main": false,
-   "dead": 6105
+   "rename": []
   },
   {
    "id": "valorum",
    "name": "Finis Valorum",
    "role": "Republic chancellor",
-   "from": 4090,
+   "from": 4080,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4090,
-     "Faces the crisis over Naboo."
-    ],
-    [
-     4090,
-     "Loses political support after a no-confidence motion."
-    ],
-    [
-     4136,
-     "Is succeeded by Palpatine."
+     4080,
+     "His leadership faces a challenge in the Senate."
     ]
    ],
-   "main": false,
-   "dead": null
+   "rename": []
   },
   {
    "id": "jango",
    "name": "Jango Fett",
-   "role": "Bounty hunter",
-   "from": 5065,
+   "role": "Clone army template",
+   "from": 5048,
+   "dead": 5120,
+   "main": false,
    "facts": [
     [
-     5065,
-     "Is the genetic template for the clone army."
+     5064,
+     "Obi-Wan confronts him on Kamino."
     ],
     [
-     5065,
-     "Raises an unaltered clone named Boba as his son."
-    ],
-    [
-     5110,
-     "Travels to Geonosis after his encounter with Obi-Wan."
-    ],
-    [
-     5142,
-     "Is killed by Mace Windu."
+     5120,
+     "Mace kills him in the arena."
     ]
    ],
-   "main": false,
-   "dead": 5142
+   "rename": []
   },
   {
    "id": "dooku",
    "name": "Count Dooku",
    "role": "Separatist leader",
-   "from": 5110,
+   "from": 5088,
+   "dead": 6016,
+   "main": false,
    "facts": [
     [
-     5110,
-     "Leads the Separatist coalition and captures Obi-Wan."
+     5128,
+     "He defeats Anakin and Obi-Wan before Yoda intervenes."
     ],
     [
-     5110,
-     "Claims a Sith Lord influences the Republic."
-    ],
-    [
-     5142,
-     "Escapes after dueling Yoda and reports to Sidious."
-    ],
-    [
-     6025,
-     "Is killed by Anakin at Palpatine's urging."
+     6016,
+     "Anakin kills him aboard the Separatist ship."
     ]
    ],
-   "main": false,
-   "dead": 6025
+   "rename": []
   },
   {
    "id": "cliegg",
    "name": "Cliegg Lars",
    "role": "Moisture farmer",
-   "from": 5090,
+   "from": 5072,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     5090,
-     "Freed and married Shmi."
-    ],
-    [
-     5090,
-     "Is Owen's father."
-    ],
-    [
-     5090,
-     "Tells Anakin that Shmi was abducted."
+     5072,
+     "He tells Anakin about Shmi's abduction."
     ]
    ],
-   "main": false,
-   "dead": null
+   "rename": []
   },
   {
    "id": "bail",
    "name": "Bail Organa",
    "role": "Republic senator",
-   "from": 5142,
+   "from": 5104,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     5142,
-     "Supports the Republic during the Separatist crisis."
+     6088,
+     "He sees troops attack the Jedi Temple."
     ],
     [
-     6105,
-     "Helps surviving Jedi evade the new Empire."
-    ],
-    [
-     6140,
-     "Adopts Leia with his wife."
+     6136,
+     "He takes Leia to Alderaan."
     ]
    ],
-   "main": false,
-   "dead": null
+   "rename": []
   },
   {
    "id": "grievous",
    "name": "General Grievous",
    "role": "Separatist commander",
-   "from": 6025,
+   "from": 6008,
+   "dead": 6064,
+   "main": false,
    "facts": [
     [
-     6025,
-     "Holds Palpatine aboard his flagship before the rescue."
+     6056,
+     "Obi-Wan confronts him on Utapau."
     ],
     [
-     6025,
-     "Escapes the Jedi."
-    ],
-    [
-     6080,
-     "Is defeated and killed by Obi-Wan on Utapau."
+     6064,
+     "Obi-Wan kills him."
     ]
    ],
+   "rename": []
+  },
+  {
+   "id": "republic",
+   "name": "Galactic Republic",
+   "role": "Galactic government",
+   "from": 4008,
+   "dead": null,
    "main": false,
-   "dead": 6080
+   "facts": [
+    [
+     4080,
+     "The Senate hears Naboo's case."
+    ],
+    [
+     5104,
+     "Palpatine gains emergency powers."
+    ],
+    [
+     6096,
+     "Palpatine proclaims the Empire."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "rey",
@@ -2131,84 +2823,6 @@
    "dead": null
   },
   {
-   "id": "empire",
-   "name": "Galactic Empire",
-   "role": "Authoritarian government",
-   "from": 1015,
-   "facts": [
-    [
-     1015,
-     "Captures Leia while searching for the stolen plans."
-    ],
-    [
-     1065,
-     "Uses the Death Star to destroy Alderaan."
-    ],
-    [
-     3131,
-     "Loses the Emperor and its second Death Star."
-    ],
-    [
-     6105,
-     "Is shown replacing the Republic under Palpatine."
-    ]
-   ],
-   "main": true,
-   "dead": null
-  },
-  {
-   "id": "rebels",
-   "name": "Rebel Alliance",
-   "role": "Resistance movement",
-   "from": 1015,
-   "facts": [
-    [
-     1015,
-     "Opposes Imperial rule and has obtained Death Star plans."
-    ],
-    [
-     1121,
-     "Destroys the first Death Star."
-    ],
-    [
-     2025,
-     "Evacuates Hoth."
-    ],
-    [
-     3131,
-     "Wins the battle at Endor."
-    ]
-   ],
-   "main": true,
-   "dead": null
-  },
-  {
-   "id": "jedi",
-   "name": "Jedi Order",
-   "role": "Force tradition",
-   "from": 1045,
-   "facts": [
-    [
-     1045,
-     "Ben explains that he once belonged to the Jedi."
-    ],
-    [
-     4090,
-     "The Jedi Council considers Anakin's training."
-    ],
-    [
-     6105,
-     "Palpatine orders the destruction of the Order."
-    ],
-    [
-     8152,
-     "Luke's final act inspires the Resistance."
-    ]
-   ],
-   "main": true,
-   "dead": null
-  },
-  {
    "id": "firstorder",
    "name": "First Order",
    "role": "Military regime",
@@ -2259,620 +2873,158 @@
    ],
    "main": true,
    "dead": null
-  },
-  {
-   "id": "republic",
-   "name": "Galactic Republic",
-   "role": "Interplanetary government",
-   "from": 4090,
-   "facts": [
-    [
-     4090,
-     "The Senate debates the Naboo crisis."
-    ],
-    [
-     5142,
-     "Enters the Clone Wars with a clone army."
-    ],
-    [
-     6105,
-     "Is reorganized into the Galactic Empire."
-    ]
-   ],
-   "main": false,
-   "dead": null
   }
  ],
  "links": [
   [
    "leia",
-   "r2",
-   1015
-  ],
-  [
-   "leia",
-   "empire",
-   1015
-  ],
-  [
-   "vader",
-   "leia",
-   1015
-  ],
-  [
-   "vader",
-   "empire",
-   1015
-  ],
-  [
-   "r2",
-   "threepio",
-   1015
-  ],
-  [
-   "owen",
-   "beru",
-   1015
-  ],
-  [
-   "owen",
-   "r2",
-   1015
-  ],
-  [
-   "owen",
-   "threepio",
-   1015
-  ],
-  [
-   "leia",
    "rebels",
-   1015
+   1008
   ],
   [
-   "luke",
-   "owen",
-   1045
+   "vader",
+   "empire",
+   1008
   ],
   [
-   "luke",
-   "beru",
-   1045
+   "leia",
+   "r2",
+   1024
   ],
   [
    "luke",
    "obi",
-   1045
-  ],
-  [
-   "luke",
-   "r2",
-   1045
-  ],
-  [
-   "luke",
-   "threepio",
-   1045
-  ],
-  [
-   "luke",
-   "leia",
-   1045
-  ],
-  [
-   "luke",
-   "jedi",
-   1045
+   1032
   ],
   [
    "obi",
    "jedi",
-   1045
-  ],
-  [
-   "obi",
-   "vader",
-   1045
+   1032
   ],
   [
    "han",
    "chewie",
-   1065
-  ],
-  [
-   "han",
-   "luke",
-   1065
-  ],
-  [
-   "han",
-   "obi",
-   1065
-  ],
-  [
-   "han",
-   "jabba",
-   1065
-  ],
-  [
-   "vader",
-   "tarkin",
-   1065
-  ],
-  [
-   "tarkin",
-   "leia",
-   1065
+   1048
   ],
   [
    "tarkin",
    "empire",
-   1065
-  ],
-  [
-   "han",
-   "leia",
-   1090
-  ],
-  [
-   "chewie",
-   "luke",
-   1090
-  ],
-  [
-   "chewie",
-   "leia",
-   1090
+   1056
   ],
   [
    "obi",
-   "leia",
-   1090
-  ],
-  [
-   "luke",
-   "rebels",
-   1121
-  ],
-  [
-   "luke",
    "vader",
-   1121
+   1088
   ],
   [
-   "han",
+   "luke",
    "rebels",
-   1121
-  ],
-  [
-   "rebels",
-   "empire",
-   1121
+   1096
   ],
   [
    "luke",
    "yoda",
-   2050
+   2056
   ],
   [
-   "vader",
    "emperor",
-   2050
-  ],
-  [
-   "han",
-   "lando",
-   2075
-  ],
-  [
-   "leia",
-   "lando",
-   2075
-  ],
-  [
-   "lando",
    "vader",
-   2095
+   2056
   ],
   [
    "lando",
-   "boba",
-   2095
-  ],
-  [
    "han",
-   "boba",
-   2095
+   2080
   ],
   [
    "vader",
    "boba",
-   2095
+   2096
   ],
   [
    "leia",
-   "boba",
-   2095
-  ],
-  [
-   "jabba",
-   "leia",
-   3035
-  ],
-  [
-   "jabba",
    "luke",
-   3035
-  ],
-  [
-   "jabba",
-   "boba",
-   3035
-  ],
-  [
-   "lando",
-   "luke",
-   3035
-  ],
-  [
-   "ackbar",
-   "rebels",
-   3050
-  ],
-  [
-   "mon",
-   "rebels",
-   3050
-  ],
-  [
-   "mon",
-   "ackbar",
-   3050
-  ],
-  [
-   "obi",
-   "yoda",
-   3050
+   3048
   ],
   [
    "leia",
    "wicket",
-   3080
+   3064
   ],
   [
-   "han",
-   "wicket",
-   3080
-  ],
-  [
-   "luke",
-   "wicket",
-   3080
-  ],
-  [
-   "luke",
-   "emperor",
-   3110
-  ],
-  [
-   "lando",
-   "ackbar",
-   3110
-  ],
-  [
-   "quigon",
    "obi",
-   4025
-  ],
-  [
    "quigon",
-   "padme",
-   4025
+   4008
   ],
   [
    "quigon",
    "jarjar",
-   4025
-  ],
-  [
-   "quigon",
-   "jedi",
-   4025
-  ],
-  [
-   "nute",
-   "padme",
-   4025
-  ],
-  [
-   "jarjar",
-   "obi",
-   4025
-  ],
-  [
-   "jarjar",
-   "padme",
-   4025
-  ],
-  [
-   "vader",
-   "shmi",
-   4065
+   4016
   ],
   [
    "vader",
    "watto",
-   4065
+   4032
   ],
   [
    "vader",
    "quigon",
-   4065
+   4032
   ],
   [
    "vader",
-   "threepio",
-   4065
-  ],
-  [
    "shmi",
-   "watto",
-   4065
+   4040
   ],
   [
    "quigon",
    "maul",
-   4065
-  ],
-  [
-   "quigon",
-   "watto",
-   4065
-  ],
-  [
-   "quigon",
-   "shmi",
-   4065
-  ],
-  [
-   "quigon",
-   "yoda",
-   4090
-  ],
-  [
-   "quigon",
-   "mace",
-   4090
-  ],
-  [
-   "emperor",
-   "padme",
-   4090
-  ],
-  [
-   "emperor",
-   "valorum",
-   4090
-  ],
-  [
-   "emperor",
-   "republic",
-   4090
-  ],
-  [
-   "padme",
-   "valorum",
-   4090
-  ],
-  [
-   "padme",
-   "republic",
-   4090
-  ],
-  [
-   "mace",
-   "yoda",
-   4090
-  ],
-  [
-   "mace",
-   "jedi",
-   4090
-  ],
-  [
-   "valorum",
-   "republic",
-   4090
+   4072
   ],
   [
    "padme",
    "bossnass",
-   4105
-  ],
-  [
-   "jarjar",
-   "bossnass",
-   4105
-  ],
-  [
-   "obi",
-   "maul",
-   4136
-  ],
-  [
-   "emperor",
-   "maul",
-   4136
-  ],
-  [
-   "obi",
-   "jango",
-   5065
-  ],
-  [
-   "obi",
-   "boba",
-   5065
-  ],
-  [
-   "jango",
-   "boba",
-   5065
+   4096
   ],
   [
    "vader",
    "padme",
-   5065
+   4096
   ],
   [
-   "shmi",
-   "cliegg",
-   5090
-  ],
-  [
-   "cliegg",
-   "owen",
-   5090
-  ],
-  [
-   "cliegg",
-   "vader",
-   5090
-  ],
-  [
-   "vader",
-   "owen",
-   5090
-  ],
-  [
-   "dooku",
    "obi",
-   5110
-  ],
-  [
-   "dooku",
-   "nute",
-   5110
+   "jango",
+   5048
   ],
   [
    "jango",
-   "dooku",
-   5110
-  ],
-  [
-   "dooku",
-   "yoda",
-   5142
-  ],
-  [
-   "dooku",
-   "vader",
-   5142
-  ],
-  [
-   "dooku",
-   "emperor",
-   5142
-  ],
-  [
-   "jango",
-   "mace",
-   5142
-  ],
-  [
    "boba",
-   "mace",
-   5142
+   5064
   ],
   [
-   "vader",
-   "yoda",
-   5142
-  ],
-  [
-   "padme",
-   "bail",
-   5142
-  ],
-  [
-   "grievous",
    "obi",
-   6025
-  ],
-  [
-   "grievous",
-   "vader",
-   6025
-  ],
-  [
-   "grievous",
    "dooku",
-   6025
+   5096
   ],
   [
+   "obi",
    "grievous",
-   "emperor",
-   6025
+   6056
   ],
   [
+   "vader",
    "mace",
+   6072
+  ],
+  [
+   "vader",
    "emperor",
    6080
   ],
   [
-   "mace",
-   "vader",
-   6080
-  ],
-  [
-   "bail",
-   "obi",
-   6105
-  ],
-  [
-   "bail",
-   "yoda",
-   6105
-  ],
-  [
-   "bail",
-   "republic",
-   6105
-  ],
-  [
-   "republic",
-   "empire",
-   6105
-  ],
-  [
-   "empire",
-   "jedi",
-   6105
-  ],
-  [
-   "vader",
-   "nute",
-   6105
-  ],
-  [
-   "padme",
-   "luke",
-   6140
-  ],
-  [
-   "padme",
-   "leia",
-   6140
-  ],
-  [
-   "padme",
-   "obi",
-   6140
-  ],
-  [
    "bail",
    "leia",
-   6140
+   6136
   ],
   [
    "rey",
@@ -3183,39 +3335,466 @@
    "rey",
    "leia",
    9142
-  ]
- ],
- "couples": [
+  ],
   [
-   "han",
    "leia",
-   2095,
-   7138
+   "empire",
+   1015
   ],
   [
    "vader",
-   "padme",
-   5142,
-   6140
+   "leia",
+   1015
   ],
   [
-   "shmi",
-   "cliegg",
-   5090,
-   5090
+   "r2",
+   "threepio",
+   1015
   ],
   [
    "owen",
    "beru",
-   1015,
+   1016
+  ],
+  [
+   "owen",
+   "r2",
+   1016
+  ],
+  [
+   "owen",
+   "threepio",
+   1016
+  ],
+  [
+   "luke",
+   "owen",
    1045
+  ],
+  [
+   "luke",
+   "beru",
+   1045
+  ],
+  [
+   "luke",
+   "r2",
+   1045
+  ],
+  [
+   "luke",
+   "threepio",
+   1045
+  ],
+  [
+   "luke",
+   "jedi",
+   1045
+  ],
+  [
+   "han",
+   "luke",
+   1065
+  ],
+  [
+   "han",
+   "obi",
+   1065
+  ],
+  [
+   "han",
+   "jabba",
+   3016
+  ],
+  [
+   "vader",
+   "tarkin",
+   1065
+  ],
+  [
+   "tarkin",
+   "leia",
+   1065
+  ],
+  [
+   "han",
+   "leia",
+   1090
+  ],
+  [
+   "chewie",
+   "luke",
+   1090
+  ],
+  [
+   "chewie",
+   "leia",
+   1090
+  ],
+  [
+   "obi",
+   "leia",
+   1090
+  ],
+  [
+   "luke",
+   "vader",
+   1121
+  ],
+  [
+   "han",
+   "rebels",
+   1121
+  ],
+  [
+   "rebels",
+   "empire",
+   1121
+  ],
+  [
+   "leia",
+   "lando",
+   2080
+  ],
+  [
+   "lando",
+   "vader",
+   2095
+  ],
+  [
+   "lando",
+   "boba",
+   2095
+  ],
+  [
+   "han",
+   "boba",
+   2095
+  ],
+  [
+   "leia",
+   "boba",
+   2095
+  ],
+  [
+   "jabba",
+   "leia",
+   3035
+  ],
+  [
+   "jabba",
+   "luke",
+   3035
+  ],
+  [
+   "jabba",
+   "boba",
+   3035
+  ],
+  [
+   "lando",
+   "luke",
+   3035
+  ],
+  [
+   "ackbar",
+   "rebels",
+   3056
+  ],
+  [
+   "mon",
+   "rebels",
+   3056
+  ],
+  [
+   "mon",
+   "ackbar",
+   3056
+  ],
+  [
+   "obi",
+   "yoda",
+   3050
+  ],
+  [
+   "han",
+   "wicket",
+   3080
+  ],
+  [
+   "luke",
+   "wicket",
+   3080
+  ],
+  [
+   "luke",
+   "emperor",
+   3110
+  ],
+  [
+   "lando",
+   "ackbar",
+   3110
+  ],
+  [
+   "quigon",
+   "padme",
+   4025
+  ],
+  [
+   "quigon",
+   "jedi",
+   4025
+  ],
+  [
+   "nute",
+   "padme",
+   4025
+  ],
+  [
+   "jarjar",
+   "obi",
+   4025
+  ],
+  [
+   "jarjar",
+   "padme",
+   4025
+  ],
+  [
+   "vader",
+   "threepio",
+   4065
+  ],
+  [
+   "shmi",
+   "watto",
+   4065
+  ],
+  [
+   "quigon",
+   "watto",
+   4065
+  ],
+  [
+   "quigon",
+   "shmi",
+   4065
+  ],
+  [
+   "quigon",
+   "yoda",
+   4090
+  ],
+  [
+   "quigon",
+   "mace",
+   4090
+  ],
+  [
+   "emperor",
+   "padme",
+   4090
+  ],
+  [
+   "emperor",
+   "valorum",
+   4090
+  ],
+  [
+   "emperor",
+   "republic",
+   4090
+  ],
+  [
+   "padme",
+   "valorum",
+   4090
+  ],
+  [
+   "padme",
+   "republic",
+   4090
+  ],
+  [
+   "mace",
+   "yoda",
+   4090
+  ],
+  [
+   "mace",
+   "jedi",
+   4090
+  ],
+  [
+   "valorum",
+   "republic",
+   4090
+  ],
+  [
+   "jarjar",
+   "bossnass",
+   4105
+  ],
+  [
+   "obi",
+   "maul",
+   4136
+  ],
+  [
+   "emperor",
+   "maul",
+   4136
+  ],
+  [
+   "obi",
+   "boba",
+   5065
+  ],
+  [
+   "shmi",
+   "cliegg",
+   5090
+  ],
+  [
+   "cliegg",
+   "owen",
+   5090
+  ],
+  [
+   "cliegg",
+   "vader",
+   5090
+  ],
+  [
+   "vader",
+   "owen",
+   5090
+  ],
+  [
+   "dooku",
+   "nute",
+   5110
+  ],
+  [
+   "jango",
+   "dooku",
+   5110
+  ],
+  [
+   "dooku",
+   "yoda",
+   5142
+  ],
+  [
+   "dooku",
+   "vader",
+   5142
+  ],
+  [
+   "dooku",
+   "emperor",
+   5142
+  ],
+  [
+   "jango",
+   "mace",
+   5142
+  ],
+  [
+   "boba",
+   "mace",
+   5142
+  ],
+  [
+   "vader",
+   "yoda",
+   5142
+  ],
+  [
+   "padme",
+   "bail",
+   5142
+  ],
+  [
+   "grievous",
+   "vader",
+   6025
+  ],
+  [
+   "grievous",
+   "dooku",
+   6025
+  ],
+  [
+   "grievous",
+   "emperor",
+   6025
+  ],
+  [
+   "mace",
+   "emperor",
+   6080
+  ],
+  [
+   "bail",
+   "obi",
+   6105
+  ],
+  [
+   "bail",
+   "yoda",
+   6105
+  ],
+  [
+   "bail",
+   "republic",
+   6105
+  ],
+  [
+   "republic",
+   "empire",
+   6105
+  ],
+  [
+   "empire",
+   "jedi",
+   6105
+  ],
+  [
+   "vader",
+   "nute",
+   6105
+  ],
+  [
+   "padme",
+   "luke",
+   6140
+  ],
+  [
+   "padme",
+   "leia",
+   6140
+  ],
+  [
+   "padme",
+   "obi",
+   6140
+  ]
+ ],
+ "couples": [
+  [
+   "vader",
+   "padme",
+   5136,
+   6128
   ]
  ],
  "kids": [
   [
    "vader",
    "luke",
-   2124
+   3048
   ],
   [
    "vader",
@@ -3223,29 +3802,24 @@
    3080
   ],
   [
-   "padme",
-   "luke",
-   6140
-  ],
-  [
-   "padme",
-   "leia",
-   6140
-  ],
-  [
    "shmi",
    "vader",
-   4065
-  ],
-  [
-   "cliegg",
-   "owen",
-   5090
+   4040
   ],
   [
    "jango",
    "boba",
-   5065
+   5064
+  ],
+  [
+   "padme",
+   "luke",
+   6128
+  ],
+  [
+   "padme",
+   "leia",
+   6128
   ],
   [
    "han",
@@ -3256,6 +3830,63 @@
    "leia",
    "kylo",
    7100
+  ],
+  [
+   "cliegg",
+   "owen",
+   5090
   ]
- ]
+ ],
+ "notes": {
+  "status": "partial rebuild; timing review pending",
+  "coverage": {
+   "included_parts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "pending_parts": [
+    7,
+    8,
+    9
+   ],
+   "pending_character_ids": [
+    "rey",
+    "finn",
+    "poe",
+    "bb8",
+    "kylo",
+    "snoke",
+    "hux",
+    "phasma",
+    "maz",
+    "lor",
+    "rose",
+    "paige",
+    "holdo",
+    "dj",
+    "pryde",
+    "zorii",
+    "babu",
+    "jannah",
+    "firstorder",
+    "resistance"
+   ]
+  },
+  "integration": "This partial rebuild covers parts 1–6 and is not a full replacement for any series JSON. This package supersedes package 16 for these titles. Preserve existing later-part content and merge cards using their exact IDs. Pending cards have no placeholder visibility position.",
+  "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute. Parts retain all original film numbers so the remaining films can be appended without renumbering.",
+  "timing": "Provisional minutes. Reference-cut playback is required before spoiler-safe production use.",
+  "timing_review": "Episodes IV, V and VI use release-order slots 1, 2 and 3. The original theatrical story is the reference. Edition-dependent additions such as the Jabba scene in A New Hope are excluded. Minute assignments are estimates. The three added films also use estimated minute positions. For prequels, death markers refer to release-order reveals. The prequel summaries use the names spoken in those films.",
+  "sources": [
+   "https://www.starwars.com/films/star-wars-episode-iv-a-new-hope",
+   "https://www.starwars.com/films/star-wars-episode-v-the-empire-strikes-back",
+   "https://www.starwars.com/films/star-wars-episode-vi-return-of-the-jedi",
+   "https://www.starwars.com/films/star-wars-episode-i-the-phantom-menace",
+   "https://www.starwars.com/films/star-wars-episode-ii-attack-of-the-clones",
+   "https://www.starwars.com/films/star-wars-episode-iii-revenge-of-the-sith"
+  ]
+ }
 }

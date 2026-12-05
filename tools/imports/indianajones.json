@@ -27,372 +27,972 @@
  ],
  "theme": {
   "colors": [
-   "#27231c",
-   "#987246",
-   "#c4a46b",
-   "#4a5142"
+   "#302719",
+   "#6f422e",
+   "#bc924e",
+   "#e7d5ac"
   ],
-  "motif": "compass"
- },
- "notes": {
-  "scope": "Five released theatrical feature films; television, games, shorts and alternate cuts excluded.",
-  "ordering": "Release order. Position = film index * 1000 + estimated elapsed minute.",
-  "spoiler_safety": "Positions are estimated ends of broad story segments, not verified playback timestamps. Use as a draft; exact minute-level spoiler safety requires checking the theatrical cuts. Character death records reflect the first confirmed death, with later returns described in facts where applicable.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Indiana_Jones",
-   "https://editorial.rottentomatoes.com/guide/indiana-jones-in-order/",
-   "https://indianajones.fandom.com/wiki/Main_Page"
-  ]
+  "motif": "relics"
  },
  "steps": [
   [
-   1020,
-   "The stolen idol",
-   "Indiana Jones loses a recovered idol to a rival archaeologist. Back at his college, government representatives approach him about a search for the Ark of the Covenant.",
+   1008,
+   "The Temple",
+   "Indiana Jones enters a temple looking for a golden idol. Removing it brings the building's traps to life.",
    [
-    "Indiana Jones",
+    "Indy",
+    "idol",
+    "temple",
+    "jungle",
+    "traps"
+   ]
+  ],
+  [
+   1016,
+   "A Rival and an Escape",
+   "Belloq takes the idol, and Indy escapes on a waiting plane. At the college, Marcus Brody brings him to meet government agents.",
+   [
+    "Indy",
     "Belloq",
-    "Idol",
-    "College",
-    "Ark"
+    "idol",
+    "plane",
+    "Marcus"
+   ]
+  ],
+  [
+   1024,
+   "The Lost Ark",
+   "The agents describe a German search connected to Indy's former mentor. Indy explains how the headpiece, the map room and the Ark fit together.",
+   [
+    "Indy",
+    "Marcus",
+    "Ark",
+    "Tanis",
+    "headpiece"
+   ]
+  ],
+  [
+   1032,
+   "The Tavern in Nepal",
+   "Indy finds Marion in Nepal and learns that her father has died. Toht comes for the headpiece and a fight sets the tavern ablaze.",
+   [
+    "Marion",
+    "Indy",
+    "Toht",
+    "Nepal",
+    "headpiece"
    ]
   ],
   [
    1040,
-   "The Ravenwood medallion",
-   "Jones finds Marion Ravenwood in Nepal and seeks an artifact associated with her father. After a confrontation with German agents, Marion joins the expedition.",
+   "Cairo",
+   "Marion joins Indy, and Sallah tells them about the excavation at Tanis. Men working against Indy close in while he and Marion are in the city.",
    [
+    "Indy",
     "Marion",
-    "Toht",
-    "Nepal",
-    "Medallion",
-    "Abner"
+    "Sallah",
+    "Cairo",
+    "Tanis"
    ]
   ],
   [
-   1065,
-   "The desert excavation",
-   "Sallah helps Jones investigate the German excavation near Cairo. Jones discovers that Marion is alive and identifies the buried chamber containing the Ark.",
+   1048,
+   "The Basket and the Truck",
+   "Indy loses track of Marion during the pursuit and believes she dies when a truck explodes. Belloq finds him afterward and tells him they are alike.",
    [
-    "Sallah",
-    "Cairo",
-    "Tanis",
+    "Indy",
+    "Marion",
     "Belloq",
-    "Well of Souls",
+    "Cairo",
+    "trucks"
+   ]
+  ],
+  [
+   1056,
+   "The Map Room",
+   "A reading of the headpiece tells Indy and Sallah that the Germans have the wrong location. Indy enters the map room to find the burial site.",
+   [
+    "Indy",
+    "Sallah",
+    "headpiece",
+    "map room",
+    "Well of Souls"
+   ]
+  ],
+  [
+   1064,
+   "The Well of Souls",
+   "Indy finds Marion alive in the camp but leaves her tied up to keep the dig secret. His party reaches the Ark in a chamber full of snakes.",
+   [
+    "Indy",
+    "Marion",
+    "Sallah",
+    "Ark",
+    "snakes"
+   ]
+  ],
+  [
+   1072,
+   "Belloq Claims the Ark",
+   "Belloq and the Germans take the Ark from the dig. They put Marion in the chamber with Indy and seal them inside.",
+   [
+    "Belloq",
+    "Dietrich",
+    "Marion",
+    "Indy",
     "Ark"
    ]
   ],
   [
-   1090,
-   "The Ark recovered",
-   "Jones and Marion escape the chamber and recover the Ark from the German expedition. They leave Egypt aboard a freighter with assistance from its captain.",
+   1080,
+   "The Airfield",
+   "Indy and Marion get out of the underground chamber and reach the airfield. A fight prevents the Germans from taking the Ark away by plane.",
    [
-    "Ark",
+    "Indy",
     "Marion",
-    "Freighter",
-    "Katanga",
-    "Desert"
+    "airfield",
+    "plane",
+    "Ark"
    ]
   ],
   [
-   1112,
-   "The opening of the Ark",
-   "The Germans seize the Ark and take it to an isolated island. Its opening destroys the assembled antagonists, while Jones and Marion survive by refusing to look.",
+   1088,
+   "The Convoy",
+   "The Germans send the Ark away by truck. Indy pursues the convoy, takes the vehicle and brings the Ark back under his control.",
+   [
+    "Indy",
+    "Ark",
+    "truck",
+    "convoy",
+    "horse"
+   ]
+  ],
+  [
+   1096,
+   "Aboard the Bantu Wind",
+   "Katanga takes Indy, Marion and the Ark aboard his ship. A German submarine intercepts them, and Indy hides when the Germans board.",
+   [
+    "Katanga",
+    "Indy",
+    "Marion",
+    "Ark",
+    "submarine"
+   ]
+  ],
+  [
+   1104,
+   "The Island",
+   "The Germans take Marion and the Ark ashore. Indy tries to stop them but gives himself up when Belloq challenges him to destroy the relic.",
+   [
+    "Indy",
+    "Belloq",
+    "Marion",
+    "Ark",
+    "island"
+   ]
+  ],
+  [
+   1110,
+   "Opening the Ark",
+   "Belloq opens the Ark, and Indy tells Marion to close her eyes. The people watching the ceremony are killed, while Indy and Marion survive.",
    [
     "Ark",
     "Belloq",
-    "Toht",
-    "Dietrich",
     "Marion",
-    "Island"
+    "Indy",
+    "ceremony"
    ]
   ],
   [
    1115,
    "Washington",
-   "Government officials retain the Ark instead of allowing Jones to study it. He leaves with Marion as the artifact is placed in storage.",
+   "Officials tell Indy the Ark is being dealt with. A worker places its crate among countless others in a government warehouse.",
    [
-    "Washington",
-    "Warehouse",
-    "Ark",
+    "Indy",
     "Marion",
-    "Government"
+    "Marcus",
+    "Ark",
+    "warehouse"
    ]
   ],
   [
-   2025,
-   "Escape from Shanghai",
-   "A business meeting with Lao Che turns hostile, forcing Jones to escape with nightclub singer Willie Scott and his young companion Short Round. Their flight ends in India after they abandon the aircraft.",
+   2008,
+   "Club Obi Wan",
+   "Indy trades an artifact for a diamond in Shanghai. Lao Che poisons him, and Willie Scott is caught in the struggle over the antidote.",
    [
-    "Shanghai",
+    "Indy",
+    "Willie",
     "Lao Che",
-    "Willie",
-    "Short Round",
-    "India"
+    "antidote",
+    "Shanghai"
    ]
   ],
   [
-   2050,
+   2016,
+   "An Escape from Shanghai",
+   "Short Round helps Indy and Willie get out of the club and reach a plane. They learn too late that the flight belongs to Lao Che's people.",
+   [
+    "Short Round",
+    "Indy",
+    "Willie",
+    "Shanghai",
+    "plane"
+   ]
+  ],
+  [
+   2024,
+   "The Raft and the Village",
+   "After the pilots leave, the three escape the crashing plane and descend by raft. People from a nearby village take them in.",
+   [
+    "Indy",
+    "Willie",
+    "Short Round",
+    "raft",
+    "village"
+   ]
+  ],
+  [
+   2032,
+   "The Missing Stone",
+   "The villagers explain that their sacred stone and children were taken. Indy agrees to go to Pankot Palace to investigate.",
+   [
+    "Indy",
+    "village",
+    "children",
+    "stone",
+    "Pankot"
+   ]
+  ],
+  [
+   2040,
    "Pankot Palace",
-   "A village asks Jones to recover a sacred stone and its missing children. At Pankot Palace the travelers encounter a young maharajah and a court that conceals the source of the village's suffering.",
+   "The travellers reach the palace and meet the young Maharajah and Prime Minister Chattar Lal. A banquet offers a strained welcome.",
    [
-    "Village",
-    "Sankara stones",
-    "Pankot",
+    "Indy",
+    "Willie",
     "Maharajah",
-    "Chattar Lal"
+    "Chattar Lal",
+    "banquet"
    ]
   ],
   [
-   2075,
-   "The underground temple",
-   "Jones discovers a concealed cult led by Mola Ram and the enslaved children. The cult captures the travelers and temporarily subjects Jones to its influence.",
+   2048,
+   "The Hidden Passage",
+   "An attack on Indy leads him to look behind a statue. The three discover a passage beneath the palace and encounter a trap inside it.",
+   [
+    "Indy",
+    "Willie",
+    "Short Round",
+    "passage",
+    "trap"
+   ]
+  ],
+  [
+   2056,
+   "The Underground Ceremony",
+   "In a chamber below the palace, the group watches a sacrifice led by Mola Ram. Indy sees the stones at the ceremony and learns what the cult is doing below the palace.",
    [
     "Mola Ram",
-    "Thuggee",
-    "Children",
-    "Temple",
-    "Short Round"
+    "Indy",
+    "Willie",
+    "Short Round",
+    "stones"
    ]
   ],
   [
-   2098,
-   "The escape",
-   "Short Round helps Jones recover his senses and the companions free the children. They escape the mines and confront the cult at a bridge.",
+   2064,
+   "The Mines",
+   "Indy finds the missing children being forced to work. The cult captures him and Short Round, and Willie is taken as well.",
    [
+    "Indy",
+    "children",
     "Short Round",
     "Willie",
-    "Mines",
-    "Bridge",
-    "Sankara stones"
+    "mines"
    ]
   ],
   [
-   2113,
-   "The stone returned",
-   "Mola Ram dies during the confrontation and Jones returns a sacred stone to the village. The missing children are reunited with their families.",
+   2072,
+   "The Black Sleep",
+   "Mola Ram forces Indy to drink from a ceremonial cup. While Indy is under the cult's control, Willie is prepared for sacrifice.",
    [
     "Mola Ram",
-    "Village",
-    "Children",
-    "Stone",
-    "Willie"
+    "Indy",
+    "Willie",
+    "ritual",
+    "cup"
    ]
   ],
   [
-   3030,
-   "The missing professor",
-   "A childhood episode establishes Jones's interest in antiquities. In 1938 Walter Donovan recruits him to find the Holy Grail and reveals that the previous expedition leader was Jones's father.",
+   2080,
+   "Breaking the Spell",
+   "Short Round gets free and breaks the influence over Indy. Indy rescues Willie, then the three act to free the children and recover the stones.",
    [
-    "Cross of Coronado",
+    "Short Round",
+    "Indy",
+    "Willie",
+    "children",
+    "stones"
+   ]
+  ],
+  [
+   2088,
+   "The Mine Carts",
+   "The trio leaves the mine in a cart and is pursued along its tracks. The cult tries to stop their escape.",
+   [
+    "Indy",
+    "Willie",
+    "Short Round",
+    "mine carts",
+    "pursuit"
+   ]
+  ],
+  [
+   2096,
+   "Out of the Mine",
+   "Water rushes through the tunnels as the three seek daylight. They emerge near a deep gorge and cross a rope bridge.",
+   [
+    "Indy",
+    "Willie",
+    "Short Round",
+    "gorge",
+    "rope bridge"
+   ]
+  ],
+  [
+   2104,
+   "The Bridge",
+   "Indy cuts the bridge to escape being surrounded. Mola Ram and Indy struggle as the stones heat up, and Mola Ram falls.",
+   [
+    "Indy",
+    "Mola Ram",
+    "Willie",
+    "Short Round",
+    "stones"
+   ]
+  ],
+  [
+   2111,
+   "The Children Return",
+   "The surviving stone and the children are brought back to the village. Willie and Indy reconcile while the villagers celebrate.",
+   [
+    "Indy",
+    "Willie",
+    "Short Round",
+    "village",
+    "children"
+   ]
+  ],
+  [
+   2118,
+   "Closing Return",
+   "The village reunion brings the search for the stone to an end. The trio remains together as the adventure closes.",
+   [
+    "Indy",
+    "Willie",
+    "Short Round",
+    "stone",
+    "village"
+   ]
+  ],
+  [
+   3008,
+   "The Cross in Utah",
+   "A teenage Indy takes a cross from treasure hunters and tries to get it to a museum. The pursuit takes him onto a circus train.",
+   [
+    "Indy",
+    "Utah",
+    "cross",
+    "circus train",
+    "treasure hunters"
+   ]
+  ],
+  [
+   3016,
+   "The Cross Recovered",
+   "The boy loses the cross after seeking the sheriff's help. As an adult, Indy retrieves it from the collector's ship and brings it to Marcus.",
+   [
+    "Indy",
+    "cross",
+    "Marcus",
+    "ship",
+    "fedora"
+   ]
+  ],
+  [
+   3024,
+   "Donovan's Proposal",
+   "Walter Donovan shows Indy evidence of the Holy Grail and asks him to continue the search. Indy learns that his father, Henry, has disappeared while working on it.",
+   [
     "Donovan",
-    "Henry Jones",
+    "Indy",
+    "Henry",
     "Grail",
-    "Marcus"
+    "tablet"
    ]
   ],
   [
-   3055,
-   "Venice and the diary",
-   "Jones and Elsa Schneider search beneath a Venetian library for evidence of the Grail's location. A confrontation with Kazim's group leads Jones toward his imprisoned father.",
+   3032,
+   "Venice",
+   "Indy and Marcus meet Elsa Schneider and follow Henry's clues through a library. Indy and Elsa enter catacombs beneath the building.",
    [
+    "Indy",
+    "Marcus",
+    "Elsa",
     "Venice",
-    "Elsa",
-    "Kazim",
-    "Diary",
-    "Crusader"
+    "catacombs"
    ]
   ],
   [
-   3078,
+   3040,
+   "The Knight's Tomb",
+   "Indy finds a clue on a knight's shield before men set fire to the catacombs. He and Elsa escape and pursue their attackers by boat.",
+   [
+    "Indy",
+    "Elsa",
+    "shield",
+    "catacombs",
+    "boats"
+   ]
+  ],
+  [
+   3048,
+   "The Brotherhood",
+   "Kazim explains why his brotherhood guards the Grail's secret and tells Indy where Henry is held. Marcus leaves with the map while Indy heads to the castle.",
+   [
+    "Kazim",
+    "Indy",
+    "Henry",
+    "Marcus",
+    "castle"
+   ]
+  ],
+  [
+   3056,
    "Castle Brunwald",
-   "Jones rescues his father but discovers that Elsa and Donovan are working with the Germans. The two professors escape and seek to recover the diary.",
+   "Indy finds Henry at a castle on the Austrian border. Vogel's men seize them, and Elsa reveals that she is working with the Germans.",
    [
-    "Henry Jones",
+    "Indy",
+    "Henry",
     "Elsa",
-    "Donovan",
-    "Castle",
-    "Diary"
+    "Vogel",
+    "castle"
    ]
   ],
   [
-   3103,
-   "The desert pursuit",
-   "Jones reunites with Sallah and pursues the expedition carrying Marcus and Henry. The competing groups eventually converge on the temple associated with the Grail.",
+   3064,
+   "The Diary",
+   "Donovan reveals his part in the search as the Germans take Henry's diary. The Joneses escape confinement and decide to follow the diary to Berlin.",
    [
+    "Donovan",
+    "Indy",
+    "Henry",
+    "diary",
+    "Berlin"
+   ]
+  ],
+  [
+   3072,
+   "Out of Berlin",
+   "Indy gets the diary back from Elsa at a rally. He and Henry try to leave aboard an airship, then use a small plane to get away.",
+   [
+    "Indy",
+    "Henry",
+    "Elsa",
+    "diary",
+    "airship"
+   ]
+  ],
+  [
+   3080,
+   "The Road to Alexandretta",
+   "Father and son escape their pursuers and reach Sallah. The Germans gather vehicles and head into the desert with Marcus as their captive.",
+   [
+    "Indy",
+    "Henry",
     "Sallah",
     "Marcus",
+    "desert"
+   ]
+  ],
+  [
+   3088,
+   "The Desert Convoy",
+   "Kazim's brotherhood attacks the expedition. Indy and Sallah try to reach Marcus while the Germans press on in a tank.",
+   [
     "Kazim",
-    "Desert",
+    "Indy",
+    "Marcus",
+    "Sallah",
+    "tank"
+   ]
+  ],
+  [
+   3096,
+   "Over the Cliff",
+   "Indy frees Marcus and Henry during the tank pursuit. The tank goes over a cliff with Vogel, and Henry discovers that Indy survived.",
+   [
+    "Indy",
+    "Henry",
+    "Marcus",
+    "Vogel",
+    "tank"
+   ]
+  ],
+  [
+   3104,
+   "The Temple of the Grail",
+   "The expedition reaches the temple where the Grail is hidden. Donovan shoots Henry to make Indy risk the temple's trials.",
+   [
+    "Henry",
+    "Indy",
+    "Donovan",
+    "Elsa",
+    "temple"
+   ]
+  ],
+  [
+   3112,
+   "The Trials and the Cups",
+   "Henry's diary helps Indy pass the trials and reach an elderly knight guarding a room of cups. Donovan follows and dies after drinking from the cup Elsa selects.",
+   [
+    "Indy",
+    "knight",
+    "Donovan",
+    "Elsa",
     "Grail"
    ]
   ],
   [
-   3122,
-   "The Grail chamber",
-   "Donovan wounds Henry to force Jones through the temple's trials. Jones selects the genuine Grail and heals his father, but Elsa's attempt to remove it causes the chamber to collapse.",
+   3120,
+   "Beyond the Seal",
+   "Indy chooses a plain cup and uses it to heal Henry. Elsa takes it past the seal and falls as the temple breaks apart.",
    [
-    "Grail Knight",
-    "Donovan",
-    "Elsa",
+    "Indy",
     "Henry",
-    "Temple"
+    "Elsa",
+    "Grail",
+    "seal"
    ]
   ],
   [
-   3125,
-   "Leaving the temple",
-   "Henry persuades his son to abandon the Grail. The surviving companions leave together, and Henry explains the origin of his son's nickname.",
+   3127,
+   "Riding Away",
+   "Henry persuades Indy to let the Grail go. Indy, Henry, Marcus and Sallah leave the temple and ride away together.",
    [
+    "Indy",
     "Henry",
-    "Indiana",
     "Marcus",
     "Sallah",
     "Grail"
    ]
   ],
   [
-   4030,
-   "The warehouse",
-   "Soviet agents led by Irina Spalko force Jones to locate an unusual object in a military warehouse. His companion Mac reveals divided loyalties, and Jones escapes the facility.",
+   4008,
+   "Hangar 51",
+   "Soviet soldiers bring Indy and his colleague Mac to a military warehouse. Irina Spalko demands that Indy help her find a crate stored there.",
    [
-    "Spalko",
+    "Indy",
     "Mac",
-    "Warehouse",
-    "Cold War",
-    "Indiana"
+    "Spalko",
+    "warehouse",
+    "crate"
    ]
   ],
   [
-   4055,
-   "A message from Oxley",
-   "A young man named Mutt Williams seeks Jones's help finding Harold Oxley. Their investigation in Peru leads to an unusual crystal skull buried with a conquistador.",
+   4016,
+   "A Race Out of the Hangar",
+   "Indy locates the crate and tries to escape. Mac sides with the Soviets as Indy fights his way out of the installation.",
    [
+    "Indy",
+    "Mac",
+    "Spalko",
+    "warehouse",
+    "escape"
+   ]
+  ],
+  [
+   4024,
+   "The Test Town",
+   "Indy reaches an empty model town during preparations for a nuclear test. He survives the blast, and government agents question him afterward.",
+   [
+    "Indy",
+    "test town",
+    "blast",
+    "agents",
+    "desert"
+   ]
+  ],
+  [
+   4032,
+   "A Message for Indy",
+   "The college puts Indy on leave, and Dean Stanforth explains the pressure he is under. A young man named Mutt asks Indy to help locate Harold Oxley.",
+   [
+    "Indy",
+    "Stanforth",
+    "Mutt",
+    "Oxley",
+    "college"
+   ]
+  ],
+  [
+   4040,
+   "The Letter",
+   "Mutt tells Indy what happened to Oxley and his mother. They escape Soviet pursuers and use the information in Oxley's letter to travel to Peru.",
+   [
+    "Indy",
+    "Mutt",
+    "Oxley",
+    "letter",
+    "Peru"
+   ]
+  ],
+  [
+   4048,
+   "Oxley's Trail",
+   "Indy and Mutt examine clues Oxley left behind in Peru. They follow the trail to a graveyard associated with the search for the crystal skull.",
+   [
+    "Indy",
     "Mutt",
     "Oxley",
     "Peru",
-    "Crystal skull",
-    "Orellana"
+    "graveyard"
+   ]
+  ],
+  [
+   4056,
+   "The Crystal Skull",
+   "Indy and Mutt find the skull in a burial chamber. Soviet soldiers catch them as they leave with it.",
+   [
+    "Indy",
+    "Mutt",
+    "skull",
+    "graveyard",
+    "Soviets"
+   ]
+  ],
+  [
+   4064,
+   "The Jungle Camp",
+   "Spalko tries to make Indy interpret the skull and brings in the disoriented Oxley. Indy discovers that Mutt's mother is Marion Ravenwood.",
+   [
+    "Indy",
+    "Spalko",
+    "Oxley",
+    "Marion",
+    "skull"
+   ]
+  ],
+  [
+   4072,
+   "The Attempt to Escape",
+   "Indy and Marion try to get away from the camp and become trapped in a sandpit. Marion reveals that Mutt is Indy's son before they are pulled out.",
+   [
+    "Indy",
+    "Marion",
+    "Mutt",
+    "sandpit",
+    "escape"
    ]
   ],
   [
    4080,
-   "The jungle captives",
-   "The Soviets capture Jones and reunite him with Marion and the confused Oxley. Marion reveals that Mutt is Jones's son as the group searches for a way to escape.",
+   "Toward Akator",
+   "Oxley provides a way to continue toward the city. The captives and their guards travel through the jungle before a struggle breaks out among the vehicles.",
    [
-    "Marion",
-    "Mutt",
     "Oxley",
+    "Indy",
     "Spalko",
-    "Crystal skull"
+    "Akator",
+    "jungle"
    ]
   ],
   [
-   4105,
-   "The route to Akator",
-   "Jones and his companions escape the Soviet convoy and follow clues toward a legendary city. Mac continues secretly assisting Spalko's expedition.",
+   4088,
+   "The Jungle Pursuit",
+   "The group fights over the skull as vehicles race through the jungle. Mutt and Marion help keep the group's escape going.",
    [
-    "Akator",
-    "Mac",
+    "Mutt",
     "Marion",
+    "Indy",
+    "Spalko",
+    "skull"
+   ]
+  ],
+  [
+   4096,
+   "Ants and Waterfalls",
+   "The chase reaches a swarm of ants, and the survivors escape downriver. Successive falls carry Indy and the others toward Akator.",
+   [
+    "Indy",
+    "ants",
+    "river",
+    "waterfalls",
+    "Akator"
+   ]
+  ],
+  [
+   4104,
+   "The City",
+   "Indy and the group find the entrance to Akator. Oxley guides them through the city while the Soviets follow.",
+   [
+    "Indy",
     "Oxley",
-    "Jungle"
+    "Akator",
+    "skull",
+    "Spalko"
+   ]
+  ],
+  [
+   4112,
+   "Returning the Skull",
+   "Spalko returns the skull to a body in the chamber and demands knowledge. The chamber begins to break apart, killing Spalko as Indy and the others flee.",
+   [
+    "Spalko",
+    "Indy",
+    "Oxley",
+    "skull",
+    "chamber"
    ]
   ],
   [
    4120,
-   "The city of knowledge",
-   "The skull is reunited with the beings from whom it was taken. Spalko is destroyed by the knowledge she demands, and Mac is lost as the chamber collapses.",
+   "A New Start",
+   "Indy and the survivors get clear as the city collapses. Back home, Indy and Marion marry.",
    [
-    "Akator",
-    "Spalko",
-    "Mac",
-    "Skull",
-    "Interdimensional beings"
-   ]
-  ],
-  [
-   4122,
-   "A new family",
-   "Jones returns to academic life and marries Marion. Mutt joins the celebration, now aware of his relationship with his father.",
-   [
+    "Indy",
     "Marion",
-    "Indiana",
     "Mutt",
-    "Wedding",
-    "College"
+    "Akator",
+    "wedding"
    ]
   ],
   [
-   5025,
-   "The wartime dial",
-   "In 1944 Jones and Basil Shaw recover part of an ancient device while escaping German forces. Scientist Jürgen Voller also seeks the artifact for his own purposes.",
+   5008,
+   "The Castle in 1944",
+   "Indy is held by German soldiers while trying to recover an artifact. He escapes and looks for his colleague Basil Shaw.",
    [
+    "Indy",
+    "Basil",
+    "castle",
+    "German soldiers",
+    "artifact"
+   ]
+  ],
+  [
+   5016,
+   "The Train",
+   "Indy finds Basil aboard a train carrying seized objects. They encounter a German scientist who recognizes the value of a piece of Archimedes' dial.",
+   [
+    "Indy",
     "Basil",
     "Voller",
-    "Antikythera",
-    "Train",
-    "1944"
+    "train",
+    "dial"
    ]
   ],
   [
-   5060,
-   "A visitor in New York",
-   "In 1969 the retiring Jones meets his goddaughter Helena Shaw, who seeks the device studied by her father. After Voller's associates intervene, Jones follows Helena abroad.",
+   5024,
+   "The River",
+   "Indy and Basil take the dial fragment from the train and survive the escape. The story moves to an older Indy living in New York.",
    [
+    "Indy",
+    "Basil",
+    "dial",
+    "river",
+    "New York"
+   ]
+  ],
+  [
+   5032,
+   "Helena",
+   "On his retirement day, Indy encounters Helena Shaw, Basil's daughter and his goddaughter. Her questions bring him back to the dial and his promise to Basil.",
+   [
+    "Indy",
     "Helena",
+    "Basil",
     "New York",
-    "Voller",
-    "Antikythera",
-    "Retirement"
+    "retirement"
    ]
   ],
   [
-   5090,
-   "Tangier and the sea",
-   "Jones encounters Helena and her young associate Teddy in Tangier. They obtain further clues with help from Jones's old friend Renaldo, while Voller's pursuit leaves Renaldo dead.",
+   5040,
+   "The College Pursuit",
+   "Voller's associates pursue Helena and Indy after she takes the dial fragment. Indy gets away amid the crowds celebrating the moon landing.",
    [
-    "Tangier",
-    "Teddy",
-    "Renaldo",
+    "Indy",
     "Helena",
+    "Klaber",
+    "Voller",
+    "parade"
+   ]
+  ],
+  [
+   5048,
+   "Leaving New York",
+   "Indy learns that Helena is taking the fragment abroad. Sallah helps him leave New York and follow her to Morocco.",
+   [
+    "Indy",
+    "Sallah",
+    "Helena",
+    "Morocco",
+    "dial"
+   ]
+  ],
+  [
+   5056,
+   "The Auction",
+   "Indy reaches Helena at an auction in Tangier. Voller arrives as well, and the sale breaks down around the competing claims to the dial.",
+   [
+    "Indy",
+    "Helena",
+    "Voller",
+    "Tangier",
+    "auction"
+   ]
+  ],
+  [
+   5064,
+   "Across Tangier",
+   "Helena and Indy escape the fighting with help from Teddy. They look for the information they need to get ahead of Voller.",
+   [
+    "Indy",
+    "Helena",
+    "Teddy",
+    "Tangier",
     "Voller"
    ]
   ],
   [
-   5120,
-   "The tomb of Archimedes",
-   "The companions locate evidence in Sicily that leads to the missing part of the dial. Voller captures Jones and prepares to use the assembled device to alter history.",
+   5072,
+   "Renaldo's Boat",
+   "Indy brings Helena and Teddy to Renaldo, a diver he knows. Renaldo takes them out to search a shipwreck for another clue.",
+   [
+    "Indy",
+    "Renaldo",
+    "Helena",
+    "Teddy",
+    "boat"
+   ]
+  ],
+  [
+   5080,
+   "Underwater",
+   "The divers retrieve a tablet from the wreck. Its markings offer a route toward the missing part of the dial.",
+   [
+    "Indy",
+    "Helena",
+    "Renaldo",
+    "tablet",
+    "shipwreck"
+   ]
+  ],
+  [
+   5088,
+   "Voller Boards",
+   "Voller and his men board the boat and demand what the divers found. Voller kills Renaldo, and Helena helps get Indy and Teddy away.",
+   [
+    "Voller",
+    "Renaldo",
+    "Indy",
+    "Helena",
+    "boat"
+   ]
+  ],
+  [
+   5096,
+   "Sicily",
+   "The group follows the clues to Sicily. They search a cave associated with Archimedes as Voller's men close in.",
    [
     "Sicily",
-    "Archimedes",
-    "Dial",
-    "Voller",
-    "Helena"
+    "Indy",
+    "Helena",
+    "Teddy",
+    "Archimedes"
    ]
   ],
   [
-   5140,
-   "The ancient siege",
-   "The dial leads Voller's aircraft to the ancient siege of Syracuse instead of his intended destination. Voller's party perishes, and Helena prevents the wounded Jones from remaining in the past.",
+   5104,
+   "The Tomb",
+   "Indy and Helena find Archimedes' tomb and the other piece of the dial. The objects in the tomb raise questions that the two cannot yet answer.",
    [
+    "Indy",
+    "Helena",
+    "Archimedes",
+    "dial",
+    "tomb"
+   ]
+  ],
+  [
+   5112,
+   "Voller's Plan",
+   "Voller takes the completed dial and forces Indy aboard his plane. He plans to use it to reach wartime Germany and change the outcome of the war.",
+   [
+    "Voller",
+    "Indy",
+    "Klaber",
+    "dial",
+    "plane"
+   ]
+  ],
+  [
+   5120,
+   "Into the Fissure",
+   "Helena reaches the plane and Teddy follows in another one. Voller follows the dial toward an opening while Indy questions his calculations.",
+   [
+    "Indy",
+    "Helena",
+    "Teddy",
+    "Voller",
+    "fissure"
+   ]
+  ],
+  [
+   5128,
+   "The Siege of Syracuse",
+   "The planes emerge above an ancient battle rather than in the era Voller expected. Voller's aircraft crashes as Indy and Helena descend into the fighting.",
+   [
+    "Indy",
+    "Helena",
+    "Voller",
     "Syracuse",
-    "Archimedes",
-    "Voller",
-    "Helena",
-    "Time travel"
+    "planes"
    ]
   ],
   [
-   5143,
-   "Returning home",
-   "Jones awakens in his apartment in 1969. Marion returns, and the two begin to reconnect after their family tragedy.",
+   5136,
+   "Archimedes",
+   "Indy and Helena meet Archimedes. Indy wants to stay, but Helena decides to bring him back to his own time.",
    [
-    "Marion",
-    "Indiana",
+    "Indy",
     "Helena",
+    "Archimedes",
+    "Syracuse",
+    "choice"
+   ]
+  ],
+  [
+   5144,
+   "Back Home",
+   "Indy awakens in New York after Helena brings him back. Marion returns and the two reconnect in his apartment.",
+   [
+    "Indy",
+    "Helena",
+    "Marion",
     "New York",
-    "Reconciliation"
+    "apartment"
+   ]
+  ],
+  [
+   5152,
+   "At the Apartment",
+   "Indy and Marion are left together while their friends and relatives go out. The apartment reunion ends the search for the dial.",
+   [
+    "Indy",
+    "Marion",
+    "apartment",
+    "Helena",
+    "dial"
    ]
   ]
  ],
@@ -401,892 +1001,858 @@
    "id": "indy",
    "name": "Indiana Jones",
    "role": "Archaeologist",
+   "from": 1008,
+   "dead": null,
+   "main": true,
    "facts": [
     [
-     1020,
-     "Teaches archaeology and undertakes expeditions for antiquities."
+     1016,
+     "Belloq takes the idol he recovered."
     ],
     [
-     1040,
-     "Reunites with Marion Ravenwood."
+     1024,
+     "The government asks for his help finding the Ark."
     ],
     [
-     1112,
-     "Survives the opening of the Ark."
+     1110,
+     "He and Marion survive the opening of the Ark."
     ],
     [
-     2113,
-     "Returns a sacred stone to an Indian village."
+     2080,
+     "Short Round frees him from the cult's influence."
     ],
     [
-     3125,
-     "Reconciles with his father."
+     3008,
+     "As a teenager, he tries to preserve the Cross of Coronado for a museum."
     ],
     [
-     4080,
-     "Learns that Mutt is his son."
+     3120,
+     "He uses the Grail to heal his father."
     ],
     [
-     4122,
-     "Marries Marion."
+     4072,
+     "Marion tells him he is Mutt's father."
     ],
     [
-     5143,
-     "Reunites with Marion after their separation."
+     4120,
+     "He marries Marion."
+    ],
+    [
+     5136,
+     "He meets Archimedes and asks to stay in the past."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 1020,
-   "rename": [
-    [
-     3125,
-     "Henry Jones Jr."
-    ]
-   ]
+   "rename": []
   },
   {
    "id": "marion",
    "name": "Marion Ravenwood",
-   "role": "Nepal tavern owner",
+   "role": "Nepal tavern keeper",
+   "from": 1032,
+   "dead": null,
+   "main": true,
    "facts": [
     [
-     1040,
-     "Possesses a medallion inherited from her father Abner."
+     1032,
+     "She has the headpiece her father studied."
     ],
     [
-     1040,
-     "Previously had a relationship with Jones."
+     1064,
+     "Indy finds her alive in the German camp."
     ],
     [
-     1065,
-     "Survives an apparent death in Cairo."
+     1110,
+     "She keeps her eyes shut when the Ark opens."
     ],
     [
-     1112,
-     "Survives the opening of the Ark alongside Jones."
+     4064,
+     "Indy finds her held at Spalko's camp."
     ],
     [
-     4080,
-     "Reveals that Mutt is their son."
+     4072,
+     "She tells Indy that Mutt is his son."
     ],
     [
-     4122,
-     "Marries Jones."
-    ],
-    [
-     5143,
-     "Returns to Jones after their separation."
+     5144,
+     "She returns to Indy's apartment after he comes back."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 1040
+   "rename": []
   },
   {
    "id": "belloq",
    "name": "René Belloq",
    "role": "Rival archaeologist",
+   "from": 1016,
+   "dead": 1110,
+   "main": false,
    "facts": [
     [
-     1020,
-     "Takes a recovered idol from Jones."
+     1016,
+     "He takes the idol from Indy."
     ],
     [
-     1065,
-     "Works with the German expedition in Egypt."
+     1072,
+     "He takes possession of the Ark at the Well of Souls."
     ],
     [
-     1090,
-     "Seeks the Ark for his own archaeological ambitions."
-    ],
-    [
-     1112,
-     "Dies when the Ark is opened."
+     1110,
+     "He dies after opening the Ark."
     ]
    ],
-   "main": true,
-   "dead": 1112,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "sallah",
    "name": "Sallah",
-   "role": "Egyptian excavation specialist",
+   "role": "Indy's contact in Cairo",
+   "from": 1040,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     1065,
-     "Assists in identifying the location of the Ark."
+     1040,
+     "He explains the German excavations at Tanis."
     ],
     [
-     1065,
-     "Helps Jones investigate the German excavation."
+     1056,
+     "He helps Indy interpret the headpiece and locate the Ark."
     ],
     [
-     3103,
-     "Helps Jones pursue the Grail expedition."
-    ],
-    [
-     5060,
-     "Helps Jones leave New York."
+     3088,
+     "He helps Indy pursue the expedition in the desert."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "marcus",
    "name": "Marcus Brody",
-   "role": "Museum colleague",
+   "role": "Museum representative",
+   "from": 1016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     1020,
-     "Works with Jones in the academic world."
+     1016,
+     "He brings Indy to meet the government agents."
     ],
     [
      1115,
-     "Is disappointed that the government retains the Ark."
+     "He is with Indy when the officials discuss the Ark."
     ],
     [
-     3030,
-     "Joins the Grail investigation."
-    ],
-    [
-     3103,
-     "Is captured by the German expedition."
-    ],
-    [
-     3125,
-     "Leaves the temple with his friends."
-    ],
-    [
-     4030,
-     "Has died before the events of 1957."
+     3096,
+     "He escapes the German tank with Henry and Indy."
     ]
    ],
-   "main": true,
-   "dead": 4030,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "toht",
    "name": "Arnold Toht",
-   "role": "German intelligence agent",
+   "role": "German operative",
+   "from": 1032,
+   "dead": 1110,
+   "main": false,
    "facts": [
     [
-     1040,
-     "Attempts to obtain Marion's medallion."
+     1032,
+     "He comes to Marion's tavern for the headpiece."
     ],
     [
-     1065,
-     "Participates in the German search for the Ark."
-    ],
-    [
-     1112,
-     "Dies when the Ark is opened."
+     1110,
+     "He dies at the opening of the Ark."
     ]
    ],
-   "main": false,
-   "dead": 1112,
-   "from": 1040
+   "rename": []
   },
   {
    "id": "dietrich",
    "name": "Colonel Dietrich",
-   "role": "German expedition officer",
+   "role": "German commander",
+   "from": 1072,
+   "dead": 1110,
+   "main": false,
    "facts": [
     [
-     1065,
-     "Oversees military operations at the excavation."
+     1072,
+     "He is among the Germans who seize the Ark."
     ],
     [
-     1090,
-     "Attempts to retain the recovered Ark."
-    ],
-    [
-     1112,
-     "Dies during the opening ceremony."
+     1110,
+     "He dies when the Ark is opened."
     ]
    ],
-   "main": false,
-   "dead": 1112,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "katanga",
    "name": "Captain Katanga",
-   "role": "Freighter captain",
+   "role": "Ship captain",
+   "from": 1096,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     1090,
-     "Provides passage to Jones and Marion."
-    ],
-    [
-     1090,
-     "Transports the Ark aboard his ship."
-    ],
-    [
-     1112,
-     "Attempts to protect his passengers during the German interception."
+     1096,
+     "He takes Indy and Marion aboard and conceals Indy's whereabouts when the Germans come."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 1090
+   "rename": []
   },
   {
    "id": "short",
    "name": "Short Round",
-   "role": "Young traveling companion",
+   "role": "Indy's companion",
+   "from": 2016,
+   "dead": null,
+   "main": true,
    "facts": [
     [
-     2025,
-     "Helps Jones escape Shanghai."
+     2016,
+     "He helps Indy and Willie escape Shanghai."
     ],
     [
-     2050,
-     "Accompanies Jones and Willie to Pankot Palace."
-    ],
-    [
-     2098,
-     "Breaks the cult's influence over Jones."
-    ],
-    [
-     2113,
-     "Helps return the children to their village."
+     2080,
+     "He frees Indy from the cult's control."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "willie",
    "name": "Willie Scott",
    "role": "Nightclub singer",
+   "from": 2008,
+   "dead": null,
+   "main": true,
    "facts": [
     [
-     2025,
-     "Escapes with Jones and Short Round."
+     2008,
+     "She gets caught in the struggle at Club Obi Wan."
     ],
     [
-     2025,
-     "Performs at a nightclub in Shanghai."
+     2072,
+     "The cult prepares her for sacrifice."
     ],
     [
-     2075,
-     "Is captured by Mola Ram's cult."
-    ],
-    [
-     2113,
-     "Survives the expedition and kisses Jones."
+     2111,
+     "She reconciles with Indy after the village reunion."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "lao",
    "name": "Lao Che",
-   "role": "Shanghai crime boss",
+   "role": "Shanghai businessman",
+   "from": 2008,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2025,
-     "Attempts to poison Jones during their meeting."
+     2008,
+     "His deal with Indy ends in a fight over an antidote."
     ],
     [
-     2025,
-     "Controls the aircraft used in the companions' escape."
-    ],
-    [
-     2025,
-     "Negotiates an exchange with Jones."
+     2016,
+     "His people operate the plane the group boards."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "mola",
    "name": "Mola Ram",
-   "role": "Cult high priest",
+   "role": "Underground cult leader",
+   "from": 2056,
+   "dead": 2104,
+   "main": false,
    "facts": [
     [
-     2075,
-     "Leads the cult operating beneath Pankot Palace."
+     2056,
+     "He leads the ceremony below the palace."
     ],
     [
-     2075,
-     "Subjects Jones to a ritual that suppresses his free will."
+     2072,
+     "He forces Indy to drink from a ceremonial cup."
     ],
     [
-     2075,
-     "Uses enslaved children to search for sacred stones."
-    ],
-    [
-     2113,
-     "Dies during the confrontation at the bridge."
+     2104,
+     "He falls from the bridge."
     ]
    ],
-   "main": true,
-   "dead": 2113,
-   "from": 2075
+   "rename": []
   },
   {
    "id": "chattar",
    "name": "Chattar Lal",
-   "role": "Palace prime minister",
+   "role": "Prime minister",
+   "from": 2040,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2050,
-     "Denies claims about the cult."
+     2040,
+     "He welcomes the visitors to Pankot Palace."
     ],
     [
-     2050,
-     "Welcomes the travelers to Pankot Palace."
-    ],
-    [
-     2075,
-     "Is revealed to participate in the concealed cult."
+     2072,
+     "He is involved with the cult below the palace."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 2050
+   "rename": []
   },
   {
    "id": "maharajah",
-   "name": "Zalim Singh",
-   "role": "Young maharajah",
+   "name": "Maharajah of Pankot",
+   "role": "Young ruler",
+   "from": 2040,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2050,
-     "Rules Pankot Palace as a child."
+     2040,
+     "He meets the visitors at the palace."
     ],
     [
-     2075,
-     "Is under the cult's influence."
-    ],
-    [
-     2098,
-     "Is freed from that influence by Short Round."
+     2080,
+     "Short Round intervenes when the Maharajah is under the cult's influence."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 2050
+   "rename": []
   },
   {
    "id": "henry",
    "name": "Henry Jones Sr.",
    "role": "Grail scholar",
+   "from": 3024,
+   "dead": null,
+   "main": true,
    "facts": [
     [
-     3030,
-     "Is Jones's father and has disappeared while searching for the Grail."
+     3024,
+     "Donovan tells Indy that Henry disappeared while searching for the Grail."
     ],
     [
-     3055,
-     "His diary contains clues to the Grail."
+     3056,
+     "Indy finds him at Castle Brunwald."
     ],
     [
-     3078,
-     "Is rescued from German captivity."
+     3104,
+     "Donovan shoots him to force Indy into the temple."
     ],
     [
-     3122,
-     "Is healed using the Grail."
-    ],
-    [
-     3125,
-     "Persuades his son to abandon the artifact."
-    ],
-    [
-     4030,
-     "Has died before the events of 1957."
+     3127,
+     "He persuades Indy to abandon the cup."
     ]
    ],
-   "main": true,
-   "dead": 4030,
-   "from": 3030
+   "rename": []
   },
   {
    "id": "donovan",
    "name": "Walter Donovan",
-   "role": "Wealthy antiquities patron",
+   "role": "Grail expedition sponsor",
+   "from": 3024,
+   "dead": 3112,
+   "main": false,
    "facts": [
     [
-     3030,
-     "Recruits Jones to find the Grail."
+     3024,
+     "He asks Indy to continue Henry's search."
     ],
     [
-     3078,
-     "Is revealed to be collaborating with the Germans."
+     3064,
+     "He reveals that he is working with the Germans."
     ],
     [
-     3122,
-     "Dies after drinking from a false Grail."
-    ],
-    [
-     3122,
-     "Wounds Henry to force Jones to find the Grail."
+     3112,
+     "He dies after choosing the wrong cup."
     ]
    ],
-   "main": true,
-   "dead": 3122,
-   "from": 3030
+   "rename": []
   },
   {
    "id": "elsa",
    "name": "Elsa Schneider",
-   "role": "Austrian archaeologist",
+   "role": "Grail researcher",
+   "from": 3032,
+   "dead": 3120,
+   "main": false,
    "facts": [
     [
-     3055,
-     "Assists Jones in Venice."
+     3032,
+     "She helps Indy follow the clues in Venice."
     ],
     [
-     3078,
-     "Is revealed to be working with Donovan and the Germans."
+     3056,
+     "She reveals her alliance with the Germans."
     ],
     [
-     3122,
-     "Falls into a chasm while trying to recover the true Grail."
+     3112,
+     "She chooses a cup for Donovan."
     ],
     [
-     3122,
-     "Selects the false Grail for Donovan."
+     3120,
+     "She falls while trying to recover the Grail."
     ]
    ],
-   "main": true,
-   "dead": 3122,
-   "from": 3055
+   "rename": []
   },
   {
    "id": "kazim",
    "name": "Kazim",
-   "role": "Grail protector",
+   "role": "Brotherhood member",
+   "from": 3048,
+   "dead": 3088,
+   "main": false,
    "facts": [
     [
-     3055,
-     "Belongs to a brotherhood protecting the Grail."
+     3048,
+     "He tells Indy where Henry is held."
     ],
     [
-     3055,
-     "Leads men attempting to stop the Grail investigation."
-    ],
-    [
-     3103,
-     "Is killed while opposing the German expedition."
+     3088,
+     "He is killed in the conflict with the German convoy."
     ]
    ],
-   "main": false,
-   "dead": 3103,
-   "from": 3055
+   "rename": []
   },
   {
    "id": "vogel",
    "name": "Colonel Vogel",
-   "role": "German military officer",
+   "role": "German officer",
+   "from": 3056,
+   "dead": 3096,
+   "main": false,
    "facts": [
     [
-     3078,
-     "Oversees the prisoners at Castle Brunwald."
+     3056,
+     "He holds Henry at Castle Brunwald."
     ],
     [
-     3103,
-     "Dies during the tank confrontation."
-    ],
-    [
-     3103,
-     "Pursues Jones and his companions in the desert."
+     3096,
+     "He goes over a cliff with the tank."
     ]
    ],
-   "main": false,
-   "dead": 3103,
-   "from": 3078
+   "rename": []
   },
   {
    "id": "knight",
-   "name": "Grail Knight",
-   "role": "Ancient temple guardian",
+   "name": "The Grail Knight",
+   "role": "Grail guardian",
+   "from": 3112,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     3122,
-     "Explains the danger of choosing the wrong vessel."
-    ],
-    [
-     3122,
-     "Guards the chamber containing the Grail."
-    ],
-    [
-     3122,
-     "Witnesses Jones selecting the genuine Grail."
+     3112,
+     "He guards the room of cups and watches Indy choose the vessel."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 3122
+   "rename": []
   },
   {
    "id": "spalko",
    "name": "Irina Spalko",
-   "role": "Soviet expedition leader",
+   "role": "Soviet officer",
+   "from": 4008,
+   "dead": 4112,
+   "main": false,
    "facts": [
     [
-     4030,
-     "Commands the Soviet search for an unusual artifact."
+     4008,
+     "She forces Indy to help locate a crate at Hangar 51."
     ],
     [
-     4080,
-     "Seeks Oxley's knowledge of the skull."
+     4064,
+     "She wants Indy to interpret the skull."
     ],
     [
-     4105,
-     "Pursues the companions to Akator."
-    ],
-    [
-     4120,
-     "Dies after demanding knowledge from the beings."
+     4112,
+     "She demands knowledge after returning the skull and dies in the chamber."
     ]
    ],
-   "main": true,
-   "dead": 4120,
-   "from": 4030
+   "rename": []
   },
   {
    "id": "mac",
-   "name": "George McHale",
-   "role": "Jones's former colleague",
+   "name": "George “Mac” McHale",
+   "role": "Indy's colleague",
+   "from": 4008,
+   "dead": 4112,
+   "main": false,
    "facts": [
     [
-     4030,
-     "Accompanies Jones at the warehouse."
+     4016,
+     "He sides with the Soviets during the escape from the warehouse."
     ],
     [
-     4030,
-     "Is revealed to be cooperating with Soviet agents."
-    ],
-    [
-     4105,
-     "Secretly helps Spalko follow Jones."
-    ],
-    [
-     4120,
-     "Is lost during the destruction of Akator."
+     4112,
+     "He is swept into the chamber as it comes apart."
     ]
    ],
-   "main": true,
-   "dead": 4120,
-   "from": 4030
+   "rename": []
   },
   {
    "id": "mutt",
    "name": "Mutt Williams",
-   "role": "Young adventurer",
+   "role": "Young motorcyclist",
+   "from": 4032,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4055,
-     "Accompanies Jones to Peru."
+     4032,
+     "He asks Indy to help find Oxley."
     ],
     [
-     4055,
-     "Asks Jones to find Harold Oxley."
-    ],
-    [
-     4080,
-     "Learns that Jones is his father."
-    ],
-    [
-     4122,
-     "Attends his parents' wedding."
-    ],
-    [
-     5060,
-     "Has died during military service in Vietnam."
+     4072,
+     "Marion tells Indy that Mutt is his son."
     ]
    ],
-   "main": true,
-   "dead": 5060,
-   "from": 4055,
-   "rename": [
-    [
-     4080,
-     "Henry Jones III"
-    ]
-   ]
+   "rename": []
   },
   {
    "id": "oxley",
    "name": "Harold Oxley",
-   "role": "Missing archaeologist",
+   "role": "Missing researcher",
+   "from": 4032,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4055,
-     "Has disappeared while researching a crystal skull."
+     4040,
+     "His letter sends Indy and Mutt toward Peru."
     ],
     [
-     4080,
-     "Is found in a confused state after prolonged contact with the skull."
+     4064,
+     "He appears disoriented in the jungle camp."
     ],
     [
-     4105,
-     "Provides clues to the route to Akator."
-    ],
-    [
-     4120,
-     "Recovers his clarity after the skull is returned."
+     4104,
+     "He helps lead the others through Akator."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 4055
+   "rename": []
   },
   {
    "id": "stanforth",
    "name": "Dean Charles Stanforth",
-   "role": "College administrator",
+   "role": "College dean",
+   "from": 4032,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4030,
-     "Is Jones's colleague at the college."
-    ],
-    [
-     4055,
-     "Supports Jones during official scrutiny of his activities."
-    ],
-    [
-     4122,
-     "Is present when Jones resumes his academic career."
+     4032,
+     "He explains the pressure on the college after the government investigation."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 4030
+   "rename": []
   },
   {
    "id": "basil",
    "name": "Basil Shaw",
-   "role": "British archaeologist",
+   "role": "Indy's colleague",
+   "from": 5008,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     5025,
-     "Helps Jones recover a portion of the ancient dial."
+     5016,
+     "He helps Indy recover the dial fragment from the train."
     ],
     [
-     5025,
-     "Is fascinated by the device's potential significance."
-    ],
-    [
-     5060,
-     "His research motivates Helena's pursuit of the artifact."
-    ],
-    [
-     5060,
-     "Is Helena's father and has died before 1969."
+     5032,
+     "Helena recalls the work he did on the dial."
     ]
    ],
-   "main": true,
-   "dead": 5060,
-   "from": 5025
+   "rename": []
   },
   {
    "id": "helena",
    "name": "Helena Shaw",
-   "role": "Antiquities dealer",
+   "role": "Indy's goddaughter",
+   "from": 5032,
+   "dead": null,
+   "main": true,
    "facts": [
     [
-     5060,
-     "Is Jones's goddaughter and Basil's daughter."
+     5032,
+     "She asks Indy about her father's work."
     ],
     [
-     5060,
-     "Seeks the dial studied by her father."
+     5056,
+     "She tries to sell the dial fragment in Tangier."
     ],
     [
-     5090,
-     "Works with Teddy in Tangier."
-    ],
-    [
-     5120,
-     "Helps locate the missing part of the device."
-    ],
-    [
-     5140,
-     "Returns the wounded Jones to the present against his wishes."
+     5136,
+     "She insists Indy must return to his own time."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 5060
+   "rename": []
   },
   {
    "id": "voller",
    "name": "Jürgen Voller",
    "role": "Scientist",
+   "from": 5016,
+   "dead": 5128,
+   "main": false,
    "facts": [
     [
-     5025,
-     "Seeks the ancient dial."
+     5016,
+     "He recognizes the dial fragment on the train."
     ],
     [
-     5025,
-     "Works for Germany during the Second World War."
+     5112,
+     "He intends to use the completed dial to change the outcome of the war."
     ],
     [
-     5060,
-     "Operates in the United States under an assumed identity."
-    ],
-    [
-     5120,
-     "Intends to change the outcome of the war."
-    ],
-    [
-     5140,
-     "Dies after traveling to the wrong historical period."
+     5128,
+     "His plane crashes at the ancient siege."
     ]
    ],
-   "main": true,
-   "dead": 5140,
-   "from": 5025,
-   "rename": [
-    [
-     5060,
-     "Dr. Schmidt"
-    ]
-   ]
+   "rename": []
   },
   {
    "id": "teddy",
    "name": "Teddy Kumar",
-   "role": "Helena's young associate",
+   "role": "Helena's companion",
+   "from": 5064,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     5090,
-     "Works with Helena in Tangier."
+     5064,
+     "He helps Helena and Indy escape in Tangier."
     ],
     [
      5120,
-     "Accompanies the group to Sicily."
-    ],
-    [
-     5140,
-     "Helps return Helena and Jones to the present."
+     "He follows them in a second plane."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 5090
+   "rename": []
   },
   {
    "id": "renaldo",
    "name": "Renaldo",
-   "role": "Diver and old friend",
+   "role": "Diver",
+   "from": 5072,
+   "dead": 5088,
+   "main": false,
    "facts": [
     [
-     5090,
-     "Helps investigate a submerged shipwreck."
+     5072,
+     "He takes Indy and Helena out to search a wreck."
     ],
     [
-     5090,
-     "Is an old acquaintance of Jones."
-    ],
-    [
-     5090,
-     "Is killed by Voller's associates."
+     5088,
+     "Voller kills him aboard the boat."
     ]
    ],
-   "main": false,
-   "dead": 5090,
-   "from": 5090
+   "rename": []
   },
   {
    "id": "klaber",
    "name": "Klaber",
    "role": "Voller's associate",
+   "from": 5040,
+   "dead": 5128,
+   "main": false,
    "facts": [
     [
-     5060,
-     "Works for Voller in 1969."
+     5040,
+     "He takes part in the pursuit in New York."
     ],
     [
-     5120,
-     "Helps capture Jones and obtain the dial."
-    ],
-    [
-     5140,
-     "Dies during the expedition to ancient Syracuse."
+     5128,
+     "He dies when Voller's plane crashes."
     ]
    ],
-   "main": false,
-   "dead": 5140,
-   "from": 5060
+   "rename": []
   },
   {
    "id": "archimedes",
    "name": "Archimedes",
-   "role": "Ancient inventor",
+   "role": "Creator of the dial",
+   "from": 5016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     5120,
-     "His tomb contains evidence connected to the dial."
+     5104,
+     "The search leads to his tomb."
     ],
     [
-     5140,
-     "Meets Jones and Helena during the siege of Syracuse."
-    ],
-    [
-     5140,
-     "Recognizes the device and its connection to the siege."
+     5136,
+     "Indy and Helena meet him at the siege of Syracuse."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 5120
+   "rename": []
   }
  ],
  "links": [
   [
    "indy",
    "belloq",
-   1020
+   1016
   ],
   [
    "indy",
    "marcus",
-   1020
+   1016
   ],
   [
    "indy",
    "marion",
-   1040
+   1032
   ],
   [
+   "toht",
    "marion",
-   "toht",
-   1040
-  ],
-  [
-   "indy",
-   "toht",
-   1040
+   1032
   ],
   [
    "indy",
    "sallah",
-   1065
-  ],
-  [
-   "belloq",
-   "toht",
-   1065
+   1040
   ],
   [
    "belloq",
    "dietrich",
+   1072
+  ],
+  [
+   "katanga",
+   "indy",
+   1096
+  ],
+  [
+   "indy",
+   "lao",
+   2008
+  ],
+  [
+   "indy",
+   "willie",
+   2008
+  ],
+  [
+   "indy",
+   "short",
+   2016
+  ],
+  [
+   "chattar",
+   "maharajah",
+   2040
+  ],
+  [
+   "chattar",
+   "mola",
+   2072
+  ],
+  [
+   "indy",
+   "donovan",
+   3024
+  ],
+  [
+   "indy",
+   "elsa",
+   3032
+  ],
+  [
+   "indy",
+   "kazim",
+   3048
+  ],
+  [
+   "henry",
+   "vogel",
+   3056
+  ],
+  [
+   "donovan",
+   "elsa",
+   3064
+  ],
+  [
+   "indy",
+   "knight",
+   3112
+  ],
+  [
+   "indy",
+   "mac",
+   4008
+  ],
+  [
+   "indy",
+   "spalko",
+   4008
+  ],
+  [
+   "indy",
+   "stanforth",
+   4032
+  ],
+  [
+   "indy",
+   "mutt",
+   4032
+  ],
+  [
+   "mutt",
+   "oxley",
+   4040
+  ],
+  [
+   "spalko",
+   "oxley",
+   4064
+  ],
+  [
+   "indy",
+   "basil",
+   5008
+  ],
+  [
+   "indy",
+   "helena",
+   5032
+  ],
+  [
+   "voller",
+   "klaber",
+   5040
+  ],
+  [
+   "helena",
+   "teddy",
+   5064
+  ],
+  [
+   "indy",
+   "renaldo",
+   5072
+  ],
+  [
+   "indy",
+   "archimedes",
+   5136
+  ],
+  [
+   "indy",
+   "toht",
+   1040
+  ],
+  [
+   "belloq",
+   "toht",
    1065
   ],
   [
@@ -1295,29 +1861,9 @@
    1065
   ],
   [
-   "indy",
-   "katanga",
-   1090
-  ],
-  [
    "marion",
    "katanga",
-   1090
-  ],
-  [
-   "indy",
-   "short",
-   2025
-  ],
-  [
-   "indy",
-   "willie",
-   2025
-  ],
-  [
-   "indy",
-   "lao",
-   2025
+   1096
   ],
   [
    "short",
@@ -1335,18 +1881,8 @@
    2050
   ],
   [
-   "chattar",
-   "maharajah",
-   2050
-  ],
-  [
    "indy",
    "mola",
-   2075
-  ],
-  [
-   "mola",
-   "chattar",
    2075
   ],
   [
@@ -1375,11 +1911,6 @@
    3030
   ],
   [
-   "indy",
-   "donovan",
-   3030
-  ],
-  [
    "marcus",
    "donovan",
    3030
@@ -1390,32 +1921,12 @@
    3030
   ],
   [
-   "indy",
-   "elsa",
-   3055
-  ],
-  [
-   "indy",
-   "kazim",
-   3055
-  ],
-  [
    "elsa",
    "kazim",
    3055
   ],
   [
-   "elsa",
-   "donovan",
-   3078
-  ],
-  [
    "indy",
-   "vogel",
-   3078
-  ],
-  [
-   "henry",
    "vogel",
    3078
   ],
@@ -1435,11 +1946,6 @@
    3103
   ],
   [
-   "indy",
-   "knight",
-   3122
-  ],
-  [
    "knight",
    "donovan",
    3122
@@ -1450,37 +1956,12 @@
    3122
   ],
   [
-   "indy",
-   "mac",
-   4030
-  ],
-  [
-   "indy",
-   "spalko",
-   4030
-  ],
-  [
    "mac",
    "spalko",
    4030
   ],
   [
    "indy",
-   "stanforth",
-   4030
-  ],
-  [
-   "indy",
-   "mutt",
-   4055
-  ],
-  [
-   "indy",
-   "oxley",
-   4055
-  ],
-  [
-   "mutt",
    "oxley",
    4055
   ],
@@ -1496,21 +1977,11 @@
   ],
   [
    "spalko",
-   "oxley",
-   4080
-  ],
-  [
-   "spalko",
    "marion",
    4080
   ],
   [
    "indy",
-   "basil",
-   5025
-  ],
-  [
-   "indy",
    "voller",
    5025
   ],
@@ -1520,11 +1991,6 @@
    5025
   ],
   [
-   "indy",
-   "helena",
-   5060
-  ],
-  [
    "helena",
    "basil",
    5060
@@ -1532,11 +1998,6 @@
   [
    "helena",
    "voller",
-   5060
-  ],
-  [
-   "voller",
-   "klaber",
    5060
   ],
   [
@@ -1550,24 +2011,9 @@
    5090
   ],
   [
-   "helena",
-   "teddy",
-   5090
-  ],
-  [
-   "indy",
-   "renaldo",
-   5090
-  ],
-  [
    "renaldo",
    "helena",
    5090
-  ],
-  [
-   "indy",
-   "archimedes",
-   5140
   ],
   [
    "helena",
@@ -1580,34 +2026,54 @@
    5140
   ]
  ],
- "couples": [
-  [
-   "indy",
-   "marion",
-   4122,
-   null
-  ]
- ],
+ "couples": [],
  "kids": [
   [
    "henry",
    "indy",
-   3030
+   3024
   ],
   [
    "indy",
    "mutt",
-   4080
+   4072
   ],
   [
    "marion",
    "mutt",
-   4080
+   4072
   ],
   [
    "basil",
    "helena",
-   5060
+   5032
   ]
- ]
+ ],
+ "notes": {
+  "status": "all films included; timing review pending",
+  "coverage": {
+   "included_parts": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pending_parts": []
+  },
+  "integration": "Supersedes the partial package 13 file for this series. All character IDs specified in the request are included.",
+  "numbering": "Release order as specified for this board. Positions are film × 1000 plus completed elapsed minute. Earlier events shown in later films are indexed where the audience sees them.",
+  "timing": "Sampled dialogue anchors from the first two films are recorded below. The added films use provisional minute estimates based on scene order and should receive timestamped playback review before spoiler-safe production use.",
+  "timing_review": "Raiders dialogue anchors include the intercepted message at 00:16:17, the excavation around 00:35, the Well of Souls around 01:02 and the island confrontation around 01:43. Temple of Doom scene order follows the film rather than the series’ in-universe calendar. Its minute assignments are provisional.",
+  "sources": [
+   "https://catalog.afi.com/Film/67250-RAIDERS-OFTHELOSTARK",
+   "https://www.lucasfilm.com/productions/indiana-jones-and-the-temple-of-doom/",
+   "https://www.subzin.com/movie/raiders-of-the-lost-ark-1981",
+   "https://www.subzin.com/movie/indiana-jones-and-the-temple-of-doom-1984",
+   "https://www.lucasfilm.com/productions/indiana-jones-and-the-last-crusade/",
+   "https://catalog.afi.com/Film/67198-INDIANA-JONES-AND-THE-LAST-CRUSADE-",
+   "https://www.lucasfilm.com/productions/indiana-jones-and-the-kingdom-of-the-crystal-skull/",
+   "https://www.lucasfilm.com/news/swce-2023-indiana-jones-dial-of-destiny-trailer/"
+  ]
+ }
 }

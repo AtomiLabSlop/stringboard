@@ -14,11 +14,11 @@
   },
   {
    "n": "3. The Hunger Games: Mockingjay – Part 1",
-   "short": "Mockingjay 1"
+   "short": "Mockingjay – Part 1"
   },
   {
    "n": "4. The Hunger Games: Mockingjay – Part 2",
-   "short": "Mockingjay 2"
+   "short": "Mockingjay – Part 2"
   },
   {
    "n": "5. The Hunger Games: The Ballad of Songbirds & Snakes",
@@ -31,375 +31,1284 @@
  ],
  "theme": {
   "colors": [
-   "#272924",
-   "#776b42",
-   "#b88e44",
-   "#9e4034"
+   "#201b1a",
+   "#76352d",
+   "#ba824a",
+   "#dfcead"
   ],
   "motif": "mockingjay"
  },
- "notes": {
-  "scope": "Six theatrical feature films through Sunrise on the Reaping (2026). Prequels use release order; book-only revelations are excluded.",
-  "ordering": "Theatrical release order. Position = film index * 1000 + estimated elapsed minute.",
-  "spoiler_safety": "Draft: positions are estimated ends of broad story segments, not verified playback timestamps. Exact minute-level spoiler protection requires checking the theatrical cuts. Earlier events revealed in later films are recorded at their later revelation. Ambiguous deaths are not marked as confirmed.",
-  "sources": [
-   "https://www.peacocktv.com/blog/how-to-watch-hunger-games-movies-in-order",
-   "https://en.wikipedia.org/wiki/The_Hunger_Games_(franchise)",
-   "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping",
-   "https://www.gamesradar.com/entertainment/action-movies/the-hunger-games-sunrise-on-the-reaping-ending-explained-who-dies-katniss-peeta/",
-   "https://www.tvinsider.com/swooon/1313917/",
-   "https://time.com/article/2026/11/20/sunrise-on-the-reaping-hunger-games-connection/"
-  ]
- },
  "steps": [
   [
-   1025,
-   "The reaping",
-   "Katniss Everdeen volunteers to take her sister Prim's place in the annual Hunger Games. She and Peeta Mellark are sent from District 12 to the Capitol.",
+   1008,
+   "District 12",
+   "Katniss Everdeen hunts beyond the fence with Gale. Back home, she tries to reassure her sister Prim about the approaching reaping.",
+   [
+    "Katniss",
+    "Gale",
+    "Prim",
+    "District 12",
+    "reaping"
+   ]
+  ],
+  [
+   1016,
+   "The Reaping",
+   "Effie draws Prim's name, and Katniss volunteers to take her place. Peeta Mellark is selected as the other tribute.",
    [
     "Katniss",
     "Prim",
     "Peeta",
-    "Gale",
     "Effie",
-    "Reaping"
+    "reaping"
    ]
   ],
   [
-   1065,
-   "The Capitol's spectacle",
-   "Haymitch mentors the tributes while Cinna helps shape Katniss's public image. Peeta's public declaration of affection complicates her strategy before the Games.",
+   1024,
+   "On the Train",
+   "Katniss says goodbye to her family and travels to the Capitol with Peeta. They meet Haymitch, the former victor expected to mentor them.",
    [
+    "Katniss",
+    "Peeta",
     "Haymitch",
+    "Effie",
+    "train"
+   ]
+  ],
+  [
+   1032,
+   "The Tribute Parade",
+   "Cinna prepares Katniss for her first public appearance in the Capitol. She and Peeta enter the tribute parade in costumes that appear to burn.",
+   [
+    "Katniss",
+    "Peeta",
     "Cinna",
+    "Capitol",
+    "parade"
+   ]
+  ],
+  [
+   1040,
+   "Training",
+   "The tributes train under observation. Haymitch urges Katniss and Peeta to consider what their conduct will mean for potential sponsors.",
+   [
+    "Katniss",
+    "Peeta",
+    "Haymitch",
+    "training",
+    "sponsors"
+   ]
+  ],
+  [
+   1048,
+   "The Private Assessment",
+   "Katniss demonstrates her archery to the Gamemakers and demands their attention when they ignore her. Her unusually high score is announced.",
+   [
+    "Katniss",
+    "Gamemakers",
+    "Seneca",
+    "archery",
+    "score"
+   ]
+  ],
+  [
+   1056,
+   "The Interviews",
+   "Caesar interviews the tributes before the Games. Peeta tells the audience about his feelings for Katniss, changing how people look at their partnership.",
+   [
     "Caesar",
     "Peeta",
-    "Capitol",
-    "Training"
+    "Katniss",
+    "interviews",
+    "Capitol"
    ]
   ],
   [
-   1100,
-   "Survival and alliance",
-   "Katniss survives the opening of the competition and forms an alliance with Rue. Rue's death deepens Katniss's opposition to the spectacle and provokes unrest.",
+   1064,
+   "Into the Arena",
+   "The tributes rise into the arena and rush the supplies. Katniss gets away from the initial violence and looks for cover.",
+   [
+    "Katniss",
+    "tributes",
+    "arena",
+    "Cornucopia",
+    "cover"
+   ]
+  ],
+  [
+   1072,
+   "Finding Water",
+   "Katniss searches for water and a place to rest. A group of allied tributes tracks her, and she sees Peeta travelling with them.",
+   [
+    "Katniss",
+    "Peeta",
+    "arena",
+    "water",
+    "Careers"
+   ]
+  ],
+  [
+   1080,
+   "The Fire",
+   "The Gamemakers drive Katniss out of hiding with fire. She climbs a tree as the allied tributes close in beneath her.",
+   [
+    "Katniss",
+    "fire",
+    "tree",
+    "Careers",
+    "Gamemakers"
+   ]
+  ],
+  [
+   1088,
+   "Rue's Help",
+   "Rue points out a nest that Katniss uses to drive away the tributes below. Katniss escapes with a bow after the attack scatters them.",
+   [
+    "Rue",
+    "Katniss",
+    "bow",
+    "nest",
+    "tree"
+   ]
+  ],
+  [
+   1096,
+   "The Supplies",
+   "Katniss and Rue plan to deprive the other tributes of their supplies. Katniss reaches the stockpile and sets off the mines around it.",
+   [
+    "Katniss",
+    "Rue",
+    "supplies",
+    "mines",
+    "Careers"
+   ]
+  ],
+  [
+   1104,
+   "Rue",
+   "Katniss finds Rue caught in a trap and goes to free her. Marvel wounds Rue, and Katniss stays with her after killing him.",
    [
     "Katniss",
     "Rue",
     "Marvel",
+    "trap",
+    "flowers"
+   ]
+  ],
+  [
+   1112,
+   "Two Victors",
+   "A new announcement says tributes from the same district can win together. Katniss searches for Peeta and finds him injured and hidden.",
+   [
+    "Katniss",
+    "Peeta",
+    "rule",
+    "arena",
+    "injury"
+   ]
+  ],
+  [
+   1120,
+   "The Feast",
+   "Katniss goes to the Cornucopia for something to treat Peeta. Clove attacks her, and Thresh intervenes after hearing what happened to Rue.",
+   [
+    "Katniss",
+    "Clove",
+    "Thresh",
+    "Peeta",
+    "Cornucopia"
+   ]
+  ],
+  [
+   1128,
+   "The Last Confrontation",
+   "The last tributes are driven toward the Cornucopia by creatures released into the arena. Katniss and Peeta confront Cato there.",
+   [
+    "Katniss",
+    "Peeta",
     "Cato",
-    "Tracker jackers",
-    "Arena"
+    "Cornucopia",
+    "creatures"
    ]
   ],
   [
-   1125,
-   "Two tributes",
-   "A change in the rules allows two tributes from one district to win together. Katniss finds the wounded Peeta and helps him survive until the final stages.",
+   1136,
+   "The Berries",
+   "The Gamemakers withdraw the rule that allowed two victors. Katniss and Peeta threaten to eat poisonous berries together, and both are declared winners.",
+   [
+    "Katniss",
+    "Peeta",
+    "berries",
+    "rule",
+    "Seneca"
+   ]
+  ],
+  [
+   1142,
+   "Returning Home",
+   "Haymitch warns Katniss about the Capitol's reaction to what she did. Katniss and Peeta return to District 12 after their public victory appearances.",
    [
     "Katniss",
     "Peeta",
     "Haymitch",
-    "Medicine",
-    "Rule change"
+    "District 12",
+    "victory"
    ]
   ],
   [
-   1137,
-   "The berries",
-   "After defeating the last remaining opponent, Katniss and Peeta refuse to kill each other when the rules change again. Their threatened joint death forces the Capitol to accept two victors.",
+   2008,
+   "A Warning from Snow",
+   "Katniss is back in District 12 and sees Gale again. President Snow visits her and demands that her public relationship with Peeta convince the districts.",
    [
     "Katniss",
-    "Peeta",
-    "Cato",
-    "Snow",
-    "Seneca",
-    "Nightlock"
-   ]
-  ],
-  [
-   2040,
-   "The victory tour",
-   "President Snow warns Katniss that her actions have encouraged dissent. Katniss and Peeta undertake a tour of the districts while trying to present their relationship as genuine.",
-   [
-    "Katniss",
-    "Peeta",
-    "Snow",
     "Gale",
-    "Haymitch",
-    "Unrest"
-   ]
-  ],
-  [
-   2075,
-   "The Quarter Quell",
-   "A new Games draws its tributes from previous victors, forcing Katniss and Peeta back into the competition. They encounter a group of experienced survivors and new Head Gamemaker Plutarch Heavensbee.",
-   [
-    "Quarter Quell",
-    "Finnick",
-    "Mags",
-    "Johanna",
-    "Beetee",
-    "Plutarch"
-   ]
-  ],
-  [
-   2105,
-   "An uneasy alliance",
-   "Katniss and Peeta cooperate with other victors in an arena filled with coordinated hazards. Mags and other allies die as the remaining group attempts to understand the arena.",
-   [
-    "Katniss",
-    "Peeta",
-    "Finnick",
-    "Mags",
-    "Wiress",
-    "Clock"
-   ]
-  ],
-  [
-   2140,
-   "A broken arena",
-   "Katniss directs the group's plan against the arena itself and is rescued by a clandestine rebel operation. She learns that Peeta was left behind and that District 12 has been destroyed.",
-   [
-    "Katniss",
-    "Beetee",
-    "Plutarch",
-    "Haymitch",
-    "District 13",
-    "Peeta"
-   ]
-  ],
-  [
-   3035,
-   "District 13",
-   "Katniss awakens in an underground rebel community led by President Coin. She agrees to become the rebellion's public symbol on condition that the captured victors receive protection.",
-   [
-    "Coin",
-    "Katniss",
-    "Plutarch",
-    "Haymitch",
-    "Mockingjay",
-    "District 13"
-   ]
-  ],
-  [
-   3065,
-   "The propaganda war",
-   "Katniss visits damaged districts and becomes the subject of rebel broadcasts. Peeta appears in Capitol broadcasts calling for a ceasefire, causing concern about his treatment.",
-   [
-    "Katniss",
-    "Peeta",
-    "Cressida",
-    "Gale",
-    "Propaganda",
-    "Hospital"
-   ]
-  ],
-  [
-   3095,
-   "The rescue",
-   "Peeta warns District 13 of an imminent attack, and the community survives underground. A rebel operation retrieves the captive victors from the Capitol.",
-   [
-    "Peeta",
-    "Coin",
-    "Gale",
-    "Finnick",
-    "Annie",
-    "Capitol"
-   ]
-  ],
-  [
-   3117,
-   "A changed Peeta",
-   "Katniss discovers that Peeta has been conditioned to perceive her as a threat. The rebels celebrate the rescue while the two victors face an uncertain future.",
-   [
-    "Peeta",
-    "Katniss",
-    "Hijacking",
-    "Johanna",
-    "Rebellion",
-    "Trauma"
-   ]
-  ],
-  [
-   4035,
-   "The final campaign",
-   "Katniss recovers from Peeta's attack and joins the rebellion's advance. Finnick and Annie marry, and Katniss eventually enters the Capitol alongside a squad of soldiers.",
-   [
-    "Katniss",
-    "Peeta",
-    "Finnick",
-    "Annie",
-    "Boggs",
-    "Gale"
-   ]
-  ],
-  [
-   4075,
-   "The Capitol's defenses",
-   "Boggs dies and Katniss takes responsibility for the surviving squad while pursuing her own objective. The group's journey through the city costs further lives, including Finnick.",
-   [
-    "Boggs",
-    "Katniss",
-    "Peeta",
-    "Finnick",
-    "Capitol",
-    "Squad 451"
-   ]
-  ],
-  [
-   4115,
-   "The fall of Snow",
-   "As the rebels approach victory, a devastating explosion kills Prim while she is providing medical assistance. Katniss later confronts Snow and hears his account of who may have ordered the attack.",
-   [
-    "Prim",
-    "Katniss",
     "Snow",
-    "Coin",
-    "Gale",
-    "Capitol"
-   ]
-  ],
-  [
-   4137,
-   "A different future",
-   "Coin proposes a final Hunger Games using Capitol children. Katniss kills Coin rather than Snow at the public execution, and she eventually returns to District 12, where she and Peeta build a family.",
-   [
-    "Coin",
-    "Snow",
-    "Katniss",
     "Peeta",
-    "Paylor",
     "District 12"
    ]
   ],
   [
-   5035,
-   "A young Snow",
-   "Decades earlier, Coriolanus Snow seeks to restore his family's fortunes through an academy competition. He becomes mentor to District 12 tribute Lucy Gray Baird during the tenth Hunger Games.",
+   2016,
+   "The Victory Tour",
+   "Katniss and Peeta tour the districts as victors. Their appearance in District 11 turns dangerous when the crowd responds to their words about Rue.",
    [
-    "Coriolanus",
-    "Lucy Gray",
-    "Tigris",
-    "Sejanus",
-    "Academy",
-    "Dr Gaul"
+    "Katniss",
+    "Peeta",
+    "Rue",
+    "District 11",
+    "Victory Tour"
    ]
   ],
   [
-   5075,
-   "The tenth Games",
-   "Snow tries to improve Lucy Gray's chances by cultivating public support and bending the rules. Dr Gaul's experiments and the competition's violence expose the cruelty underlying the Capitol's institutions.",
+   2024,
+   "A Public Engagement",
+   "Haymitch explains how little freedom the victors have to depart from the Capitol's script. Katniss and Peeta announce an engagement to reinforce their story.",
+   [
+    "Haymitch",
+    "Katniss",
+    "Peeta",
+    "engagement",
+    "Capitol"
+   ]
+  ],
+  [
+   2032,
+   "Crackdown in District 12",
+   "New Peacekeepers tighten their control over District 12. Gale is publicly whipped, and Katniss steps between him and the officer.",
+   [
+    "Katniss",
+    "Gale",
+    "Peacekeepers",
+    "District 12",
+    "crackdown"
+   ]
+  ],
+  [
+   2040,
+   "The Quarter Quell",
+   "Snow announces that the next tributes will come from the existing victors. Katniss learns that she must face the arena again.",
+   [
+    "Snow",
+    "Quarter Quell",
+    "victors",
+    "Katniss",
+    "arena"
+   ]
+  ],
+  [
+   2048,
+   "The Reaping Again",
+   "Peeta volunteers when Haymitch is selected. Katniss seeks a promise from Haymitch that they will try to keep Peeta alive.",
+   [
+    "Peeta",
+    "Haymitch",
+    "Katniss",
+    "reaping",
+    "Quarter Quell"
+   ]
+  ],
+  [
+   2056,
+   "The Other Victors",
+   "Katniss meets former victors at the Capitol, including Finnick Odair. Haymitch urges her to find allies among people she does not yet trust.",
+   [
+    "Katniss",
+    "Finnick",
+    "Haymitch",
+    "Capitol",
+    "victors"
+   ]
+  ],
+  [
+   2064,
+   "Choosing Allies",
+   "The victors assess one another in training. Katniss is drawn to Beetee, Wiress and Mags rather than the allies others expect her to choose.",
+   [
+    "Katniss",
+    "Beetee",
+    "Wiress",
+    "Mags",
+    "training"
+   ]
+  ],
+  [
+   2072,
+   "The Capitol Interviews",
+   "Caesar interviews the victors as they challenge the Capitol's decision to send them back. Cinna's costume reveals a mockingjay, and Peeta makes a public claim meant to sway the audience.",
+   [
+    "Caesar",
+    "Cinna",
+    "Katniss",
+    "Peeta",
+    "mockingjay"
+   ]
+  ],
+  [
+   2080,
+   "The Arena Opens",
+   "Katniss sees Peacekeepers take Cinna away just before she rises into the arena. She meets Finnick at the Cornucopia and sees a sign that Haymitch trusts him.",
+   [
+    "Katniss",
+    "Cinna",
+    "Finnick",
+    "arena",
+    "bracelet"
+   ]
+  ],
+  [
+   2088,
+   "The Force Field",
+   "Peeta hits a force field and stops breathing. Finnick revives him as Katniss realizes they will need his help.",
+   [
+    "Peeta",
+    "Katniss",
+    "Finnick",
+    "force field",
+    "arena"
+   ]
+  ],
+  [
+   2096,
+   "The Fog",
+   "A poisonous fog drives the group through the jungle. Mags sacrifices herself while the others try to escape with the injured Peeta.",
+   [
+    "Mags",
+    "Finnick",
+    "Katniss",
+    "Peeta",
+    "fog"
+   ]
+  ],
+  [
+   2104,
+   "A New Group",
+   "Katniss's group survives attacks from the arena and meets Johanna, Beetee and Wiress. Wiress tries to communicate something she has noticed.",
+   [
+    "Katniss",
+    "Johanna",
+    "Beetee",
+    "Wiress",
+    "arena"
+   ]
+  ],
+  [
+   2112,
+   "The Clock",
+   "The allies realize the hazards repeat according to a schedule around the arena. An attack at the Cornucopia kills Wiress and scatters the others.",
+   [
+    "Wiress",
+    "Katniss",
+    "Finnick",
+    "Cornucopia",
+    "clock"
+   ]
+  ],
+  [
+   2120,
+   "Beetee's Plan",
+   "Beetee proposes using the arena's lightning and a length of wire. The allies begin preparing the plan as their trust in each other frays.",
+   [
+    "Beetee",
+    "Katniss",
+    "wire",
+    "lightning",
+    "arena"
+   ]
+  ],
+  [
+   2128,
+   "The Arena Breaks",
+   "The plan breaks down as the allies separate. Katniss uses the wire and shoots into the arena's ceiling as lightning strikes.",
+   [
+    "Katniss",
+    "Beetee",
+    "wire",
+    "lightning",
+    "force field"
+   ]
+  ],
+  [
+   2136,
+   "Who Was Rescued",
+   "Katniss wakes aboard a rebel craft and learns that people in the Capitol helped arrange the escape. Peeta was left behind in Capitol custody.",
+   [
+    "Katniss",
+    "Haymitch",
+    "Plutarch",
+    "Peeta",
+    "rescue"
+   ]
+  ],
+  [
+   2144,
+   "District 12",
+   "Gale tells Katniss what happened after the Capitol struck back. He explains that District 12 has been destroyed.",
+   [
+    "Katniss",
+    "Gale",
+    "District 12",
+    "Capitol",
+    "rebellion"
+   ]
+  ],
+  [
+   3008,
+   "District 13",
+   "Katniss struggles to recover beneath District 13 after being taken from the arena. The rebellion's leaders ask whether she will become their public symbol.",
+   [
+    "Katniss",
+    "District 13",
+    "Coin",
+    "Plutarch",
+    "mockingjay"
+   ]
+  ],
+  [
+   3016,
+   "What Remains of Home",
+   "Katniss visits the remains of District 12 and sees what Capitol bombing did. The trip changes how she thinks about the rebels' request.",
+   [
+    "Katniss",
+    "District 12",
+    "bombing",
+    "rebels",
+    "mockingjay"
+   ]
+  ],
+  [
+   3024,
+   "Katniss's Conditions",
+   "Katniss sees Peeta appear in a Capitol broadcast. She tells Coin that she will take the role only if the captured victors receive protection when rescued.",
+   [
+    "Katniss",
+    "Peeta",
+    "Coin",
+    "broadcast",
+    "captured victors"
+   ]
+  ],
+  [
+   3032,
+   "A Scripted Message",
+   "The rebels prepare costumes and a studio address for Katniss. Haymitch argues that she is persuasive when she reacts to real events.",
+   [
+    "Katniss",
+    "Haymitch",
+    "Effie",
+    "studio",
+    "propaganda"
+   ]
+  ],
+  [
+   3040,
+   "District 8",
+   "Cressida's crew follows Katniss to a hospital in District 8. Katniss speaks with the wounded before an attack puts them in danger.",
+   [
+    "Katniss",
+    "Cressida",
+    "District 8",
+    "hospital",
+    "Capitol"
+   ]
+  ],
+  [
+   3048,
+   "After the Bombing",
+   "The Capitol bombs the hospital, and Katniss confronts the aircraft with Gale. She records an angry message in the aftermath.",
+   [
+    "Katniss",
+    "Gale",
+    "hospital",
+    "Cressida",
+    "broadcast"
+   ]
+  ],
+  [
+   3056,
+   "Broadcasts Across Panem",
+   "The rebels distribute Katniss's message. Capitol broadcasts show Peeta in increasingly poor condition as the two sides compete for control of the story.",
+   [
+    "Katniss",
+    "Peeta",
+    "broadcasts",
+    "Capitol",
+    "rebels"
+   ]
+  ],
+  [
+   3064,
+   "The Hanging Tree",
+   "Katniss sings during a visit to District 12. The song is used in a rebel broadcast alongside images of resistance to the Capitol.",
+   [
+    "Katniss",
+    "song",
+    "District 12",
+    "broadcast",
+    "resistance"
+   ]
+  ],
+  [
+   3072,
+   "A Warning from Peeta",
+   "Peeta warns District 13 that an attack is coming during a Capitol broadcast. The people underground move into shelter.",
+   [
+    "Peeta",
+    "District 13",
+    "Katniss",
+    "warning",
+    "shelter"
+   ]
+  ],
+  [
+   3080,
+   "Under Bombardment",
+   "District 13 survives an attack while its residents wait in the shelters. Katniss sees a sign that Snow is using Peeta to get to her.",
+   [
+    "District 13",
+    "bombing",
+    "Katniss",
+    "Peeta",
+    "Snow"
+   ]
+  ],
+  [
+   3088,
+   "The Rescue Plan",
+   "Coin sends a team to retrieve the prisoners from the Capitol. Finnick speaks in a broadcast intended to distract the Capitol while the team goes in.",
+   [
+    "Coin",
+    "Finnick",
+    "Gale",
+    "Capitol",
+    "rescue"
+   ]
+  ],
+  [
+   3096,
+   "Snow's Reply",
+   "Katniss speaks directly to Snow as the rescue is in progress. Snow makes clear that he understands what the rebels are trying to do.",
+   [
+    "Katniss",
+    "Snow",
+    "Capitol",
+    "Peeta",
+    "rescue"
+   ]
+  ],
+  [
+   3104,
+   "The Prisoners Return",
+   "The team brings back Peeta and the other captured victors. Finnick is reunited with Annie, and Katniss goes to see Peeta.",
+   [
+    "Finnick",
+    "Annie",
+    "Peeta",
+    "Katniss",
+    "District 13"
+   ]
+  ],
+  [
+   3111,
+   "Peeta Attacks",
+   "Peeta attacks Katniss when she approaches him. The rebels explain that the Capitol altered his memories to make him fear her.",
+   [
+    "Peeta",
+    "Katniss",
+    "Capitol",
+    "memories",
+    "District 13"
+   ]
+  ],
+  [
+   3118,
+   "A Public Victory",
+   "Coin speaks about the rescue while Katniss sees Peeta restrained and still suffering from what was done to him. The war continues despite his return.",
+   [
+    "Coin",
+    "Katniss",
+    "Peeta",
+    "District 13",
+    "war"
+   ]
+  ],
+  [
+   4008,
+   "Recovering in District 13",
+   "Katniss recovers from Peeta's attack and tries to speak to him. She decides to go into the field despite Coin's reluctance to send her.",
+   [
+    "Katniss",
+    "Peeta",
+    "Coin",
+    "District 13",
+    "recovery"
+   ]
+  ],
+  [
+   4016,
+   "District 2",
+   "Katniss joins the rebels confronting a Capitol stronghold in District 2. She tries to appeal to its people as survivors emerge from the attack.",
+   [
+    "Katniss",
+    "Gale",
+    "Paylor",
+    "District 2",
+    "stronghold"
+   ]
+  ],
+  [
+   4024,
+   "The Wedding",
+   "Finnick and Annie marry in District 13. Katniss uses the opportunity to arrange a way to leave for the Capitol front.",
+   [
+    "Finnick",
+    "Annie",
+    "Katniss",
+    "District 13",
+    "wedding"
+   ]
+  ],
+  [
+   4032,
+   "The Star Squad",
+   "Katniss reaches the Capitol outskirts and is assigned to Boggs's unit. The group is meant to film propaganda while the advance proceeds.",
+   [
+    "Katniss",
+    "Boggs",
+    "Cressida",
+    "Capitol",
+    "Star Squad"
+   ]
+  ],
+  [
+   4040,
+   "Peeta Joins the Squad",
+   "Peeta is sent to join the unit despite the continuing risk from his conditioning. Boggs's map shows how the Capitol has turned the streets into traps.",
+   [
+    "Peeta",
+    "Katniss",
+    "Boggs",
+    "map",
+    "pods"
+   ]
+  ],
+  [
+   4048,
+   "The First Pods",
+   "A trap mortally wounds Boggs, who gives Katniss control of the map. The squad struggles to survive as more traps activate.",
+   [
+    "Boggs",
+    "Katniss",
+    "Holo",
+    "pods",
+    "squad"
+   ]
+  ],
+  [
+   4056,
+   "Escape from the Avenue",
+   "The unit moves through buildings to get away from the spreading trap. A Capitol broadcast claims the group has been killed.",
+   [
+    "Katniss",
+    "Peeta",
+    "squad",
+    "broadcast",
+    "Capitol"
+   ]
+  ],
+  [
+   4064,
+   "Underground",
+   "The survivors take to the tunnels beneath the Capitol. Peeta struggles to separate what is happening from what the Capitol made him remember.",
+   [
+    "Katniss",
+    "Peeta",
+    "Finnick",
+    "tunnels",
+    "memories"
+   ]
+  ],
+  [
+   4072,
+   "The Mutts",
+   "Creatures attack the squad in the tunnels. Finnick is trapped during the escape, and Katniss destroys the tunnel passage to stop the attack.",
+   [
+    "Finnick",
+    "Katniss",
+    "mutts",
+    "tunnels",
+    "escape"
+   ]
+  ],
+  [
+   4080,
+   "Tigris's Shop",
+   "The survivors find shelter with a woman named Tigris. She helps them prepare to move through a Capitol crowded with refugees.",
+   [
+    "Tigris",
+    "Katniss",
+    "Peeta",
+    "Capitol",
+    "refugees"
+   ]
+  ],
+  [
+   4088,
+   "The Refugees",
+   "Katniss and Gale move among people sheltering near the presidential mansion. The fighting reaches the crowds as they try to approach Snow.",
+   [
+    "Katniss",
+    "Gale",
+    "refugees",
+    "mansion",
+    "Capitol"
+   ]
+  ],
+  [
+   4096,
+   "The Bombing",
+   "Bombs fall among children and then among those who go to help them. Katniss sees Prim among the medics before the second blast.",
+   [
+    "Katniss",
+    "Prim",
+    "children",
+    "medics",
+    "bombs"
+   ]
+  ],
+  [
+   4104,
+   "The Capitol Falls",
+   "Katniss recovers after the bombing and learns Prim died. She speaks to the captured Snow, who claims the bombs came from Coin's side.",
+   [
+    "Katniss",
+    "Prim",
+    "Snow",
+    "Coin",
+    "Capitol"
+   ]
+  ],
+  [
+   4112,
+   "The Victors' Vote",
+   "Coin gathers surviving victors to discuss a final Games using Capitol children. Katniss votes in favor on the condition that she execute Snow.",
+   [
+    "Coin",
+    "Katniss",
+    "Haymitch",
+    "victors",
+    "Snow"
+   ]
+  ],
+  [
+   4120,
+   "The Execution",
+   "Katniss aims at Snow during the public execution but kills Coin instead. The crowd surges toward Snow and Katniss is taken away.",
+   [
+    "Katniss",
+    "Coin",
+    "Snow",
+    "arrow",
+    "execution"
+   ]
+  ],
+  [
+   4128,
+   "District 12 Again",
+   "Katniss returns home after Paylor takes power. Peeta comes back as well, and they begin to rebuild their lives.",
+   [
+    "Katniss",
+    "Peeta",
+    "Paylor",
+    "District 12",
+    "home"
+   ]
+  ],
+  [
+   4136,
+   "Years Later",
+   "Katniss and Peeta live with their children. Katniss explains how she gets through the memories that persist after the war.",
+   [
+    "Katniss",
+    "Peeta",
+    "children",
+    "District 12",
+    "memories"
+   ]
+  ],
+  [
+   5008,
+   "The Snow Family",
+   "Young Coriolanus Snow prepares to compete for a scholarship while concealing his family's poverty. He relies on his cousin Tigris for help.",
+   [
+    "Snow",
+    "Tigris",
+    "Academy",
+    "scholarship",
+    "Capitol"
+   ]
+  ],
+  [
+   5016,
+   "Assigned Mentors",
+   "The Academy assigns students to mentor tributes for the tenth Games. Coriolanus receives District 12's Lucy Gray Baird, whose reaping draws attention.",
+   [
+    "Snow",
+    "Lucy Gray",
+    "Highbottom",
+    "Gaul",
+    "mentors"
+   ]
+  ],
+  [
+   5024,
+   "Meeting Lucy Gray",
+   "Snow approaches Lucy Gray when she arrives in the Capitol. He tries to build trust and make her visible to the audience.",
+   [
+    "Snow",
+    "Lucy Gray",
+    "tribute",
+    "Capitol",
+    "arrival"
+   ]
+  ],
+  [
+   5032,
+   "The Mentors and Their Tributes",
+   "Sejanus struggles with being assigned to mentor someone from his former district. Snow searches for a way to make Lucy Gray matter to the viewers.",
+   [
+    "Sejanus",
+    "Snow",
+    "Lucy Gray",
+    "Academy",
+    "tributes"
+   ]
+  ],
+  [
+   5040,
+   "The Arena Bombing",
+   "An explosion strikes the arena during a visit before the Games. Lucy Gray helps Snow get out, and the Capitol prepares to continue the Games.",
    [
     "Lucy Gray",
     "Snow",
-    "Gaul",
-    "Sejanus",
-    "Tributes",
-    "Arena"
+    "arena",
+    "bombing",
+    "Capitol"
    ]
   ],
   [
-   5100,
-   "A victory with consequences",
-   "Lucy Gray wins the Games, but Snow's interference is discovered. He is assigned to the Peacekeepers and travels to District 12, where he reunites with Lucy Gray.",
+   5048,
+   "Before the Games",
+   "Snow looks for a way to help Lucy Gray survive and attract sponsor support. The relationship between the mentor and tribute becomes harder to separate from his ambition.",
+   [
+    "Snow",
+    "Lucy Gray",
+    "sponsors",
+    "mentor",
+    "arena"
+   ]
+  ],
+  [
+   5056,
+   "The Tenth Games",
+   "The Games begin in the damaged arena. Lucy Gray seeks cover while the tributes fight and the Capitol watches.",
+   [
+    "Lucy Gray",
+    "arena",
+    "tributes",
+    "Capitol",
+    "broadcast"
+   ]
+  ],
+  [
+   5064,
+   "Sejanus in the Arena",
+   "Sejanus enters the arena after seeing what happened to his tribute. Gaul forces Snow to enter and bring him back.",
+   [
+    "Sejanus",
+    "Gaul",
+    "Snow",
+    "arena",
+    "tribute"
+   ]
+  ],
+  [
+   5072,
+   "The Mutations",
+   "Gaul sends snakes into the arena. Lucy Gray survives as other tributes fall and sings while the snakes gather around her.",
+   [
+    "Gaul",
+    "Lucy Gray",
+    "snakes",
+    "arena",
+    "song"
+   ]
+  ],
+  [
+   5080,
+   "A Victor and a Punishment",
+   "Lucy Gray is declared the winner. Highbottom confronts Snow over his conduct as a mentor, and Snow is sent to serve as a Peacekeeper.",
    [
     "Lucy Gray",
     "Snow",
     "Highbottom",
     "Peacekeepers",
-    "District 12",
-    "Victory"
+    "Capitol"
    ]
   ],
   [
-   5130,
-   "A divided loyalty",
-   "Snow becomes entangled in Sejanus's involvement with local resistance. His actions contribute to Sejanus's execution, and Snow considers escaping District 12 with Lucy Gray.",
+   5088,
+   "District 12",
+   "Snow arrives in District 12 as a Peacekeeper and seeks out Lucy Gray. He sees her performing with the Covey.",
+   [
+    "Snow",
+    "Lucy Gray",
+    "Covey",
+    "Peacekeepers",
+    "District 12"
+   ]
+  ],
+  [
+   5096,
+   "Life Outside the Capitol",
+   "Snow begins spending time with Lucy Gray again. Sejanus becomes increasingly involved with people trying to leave Capitol control.",
+   [
+    "Snow",
+    "Lucy Gray",
+    "Sejanus",
+    "District 12",
+    "Covey"
+   ]
+  ],
+  [
+   5104,
+   "A Dangerous Plan",
+   "Snow learns that Sejanus is involved in a plan to escape. He secretly records information that can be sent back to Gaul.",
    [
     "Snow",
     "Sejanus",
-    "Lucy Gray",
-    "Billy Taupe",
-    "Resistance",
-    "Betrayal"
+    "Gaul",
+    "recording",
+    "escape"
    ]
   ],
   [
-   5150,
-   "The path to power",
-   "Snow and Lucy Gray become suspicious of each other and separate in the wilderness. Her fate remains unresolved, while Snow returns to the Capitol and begins consolidating his future position.",
+   5112,
+   "Weapons and Witnesses",
+   "Snow and Lucy Gray become caught up in a confrontation involving Billy Taupe and Mayfair. Snow kills Mayfair and their group is left with evidence it must conceal.",
    [
     "Snow",
     "Lucy Gray",
-    "Highbottom",
-    "Gaul",
-    "Capitol",
-    "Power"
+    "Billy Taupe",
+    "Mayfair",
+    "weapons"
    ]
   ],
   [
-   6035,
-   "Haymitch's reaping",
-   "A younger Haymitch is separated from his family and girlfriend Lenore Dove when he is selected for the second Quarter Quell. He travels to the Capitol with other District 12 tributes.",
+   5120,
+   "Sejanus Is Taken",
+   "The Capitol arrests Sejanus. He is hanged, and Snow must deal with the consequences of the recording he sent.",
+   [
+    "Snow",
+    "Sejanus",
+    "Capitol",
+    "recording",
+    "execution"
+   ]
+  ],
+  [
+   5128,
+   "Leaving Together",
+   "Snow and Lucy Gray set out from District 12. They stop near a lake, where Snow discovers the hidden weapons.",
+   [
+    "Snow",
+    "Lucy Gray",
+    "woods",
+    "lake",
+    "weapons"
+   ]
+  ],
+  [
+   5136,
+   "The Woods",
+   "Lucy Gray disappears after their trust breaks down. Snow searches for her and fires into the woods without learning what became of her.",
+   [
+    "Snow",
+    "Lucy Gray",
+    "woods",
+    "gun",
+    "disappearance"
+   ]
+  ],
+  [
+   5144,
+   "The Capitol Again",
+   "Snow returns to the Capitol and learns what Gaul expects from him. The Plinth family offers him the support he once hoped a scholarship would provide.",
+   [
+    "Snow",
+    "Gaul",
+    "Plinths",
+    "Capitol",
+    "patronage"
+   ]
+  ],
+  [
+   5152,
+   "Highbottom's Last Meeting",
+   "Snow visits Highbottom and learns more about his father's part in the Games' creation. He leaves Highbottom with poisoned morphling.",
+   [
+    "Snow",
+    "Highbottom",
+    "Academy",
+    "morphling",
+    "Games"
+   ]
+  ],
+  [
+   6008,
+   "A Birthday in District 12",
+   "Haymitch Abernathy spends time with Lenore Dove on the morning of the reaping. She gives him a striker for his birthday.",
    [
     "Haymitch",
     "Lenore Dove",
+    "District 12",
+    "birthday",
+    "striker"
+   ]
+  ],
+  [
+   6016,
+   "The Second Quarter Quell",
+   "The Capitol calls for four tributes from each district. A tribute tries to flee, and Haymitch draws the authorities' attention when he protects Lenore Dove.",
+   [
+    "Haymitch",
+    "Lenore Dove",
+    "reaping",
+    "Quarter Quell",
+    "Peacekeepers"
+   ]
+  ],
+  [
+   6024,
+   "District 12's Tributes",
+   "Haymitch is put into the Games with Maysilee, Wyatt and Louella. Plutarch shapes how the Capitol's cameras record their departure.",
+   [
+    "Haymitch",
     "Maysilee",
     "Wyatt",
     "Louella",
-    "Quarter Quell"
+    "Plutarch"
    ]
   ],
   [
-   6070,
-   "A distorted spectacle",
-   "The Capitol's preparations expose Haymitch to a system that manipulates the tributes and their public identities. With assistance from Plutarch, he begins considering resistance from within the competition.",
+   6032,
+   "The Tribute Parade",
+   "The District 12 tributes take part in the Capitol's parade. A chariot accident kills Louella before the Games begin.",
    [
     "Haymitch",
-    "Plutarch",
-    "Effie",
     "Louella",
-    "Lou Lou",
-    "Resistance"
+    "chariot",
+    "parade",
+    "Capitol"
    ]
   ],
   [
-   6110,
-   "The arena rebellion",
-   "Haymitch attempts to undermine the arena while cooperating with other tributes. The operation fails, and he continues to survive as his allies are lost.",
+   6040,
+   "A Replacement",
+   "Snow insists that Haymitch go into the arena with a girl made to resemble Louella. The other District 12 tributes call her Lou Lou.",
    [
-    "Haymitch",
-    "Maysilee",
-    "Wellie",
-    "Wyatt",
-    "Arena",
-    "Alliance"
-   ]
-  ],
-  [
-   6135,
-   "A manipulated victory",
-   "Haymitch becomes the surviving tribute but fails to destroy the arena. When he is presented to the public afterward, he learns that the Capitol has concealed his acts of resistance.",
-   [
-    "Haymitch",
-    "Silka",
-    "Caesar",
     "Snow",
-    "Force field",
-    "Propaganda"
+    "Haymitch",
+    "Lou Lou",
+    "Louella",
+    "Capitol"
+   ]
+  ],
+  [
+   6048,
+   "Mentors and Alliances",
+   "Wiress and Mags help the District 12 tributes while alliances form in training. Haymitch meets Beetee and his son Ampert.",
+   [
+    "Wiress",
+    "Mags",
+    "Haymitch",
+    "Beetee",
+    "Ampert"
+   ]
+  ],
+  [
+   6056,
+   "A Plan Inside the Arena",
+   "Beetee draws Haymitch into a plan to interfere with the arena. Haymitch adopts a reckless public persona when Caesar interviews him.",
+   [
+    "Haymitch",
+    "Beetee",
+    "Ampert",
+    "Caesar",
+    "interviews"
+   ]
+  ],
+  [
+   6064,
+   "The Games Begin",
+   "The tributes enter the arena and rush the supplies. Wyatt tries to protect Lou Lou and is killed during the fighting.",
+   [
+    "Haymitch",
+    "Wyatt",
+    "Lou Lou",
+    "Silka",
+    "arena"
+   ]
+  ],
+  [
+   6072,
+   "Poison in the Arena",
+   "Haymitch discovers that the arena's water is dangerous. He encounters Lou Lou again and warns her about the danger around them.",
+   [
+    "Haymitch",
+    "Lou Lou",
+    "water",
+    "poison",
+    "arena"
+   ]
+  ],
+  [
+   6080,
+   "Lou Lou",
+   "Lou Lou dies after being exposed to poisonous flowers. Haymitch investigates an opening used by creatures sent into the arena.",
+   [
+    "Haymitch",
+    "Lou Lou",
+    "flowers",
+    "opening",
+    "mutts"
+   ]
+  ],
+  [
+   6088,
+   "Sabotage",
+   "Haymitch and Ampert try to damage the arena from inside. Their attempt floods underground passages without stopping the Games.",
+   [
+    "Haymitch",
+    "Ampert",
+    "arena",
+    "passages",
+    "sabotage"
+   ]
+  ],
+  [
+   6096,
+   "The Capitol Responds",
+   "Ampert is killed by mutations. The Capitol disguises the disruption as an arena disaster while Snow looks for the people behind it.",
+   [
+    "Ampert",
+    "Haymitch",
+    "Snow",
+    "mutts",
+    "arena"
+   ]
+  ],
+  [
+   6104,
+   "Haymitch and Maysilee",
+   "Haymitch reunites with Maysilee, who saves him from another tribute. They work together to get through a hedge separating them from the perimeter.",
+   [
+    "Haymitch",
+    "Maysilee",
+    "hedge",
+    "perimeter",
+    "arena"
+   ]
+  ],
+  [
+   6112,
+   "The Force Field",
+   "Beyond the hedge, the pair finds the edge of the arena. Haymitch discovers that an object thrown at the barrier can rebound.",
+   [
+    "Haymitch",
+    "Maysilee",
+    "force field",
+    "perimeter",
+    "cliff"
+   ]
+  ],
+  [
+   6120,
+   "The Birds",
+   "Bird mutations attack Maysilee near the perimeter. Haymitch tries to help her, but she dies from her injuries.",
+   [
+    "Haymitch",
+    "Maysilee",
+    "birds",
+    "mutts",
+    "arena"
+   ]
+  ],
+  [
+   6128,
+   "The Last Tribute",
+   "Silka lures Haymitch to a fight near the arena's edge. Her axe rebounds from the force field and kills her after Haymitch ducks.",
+   [
+    "Silka",
+    "Haymitch",
+    "axe",
+    "force field",
+    "arena"
+   ]
+  ],
+  [
+   6136,
+   "The Victor on Television",
+   "Haymitch survives his last attempt to damage the arena. Back on television, he learns the Capitol has edited the Games to hide his resistance.",
+   [
+    "Haymitch",
+    "Caesar",
+    "Capitol",
+    "broadcast",
+    "victor"
+   ]
+  ],
+  [
+   6144,
+   "Going Home",
+   "Haymitch returns to find his home burning. He sees Lenore Dove again, but she eats poisoned sweets and dies in front of him.",
+   [
+    "Haymitch",
+    "Lenore Dove",
+    "District 12",
+    "fire",
+    "poison"
    ]
   ],
   [
    6152,
-   "The cost of resistance",
-   "The Capitol retaliates against Haymitch's loved ones, leaving him isolated and grieving. Plutarch encourages him to endure, and later scenes connect his life as a mentor to the eventual end of the Games.",
+   "A Mentor and a Memory",
+   "Haymitch begins mentoring later tributes from District 12. A flash-forward shows him with Katniss and Peeta after the Games have ended.",
    [
     "Haymitch",
-    "Lenore Dove",
-    "Plutarch",
-    "Snow",
     "Katniss",
-    "Peeta"
+    "Peeta",
+    "District 12",
+    "mentorship"
    ]
   ]
  ],
@@ -407,1074 +1316,1008 @@
   {
    "id": "katniss",
    "name": "Katniss Everdeen",
-   "role": "District 12 tribute",
-   "facts": [
-    [
-     1025,
-     "Volunteers to replace her sister Prim in the Games."
-    ],
-    [
-     1065,
-     "Is mentored by Haymitch and styled by Cinna."
-    ],
-    [
-     1100,
-     "Forms an alliance with Rue and mourns her death."
-    ],
-    [
-     1137,
-     "Forces the Capitol to recognize two victors."
-    ],
-    [
-     2140,
-     "Is rescued by a rebel operation that leaves Peeta behind."
-    ],
-    [
-     3035,
-     "Agrees to become the Mockingjay."
-    ],
-    [
-     4115,
-     "Loses Prim during the assault on the Capitol."
-    ],
-    [
-     4137,
-     "Kills Coin and later builds a family with Peeta."
-    ]
-   ],
+   "role": "District 12 hunter",
+   "from": 1008,
    "main": true,
    "dead": null,
-   "from": 1025
+   "facts": [
+    [
+     1016,
+     "She volunteers in place of her sister."
+    ],
+    [
+     1104,
+     "She comforts Rue and honors her after she dies."
+    ],
+    [
+     1136,
+     "She and Peeta force the Gamemakers to name them both victors."
+    ],
+    [
+     2128,
+     "She shoots an arrow into the arena's roof."
+    ],
+    [
+     3024,
+     "She sets terms for becoming the rebellion's public symbol."
+    ],
+    [
+     4120,
+     "She kills Coin instead of Snow."
+    ],
+    [
+     4136,
+     "She is living with Peeta and their children years later."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "peeta",
    "name": "Peeta Mellark",
    "role": "District 12 tribute",
-   "facts": [
-    [
-     1025,
-     "Is selected as District 12's male tribute."
-    ],
-    [
-     1065,
-     "Publicly declares his feelings for Katniss."
-    ],
-    [
-     1137,
-     "Survives the Games alongside Katniss."
-    ],
-    [
-     2140,
-     "Is captured by the Capitol after the Quarter Quell."
-    ],
-    [
-     3117,
-     "Is revealed to have been conditioned against Katniss."
-    ],
-    [
-     4137,
-     "Recovers sufficiently to return to District 12 and build a family with her."
-    ]
-   ],
+   "from": 1016,
    "main": true,
    "dead": null,
-   "from": 1025
+   "facts": [
+    [
+     1056,
+     "He tells Caesar about his feelings for Katniss."
+    ],
+    [
+     1136,
+     "He threatens to eat the berries beside Katniss."
+    ],
+    [
+     2048,
+     "He volunteers to go back into the arena."
+    ],
+    [
+     2136,
+     "He is left in Capitol custody."
+    ],
+    [
+     3111,
+     "He attacks Katniss after the Capitol changes his memories."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "prim",
    "name": "Primrose Everdeen",
    "role": "Katniss's sister",
+   "from": 1008,
+   "main": false,
+   "dead": 4104,
    "facts": [
     [
-     1025,
-     "Is Katniss's younger sister."
+     1016,
+     "Katniss volunteers after Prim's name is drawn."
     ],
     [
-     1025,
-     "Is initially selected as a tribute but replaced by Katniss."
+     3080,
+     "She helps care for people in District 13."
     ],
     [
-     3035,
-     "Begins training as a medical worker in District 13."
-    ],
-    [
-     4115,
-     "Is killed while attempting to help victims of an explosion."
+     4104,
+     "Katniss learns that she died in the bombing."
     ]
    ],
-   "main": true,
-   "dead": 4115,
-   "from": 1025
+   "rename": []
   },
   {
    "id": "gale",
    "name": "Gale Hawthorne",
-   "role": "District 12 hunter",
-   "facts": [
-    [
-     1025,
-     "Is Katniss's longtime friend and hunting companion."
-    ],
-    [
-     2040,
-     "Has romantic feelings for Katniss."
-    ],
-    [
-     2140,
-     "Helps survivors escape District 12's destruction."
-    ],
-    [
-     3095,
-     "Participates in rebel operations."
-    ],
-    [
-     4115,
-     "His work on rebel weapons contributes to Katniss's doubts about him."
-    ],
-    [
-     4137,
-     "Parts ways with Katniss after the war."
-    ]
-   ],
+   "role": "Katniss's hunting partner",
+   "from": 1008,
    "main": true,
    "dead": null,
-   "from": 1025
+   "facts": [
+    [
+     1008,
+     "He hunts with Katniss outside District 12."
+    ],
+    [
+     2032,
+     "He is whipped by the Peacekeepers."
+    ],
+    [
+     2144,
+     "He tells Katniss that District 12 was destroyed."
+    ],
+    [
+     3104,
+     "He returns with the Capitol rescue team."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "haymitch",
    "name": "Haymitch Abernathy",
-   "role": "Tribute mentor",
+   "role": "District 12 mentor",
+   "from": 1024,
+   "main": true,
+   "dead": null,
    "facts": [
     [
-     1065,
-     "Helps them gain support from sponsors."
+     1024,
+     "He is assigned to mentor Katniss and Peeta."
     ],
     [
-     1065,
-     "Is a former victor assigned to mentor Katniss and Peeta."
+     1142,
+     "He warns Katniss that the Capitol sees her actions as a threat."
     ],
     [
-     2140,
-     "Participated in the covert plan to rescue Katniss from the Quarter Quell."
+     2136,
+     "He explains the plan to rescue tributes from the arena."
     ],
     [
-     3035,
-     "Supports the rebellion in District 13."
+     6024,
+     "The film shows him forced into the Second Quarter Quell."
     ],
     [
-     6035,
-     "His younger self is shown being selected for the fiftieth Games."
-    ],
-    [
-     6135,
-     "Survives the competition despite his attempt to sabotage it."
+     6128,
+     "He outlasts Silka at the arena's edge."
     ],
     [
      6152,
-     "Loses his family and Lenore Dove to Capitol retaliation."
+     "He becomes a mentor to later District 12 tributes."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "effie",
    "name": "Effie Trinket",
-   "role": "District 12 escort",
-   "facts": [
-    [
-     1025,
-     "Conducts the District 12 tribute selection."
-    ],
-    [
-     1065,
-     "Helps prepare Katniss and Peeta for Capitol appearances."
-    ],
-    [
-     2075,
-     "Accompanies them during their return to the Games."
-    ],
-    [
-     3035,
-     "Joins Katniss's team in District 13."
-    ],
-    [
-     6070,
-     "Is shown during Haymitch's earlier experience in the Capitol."
-    ]
-   ],
+   "role": "Capitol escort",
+   "from": 1016,
    "main": false,
    "dead": null,
-   "from": 1025
+   "facts": [
+    [
+     1016,
+     "She draws names at the District 12 reaping."
+    ],
+    [
+     3032,
+     "She helps prepare Katniss for rebel broadcasts."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "cinna",
    "name": "Cinna",
-   "role": "Tribute stylist",
+   "role": "Katniss's stylist",
+   "from": 1032,
+   "main": false,
+   "dead": null,
    "facts": [
     [
-     1065,
-     "Is assigned to design Katniss's public appearance."
+     1032,
+     "He designs the costume for Katniss's entrance."
     ],
     [
-     1065,
-     "Uses her clothing to distinguish her from other tributes."
+     2072,
+     "He turns the interview dress into a mockingjay costume."
     ],
     [
-     2075,
-     "Transforms her interview dress into a symbol of defiance."
-    ],
-    [
-     2105,
-     "Is violently seized before Katniss enters the arena."
-    ],
-    [
-     3035,
-     "His designs continue to influence Katniss's role as the Mockingjay."
+     2080,
+     "Peacekeepers take him away in front of Katniss."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "snow",
    "name": "Coriolanus Snow",
    "role": "President of Panem",
+   "from": 1032,
+   "main": true,
+   "dead": 4120,
    "facts": [
     [
-     1065,
-     "Rules Panem from the Capitol."
-    ],
-    [
-     1137,
-     "Regards Katniss's actions as a challenge to his authority."
+     2008,
+     "He tells Katniss to persuade the districts that her conduct was motivated by love."
     ],
     [
      2040,
-     "Threatens Katniss over the growing unrest."
+     "He announces that the Quarter Quell will draw from the victors."
     ],
     [
-     4137,
-     "Dies after his regime is overthrown."
+     3096,
+     "He speaks to Katniss while the rescue is in progress."
     ],
     [
-     5035,
-     "Is shown as a young academy student mentoring Lucy Gray."
+     5120,
+     "The recording he sent leads to Sejanus's execution."
     ],
     [
-     5150,
-     "Returns to the Capitol after abandoning his life with Lucy Gray."
-    ],
-    [
-     6152,
-     "His regime retaliates against Haymitch's loved ones decades before Katniss's Games."
+     5152,
+     "He poisons Highbottom's morphling."
     ]
    ],
-   "main": true,
-   "dead": 4137,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "seneca",
    "name": "Seneca Crane",
    "role": "Head Gamemaker",
-   "facts": [
-    [
-     1065,
-     "Oversees the seventy-fourth Hunger Games."
-    ],
-    [
-     1100,
-     "Responds to events in the arena through the Games' control systems."
-    ],
-    [
-     1137,
-     "Is punished after allowing two victors and is left with nightlock berries."
-    ]
-   ],
+   "from": 1008,
    "main": false,
    "dead": null,
-   "from": 1065
+   "facts": [
+    [
+     1048,
+     "He oversees the Gamemakers' assessment of the tributes."
+    ],
+    [
+     1136,
+     "He oversees the Games as the two District 12 tributes threaten to eat the berries."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "caesar",
    "name": "Caesar Flickerman",
-   "role": "Television host",
-   "facts": [
-    [
-     1065,
-     "Interviews tributes for Capitol audiences."
-    ],
-    [
-     2075,
-     "Hosts interviews for the Quarter Quell."
-    ],
-    [
-     3065,
-     "Participates in the Capitol's broadcasts featuring Peeta."
-    ],
-    [
-     6135,
-     "Is shown presenting the Capitol's altered account of Haymitch's Games."
-    ]
-   ],
+   "role": "Capitol television host",
+   "from": 1056,
    "main": false,
    "dead": null,
-   "from": 1065
+   "facts": [
+    [
+     1056,
+     "He interviews Katniss and Peeta before the Games."
+    ],
+    [
+     3024,
+     "He interviews Peeta for a Capitol broadcast."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "rue",
    "name": "Rue",
    "role": "District 11 tribute",
+   "from": 1088,
+   "main": false,
+   "dead": 1104,
    "facts": [
     [
-     1065,
-     "Is a young tribute from District 11."
+     1088,
+     "She alerts Katniss to the nest in the tree."
     ],
     [
-     1100,
-     "Allies with Katniss and helps her survive."
-    ],
-    [
-     1100,
-     "Is killed by Marvel and mourned by Katniss."
+     1104,
+     "Marvel fatally wounds her."
     ]
    ],
-   "main": true,
-   "dead": 1100,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "marvel",
    "name": "Marvel",
    "role": "District 1 tribute",
+   "from": 1104,
+   "main": false,
+   "dead": 1104,
    "facts": [
     [
-     1065,
-     "Is one of the Career tributes."
-    ],
-    [
-     1100,
-     "Fatally wounds Rue."
-    ],
-    [
-     1100,
-     "Is killed by Katniss."
+     1104,
+     "He mortally wounds Rue and Katniss shoots him."
     ]
    ],
-   "main": false,
-   "dead": 1100,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "cato",
    "name": "Cato",
-   "role": "District 2 tribute",
+   "role": "Career tribute",
+   "from": 1072,
+   "main": false,
+   "dead": 1128,
    "facts": [
     [
-     1065,
-     "Is an experienced Career tribute."
+     1072,
+     "He is among the tributes hunting together."
     ],
     [
-     1100,
-     "Competes with Katniss and the other surviving tributes."
-    ],
-    [
-     1137,
-     "Dies during the final confrontation in the arena."
+     1128,
+     "He fights Katniss and Peeta at the Cornucopia and dies."
     ]
    ],
-   "main": false,
-   "dead": 1137,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "clove",
    "name": "Clove",
-   "role": "District 2 tribute",
+   "role": "Career tribute",
+   "from": 1072,
+   "main": false,
+   "dead": 1120,
    "facts": [
     [
-     1065,
-     "Is a Career tribute from District 2."
-    ],
-    [
-     1125,
-     "Is killed by Thresh after mentioning Rue's death."
-    ],
-    [
-     1125,
-     "Threatens Katniss during the competition."
+     1120,
+     "She attacks Katniss at the feast and is killed by Thresh."
     ]
    ],
-   "main": false,
-   "dead": 1125,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "thresh",
    "name": "Thresh",
    "role": "District 11 tribute",
-   "facts": [
-    [
-     1065,
-     "Is District 11's male tribute."
-    ],
-    [
-     1125,
-     "Allows Katniss to leave because of her kindness to Rue."
-    ],
-    [
-     1125,
-     "Intervenes when Clove threatens Katniss."
-    ]
-   ],
+   "from": 1120,
    "main": false,
    "dead": null,
-   "from": 1065
+   "facts": [
+    [
+     1120,
+     "He intervenes when Clove attacks Katniss and lets Katniss go."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "plutarch",
    "name": "Plutarch Heavensbee",
    "role": "Head Gamemaker",
+   "from": 2016,
+   "main": false,
+   "dead": null,
    "facts": [
     [
-     2075,
-     "Becomes Head Gamemaker for the Quarter Quell."
+     2136,
+     "Katniss learns he was involved in the plan to get her out of the arena."
     ],
     [
-     2140,
-     "Is revealed to have coordinated with the rebellion."
+     3008,
+     "He works with Coin in District 13."
     ],
     [
-     3035,
-     "Helps direct the Mockingjay's propaganda campaign."
-    ],
-    [
-     4137,
-     "Survives the rebellion and participates in the new political order."
-    ],
-    [
-     6070,
-     "Is shown helping the young Haymitch investigate ways to resist the Games."
-    ],
-    [
-     6152,
-     "Encourages Haymitch to continue resisting after the Capitol's retaliation."
+     6024,
+     "As a younger man, he supervises the filming of Haymitch's departure."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 2075
+   "rename": []
   },
   {
    "id": "finnick",
    "name": "Finnick Odair",
    "role": "District 4 victor",
+   "from": 2056,
+   "main": false,
+   "dead": 4072,
    "facts": [
     [
-     2075,
-     "Is a previous victor selected for the Quarter Quell."
+     2088,
+     "He revives Peeta in the arena."
     ],
     [
-     2105,
-     "Allies with Katniss and helps protect Peeta."
+     2096,
+     "Mags sacrifices herself while he helps the others get away."
     ],
     [
-     2140,
-     "Is rescued from the arena."
+     3104,
+     "He reunites with Annie after the rescue."
     ],
     [
-     3095,
-     "Is reunited with Annie after her rescue."
-    ],
-    [
-     4035,
-     "Marries Annie in District 13."
-    ],
-    [
-     4075,
-     "Dies during the squad's journey through the Capitol."
+     4072,
+     "He is killed during the attack in the tunnels."
     ]
    ],
-   "main": true,
-   "dead": 4075,
-   "from": 2075
+   "rename": []
   },
   {
    "id": "mags",
    "name": "Mags Flanagan",
    "role": "District 4 victor",
+   "from": 2064,
+   "main": false,
+   "dead": 2096,
    "facts": [
     [
-     2075,
-     "Volunteers to participate in the Quarter Quell."
-    ],
-    [
-     2105,
-     "Sacrifices herself so the others can escape an arena hazard."
-    ],
-    [
-     2105,
-     "Travels with Finnick and Katniss's alliance."
+     2096,
+     "She goes into the fog so the others can escape."
     ]
    ],
-   "main": false,
-   "dead": 2105,
-   "from": 2075
+   "rename": []
   },
   {
    "id": "johanna",
    "name": "Johanna Mason",
    "role": "District 7 victor",
+   "from": 2104,
+   "main": false,
+   "dead": null,
    "facts": [
     [
-     2075,
-     "Is selected for the Quarter Quell."
+     2104,
+     "She arrives with Beetee and Wiress in the arena."
     ],
     [
-     2105,
-     "Works with the alliance in the arena."
-    ],
-    [
-     2140,
-     "Is captured by the Capitol after the arena is breached."
-    ],
-    [
-     3095,
-     "Is rescued and brought to District 13."
+     2128,
+     "She separates from Katniss during the lightning plan."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 2075
+   "rename": []
   },
   {
    "id": "beetee",
    "name": "Beetee Latier",
    "role": "District 3 victor",
+   "from": 2064,
+   "main": false,
+   "dead": null,
    "facts": [
     [
-     2075,
-     "Is selected for the Quarter Quell alongside Wiress."
+     2064,
+     "Katniss approaches him during training."
     ],
     [
-     2105,
-     "Uses technical expertise to help the alliance."
+     2120,
+     "He proposes using a wire and the arena's lightning."
     ],
     [
-     2140,
-     "Participates in the plan that breaks the arena's defenses."
-    ],
-    [
-     3065,
-     "Assists the rebellion with communications and technology."
+     6056,
+     "He asks Haymitch to help sabotage the arena."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 2075
+   "rename": []
   },
   {
    "id": "wiress",
    "name": "Wiress",
    "role": "District 3 victor",
+   "from": 2064,
+   "main": false,
+   "dead": 2112,
    "facts": [
     [
-     2075,
-     "Is a District 3 victor acquainted with Beetee."
+     2104,
+     "She recognizes a pattern in the arena's hazards."
     ],
     [
-     2105,
-     "Is killed during the alliance's time in the arena."
-    ],
-    [
-     2105,
-     "Recognizes the arena's repeating pattern."
+     2112,
+     "She is killed at the Cornucopia."
     ]
    ],
-   "main": false,
-   "dead": 2105,
-   "from": 2075
+   "rename": []
   },
   {
    "id": "coin",
    "name": "Alma Coin",
    "role": "District 13 president",
+   "from": 3008,
+   "main": false,
+   "dead": 4120,
    "facts": [
     [
-     3035,
-     "Leads the organized rebellion from District 13."
+     3008,
+     "She asks Katniss to represent the rebellion."
     ],
     [
-     3035,
-     "Recruits Katniss as a public symbol."
+     3024,
+     "She hears Katniss's demands concerning the captured victors."
     ],
     [
-     3095,
-     "Authorizes the operation to rescue captive victors."
-    ],
-    [
-     4115,
-     "Becomes a potential suspect in the attack that killed Prim."
-    ],
-    [
-     4137,
-     "Proposes a retaliatory Games and is killed by Katniss."
+     3088,
+     "She authorizes the rescue team."
     ]
    ],
-   "main": true,
-   "dead": 4137,
-   "from": 3035
+   "rename": []
   },
   {
    "id": "annie",
    "name": "Annie Cresta",
    "role": "District 4 victor",
-   "facts": [
-    [
-     2075,
-     "Is a previous victor associated with Finnick."
-    ],
-    [
-     3095,
-     "Is rescued from Capitol captivity and reunited with him."
-    ],
-    [
-     4035,
-     "Marries Finnick."
-    ],
-    [
-     4137,
-     "Has a child with Finnick following his death."
-    ]
-   ],
+   "from": 3104,
    "main": false,
    "dead": null,
-   "from": 2075
+   "facts": [
+    [
+     3104,
+     "She reunites with Finnick after being rescued from Capitol custody."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "cressida",
    "name": "Cressida",
    "role": "Rebel film director",
-   "facts": [
-    [
-     3065,
-     "Directs broadcasts featuring Katniss."
-    ],
-    [
-     3065,
-     "Works with a crew of Capitol defectors."
-    ],
-    [
-     4075,
-     "Accompanies Katniss during the Capitol campaign."
-    ]
-   ],
+   "from": 3040,
    "main": false,
    "dead": null,
-   "from": 3065
+   "facts": [
+    [
+     3040,
+     "She takes a film crew with Katniss to District 8."
+    ],
+    [
+     3048,
+     "Her crew records Katniss's response to the bombing."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "boggs",
    "name": "Boggs",
-   "role": "Rebel commander",
+   "role": "Rebel squad commander",
+   "from": 4032,
+   "main": false,
+   "dead": 4048,
    "facts": [
     [
-     3035,
-     "Works as a senior officer in District 13."
+     4032,
+     "He commands the Star Squad."
     ],
     [
-     4035,
-     "Commands the squad accompanying Katniss in the Capitol."
-    ],
-    [
-     4075,
-     "Dies after transferring control of the squad's navigation device to Katniss."
+     4048,
+     "He gives Katniss control of the Holo before dying."
     ]
    ],
-   "main": false,
-   "dead": 4075,
-   "from": 3035
+   "rename": []
   },
   {
    "id": "paylor",
    "name": "Commander Paylor",
-   "role": "Rebel military leader",
-   "facts": [
-    [
-     3065,
-     "Commands rebel forces in District 8."
-    ],
-    [
-     4115,
-     "Helps lead the campaign against the Capitol."
-    ],
-    [
-     4137,
-     "Becomes president after Coin's death."
-    ]
-   ],
+   "role": "Rebel commander",
+   "from": 3040,
    "main": false,
    "dead": null,
-   "from": 3065
+   "facts": [
+    [
+     4016,
+     "She is involved in the rebel offensive."
+    ],
+    [
+     4128,
+     "She succeeds Coin as president."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "lucy",
    "name": "Lucy Gray Baird",
    "role": "District 12 tribute",
-   "facts": [
-    [
-     5035,
-     "Is selected for the tenth Hunger Games and assigned to Snow."
-    ],
-    [
-     5075,
-     "Uses her musical ability and public presence to gain support."
-    ],
-    [
-     5100,
-     "Wins the Games and returns to District 12."
-    ],
-    [
-     5130,
-     "Reunites with Snow and considers fleeing with him."
-    ],
-    [
-     5150,
-     "Disappears during their final confrontation in the wilderness; her fate is unknown."
-    ]
-   ],
+   "from": 5016,
    "main": true,
    "dead": null,
-   "from": 5035
+   "facts": [
+    [
+     5016,
+     "Snow is assigned to mentor her."
+    ],
+    [
+     5080,
+     "She wins the tenth Games."
+    ],
+    [
+     5136,
+     "She disappears in the woods."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "tigris",
    "name": "Tigris",
-   "role": "Capitol stylist",
-   "facts": [
-    [
-     4075,
-     "Provides shelter to Katniss's surviving squad."
-    ],
-    [
-     5035,
-     "Helps support Snow and his family."
-    ],
-    [
-     5035,
-     "Is shown as Snow's cousin in the earlier Capitol."
-    ],
-    [
-     5150,
-     "Becomes increasingly uncomfortable with Snow's behavior."
-    ]
-   ],
+   "role": "Capitol shopkeeper",
+   "from": 4080,
    "main": false,
    "dead": null,
-   "from": 4075
+   "facts": [
+    [
+     4080,
+     "She shelters the surviving squad members."
+    ],
+    [
+     5008,
+     "In the earlier story, she supports her cousin Coriolanus."
+    ]
+   ],
+   "rename": []
   },
   {
    "id": "sejanus",
    "name": "Sejanus Plinth",
    "role": "Academy student",
+   "from": 5032,
+   "main": false,
+   "dead": 5120,
    "facts": [
     [
-     5035,
-     "Is Snow's classmate from a wealthy family originally from District 2."
+     5032,
+     "He struggles with mentoring a tribute from his former district."
     ],
     [
-     5075,
-     "Opposes the Games and sympathizes with the tributes."
+     5064,
+     "Snow brings him back from the arena."
     ],
     [
-     5130,
-     "Becomes involved with resistance in District 12."
-    ],
-    [
-     5130,
-     "Is executed after Snow records evidence of his activities."
+     5120,
+     "He is executed."
     ]
    ],
-   "main": true,
-   "dead": 5130,
-   "from": 5035
+   "rename": []
   },
   {
    "id": "gaul",
    "name": "Dr. Volumnia Gaul",
    "role": "Head Gamemaker",
+   "from": 5016,
+   "main": false,
+   "dead": null,
    "facts": [
     [
-     5035,
-     "Oversees the tenth Hunger Games."
+     5064,
+     "She sends Snow into the arena to retrieve Sejanus."
     ],
     [
-     5075,
-     "Develops dangerous experimental creatures and encourages Snow's involvement."
-    ],
-    [
-     5150,
-     "Supports Snow's return to the Capitol and his future career."
+     5144,
+     "She tells Snow what she expects from him in the Capitol."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 5035
+   "rename": []
   },
   {
    "id": "highbottom",
-   "name": "Casca Highbottom",
+   "name": "Dean Casca Highbottom",
    "role": "Academy dean",
+   "from": 5016,
+   "main": false,
+   "dead": 5152,
    "facts": [
     [
-     5035,
-     "Oversees academy students and the mentorship competition."
+     5080,
+     "He confronts Snow about what he did during the Games."
     ],
     [
-     5100,
-     "Punishes Snow for interfering in the Games."
-    ],
-    [
-     5150,
-     "Explains the origin of the Games and his resentment of Snow's family."
-    ],
-    [
-     5150,
-     "Is poisoned by Snow."
+     5152,
+     "Snow poisons the morphling he takes."
     ]
    ],
-   "main": false,
-   "dead": 5150,
-   "from": 5035
+   "rename": []
   },
   {
    "id": "billy",
-   "name": "Billy Taupe Clade",
+   "name": "Billy Taupe",
    "role": "District 12 musician",
+   "from": 5096,
+   "main": false,
+   "dead": 5112,
    "facts": [
     [
-     5130,
-     "Has a past relationship with Lucy Gray."
-    ],
-    [
-     5130,
-     "Is associated with the local resistance plot."
-    ],
-    [
-     5130,
-     "Is killed during the confrontation involving Snow and the rebels."
+     5112,
+     "He dies during the confrontation with Snow and the other people involved in the escape plan."
     ]
    ],
-   "main": false,
-   "dead": 5130,
-   "from": 5130
+   "rename": []
   },
   {
    "id": "lenore",
    "name": "Lenore Dove Baird",
-   "role": "District 12 musician",
+   "role": "Member of the Covey",
+   "from": 6008,
+   "main": true,
+   "dead": 6144,
    "facts": [
     [
-     6035,
-     "Is Haymitch's girlfriend before the fiftieth Games."
+     6008,
+     "She gives Haymitch a birthday gift."
     ],
     [
-     6070,
-     "Her safety is important to Haymitch while he is in the Capitol."
-    ],
-    [
-     6152,
-     "Dies from poison following Haymitch's return."
-    ],
-    [
-     6152,
-     "Urges him to prevent future reapings."
+     6144,
+     "She dies after eating poisoned sweets."
     ]
    ],
-   "main": true,
-   "dead": 6152,
-   "from": 6035
+   "rename": []
   },
   {
    "id": "maysilee",
    "name": "Maysilee Donner",
    "role": "District 12 tribute",
+   "from": 6024,
+   "main": true,
+   "dead": 6120,
    "facts": [
     [
-     6035,
-     "Is selected alongside Haymitch for the fiftieth Games."
+     6024,
+     "She is one of the four District 12 tributes."
     ],
     [
-     6110,
-     "Cooperates with Haymitch during the competition."
+     6104,
+     "She saves Haymitch from another tribute."
     ],
     [
-     6135,
-     "Dies before Haymitch becomes the victor."
+     6120,
+     "She dies after the mutt attack."
     ]
    ],
-   "main": true,
-   "dead": 6135,
-   "from": 6035
+   "rename": []
   },
   {
    "id": "wyatt",
    "name": "Wyatt Callow",
    "role": "District 12 tribute",
+   "from": 6024,
+   "main": false,
+   "dead": 6064,
    "facts": [
     [
-     6035,
-     "Is selected for the fiftieth Games."
+     6024,
+     "He is sent to the Quell with Haymitch."
     ],
     [
-     6070,
-     "Travels with the District 12 tributes to the Capitol."
-    ],
-    [
-     6110,
-     "Is killed early in the arena."
+     6064,
+     "He is killed while trying to protect Lou Lou."
     ]
    ],
-   "main": false,
-   "dead": 6110,
-   "from": 6035
+   "rename": []
   },
   {
    "id": "louella",
    "name": "Louella McCoy",
    "role": "District 12 tribute",
+   "from": 6024,
+   "main": false,
+   "dead": 6032,
    "facts": [
     [
-     6035,
-     "Is acquainted with Haymitch."
+     6024,
+     "She is among the tributes from Haymitch's district."
     ],
     [
-     6035,
-     "Is selected for the fiftieth Games."
-    ],
-    [
-     6070,
-     "Dies during the Capitol's pre-Games spectacle."
+     6032,
+     "She dies in the parade accident."
     ]
    ],
-   "main": false,
-   "dead": 6070,
-   "from": 6035
+   "rename": []
   },
   {
    "id": "loulou",
    "name": "Lou Lou",
    "role": "Replacement tribute",
+   "from": 6040,
+   "main": false,
+   "dead": 6080,
    "facts": [
     [
-     6070,
-     "Her identity is manipulated to preserve the Capitol's public narrative."
+     6040,
+     "The Capitol passes her off as Louella's replacement."
     ],
     [
-     6070,
-     "Is presented by the Capitol as a replacement for Louella."
-    ],
-    [
-     6110,
-     "Dies during the Games."
+     6080,
+     "She dies after exposure to the arena's flowers."
     ]
    ],
-   "main": false,
-   "dead": 6110,
-   "from": 6070
+   "rename": []
   },
   {
    "id": "wellie",
    "name": "Wellie",
    "role": "District 6 tribute",
+   "from": 6056,
+   "main": false,
+   "dead": 6128,
    "facts": [
     [
-     6110,
-     "Is a young tribute in the fiftieth Games."
+     6056,
+     "She befriends Haymitch before the Games."
     ],
     [
-     6110,
-     "Receives help from Haymitch."
-    ],
-    [
-     6135,
-     "Does not survive the final stages of the competition."
+     6128,
+     "Silka uses a token associated with Wellie to lure Haymitch."
     ]
    ],
-   "main": false,
-   "dead": 6135,
-   "from": 6110
+   "rename": []
   },
   {
    "id": "silka",
    "name": "Silka",
-   "role": "Career tribute",
+   "role": "District 1 tribute",
+   "from": 6064,
+   "main": false,
+   "dead": 6128,
    "facts": [
     [
-     6110,
-     "Participates in the fiftieth Hunger Games."
+     6064,
+     "She kills Wyatt during the opening fight."
     ],
     [
-     6135,
-     "Confronts Haymitch near the end of the competition."
-    ],
-    [
-     6135,
-     "Is killed when her attack rebounds from the arena boundary."
+     6128,
+     "Her axe rebounds and kills her at the arena's edge."
     ]
    ],
-   "main": false,
-   "dead": 6135,
-   "from": 6110
+   "rename": []
   }
  ],
  "links": [
   [
    "katniss",
    "prim",
-   1025
+   1008
   ],
   [
    "katniss",
    "gale",
-   1025
+   1008
   ],
   [
    "katniss",
    "peeta",
-   1025
+   1016
   ],
   [
    "effie",
+   "haymitch",
+   1024
+  ],
+  [
    "katniss",
-   1025
-  ],
-  [
-   "effie",
-   "peeta",
-   1025
-  ],
-  [
-   "haymitch",
-   "katniss",
-   1065
-  ],
-  [
-   "haymitch",
-   "peeta",
-   1065
-  ],
-  [
-   "effie",
-   "haymitch",
-   1065
-  ],
-  [
    "cinna",
+   1032
+  ],
+  [
    "katniss",
+   "rue",
+   1088
+  ],
+  [
+   "rue",
+   "marvel",
+   1104
+  ],
+  [
+   "katniss",
+   "thresh",
+   1120
+  ],
+  [
+   "snow",
+   "katniss",
+   2008
+  ],
+  [
+   "katniss",
+   "finnick",
+   2056
+  ],
+  [
+   "finnick",
+   "mags",
+   2064
+  ],
+  [
+   "beetee",
+   "wiress",
+   2064
+  ],
+  [
+   "johanna",
+   "beetee",
+   2104
+  ],
+  [
+   "plutarch",
+   "haymitch",
+   2136
+  ],
+  [
+   "coin",
+   "plutarch",
+   3008
+  ],
+  [
+   "cressida",
+   "katniss",
+   3040
+  ],
+  [
+   "katniss",
+   "boggs",
+   4032
+  ],
+  [
+   "katniss",
+   "tigris",
+   4080
+  ],
+  [
+   "snow",
+   "tigris",
+   5008
+  ],
+  [
+   "snow",
+   "lucy",
+   5016
+  ],
+  [
+   "snow",
+   "gaul",
+   5016
+  ],
+  [
+   "snow",
+   "highbottom",
+   5016
+  ],
+  [
+   "snow",
+   "sejanus",
+   5032
+  ],
+  [
+   "lucy",
+   "billy",
+   5096
+  ],
+  [
+   "haymitch",
+   "maysilee",
+   6024
+  ],
+  [
+   "haymitch",
+   "wyatt",
+   6024
+  ],
+  [
+   "haymitch",
+   "louella",
+   6024
+  ],
+  [
+   "louella",
+   "loulou",
+   6040
+  ],
+  [
+   "haymitch",
+   "beetee",
+   6056
+  ],
+  [
+   "haymitch",
+   "wellie",
+   6056
+  ],
+  [
+   "wyatt",
+   "silka",
+   6064
+  ],
+  [
+   "haymitch",
+   "silka",
+   6128
+  ],
+  [
+   "effie",
+   "katniss",
+   1025
+  ],
+  [
+   "effie",
+   "peeta",
+   1025
+  ],
+  [
+   "haymitch",
+   "katniss",
+   1065
+  ],
+  [
+   "haymitch",
+   "peeta",
    1065
   ],
   [
@@ -1494,18 +2337,8 @@
   ],
   [
    "katniss",
-   "rue",
-   1100
-  ],
-  [
-   "rue",
    "marvel",
-   1100
-  ],
-  [
-   "katniss",
-   "marvel",
-   1100
+   1104
   ],
   [
    "katniss",
@@ -1518,11 +2351,6 @@
    1125
   ],
   [
-   "katniss",
-   "thresh",
-   1125
-  ],
-  [
    "thresh",
    "clove",
    1125
@@ -1533,11 +2361,6 @@
    1125
   ],
   [
-   "katniss",
-   "snow",
-   1137
-  ],
-  [
    "peeta",
    "snow",
    1137
@@ -1549,33 +2372,18 @@
   ],
   [
    "katniss",
-   "finnick",
-   2075
-  ],
-  [
-   "katniss",
    "johanna",
-   2075
+   2104
   ],
   [
    "katniss",
    "beetee",
-   2075
-  ],
-  [
-   "beetee",
-   "wiress",
-   2075
-  ],
-  [
-   "finnick",
-   "mags",
    2075
   ],
   [
    "finnick",
    "annie",
-   2075
+   3104
   ],
   [
    "katniss",
@@ -1588,16 +2396,6 @@
    2105
   ],
   [
-   "johanna",
-   "beetee",
-   2105
-  ],
-  [
-   "haymitch",
-   "plutarch",
-   2140
-  ],
-  [
    "katniss",
    "plutarch",
    2140
@@ -1609,28 +2407,13 @@
   ],
   [
    "coin",
-   "plutarch",
-   3035
-  ],
-  [
-   "coin",
    "haymitch",
    3035
   ],
   [
-   "katniss",
-   "boggs",
-   3035
-  ],
-  [
    "coin",
    "boggs",
-   3035
-  ],
-  [
-   "katniss",
-   "cressida",
-   3065
+   4032
   ],
   [
    "katniss",
@@ -1668,41 +2451,11 @@
    4035
   ],
   [
-   "katniss",
-   "tigris",
-   4075
-  ],
-  [
    "prim",
    "snow",
    4115
   ],
   [
-   "snow",
-   "lucy",
-   5035
-  ],
-  [
-   "snow",
-   "sejanus",
-   5035
-  ],
-  [
-   "snow",
-   "gaul",
-   5035
-  ],
-  [
-   "snow",
-   "highbottom",
-   5035
-  ],
-  [
-   "snow",
-   "tigris",
-   5035
-  ],
-  [
    "lucy",
    "gaul",
    5075
@@ -1711,11 +2464,6 @@
    "sejanus",
    "gaul",
    5075
-  ],
-  [
-   "lucy",
-   "billy",
-   5130
   ],
   [
    "snow",
@@ -1729,38 +2477,8 @@
   ],
   [
    "haymitch",
-   "maysilee",
-   6035
-  ],
-  [
-   "haymitch",
-   "wyatt",
-   6035
-  ],
-  [
-   "haymitch",
-   "louella",
-   6035
-  ],
-  [
-   "haymitch",
    "loulou",
    6070
-  ],
-  [
-   "louella",
-   "loulou",
-   6070
-  ],
-  [
-   "haymitch",
-   "wellie",
-   6110
-  ],
-  [
-   "haymitch",
-   "silka",
-   6110
   ],
   [
    "haymitch",
@@ -1775,29 +2493,33 @@
  ],
  "couples": [
   [
-   "katniss",
-   "peeta",
-   4137,
-   null
-  ],
-  [
    "finnick",
    "annie",
-   2075,
-   4075
-  ],
-  [
-   "snow",
-   "lucy",
-   5100,
-   5150
+   3104,
+   null
   ],
   [
    "haymitch",
    "lenore",
-   6035,
-   6152
+   6008,
+   6144
   ]
  ],
- "kids": []
+ "kids": [],
+ "notes": {
+  "sources": [
+   "https://lionsgatelimited.com/products/the-hunger-games-6-film-collection",
+   "https://www.subzin.com/quote/i-volunteer-as-tribute",
+   "https://clip.cafe/the-hunger-games-2012/attention-tributes/",
+   "https://www.subzin.com/movie/the-hunger-games-mockingjay-part-2-2015",
+   "https://www.lionsgatepublicity.com/theatrical/the-hunger-games-the-ballad-of-songbirds-and-snakes",
+   "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping",
+   "https://www.gamesradar.com/entertainment/action-movies/the-hunger-games-sunrise-on-the-reaping-ending-explained-who-dies-katniss-peeta/",
+   "https://en.wikipedia.org/wiki/The_Hunger_Games%3A_Sunrise_on_the_Reaping"
+  ],
+  "status": "all films included; timing review pending",
+  "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute of the theatrical cut.",
+  "timing": "The scene order and selected reveals were checked against the cited films, transcripts or released-film accounts. Most minute positions are provisional estimates; playback review is required before spoiler-safe production use.",
+  "continuity": "Release order is used for both prequels. Facts about earlier lives are shown only when the corresponding film is reached. Sunrise on the Reaping was released on 20 November 2026. Its scenes are based on reporting on the released film, with novel-only and deleted material omitted."
+ }
 }

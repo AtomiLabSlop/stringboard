@@ -9,11 +9,11 @@
   },
   {
    "n": "Mission: Impossible 2",
-   "short": "MI 2"
+   "short": "Mission: Impossible 2"
   },
   {
    "n": "Mission: Impossible III",
-   "short": "MI III"
+   "short": "Mission: Impossible III"
   },
   {
    "n": "Mission: Impossible – Ghost Protocol",
@@ -45,328 +45,1155 @@
  },
  "steps": [
   {
-   "ch": 1025,
-   "title": "Prague",
-   "text": "An IMF operation in Prague collapses, leaving Ethan Hunt apparently alone among his team. His superior suspects an internal leak.",
+   "ch": 1007,
+   "title": "Kiev Debrief",
+   "text": "An undercover team uses a staged room to extract information.",
    "kw": [
     "Ethan",
-    "Jim",
+    "Kiev",
+    "mask",
     "Claire",
-    "Prague",
-    "IMF",
-    "Kittridge"
-   ]
-  },
-  {
-   "ch": 1045,
-   "title": "A bargain with Max",
-   "text": "Ethan learns that the stolen intelligence was bait for a mole. Claire returns and Ethan makes contact with an arms broker who knows the mole by an alias.",
-   "kw": [
-    "Ethan",
-    "Claire",
-    "Max",
-    "Job",
-    "NOC list",
-    "Kittridge"
-   ]
-  },
-  {
-   "ch": 1075,
-   "title": "The Langley operation",
-   "text": "Ethan recruits Luther and Krieger to obtain the genuine list of undercover agents. The operation gives him leverage against the broker.",
-   "kw": [
-    "Ethan",
-    "Luther",
-    "Krieger",
-    "Donloe",
-    "Langley",
-    "NOC list"
-   ]
-  },
-  {
-   "ch": 1090,
-   "title": "The returning mentor",
-   "text": "Jim resurfaces and offers Ethan an explanation of the failed mission. Ethan comes to suspect that Jim himself is responsible for the betrayal.",
-   "kw": [
-    "Ethan",
-    "Jim",
-    "Claire",
-    "Max",
-    "betrayal",
-    "London"
-   ]
-  },
-  {
-   "ch": 1105,
-   "title": "The train",
-   "text": "Ethan exposes Jim's betrayal to the authorities. Claire, Jim and Krieger die during the confrontation, while Luther and Ethan regain their standing.",
-   "kw": [
-    "Ethan",
-    "Jim",
-    "Claire",
-    "Krieger",
-    "Luther",
-    "Kittridge"
-   ]
-  },
-  {
-   "ch": 2035,
-   "title": "The stolen research",
-   "text": "A scientist's death draws Ethan into an investigation of a dangerous engineered disease. He recruits Nyah, whose former relationship with Sean Ambrose offers a route into the rival operation.",
-   "kw": [
-    "Ethan",
-    "Nyah",
-    "Ambrose",
-    "Nekhorvich",
-    "Chimera",
-    "Swanbeck"
-   ]
-  },
-  {
-   "ch": 2060,
-   "title": "Inside Ambrose's circle",
-   "text": "Nyah renews contact with Ambrose while Luther and Billy assist Ethan. The investigation exposes the commercial value of the disease and its treatment.",
-   "kw": [
-    "Nyah",
-    "Ambrose",
-    "Luther",
-    "Billy",
-    "McCloy",
-    "Bellerophon"
-   ]
-  },
-  {
-   "ch": 2095,
-   "title": "Nyah's decision",
-   "text": "Ethan attempts to eliminate the remaining disease samples. Nyah infects herself to prevent Ambrose from obtaining the final sample.",
-   "kw": [
-    "Ethan",
-    "Nyah",
-    "Ambrose",
-    "Chimera",
-    "Biocyte",
-    "antidote"
-   ]
-  },
-  {
-   "ch": 2118,
-   "title": "The cure",
-   "text": "Ethan defeats Ambrose and obtains the treatment Nyah needs. The two survive and can leave the crisis behind.",
-   "kw": [
-    "Ethan",
-    "Nyah",
-    "Ambrose",
-    "Luther",
-    "Bellerophon",
-    "Sydney"
-   ]
-  },
-  {
-   "ch": 3035,
-   "title": "A return to fieldwork",
-   "text": "Ethan's quiet life with Julia is interrupted by an assignment to rescue his former trainee Lindsey. Her death drives him to pursue arms dealer Owen Davian.",
-   "kw": [
-    "Ethan",
-    "Julia",
-    "Lindsey",
-    "Musgrave",
-    "Davian",
     "IMF"
    ]
   },
   {
-   "ch": 3060,
-   "title": "The Vatican",
-   "text": "Ethan and his team capture Davian and discover a mysterious item called the Rabbit's Foot. Lindsey's final message raises suspicions about the IMF leadership.",
+   "ch": 1014,
+   "title": "Prague Briefing",
+   "text": "Jim's team prepares to follow a suspect at an embassy reception.",
+   "kw": [
+    "Jim",
+    "Prague",
+    "embassy",
+    "list",
+    "IMF"
+   ]
+  },
+  {
+   "ch": 1021,
+   "title": "Embassy Reception",
+   "text": "Ethan follows the target as the team monitors the computer and the exits.",
+   "kw": [
+    "Ethan",
+    "embassy",
+    "computer",
+    "reception",
+    "surveillance"
+   ]
+  },
+  {
+   "ch": 1028,
+   "title": "Operation Lost",
+   "text": "The operation collapses, and Ethan sees members of the team attacked.",
+   "kw": [
+    "Prague",
+    "Ethan",
+    "Jim",
+    "bridge",
+    "team"
+   ]
+  },
+  {
+   "ch": 1035,
+   "title": "Aquarium Meeting",
+   "text": "Kittridge explains that the operation was a test for a leak. Ethan realizes he is the prime suspect.",
+   "kw": [
+    "Kittridge",
+    "Ethan",
+    "aquarium",
+    "mole",
+    "list"
+   ]
+  },
+  {
+   "ch": 1042,
+   "title": "Back at the Safe House",
+   "text": "Claire turns up alive. Ethan begins looking for the buyer through messages left under the name Job.",
+   "kw": [
+    "Claire",
+    "Ethan",
+    "Job",
+    "message",
+    "safe house"
+   ]
+  },
+  {
+   "ch": 1049,
+   "title": "Terms with Max",
+   "text": "Ethan warns Max about the list and proposes getting the genuine file for her.",
+   "kw": [
+    "Max",
+    "Ethan",
+    "Job",
+    "list",
+    "tracker"
+   ]
+  },
+  {
+   "ch": 1056,
+   "title": "New Team",
+   "text": "Ethan gets Luther and Krieger to help with a break-in at CIA headquarters.",
+   "kw": [
+    "Ethan",
+    "Luther",
+    "Krieger",
+    "Langley",
+    "CIA"
+   ]
+  },
+  {
+   "ch": 1063,
+   "title": "The Vault",
+   "text": "The team works around Donloe to reach a computer protected by environmental sensors.",
+   "kw": [
+    "Donloe",
+    "Langley",
+    "vault",
+    "ceiling",
+    "computer"
+   ]
+  },
+  {
+   "ch": 1070,
+   "title": "The Download",
+   "text": "Ethan retrieves the file while suspended above the floor, then the team withdraws.",
+   "kw": [
+    "Ethan",
+    "Luther",
+    "Krieger",
+    "computer",
+    "vault"
+   ]
+  },
+  {
+   "ch": 1077,
+   "title": "Pressure from Kittridge",
+   "text": "The authorities put pressure on Ethan's family. Ethan arranges to meet Max on a train.",
+   "kw": [
+    "Kittridge",
+    "Ethan",
+    "Max",
+    "train",
+    "family"
+   ]
+  },
+  {
+   "ch": 1084,
+   "title": "Jim Returns",
+   "text": "Jim turns up alive and blames Kittridge. Ethan weighs that story against the clue from the Bible.",
+   "kw": [
+    "Ethan",
+    "Jim",
+    "Kittridge",
+    "Bible",
+    "Chicago"
+   ]
+  },
+  {
+   "ch": 1091,
+   "title": "The Exchange",
+   "text": "Ethan boards the train while Max prepares to send the file. Luther interferes with her transmission.",
+   "kw": [
+    "Ethan",
+    "Max",
+    "Luther",
+    "train",
+    "transmission"
+   ]
+  },
+  {
+   "ch": 1098,
+   "title": "Inside the Tunnel",
+   "text": "Ethan exposes Jim when he confronts Ethan and Claire. The pursuit goes from the carriage to the roof.",
+   "kw": [
+    "Jim",
+    "Claire",
+    "Ethan",
+    "tunnel",
+    "train"
+   ]
+  },
+  {
+   "ch": 1105,
+   "title": "After the Chase",
+   "text": "Ethan survives the helicopter pursuit. He and Luther meet again after the operation.",
+   "kw": [
+    "Ethan",
+    "Luther",
+    "Jim",
+    "Krieger",
+    "helicopter"
+   ]
+  },
+  {
+   "ch": 2008,
+   "title": "Flight from Sydney",
+   "text": "Nekhorvich entrusts his cargo to a man who appears to be Ethan Hunt. The escort turns on the passengers and escapes before the crash.",
+   "kw": [
+    "Nekhorvich",
+    "flight",
+    "cargo",
+    "mask",
+    "crash"
+   ]
+  },
+  {
+   "ch": 2016,
+   "title": "A New Assignment",
+   "text": "Ethan receives instructions in Utah and is directed to recruit Nyah Hall.",
+   "kw": [
+    "Ethan",
+    "Utah",
+    "Swanbeck",
+    "Nyah",
+    "IMF"
+   ]
+  },
+  {
+   "ch": 2024,
+   "title": "Seville",
+   "text": "Ethan approaches Nyah while she is stealing a necklace. He follows when she leaves.",
+   "kw": [
+    "Nyah",
+    "Ethan",
+    "Seville",
+    "necklace",
+    "car"
+   ]
+  },
+  {
+   "ch": 2032,
+   "title": "An Unwelcome Request",
+   "text": "Ethan learns that Nyah used to be close to Sean Ambrose and that the agency wants her to renew contact.",
+   "kw": [
+    "Ethan",
+    "Nyah",
+    "Ambrose",
+    "Swanbeck",
+    "assignment"
+   ]
+  },
+  {
+   "ch": 2040,
+   "title": "Sydney Surveillance",
+   "text": "Nyah goes back to Ambrose while Ethan's team monitors her movements.",
+   "kw": [
+    "Nyah",
+    "Ambrose",
+    "Luther",
+    "Ethan",
+    "Sydney"
+   ]
+  },
+  {
+   "ch": 2048,
+   "title": "The Racetrack",
+   "text": "Nyah helps Ethan's team copy information from Ambrose during a meeting at the races.",
+   "kw": [
+    "Nyah",
+    "Ambrose",
+    "McCloy",
+    "racetrack",
+    "camera"
+   ]
+  },
+  {
+   "ch": 2056,
+   "title": "The Biocyte Connection",
+   "text": "The team links McCloy to the research and sees evidence of what Chimera does to a patient.",
+   "kw": [
+    "McCloy",
+    "Chimera",
+    "Biocyte",
+    "Luther",
+    "recording"
+   ]
+  },
+  {
+   "ch": 2064,
+   "title": "McCloy's Account",
+   "text": "A staged medical emergency lets Ethan question McCloy and learn what happened to Nekhorvich's cargo.",
+   "kw": [
+    "McCloy",
+    "Ethan",
+    "Nekhorvich",
+    "Chimera",
+    "Bellerophon"
+   ]
+  },
+  {
+   "ch": 2072,
+   "title": "The Laboratory Plan",
+   "text": "Ethan plans to destroy the remaining virus before Ambrose can get to it.",
+   "kw": [
+    "Ethan",
+    "Luther",
+    "Biocyte",
+    "Chimera",
+    "lab"
+   ]
+  },
+  {
+   "ch": 2080,
+   "title": "Biocyte Break-In",
+   "text": "Ethan enters the lab and begins destroying its samples. Ambrose and his men close in.",
+   "kw": [
+    "Ethan",
+    "Ambrose",
+    "Biocyte",
+    "lab",
+    "samples"
+   ]
+  },
+  {
+   "ch": 2088,
+   "title": "The Last Sample",
+   "text": "Nyah injects herself with the remaining Chimera sample. Ethan has to escape while she stays behind.",
+   "kw": [
+    "Nyah",
+    "Ethan",
+    "Ambrose",
+    "Chimera",
+    "lab"
+   ]
+  },
+  {
+   "ch": 2096,
+   "title": "The Bargain",
+   "text": "Ambrose tries to turn the virus and its antidote into a deal with McCloy.",
+   "kw": [
+    "Ambrose",
+    "Nyah",
+    "McCloy",
+    "Bellerophon",
+    "deal"
+   ]
+  },
+  {
+   "ch": 2104,
+   "title": "The Switch",
+   "text": "Ambrose shoots the man presented as Ethan. He discovers that masks concealed a switch.",
+   "kw": [
+    "Ambrose",
+    "Ethan",
+    "masks",
+    "antidote",
+    "hideout"
+   ]
+  },
+  {
+   "ch": 2112,
+   "title": "The Pursuit",
+   "text": "Ethan gets away with the antidote on a motorcycle. Luther's team searches for Nyah.",
+   "kw": [
+    "Ethan",
+    "Ambrose",
+    "Luther",
+    "Nyah",
+    "motorcycle"
+   ]
+  },
+  {
+   "ch": 2119,
+   "title": "On the Beach",
+   "text": "Ethan fights Ambrose while Nyah's condition worsens.",
+   "kw": [
+    "Ethan",
+    "Ambrose",
+    "Nyah",
+    "beach",
+    "Bellerophon"
+   ]
+  },
+  {
+   "ch": 2125,
+   "title": "The Rendezvous",
+   "text": "Nyah receives the antidote and reunites with Ethan after the operation.",
+   "kw": [
+    "Nyah",
+    "Ethan",
+    "Luther",
+    "antidote",
+    "Sydney"
+   ]
+  },
+  {
+   "ch": 3008,
+   "title": "The Countdown",
+   "text": "A man interrogates Ethan about the Rabbit's Foot and threatens a woman in front of him. The story returns to Ethan's engagement party.",
+   "kw": [
+    "Ethan",
+    "Julia",
+    "countdown",
+    "Rabbit's Foot",
+    "party"
+   ]
+  },
+  {
+   "ch": 3016,
+   "title": "A Rescue Assignment",
+   "text": "Musgrave approaches Ethan about Lindsey Farris, an agent he trained. Ethan joins a team to get her out.",
+   "kw": [
+    "Ethan",
+    "Musgrave",
+    "Lindsey",
+    "IMF",
+    "rescue"
+   ]
+  },
+  {
+   "ch": 3024,
+   "title": "Escape from Berlin",
+   "text": "The team extracts Lindsey but discovers a device in her head. Ethan tries to disable it during the escape.",
+   "kw": [
+    "Lindsey",
+    "Ethan",
+    "Berlin",
+    "helicopter",
+    "device"
+   ]
+  },
+  {
+   "ch": 3032,
+   "title": "What Lindsey Sent",
+   "text": "The IMF examines material from the raid. Ethan learns Lindsey sent him a message before her capture.",
+   "kw": [
+    "Ethan",
+    "Lindsey",
+    "Benji",
+    "Brassel",
+    "message"
+   ]
+  },
+  {
+   "ch": 3040,
+   "title": "The Vatican Plan",
+   "text": "Ethan's team prepares to intercept Davian at the Vatican. Ethan and Julia marry before he leaves.",
+   "kw": [
+    "Ethan",
+    "Julia",
+    "Davian",
+    "Vatican",
+    "Luther"
+   ]
+  },
+  {
+   "ch": 3048,
+   "title": "Inside the Vatican",
+   "text": "The team uses disguises and voice work to seize Davian during a reception.",
+   "kw": [
+    "Ethan",
+    "Davian",
+    "Zhen",
+    "Declan",
+    "Vatican"
+   ]
+  },
+  {
+   "ch": 3056,
+   "title": "Davian in Custody",
+   "text": "Ethan questions Davian in flight. Davian threatens to find someone Ethan cares about.",
+   "kw": [
+    "Ethan",
+    "Davian",
+    "Luther",
+    "aircraft",
+    "threat"
+   ]
+  },
+  {
+   "ch": 3064,
+   "title": "Attack on the Bridge",
+   "text": "A military-style assault interrupts the transfer and frees Davian.",
+   "kw": [
+    "Ethan",
+    "Davian",
+    "bridge",
+    "convoy",
+    "IMF"
+   ]
+  },
+  {
+   "ch": 3072,
+   "title": "Julia Is Missing",
+   "text": "Ethan finds that Julia has been taken. Back at the IMF he gets covert help from Musgrave.",
+   "kw": [
+    "Ethan",
+    "Julia",
+    "Davian",
+    "Musgrave",
+    "IMF"
+   ]
+  },
+  {
+   "ch": 3080,
+   "title": "Shanghai Approach",
+   "text": "Ethan reaches Shanghai, where the team helps plan a way into the building holding the Rabbit's Foot.",
    "kw": [
     "Ethan",
     "Luther",
     "Zhen",
     "Declan",
-    "Davian",
-    "Brassel"
-   ]
-  },
-  {
-   "ch": 3080,
-   "title": "A personal threat",
-   "text": "Davian escapes custody and Julia is abducted. Ethan travels to Shanghai to obtain the item demanded for her release.",
-   "kw": [
-    "Davian",
-    "Julia",
-    "Ethan",
-    "Benji",
-    "Rabbit's Foot",
     "Shanghai"
    ]
   },
   {
-   "ch": 3118,
-   "title": "The hidden collaborator",
-   "text": "Musgrave's betrayal is exposed and Ethan locates Julia. She helps revive Ethan after he disables a device implanted in his head, and the two survive.",
+   "ch": 3088,
+   "title": "Across the Rooftops",
+   "text": "Ethan uses the gap between buildings to reach the target and escapes with the item.",
    "kw": [
     "Ethan",
+    "Shanghai",
+    "Rabbit's Foot",
+    "rooftops",
+    "parachute"
+   ]
+  },
+  {
+   "ch": 3096,
+   "title": "Davian's Deadline",
+   "text": "Ethan delivers the item and is seized. The confrontation approaches the moment seen at the start.",
+   "kw": [
+    "Ethan",
+    "Davian",
     "Julia",
+    "countdown",
+    "Rabbit's Foot"
+   ]
+  },
+  {
+   "ch": 3104,
+   "title": "Behind the Threat",
+   "text": "Ethan learns who the woman in the interrogation room was and who has been working with Davian.",
+   "kw": [
+    "Ethan",
     "Musgrave",
     "Davian",
-    "Benji",
-    "Shanghai"
-   ]
-  },
-  {
-   "ch": 4035,
-   "title": "Ghost Protocol",
-   "text": "Ethan is freed from prison by Jane and Benji. A disaster at the Kremlin leads to the IMF being disavowed and the surviving team pursuing its own investigation.",
-   "kw": [
-    "Ethan",
-    "Jane",
-    "Benji",
-    "Kremlin",
-    "Brandt",
-    "Ghost Protocol"
-   ]
-  },
-  {
-   "ch": 4070,
-   "title": "Dubai",
-   "text": "The team follows stolen nuclear intelligence to Dubai. Its attempt to intercept a transaction leads to further conflict with Sabine Moreau and the pursuit of Hendricks.",
-   "kw": [
-    "Jane",
-    "Benji",
-    "Brandt",
-    "Ethan",
-    "Moreau",
-    "Hendricks"
-   ]
-  },
-  {
-   "ch": 4100,
-   "title": "A hidden past",
-   "text": "Brandt explains his former protective assignment involving Julia. The team travels to India to prevent Hendricks from carrying out his plan.",
-   "kw": [
-    "Brandt",
-    "Julia",
-    "Ethan",
-    "Hendricks",
-    "Mumbai",
-    "team"
-   ]
-  },
-  {
-   "ch": 4127,
-   "title": "Stopping the launch",
-   "text": "The team prevents a nuclear catastrophe in Mumbai. Ethan later tells Brandt that Julia survived and had been given a new identity for her protection.",
-   "kw": [
-    "Ethan",
-    "Brandt",
-    "Jane",
-    "Benji",
-    "Hendricks",
+    "mask",
     "Julia"
    ]
   },
   {
-   "ch": 5035,
-   "title": "The Syndicate",
-   "text": "Ethan is captured while investigating a clandestine organization, but an enigmatic woman helps him escape. The IMF is absorbed into the CIA after Hunley challenges its legitimacy.",
+   "ch": 3112,
+   "title": "Finding Julia",
+   "text": "Ethan locates Julia and fights Davian. He asks Julia to disable the implant in his head.",
    "kw": [
     "Ethan",
-    "Ilsa",
-    "Lane",
-    "Hunley",
-    "Brandt",
-    "Syndicate"
+    "Julia",
+    "Davian",
+    "implant",
+    "Shanghai"
    ]
   },
   {
-   "ch": 5065,
-   "title": "Vienna",
-   "text": "Ethan and Benji investigate a threat at the opera. Ilsa's divided loyalties complicate the attempt to prevent an assassination.",
+   "ch": 3120,
+   "title": "Julia Takes Over",
+   "text": "Julia defends them and revives Ethan. They leave together after the IMF debrief.",
    "kw": [
+    "Julia",
     "Ethan",
-    "Benji",
-    "Ilsa",
-    "Vinter",
-    "Vienna",
-    "Syndicate"
-   ]
-  },
-  {
-   "ch": 5095,
-   "title": "The stolen ledger",
-   "text": "The pursuit moves to Morocco, where the team obtains information connected to the Syndicate. Ilsa attempts to use the information to regain her freedom.",
-   "kw": [
-    "Ethan",
-    "Ilsa",
-    "Benji",
-    "Luther",
-    "Morocco",
-    "ledger"
-   ]
-  },
-  {
-   "ch": 5125,
-   "title": "Lane's defeat",
-   "text": "Ethan learns how the Syndicate began and outmaneuvers Lane in London. Lane is captured, and Hunley supports the reestablishment of the IMF.",
-   "kw": [
-    "Ethan",
-    "Lane",
-    "Ilsa",
-    "Atlee",
-    "Hunley",
+    "Musgrave",
+    "Brassel",
     "IMF"
    ]
   },
   {
-   "ch": 6030,
-   "title": "The missing cores",
-   "text": "Ethan chooses to save Luther rather than secure stolen nuclear material. CIA director Erika Sloane assigns August Walker to accompany the team.",
+   "ch": 4008,
+   "title": "The Failed Pickup",
+   "text": "An agent obtains a file in Budapest, where a woman intercepts him. Jane and Benji move on to a prison extraction.",
+   "kw": [
+    "Budapest",
+    "file",
+    "Jane",
+    "Benji",
+    "prison"
+   ]
+  },
+  {
+   "ch": 4016,
+   "title": "Leaving the Prison",
+   "text": "Jane and Benji guide Ethan out of the Moscow prison. Ethan learns what happened during the earlier operation.",
+   "kw": [
+    "Ethan",
+    "Jane",
+    "Benji",
+    "Moscow",
+    "prison"
+   ]
+  },
+  {
+   "ch": 4024,
+   "title": "The Kremlin Assignment",
+   "text": "The team looks for records connected to a man known as Cobalt. Ethan and Benji enter the Kremlin in disguise.",
+   "kw": [
+    "Ethan",
+    "Benji",
+    "Cobalt",
+    "Kremlin",
+    "records"
+   ]
+  },
+  {
+   "ch": 4032,
+   "title": "The Bombing",
+   "text": "The team abandons the search after someone interferes with its communications. An explosion tears through the Kremlin.",
+   "kw": [
+    "Kremlin",
+    "explosion",
+    "Ethan",
+    "Benji",
+    "communications"
+   ]
+  },
+  {
+   "ch": 4040,
+   "title": "The Secretary",
+   "text": "Ethan escapes custody and meets the IMF secretary. He learns that the agency will be disavowed.",
+   "kw": [
+    "Ethan",
+    "secretary",
+    "Brandt",
+    "IMF",
+    "disavowal"
+   ]
+  },
+  {
+   "ch": 4048,
+   "title": "On Their Own",
+   "text": "An attack kills the secretary. Ethan and Brandt get away and regroup with the surviving team.",
+   "kw": [
+    "Ethan",
+    "Brandt",
+    "Jane",
+    "Benji",
+    "team"
+   ]
+  },
+  {
+   "ch": 4056,
+   "title": "The Dubai Exchange",
+   "text": "The team plans to intercept a transaction involving nuclear launch codes. The meeting will take place at a hotel in Dubai.",
+   "kw": [
+    "Dubai",
+    "hotel",
+    "codes",
+    "Moreau",
+    "team"
+   ]
+  },
+  {
+   "ch": 4064,
+   "title": "Outside the Tower",
+   "text": "Ethan climbs the exterior of the tower to reach the hotel's servers. The team prepares two rooms for the exchange.",
+   "kw": [
+    "Ethan",
+    "Burj Khalifa",
+    "servers",
+    "hotel",
+    "codes"
+   ]
+  },
+  {
+   "ch": 4072,
+   "title": "Two Meetings",
+   "text": "The team impersonates both sides of the transaction. An unexpected test of the documents puts the deception under pressure.",
+   "kw": [
+    "Ethan",
+    "Brandt",
+    "Moreau",
+    "hotel",
+    "codes"
+   ]
+  },
+  {
+   "ch": 4080,
+   "title": "The Plan Breaks",
+   "text": "Moreau attacks in the hotel and falls during a fight with Jane. Ethan follows the buyer into a sandstorm.",
+   "kw": [
+    "Jane",
+    "Moreau",
+    "Ethan",
+    "sandstorm",
+    "Dubai"
+   ]
+  },
+  {
+   "ch": 4088,
+   "title": "Brandt's Account",
+   "text": "The pursuit fails to recover the codes. Brandt tells the team about an earlier assignment involving Ethan and Julia.",
+   "kw": [
+    "Brandt",
+    "Ethan",
+    "Julia",
+    "codes",
+    "team"
+   ]
+  },
+  {
+   "ch": 4096,
+   "title": "A Relay in Mumbai",
+   "text": "The team tracks the means of transmitting a launch order to Mumbai. Jane tries to obtain access at a party.",
+   "kw": [
+    "Jane",
+    "Mumbai",
+    "party",
+    "satellite",
+    "relay"
+   ]
+  },
+  {
+   "ch": 4104,
+   "title": "The Server Room",
+   "text": "Brandt enters a secured room to reach the equipment. Ethan pursues Hendricks as the launch attempt begins.",
+   "kw": [
+    "Brandt",
+    "Ethan",
+    "Hendricks",
+    "launch",
+    "server"
+   ]
+  },
+  {
+   "ch": 4112,
+   "title": "The Parking Garage",
+   "text": "Ethan fights Hendricks for the launch device inside an automated garage.",
+   "kw": [
+    "Ethan",
+    "Hendricks",
+    "garage",
+    "launch",
+    "device"
+   ]
+  },
+  {
+   "ch": 4120,
+   "title": "Intercepting the Missile",
+   "text": "The team restores the link and Ethan stops the missile before it can hit its target.",
+   "kw": [
+    "Ethan",
+    "missile",
+    "device",
+    "relay",
+    "team"
+   ]
+  },
+  {
+   "ch": 4128,
+   "title": "The Team Reunites",
+   "text": "Ethan tells Brandt what happened to Julia. The surviving team members consider another assignment.",
+   "kw": [
+    "Ethan",
+    "Brandt",
+    "Julia",
+    "team",
+    "assignment"
+   ]
+  },
+  {
+   "ch": 5008,
+   "title": "The Cargo Plane",
+   "text": "Ethan boards a departing cargo plane while his colleagues try to help from the ground.",
+   "kw": [
+    "Ethan",
+    "Benji",
+    "Luther",
+    "plane",
+    "cargo"
+   ]
+  },
+  {
+   "ch": 5016,
+   "title": "The Listening Booth",
+   "text": "Ethan goes to receive a briefing and is captured. A woman helps him escape his restraints.",
+   "kw": [
+    "Ethan",
+    "briefing",
+    "Syndicate",
+    "prisoner",
+    "woman"
+   ]
+  },
+  {
+   "ch": 5024,
+   "title": "The IMF Hearing",
+   "text": "Hunley argues that the IMF should be dissolved. Ethan keeps looking for the group behind his capture.",
+   "kw": [
+    "Hunley",
+    "Brandt",
+    "IMF",
+    "Ethan",
+    "Syndicate"
+   ]
+  },
+  {
+   "ch": 5032,
+   "title": "An Invitation to Vienna",
+   "text": "Ethan draws Benji to an opera and asks him to help identify the man he is tracking.",
+   "kw": [
+    "Ethan",
+    "Benji",
+    "Vienna",
+    "opera",
+    "target"
+   ]
+  },
+  {
+   "ch": 5040,
+   "title": "Backstage",
+   "text": "The two discover multiple threats to the visiting chancellor. Ethan encounters the woman who helped him escape.",
+   "kw": [
+    "Ethan",
+    "Benji",
+    "Ilsa",
+    "opera",
+    "chancellor"
+   ]
+  },
+  {
+   "ch": 5048,
+   "title": "After the Performance",
+   "text": "The chancellor is killed after leaving the opera. Ethan and Benji pursue a lead to a secured facility in Morocco.",
+   "kw": [
+    "Ethan",
+    "Benji",
+    "chancellor",
+    "Morocco",
+    "facility"
+   ]
+  },
+  {
+   "ch": 5056,
+   "title": "The Underwater Vault",
+   "text": "Ilsa explains the protections around the file. Ethan's entry requires a change to the security system under water.",
+   "kw": [
+    "Ilsa",
+    "Ethan",
+    "Benji",
+    "vault",
+    "security"
+   ]
+  },
+  {
+   "ch": 5064,
+   "title": "Breaching the Facility",
+   "text": "Ethan dives to make the security change as Benji enters the facility. The operation runs out of time underwater.",
+   "kw": [
+    "Ethan",
+    "Benji",
+    "water",
+    "security",
+    "file"
+   ]
+  },
+  {
+   "ch": 5072,
+   "title": "The Stolen File",
+   "text": "Ilsa saves Ethan and leaves with the file. The team pursues her through streets and onto the highway.",
+   "kw": [
+    "Ilsa",
+    "Ethan",
+    "Benji",
+    "file",
+    "pursuit"
+   ]
+  },
+  {
+   "ch": 5080,
+   "title": "Loyalty Tested",
+   "text": "Ilsa goes to her British contact. She returns to Lane under conditions that make her position more dangerous.",
+   "kw": [
+    "Ilsa",
+    "Atlee",
+    "Lane",
+    "file",
+    "intelligence"
+   ]
+  },
+  {
+   "ch": 5088,
+   "title": "What the File Contains",
+   "text": "The team learns the stolen material is tied to secret funding. Lane uses Benji to force Ethan to cooperate.",
+   "kw": [
+    "Lane",
+    "Benji",
+    "Ethan",
+    "funding",
+    "file"
+   ]
+  },
+  {
+   "ch": 5096,
+   "title": "The Prime Minister",
+   "text": "Ethan's allies draw the prime minister into a meeting and uncover Atlee's part in the group's origins.",
+   "kw": [
+    "Ethan",
+    "Atlee",
+    "prime minister",
+    "Syndicate",
+    "funding"
+   ]
+  },
+  {
+   "ch": 5104,
+   "title": "Terms with Lane",
+   "text": "Ethan offers Lane the information needed to unlock the funds. Benji is held nearby with a bomb.",
+   "kw": [
+    "Ethan",
+    "Lane",
+    "Benji",
+    "bomb",
+    "funds"
+   ]
+  },
+  {
+   "ch": 5112,
+   "title": "The Chase in London",
+   "text": "The team saves Benji and splits up under pursuit. Ilsa confronts one of Lane's men.",
+   "kw": [
+    "Ilsa",
+    "Ethan",
+    "Benji",
+    "London",
+    "pursuit"
+   ]
+  },
+  {
+   "ch": 5120,
+   "title": "A Glass Cell",
+   "text": "Ethan draws Lane into a sealed enclosure. The team takes Lane into custody.",
+   "kw": [
+    "Ethan",
+    "Lane",
+    "London",
+    "trap",
+    "custody"
+   ]
+  },
+  {
+   "ch": 5128,
+   "title": "A New Hearing",
+   "text": "Hunley addresses the oversight committee again. He takes a new role with the restored IMF.",
+   "kw": [
+    "Hunley",
+    "Brandt",
+    "IMF",
+    "committee",
+    "hearing"
+   ]
+  },
+  {
+   "ch": 6008,
+   "title": "Missing Plutonium",
+   "text": "Ethan's team attempts to buy stolen plutonium. The team loses the material while saving Luther.",
    "kw": [
     "Ethan",
     "Luther",
     "Benji",
-    "Walker",
-    "Sloane",
-    "Apostles"
+    "plutonium",
+    "deal"
    ]
   },
   {
-   "ch": 6070,
-   "title": "The Paris exchange",
-   "text": "Ethan assumes an extremist's identity to negotiate with the White Widow. Ilsa returns with a conflicting assignment involving the imprisoned Solomon Lane.",
+   "ch": 6016,
+   "title": "The Countdown Hoax",
+   "text": "The team uses a staged broadcast to obtain information from a scientist connected to the weapons.",
+   "kw": [
+    "IMF",
+    "scientist",
+    "broadcast",
+    "plutonium",
+    "weapons"
+   ]
+  },
+  {
+   "ch": 6024,
+   "title": "The CIA's Condition",
+   "text": "Ethan is sent to intercept a buyer in Paris. Sloane insists that August Walker go with him.",
+   "kw": [
+    "Sloane",
+    "Walker",
+    "Ethan",
+    "Paris",
+    "buyer"
+   ]
+  },
+  {
+   "ch": 6032,
+   "title": "The Jump",
+   "text": "Ethan and Walker parachute over Paris. A storm nearly costs Walker his life.",
    "kw": [
     "Ethan",
     "Walker",
-    "Ilsa",
-    "Alanna",
-    "Lane",
+    "Paris",
+    "storm",
+    "parachute"
+   ]
+  },
+  {
+   "ch": 6040,
+   "title": "Meeting the Broker",
+   "text": "After a fight in a restroom, Ethan takes the buyer's place and meets the broker.",
+   "kw": [
+    "Ethan",
+    "Walker",
+    "broker",
+    "buyer",
     "Paris"
    ]
   },
   {
-   "ch": 6105,
-   "title": "The traitor",
-   "text": "The team exposes Walker as the extremist John Lark. Hunley is killed and Lane escapes, leaving Ethan racing to prevent the group's final plan.",
+   "ch": 6048,
+   "title": "The Price of the Deal",
+   "text": "The broker makes the plutonium contingent on taking Lane from custody. Ilsa turns up with her own interest in Lane.",
    "kw": [
     "Ethan",
+    "broker",
+    "Lane",
+    "Ilsa",
+    "plutonium"
+   ]
+  },
+  {
+   "ch": 6056,
+   "title": "The Convoy",
+   "text": "Ethan's team diverts Lane's transport. Ethan changes the plan to keep the broker's men from killing police officers.",
+   "kw": [
+    "Ethan",
+    "Lane",
+    "convoy",
+    "Paris",
+    "police"
+   ]
+  },
+  {
+   "ch": 6064,
+   "title": "Escape Through Paris",
+   "text": "The team gets Lane away as Ilsa pursues him. Ethan tries to keep Lane alive long enough to finish the deal.",
+   "kw": [
+    "Ethan",
+    "Lane",
+    "Ilsa",
+    "Paris",
+    "pursuit"
+   ]
+  },
+  {
+   "ch": 6072,
+   "title": "Orders and Motives",
+   "text": "Ethan learns why Ilsa has been sent after Lane. Walker makes his case against Ethan to Sloane.",
+   "kw": [
+    "Ilsa",
+    "Ethan",
+    "Lane",
+    "Walker",
+    "Sloane"
+   ]
+  },
+  {
+   "ch": 6080,
+   "title": "The London Safe House",
+   "text": "The IMF brings Lane to London. Ethan's team prepares a deception to find out who is working with him.",
+   "kw": [
+    "Ethan",
+    "Lane",
+    "London",
+    "IMF",
+    "safe house"
+   ]
+  },
+  {
+   "ch": 6088,
+   "title": "Walker Exposed",
+   "text": "The team tricks Walker into exposing his connection to Lane. Armed men intervene when Sloane sends in a team.",
+   "kw": [
     "Walker",
     "Lane",
-    "Hunley",
     "Sloane",
+    "Ethan",
     "London"
    ]
   },
   {
-   "ch": 6142,
+   "ch": 6096,
+   "title": "Across London",
+   "text": "Walker escapes with help from Lane's network. Ethan pursues him through the streets and over rooftops.",
+   "kw": [
+    "Walker",
+    "Ethan",
+    "London",
+    "rooftops",
+    "pursuit"
+   ]
+  },
+  {
+   "ch": 6104,
    "title": "Kashmir",
-   "text": "Ethan finds Julia working at a medical camp threatened by the Apostles. The team prevents disaster, Walker dies, and Lane is returned to British custody.",
+   "text": "The team tracks the threat to a medical camp, where Ethan finds Julia. The bombs threaten a major water supply.",
    "kw": [
     "Ethan",
     "Julia",
+    "Kashmir",
+    "camp",
+    "water"
+   ]
+  },
+  {
+   "ch": 6112,
+   "title": "The Detonator",
+   "text": "Walker leaves in a helicopter with the detonator after the countdown starts. Ethan follows while the others search for the bombs.",
+   "kw": [
+    "Walker",
+    "Ethan",
+    "helicopter",
+    "detonator",
+    "bombs"
+   ]
+  },
+  {
+   "ch": 6120,
+   "title": "Two Bombs",
+   "text": "Luther works with Julia on one device. Ilsa and Benji confront Lane near the other.",
+   "kw": [
+    "Luther",
+    "Julia",
+    "Ilsa",
+    "Benji",
+    "Lane"
+   ]
+  },
+  {
+   "ch": 6128,
+   "title": "The Helicopter Pursuit",
+   "text": "Ethan forces Walker down. The two fight near the wreck while the team waits for the detonator to be disabled.",
+   "kw": [
+    "Ethan",
+    "Walker",
+    "helicopter",
+    "wreck",
+    "detonator"
+   ]
+  },
+  {
+   "ch": 6136,
+   "title": "Stopping the Countdown",
+   "text": "Walker falls during the fight. Ethan disables the detonator in time for the others to disarm the devices.",
+   "kw": [
+    "Ethan",
     "Walker",
     "Lane",
-    "Luther",
-    "Ilsa"
+    "bombs",
+    "detonator"
+   ]
+  },
+  {
+   "ch": 6144,
+   "title": "After the Operation",
+   "text": "Ethan recovers from his injuries. Julia visits him and the team learns where Lane will be sent after his arrest.",
+   "kw": [
+    "Ethan",
+    "Julia",
+    "Lane",
+    "team",
+    "recovery"
    ]
   },
   {
@@ -491,41 +1318,49 @@
   {
    "id": "ethan",
    "n": "Ethan Hunt",
-   "r": "IMF agent",
+   "r": "Field agent",
    "a": 0,
    "x": 485,
    "y": 420,
    "f": [
     [
-     0,
-     "Survives a failed operation in Prague."
-    ],
-    [
-     2,
-     "Recruits Luther to recover intelligence."
-    ],
-    [
      4,
-     "Exposes the betrayal of his former mentor."
+     "Kittridge suspects him of being the mole."
     ],
     [
      9,
-     "Is engaged to Julia Meade."
+     "He retrieves the list from Langley."
     ],
     [
-     16,
-     "Reveals that Julia survived."
+     13,
+     "He exposes Jim on the train."
     ],
     [
-     24,
-     "Reunites with Julia at a medical camp."
+     22,
+     "He learns the details of Nekhorvich's cargo."
     ],
     [
-     28,
+     45,
+     "Julia revives him in Shanghai."
+    ],
+    [
+     61,
+     "He tells Brandt that Julia survived."
+    ],
+    [
+     76,
+     "He draws Lane into a sealed enclosure."
+    ],
+    [
+     94,
+     "He disables the detonator so the others can disarm the devices."
+    ],
+    [
+     99,
      "Obtains the completed key."
     ],
     [
-     33,
+     104,
      "Retains the drive containing the Entity."
     ]
    ],
@@ -535,170 +1370,157 @@
    "id": "jim",
    "n": "Jim Phelps",
    "r": "IMF team leader",
-   "a": 0,
+   "a": 1,
    "x": 686,
    "y": 55,
    "f": [
     [
-     0,
-     "Leads Ethan's team in Prague."
-    ],
-    [
      3,
-     "Returns after being presumed dead."
+     "He appears to be shot in Prague."
     ],
     [
-     4,
-     "Is exposed as the traitor and dies."
+     11,
+     "He turns up alive."
     ],
     [
-     30,
+     13,
+     "Ethan exposes him as Job."
+    ],
+    [
+     14,
+     "He dies in the tunnel pursuit."
+    ],
+    [
+     101,
      "Is revealed to be Briggs's father."
     ]
    ],
    "main": true,
-   "dead": 4
+   "dead": 14
   },
   {
    "id": "claire",
    "n": "Claire Phelps",
-   "r": "IMF agent",
+   "r": "IMF operative",
    "a": 0,
    "x": -196,
    "y": -28,
    "f": [
     [
-     0,
-     "Is married to Jim."
+     5,
+     "She returns to the safe house alive."
     ],
     [
-     1,
-     "Returns after the failed operation."
-    ],
-    [
-     4,
-     "Is killed by Jim during the final confrontation."
+     13,
+     "Jim shoots her during the confrontation."
     ]
    ],
-   "dead": 4
+   "dead": 13
   },
   {
    "id": "kittridge",
    "n": "Eugene Kittridge",
    "r": "Intelligence official",
-   "a": 0,
+   "a": 4,
    "x": 504,
    "y": 240,
    "f": [
     [
-     0,
-     "Suspects Ethan after the Prague operation."
-    ],
-    [
      4,
-     "Receives evidence of Jim's betrayal."
+     "He tells Ethan the Prague list was bait."
     ],
     [
-     25,
+     10,
+     "The authorities use Ethan's family to pressure him."
+    ],
+    [
+     96,
      "Has become CIA director."
     ],
     [
-     28,
+     99,
      "Is revealed as the buyer of the key."
     ],
     [
-     33,
+     104,
      "Receives the damaged Podkova."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "luther",
    "n": "Luther Stickell",
    "r": "Computer specialist",
-   "a": 2,
+   "a": 7,
    "x": 374,
    "y": 506,
    "f": [
     [
-     2,
-     "Joins Ethan's team at Langley."
+     9,
+     "He helps Ethan retrieve the file."
     ],
     [
-     4,
-     "Returns to good standing with the IMF."
+     12,
+     "He disrupts the transmission on the train."
     ],
     [
-     6,
-     "Helps Ethan investigate Ambrose."
+     28,
+     "He searches for Nyah."
     ],
     [
-     21,
-     "Is saved by Ethan during a failed recovery."
+     40,
+     "He helps plan the Shanghai break-in."
     ],
     [
-     29,
+     100,
      "Develops software to target the Entity."
     ],
     [
-     30,
+     101,
      "Sacrifices himself."
     ],
     [
-     33,
+     104,
      "Leaves Ethan a farewell message."
     ]
    ],
    "main": true,
-   "dead": 30
+   "dead": 101
   },
   {
    "id": "krieger",
    "n": "Franz Krieger",
-   "r": "Disavowed operative",
-   "a": 2,
+   "r": "Covert operative",
+   "a": 7,
    "x": -92,
    "y": 762,
    "f": [
     [
-     2,
-     "Is recruited for the Langley operation."
+     8,
+     "He helps lower Ethan into the vault."
     ],
     [
-     3,
-     "Becomes a suspect in Ethan's investigation."
-    ],
-    [
-     4,
-     "Is associated with Jim's betrayal and dies."
+     14,
+     "He pilots the helicopter into the tunnel and dies in the pursuit."
     ]
    ],
-   "dead": 4
+   "dead": 14
   },
   {
    "id": "max",
    "n": "Max",
-   "r": "Arms broker",
-   "a": 1,
+   "r": "Information broker",
+   "a": 6,
    "x": -133,
    "y": 442,
    "f": [
     [
-     1,
-     "Communicates with a mole known as Job."
+     6,
+     "She agrees to deal with Ethan."
     ],
     [
-     2,
-     "Seeks the genuine NOC list."
-    ],
-    [
-     4,
-     "Is apprehended following the exchange."
-    ],
-    [
-     22,
-     "Is revealed to be Alanna's mother."
+     12,
+     "She tries to transmit the list from the train."
     ]
    ]
   },
@@ -706,51 +1528,51 @@
    "id": "donloe",
    "n": "William Donloe",
    "r": "CIA analyst",
-   "a": 2,
+   "a": 8,
    "x": 643,
    "y": -177,
    "f": [
     [
-     2,
-     "Works in a secure CIA facility."
+     8,
+     "He works in the protected computer room."
     ],
     [
-     31,
+     102,
      "Was transferred to an isolated island after the Langley incident."
     ],
     [
-     31,
+     102,
      "Is married to Tapeesa and possesses knowledge of the submarine's location."
     ],
     [
-     32,
+     103,
      "Helps the team in South Africa."
     ]
    ]
   },
   {
    "id": "nyah",
-   "n": "Nyah Nordoff-Hall",
-   "r": "Professional thief",
-   "a": 5,
+   "n": "Nyah Hall",
+   "r": "Jewel thief",
+   "a": 17,
    "x": 1357,
    "y": 359,
    "f": [
     [
-     5,
-     "Previously dated Sean Ambrose."
+     17,
+     "Ethan finds her during a theft."
     ],
     [
-     6,
-     "Works with Ethan to investigate Ambrose."
+     18,
+     "She previously dated Ambrose."
     ],
     [
-     7,
-     "Infects herself with Chimera."
+     25,
+     "She injects herself with Chimera."
     ],
     [
-     8,
-     "Receives the cure and survives."
+     30,
+     "She receives the antidote."
     ]
    ],
    "main": true
@@ -758,147 +1580,118 @@
   {
    "id": "ambrose",
    "n": "Sean Ambrose",
-   "r": "Former IMF operative",
-   "a": 5,
+   "r": "Former IMF agent",
+   "a": 18,
    "x": 936,
    "y": 38,
    "f": [
     [
-     5,
-     "Is involved in the theft of biological research."
+     18,
+     "He is the target of Ethan's assignment."
     ],
     [
-     6,
-     "Attempts to profit from the disease and its treatment."
+     22,
+     "Ethan learns what the impostor took from the flight."
     ],
     [
-     7,
-     "Turns against Nyah."
-    ],
-    [
-     8,
-     "Is killed by Ethan."
+     26,
+     "He uses Chimera to pressure McCloy."
     ]
    ],
-   "main": true,
-   "dead": 8
+   "dead": 30
   },
   {
    "id": "nekhorvich",
-   "n": "Vladimir Nekhorvich",
-   "r": "Scientist",
-   "a": 5,
+   "n": "Dr. Nekhorvich",
+   "r": "Research scientist",
+   "a": 15,
    "x": -118,
    "y": 974,
    "f": [
     [
-     5,
-     "Develops research associated with Chimera and its cure."
+     15,
+     "He dies on the flight."
     ],
     [
-     5,
-     "Believes Ethan is escorting him."
-    ],
-    [
-     5,
-     "Dies after being deceived by Ambrose."
+     22,
+     "Ethan learns that the scientist carried Chimera in his body."
     ]
    ],
-   "dead": 5
+   "dead": 15
   },
   {
    "id": "swanbeck",
    "n": "Swanbeck",
-   "r": "IMF director",
-   "a": 5,
+   "r": "IMF official",
+   "a": 16,
    "x": 315,
    "y": 1213,
    "f": [
     [
-     5,
-     "Assigns Ethan to recover the stolen research."
+     16,
+     "He gives Ethan the assignment."
     ],
     [
-     5,
-     "Recommends recruiting Nyah."
-    ],
-    [
-     5,
-     "Knows of Ambrose's involvement."
+     18,
+     "He wants Nyah to approach Ambrose."
     ]
    ]
   },
   {
    "id": "billy",
    "n": "Billy Baird",
-   "r": "IMF operative",
-   "a": 6,
+   "r": "Mission pilot",
+   "a": 19,
    "x": 489,
    "y": -345,
    "f": [
     [
-     6,
-     "Joins Ethan's operation in Australia."
-    ],
-    [
-     6,
-     "Works alongside Luther."
-    ],
-    [
-     8,
-     "Helps the team complete its mission."
+     19,
+     "He works with Ethan and Luther in Sydney."
     ]
    ]
   },
   {
    "id": "mccloy",
    "n": "John McCloy",
-   "r": "Pharmaceutical executive",
-   "a": 6,
+   "r": "Biocyte executive",
+   "a": 20,
    "x": 1098,
    "y": 994,
    "f": [
     [
-     6,
-     "Runs Biocyte."
+     21,
+     "The team connects him to Chimera research."
     ],
     [
-     6,
-     "Becomes involved in Ambrose's commercial scheme."
-    ],
-    [
-     7,
-     "Has a financial interest in the disease and cure."
+     26,
+     "Ambrose tries to make a deal with him."
     ]
    ]
   },
   {
    "id": "julia",
    "n": "Julia Meade",
-   "r": "Medical professional",
-   "a": 9,
+   "r": "Nurse",
+   "a": 31,
    "x": 634,
    "y": 823,
    "f": [
     [
-     9,
-     "Is engaged to Ethan and unaware of his real occupation."
+     35,
+     "She marries Ethan."
     ],
     [
-     11,
-     "Is abducted by Davian's associates."
+     44,
+     "Ethan finds her in Shanghai."
     ],
     [
-     12,
-     "Helps save Ethan and learns about his work."
+     45,
+     "She revives him."
     ],
     [
-     16,
-     "Has survived under a new identity."
-    ],
-    [
-     24,
-     "Has remarried and works at a medical camp."
+     92,
+     "She helps Luther work on one of the bombs."
     ]
    ],
    "main": true
@@ -906,100 +1699,83 @@
   {
    "id": "lindsey",
    "n": "Lindsey Farris",
-   "r": "IMF trainee",
-   "a": 9,
+   "r": "IMF agent",
+   "a": 32,
    "x": 850,
    "y": 962,
    "f": [
     [
-     9,
-     "Was trained by Ethan."
+     32,
+     "She trained under Ethan."
     ],
     [
-     9,
-     "Is captured while investigating Davian."
-    ],
-    [
-     9,
-     "Dies despite the rescue attempt."
-    ],
-    [
-     10,
-     "Leaves a message concerning the IMF."
+     33,
+     "An implant kills her during the escape."
     ]
    ],
-   "dead": 9
+   "dead": 33
   },
   {
    "id": "davian",
    "n": "Owen Davian",
-   "r": "Arms dealer",
-   "a": 9,
+   "r": "Weapons broker",
+   "a": 35,
    "x": 35,
    "y": 199,
    "f": [
     [
-     9,
-     "Is the subject of Lindsey's investigation."
+     36,
+     "Ethan captures him at the Vatican."
     ],
     [
-     10,
-     "Is captured by Ethan's team."
+     38,
+     "His people free him during the transfer."
     ],
     [
-     11,
-     "Escapes and demands the Rabbit's Foot."
-    ],
-    [
-     12,
-     "Dies during his confrontation with Ethan."
+     44,
+     "He dies while fighting Ethan."
     ]
    ],
-   "main": true,
-   "dead": 12
+   "dead": 44
   },
   {
    "id": "musgrave",
    "n": "John Musgrave",
-   "r": "IMF operations director",
-   "a": 9,
+   "r": "IMF official",
+   "a": 32,
    "x": 455,
    "y": 975,
    "f": [
     [
-     9,
-     "Recruits Ethan for Lindsey's rescue."
+     32,
+     "He asks Ethan to recover Lindsey."
     ],
     [
-     11,
-     "Assists Ethan in pursuing the Rabbit's Foot."
+     43,
+     "Ethan learns that he has been working with Davian."
     ],
     [
-     12,
-     "Is exposed as Davian's collaborator and killed by Julia."
+     45,
+     "Julia shoots him."
     ]
    ],
-   "dead": 12
+   "dead": 45
   },
   {
    "id": "brassel",
    "n": "Theodore Brassel",
-   "r": "IMF official",
-   "a": 10,
+   "r": "IMF director",
+   "a": 34,
    "x": -27,
    "y": -271,
    "f": [
     [
-     10,
-     "Supervises the agency's operations."
+     34,
+     "He questions Ethan after the rescue mission."
     ],
     [
-     10,
-     "Is implicated by Lindsey's warning."
-    ],
-    [
-     12,
-     "Is not the collaborator responsible for Julia's abduction."
+     45,
+     "He speaks with Ethan after the operation."
     ]
    ]
   },
@@ -1007,300 +1783,235 @@
    "id": "benji",
    "n": "Benji Dunn",
    "r": "IMF technician",
-   "a": 11,
+   "a": 34,
    "x": 643,
    "y": 595,
    "f": [
     [
-     11,
-     "Helps Ethan investigate the Rabbit's Foot."
+     34,
+     "He examines the recovered material."
     ],
     [
-     13,
-     "Has become a field operative."
+     44,
+     "He helps Ethan track Julia."
     ],
     [
-     17,
-     "Remains loyal to Ethan after the IMF is dissolved."
+     55,
+     "He participates in the hotel exchange."
     ],
     [
-     24,
-     "Helps contain the nuclear threat."
+     74,
+     "Lane holds him with a bomb."
     ],
     [
-     32,
+     103,
      "Is injured but helps contain the Entity."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "zhen",
    "n": "Zhen Lei",
-   "r": "IMF operative",
-   "a": 10,
+   "r": "IMF field agent",
+   "a": 32,
    "x": -230,
    "y": 226,
    "f": [
     [
-     10,
-     "Works on Ethan's Vatican operation."
-    ],
-    [
-     10,
-     "Helps capture Davian."
-    ],
-    [
-     11,
-     "Assists the Shanghai mission."
+     36,
+     "She helps intercept Davian at the Vatican."
     ]
    ]
   },
   {
    "id": "declan",
    "n": "Declan Gormley",
-   "r": "IMF operative",
-   "a": 9,
+   "r": "IMF field agent",
+   "a": 32,
    "x": 1179,
    "y": 147,
    "f": [
     [
-     9,
-     "Assists the effort to rescue Lindsey."
-    ],
-    [
-     10,
-     "Joins the Vatican operation."
-    ],
-    [
-     11,
-     "Works with Ethan in Shanghai."
+     33,
+     "He helps extract the team from Berlin."
     ]
    ]
   },
   {
    "id": "jane",
    "n": "Jane Carter",
-   "r": "IMF operative",
-   "a": 13,
+   "r": "IMF field agent",
+   "a": 46,
    "x": 162,
    "y": 810,
    "f": [
     [
-     13,
-     "Helps release Ethan from prison."
+     47,
+     "She helps extract Ethan from prison."
     ],
     [
-     13,
-     "Has lost a colleague during an assignment."
-    ],
-    [
-     14,
-     "Confronts Moreau in Dubai."
-    ],
-    [
-     16,
-     "Helps prevent a nuclear catastrophe."
+     55,
+     "She fights Moreau during the hotel operation."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "brandt",
    "n": "William Brandt",
-   "r": "Intelligence analyst",
-   "a": 13,
+   "r": "IMF analyst",
+   "a": 50,
    "x": 410,
    "y": -70,
    "f": [
     [
-     13,
-     "Joins Ethan's team after the IMF is disavowed."
+     51,
+     "He survives the attack on the secretary."
     ],
     [
-     15,
-     "Previously had an assignment to protect Julia."
-    ],
-    [
-     16,
-     "Learns Julia survived."
-    ],
-    [
-     17,
-     "Challenges the dissolution of the IMF."
-    ],
-    [
-     20,
-     "Helps expose the Syndicate's origins."
+     61,
+     "Ethan tells him Julia survived."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "hendricks",
    "n": "Kurt Hendricks",
    "r": "Nuclear strategist",
-   "a": 14,
+   "a": 52,
    "x": 184,
    "y": 1031,
    "f": [
     [
-     14,
-     "Is identified as the target known as Cobalt."
+     59,
+     "He fights Ethan for control of the launch device."
     ],
     [
-     15,
-     "Seeks a confrontation between nuclear powers."
-    ],
-    [
-     16,
-     "Dies after his plan is prevented."
+     60,
+     "Ethan recovers the device after Hendricks jumps."
     ]
    ],
-   "main": true,
-   "dead": 16
+   "dead": 60
   },
   {
    "id": "moreau",
    "n": "Sabine Moreau",
-   "r": "Contract assassin",
-   "a": 13,
+   "r": "Assassin",
+   "a": 46,
    "x": -436,
    "y": 348,
    "f": [
     [
-     13,
-     "Is connected to the death of Jane's colleague."
+     46,
+     "She intercepts the Budapest pickup."
     ],
     [
-     14,
-     "Participates in a transaction in Dubai."
+     54,
+     "She arrives to sell the codes."
     ],
     [
-     14,
-     "Dies during a confrontation with Jane."
+     55,
+     "She falls from the hotel tower during the fight."
     ]
    ],
-   "dead": 14
+   "dead": 55
   },
   {
    "id": "ilsa",
-   "n": "Ilsa Faust",
-   "r": "Mysterious operative",
-   "a": 17,
+   "n": "Woman in the cell",
+   "r": "Unknown operative",
+   "a": 63,
    "x": 190,
    "y": 376,
    "f": [
     [
-     17,
-     "Helps Ethan escape captivity."
+     63,
+     "She helps Ethan escape his restraints."
     ],
     [
-     19,
-     "Works undercover in the Syndicate."
+     71,
+     "She reports to a British intelligence officer."
     ],
     [
-     20,
-     "Seeks freedom from her British intelligence assignment."
+     92,
+     "She confronts Lane in Kashmir."
     ],
     [
-     22,
-     "Returns with an assignment involving Lane."
-    ],
-    [
-     24,
-     "Is released from the assignment after Lane's capture."
-    ],
-    [
-     25,
+     96,
      "Possesses part of the key."
     ],
     [
-     27,
+     98,
      "Is killed by Gabriel."
     ]
    ],
-   "main": true,
-   "dead": 27
+   "dead": 98,
+   "rs": [
+    [
+     68,
+     "Ilsa Faust"
+    ]
+   ]
   },
   {
    "id": "lane",
    "n": "Solomon Lane",
-   "r": "Syndicate leader",
-   "a": 17,
+   "r": "Syndicate operative",
+   "a": 67,
    "x": 884,
    "y": 544,
    "f": [
     [
-     17,
-     "Oversees the organization pursuing Ethan."
+     72,
+     "He uses Benji to pressure Ethan."
     ],
     [
-     20,
-     "Is captured in London."
+     76,
+     "Ethan traps him."
     ],
     [
-     21,
-     "His former network has reorganized as the Apostles."
-    ],
-    [
-     23,
-     "Escapes custody with Walker."
-    ],
-    [
-     24,
-     "Is returned to British custody."
+     94,
+     "The team takes him alive again."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "hunley",
    "n": "Alan Hunley",
    "r": "CIA director",
-   "a": 17,
+   "a": 64,
    "x": 55,
    "y": -18,
    "f": [
     [
-     17,
-     "Challenges the IMF's legitimacy."
+     64,
+     "He makes a case to dissolve the IMF."
     ],
     [
-     20,
-     "Supports restoring the agency."
+     77,
+     "He takes a new role in the IMF."
     ],
     [
-     21,
-     "Has become IMF secretary."
-    ],
-    [
-     23,
-     "Is killed by Walker."
+     88,
+     "Walker kills him."
     ]
    ],
-   "main": true,
-   "dead": 23
+   "dead": 88
   },
   {
    "id": "atlee",
    "n": "Atlee",
-   "r": "British intelligence chief",
-   "a": 19,
+   "r": "Intelligence official",
+   "a": 71,
    "x": 216,
    "y": -215,
    "f": [
     [
-     19,
-     "Exercises authority over Ilsa."
+     71,
+     "Ilsa reports to him."
     ],
     [
-     20,
-     "Is exposed as the official who established the Syndicate."
-    ],
-    [
-     20,
-     "Had lost control of the organization to Lane."
+     73,
+     "The prime minister learns of his role in the Syndicate's origins."
     ]
    ]
   },
@@ -1308,120 +2019,91 @@
    "id": "vinter",
    "n": "Janik Vinter",
    "r": "Syndicate operative",
-   "a": 17,
+   "a": 63,
    "x": 1200,
    "y": 739,
    "f": [
     [
-     17,
-     "Works for Lane."
-    ],
-    [
-     18,
-     "Is involved in the Syndicate's activities in Vienna."
-    ],
-    [
-     20,
-     "Is killed by Ilsa."
+     75,
+     "Ilsa kills him during the pursuit."
     ]
    ],
-   "dead": 20
+   "dead": 75
   },
   {
    "id": "sloane",
    "n": "Erika Sloane",
    "r": "CIA director",
-   "a": 21,
+   "a": 80,
    "x": 1166,
    "y": 498,
    "f": [
     [
-     21,
-     "Assigns Walker to Ethan's team."
+     80,
+     "She assigns Walker to accompany Ethan."
     ],
     [
-     23,
-     "Authorizes an intervention after Walker's exposure."
+     88,
+     "She sends a team to take custody of Lane."
     ],
     [
-     24,
-     "Arranges Lane's return to British custody."
-    ],
-    [
-     29,
+     100,
      "Has become president of the United States."
     ],
     [
-     32,
+     103,
      "Resists demands for a preemptive strike."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "walker",
    "n": "August Walker",
    "r": "CIA operative",
-   "a": 21,
+   "a": 80,
    "x": 768,
    "y": 267,
    "f": [
     [
-     21,
-     "Is assigned to accompany Ethan."
+     80,
+     "He is assigned to accompany Ethan."
     ],
     [
-     22,
-     "Provides evidence suggesting Ethan is John Lark."
+     88,
+     "The IMF exposes his connection to Lane."
     ],
     [
-     23,
-     "Is exposed as John Lark and kills Hunley."
-    ],
-    [
-     24,
-     "Dies during the confrontation in Kashmir."
+     94,
+     "He falls during the fight with Ethan."
     ]
    ],
-   "main": true,
-   "dead": 24,
+   "dead": 94,
    "rs": [
     [
-     23,
+     88,
      "John Lark"
     ]
    ]
   },
   {
    "id": "alanna",
-   "n": "Alanna Mitsopolis",
-   "r": "Arms broker",
-   "a": 22,
+   "n": "White Widow",
+   "r": "Broker",
+   "a": 82,
    "x": 1013,
    "y": 321,
    "f": [
     [
-     22,
-     "Is known as the White Widow and is Max's daughter."
+     83,
+     "She requires Ethan to extract Lane in exchange for the plutonium."
     ],
     [
-     22,
-     "Negotiates an exchange involving Lane."
-    ],
-    [
-     27,
+     98,
      "Plans to sell the completed key."
     ],
     [
-     28,
+     99,
      "Is impersonated by Grace during the sale."
-    ]
-   ],
-   "main": true,
-   "rs": [
-    [
-     22,
-     "White Widow"
     ]
    ]
   },
@@ -1429,28 +2111,28 @@
    "id": "entity",
    "n": "The Entity",
    "r": "Artificial intelligence",
-   "a": 25,
+   "a": 96,
    "x": 69,
    "y": 566,
    "f": [
     [
-     25,
+     96,
      "Is connected to the Sevastopol disaster."
     ],
     [
-     27,
+     98,
      "Interferes with Ethan's communications."
     ],
     [
-     28,
+     99,
      "Its source code is linked to the submarine."
     ],
     [
-     29,
+     100,
      "Threatens nuclear systems."
     ],
     [
-     32,
+     103,
      "Is contained on a physical drive."
     ]
    ],
@@ -1460,32 +2142,32 @@
    "id": "grace",
    "n": "Grace",
    "r": "Professional thief",
-   "a": 26,
+   "a": 97,
    "x": 390,
    "y": 722,
    "f": [
     [
-     26,
+     97,
      "Steals from Ethan during his pursuit of the key."
     ],
     [
-     27,
+     98,
      "Is employed by Alanna to obtain part of the key."
     ],
     [
-     28,
+     99,
      "Chooses to join the IMF."
     ],
     [
-     31,
+     102,
      "Helps the team recover Ethan after his dive."
     ],
     [
-     32,
+     103,
      "Helps contain the Entity."
     ],
     [
-     33,
+     104,
      "Hands the drive to Ethan."
     ]
    ],
@@ -1495,64 +2177,64 @@
    "id": "gabriel",
    "n": "Gabriel",
    "r": "Mysterious adversary",
-   "a": 26,
+   "a": 97,
    "x": 302,
    "y": 121,
    "f": [
     [
-     26,
+     97,
      "Is recognized by Ethan from his past."
     ],
     [
-     27,
+     98,
      "Works with the Entity and kills Ilsa."
     ],
     [
-     28,
+     99,
      "Kills Denlinger and betrays Paris."
     ],
     [
-     29,
+     100,
      "Has lost the Entity's support."
     ],
     [
-     30,
+     101,
      "Steals Luther's software."
     ],
     [
-     32,
+     103,
      "Dies during his final confrontation with Ethan."
     ]
    ],
    "main": true,
-   "dead": 32
+   "dead": 103
   },
   {
    "id": "paris",
    "n": "Paris",
    "r": "Gabriel's operative",
-   "a": 26,
+   "a": 97,
    "x": 944,
    "y": 749,
    "f": [
     [
-     26,
+     97,
      "Pursues Ethan and Grace."
     ],
     [
-     27,
+     98,
      "Is spared by Ethan."
     ],
     [
-     28,
+     99,
      "Is betrayed by Gabriel and assists Ethan."
     ],
     [
-     29,
+     100,
      "Joins Ethan's team."
     ],
     [
-     32,
+     103,
      "Helps the group contain the Entity."
     ]
    ],
@@ -1562,53 +2244,53 @@
    "id": "denlinger",
    "n": "Denlinger",
    "r": "Intelligence director",
-   "a": 25,
+   "a": 96,
    "x": -309,
    "y": 598,
    "f": [
     [
-     25,
+     96,
      "Attends a briefing about the Entity."
     ],
     [
-     28,
+     99,
      "Reveals knowledge of the Sevastopol's connection to the key."
     ],
     [
-     28,
+     99,
      "Is killed by Gabriel."
     ]
    ],
-   "dead": 28
+   "dead": 99
   },
   {
    "id": "briggs",
    "n": "Jasper Briggs",
    "r": "Intelligence agent",
-   "a": 26,
+   "a": 97,
    "x": 937,
    "y": -177,
    "f": [
     [
-     26,
+     97,
      "Pursues Ethan alongside Degas."
     ],
     [
-     28,
+     99,
      "Continues pursuing Ethan during the train operation."
     ],
     [
-     30,
+     101,
      "Is revealed to be Jim Phelps's son."
     ],
     [
-     33,
+     104,
      "Reconciles with Ethan over his father's history."
     ]
    ],
    "rs": [
     [
-     30,
+     101,
      "Jim Phelps Jr."
     ]
    ]
@@ -1617,24 +2299,24 @@
    "id": "degas",
    "n": "Theo Degas",
    "r": "Intelligence agent",
-   "a": 26,
+   "a": 97,
    "x": 629,
    "y": 1131,
    "f": [
     [
-     26,
+     97,
      "Works alongside Briggs."
     ],
     [
-     28,
+     99,
      "Participates in the pursuit of Ethan's team."
     ],
     [
-     29,
+     100,
      "Joins Ethan's mission."
     ],
     [
-     32,
+     103,
      "Helps prevent disaster at the bunker."
     ]
    ]
@@ -1643,20 +2325,20 @@
    "id": "tapeesa",
    "n": "Tapeesa",
    "r": "Donloe's wife",
-   "a": 31,
+   "a": 102,
    "x": 1231,
    "y": -61,
    "f": [
     [
-     31,
+     102,
      "Lives with Donloe on an isolated island."
     ],
     [
-     31,
+     102,
      "Helps Grace evade hostile forces."
     ],
     [
-     32,
+     103,
      "Assists the team in South Africa."
     ]
    ]
@@ -1666,588 +2348,587 @@
   [
    "ethan",
    "jim",
-   0
-  ],
-  [
-   "ethan",
-   "claire",
-   0
-  ],
-  [
-   "ethan",
-   "kittridge",
-   0
-  ],
-  [
-   "jim",
-   "claire",
-   0
-  ],
-  [
-   "ethan",
-   "max",
    1
   ],
   [
    "ethan",
-   "luther",
-   2
-  ],
-  [
-   "ethan",
-   "krieger",
-   2
-  ],
-  [
-   "ethan",
-   "donloe",
-   2
-  ],
-  [
-   "luther",
-   "krieger",
-   2
-  ],
-  [
-   "jim",
-   "krieger",
+   "kittridge",
    4
   ],
   [
-   "jim",
+   "ethan",
    "max",
-   4
+   6
   ],
   [
-   "kittridge",
-   "jim",
-   4
-  ],
-  [
-   "kittridge",
-   "max",
-   4
-  ],
-  [
-   "kittridge",
+   "ethan",
    "luther",
-   4
+   7
   ],
   [
    "ethan",
-   "nyah",
-   5
+   "krieger",
+   7
   ],
   [
-   "ethan",
-   "ambrose",
-   5
-  ],
-  [
-   "ethan",
-   "nekhorvich",
-   5
+   "jim",
+   "krieger",
+   14
   ],
   [
    "ethan",
    "swanbeck",
-   5
-  ],
-  [
-   "ambrose",
-   "nyah",
-   5
-  ],
-  [
-   "ambrose",
-   "nekhorvich",
-   5
-  ],
-  [
-   "ethan",
-   "billy",
-   6
-  ],
-  [
-   "ethan",
-   "mccloy",
-   6
-  ],
-  [
-   "luther",
-   "billy",
-   6
-  ],
-  [
-   "ambrose",
-   "mccloy",
-   6
-  ],
-  [
-   "ethan",
-   "julia",
-   9
-  ],
-  [
-   "ethan",
-   "lindsey",
-   9
-  ],
-  [
-   "ethan",
-   "davian",
-   9
-  ],
-  [
-   "ethan",
-   "musgrave",
-   9
-  ],
-  [
-   "ethan",
-   "declan",
-   9
-  ],
-  [
-   "lindsey",
-   "davian",
-   9
-  ],
-  [
-   "lindsey",
-   "musgrave",
-   9
-  ],
-  [
-   "ethan",
-   "brassel",
-   10
-  ],
-  [
-   "ethan",
-   "zhen",
-   10
-  ],
-  [
-   "davian",
-   "zhen",
-   10
-  ],
-  [
-   "davian",
-   "declan",
-   10
-  ],
-  [
-   "luther",
-   "zhen",
-   10
-  ],
-  [
-   "luther",
-   "declan",
-   10
-  ],
-  [
-   "ethan",
-   "benji",
-   11
-  ],
-  [
-   "davian",
-   "julia",
-   11
-  ],
-  [
-   "musgrave",
-   "davian",
-   12
-  ],
-  [
-   "musgrave",
-   "julia",
-   12
-  ],
-  [
-   "ethan",
-   "jane",
-   13
-  ],
-  [
-   "ethan",
-   "brandt",
-   13
-  ],
-  [
-   "ethan",
-   "moreau",
-   13
-  ],
-  [
-   "jane",
-   "benji",
-   13
-  ],
-  [
-   "jane",
-   "brandt",
-   13
-  ],
-  [
-   "jane",
-   "moreau",
-   13
-  ],
-  [
-   "benji",
-   "brandt",
-   13
-  ],
-  [
-   "ethan",
-   "hendricks",
-   14
-  ],
-  [
-   "jane",
-   "hendricks",
-   14
-  ],
-  [
-   "brandt",
-   "julia",
-   15
-  ],
-  [
-   "benji",
-   "hendricks",
    16
   ],
   [
    "ethan",
-   "ilsa",
+   "nyah",
    17
   ],
   [
-   "ethan",
-   "lane",
-   17
-  ],
-  [
-   "ethan",
-   "hunley",
-   17
-  ],
-  [
-   "ethan",
-   "vinter",
-   17
-  ],
-  [
-   "ilsa",
-   "lane",
-   17
-  ],
-  [
-   "ilsa",
-   "vinter",
-   17
-  ],
-  [
-   "lane",
-   "vinter",
-   17
-  ],
-  [
-   "hunley",
-   "brandt",
-   17
-  ],
-  [
-   "benji",
-   "ilsa",
+   "nyah",
+   "ambrose",
    18
   ],
   [
-   "benji",
-   "lane",
-   18
-  ],
-  [
-   "ilsa",
-   "atlee",
+   "ethan",
+   "billy",
    19
   ],
   [
-   "lane",
-   "atlee",
+   "ambrose",
+   "mccloy",
    20
   ],
   [
    "ethan",
+   "lindsey",
+   32
+  ],
+  [
+   "ethan",
+   "musgrave",
+   32
+  ],
+  [
+   "ethan",
+   "zhen",
+   32
+  ],
+  [
+   "ethan",
+   "declan",
+   32
+  ],
+  [
+   "ethan",
+   "brassel",
+   34
+  ],
+  [
+   "ethan",
+   "benji",
+   34
+  ],
+  [
+   "ethan",
+   "davian",
+   36
+  ],
+  [
+   "davian",
+   "musgrave",
+   43
+  ],
+  [
+   "ethan",
+   "jane",
+   47
+  ],
+  [
+   "ethan",
+   "brandt",
+   50
+  ],
+  [
+   "jane",
+   "moreau",
+   55
+  ],
+  [
+   "ethan",
+   "hendricks",
+   59
+  ],
+  [
+   "ethan",
+   "ilsa",
+   63
+  ],
+  [
+   "brandt",
+   "hunley",
+   64
+  ],
+  [
+   "ilsa",
    "atlee",
-   20
+   71
   ],
   [
-   "ethan",
-   "sloane",
-   21
-  ],
-  [
-   "ethan",
-   "walker",
-   21
-  ],
-  [
-   "sloane",
-   "walker",
-   21
-  ],
-  [
-   "sloane",
-   "hunley",
-   21
-  ],
-  [
-   "walker",
-   "luther",
-   21
-  ],
-  [
-   "ethan",
-   "alanna",
-   22
-  ],
-  [
-   "alanna",
-   "max",
-   22
-  ],
-  [
-   "alanna",
+   "benji",
    "lane",
-   22
-  ],
-  [
-   "alanna",
-   "walker",
-   22
+   72
   ],
   [
    "ilsa",
+   "vinter",
+   75
+  ],
+  [
    "walker",
-   22
+   "sloane",
+   80
+  ],
+  [
+   "ethan",
+   "walker",
+   80
+  ],
+  [
+   "ethan",
+   "alanna",
+   82
   ],
   [
    "walker",
    "lane",
-   23
-  ],
-  [
-   "walker",
-   "hunley",
-   23
-  ],
-  [
-   "walker",
-   "julia",
-   23
+   88
   ],
   [
    "julia",
    "luther",
-   24
+   92
   ],
   [
    "ethan",
    "entity",
-   25
+   96
   ],
   [
    "ethan",
    "denlinger",
-   25
+   96
   ],
   [
    "kittridge",
    "entity",
-   25
+   96
   ],
   [
    "kittridge",
    "denlinger",
-   25
+   96
   ],
   [
    "kittridge",
    "ilsa",
-   25
+   96
   ],
   [
    "ethan",
    "grace",
-   26
+   97
   ],
   [
    "ethan",
    "gabriel",
-   26
+   97
   ],
   [
    "ethan",
    "paris",
-   26
+   97
   ],
   [
    "ethan",
    "briggs",
-   26
+   97
   ],
   [
    "ethan",
    "degas",
-   26
+   97
   ],
   [
    "grace",
    "gabriel",
-   26
+   97
   ],
   [
    "grace",
    "paris",
-   26
+   97
   ],
   [
    "gabriel",
    "paris",
-   26
+   97
   ],
   [
    "gabriel",
    "entity",
-   26
+   97
   ],
   [
    "briggs",
    "degas",
-   26
+   97
   ],
   [
    "gabriel",
    "ilsa",
-   27
+   98
   ],
   [
    "gabriel",
    "alanna",
-   27
+   98
   ],
   [
    "grace",
    "alanna",
-   27
+   98
   ],
   [
    "gabriel",
    "denlinger",
-   28
+   99
   ],
   [
    "grace",
    "kittridge",
-   28
+   99
   ],
   [
    "sloane",
    "entity",
-   29
+   100
   ],
   [
    "luther",
    "entity",
-   29
+   100
   ],
   [
    "paris",
    "degas",
-   29
+   100
   ],
   [
    "paris",
    "benji",
-   29
+   100
   ],
   [
    "gabriel",
    "luther",
-   30
+   101
   ],
   [
    "briggs",
    "jim",
-   30
+   101
   ],
   [
    "donloe",
    "tapeesa",
-   31
+   102
   ],
   [
    "donloe",
    "grace",
-   31
+   102
   ],
   [
    "tapeesa",
    "grace",
-   31
+   102
   ],
   [
    "grace",
    "entity",
-   32
+   103
   ],
   [
    "benji",
    "entity",
-   32
+   103
+  ],
+  [
+   "ethan",
+   "claire",
+   3
+  ],
+  [
+   "jim",
+   "claire",
+   3
+  ],
+  [
+   "ethan",
+   "donloe",
+   10
+  ],
+  [
+   "luther",
+   "krieger",
+   10
+  ],
+  [
+   "jim",
+   "max",
+   14
+  ],
+  [
+   "kittridge",
+   "jim",
+   14
+  ],
+  [
+   "kittridge",
+   "max",
+   14
+  ],
+  [
+   "kittridge",
+   "luther",
+   14
+  ],
+  [
+   "ethan",
+   "ambrose",
+   19
+  ],
+  [
+   "ethan",
+   "nekhorvich",
+   19
+  ],
+  [
+   "ambrose",
+   "nekhorvich",
+   19
+  ],
+  [
+   "ethan",
+   "mccloy",
+   22
+  ],
+  [
+   "luther",
+   "billy",
+   22
+  ],
+  [
+   "ethan",
+   "julia",
+   35
+  ],
+  [
+   "lindsey",
+   "davian",
+   35
+  ],
+  [
+   "lindsey",
+   "musgrave",
+   35
+  ],
+  [
+   "davian",
+   "zhen",
+   38
+  ],
+  [
+   "davian",
+   "declan",
+   38
+  ],
+  [
+   "luther",
+   "zhen",
+   38
+  ],
+  [
+   "luther",
+   "declan",
+   38
+  ],
+  [
+   "davian",
+   "julia",
+   40
+  ],
+  [
+   "musgrave",
+   "julia",
+   45
+  ],
+  [
+   "ethan",
+   "moreau",
+   50
+  ],
+  [
+   "jane",
+   "benji",
+   50
+  ],
+  [
+   "jane",
+   "brandt",
+   50
+  ],
+  [
+   "benji",
+   "brandt",
+   50
+  ],
+  [
+   "jane",
+   "hendricks",
+   54
+  ],
+  [
+   "brandt",
+   "julia",
+   58
+  ],
+  [
+   "benji",
+   "hendricks",
+   61
+  ],
+  [
+   "ethan",
+   "lane",
+   67
+  ],
+  [
+   "ethan",
+   "hunley",
+   66
+  ],
+  [
+   "ethan",
+   "vinter",
+   66
+  ],
+  [
+   "ilsa",
+   "lane",
+   67
+  ],
+  [
+   "lane",
+   "vinter",
+   67
+  ],
+  [
+   "benji",
+   "ilsa",
+   70
+  ],
+  [
+   "lane",
+   "atlee",
+   77
+  ],
+  [
+   "ethan",
+   "atlee",
+   77
+  ],
+  [
+   "ethan",
+   "sloane",
+   81
+  ],
+  [
+   "sloane",
+   "hunley",
+   81
+  ],
+  [
+   "walker",
+   "luther",
+   81
+  ],
+  [
+   "alanna",
+   "max",
+   86
+  ],
+  [
+   "alanna",
+   "lane",
+   86
+  ],
+  [
+   "alanna",
+   "walker",
+   86
+  ],
+  [
+   "ilsa",
+   "walker",
+   86
+  ],
+  [
+   "walker",
+   "hunley",
+   91
+  ],
+  [
+   "walker",
+   "julia",
+   91
   ]
  ],
  "couples": [
   [
    "jim",
    "claire",
-   0,
-   4
+   1,
+   13
   ],
   [
    "ethan",
    "nyah",
-   8
+   30
   ],
   [
    "ethan",
    "julia",
-   9,
-   24
+   31
   ],
   [
    "donloe",
    "tapeesa",
-   31
+   102
   ]
  ],
  "kids": [
   [
-   "max",
-   "alanna",
-   22
-  ],
-  [
    "jim",
    "briggs",
-   30
+   101
+  ],
+  [
+   "max",
+   "alanna",
+   86
   ]
  ]
 }

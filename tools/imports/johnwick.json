@@ -27,327 +27,1020 @@
  ],
  "theme": {
   "colors": [
-   "#151923",
-   "#364456",
-   "#745449",
-   "#b9ac96"
+   "#1b1b22",
+   "#393553",
+   "#745084",
+   "#d8b884"
   ],
-  "motif": "continental"
- },
- "notes": {
-  "scope": "Four numbered feature films and Ballerina (2025), in release order. Ballerina occurs earlier in the story timeline. The Continental television series is excluded.",
-  "ordering": "Theatrical release order. Position = film index * 1000 + estimated elapsed minute.",
-  "spoiler_safety": "Draft: positions are estimated ends of broad story segments, not verified playback timestamps. Exact minute-level spoiler protection requires checking the theatrical cuts. Earlier events revealed in later films are recorded at their later revelation. Ambiguous deaths are not marked as confirmed.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/John_Wick_(film)",
-   "https://en.wikipedia.org/wiki/John_Wick:_Chapter_2",
-   "https://en.wikipedia.org/wiki/John_Wick:_Chapter_3_–_Parabellum",
-   "https://en.wikipedia.org/wiki/John_Wick:_Chapter_4",
-   "https://en.wikipedia.org/wiki/Ballerina_(2025_film)",
-   "https://time.com/7291230/john-wick-ballerina-ending/"
-  ]
+  "motif": "oaths"
  },
  "steps": [
   [
-   1020,
-   "A life interrupted",
-   "John mourns his wife Helen and receives a puppy she arranged for him before her death. A chance encounter with a young criminal ends with the loss of the dog and his car.",
+   1006,
+   "A Home and a Funeral",
+   "An injured John Wick watches a recording of Helen. The story returns to her death and the funeral, where Marcus speaks to John.",
    [
     "John",
     "Helen",
+    "Marcus",
+    "funeral",
+    "recording"
+   ]
+  ],
+  [
+   1012,
+   "Daisy",
+   "A puppy arrives with a letter Helen left for John. A young man at a service station asks about buying John's Mustang.",
+   [
     "Daisy",
+    "Helen",
+    "John",
+    "Mustang",
+    "service station"
+   ]
+  ],
+  [
+   1018,
+   "The Break-in",
+   "Intruders break into John's house, attack him and kill Daisy. They leave with his car.",
+   [
+    "John",
+    "Daisy",
+    "Mustang",
+    "intruders",
+    "house"
+   ]
+  ],
+  [
+   1024,
+   "Aurelio's Garage",
+   "Aurelio recognizes the stolen car and refuses to help Iosef. Viggo learns whose house his son broke into.",
+   [
+    "Aurelio",
     "Iosef",
+    "Viggo",
+    "John",
     "Mustang"
    ]
   ],
   [
-   1040,
-   "The past returns",
-   "Aurelio recognizes the stolen car and alerts its thief to the seriousness of his actions. Viggo Tarasov reveals John's former reputation and tries to avert the conflict with his son.",
+   1030,
+   "Why Viggo Is Afraid",
+   "Viggo explains John's former work and why he had been able to leave it behind. John retrieves the things he put away when he stopped working.",
    [
-    "Aurelio",
     "Viggo",
     "Iosef",
     "John",
-    "Baba Yaga"
+    "Helen",
+    "retirement"
    ]
   ],
   [
-   1065,
+   1036,
+   "Back in Business",
+   "Viggo sends men to John's home after trying to reach him by phone. John stops the attack and begins looking for Iosef.",
+   [
+    "Viggo",
+    "John",
+    "house",
+    "attackers",
+    "Iosef"
+   ]
+  ],
+  [
+   1042,
    "The Continental",
-   "John resumes contact with the underground society of assassins. His search for Iosef brings him to a nightclub while Viggo seeks to have him killed.",
+   "John checks into the Continental and speaks to its staff and manager. The hotel provides services to people in his profession and has rules about conducting business on site.",
    [
-    "Winston",
+    "John",
     "Charon",
-    "Marcus",
-    "Perkins",
-    "Red Circle"
+    "Winston",
+    "Continental",
+    "rules"
    ]
   ],
   [
-   1085,
-   "The cost of loyalty",
-   "John survives attempts on his life with help from Marcus and eventually reaches Iosef. Viggo retaliates against Marcus for his disobedience.",
+   1048,
+   "The Red Circle",
+   "John finds Iosef at a nightclub and fights through his security. Iosef escapes while John's injuries make it harder to continue.",
    [
+    "John",
+    "Iosef",
+    "Red Circle",
+    "nightclub",
+    "security"
+   ]
+  ],
+  [
+   1054,
+   "Out of the Club",
+   "The pursuit through the nightclub ends without John reaching Iosef. John goes back to the Continental to recover from his injuries.",
+   [
+    "John",
+    "Iosef",
+    "Continental",
+    "nightclub",
+    "wounds"
+   ]
+  ],
+  [
+   1060,
+   "Perkins Breaks the Rule",
+   "Perkins attacks John at the Continental. John survives and gets information from her before leaving the hotel.",
+   [
+    "Perkins",
+    "John",
+    "Continental",
     "Marcus",
+    "hotel rules"
+   ]
+  ],
+  [
+   1066,
+   "The Church and Its Records",
+   "John targets a church that conceals part of Viggo's business. He destroys material Viggo has been keeping there.",
+   [
+    "John",
+    "Viggo",
+    "church",
+    "records",
+    "property"
+   ]
+  ],
+  [
+   1072,
+   "A Deal for Iosef",
+   "Viggo captures John, but Marcus intervenes. John gets free and forces Viggo to give him Iosef's location.",
+   [
+    "John",
+    "Viggo",
+    "Marcus",
+    "Iosef",
+    "hideout"
+   ]
+  ],
+  [
+   1078,
+   "The Safe House",
+   "John goes to the location Viggo gave him. He reaches Iosef and kills him.",
+   [
     "John",
     "Iosef",
     "Viggo",
-    "Perkins"
+    "safe house",
+    "guards"
    ]
   ],
   [
-   1097,
-   "A new companion",
-   "John confronts Viggo and ends their feud. Wounded, he finds a dog at an animal clinic and leaves with it.",
+   1084,
+   "The Price of Helping",
+   "Viggo learns that Marcus helped John and kills him. Winston also enforces the Continental's rule against Perkins.",
    [
-    "John",
     "Viggo",
-    "Dog",
-    "Clinic",
+    "Marcus",
+    "Winston",
+    "Perkins",
     "Continental"
    ]
   ],
   [
-   2025,
-   "The marker",
-   "After recovering his car, John tries to retire again. Santino D'Antonio demands repayment of an old obligation and destroys John's home when he refuses.",
+   1090,
+   "The Docks",
+   "John pursues Viggo to the waterfront. Their fight continues after the cars stop, leaving Viggo mortally wounded.",
    [
     "John",
-    "Santino",
-    "Marker",
-    "Aurelio",
-    "House"
+    "Viggo",
+    "docks",
+    "cars",
+    "fight"
    ]
   ],
   [
-   2050,
+   1096,
+   "A Way Home",
+   "John treats his injury at an animal clinic. He leaves with a dog and heads home.",
+   [
+    "John",
+    "animal clinic",
+    "dog",
+    "wound",
+    "home"
+   ]
+  ],
+  [
+   2008,
+   "Getting the Mustang Back",
+   "John retrieves his Mustang from Abram Tarasov's operation. He offers Abram peace before going home.",
+   [
+    "John",
+    "Mustang",
+    "Abram",
+    "Tarasov",
+    "garage"
+   ]
+  ],
+  [
+   2016,
+   "The Marker",
+   "Santino D'Antonio demands that John honor an old blood oath. John refuses to return to work for him.",
+   [
+    "Santino",
+    "John",
+    "marker",
+    "oath",
+    "house"
+   ]
+  ],
+  [
+   2024,
+   "A Debt Enforced",
+   "Santino destroys John's house after John refuses the marker. Winston reminds John what the oath means and why it must be answered.",
+   [
+    "John",
+    "Santino",
+    "Winston",
+    "marker",
+    "Continental"
+   ]
+  ],
+  [
+   2032,
+   "Answering the Marker",
+   "John returns to discuss the obligation with Santino. The marker gives Santino the leverage to call in an old debt.",
+   [
+    "John",
+    "Santino",
+    "marker",
+    "debt",
+    "oath"
+   ]
+  ],
+  [
+   2040,
+   "The Assignment",
+   "Santino asks John to kill his sister Gianna after she inherits a seat at the High Table. John travels to Rome to prepare.",
+   [
+    "Santino",
+    "Gianna",
+    "John",
+    "High Table",
+    "Rome"
+   ]
+  ],
+  [
+   2047,
    "Rome",
-   "John is compelled to accept a commission involving Santino's sister Gianna. He encounters Cassian as the assignment goes ahead.",
+   "John makes preparations with contacts in Rome and reaches Gianna's celebration. Her security includes Cassian, who knows John.",
+   [
+    "John",
+    "Rome",
+    "Gianna",
+    "Cassian",
+    "celebration"
+   ]
+  ],
+  [
+   2054,
+   "Gianna",
+   "John tells Gianna why Santino sent him. Gianna cuts her wrists, and John shoots her after she loses consciousness.",
    [
     "Gianna",
+    "John",
     "Santino",
-    "Cassian",
     "Rome",
-    "Continental"
+    "High Table"
    ]
   ],
   [
-   2075,
-   "The betrayal",
-   "Santino places a bounty on John after Gianna's death. John turns to an underground network in New York while fighting off assassins pursuing him.",
+   2062,
+   "The Catacombs",
+   "Santino's people turn on John after the assignment. John fights through the catacombs and then encounters Cassian.",
    [
-    "Santino",
+    "John",
     "Ares",
+    "Santino",
     "Cassian",
+    "catacombs"
+   ]
+  ],
+  [
+   2069,
+   "The Roman Continental",
+   "John and Cassian fight until they reach the Continental, where its manager stops them. Cassian vows to avenge Gianna.",
+   [
+    "John",
+    "Cassian",
+    "Gianna",
+    "Continental",
+    "Rome"
+   ]
+  ],
+  [
+   2077,
+   "A Contract in New York",
+   "Santino places a bounty on John. John returns to New York, where assassins begin pursuing him.",
+   [
+    "John",
+    "Santino",
+    "bounty",
+    "New York",
+    "assassins"
+   ]
+  ],
+  [
+   2085,
+   "The Subway Fight",
+   "Cassian catches up with John amid attacks from other assassins. John leaves him wounded after their fight in the subway.",
+   [
+    "John",
+    "Cassian",
+    "subway",
+    "bounty",
+    "assassins"
+   ]
+  ],
+  [
+   2092,
+   "The Bowery King",
+   "John asks the Bowery King to help him get to Santino. The King provides limited help and directs John toward the museum.",
+   [
+    "John",
     "Bowery King",
-    "Contract"
+    "Santino",
+    "museum",
+    "help"
    ]
   ],
   [
    2100,
-   "The new seat",
-   "John pursues Santino after learning that the commission was intended to give Santino power within the High Table. Santino seeks sanctuary at the Continental.",
+   "The Museum",
+   "John confronts Santino's guards at the museum. He fights through the galleries while Santino tries to get away.",
    [
-    "High Table",
-    "Santino",
     "John",
-    "Winston",
+    "Santino",
+    "Ares",
+    "museum",
+    "galleries"
+   ]
+  ],
+  [
+   2108,
+   "The Hall of Mirrors",
+   "John confronts Ares in the mirrored exhibition. Santino leaves the museum and claims the Continental's protection.",
+   [
+    "John",
+    "Ares",
+    "Santino",
+    "mirrors",
     "Continental"
    ]
   ],
   [
-   2118,
-   "Excommunicado",
-   "John kills Santino on Continental grounds. Winston grants John a short opportunity to leave before the consequences of violating hotel rules take effect.",
+   2116,
+   "The Continental Rule",
+   "John kills Santino inside the Continental despite Winston's warning. The killing invokes the hotel's penalties.",
    [
-    "Winston",
     "John",
     "Santino",
+    "Winston",
     "Continental",
-    "Excommunicado"
+    "rules"
    ]
   ],
   [
-   3030,
-   "A debt to the Ruska Roma",
-   "John flees as his status and protections expire. He seeks help from the Director to travel abroad.",
+   2122,
+   "One Hour",
+   "Winston tells John that he has lost access to the Continental's services, but gives him a brief head start. John runs as a new bounty reaches the city's assassins.",
    [
-    "Director",
     "John",
-    "New York",
-    "Ruska Roma",
-    "Excommunicado"
+    "Winston",
+    "excommunicado",
+    "bounty",
+    "park"
    ]
   ],
   [
-   3055,
-   "Casablanca",
-   "Sofia is compelled by an old obligation to help John locate someone who can direct him toward the Elder. Their meeting with Berrada becomes violent.",
+   3008,
+   "Before the Deadline",
+   "John sends his dog to the Continental and looks for a keepsake at the library. He is attacked before the deadline on his head has even expired.",
    [
+    "John",
+    "dog",
+    "Continental",
+    "library",
+    "deadline"
+   ]
+  ],
+  [
+   3016,
+   "The Contract Opens",
+   "The bounty becomes active as John seeks medical help. Assassins reach him as he tries to leave the city.",
+   [
+    "John",
+    "bounty",
+    "doctor",
+    "New York",
+    "pursuers"
+   ]
+  ],
+  [
+   3024,
+   "The Director",
+   "John uses a token to ask the Director of a theatre for passage out of New York. She recognizes the claim he has on her and agrees to help.",
+   [
+    "John",
+    "Director",
+    "theatre",
+    "token",
+    "passage"
+   ]
+  ],
+  [
+   3032,
+   "The Adjudicator",
+   "A representative of the High Table visits the Continental and the Bowery King. The Adjudicator holds them responsible for helping John.",
+   [
+    "Adjudicator",
+    "Winston",
+    "Bowery King",
+    "High Table",
+    "Continental"
+   ]
+  ],
+  [
+   3040,
+   "Casablanca",
+   "John travels to Casablanca and asks Sofia to honor a marker. She agrees to take him to someone who can tell him how to find the Elder.",
+   [
+    "John",
     "Sofia",
-    "Berrada",
-    "Marker",
+    "marker",
     "Casablanca",
     "Elder"
    ]
   ],
   [
-   3080,
-   "The price of return",
-   "John meets the Elder and agrees to conditions for returning to the High Table's service. Meanwhile, an Adjudicator punishes those who helped him.",
+   3048,
+   "Berrada",
+   "Sofia brings John to Berrada, who tells him how to look for the Elder. Berrada shoots one of Sofia's dogs, and the meeting turns into a fight.",
    [
-    "Elder",
-    "Adjudicator",
-    "Bowery King",
-    "Director",
-    "Winston"
+    "John",
+    "Sofia",
+    "Berrada",
+    "dogs",
+    "Casablanca"
    ]
   ],
   [
-   3110,
-   "The hotel siege",
-   "John refuses to kill Winston, and the Continental loses its protected status. John and Charon help defend the hotel against the High Table's forces.",
+   3056,
+   "Leaving Casablanca",
+   "John and Sofia fight their way out. After helping him get to the desert, Sofia leaves John to continue the search himself.",
    [
-    "Winston",
-    "Charon",
+    "John",
+    "Sofia",
+    "dogs",
+    "desert",
+    "escape"
+   ]
+  ],
+  [
+   3064,
+   "The Table's Orders",
+   "The Adjudicator enlists Zero to enforce the High Table's demands. People who helped John face punishment while he is away.",
+   [
+    "Adjudicator",
     "Zero",
-    "Adjudicator",
-    "Continental"
-   ]
-  ],
-  [
-   3128,
-   "An uncertain alliance",
-   "Winston negotiates the restoration of his hotel and shoots John, who falls from the roof. John survives and is brought to the Bowery King.",
-   [
-    "Winston",
-    "John",
-    "Bowery King",
     "High Table",
-    "Survival"
+    "Director",
+    "Bowery King"
    ]
   ],
   [
-   4035,
-   "The Marquis",
-   "The High Table grants the Marquis broad authority to deal with John and punishes Winston. John seeks help from an old friend in Osaka, where Caine is forced into conflict with him.",
+   3072,
+   "The Elder's Condition",
+   "John reaches the Elder and asks for a chance to live. The Elder demands loyalty and orders him to kill Winston.",
    [
-    "Marquis",
-    "Charon",
+    "John",
+    "Elder",
     "Winston",
-    "Caine",
-    "Koji",
-    "Osaka"
+    "High Table",
+    "desert"
    ]
   ],
   [
-   4075,
-   "A formal challenge",
-   "Winston explains how John may secure freedom through a duel. John must regain the backing of the Ruska Roma and settle a dispute in Berlin.",
+   3080,
+   "Back at the Continental",
+   "John returns to New York, where Zero pursues him. He reaches the Continental and speaks to Winston before acting on the Elder's order.",
+   [
+    "John",
+    "Zero",
+    "Winston",
+    "Continental",
+    "New York"
+   ]
+  ],
+  [
+   3088,
+   "A Choice at the Hotel",
+   "John chooses not to kill Winston. The Adjudicator withdraws the hotel's protected status, allowing the High Table's forces to attack.",
    [
     "John",
     "Winston",
-    "Katia",
-    "Killa",
-    "Ruska Roma"
-   ]
-  ],
-  [
-   4115,
-   "The terms of the duel",
-   "John challenges the Marquis through the High Table's formal traditions. Caine is designated to fight on the Marquis's behalf, while the Tracker pursues his own interests.",
-   [
-    "Harbinger",
-    "Marquis",
-    "Caine",
-    "Tracker",
-    "Paris"
-   ]
-  ],
-  [
-   4150,
-   "The journey to sunrise",
-   "John attempts to reach the appointed duel while numerous opponents pursue him. Caine and the Tracker intervene in ways that help him reach the meeting.",
-   [
-    "John",
-    "Caine",
-    "Tracker",
-    "Paris",
+    "Adjudicator",
+    "Continental",
     "High Table"
    ]
   ],
   [
-   4165,
-   "Freedom",
-   "John and Caine complete the duel, and the Marquis dies. Winston and the Bowery King later visit a grave bearing John's name, leaving his ultimate fate open to interpretation.",
+   3096,
+   "The Hotel Under Siege",
+   "John and Charon defend the Continental against the High Table's forces. The fighting moves through the hotel as they try to hold it.",
+   [
+    "John",
+    "Charon",
+    "Continental",
+    "High Table",
+    "defense"
+   ]
+  ],
+  [
+   3104,
+   "Zero's Students",
+   "John fights Zero's students inside the hotel. Their confrontation leaves him facing Zero himself.",
+   [
+    "John",
+    "Zero",
+    "students",
+    "Continental",
+    "fight"
+   ]
+  ],
+  [
+   3112,
+   "Winston's Bargain",
+   "John defeats Zero. On the roof, Winston negotiates with the Adjudicator and shoots John, who falls from the hotel.",
+   [
+    "John",
+    "Zero",
+    "Winston",
+    "Adjudicator",
+    "roof"
+   ]
+  ],
+  [
+   3120,
+   "No Body",
+   "The Adjudicator learns that John's body is missing. John is taken to the Bowery King, who asks him if he wants to fight back.",
+   [
+    "John",
+    "Adjudicator",
+    "Bowery King",
+    "High Table",
+    "aftermath"
+   ]
+  ],
+  [
+   3128,
+   "Closing Alliance",
+   "John survives the fall and is with the injured Bowery King. The exchange closes with both men prepared to oppose the High Table.",
+   [
+    "John",
+    "Bowery King",
+    "High Table",
+    "New York",
+    "alliance"
+   ]
+  ],
+  [
+   4008,
+   "The Elder's Camp",
+   "John rides into the desert looking for the Elder. He kills the man holding that position after learning that the token he seeks is gone.",
+   [
+    "John",
+    "Elder",
+    "desert",
+    "token",
+    "High Table"
+   ]
+  ],
+  [
+   4016,
+   "The Marquis's Authority",
+   "The Marquis de Gramont holds Winston responsible for the New York Continental's failures. He takes the hotel from Winston and kills Charon.",
+   [
+    "Marquis",
+    "Winston",
+    "Charon",
+    "Continental",
+    "High Table"
+   ]
+  ],
+  [
+   4024,
+   "Caine Is Summoned",
+   "The Marquis calls Caine back into service and uses his daughter to ensure he agrees. John seeks shelter in Osaka.",
+   [
+    "Caine",
+    "Marquis",
+    "daughter",
+    "John",
+    "Osaka"
+   ]
+  ],
+  [
+   4032,
+   "The Osaka Continental",
+   "Koji shelters John at his hotel, where Akira urges him to consider the consequences. The Marquis's men arrive looking for John.",
+   [
+    "Koji",
+    "Akira",
+    "John",
+    "Osaka",
+    "Continental"
+   ]
+  ],
+  [
+   4040,
+   "The Fight in Osaka",
+   "The Marquis's forces attack the Continental. John, Koji and their allies fight through the hotel while Caine pursues John.",
+   [
+    "John",
+    "Koji",
+    "Akira",
+    "Caine",
+    "Continental"
+   ]
+  ],
+  [
+   4048,
+   "Koji and Caine",
+   "Koji confronts Caine so that Akira can get away. Caine kills Koji after the latter refuses to stand down.",
+   [
+    "Koji",
+    "Caine",
+    "Akira",
+    "Osaka",
+    "duel"
+   ]
+  ],
+  [
+   4056,
+   "A Rival Bounty Hunter",
+   "A tracker with a dog negotiates over the price on John. John escapes Osaka while the hunt continues.",
+   [
+    "Tracker",
+    "dog",
+    "John",
+    "Osaka",
+    "bounty"
+   ]
+  ],
+  [
+   4064,
+   "Winston's Proposal",
+   "Winston tells John that a formal duel could free him from the Table. John needs the backing of a family to make the challenge.",
+   [
+    "Winston",
+    "John",
+    "duel",
+    "High Table",
+    "family"
+   ]
+  ],
+  [
+   4072,
+   "Back to the Ruska Roma",
+   "John goes to Berlin to ask his former family to take him back. Katia tells him what he must do to earn their support.",
+   [
+    "John",
+    "Katia",
+    "Berlin",
+    "Ruska Roma",
+    "family"
+   ]
+  ],
+  [
+   4080,
+   "Killa's Club",
+   "John goes to the club run by Killa, the man Katia wants him to kill. Caine and the tracker are there, and Killa brings them to a card table.",
+   [
+    "John",
+    "Killa",
+    "Caine",
+    "Tracker",
+    "club"
+   ]
+  ],
+  [
+   4088,
+   "The Fight in Berlin",
+   "The meeting breaks into violence. John fights through the nightclub and kills Killa.",
+   [
+    "John",
+    "Killa",
+    "Berlin",
+    "nightclub",
+    "family"
+   ]
+  ],
+  [
+   4096,
+   "A Challenge from the Family",
+   "John returns with proof that Killa is dead and regains his standing. Winston brings the challenge to the Marquis.",
+   [
+    "John",
+    "Katia",
+    "Winston",
+    "Marquis",
+    "duel"
+   ]
+  ],
+  [
+   4104,
+   "The Duel's Terms",
+   "The Harbinger oversees a meeting to set the terms. The Marquis nominates Caine to fight for him, and the duel is set for sunrise.",
+   [
+    "Harbinger",
+    "John",
+    "Marquis",
+    "Caine",
+    "duel"
+   ]
+  ],
+  [
+   4112,
+   "Paris at Night",
+   "John prepares for the duel as assassins across Paris learn of the bounty. He sets out for the appointed place before dawn.",
+   [
+    "John",
+    "Paris",
+    "bounty",
+    "sunrise",
+    "duel"
+   ]
+  ],
+  [
+   4120,
+   "Across the City",
+   "John fights pursuing assassins through Paris. The pursuit carries him into traffic where vehicles and gunmen keep him from reaching the duel directly.",
+   [
+    "John",
+    "Paris",
+    "assassins",
+    "traffic",
+    "pursuit"
+   ]
+  ],
+  [
+   4128,
+   "The Tracker's Choice",
+   "John continues through buildings and streets with assassins following him. The tracker sees John save his dog and changes how he responds to the bounty.",
+   [
+    "John",
+    "Tracker",
+    "dog",
+    "Paris",
+    "pursuit"
+   ]
+  ],
+  [
+   4136,
+   "The Stairs",
+   "John reaches the long stairway to the duel and is driven back. Caine helps him get past the waiting fighters so they can both reach the appointed site.",
    [
     "John",
     "Caine",
-    "Marquis",
-    "Winston",
-    "Bowery King",
-    "Grave"
+    "stairs",
+    "assassins",
+    "sunrise"
    ]
   ],
   [
-   5025,
-   "Eve's childhood",
-   "After losing her father, Eve Macarro enters the care of the Ruska Roma. Years of demanding training prepare her for protective and criminal assignments.",
+   4144,
+   "At Sacré-Cœur",
+   "The duel begins with the Harbinger overseeing the proceedings. John and Caine wound each other as they continue toward the final exchange.",
+   [
+    "John",
+    "Caine",
+    "Harbinger",
+    "Marquis",
+    "duel"
+   ]
+  ],
+  [
+   4152,
+   "The Last Shot",
+   "The Marquis steps in to finish John, unaware that John has withheld his shot. John kills him, and the Harbinger confirms the consequences of the duel.",
+   [
+    "John",
+    "Marquis",
+    "Caine",
+    "Harbinger",
+    "duel"
+   ]
+  ],
+  [
+   4160,
+   "The Grave",
+   "John collapses after the duel. Later, Winston and the Bowery King stand at a grave marked with John's name beside Helen's.",
+   [
+    "John",
+    "Helen",
+    "Winston",
+    "Bowery King",
+    "grave"
+   ]
+  ],
+  [
+   4168,
+   "After the Credits",
+   "Caine goes to see his daughter in Paris. Akira approaches him before their encounter is shown to its conclusion.",
+   [
+    "Caine",
+    "Akira",
+    "daughter",
+    "Paris",
+    "credits"
+   ]
+  ],
+  [
+   5008,
+   "The Attack on the House",
+   "As a child, Eve flees when armed people come for her family. Her father Javier is killed while trying to get her to safety.",
    [
     "Eve",
     "Javier",
-    "Director",
-    "Winston",
-    "Ruska Roma"
+    "attack",
+    "house",
+    "escape"
    ]
   ],
   [
-   5050,
-   "The forbidden search",
-   "Eve recognizes a connection between an attacker and her father's killers. She ignores the Director's prohibition and asks Winston for information about the group.",
+   5016,
+   "A Place with the Ruska Roma",
+   "Winston helps Eve reach the Director. She is taken in and begins a new life under the Ruska Roma.",
+   [
+    "Eve",
+    "Winston",
+    "Director",
+    "Ruska Roma",
+    "theatre"
+   ]
+  ],
+  [
+   5024,
+   "Training",
+   "Eve trains in ballet and learns to fight under the Director's supervision. Time passes before she is sent on an assignment.",
+   [
+    "Eve",
+    "Director",
+    "ballet",
+    "training",
+    "assignment"
+   ]
+  ],
+  [
+   5032,
+   "An Assignment",
+   "Eve works as a protector on an assignment. A mark carried by one of the attackers reminds her of the people who killed Javier.",
+   [
+    "Eve",
+    "assignment",
+    "mark",
+    "Javier",
+    "attackers"
+   ]
+  ],
+  [
+   5040,
+   "Asking About the Mark",
+   "Eve seeks information about the people behind the mark. The Director warns her about pursuing them, and Eve turns to Winston for a lead.",
    [
     "Eve",
     "Director",
     "Winston",
-    "Cult",
-    "Daniel Pine"
+    "mark",
+    "lead"
    ]
   ],
   [
-   5075,
-   "The village",
-   "Eve follows the trail to an isolated community connected to the Cult. Her search brings her into contact with Daniel Pine and his daughter Ella.",
+   5048,
+   "The Prague Continental",
+   "Winston directs Eve to Daniel Pine, a man staying at the Prague Continental. Eve finds that he is protecting a girl named Ella.",
    [
     "Eve",
-    "Daniel Pine",
+    "Daniel",
     "Ella",
-    "Cult",
-    "Chancellor"
+    "Prague",
+    "Continental"
    ]
   ],
   [
-   5100,
-   "A divided loyalty",
-   "Eve's confrontation with the Cult reveals connections to her own family. John Wick intervenes on behalf of the Ruska Roma but Eve remains determined to complete her mission.",
+   5056,
+   "Daniel and Ella",
+   "Daniel and Eve face the people looking for him after leaving the hotel's protection. Daniel is shot, and Ella is taken from them.",
+   [
+    "Daniel",
+    "Ella",
+    "Eve",
+    "Lena",
+    "Prague"
+   ]
+  ],
+  [
+   5064,
+   "The Trail to the Village",
+   "Eve follows the people who took Ella toward an isolated village. The community's connection to the attackers becomes clearer as she investigates.",
+   [
+    "Eve",
+    "Ella",
+    "village",
+    "trail",
+    "attackers"
+   ]
+  ],
+  [
+   5072,
+   "The Chancellor",
+   "Eve confronts the leader of the group she has been following. He tells her why Daniel and Ella matter to him.",
+   [
+    "Eve",
+    "Chancellor",
+    "Daniel",
+    "Ella",
+    "cult"
+   ]
+  ],
+  [
+   5080,
+   "Lena's Identity",
+   "The Chancellor identifies Lena as Eve's older sister. The meeting forces Eve to confront what happened when Javier escaped with her.",
+   [
+    "Eve",
+    "Lena",
+    "Javier",
+    "Chancellor",
+    "family"
+   ]
+  ],
+  [
+   5088,
+   "Turning Against Eve",
+   "The Chancellor's people turn on Eve and Lena. Lena is killed, and Eve escapes while continuing to look for Ella.",
+   [
+    "Eve",
+    "Lena",
+    "Ella",
+    "Chancellor",
+    "escape"
+   ]
+  ],
+  [
+   5096,
+   "John's Intervention",
+   "John finds Eve in the village on the Director's orders. Instead of ending her search, he gives her a limited time to finish what she came to do.",
+   [
+    "John",
+    "Eve",
+    "Director",
+    "village",
+    "Ella"
+   ]
+  ],
+  [
+   5104,
+   "Fighting Through the Village",
+   "Eve continues toward Ella as the Chancellor's forces try to stop her. John intervenes in the fighting while Eve looks for the girl.",
    [
     "Eve",
     "John",
-    "Director",
+    "Ella",
     "Chancellor",
-    "Lena"
+    "village"
+   ]
+  ],
+  [
+   5112,
+   "The Chancellor's Escape",
+   "The Chancellor tries to leave with Ella. Eve reaches him before he can get away and kills him.",
+   [
+    "Eve",
+    "Ella",
+    "Chancellor",
+    "escape",
+    "car"
    ]
   ],
   [
    5120,
-   "The aftermath",
-   "Eve survives the confrontation with the Chancellor and protects Ella. Her actions bring new consequences as a contract is placed on her life.",
+   "A New Contract",
+   "Eve gets Ella clear of the cult. Later a new bounty is posted on Eve, leaving her with another threat to face.",
    [
     "Eve",
     "Ella",
-    "Chancellor",
-    "Bounty",
-    "Survival"
+    "bounty",
+    "Continental",
+    "cult"
    ]
   ]
  ],
@@ -355,876 +1048,964 @@
   {
    "id": "john",
    "name": "John Wick",
-   "role": "Former assassin",
+   "role": "Helen's husband",
+   "from": 1002,
+   "dead": null,
+   "main": true,
    "facts": [
     [
-     1020,
-     "Was married to Helen and is grieving her death."
+     1006,
+     "Helen dies and John attends her funeral."
     ],
     [
-     1040,
-     "Previously worked as a feared assassin for Viggo."
+     1018,
+     "Intruders kill Daisy and steal his car."
     ],
     [
-     1097,
-     "Ends his conflict with the Tarasovs."
+     1030,
+     "Viggo reveals John's past work for him."
     ],
     [
-     2025,
-     "Owes Santino a debt represented by a marker."
+     1078,
+     "John kills Iosef."
     ],
     [
-     2118,
-     "Loses his Continental protections after killing Santino."
+     2054,
+     "He completes the assignment against Gianna."
     ],
     [
-     3128,
-     "Survives the fall from the Continental."
+     2116,
+     "He kills Santino on Continental grounds."
     ],
     [
-     4165,
-     "Wins his freedom; his apparent death remains uncertain."
+     3072,
+     "The Elder orders him to kill Winston."
     ],
     [
-     5100,
-     "Appears during an earlier period of his life and encounters Eve."
+     3112,
+     "Winston shoots him on the roof of the Continental."
+    ],
+    [
+     3120,
+     "He survives and reaches the Bowery King."
+    ],
+    [
+     4064,
+     "Winston tells him a formal duel can release him from the Table."
+    ],
+    [
+     4152,
+     "He saves his last shot for the Marquis."
+    ],
+    [
+     4160,
+     "Winston and the Bowery King visit a grave bearing his name."
+    ],
+    [
+     5096,
+     "He gives Eve time to rescue Ella after finding her in the village."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "helen",
    "name": "Helen Wick",
-   "role": "John's late wife",
+   "role": "John's wife",
+   "from": 1002,
+   "dead": 1006,
+   "main": false,
    "facts": [
     [
-     1020,
-     "Arranged for John to receive Daisy after her death."
+     1006,
+     "John mourns her after her death."
     ],
     [
-     1020,
-     "Died after an illness."
-    ],
-    [
-     1020,
-     "Was married to John."
+     1012,
+     "She arranged for John to receive Daisy."
     ]
    ],
-   "main": false,
-   "dead": 1020,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "daisy",
    "name": "Daisy",
-   "role": "John's puppy",
+   "role": "Puppy",
+   "from": 1012,
+   "dead": 1018,
+   "main": false,
    "facts": [
     [
-     1020,
-     "Is a gift arranged by Helen."
+     1012,
+     "Helen's letter accompanies the puppy."
     ],
     [
-     1020,
-     "Is killed during the attack on John's home."
-    ],
-    [
-     1020,
-     "Provides John with companionship after Helen's death."
+     1018,
+     "She is killed during the break-in."
     ]
    ],
-   "main": false,
-   "dead": 1020,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "iosef",
    "name": "Iosef Tarasov",
-   "role": "Criminal associate",
+   "role": "Man after the Mustang",
+   "from": 1012,
+   "dead": 1078,
+   "main": false,
    "facts": [
     [
-     1020,
-     "Covets John's car and participates in the attack on his home."
+     1012,
+     "He wants to buy John's car."
     ],
     [
-     1040,
-     "Is Viggo's son."
+     1024,
+     "Viggo learns what he did to John."
     ],
     [
-     1085,
-     "Is killed by John during his pursuit."
+     1078,
+     "John kills him at the safe house."
     ]
    ],
-   "main": true,
-   "dead": 1085,
-   "from": 1020
+   "rename": []
   },
   {
    "id": "viggo",
    "name": "Viggo Tarasov",
-   "role": "Crime boss",
+   "role": "Iosef's father",
+   "from": 1024,
+   "dead": 1090,
+   "main": true,
    "facts": [
     [
-     1040,
-     "Is Iosef's father and John's former employer."
+     1030,
+     "He tells his son about John's reputation."
     ],
     [
-     1040,
-     "Knows John's reputation and fears his retaliation."
+     1072,
+     "He tells John where to find Iosef."
     ],
     [
-     1085,
-     "Retaliates against Marcus for helping John."
-    ],
-    [
-     1097,
-     "Is killed in his final confrontation with John."
+     1090,
+     "He is mortally wounded fighting John."
     ]
    ],
-   "main": true,
-   "dead": 1097,
-   "from": 1040
+   "rename": []
   },
   {
    "id": "aurelio",
    "name": "Aurelio",
-   "role": "Mechanic",
+   "role": "Garage owner",
+   "from": 1024,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     1040,
-     "Operates a garage that handles stolen vehicles."
-    ],
-    [
-     1040,
-     "Recognizes John's car and knows Iosef has stolen it."
-    ],
-    [
-     2025,
-     "Helps John with his damaged vehicle."
+     1024,
+     "He recognizes John's Mustang and refuses to help Iosef."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 1040
+   "rename": []
   },
   {
    "id": "winston",
-   "name": "Winston Scott",
+   "name": "Winston",
    "role": "Continental manager",
+   "from": 1042,
+   "dead": null,
+   "main": true,
    "facts": [
     [
-     1065,
-     "Enforces the hotel's sanctuary rules."
+     1042,
+     "He speaks with John at the hotel."
     ],
     [
-     1065,
-     "Manages the New York Continental."
+     1084,
+     "He enforces the hotel's rule against Perkins."
     ],
     [
-     2118,
-     "Gives John a brief reprieve before excommunication."
+     2122,
+     "He gives John a head start before the penalty takes effect."
     ],
     [
-     3128,
-     "Negotiates with the High Table and shoots John."
+     3112,
+     "He shoots John while negotiating with the Adjudicator."
     ],
     [
-     4035,
-     "Loses his hotel and Charon."
+     4016,
+     "He loses the Continental and witnesses Charon's death."
     ],
     [
-     4165,
-     "Regains his standing after John's duel."
+     4152,
+     "The duel restores his position and grants him the right to rebuild."
     ],
     [
-     5050,
-     "Previously helped Eve investigate the Cult."
+     5016,
+     "He brings Eve to the Director after the attack on her family."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "charon",
    "name": "Charon",
    "role": "Continental concierge",
+   "from": 1042,
+   "dead": 4016,
+   "main": false,
    "facts": [
     [
-     1065,
-     "Works for Winston at the New York Continental."
+     1042,
+     "He receives John at the Continental."
     ],
     [
-     2118,
-     "Remains at the hotel after John's excommunication."
+     3096,
+     "He helps John defend the Continental."
     ],
     [
-     3110,
-     "Helps John defend the hotel."
-    ],
-    [
-     4035,
-     "Is killed by the Marquis as punishment directed at Winston."
+     4016,
+     "The Marquis kills him after revoking the New York Continental's place under the Table."
     ]
    ],
-   "main": true,
-   "dead": 4035,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "marcus",
    "name": "Marcus",
-   "role": "Assassin",
+   "role": "John's acquaintance",
+   "from": 1006,
+   "dead": 1084,
+   "main": false,
    "facts": [
     [
-     1065,
-     "Accepts Viggo's contract but protects John instead."
+     1006,
+     "He talks to John at Helen's funeral."
     ],
     [
-     1065,
-     "Is an old acquaintance of John."
+     1072,
+     "He helps John get away from Viggo."
     ],
     [
-     1085,
-     "Is killed after Viggo discovers his disobedience."
+     1084,
+     "Viggo kills him for helping John."
     ]
    ],
-   "main": false,
-   "dead": 1085,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "perkins",
    "name": "Ms. Perkins",
-   "role": "Assassin",
+   "role": "Continental guest",
+   "from": 1060,
+   "dead": 1084,
+   "main": false,
    "facts": [
     [
-     1065,
-     "Accepts a contract against John."
+     1060,
+     "She attacks John at the hotel."
     ],
     [
-     1065,
-     "Violates the hotel's sanctuary rules."
-    ],
-    [
-     1097,
-     "Is executed on Winston's orders."
+     1084,
+     "She is killed for breaking the hotel's rules."
     ]
    ],
-   "main": false,
-   "dead": 1097,
-   "from": 1065
+   "rename": []
   },
   {
    "id": "santino",
    "name": "Santino D'Antonio",
-   "role": "Criminal patron",
+   "role": "Holder of John's marker",
+   "from": 2016,
+   "dead": 2116,
+   "main": true,
    "facts": [
     [
-     2025,
-     "Demands repayment of John's marker."
+     2016,
+     "He demands that John honor the marker."
     ],
     [
-     2050,
-     "Commissions John to kill his sister Gianna."
+     2040,
+     "He assigns John to kill Gianna."
     ],
     [
-     2075,
-     "Places a contract on John."
-    ],
-    [
-     2100,
-     "Seeks a seat at the High Table."
-    ],
-    [
-     2118,
-     "Is killed by John inside the Continental."
+     2116,
+     "John kills him at the Continental."
     ]
    ],
-   "main": true,
-   "dead": 2118,
-   "from": 2025
+   "rename": []
   },
   {
    "id": "gianna",
    "name": "Gianna D'Antonio",
-   "role": "Criminal leader",
+   "role": "Santino's sister",
+   "from": 2040,
+   "dead": 2054,
+   "main": false,
    "facts": [
     [
-     2050,
-     "Dies during John's assignment in Rome."
+     2040,
+     "Santino says she inherited a High Table seat."
     ],
     [
-     2050,
-     "Holds a position sought by Santino."
-    ],
-    [
-     2050,
-     "Is Santino's sister."
+     2054,
+     "John shoots her after she cuts her wrists."
     ]
    ],
-   "main": false,
-   "dead": 2050,
-   "from": 2050
+   "rename": []
   },
   {
    "id": "cassian",
    "name": "Cassian",
    "role": "Gianna's bodyguard",
+   "from": 2047,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2050,
-     "Protects Gianna in Rome."
+     2069,
+     "He vows to avenge Gianna."
     ],
     [
-     2050,
-     "Seeks revenge against John after her death."
-    ],
-    [
-     2075,
-     "Is seriously wounded by John during their confrontation."
+     2085,
+     "John leaves him wounded after their subway fight."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 2050
+   "rename": []
   },
   {
    "id": "ares",
    "name": "Ares",
-   "role": "Santino's bodyguard",
+   "role": "Santino's enforcer",
+   "from": 2062,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2050,
-     "Works for Santino."
+     2062,
+     "She is among those who turn on John after the assignment."
     ],
     [
-     2075,
-     "Participates in the effort to kill John."
-    ],
-    [
-     2100,
-     "Is fatally wounded during John's pursuit of Santino."
+     2108,
+     "John leaves her wounded after their fight in the museum."
     ]
    ],
-   "main": false,
-   "dead": 2100,
-   "from": 2050
+   "rename": []
   },
   {
    "id": "bowery",
-   "name": "Bowery King",
-   "role": "Underground network leader",
+   "name": "The Bowery King",
+   "role": "New York underworld leader",
+   "from": 2092,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     2075,
-     "Controls a network of informants in New York."
+     2092,
+     "He gives John limited help against Santino."
     ],
     [
-     2075,
-     "Provides John with assistance against Santino."
-    ],
-    [
-     3080,
-     "Is punished by the High Table for helping John."
-    ],
-    [
-     3128,
-     "Takes in John after his fall."
-    ],
-    [
-     4165,
-     "Visits John's grave with Winston."
+     3120,
+     "He offers John an alliance against the High Table."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 2075
+   "rename": []
   },
   {
    "id": "director",
    "name": "The Director",
-   "role": "Ruska Roma leader",
+   "role": "Theatre director",
+   "from": 3024,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     3030,
-     "Knows John from his earlier life."
+     3024,
+     "She arranges John's passage out of New York."
     ],
     [
-     3030,
-     "Leads the Ruska Roma's New York operation."
+     3064,
+     "The High Table punishes her for helping him."
     ],
     [
-     3080,
-     "Is punished for assisting him."
-    ],
-    [
-     5025,
-     "Trains Eve within the same organization."
-    ],
-    [
-     5050,
-     "Forbids Eve from pursuing the Cult."
+     5024,
+     "She oversees Eve's training with the Ruska Roma."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 3030
+   "rename": []
   },
   {
    "id": "sofia",
    "name": "Sofia Al-Azwar",
    "role": "Casablanca Continental manager",
+   "from": 3040,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     3055,
-     "Helps John reach Berrada and subsequently leaves him in the desert."
+     3040,
+     "John asks her to honor a marker."
     ],
     [
-     3055,
-     "Manages the Continental in Casablanca."
+     3048,
+     "She escorts John to Berrada."
     ],
     [
-     3055,
-     "Owes John a marker for earlier assistance."
+     3056,
+     "She takes John as far as the desert."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 3055
+   "rename": []
   },
   {
    "id": "berrada",
    "name": "Berrada",
-   "role": "Criminal administrator",
+   "role": "Sofia's contact",
+   "from": 3048,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     3055,
-     "Has a prior connection with Sofia."
+     3048,
+     "He tells John how to seek the Elder."
     ],
     [
-     3055,
-     "Knows how John may seek the Elder."
-    ],
-    [
-     3055,
-     "Provokes a violent confrontation with Sofia and John."
+     3048,
+     "He shoots one of Sofia's dogs."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 3055
+   "rename": []
   },
   {
    "id": "elder",
    "name": "The Elder",
    "role": "High Table authority",
+   "from": 3072,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     3080,
-     "Can grant John a path back to the High Table's service."
-    ],
-    [
-     3080,
-     "Demands that John demonstrate renewed loyalty."
-    ],
-    [
-     3080,
-     "Orders John to kill Winston."
+     3072,
+     "He offers John a chance to live if he obeys and kills Winston."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 3080
+   "rename": []
   },
   {
    "id": "adjudicator",
    "name": "The Adjudicator",
    "role": "High Table representative",
+   "from": 3032,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     3080,
-     "Investigates those who assisted John."
+     3032,
+     "The Adjudicator holds Winston and the Bowery King to account."
     ],
     [
-     3080,
-     "Penalizes the Bowery King and the Director."
+     3088,
+     "The Adjudicator strips the hotel of protection."
     ],
     [
-     3110,
-     "Removes the Continental's protected status."
-    ],
-    [
-     3128,
-     "Negotiates with Winston following the siege."
+     3120,
+     "The Adjudicator learns John's body is missing."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 3080
+   "rename": []
   },
   {
    "id": "zero",
    "name": "Zero",
    "role": "Assassin",
+   "from": 3064,
+   "dead": 3112,
+   "main": false,
    "facts": [
     [
+     3064,
+     "The Adjudicator recruits him."
+    ],
+    [
      3080,
-     "Works with the Adjudicator."
+     "He pursues John to the Continental."
     ],
     [
-     3110,
-     "Fights John during the hotel siege."
-    ],
-    [
-     3110,
-     "Is killed in their confrontation."
+     3112,
+     "He dies after fighting John."
     ]
    ],
-   "main": false,
-   "dead": 3110,
-   "from": 3080
+   "rename": []
   },
   {
    "id": "marquis",
-   "name": "Marquis de Gramont",
-   "role": "High Table representative",
+   "name": "Marquis Vincent de Gramont",
+   "role": "High Table emissary",
+   "from": 4016,
+   "dead": 4152,
+   "main": false,
    "facts": [
     [
-     4035,
-     "Kills Charon and punishes Winston."
+     4016,
+     "He punishes Winston and kills Charon."
     ],
     [
-     4035,
-     "Receives broad authority from the High Table."
+     4104,
+     "He nominates Caine to fight for him."
     ],
     [
-     4115,
-     "Accepts John's challenge and designates Caine as his fighter."
-    ],
-    [
-     4165,
-     "Is killed by John at the conclusion of the duel."
+     4152,
+     "John kills him during the duel."
     ]
    ],
-   "main": true,
-   "dead": 4165,
-   "from": 4035
+   "rename": []
   },
   {
    "id": "caine",
    "name": "Caine",
    "role": "Retired assassin",
+   "from": 4024,
+   "dead": null,
+   "main": true,
    "facts": [
     [
-     4035,
-     "Is an old friend of John who is compelled to pursue him."
+     4024,
+     "The Marquis coerces him into accepting an assignment."
     ],
     [
-     4035,
-     "Is pressured through threats to his daughter."
+     4048,
+     "He kills Koji at the Osaka Continental."
     ],
     [
-     4035,
-     "Kills Koji during the Osaka confrontation."
-    ],
-    [
-     4165,
-     "Survives the duel and obtains freedom for himself and his daughter."
+     4144,
+     "He faces John at the duel."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 4035
+   "rename": []
   },
   {
    "id": "koji",
    "name": "Shimazu Koji",
    "role": "Osaka Continental manager",
+   "from": 4032,
+   "dead": 4048,
+   "main": false,
    "facts": [
     [
-     4035,
-     "Attempts to protect John against High Table forces."
+     4032,
+     "He shelters John at the hotel."
     ],
     [
-     4035,
-     "Is killed by Caine."
-    ],
-    [
-     4035,
-     "Manages the Osaka Continental and is John's friend."
+     4048,
+     "Caine kills him after their confrontation."
     ]
    ],
-   "main": false,
-   "dead": 4035,
-   "from": 4035
+   "rename": []
   },
   {
    "id": "akira",
    "name": "Shimazu Akira",
    "role": "Osaka Continental concierge",
+   "from": 4032,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4035,
-     "Helps defend the Osaka Continental."
+     4032,
+     "She warns Koji about sheltering John."
     ],
     [
-     4035,
-     "Is Koji's daughter and works at his hotel."
+     4048,
+     "She escapes after Koji confronts Caine."
     ],
     [
-     4035,
-     "Survives the confrontation in which her father dies."
+     4168,
+     "She approaches Caine after the duel."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 4035
+   "rename": []
   },
   {
    "id": "tracker",
    "name": "Mr. Nobody",
    "role": "Bounty hunter",
+   "from": 4032,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4035,
-     "Pursues John while accompanied by a dog."
+     4056,
+     "He negotiates over the bounty on John."
     ],
     [
-     4115,
-     "Negotiates over the value of John's contract."
-    ],
-    [
-     4150,
-     "Helps John after John saves his dog."
+     4128,
+     "John saves his dog during the hunt."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 4035
+   "rename": []
   },
   {
    "id": "katia",
    "name": "Katia",
-   "role": "Ruska Roma member",
+   "role": "Ruska Roma leader",
+   "from": 4072,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4075,
-     "Accepts John back into the Ruska Roma."
+     4072,
+     "She tells John he must kill Killa to earn the family's backing."
     ],
     [
-     4075,
-     "Is a leader of John's former family in Berlin."
-    ],
-    [
-     4075,
-     "Requires John to settle a score with Killa."
+     4096,
+     "The family restores him to its ranks once Killa is dead."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 4075
+   "rename": []
   },
   {
    "id": "killa",
    "name": "Killa Harkan",
-   "role": "German crime boss",
+   "role": "Berlin underworld figure",
+   "from": 4080,
+   "dead": 4088,
+   "main": false,
    "facts": [
     [
-     4075,
-     "Controls a criminal operation in Berlin."
+     4080,
+     "He meets John, Caine and the tracker at his club."
     ],
     [
-     4075,
-     "Has killed a member of the Ruska Roma."
-    ],
-    [
-     4075,
-     "Is killed by John during his effort to rejoin the organization."
+     4088,
+     "John kills him after the meeting turns violent."
     ]
    ],
-   "main": false,
-   "dead": 4075,
-   "from": 4075
+   "rename": []
   },
   {
    "id": "harbinger",
    "name": "The Harbinger",
    "role": "High Table official",
+   "from": 4016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     4115,
-     "Defines the conditions under which the participants will fight."
+     4104,
+     "He oversees the agreement on the duel's terms."
     ],
     [
-     4115,
-     "Oversees the formal negotiations for the duel."
-    ],
-    [
-     4165,
-     "Recognizes the duel's outcome and John's release."
+     4152,
+     "He confirms the duel's outcome."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 4115
+   "rename": []
   },
   {
    "id": "eve",
    "name": "Eve Macarro",
-   "role": "Ruska Roma assassin",
+   "role": "Javier's daughter",
+   "from": 5008,
+   "dead": null,
+   "main": true,
    "facts": [
     [
-     5025,
-     "Is trained in the Ruska Roma."
+     5008,
+     "She escapes after an attack on her family."
     ],
     [
-     5025,
-     "Loses her father as a child."
+     5024,
+     "She trains under the Director."
     ],
     [
-     5050,
-     "Investigates the people responsible for her father's death."
+     5080,
+     "She learns that Lena is her sister."
     ],
     [
-     5075,
-     "Becomes involved with Daniel Pine and Ella."
-    ],
-    [
-     5100,
-     "Encounters John while defying the Director."
-    ],
-    [
-     5120,
-     "Survives her confrontation with the Chancellor and faces a bounty."
+     5112,
+     "She kills the Chancellor and gets to Ella."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 5025
+   "rename": []
   },
   {
    "id": "javier",
    "name": "Javier Macarro",
    "role": "Eve's father",
+   "from": 5008,
+   "dead": 5008,
+   "main": false,
    "facts": [
     [
-     5025,
-     "Attempts to escape the Cult with Eve."
-    ],
-    [
-     5025,
-     "Is Eve's father."
-    ],
-    [
-     5025,
-     "Is killed during their flight."
+     5008,
+     "He dies helping Eve escape the people attacking their home."
     ]
    ],
-   "main": false,
-   "dead": 5025,
-   "from": 5025
+   "rename": []
   },
   {
    "id": "daniel",
    "name": "Daniel Pine",
-   "role": "Cult fugitive",
+   "role": "Man at the Continental",
+   "from": 5048,
+   "dead": 5056,
+   "main": false,
    "facts": [
     [
-     5050,
-     "Is sought by Eve as a lead to the Cult."
+     5048,
+     "He is protecting Ella at the Prague Continental."
     ],
     [
-     5075,
-     "Attempts to protect his daughter from the Cult."
-    ],
-    [
-     5075,
-     "Is Ella's father."
+     5056,
+     "He is shot after leaving the hotel."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 5050
+   "rename": []
   },
   {
    "id": "ella",
    "name": "Ella",
-   "role": "Daniel's daughter",
+   "role": "Child with Daniel",
+   "from": 5048,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     5075,
-     "Is Daniel Pine's daughter."
+     5048,
+     "She is with Daniel at the Prague Continental."
     ],
     [
-     5075,
-     "Is endangered by the Cult."
+     5056,
+     "The attackers take her away."
     ],
     [
      5120,
-     "Survives with Eve's assistance."
+     "Eve gets her to safety."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 5075
+   "rename": []
   },
   {
    "id": "chancellor",
    "name": "The Chancellor",
    "role": "Cult leader",
+   "from": 5072,
+   "dead": 5112,
+   "main": false,
    "facts": [
     [
-     5075,
-     "Leads the community Eve investigates."
+     5072,
+     "He tells Eve that Daniel is his son and Ella his granddaughter."
     ],
     [
-     5100,
-     "Is connected to the events involving Eve's family."
+     5080,
+     "He identifies Lena as Eve's sister."
     ],
     [
-     5120,
-     "Is killed in the final confrontation."
+     5112,
+     "Eve kills him while he is trying to leave with Ella."
     ]
    ],
-   "main": true,
-   "dead": 5120,
-   "from": 5075
+   "rename": []
   },
   {
    "id": "lena",
    "name": "Lena",
-   "role": "Cult member",
+   "role": "Cult operative",
+   "from": 5056,
+   "dead": 5088,
+   "main": false,
    "facts": [
     [
-     5100,
-     "Confronts Eve during her search for answers."
+     5056,
+     "She takes Ella after the attack on Daniel."
     ],
     [
-     5100,
-     "Is associated with the Cult."
+     5080,
+     "Eve learns that Lena is her sister."
     ],
     [
-     5100,
-     "Is revealed to have a familial connection to Eve."
+     5088,
+     "She is killed when the cult turns on them."
     ]
    ],
-   "main": false,
-   "dead": null,
-   "from": 5100
+   "rename": []
   }
  ],
  "links": [
   [
    "john",
    "helen",
-   1020
+   1002
+  ],
+  [
+   "john",
+   "marcus",
+   1006
   ],
   [
    "john",
    "daisy",
-   1020
+   1012
+  ],
+  [
+   "viggo",
+   "iosef",
+   1024
+  ],
+  [
+   "john",
+   "aurelio",
+   1024
+  ],
+  [
+   "john",
+   "winston",
+   1042
+  ],
+  [
+   "john",
+   "charon",
+   1042
+  ],
+  [
+   "john",
+   "perkins",
+   1060
+  ],
+  [
+   "john",
+   "santino",
+   2016
+  ],
+  [
+   "santino",
+   "gianna",
+   2040
+  ],
+  [
+   "cassian",
+   "gianna",
+   2047
+  ],
+  [
+   "santino",
+   "ares",
+   2062
+  ],
+  [
+   "john",
+   "bowery",
+   2092
+  ],
+  [
+   "john",
+   "director",
+   3024
+  ],
+  [
+   "adjudicator",
+   "winston",
+   3032
+  ],
+  [
+   "adjudicator",
+   "bowery",
+   3032
+  ],
+  [
+   "john",
+   "sofia",
+   3040
+  ],
+  [
+   "sofia",
+   "berrada",
+   3048
+  ],
+  [
+   "adjudicator",
+   "zero",
+   3064
+  ],
+  [
+   "john",
+   "elder",
+   3072
+  ],
+  [
+   "john",
+   "zero",
+   3080
+  ],
+  [
+   "marquis",
+   "winston",
+   4016
+  ],
+  [
+   "marquis",
+   "caine",
+   4024
+  ],
+  [
+   "john",
+   "koji",
+   4032
+  ],
+  [
+   "caine",
+   "koji",
+   4048
+  ],
+  [
+   "john",
+   "tracker",
+   4056
+  ],
+  [
+   "john",
+   "katia",
+   4072
+  ],
+  [
+   "john",
+   "killa",
+   4080
+  ],
+  [
+   "marquis",
+   "harbinger",
+   4104
+  ],
+  [
+   "akira",
+   "caine",
+   4168
+  ],
+  [
+   "eve",
+   "winston",
+   5016
+  ],
+  [
+   "eve",
+   "director",
+   5016
+  ],
+  [
+   "eve",
+   "lena",
+   5080
+  ],
+  [
+   "eve",
+   "john",
+   5096
+  ],
+  [
+   "eve",
+   "ella",
+   5120
   ],
   [
    "helen",
@@ -1242,29 +2023,9 @@
    1040
   ],
   [
-   "viggo",
-   "iosef",
-   1040
-  ],
-  [
-   "aurelio",
-   "john",
-   1040
-  ],
-  [
    "aurelio",
    "iosef",
    1040
-  ],
-  [
-   "john",
-   "winston",
-   1065
-  ],
-  [
-   "john",
-   "charon",
-   1065
   ],
   [
    "winston",
@@ -1272,18 +2033,8 @@
    1065
   ],
   [
-   "john",
-   "marcus",
-   1065
-  ],
-  [
    "marcus",
    "viggo",
-   1065
-  ],
-  [
-   "john",
-   "perkins",
    1065
   ],
   [
@@ -1293,22 +2044,7 @@
   ],
   [
    "john",
-   "santino",
-   2025
-  ],
-  [
-   "santino",
    "gianna",
-   2050
-  ],
-  [
-   "john",
-   "gianna",
-   2050
-  ],
-  [
-   "gianna",
-   "cassian",
    2050
   ],
   [
@@ -1317,18 +2053,8 @@
    2050
   ],
   [
-   "santino",
-   "ares",
-   2050
-  ],
-  [
    "john",
    "ares",
-   2075
-  ],
-  [
-   "john",
-   "bowery",
    2075
   ],
   [
@@ -1338,63 +2064,18 @@
   ],
   [
    "john",
-   "director",
-   3030
-  ],
-  [
-   "john",
-   "sofia",
-   3055
-  ],
-  [
-   "sofia",
    "berrada",
    3055
-  ],
-  [
-   "john",
-   "berrada",
-   3055
-  ],
-  [
-   "john",
-   "elder",
-   3080
-  ],
-  [
-   "adjudicator",
-   "bowery",
-   3080
   ],
   [
    "adjudicator",
    "director",
    3080
-  ],
-  [
-   "adjudicator",
-   "winston",
-   3080
-  ],
-  [
-   "zero",
-   "adjudicator",
-   3080
-  ],
-  [
-   "zero",
-   "john",
-   3110
   ],
   [
    "charon",
    "adjudicator",
    3110
-  ],
-  [
-   "marquis",
-   "winston",
-   4035
   ],
   [
    "marquis",
@@ -1407,22 +2088,7 @@
    4035
   ],
   [
-   "marquis",
-   "caine",
-   4035
-  ],
-  [
    "john",
-   "caine",
-   4035
-  ],
-  [
-   "john",
-   "koji",
-   4035
-  ],
-  [
-   "koji",
    "caine",
    4035
   ],
@@ -1432,38 +2098,13 @@
    4035
   ],
   [
-   "akira",
-   "caine",
-   4035
-  ],
-  [
-   "john",
-   "tracker",
-   4035
-  ],
-  [
-   "john",
-   "katia",
-   4075
-  ],
-  [
    "katia",
    "killa",
-   4075
-  ],
-  [
-   "john",
-   "killa",
-   4075
+   4080
   ],
   [
    "harbinger",
    "john",
-   4115
-  ],
-  [
-   "harbinger",
-   "marquis",
    4115
   ],
   [
@@ -1482,37 +2123,17 @@
    4165
   ],
   [
-   "john",
-   "eve",
-   5025
-  ],
-  [
    "eve",
    "javier",
    5025
   ],
   [
    "eve",
-   "director",
-   5025
-  ],
-  [
-   "eve",
-   "winston",
-   5050
-  ],
-  [
-   "eve",
    "daniel",
    5050
   ],
   [
    "daniel",
-   "ella",
-   5075
-  ],
-  [
-   "eve",
    "ella",
    5075
   ],
@@ -1520,11 +2141,6 @@
    "eve",
    "chancellor",
    5075
-  ],
-  [
-   "eve",
-   "lena",
-   5100
   ],
   [
    "chancellor",
@@ -1536,30 +2152,68 @@
   [
    "john",
    "helen",
-   1020,
-   1020
+   1002,
+   1006
   ]
  ],
  "kids": [
   [
    "viggo",
    "iosef",
-   1040
+   1024
   ],
   [
    "koji",
    "akira",
-   4035
+   4032
   ],
   [
    "javier",
    "eve",
-   5025
+   5008
+  ],
+  [
+   "chancellor",
+   "daniel",
+   5072
   ],
   [
    "daniel",
    "ella",
-   5075
+   5072
+  ],
+  [
+   "javier",
+   "lena",
+   5080
   ]
- ]
+ ],
+ "notes": {
+  "status": "all films included; timing review pending",
+  "coverage": {
+   "included_parts": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pending_parts": []
+  },
+  "integration": "Supersedes the partial package 13 file for this series. All character IDs specified in the request are included.",
+  "numbering": "Release order as specified for this board. Positions are film × 1000 plus completed elapsed minute. Earlier events shown in later films are indexed where the audience sees them.",
+  "timing": "Sampled dialogue anchors from the first two films are recorded below. The added films use provisional minute estimates based on scene order and should receive timestamped playback review before spoiler-safe production use.",
+  "timing_review": "John Wick dialogue anchors include the Mustang around 00:11, the garage dispute around 00:22, the Continental arrival around 00:38 and the closing conversation around 01:34. Chapter 2 anchors include the assignment around 00:33, the exchange with Gianna around 00:49, and the final accounts scene around 01:53.",
+  "sources": [
+   "https://www.subzin.com/movie/john-wick-2014",
+   "https://shop.lionsgate.com/products/john-wick-chapter-2-dvd",
+   "https://clip.cafe/john-wick-chapter-2-2017/i-want-you-to-kill-my-sisterwhythere-are-12-seats-at-the-high-tablecamorra-mafia-and-ndranghetathe/t/30",
+   "https://clip.cafe/john-wick-chapter-2-2017/what-brought-you-back-john/",
+   "https://clip.cafe/john-wick-chapter-2-2017/accounts-payable-s1/",
+   "https://app.powster.com/lionsgateus/john-wick-chapter-3/us/synopsis/",
+   "https://www.lionsgateawards.com/assets/files/JW4_Production_Notes.pdf",
+   "https://www.youtube.com/watch?v=zTYgpv-zOQA"
+  ],
+  "continuity": "Ballerina has board part 5. Its story occurs earlier than Chapter 4. John’s grave is recorded as shown without assigning a definitive death where the film leaves room for uncertainty."
+ }
 }
