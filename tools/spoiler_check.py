@@ -8,6 +8,7 @@ List format, one file per title:
       "event": "Vader tells Luke he is his father", "keywords": ["father"], "source": "https://..."}]}
 `pos` uses the board's own positions (film*1000+minute, book*1000+chapter, S*100+E, mission number).
 
+"deaths": [[char_id, pos]] (victims only) is checked too; with --fix a missing death is added.
 Checks, per item:
 - death: the card of each `who` must not be marked dead before `pos` (and should be dead at about `pos`)
 - every kind: facts of the `who` cards that contain one of the `keywords` must not appear before `pos`
@@ -63,6 +64,15 @@ def check(lst, fix, maxgap=20):
                     if set(row[:2]) == pair and row[2] < pos and k != 'links':
                         early.append(mark(row[2], pos) + f'{k[:-1]} {row[0]}–{row[1]} at {row[2]}, revealed at {pos}: {it["event"]}')
                         if ok(row[2], pos): row[2] = pos; changed += 1
+    for w, pos in lst.get('deaths', []):     # victims only: a plain list, so it can be checked both ways
+        if w not in chars: unknown.append(w); continue
+        dead = chars[w].get('dead')
+        if isinstance(dead, bool) or dead is None:
+            late.append(f'{w}: not marked dead (dies at {pos})')
+            if fix: chars[w]['dead'] = max(pos, chars[w].get('from') or pos); changed += 1
+        elif dead < pos:
+            early.append(mark(dead, pos) + f'{w}: dead at {dead}, dies at {pos}')
+            if ok(dead, pos): chars[w]['dead'] = pos; changed += 1
     print(f'== {lst["id"]}: {len(lst["items"])} items, {len(early)} too early, {len(late)} late/missing')
     for e in early: print('  EARLY', e)
     for e in late: print('  late ', e)
