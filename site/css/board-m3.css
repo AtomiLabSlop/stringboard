@@ -258,6 +258,7 @@ sl-switch[checked]::part(thumb){transform:none}
 .board{--str-dim:#c9c1bf;--pin-dim:#a9a19f}
 .board.bg-leather{--str-dim:#6e6765;--pin-dim:#857d7b}
 .strings.focus path.str{stroke:var(--str-dim);transition:stroke .12s}
+.strings.focus path.str:not(.lit){opacity:var(--str-op,1)}
 .pins.focus circle{fill:var(--pin-dim)}
 
 /* 2. dead characters step back */

@@ -187,3 +187,7 @@ sl-radio-button::part(button){border:0;box-shadow:inset 0 0 0 1px var(--md-outli
 .req form{display:grid;gap:12px;padding:24px;border-radius:16px;background:var(--md-surface-container-low,#fbf2f0)}
 .req .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .reqrow{display:flex;align-items:center;gap:8px}.reqrow .status{flex:1;margin:0;font-size:14px;color:var(--md-on-surface-variant)}
+
+/* screen-size hint under the tagline */
+.hint{margin:-8px 0 0;max-width:600px;font-size:14px;line-height:20px;color:var(--md-on-surface-variant);text-align:center;text-wrap:balance}
+.hint sl-icon{font-size:18px;vertical-align:-4px;margin-right:6px}

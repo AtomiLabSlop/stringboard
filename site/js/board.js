@@ -376,6 +376,9 @@ function renderStrings() {
   const pc = COL[s.pinColor]; let pout = '';
   pins.forEach(id => { const [x, y] = pinOf(id); pout += `<circle data-id="${id}" cx="${x}" cy="${y}" r="6" fill="${pc}"/>`; });   // flat pin
   strSvg.innerHTML = out; pinSvg.innerHTML = pout;
+  // a crowded board gets quieter resting strings, so the web doesn't drown the cards (the lit ones stay full)
+  const n = strSvg.querySelectorAll('path.str').length;
+  strSvg.style.setProperty('--str-op', n <= 40 ? 1 : Math.max(.4, Math.sqrt(40 / n)).toFixed(2));
   strSvg.classList.toggle('focus', !!s.strFocus); pinSvg.classList.toggle('focus', !!s.strFocus); lightStrings(litId);
   drawGroups();
 }
@@ -487,7 +490,7 @@ $('#nxGo').addEventListener('click', async () => {
 });
 /* ---------- scaling: board keeps a fixed virtual space so cards stay put relative to the map ---------- */
 /* zoom + pan (not part of the saved board) */
-let zoom = 1; const pan = { x: 0, y: 0 }; const ZMIN = 0.5, ZMAX = 3;
+let zoom = 1; const pan = { x: 0, y: 0 }; const ZMIN = 0.3, ZMAX = 3;   // 30 %: a board with 60+ cards still fits on one screen
 /* visible cards in board space: bounding box + centre point */
 function cardsBox() {
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity, sx = 0, sy = 0, n = 0;
@@ -541,7 +544,9 @@ $('#zFit').addEventListener('click', () => {
   const b = cardsBox(); if (!b) return;
   const r = board.getBoundingClientRect(), base = Math.min(r.width / VW, r.height / VH), M = 16;
   // the header and the tray float over the board: fit the cards into the space between them
-  const it = Math.max(0, $('.top').getBoundingClientRect().bottom - r.top), ib = Math.max(0, r.bottom - $('.tray').getBoundingClientRect().top), h = r.height - it - ib;
+  // the pinned caption floats over the top of the board too
+  const cap = $('#capBox'), capOn = cap && cap.offsetParent && +getComputedStyle(cap).opacity > .5;
+  const it = Math.max(0, (capOn ? cap : $('.top')).getBoundingClientRect().bottom - r.top, $('.top').getBoundingClientRect().bottom - r.top), ib = Math.max(0, r.bottom - $('.tray').getBoundingClientRect().top), h = r.height - it - ib;
   const s = Math.min((r.width - 2 * M) / (b.x1 - b.x0), (h - 2 * M) / (b.y1 - b.y0));
   zoom = Math.min(ZMAX, Math.max(ZMIN, s / base)); const s2 = base * zoom;
   pan.x = r.width / 2 - ((b.x0 + b.x1) / 2) * s2 - (r.width - VW * s2) / 2;
