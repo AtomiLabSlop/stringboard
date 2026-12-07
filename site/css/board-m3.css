@@ -422,3 +422,13 @@ sl-switch[checked]::part(thumb){transform:none}
   .nbthumb .mhead,.nbthumb .mtext,.nbthumb .mtabs{display:none!important}
   .nbthumb .mpage::before{margin:auto}
 }
+
+/* menus and panels always sit above the cards. Some browsers (Safari on iPad) could paint a hovered card over
+   an open panel even though the panel's z-index is higher; giving every overlay its own layer and a clearly
+   higher z-index keeps the order the same everywhere. Cards stay below 1000 (lifted cards go up to ~700). */
+.stage{z-index:2;isolation:isolate}
+.panel{z-index:1500;transform:translateZ(0);isolation:isolate}
+.notebook{z-index:1400;transform:translateZ(0)}
+.zoom{z-index:1300;transform:translateZ(0)}
+.top.card-surface{z-index:1600}
+.tray.card-surface{z-index:1601}   /* no own layer here: it would change how their see-through blur looks */

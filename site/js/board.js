@@ -78,7 +78,7 @@ function buildCards() {
       `<svg class="curl" viewBox="0 0 100 100" aria-hidden="true"><path d="M100 0 L0 0 L0 100Z" class="flap"/></svg>` +
       `<button class="corner" type="button" tabindex="-1" aria-label="Turn card over"></button><button class="cset" type="button" tabindex="-1" aria-label="Card settings"><sl-icon name="edit"></sl-icon></button>`;
     d.querySelector('.cset').addEventListener('click', e => { e.stopPropagation(); openCardPanel(c.id); });
-    d.addEventListener('pointerenter', () => hotCard(d));
+    d.addEventListener('pointerenter', e => hotCard(d, e));
     d.querySelector('img').addEventListener('error', e => { e.target.dataset.failed = e.target.getAttribute('src') || ''; e.target.parentNode.classList.remove('has'); });
     d.querySelector('img').addEventListener('load', e => { delete e.target.dataset.failed; });
     cardsEl.append(d); els[c.id] = d;
@@ -107,8 +107,9 @@ document.addEventListener('pointerdown', e => {
 }, true);
 let cornerTap = 0;
 /* the lifted corner leaves a hole the pointer falls through; keep the card "hot" while the pointer is anywhere inside its box */
-function hotCard(d) {
-  if (d.classList.contains('hot')) return; d.classList.add('hot'); lightStrings(d.dataset.id);
+function hotCard(d, e) {
+  if (d.classList.contains('hot')) return;
+  if (e && e.clientX != null) { const top = document.elementFromPoint(e.clientX, e.clientY); if (top && !d.contains(top) && top.closest('.panel,.notebook,.top,.tray,sl-drawer,sl-dialog')) return; } d.classList.add('hot'); lightStrings(d.dataset.id);
   const off = e => { const r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) { d.classList.remove('hot'); if (litId === d.dataset.id) lightStrings(null); document.removeEventListener('pointermove', off); } };
   document.addEventListener('pointermove', off);
 }          // view-only: which cards are turned over / opened up
