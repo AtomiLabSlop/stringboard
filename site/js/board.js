@@ -885,7 +885,7 @@ $('#importFile').addEventListener('change', e => {
   f.text().then(txt => {
     let d; try { d = JSON.parse(txt); } catch (err) { toast("That file isn't a Stringboard save."); return; }
     if (!d || d.app !== 'stringboard' || !d.state || typeof d.state.now !== 'number') { toast("That file isn't a Stringboard save."); return; }
-    if (d.game !== GAME) { toast('That save is for another game.'); return; }
+    if (d.game !== GAME) { toast('That save is for another title.'); return; }
     if (d.state.now > st.now) { pendingImport = d.state; $('#impWarn').show(); return; }
     applyImport(d.state);
   });
