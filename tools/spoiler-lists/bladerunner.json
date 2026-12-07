@@ -2,42 +2,96 @@
   "id": "bladerunner",
   "items": [
     {
-      "pos": 1024,
-      "kind": "identity",
+      "pos": 1007,
+      "kind": "twist",
       "who": [
-        "rachael",
-        "deckard",
-        "tyrell"
+        "leon",
+        "holden"
       ],
-      "event": "Deckard learns Rachael is a replicant with implanted memories (approx.)",
+      "event": "Leon shoots Holden during the Voight-Kampff test.",
       "keywords": [
-        "replicant",
-        "memories"
+        "Voight-Kampff"
       ],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner#Plot"
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, 00:07:17 dialogue immediately before the shooting. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
     },
     {
-      "pos": 1056,
+      "pos": 1015,
+      "kind": "reveal",
+      "who": [
+        "bryant",
+        "deckard",
+        "roy"
+      ],
+      "event": "Bryant explains that the escaped Nexus-6 replicants have a four-year lifespan.",
+      "keywords": [
+        "lifespan"
+      ],
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, 00:15:17–00:15:21 lifespan cue. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
+    },
+    {
+      "pos": 1021,
+      "kind": "identity",
+      "who": [
+        "deckard",
+        "rachael",
+        "tyrell"
+      ],
+      "event": "Deckard’s test reveals that Rachael is a replicant.",
+      "keywords": [
+        "replicant"
+      ],
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, 00:21:36 identity dialogue; split before later memory explanation. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
+    },
+    {
+      "pos": 1022,
+      "kind": "reveal",
+      "who": [
+        "tyrell",
+        "rachael",
+        "deckard"
+      ],
+      "event": "Tyrell explains that his company gives replicants an artificial past to manage their emotions.",
+      "keywords": [
+        "implanted memories"
+      ],
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, 00:22:19–00:22:31. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
+    },
+    {
+      "pos": 1033,
+      "kind": "reveal",
+      "who": [
+        "deckard",
+        "rachael",
+        "tyrell"
+      ],
+      "event": "Deckard recites Rachael’s private memories and identifies them as memories of Tyrell’s niece.",
+      "keywords": [
+        "niece"
+      ],
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, 00:33:32 niece dialogue. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
+    },
+    {
+      "pos": 1059,
       "kind": "death",
       "who": [
         "zhora",
         "deckard"
       ],
-      "event": "Deckard shoots Zhora (approx.)",
+      "event": "Deckard shoots Zhora as she flees through a row of display windows.",
       "keywords": [],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner#Plot"
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, visual event during 00:57:38–00:59:26 subtitle gap; minute estimated. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
     },
     {
-      "pos": 1063,
+      "pos": 1062,
       "kind": "death",
       "who": [
         "leon",
         "rachael",
         "deckard"
       ],
-      "event": "Rachael shoots Leon to save Deckard (approx.)",
+      "event": "Rachael saves Deckard by shooting Leon with Deckard’s gun.",
       "keywords": [],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner#Plot"
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, 01:02:53 dialogue immediately before the shot; minute estimated. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
     },
     {
       "pos": 1086,
@@ -46,166 +100,217 @@
         "roy",
         "tyrell"
       ],
-      "event": "Roy kills Tyrell after learning his lifespan cannot be extended (approx.)",
+      "event": "Roy kills his maker after Tyrell tells him his lifespan cannot be extended.",
       "keywords": [],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner#Plot"
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, visual event between 01:25:37 and 01:26:34; minute estimated. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
     },
     {
-      "pos": 1096,
+      "pos": 1087,
+      "kind": "reveal",
+      "who": [
+        "sebastian",
+        "deckard",
+        "roy"
+      ],
+      "event": "A police dispatch reports that Sebastian is dead as well as Tyrell.",
+      "keywords": [
+        "police dispatch"
+      ],
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, 01:27:27–01:27:35 police dispatch. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
+    },
+    {
+      "pos": 1093,
       "kind": "death",
       "who": [
         "pris",
         "deckard"
       ],
-      "event": "Deckard kills Pris (approx.)",
+      "event": "Deckard shoots Pris when she attacks him at Sebastian’s apartment.",
       "keywords": [],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner#Plot"
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, visual event between 01:32:27 and 01:35:33; minute estimated. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
     },
     {
-      "pos": 1106,
-      "kind": "twist",
+      "pos": 1107,
+      "kind": "death",
       "who": [
         "roy",
         "deckard"
       ],
-      "event": "Roy saves Deckard from falling (approx.)",
-      "keywords": [
-        "saves",
-        "rooftop"
-      ],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner#Plot"
-    },
-    {
-      "pos": 1108,
-      "kind": "death",
-      "who": [
-        "roy"
-      ],
-      "event": "Roy dies at the end of his lifespan (approx.)",
+      "event": "Roy dies shortly after his final words on the rooftop.",
       "keywords": [],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner#Plot"
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, 01:47:09 final line, followed by the visual death. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
     },
     {
-      "pos": 1113,
-      "kind": "other",
+      "pos": 1112,
+      "kind": "reveal",
       "who": [
-        "gaff",
         "deckard",
-        "rachael"
+        "rachael",
+        "gaff"
       ],
-      "event": "Deckard finds Gaff's origami unicorn and leaves with Rachael (approx.)",
+      "event": "Deckard finds Gaff’s origami unicorn outside the apartment, echoing the unicorn he previously imagines.",
       "keywords": [
-        "unicorn",
-        "origami"
+        "origami unicorn"
       ],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner#Plot"
+      "source": "Blade Runner (1982), 2007 Final Cut Blu-ray, 01:52:09 unicorn sequence dialogue reprise; visual beat aligned to cue. https://www.subtitlecat.com/subs/371/Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng.html"
     },
     {
-      "pos": 2012,
+      "pos": 2009,
       "kind": "death",
       "who": [
         "sapper",
         "k"
       ],
-      "event": "K kills Sapper Morton (approx.)",
+      "event": "K kills Sapper after a fight at the protein farm.",
       "keywords": [],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner_2049#Plot"
+      "source": "Blade Runner 2049, theatrical Blu-ray, 00:09:46 body-thud cue after the fight. https://www.subtitlecat.com/subs/399/Blade.Runner.2049.2017.1080p.BluRay.x264-SPARKS.HI%28FOREIGN%20PARTS%20INCLUDED%29.html"
     },
     {
-      "pos": 2023,
+      "pos": 2026,
       "kind": "reveal",
       "who": [
-        "rachael",
         "k",
         "joshi"
       ],
-      "event": "The buried replicant died giving birth (approx.)",
+      "event": "Analysis of the remains establishes that a replicant dies giving birth.",
       "keywords": [
-        "childbirth",
-        "replicant"
+        "birth"
       ],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner_2049#Plot"
+      "source": "Blade Runner 2049, theatrical Blu-ray, 00:26:41 identification as a replicant following 00:24:46 childbirth finding. https://www.subtitlecat.com/subs/399/Blade.Runner.2049.2017.1080p.BluRay.x264-SPARKS.HI%28FOREIGN%20PARTS%20INCLUDED%29.html"
     },
     {
-      "pos": 2084,
+      "pos": 2034,
+      "kind": "identity",
+      "who": [
+        "k",
+        "rachael",
+        "deckard",
+        "luv"
+      ],
+      "event": "The Wallace archive identifies the remains as Rachael’s and plays back her meeting with Deckard.",
+      "keywords": [
+        "archive"
+      ],
+      "source": "Blade Runner 2049, theatrical Blu-ray, 00:34:17 archive recording begins. https://www.subtitlecat.com/subs/399/Blade.Runner.2049.2017.1080p.BluRay.x264-SPARKS.HI%28FOREIGN%20PARTS%20INCLUDED%29.html"
+    },
+    {
+      "pos": 2081,
       "kind": "reveal",
       "who": [
+        "k",
         "ana",
-        "k"
+        "horse"
       ],
-      "event": "Ana tells K that the childhood memory really happened (approx.)",
+      "event": "Ana tells K that the wooden horse memory comes from an event someone actually lived.",
       "keywords": [
-        "memory",
-        "real"
+        "memory"
       ],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner_2049#Plot"
+      "source": "Blade Runner 2049, theatrical Blu-ray, 01:21:26–01:21:30 confirmation. https://www.subtitlecat.com/subs/399/Blade.Runner.2049.2017.1080p.BluRay.x264-SPARKS.HI%28FOREIGN%20PARTS%20INCLUDED%29.html"
     },
     {
-      "pos": 2094,
+      "pos": 2099,
       "kind": "death",
       "who": [
         "joshi",
         "luv"
       ],
-      "event": "Luv kills Joshi (approx.)",
+      "event": "Luv kills Joshi during her search for K.",
       "keywords": [],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner_2049#Plot"
+      "source": "Blade Runner 2049, theatrical Blu-ray, 01:39:44 struggle cue; 01:40:13 body thud, minute estimated. https://www.subtitlecat.com/subs/399/Blade.Runner.2049.2017.1080p.BluRay.x264-SPARKS.HI%28FOREIGN%20PARTS%20INCLUDED%29.html"
     },
     {
-      "pos": 2116,
-      "kind": "identity",
+      "pos": 2120,
+      "kind": "death",
       "who": [
-        "deckard",
-        "rachael",
+        "joi",
+        "luv",
         "k"
       ],
-      "event": "The child was Rachael and Deckard's daughter (approx.)",
-      "keywords": [
-        "daughter",
-        "parents"
-      ],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner_2049#Plot"
+      "event": "Luv crushes Joi’s portable emitter after incapacitating K.",
+      "keywords": [],
+      "source": "Blade Runner 2049, theatrical Blu-ray, 02:00:54 emitter-crunch cue. https://www.subtitlecat.com/subs/399/Blade.Runner.2049.2017.1080p.BluRay.x264-SPARKS.HI%28FOREIGN%20PARTS%20INCLUDED%29.html"
     },
     {
-      "pos": 2132,
-      "kind": "twist",
+      "pos": 2127,
+      "kind": "reveal",
       "who": [
+        "freysa",
+        "rachael",
         "k",
-        "ana",
-        "freysa"
+        "ana"
       ],
-      "event": "K realizes Ana is the child and the memory was hers (approx.)",
+      "event": "Freysa tells K that Rachael’s child was a girl, revealing that K cannot be the child.",
       "keywords": [
-        "daughter",
-        "decoy"
+        "girl"
       ],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner_2049#Plot"
+      "source": "Blade Runner 2049, theatrical Blu-ray, 02:07:04 daughter dialogue. https://www.subtitlecat.com/subs/399/Blade.Runner.2049.2017.1080p.BluRay.x264-SPARKS.HI%28FOREIGN%20PARTS%20INCLUDED%29.html"
     },
     {
-      "pos": 2151,
+      "pos": 2145,
       "kind": "death",
       "who": [
         "luv",
         "k"
       ],
-      "event": "K kills Luv while rescuing Deckard (approx.)",
+      "event": "Luv is drowned during the rescue of Deckard.",
       "keywords": [],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner_2049#Plot"
+      "source": "Blade Runner 2049, theatrical Blu-ray, visual death near the 02:25:46 gasp; minute estimated. https://www.subtitlecat.com/subs/399/Blade.Runner.2049.2017.1080p.BluRay.x264-SPARKS.HI%28FOREIGN%20PARTS%20INCLUDED%29.html"
     },
     {
-      "pos": 2157,
-      "kind": "other",
+      "pos": 2149,
+      "kind": "reveal",
       "who": [
-        "k",
         "deckard",
-        "ana"
+        "ana",
+        "k"
       ],
-      "event": "K brings Deckard to meet Ana and collapses outside (approx.)",
+      "event": "K sends Deckard in to meet his daughter and stays outside on the steps.",
       "keywords": [
-        "reunion",
-        "steps"
+        "daughter"
       ],
-      "source": "https://en.wikipedia.org/wiki/Blade_Runner_2049#Plot"
+      "source": "Blade Runner 2049, theatrical Blu-ray, 02:29:01–02:29:29 dialogue before Deckard goes inside. https://www.subtitlecat.com/subs/399/Blade.Runner.2049.2017.1080p.BluRay.x264-SPARKS.HI%28FOREIGN%20PARTS%20INCLUDED%29.html"
     }
+  ],
+  "deaths": [
+    [
+      "zhora",
+      1059
+    ],
+    [
+      "leon",
+      1062
+    ],
+    [
+      "tyrell",
+      1086
+    ],
+    [
+      "sebastian",
+      1087
+    ],
+    [
+      "pris",
+      1093
+    ],
+    [
+      "roy",
+      1107
+    ],
+    [
+      "sapper",
+      2009
+    ],
+    [
+      "joshi",
+      2099
+    ],
+    [
+      "joi",
+      2120
+    ],
+    [
+      "luv",
+      2145
+    ]
   ]
 }

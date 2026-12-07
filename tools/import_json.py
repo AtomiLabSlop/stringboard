@@ -71,6 +71,8 @@ def convert(d, log):
         facts.sort(key=lambda f: f[0])
         extra = {}
         if c.get('main'): extra['main'] = True
+        for k in ('grp', 'note'):          # group cards and note cards (hand-made boards)
+            if c.get(k): extra[k] = True
         if c.get('dead') not in (None, False):
             dp = c['dead'] if c['dead'] is not True else last
             extra['dead'] = max(P(dp, cid + ' dead'), first)

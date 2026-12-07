@@ -3,8 +3,6 @@
  "title": "Blade Runner (both films)",
  "type": "movie",
  "background": "assets/bg/bladerunner.webp",
- "unit": "Minute",
- "partLabel": "Film",
  "parts": [
   {
    "n": "Blade Runner (1982, Final Cut)",
@@ -15,6 +13,8 @@
    "short": "Blade Runner 2049"
   }
  ],
+ "unit": "Minute",
+ "partLabel": "Film",
  "matcher": {
   "model": "Xenova/all-MiniLM-L6-v2",
   "sizeMB": 23,
@@ -466,7 +466,7 @@
      "Works as a snake dancer; retired by Deckard."
     ]
    ],
-   "dead": 7
+   "dead": 8
   },
   {
    "id": "pris",
@@ -504,7 +504,7 @@
      "Killed by Roy."
     ]
    ],
-   "dead": 10
+   "dead": 11
   },
   {
    "id": "sebastian",
@@ -523,7 +523,7 @@
      "Killed after Roy reaches Tyrell."
     ]
    ],
-   "dead": 10
+   "dead": 11
   },
   {
    "id": "gaff",
@@ -554,6 +554,18 @@
     [
      1,
      "Deckard's old boss."
+    ],
+    [
+     2,
+     "Threatens to treat Deckard as a civilian without police protection if he refuses the job."
+    ],
+    [
+     2,
+     "Shows Deckard the files on the escaped Nexus-6 replicants."
+    ],
+    [
+     10,
+     "Adds Rachael to Deckard’s list after she leaves the Tyrell Corporation."
     ]
    ]
   },
@@ -568,6 +580,14 @@
     [
      0,
      "Shot by Leon during the test."
+    ],
+    [
+     2,
+     "Survives the shooting and remains on life support according to Bryant."
+    ],
+    [
+     2,
+     "Investigates the replicants under Bryant before Deckard takes over the assignment."
     ]
    ]
   },
@@ -582,6 +602,14 @@
     [
      3,
      "Made the replicants' eyes; tells Roy about Sebastian."
+    ],
+    [
+     4,
+     "Works in a cold laboratory surrounded by artificial eyes."
+    ],
+    [
+     4,
+     "Recognizes the Nexus-6 designation when Roy mentions it."
     ]
    ]
   },
@@ -669,6 +697,14 @@
     [
      14,
      "A Nexus-8 farmer; retired by K."
+    ],
+    [
+     16,
+     "Serves as a combat medic before hiding on the farm."
+    ],
+    [
+     16,
+     "Uses his military footlocker to bury the remains K’s team examines."
     ]
    ],
    "dead": 14
@@ -743,6 +779,14 @@
     [
      21,
      "Spends a night with K; works for Freysa."
+    ],
+    [
+     22,
+     "Leaves a tracker in K’s coat while he sleeps."
+    ],
+    [
+     24,
+     "Brings the injured K to the hiding place used by the resistance."
     ]
    ]
   },
@@ -757,6 +801,14 @@
     [
      24,
      "Leads the replicant resistance; saw the child born."
+    ],
+    [
+     25,
+     "Tells K that Rachael’s child is a girl."
+    ],
+    [
+     25,
+     "Asks K to kill Deckard before Wallace can extract information from him."
     ]
    ]
   },
