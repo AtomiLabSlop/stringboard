@@ -1,0 +1,673 @@
+{
+  "id": "alien",
+  "items": [
+    {
+      "pos": 1029,
+      "kind": "reveal",
+      "who": [
+        "kane"
+      ],
+      "event": "A facehugger attaches itself to Kane (approx.)",
+      "keywords": [
+        "facehugger"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien_(film)#Plot"
+    },
+    {
+      "pos": 1056,
+      "kind": "death",
+      "who": [
+        "kane"
+      ],
+      "event": "A creature bursts from Kane's chest, killing him (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien_(film)#Plot"
+    },
+    {
+      "pos": 1065,
+      "kind": "death",
+      "who": [
+        "brett"
+      ],
+      "event": "The creature kills Brett (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien_(film)#Plot"
+    },
+    {
+      "pos": 1076,
+      "kind": "death",
+      "who": [
+        "dallas"
+      ],
+      "event": "The creature ambushes Dallas in the vents (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien_(film)#Plot"
+    },
+    {
+      "pos": 1088,
+      "kind": "betrayal",
+      "who": [
+        "ash",
+        "ripley",
+        "company"
+      ],
+      "event": "Ash is an android and the company ordered him to recover the creature at the crew's expense (approx.)",
+      "keywords": [
+        "expendable",
+        "android"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien_(film)#Plot"
+    },
+    {
+      "pos": 1095,
+      "kind": "death",
+      "who": [
+        "parker",
+        "lambert"
+      ],
+      "event": "The creature kills Parker and Lambert (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien_(film)#Plot"
+    },
+    {
+      "pos": 1109,
+      "kind": "twist",
+      "who": [
+        "ripley",
+        "jones"
+      ],
+      "event": "The creature is aboard the shuttle and Ripley ejects it (approx.)",
+      "keywords": [
+        "shuttle",
+        "airlock"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien_(film)#Plot"
+    },
+    {
+      "pos": 2031,
+      "kind": "identity",
+      "who": [
+        "bishop",
+        "ripley"
+      ],
+      "event": "Ripley discovers Bishop is an android (approx.)",
+      "keywords": [
+        "android",
+        "synthetic"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)#Plot"
+    },
+    {
+      "pos": 2047,
+      "kind": "reveal",
+      "who": [
+        "newt",
+        "ripley"
+      ],
+      "event": "The marines find Newt alive in the colony (approx.)",
+      "keywords": [
+        "survivor"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)#Plot"
+    },
+    {
+      "pos": 2082,
+      "kind": "betrayal",
+      "who": [
+        "burke",
+        "company",
+        "ripley"
+      ],
+      "event": "Ripley confronts Burke with the order that sent the colonists to the derelict (approx.)",
+      "keywords": [
+        "directive",
+        "derelict"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)#Plot"
+    },
+    {
+      "pos": 2094,
+      "kind": "betrayal",
+      "who": [
+        "burke",
+        "ripley",
+        "newt"
+      ],
+      "event": "Ripley accuses Burke of trapping her and Newt with live specimens (approx.)",
+      "keywords": [
+        "facehuggers",
+        "infirmary"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)#Plot"
+    },
+    {
+      "pos": 2105,
+      "kind": "death",
+      "who": [
+        "gorman",
+        "vasquez"
+      ],
+      "event": "Gorman and Vasquez die in a grenade blast (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)#Plot"
+    },
+    {
+      "pos": 2111,
+      "kind": "reveal",
+      "who": [
+        "newt",
+        "ripley"
+      ],
+      "event": "The creatures capture Newt and Ripley goes after her (approx.)",
+      "keywords": [
+        "abducted"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)#Plot"
+    },
+    {
+      "pos": 2118,
+      "kind": "reveal",
+      "who": [
+        "queen",
+        "ripley"
+      ],
+      "event": "Ripley encounters the queen in the nest (approx.)",
+      "keywords": [
+        "queen",
+        "eggs"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)#Plot"
+    },
+    {
+      "pos": 2128,
+      "kind": "twist",
+      "who": [
+        "queen",
+        "bishop",
+        "ripley"
+      ],
+      "event": "The queen reaches the Sulaco, tears Bishop in two and is expelled by Ripley (approx.)",
+      "keywords": [
+        "stowaway",
+        "airlock"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)#Plot"
+    },
+    {
+      "pos": 3008,
+      "kind": "death",
+      "who": [
+        "newt",
+        "hicks"
+      ],
+      "event": "Newt and Hicks died in the crash (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien_3#Plot"
+    },
+    {
+      "pos": 3026,
+      "kind": "death",
+      "who": [
+        "clemens"
+      ],
+      "event": "The creature kills Clemens (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien_3#Plot"
+    },
+    {
+      "pos": 3032,
+      "kind": "death",
+      "who": [
+        "andrews"
+      ],
+      "event": "The creature takes Andrews during his address (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien_3#Plot"
+    },
+    {
+      "pos": 3079,
+      "kind": "reveal",
+      "who": [
+        "ripley",
+        "queen"
+      ],
+      "event": "Ripley learns she is carrying a queen embryo (approx.)",
+      "keywords": [
+        "queen",
+        "embryo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien_3#Plot"
+    },
+    {
+      "pos": 3104,
+      "kind": "reveal",
+      "who": [
+        "bishop-ii",
+        "ripley"
+      ],
+      "event": "The company envoy claims he designed Bishop and wants the embryo (approx.)",
+      "keywords": [
+        "designer",
+        "company"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien_3#Plot"
+    },
+    {
+      "pos": 3108,
+      "kind": "death",
+      "who": [
+        "dillon"
+      ],
+      "event": "Dillon dies holding the creature in the mold (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien_3#Plot"
+    },
+    {
+      "pos": 3110,
+      "kind": "death",
+      "who": [
+        "ripley"
+      ],
+      "event": "Ripley falls into the furnace with the emerging queen (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien_3#Plot"
+    },
+    {
+      "pos": 4010,
+      "kind": "identity",
+      "who": [
+        "ripley8",
+        "ripley"
+      ],
+      "event": "The revived Ripley is a clone (approx.)",
+      "keywords": [
+        "clone"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien_Resurrection#Plot"
+    },
+    {
+      "pos": 4028,
+      "kind": "reveal",
+      "who": [
+        "call",
+        "ripley8"
+      ],
+      "event": "Call discovers the queen has already been removed (approx.)",
+      "keywords": [
+        "queen"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien_Resurrection#Plot"
+    },
+    {
+      "pos": 4061,
+      "kind": "reveal",
+      "who": [
+        "ripley8"
+      ],
+      "event": "Ripley discovers the failed clones that preceded her (approx.)",
+      "keywords": [
+        "clones"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien_Resurrection#Plot"
+    },
+    {
+      "pos": 4071,
+      "kind": "identity",
+      "who": [
+        "call",
+        "ripley8"
+      ],
+      "event": "Call reappears after being shot and the group recognizes her as synthetic (approx.)",
+      "keywords": [
+        "synthetic",
+        "auton"
+      ],
+      "source": "https://clip.cafe/alien-resurrection-1997/youre-a-robot/"
+    },
+    {
+      "pos": 4085,
+      "kind": "reveal",
+      "who": [
+        "newborn",
+        "ripley8",
+        "queen"
+      ],
+      "event": "The queen gives birth to a human-alien hybrid (approx.)",
+      "keywords": [
+        "newborn",
+        "hybrid"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien_Resurrection#Plot"
+    },
+    {
+      "pos": 4091,
+      "kind": "death",
+      "who": [
+        "purvis",
+        "wren"
+      ],
+      "event": "Purvis and Wren die when the creature erupts (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien_Resurrection#Plot"
+    },
+    {
+      "pos": 4101,
+      "kind": "death",
+      "who": [
+        "newborn",
+        "ripley8"
+      ],
+      "event": "Ripley ejects the hybrid into space (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien_Resurrection#Plot"
+    },
+    {
+      "pos": 5048,
+      "kind": "betrayal",
+      "who": [
+        "david",
+        "holloway"
+      ],
+      "event": "David secretly puts a drop of the substance into Holloway's drink (approx.)",
+      "keywords": [
+        "contaminates",
+        "sample"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Prometheus_(2012_film)#Plot"
+    },
+    {
+      "pos": 5068,
+      "kind": "death",
+      "who": [
+        "holloway",
+        "vickers"
+      ],
+      "event": "Vickers kills the infected Holloway outside the ship (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Prometheus_(2012_film)#Plot"
+    },
+    {
+      "pos": 5078,
+      "kind": "reveal",
+      "who": [
+        "shaw",
+        "david"
+      ],
+      "event": "David tells Shaw she is carrying a rapidly developing organism (approx.)",
+      "keywords": [
+        "pregnant",
+        "organism"
+      ],
+      "source": "https://clip.cafe/prometheus-2012/youre-pregnant-s12/"
+    },
+    {
+      "pos": 5085,
+      "kind": "reveal",
+      "who": [
+        "weyland",
+        "shaw"
+      ],
+      "event": "Shaw discovers Weyland is alive aboard the ship (approx.)",
+      "keywords": [
+        "alive",
+        "stasis"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Prometheus_(2012_film)#Plot"
+    },
+    {
+      "pos": 5094,
+      "kind": "identity",
+      "who": [
+        "weyland",
+        "vickers"
+      ],
+      "event": "Vickers addresses Weyland as her father (approx.)",
+      "keywords": [
+        "father"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Prometheus_(2012_film)#Plot"
+    },
+    {
+      "pos": 5099,
+      "kind": "death",
+      "who": [
+        "weyland"
+      ],
+      "event": "The Engineer kills Weyland (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Prometheus_(2012_film)#Plot"
+    },
+    {
+      "pos": 5106,
+      "kind": "death",
+      "who": [
+        "janek"
+      ],
+      "event": "Janek dies ramming the Engineer's ship (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Prometheus_(2012_film)#Plot"
+    },
+    {
+      "pos": 5108,
+      "kind": "death",
+      "who": [
+        "vickers"
+      ],
+      "event": "The falling ship crushes Vickers (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Prometheus_(2012_film)#Plot"
+    },
+    {
+      "pos": 5116,
+      "kind": "other",
+      "who": [
+        "shaw",
+        "david"
+      ],
+      "event": "Shaw leaves with David for the Engineers' homeworld (approx.)",
+      "keywords": [
+        "homeworld",
+        "departure"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Prometheus_(2012_film)#Plot"
+    },
+    {
+      "pos": 6011,
+      "kind": "death",
+      "who": [],
+      "event": "The Covenant's captain dies in his hypersleep pod (approx.)",
+      "keywords": [],
+      "source": "https://www.subtitlecat.com/subs/312/Alien.Covenant.2017.PROPER.720p.BluRay.H264.AAC-RARBG.html"
+    },
+    {
+      "pos": 6054,
+      "kind": "identity",
+      "who": [
+        "david",
+        "walter"
+      ],
+      "event": "The survivors' guide is David (approx.)",
+      "keywords": [
+        "David",
+        "synthetic"
+      ],
+      "source": "https://www.subtitlecat.com/subs/312/Alien.Covenant.2017.PROPER.720p.BluRay.H264.AAC-RARBG.html"
+    },
+    {
+      "pos": 6066,
+      "kind": "reveal",
+      "who": [
+        "david"
+      ],
+      "event": "David is shown releasing the payload over the city (approx.)",
+      "keywords": [
+        "bombardment",
+        "genocide"
+      ],
+      "source": "https://www.subtitlecat.com/subs/312/Alien.Covenant.2017.PROPER.720p.BluRay.H264.AAC-RARBG.html"
+    },
+    {
+      "pos": 6079,
+      "kind": "betrayal",
+      "who": [
+        "david",
+        "oram"
+      ],
+      "event": "David leads Oram to an egg and lets the creature attach to him (approx.)",
+      "keywords": [
+        "egg",
+        "facehugger"
+      ],
+      "source": "https://www.subtitlecat.com/subs/312/Alien.Covenant.2017.PROPER.720p.BluRay.H264.AAC-RARBG.html"
+    },
+    {
+      "pos": 6087,
+      "kind": "reveal",
+      "who": [
+        "walter",
+        "david",
+        "daniels"
+      ],
+      "event": "David's work on Shaw is revealed (approx.)",
+      "keywords": [
+        "Shaw",
+        "experiments"
+      ],
+      "source": "https://www.subtitlecat.com/subs/312/Alien.Covenant.2017.PROPER.720p.BluRay.H264.AAC-RARBG.html"
+    },
+    {
+      "pos": 6112,
+      "kind": "identity",
+      "who": [
+        "daniels",
+        "david",
+        "walter"
+      ],
+      "event": "Daniels realizes David has taken Walter's place",
+      "keywords": [
+        "David",
+        "impostor"
+      ],
+      "source": "https://www.subtitlecat.com/subs/312/Alien.Covenant.2017.PROPER.720p.BluRay.H264.AAC-RARBG.html"
+    },
+    {
+      "pos": 6114,
+      "kind": "twist",
+      "who": [
+        "david",
+        "daniels"
+      ],
+      "event": "David stores two embryos among the colonists (approx.)",
+      "keywords": [
+        "embryos",
+        "colonists"
+      ],
+      "source": "https://www.subtitlecat.com/subs/312/Alien.Covenant.2017.PROPER.720p.BluRay.H264.AAC-RARBG.html"
+    },
+    {
+      "pos": 7048,
+      "kind": "death",
+      "who": [
+        "navarro"
+      ],
+      "event": "A creature bursts out of Navarro, killing her (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien:_Romulus#Plot"
+    },
+    {
+      "pos": 7055,
+      "kind": "reveal",
+      "who": [
+        "rook",
+        "andy"
+      ],
+      "event": "Rook tells Andy that the module has overridden his original directive",
+      "keywords": [
+        "directive",
+        "override"
+      ],
+      "source": "https://subtitlecat.com/subs/1056/Alien.Romulus.2024.720p.BluRay.x264.AAC-%5BYTS.MX%5D.html"
+    },
+    {
+      "pos": 7068,
+      "kind": "betrayal",
+      "who": [
+        "andy",
+        "kay"
+      ],
+      "event": "Andy refuses to open the door for Kay while the creature is near her (approx.)",
+      "keywords": [
+        "door",
+        "abandon"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien:_Romulus#Plot"
+    },
+    {
+      "pos": 7076,
+      "kind": "reveal",
+      "who": [
+        "rook",
+        "andy"
+      ],
+      "event": "Rook explains the station's experimental compound and its purpose (approx.)",
+      "keywords": [
+        "compound",
+        "adaptation"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien:_Romulus#Plot"
+    },
+    {
+      "pos": 7097,
+      "kind": "reveal",
+      "who": [
+        "kay"
+      ],
+      "event": "Kay injects herself with the compound (approx.)",
+      "keywords": [
+        "injects",
+        "compound"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien:_Romulus#Plot"
+    },
+    {
+      "pos": 7104,
+      "kind": "twist",
+      "who": [
+        "kay",
+        "offspring"
+      ],
+      "event": "Kay gives birth to a rapidly growing hybrid (approx.)",
+      "keywords": [
+        "hybrid",
+        "birth"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien:_Romulus#Plot"
+    },
+    {
+      "pos": 7108,
+      "kind": "death",
+      "who": [
+        "kay",
+        "offspring"
+      ],
+      "event": "The hybrid kills Kay (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Alien:_Romulus#Plot"
+    },
+    {
+      "pos": 7113,
+      "kind": "other",
+      "who": [
+        "rain",
+        "andy",
+        "offspring"
+      ],
+      "event": "Rain ejects the hybrid and sets out with Andy (approx.)",
+      "keywords": [
+        "ejects",
+        "hypersleep"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alien:_Romulus#Plot"
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "id": "starwars",
+  "items": [
+    {
+      "pos": 1032,
+      "kind": "identity",
+      "who": [
+        "obi",
+        "luke"
+      ],
+      "event": "Ben tells Luke he is Obi-Wan Kenobi (approx.)",
+      "keywords": [
+        "Obi-Wan",
+        "Kenobi"
+      ],
+      "source": "https://gist.github.com/tylercunnion/96c67466445f190091fb"
+    },
+    {
+      "pos": 1039,
+      "kind": "death",
+      "who": [
+        "owen",
+        "beru",
+        "luke"
+      ],
+      "event": "Luke finds Owen and Beru dead at the farm (approx.)",
+      "keywords": [],
+      "source": "https://gist.github.com/tylercunnion/96c67466445f190091fb"
+    },
+    {
+      "pos": 1049,
+      "kind": "reveal",
+      "who": [
+        "han",
+        "jabba"
+      ],
+      "event": "Greedo confronts Han about his debt to Jabba",
+      "keywords": [
+        "Jabba",
+        "debt"
+      ],
+      "source": "https://gist.github.com/tylercunnion/96c67466445f190091fb"
+    },
+    {
+      "pos": 1056,
+      "kind": "twist",
+      "who": [
+        "tarkin",
+        "leia"
+      ],
+      "event": "Tarkin destroys Alderaan while Leia watches (approx.)",
+      "keywords": [
+        "Alderaan",
+        "destroyed"
+      ],
+      "source": "https://gist.github.com/tylercunnion/96c67466445f190091fb"
+    },
+    {
+      "pos": 1087,
+      "kind": "death",
+      "who": [
+        "obi",
+        "vader",
+        "luke"
+      ],
+      "event": "Vader strikes Obi-Wan down, and Obi-Wan vanishes (approx.)",
+      "keywords": [],
+      "source": "https://gist.github.com/tylercunnion/96c67466445f190091fb"
+    },
+    {
+      "pos": 1114,
+      "kind": "twist",
+      "who": [
+        "han",
+        "luke",
+        "tarkin"
+      ],
+      "event": "Han returns, Luke destroys the Death Star and Tarkin dies (approx.)",
+      "keywords": [
+        "exhaust",
+        "explodes"
+      ],
+      "source": "https://gist.github.com/tylercunnion/96c67466445f190091fb"
+    },
+    {
+      "pos": 2063,
+      "kind": "identity",
+      "who": [
+        "yoda",
+        "luke"
+      ],
+      "event": "The strange creature Luke meets on Dagobah is Yoda (approx.)",
+      "keywords": [
+        "Yoda",
+        "master"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back#Plot"
+    },
+    {
+      "pos": 2092,
+      "kind": "betrayal",
+      "who": [
+        "lando",
+        "han",
+        "leia",
+        "vader"
+      ],
+      "event": "Lando hands Han and Leia to Vader under an Imperial deal (approx.)",
+      "keywords": [
+        "deal",
+        "trap"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back#Plot"
+    },
+    {
+      "pos": 2104,
+      "kind": "twist",
+      "who": [
+        "han",
+        "vader",
+        "boba"
+      ],
+      "event": "Han survives carbon-freezing and is taken by Boba Fett (approx.)",
+      "keywords": [
+        "carbonite",
+        "frozen"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back#Plot"
+    },
+    {
+      "pos": 2111,
+      "kind": "identity",
+      "who": [
+        "vader",
+        "luke"
+      ],
+      "event": "Vader tells Luke he is his father (approx.)",
+      "keywords": [
+        "father"
+      ],
+      "source": "https://movie-sounds.org/sci-fi/star-wars-episode-v-the-empire-strikes-back/41126"
+    },
+    {
+      "pos": 2112,
+      "kind": "other",
+      "who": [
+        "luke",
+        "leia",
+        "lando"
+      ],
+      "event": "Luke drops from the platform and the Falcon rescues him (approx.)",
+      "keywords": [
+        "rescue",
+        "Falcon"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back#Plot"
+    },
+    {
+      "pos": 3034,
+      "kind": "death",
+      "who": [
+        "jabba",
+        "leia"
+      ],
+      "event": "Leia strangles Jabba (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi#Plot"
+    },
+    {
+      "pos": 3047,
+      "kind": "death",
+      "who": [
+        "yoda",
+        "luke"
+      ],
+      "event": "Yoda dies after confirming Vader is Luke's father (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi#Plot"
+    },
+    {
+      "pos": 3048,
+      "kind": "identity",
+      "who": [
+        "luke",
+        "leia",
+        "obi"
+      ],
+      "event": "Obi-Wan tells Luke that Leia is his twin sister (approx.)",
+      "keywords": [
+        "sister",
+        "twins"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi#Plot"
+    },
+    {
+      "pos": 3100,
+      "kind": "betrayal",
+      "who": [
+        "emperor",
+        "luke"
+      ],
+      "event": "The Emperor reveals the second Death Star is operational and the attack was anticipated (approx.)",
+      "keywords": [
+        "trap",
+        "operational"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi#Plot"
+    },
+    {
+      "pos": 3115,
+      "kind": "twist",
+      "who": [
+        "vader",
+        "emperor",
+        "luke"
+      ],
+      "event": "Vader turns on the Emperor to save Luke (approx.)",
+      "keywords": [
+        "saves",
+        "throws"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi#Plot"
+    },
+    {
+      "pos": 3119,
+      "kind": "death",
+      "who": [
+        "vader",
+        "luke"
+      ],
+      "event": "Vader dies after Luke removes his mask (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi#Plot"
+    },
+    {
+      "pos": 4027,
+      "kind": "identity",
+      "who": [
+        "maul"
+      ],
+      "event": "The hooded Sith introduces Darth Maul (approx.)",
+      "keywords": [
+        "Maul",
+        "apprentice"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace#Plot"
+    },
+    {
+      "pos": 4058,
+      "kind": "reveal",
+      "who": [
+        "quigon",
+        "shmi",
+        "vader"
+      ],
+      "event": "Shmi tells Qui-Gon that Anakin had no father (approx.)",
+      "keywords": [
+        "father",
+        "conception"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace#Plot"
+    },
+    {
+      "pos": 4070,
+      "kind": "reveal",
+      "who": [
+        "vader",
+        "shmi"
+      ],
+      "event": "Qui-Gon secures Anakin's freedom while Shmi remains enslaved (approx.)",
+      "keywords": [
+        "free",
+        "slave"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace#Plot"
+    },
+    {
+      "pos": 4100,
+      "kind": "identity",
+      "who": [
+        "padme",
+        "bossnass"
+      ],
+      "event": "Padmé reveals she is Queen Amidala and her apparent queen is a decoy",
+      "keywords": [
+        "queen",
+        "decoy"
+      ],
+      "source": "https://clip.cafe/star-wars-episode-i-the-phantom-menace-1999/i-am-queen-amidala-of-the-naboo/"
+    },
+    {
+      "pos": 4119,
+      "kind": "death",
+      "who": [
+        "quigon",
+        "maul",
+        "obi"
+      ],
+      "event": "Maul mortally wounds Qui-Gon (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace#Plot"
+    },
+    {
+      "pos": 4120,
+      "kind": "other",
+      "who": [
+        "maul",
+        "obi"
+      ],
+      "event": "Obi-Wan cuts Maul in two and he falls down the shaft (approx.)",
+      "keywords": [
+        "bisected",
+        "shaft"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace#Plot"
+    },
+    {
+      "pos": 5046,
+      "kind": "identity",
+      "who": [
+        "jango",
+        "obi"
+      ],
+      "event": "Lama Su names Jango as the template for the clone army",
+      "keywords": [
+        "template",
+        "clone"
+      ],
+      "source": "https://subtitlecat.com/subs/1074/Star.Wars.Episode.II.Attack.of.the.Clones.2002.BluRay.720p.x264.DXVA.DTS-de%5B42%5D.english.html"
+    },
+    {
+      "pos": 5051,
+      "kind": "identity",
+      "who": [
+        "jango",
+        "boba"
+      ],
+      "event": "Boba addresses Jango as his father (approx.)",
+      "keywords": [
+        "father",
+        "clone"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones#Plot"
+    },
+    {
+      "pos": 5078,
+      "kind": "death",
+      "who": [
+        "shmi",
+        "vader"
+      ],
+      "event": "Shmi dies in Anakin's arms (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones#Plot"
+    },
+    {
+      "pos": 5079,
+      "kind": "twist",
+      "who": [
+        "vader",
+        "padme"
+      ],
+      "event": "Anakin slaughters the Tusken camp (approx.)",
+      "keywords": [
+        "massacre",
+        "Tuskens"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones#Plot"
+    },
+    {
+      "pos": 5114,
+      "kind": "death",
+      "who": [
+        "jango",
+        "mace",
+        "boba"
+      ],
+      "event": "Mace Windu kills Jango during the arena battle (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones#Plot"
+    },
+    {
+      "pos": 5126,
+      "kind": "other",
+      "who": [
+        "dooku",
+        "vader"
+      ],
+      "event": "Dooku cuts off Anakin's arm (approx.)",
+      "keywords": [
+        "arm",
+        "severs"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones#Plot"
+    },
+    {
+      "pos": 5135,
+      "kind": "reveal",
+      "who": [
+        "vader",
+        "padme"
+      ],
+      "event": "Anakin and Padmé marry secretly (approx.)",
+      "keywords": [
+        "wedding",
+        "marries"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones#Plot"
+    },
+    {
+      "pos": 6014,
+      "kind": "death",
+      "who": [
+        "dooku",
+        "vader",
+        "emperor"
+      ],
+      "event": "Anakin executes Dooku at Palpatine's urging (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith#Plot"
+    },
+    {
+      "pos": 6022,
+      "kind": "reveal",
+      "who": [
+        "padme",
+        "vader"
+      ],
+      "event": "Padmé tells Anakin she is pregnant (approx.)",
+      "keywords": [
+        "pregnant"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith#Plot"
+    },
+    {
+      "pos": 6067,
+      "kind": "identity",
+      "who": [
+        "emperor",
+        "vader"
+      ],
+      "event": "Anakin realizes Palpatine is the Sith Lord (approx.)",
+      "keywords": [
+        "Sith",
+        "Sidious"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith#Plot"
+    },
+    {
+      "pos": 6076,
+      "kind": "death",
+      "who": [
+        "mace",
+        "vader",
+        "emperor"
+      ],
+      "event": "Palpatine throws Mace from the window after Anakin intervenes (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith#Plot"
+    },
+    {
+      "pos": 6076,
+      "kind": "identity",
+      "who": [
+        "vader",
+        "emperor"
+      ],
+      "event": "Palpatine names Anakin Darth Vader",
+      "keywords": [
+        "Vader",
+        "apprentice"
+      ],
+      "source": "https://clip.cafe/star-wars-episode-iii-revenge-of-the-sith-2005/the-force-strong-with-you-s1/"
+    },
+    {
+      "pos": 6080,
+      "kind": "betrayal",
+      "who": [
+        "emperor",
+        "jedi"
+      ],
+      "event": "Palpatine orders the clones to turn on the Jedi (approx.)",
+      "keywords": [
+        "Order",
+        "66"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith#Plot"
+    },
+    {
+      "pos": 6122,
+      "kind": "other",
+      "who": [
+        "vader",
+        "obi"
+      ],
+      "event": "Obi-Wan leaves Anakin maimed and burning on Mustafar (approx.)",
+      "keywords": [
+        "burned",
+        "limbs"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith#Plot"
+    },
+    {
+      "pos": 6124,
+      "kind": "identity",
+      "who": [
+        "padme",
+        "luke",
+        "leia",
+        "vader"
+      ],
+      "event": "Padmé gives birth to Luke and Leia (approx.)",
+      "keywords": [
+        "twins",
+        "children"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith#Plot"
+    },
+    {
+      "pos": 6125,
+      "kind": "death",
+      "who": [
+        "padme"
+      ],
+      "event": "Padmé dies after giving birth (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith#Plot"
+    },
+    {
+      "pos": 7019,
+      "kind": "twist",
+      "who": [
+        "finn",
+        "poe"
+      ],
+      "event": "Finn breaks with the First Order and helps Poe escape (approx.)",
+      "keywords": [
+        "defects",
+        "stormtrooper"
+      ],
+      "source": "https://www.subtitlecat.com/subs/762/Star.Wars.Episode.VII.The.Force.Awakens.2015.PROPER.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT_Track09.html"
+    },
+    {
+      "pos": 7050,
+      "kind": "identity",
+      "who": [
+        "han",
+        "kylo"
+      ],
+      "event": "Snoke names Han Solo as Kylo's father (approx.)",
+      "keywords": [
+        "father"
+      ],
+      "source": "https://www.subtitlecat.com/subs/762/Star.Wars.Episode.VII.The.Force.Awakens.2015.PROPER.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT_Track09.html"
+    },
+    {
+      "pos": 7080,
+      "kind": "identity",
+      "who": [
+        "leia",
+        "han",
+        "kylo"
+      ],
+      "event": "Han tells Leia that he saw their son",
+      "keywords": [
+        "mother",
+        "son"
+      ],
+      "source": "https://www.subtitlecat.com/subs/762/Star.Wars.Episode.VII.The.Force.Awakens.2015.PROPER.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT_Track09.html"
+    },
+    {
+      "pos": 7081,
+      "kind": "reveal",
+      "who": [
+        "poe",
+        "finn"
+      ],
+      "event": "Finn discovers Poe survived the crash (approx.)",
+      "keywords": [
+        "survived"
+      ],
+      "source": "https://www.subtitlecat.com/subs/762/Star.Wars.Episode.VII.The.Force.Awakens.2015.PROPER.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT_Track09.html"
+    },
+    {
+      "pos": 7105,
+      "kind": "identity",
+      "who": [
+        "kylo",
+        "han"
+      ],
+      "event": "Han calls Kylo Ben on the walkway (approx.)",
+      "keywords": [
+        "Ben"
+      ],
+      "source": "https://www.subtitlecat.com/subs/762/Star.Wars.Episode.VII.The.Force.Awakens.2015.PROPER.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT_Track09.html"
+    },
+    {
+      "pos": 7108,
+      "kind": "death",
+      "who": [
+        "han",
+        "kylo"
+      ],
+      "event": "Kylo kills Han on Starkiller Base (approx.)",
+      "keywords": [],
+      "source": "https://www.subtitlecat.com/subs/762/Star.Wars.Episode.VII.The.Force.Awakens.2015.PROPER.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT_Track09.html"
+    },
+    {
+      "pos": 7113,
+      "kind": "reveal",
+      "who": [
+        "rey",
+        "kylo"
+      ],
+      "event": "Rey calls the lightsaber to herself and fights Kylo (approx.)",
+      "keywords": [
+        "lightsaber",
+        "Force"
+      ],
+      "source": "https://www.subtitlecat.com/subs/762/Star.Wars.Episode.VII.The.Force.Awakens.2015.PROPER.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT_Track09.html"
+    },
+    {
+      "pos": 7129,
+      "kind": "other",
+      "who": [
+        "rey",
+        "luke"
+      ],
+      "event": "Rey finds Luke and offers him the lightsaber (approx.)",
+      "keywords": [
+        "island",
+        "found"
+      ],
+      "source": "https://www.subtitlecat.com/subs/762/Star.Wars.Episode.VII.The.Force.Awakens.2015.PROPER.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT_Track09.html"
+    },
+    {
+      "pos": 8080,
+      "kind": "reveal",
+      "who": [
+        "luke",
+        "kylo",
+        "rey"
+      ],
+      "event": "Luke admits that he briefly considered striking Ben (approx.)",
+      "keywords": [
+        "lightsaber",
+        "temptation"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi#Plot"
+    },
+    {
+      "pos": 8104,
+      "kind": "death",
+      "who": [
+        "snoke",
+        "kylo"
+      ],
+      "event": "Kylo kills Snoke (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi#Plot"
+    },
+    {
+      "pos": 8109,
+      "kind": "reveal",
+      "who": [
+        "kylo",
+        "rey"
+      ],
+      "event": "Kylo claims Rey's parents were junk traders (approx.)",
+      "keywords": [
+        "parents",
+        "junk"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi#Plot"
+    },
+    {
+      "pos": 8112,
+      "kind": "death",
+      "who": [
+        "holdo"
+      ],
+      "event": "Holdo dies using the cruiser to strike the flagship (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi#Plot"
+    },
+    {
+      "pos": 8114,
+      "kind": "death",
+      "who": [
+        "phasma",
+        "finn"
+      ],
+      "event": "Phasma falls through the collapsing hangar floor (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi#Plot"
+    },
+    {
+      "pos": 8138,
+      "kind": "twist",
+      "who": [
+        "luke",
+        "kylo"
+      ],
+      "event": "Luke is revealed to be projecting himself onto Crait (approx.)",
+      "keywords": [
+        "projection",
+        "Ahch-To"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi#Plot"
+    },
+    {
+      "pos": 8140,
+      "kind": "death",
+      "who": [
+        "luke"
+      ],
+      "event": "Luke dies on Ahch-To after the projection (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi#Plot"
+    },
+    {
+      "pos": 9004,
+      "kind": "reveal",
+      "who": [
+        "emperor",
+        "kylo"
+      ],
+      "event": "Kylo finds Palpatine alive on Exegol (approx.)",
+      "keywords": [
+        "alive",
+        "Exegol"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker#Plot"
+    },
+    {
+      "pos": 9049,
+      "kind": "twist",
+      "who": [
+        "rey",
+        "chewie"
+      ],
+      "event": "Chewbacca is alive on a different transport (approx.)",
+      "keywords": [
+        "alive",
+        "transport"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker#Plot"
+    },
+    {
+      "pos": 9068,
+      "kind": "betrayal",
+      "who": [
+        "hux",
+        "firstorder"
+      ],
+      "event": "Hux reveals he is the Resistance spy (approx.)",
+      "keywords": [
+        "spy"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker#Plot"
+    },
+    {
+      "pos": 9071,
+      "kind": "identity",
+      "who": [
+        "rey",
+        "emperor",
+        "kylo"
+      ],
+      "event": "Kylo reveals that Rey is Palpatine's granddaughter (approx.)",
+      "keywords": [
+        "granddaughter",
+        "Palpatine"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker#Plot"
+    },
+    {
+      "pos": 9087,
+      "kind": "death",
+      "who": [
+        "leia",
+        "kylo"
+      ],
+      "event": "Leia dies after reaching out to Ben (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker#Plot"
+    },
+    {
+      "pos": 9114,
+      "kind": "death",
+      "who": [
+        "emperor",
+        "rey"
+      ],
+      "event": "Rey destroys Palpatine by turning his attack back on him (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker#Plot"
+    },
+    {
+      "pos": 9119,
+      "kind": "death",
+      "who": [
+        "kylo",
+        "rey"
+      ],
+      "event": "Ben restores Rey to life and dies (approx.)",
+      "keywords": [],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker#Plot"
+    },
+    {
+      "pos": 9131,
+      "kind": "identity",
+      "who": [
+        "rey",
+        "luke",
+        "leia"
+      ],
+      "event": "Rey takes the name Skywalker (approx.)",
+      "keywords": [
+        "Skywalker"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker#Plot"
+    }
+  ]
+}
