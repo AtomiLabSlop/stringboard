@@ -444,26 +444,26 @@
   },
   {
    "ch": 2120,
-   "title": "Paul's Transformation",
-   "text": "Paul drinks the Water of Life in the south and collapses. Chani is summoned and helps revive him.",
+   "title": "Paul’s Transformation",
+   "text": "Chani helps revive Paul after he drinks the Water of Life. He tells Jessica that their family is related to the Harkonnens.",
    "kw": [
     "Paul",
     "Chani",
     "Jessica",
     "Water of Life",
-    "South"
+    "Harkonnens"
    ]
   },
   {
    "ch": 2128,
-   "title": "The Lineage",
-   "text": "Paul tells Jessica what he has learned about their family. He begins to act on a future that he can now see more clearly.",
+   "title": "Acting on the Vision",
+   "text": "Paul begins to act on the future he believes he can now see. Chani watches his change in direction with concern.",
    "kw": [
     "Paul",
     "Jessica",
-    "Lineage",
-    "Visions",
-    "Harkonnens"
+    "Chani",
+    "Fremen",
+    "visions"
    ]
   },
   {
@@ -535,6 +535,10 @@
     [
      35,
      "Survives drinking the Water of Life."
+    ],
+    [
+     35,
+     "He tells Jessica they are Harkonnens."
     ],
     [
      40,
@@ -683,9 +687,13 @@
     [
      31,
      "Gives Feyd a new command."
+    ],
+    [
+     38,
+     "Paul kills him during the attack on the imperial camp."
     ]
    ],
-   "dead": 39
+   "dead": 38
   },
   {
    "id": "rabban",
@@ -698,6 +706,10 @@
     [
      29,
      "Faces blame for the continuing attacks on spice production."
+    ],
+    [
+     39,
+     "Gurney kills him during the assault."
     ]
    ],
    "dead": 39
@@ -1120,7 +1132,7 @@
   [
    "baron",
    "jessica",
-   36
+   35
   ],
   [
    "emperor",

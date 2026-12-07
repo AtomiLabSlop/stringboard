@@ -163,25 +163,25 @@
   {
    "ch": 1091,
    "title": "Betrayal on the Ship",
-   "text": "Cypher returns to the ship and starts disconnecting crew members who are still inside the Matrix. Tank survives the attack and stops him.",
+   "text": "Cypher returns to the ship and starts disconnecting crew members who are still inside the Matrix.",
    "kw": [
     "Cypher",
-    "Tank",
-    "Dozer",
-    "Apoc",
-    "Switch"
+    "crew",
+    "Matrix",
+    "ship",
+    "connections"
    ]
   },
   {
    "ch": 1099,
    "title": "Going Back for Morpheus",
-   "text": "Smith questions the captured Morpheus about Zion. Neo decides to attempt a rescue, and Trinity goes with him.",
+   "text": "Tank survives and stops Cypher. Neo and Trinity decide to try to rescue Morpheus.",
    "kw": [
-    "Smith",
-    "Morpheus",
-    "Zion",
+    "Tank",
+    "Cypher",
     "Neo",
-    "Trinity"
+    "Trinity",
+    "Morpheus"
    ]
   },
   {
@@ -404,23 +404,23 @@
   {
    "ch": 2112,
    "title": "The Door",
-   "text": "Trinity enters the Matrix after one part of the plan fails. Neo reaches the protected door, and the Keymaker dies after helping him get through.",
+   "text": "Trinity enters the Matrix after one part of the plan fails. Neo reaches the protected door and meets the Architect.",
    "kw": [
-    "Trinity",
     "Neo",
+    "Trinity",
+    "Architect",
     "Keymaker",
-    "Source",
     "door"
    ]
   },
   {
    "ch": 2120,
-   "title": "The Architect's Choice",
-   "text": "The Architect tells Neo about earlier versions of the Matrix and the recurring role of the One. Neo chooses to save Trinity instead of accepting the Architect's plan.",
+   "title": "The Architect’s Choice",
+   "text": "The Keymaker dies after helping Neo get through. The Architect explains the cycle underlying the Matrix and offers Neo a choice.",
    "kw": [
-    "Architect",
     "Neo",
-    "Trinity",
+    "Architect",
+    "Keymaker",
     "Matrix",
     "choice"
    ]
@@ -428,13 +428,13 @@
   {
    "ch": 2128,
    "title": "Back in the Tunnels",
-   "text": "Neo saves Trinity and the crew returns to the physical world. Neo stops approaching Sentinels and collapses, and Bane is brought aboard another ship.",
+   "text": "Neo chooses to save Trinity and revives her. Back in the physical world, Neo stops the approaching Sentinels and collapses, while another ship recovers Bane.",
    "kw": [
     "Neo",
     "Trinity",
     "Sentinels",
-    "Bane",
-    "coma"
+    "tunnels",
+    "collapse"
    ]
   },
   {
@@ -669,12 +669,12 @@
   {
    "ch": 4042,
    "title": "The Choice Returns",
-   "text": "Thomas talks to Tiffany about the game and her resemblance to one of its characters. The visitors who contact him offer a way to leave the world he knows.",
+   "text": "Thomas talks to Tiffany about his game and the resemblance she notices. Later, he is offered a way to leave the world he knows.",
    "kw": [
     "Thomas",
     "Tiffany",
-    "Trinity",
     "game",
+    "choice",
     "red pill"
    ]
   },
@@ -729,13 +729,13 @@
   {
    "ch": 4080,
    "title": "Leaving Io",
-   "text": "Niobe restricts Neo's movements, but Morpheus helps him get back to the crew. They return to the Matrix to look for Tiffany.",
+   "text": "Niobe restricts Neo’s movements, but Morpheus helps him get back to the crew. They return to the Matrix to look for Tiffany.",
    "kw": [
     "Niobe",
     "Neo",
     "Morpheus",
     "Bugs",
-    "Trinity"
+    "Tiffany"
    ]
   },
   {
@@ -764,11 +764,11 @@
   },
   {
    "ch": 4104,
-   "title": "Sati's Plan",
-   "text": "Sati explains how she knows the pods that hold Neo and Trinity. She helps plan an extraction around a chance for Trinity to make her own choice.",
+   "title": "Sati’s Plan",
+   "text": "Sati explains how she knows the pods that hold Neo and Tiffany. She helps plan an extraction around a chance for Tiffany to make her own choice.",
    "kw": [
     "Sati",
-    "Trinity",
+    "Tiffany",
     "Neo",
     "pods",
     "Io"
@@ -782,7 +782,7 @@
     "Neo",
     "Analyst",
     "Bugs",
-    "Trinity",
+    "Tiffany",
     "extraction"
    ]
   },
@@ -985,11 +985,11 @@
      "He offers Smith help in exchange for being reinserted into the Matrix."
     ],
     [
-     11,
+     12,
      "He kills several crew members before Tank stops him."
     ]
    ],
-   "dead": 11
+   "dead": 12
   },
   {
    "id": "tank",
@@ -1004,7 +1004,7 @@
      "He helps Neo use the training programs."
     ],
     [
-     11,
+     12,
      "He survives Cypher's attack and stops him."
     ]
    ]
@@ -1721,14 +1721,14 @@
    19
   ],
   [
-   "niobe",
-   "lock",
-   20
-  ],
-  [
    "link",
    "morpheus",
    19
+  ],
+  [
+   "niobe",
+   "lock",
+   20
   ],
   [
    "neo",

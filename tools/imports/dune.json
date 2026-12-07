@@ -446,26 +446,26 @@
   ],
   [
    2120,
-   "Paul's Transformation",
-   "Paul drinks the Water of Life in the south and collapses. Chani is summoned and helps revive him.",
+   "Paul’s Transformation",
+   "Chani helps revive Paul after he drinks the Water of Life. He tells Jessica that their family is related to the Harkonnens.",
    [
     "Paul",
     "Chani",
     "Jessica",
     "Water of Life",
-    "South"
+    "Harkonnens"
    ]
   ],
   [
    2128,
-   "The Lineage",
-   "Paul tells Jessica what he has learned about their family. He begins to act on a future that he can now see more clearly.",
+   "Acting on the Vision",
+   "Paul begins to act on the future he believes he can now see. Chani watches his change in direction with concern.",
    [
     "Paul",
     "Jessica",
-    "Lineage",
-    "Visions",
-    "Harkonnens"
+    "Chani",
+    "Fremen",
+    "visions"
    ]
   ],
   [
@@ -535,6 +535,10 @@
     [
      2120,
      "Survives drinking the Water of Life."
+    ],
+    [
+     2120,
+     "He tells Jessica they are Harkonnens."
     ],
     [
      2160,
@@ -684,10 +688,14 @@
     [
      2088,
      "Gives Feyd a new command."
+    ],
+    [
+     2142,
+     "Paul kills him during the attack on the imperial camp."
     ]
    ],
    "main": false,
-   "dead": 2152,
+   "dead": 2142,
    "rename": []
   },
   {
@@ -699,10 +707,14 @@
     [
      2072,
      "Faces blame for the continuing attacks on spice production."
+    ],
+    [
+     2145,
+     "Gurney kills him during the assault."
     ]
    ],
    "main": false,
-   "dead": 2152,
+   "dead": 2145,
    "rename": []
   },
   {
@@ -980,17 +992,17 @@
   [
    "leto",
    "jessica",
-   1020
+   1021
   ],
   [
    "leto",
    "thufir",
-   1020
+   1021
   ],
   [
    "leto",
    "duncan",
-   1020
+   1021
   ],
   [
    "leto",
@@ -1025,12 +1037,12 @@
   [
    "paul",
    "kynes",
-   1075
+   1077
   ],
   [
    "baron",
    "yueh",
-   1100
+   1105
   ],
   [
    "jessica",
@@ -1070,12 +1082,12 @@
   [
    "emperor",
    "mohiam",
-   2070
+   2072
   ],
   [
    "irulan",
    "mohiam",
-   2070
+   2072
   ],
   [
    "jessica",
@@ -1090,17 +1102,17 @@
   [
    "paul",
    "emperor",
-   2158
+   2160
   ],
   [
    "paul",
    "feyd",
-   2158
+   2160
   ],
   [
    "gurney",
    "rabban",
-   2158
+   2160
   ]
  ],
  "couples": [
@@ -1130,7 +1142,7 @@
   [
    "baron",
    "jessica",
-   2128
+   2120
   ],
   [
    "emperor",
@@ -1145,19 +1157,24 @@
  ],
  "notes": {
   "sources": [
-   "https://www.subtitlecat.com/subs/771/D-%5B1080p%5D---Dune-Part.One.%282021%29-Eng.html",
    "https://clip.cafe/dune-2021/kynes-you-have-betrayed-the-emperor/",
    "https://clip.cafe/dune-2021/i-serve-only-one-master/",
    "https://www.truetopage.com/film/dune-2021/",
    "https://www.truetopage.com/film/dune-2024/",
    "https://www.subzin.com/movie/dune-2021",
    "https://www.subzin.com/movie/dune-part-two-2024",
-   "https://d2bu9v0mnky9ur.cloudfront.net/academy2024/scripts/dune_part_two.pdf"
+   "https://d2bu9v0mnky9ur.cloudfront.net/academy2024/scripts/dune_part_two.pdf",
+   "https://www.subtitlecat.com/subs/698/Dune_%20Part%20Two%20-%202024.eng.html"
   ],
-  "status": "timing review pending",
+  "status": "targeted subtitle timing review; full playback review pending",
   "timing": "Whole elapsed minutes, encoded as film × 1000 + minute. Reviewed dialogue anchors are rounded up and grouped scene summaries may be delayed. Unreviewed positions remain estimates and require reference-cut playback before spoiler-safe production use.",
   "timing_review": [
    "Part One: Paul’s vision conversation around 01:36, Duncan’s reunion around 01:39, his death acknowledged at 01:47:16 and Kynes’s last stand in the 01:51 sequence. The second Kynes clip carries a conflicting start offset of roughly five minutes; the card uses minute 117 conservatively."
-  ]
+  ],
+  "targeted_timing_review": [
+   "Part Two English track: Paul names the Harkonnen connection at 01:59:28. He addresses the Baron around 02:20:43 and speaks over him around 02:21:07. Gurney speaks during his encounter with Rabban at 02:23:41. The two deaths use conservative minute placements after those dialogue cues.",
+   "The council and assault summaries retain their grouped checkpoints. The final attack order is audible around 02:36:01."
+  ],
+  "integration": "Supersedes rebuild package 05 for this title."
  }
 }

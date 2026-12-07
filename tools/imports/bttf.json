@@ -125,26 +125,26 @@
   ],
   [
    1063,
-   "George's Invitation",
-   "Marty tries to get George to invite Lorraine to the dance. When George refuses, Marty uses a costume and the tape player to frighten him into changing his mind.",
+   "George’s Invitation",
+   "Marty tries to get George to invite Lorraine to the dance. When George refuses, Marty visits him at night in a costume.",
    [
+    "Marty",
     "George",
     "Lorraine",
-    "Marty",
-    "Dance",
-    "Tape Player"
+    "costume",
+    "dance"
    ]
   ],
   [
    1070,
    "The Skateboard Chase",
-   "George attempts to speak to Lorraine, but Biff intervenes and chases Marty. The chase ends with Biff's car in a manure truck.",
+   "The night visit persuades George to approach Lorraine. Biff intervenes and chases Marty until his car hits a manure truck.",
    [
+    "George",
+    "Lorraine",
     "Biff",
     "Marty",
-    "Lorraine",
-    "George",
-    "Skateboard"
+    "skateboard"
    ]
   ],
   [
@@ -237,22 +237,22 @@
    "Marty changes clothes to pass for his son and heads to the café.",
    [
     "Marty",
-    "Marty Jr.",
-    "Café",
+    "café",
     "Doc",
+    "disguise",
     "2015"
    ]
   ],
   [
    2024,
    "The Hoverboard Chase",
-   "After Griff confronts him in the café, Marty flees on a hoverboard. The chase ends when Griff’s gang crashes into the courthouse.",
+   "Griff confronts Marty, who has taken Marty Jr.’s place. Marty flees on a hoverboard, and Griff’s gang crashes into the courthouse.",
    [
     "Griff",
     "Marty",
-    "Hoverboard",
-    "Courthouse",
-    "Police"
+    "Marty Jr.",
+    "hoverboard",
+    "courthouse"
    ]
   ],
   [
@@ -1059,119 +1059,119 @@
    2025
   ],
   [
+   "marty",
+   "buford",
+   3035
+  ],
+  [
    "doc",
    "clara",
    3049
   ],
   [
    "marty",
-   "buford",
-   3035
-  ],
-  [
-   "marty",
    "george",
-   1020
+   1021
   ],
   [
    "marty",
    "lorraine",
-   1020
+   1021
   ],
   [
    "marty",
    "strickland",
-   1020
+   1021
   ],
   [
    "george",
    "lorraine",
-   1020
+   1021
   ],
   [
    "george",
    "dave",
-   1020
+   1021
   ],
   [
    "george",
    "linda",
-   1020
+   1021
   ],
   [
    "lorraine",
    "dave",
-   1020
+   1021
   ],
   [
    "lorraine",
    "linda",
-   1020
+   1021
   ],
   [
    "dave",
    "linda",
-   1020
+   1021
   ],
   [
    "marty",
    "einstein",
-   1040
+   1042
   ],
   [
    "marty",
    "biff",
-   1060
+   1063
   ],
   [
    "lorraine",
    "biff",
-   1060
+   1063
   ],
   [
    "lorraine",
    "sam",
-   1060
+   1063
   ],
   [
    "lorraine",
    "stella",
-   1060
+   1063
   ],
   [
    "sam",
    "stella",
-   1060
+   1063
   ],
   [
    "marty",
    "sam",
-   1060
+   1063
   ],
   [
    "marty",
    "stella",
-   1060
+   1063
   ],
   [
    "marty",
    "griff",
-   2025
+   2030
   ],
   [
    "griff",
    "marty-jr",
-   2025
+   2030
   ],
   [
    "marty",
    "marty-jr",
-   2025
+   2030
   ],
   [
    "jennifer",
    "marty-jr",
-   2025
+   2030
   ],
   [
    "marty",
@@ -1191,47 +1191,47 @@
   [
    "marty",
    "needles",
-   2045
+   2049
   ],
   [
    "doc",
    "biff",
-   2045
+   2049
   ],
   [
    "marty",
    "seamus",
-   3040
+   3042
   ],
   [
    "marty",
    "maggie",
-   3040
+   3042
   ],
   [
    "marty",
    "william",
-   3040
+   3042
   ],
   [
    "seamus",
    "maggie",
-   3040
+   3042
   ],
   [
    "seamus",
    "william",
-   3040
+   3042
   ],
   [
    "maggie",
    "william",
-   3040
+   3042
   ],
   [
    "buford",
    "doc",
-   3040
+   3042
   ],
   [
    "buford",
@@ -1246,42 +1246,42 @@
   [
    "marty",
    "clara",
-   3060
+   3063
   ],
   [
    "doc",
    "jules",
-   3116
+   3113
   ],
   [
    "doc",
    "verne",
-   3116
+   3113
   ],
   [
    "clara",
    "jules",
-   3116
+   3113
   ],
   [
    "clara",
    "verne",
-   3116
+   3113
   ],
   [
    "jules",
    "verne",
-   3116
+   3113
   ],
   [
    "marty",
    "jules",
-   3116
+   3113
   ],
   [
    "marty",
    "verne",
-   3116
+   3113
   ]
  ],
  "couples": [
@@ -1389,34 +1389,40 @@
   [
    "lorraine",
    "dave",
-   1020
+   1021
   ],
   [
    "george",
    "linda",
-   1020
+   1021
   ],
   [
    "jennifer",
    "marty-jr",
-   2025
+   2030
   ]
  ],
  "notes": {
   "sources": [
-   "https://www.subtitlecat.com/subs/627/Back.to.the.Future.Part.II.1989.REMASTERED.1080p.10bit.BluRay.6CH.x265-HEVC-PSA.html",
    "https://clip.cafe/back-the-future-part-iii-1990/meet-the-family/t/8",
    "https://sceneclip.com/back-to-the-future/",
    "https://thediscdb.nuro.dev/boxsets/2020-the-ultimate-trilogy-4k",
    "https://www.1lou.me/thread-673008.htm",
    "https://www.subtitlecat.com/subs/871/Back.to.the.Future.Part.III.1990.REMASTERED.1080p.BluRay.MGL%20-%20Copy.html",
-   "https://catalog.afi.com/Film/58401-BACK-TOTHEFUTUREPARTIII"
+   "https://catalog.afi.com/Film/58401-BACK-TOTHEFUTUREPARTIII",
+   "https://clip.cafe/back-the-future-1985/silence-earthling/",
+   "https://catalog.afi.com/Film/57897-BACK-TO-THE-FUTURE-PART-II"
   ],
-  "status": "timing review pending",
+  "status": "targeted subtitle timing review; full playback review pending",
   "timing": "Whole elapsed minutes, encoded as film × 1000 + minute. Reviewed dialogue anchors are rounded up and grouped scene summaries may be delayed. Unreviewed positions remain estimates and require reference-cut playback before spoiler-safe production use.",
   "timing_review": [
    "Part II: cafe confrontation around 00:16, Griff’s jail outcome at 00:24, future household and Needles from 00:29 through 00:37, workshop explanation at 00:53, courier delivery at 01:38–01:39, 1885 confirmation at 01:40 and return to Doc at 01:41–01:42.",
    "Part III: Doc introduces the children about 01:49:44 on the cited clip alignment."
-  ]
+  ],
+  "targeted_timing_review": [
+   "Back to the Future: the clip of Marty’s costumed visit starts around 01:02:38. The grouped summary for minute 63 shows the visit, while the subsequent summary covers its effect on George.",
+   "Part II: the summary at minute 16 describes Marty preparing the impersonation. The keyword naming Marty Jr. now appears at minute 24, after his card becomes visible at minute 17. This edit does not independently confirm the first spoken use of his full name."
+  ],
+  "integration": "Supersedes rebuild package 22 for this title."
  }
 }

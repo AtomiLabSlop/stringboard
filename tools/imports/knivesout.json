@@ -414,26 +414,26 @@
   ],
   [
    2118,
-   "Blanc's Explanation",
-   "Blanc identifies Miles as the killer and explains the drink Duke was given. Helen brings back the original napkin, and Miles destroys it before the others will back her story.",
+   "Blanc’s Explanation",
+   "Blanc explains how Duke was poisoned and identifies Miles as the killer. Helen brings the original napkin to the group.",
    [
     "Blanc",
-    "Miles",
     "Duke",
-    "Helen",
+    "Andi",
+    "Miles",
     "napkin"
    ]
   ],
   [
    2126,
    "Breaking the Collection",
-   "The others hesitate to testify without the napkin. Helen begins breaking Miles's collection, and the guests briefly join in before she goes further.",
+   "After Miles burns the napkin, the others hesitate to testify. Helen begins breaking his collection.",
    [
     "Helen",
     "Miles",
+    "napkin",
     "collection",
-    "guests",
-    "evidence"
+    "guests"
    ]
   ],
   [
@@ -964,7 +964,7 @@
      "He promotes Klear to his guests."
     ],
     [
-     2118,
+     2117,
      "Blanc identifies him as Andi and Duke's killer."
     ],
     [
@@ -983,7 +983,7 @@
    "from": 2023,
    "facts": [
     [
-     2078,
+     2072,
      "Helen reveals that Andi died before the island trip."
     ],
     [
@@ -991,22 +991,22 @@
      "Andi had recovered the napkin after losing her case against Miles."
     ],
     [
-     2118,
+     2117,
      "Blanc explains how Miles killed her and took the envelope."
     ]
    ],
    "main": false,
-   "dead": 2078,
+   "dead": 2072,
    "rename": []
   },
   {
    "id": "helen",
    "name": "Helen Brand",
    "role": "Andi's twin sister",
-   "from": 2078,
+   "from": 2072,
    "facts": [
     [
-     2078,
+     2072,
      "She asks Blanc to investigate Andi's death and agrees to take her place."
     ],
     [
@@ -1037,11 +1037,15 @@
      "He is one of the people receiving a box."
     ],
     [
+     2017,
+     "He asks whether a drink contains pineapple and says he avoids it."
+    ],
+    [
      2062,
      "He collapses and dies after taking a drink."
     ],
     [
-     2118,
+     2115,
      "Blanc explains the significance of his pineapple allergy."
     ]
    ],
@@ -1451,6 +1455,11 @@
  ],
  "links": [
   [
+   "harlan",
+   "fran",
+   1003
+  ],
+  [
    "elliott",
    "blanc",
    1005
@@ -1467,8 +1476,13 @@
   ],
   [
    "harlan",
-   "fran",
-   1003
+   "joni",
+   1019
+  ],
+  [
+   "harlan",
+   "ransom",
+   1019
   ],
   [
    "harlan",
@@ -1479,16 +1493,6 @@
    "marta",
    "blanc",
    1026
-  ],
-  [
-   "harlan",
-   "joni",
-   1019
-  ],
-  [
-   "harlan",
-   "ransom",
-   1019
   ],
   [
    "marta",
@@ -1507,13 +1511,13 @@
   ],
   [
    "miles",
-   "claire",
-   2008
+   "lionel",
+   2002
   ],
   [
    "miles",
-   "lionel",
-   2002
+   "claire",
+   2008
   ],
   [
    "miles",
@@ -1536,19 +1540,19 @@
    2023
   ],
   [
-   "miles",
-   "andi",
-   2086
-  ],
-  [
    "helen",
    "andi",
-   2078
+   2072
   ],
   [
    "helen",
    "blanc",
-   2078
+   2072
+  ],
+  [
+   "miles",
+   "andi",
+   2086
   ],
   [
    "jud",
@@ -1557,13 +1561,13 @@
   ],
   [
    "jud",
-   "martha",
-   3015
+   "samson",
+   3009
   ],
   [
    "jud",
-   "samson",
-   3009
+   "martha",
+   3015
   ],
   [
    "wicks",
@@ -1613,102 +1617,102 @@
   [
    "harlan",
    "linda",
-   1034
+   1040
   ],
   [
    "harlan",
    "walt",
-   1034
+   1040
   ],
   [
    "linda",
    "richard",
-   1034
+   1040
   ],
   [
    "linda",
    "ransom",
-   1034
+   1040
   ],
   [
    "richard",
    "ransom",
-   1034
+   1040
   ],
   [
    "joni",
    "meg",
-   1049
+   1054
   ],
   [
    "meg",
    "marta",
-   1049
+   1054
   ],
   [
    "blanc",
    "ransom",
-   1118
+   1122
   ],
   [
    "duke",
    "whiskey",
-   2045
+   2047
   ],
   [
    "helen",
    "miles",
-   2100
+   2102
   ],
   [
    "wicks",
    "grace",
-   3025
+   3030
   ],
   [
    "wicks",
    "prentice",
-   3025
+   3030
   ],
   [
    "grace",
    "prentice",
-   3025
+   3030
   ],
   [
    "wicks",
    "vera",
-   3025
+   3030
   ],
   [
    "wicks",
    "lee",
-   3025
+   3030
   ],
   [
    "wicks",
    "simone",
-   3025
+   3030
   ],
   [
    "jud",
    "scott",
-   3055
+   3061
   ],
   [
    "blanc",
    "wicks",
-   3055
+   3061
   ],
   [
    "wicks",
    "cy",
-   3080
+   3084
   ],
   [
    "martha",
    "grace",
-   3136
+   3140
   ]
  ],
  "couples": [
@@ -1732,11 +1736,6 @@
    1007
   ],
   [
-   "harlan",
-   "walt",
-   1019
-  ],
-  [
    "linda",
    "ransom",
    1007
@@ -1745,6 +1744,11 @@
    "richard",
    "ransom",
    1010
+  ],
+  [
+   "harlan",
+   "walt",
+   1019
   ],
   [
    "joni",
@@ -1757,38 +1761,43 @@
    3015
   ],
   [
-   "wicks",
-   "cy",
-   3084
-  ],
-  [
    "prentice",
    "grace",
    3015
   ],
   [
+   "wicks",
+   "cy",
+   3084
+  ],
+  [
    "vera",
    "cy",
-   3025
+   3030
   ]
  ],
  "notes": {
   "sources": [
-   "https://lionsgate.brightspotcdn.com/fb/14/23cd58a147afbb5c758ecb3dff0a/knivesout-final.pdf",
    "https://jwlfyc-public-us-east-1.s3.amazonaws.com/1671199094510-go-screenplay_clean_wga48.pdf",
    "https://behavenet.com/movie/knives-out",
    "https://behavenet.com/movie/glass-onion-a-knives-out-mystery",
    "https://behavenet.com/movie/wake-up-dead-man-a-knives-out-mystery",
    "https://www.netflix.com/tudum/articles/glass-onion-ending-explained",
    "https://www.netflix.com/tudum/articles/wake-up-dead-man-ending-explained",
-   "https://www.subzin.com/movie/glass-onion-a-knives-out-mystery-2022"
+   "https://www.subzin.com/movie/glass-onion-a-knives-out-mystery-2022",
+   "https://www.subtitlecat.com/subs/428/Glass%20Onion%20UK.html"
   ],
-  "status": "timing review pending",
+  "status": "targeted subtitle timing review; full playback review pending",
   "timing": "Positions are completed elapsed minutes encoded as film × 1000 + minute. Scene summaries are grouped at conservative checkpoints after the underlying dialogue when a timed anchor is available. The final checkpoints remain within the release runtimes, including credits. Other minute positions are conservative estimates and require reference-cut playback before spoiler-safe production use.",
   "timing_review": [
    "Knives Out: body discovery around 00:02, study flashback at about 00:53, Fran found around 01:37, toxicology report around 01:41 and Fran’s death reported at about 01:57.",
    "Glass Onion: Duke confirmed dead around 01:00, Helen’s account introduced around 01:11, Helen searches the rooms around 01:40 and the second reconstruction around 01:47–01:59.",
    "Wake Up Dead Man: death at the service around 00:35, coffin sequence around 01:05, Samson’s death apparent by 01:37, Blanc’s reconstruction at about 01:49 and Martha’s revelations around 02:01–02:10."
-  ]
+  ],
+  "targeted_timing_review": [
+   "Glass Onion English track: Duke mentions avoiding pineapple at 00:16:29. Helen discloses her twin’s death at 01:11:19. Blanc identifies pineapple juice at 01:54:46.",
+   "The minute-117 placement for the combined accusation is provisional. The napkin burning is acknowledged at 01:57:48. The grouped summary covers it at minute 126 alongside Helen’s response."
+  ],
+  "integration": "Supersedes rebuild package 09 for this title."
  }
 }

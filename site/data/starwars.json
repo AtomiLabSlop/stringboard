@@ -75,7 +75,7 @@
   {
    "ch": 1024,
    "title": "A Fragment of the Message",
-   "text": "Luke sees part of a recording of Leia while cleaning R2-D2. The droid leaves the farm to look for someone named Obi-Wan Kenobi.",
+   "text": "Luke sees part of a recording of Leia while cleaning R2-D2. The droid leaves the farm to look for the person addressed in the message.",
    "kw": [
     "Luke",
     "Leia",
@@ -87,13 +87,13 @@
   {
    "ch": 1032,
    "title": "Ben Kenobi",
-   "text": "Ben helps Luke after an attack in the desert. He explains something of the Jedi and gives Luke a lightsaber that belonged to his father.",
+   "text": "Ben helps Luke after an attack in the desert and identifies himself as Obi-Wan. He tells Luke about the Jedi and gives him his father’s lightsaber.",
    "kw": [
     "Luke",
-    "Ben",
+    "Ben Kenobi",
+    "Obi-Wan",
     "lightsaber",
-    "Jedi",
-    "Sand People"
+    "Jedi"
    ]
   },
   {
@@ -518,25 +518,25 @@
   },
   {
    "ch": 3080,
-   "title": "Luke Surrenders",
-   "text": "Luke tells Leia about their family. He surrenders to Vader in the hope of reaching him.",
+   "title": "On the Walkway",
+   "text": "Luke speaks to Leia away from the others. He prepares to leave the group behind.",
    "kw": [
     "Luke",
     "Leia",
-    "Vader",
     "Endor",
-    "family"
+    "walkway",
+    "Rebels"
    ]
   },
   {
    "ch": 3088,
-   "title": "The Emperor's Trap",
-   "text": "The Emperor reveals that the Rebels are expected. The Imperial fleet blocks their retreat while troops move against the ground team.",
+   "title": "Luke Surrenders",
+   "text": "Luke tells Leia about their family and surrenders to Vader. The Emperor reveals that the Rebels are expected.",
    "kw": [
-    "Emperor",
     "Luke",
-    "Rebels",
-    "fleet",
+    "Leia",
+    "Vader",
+    "Emperor",
     "Endor"
    ]
   },
@@ -1201,197 +1201,614 @@
    ]
   },
   {
-   "ch": 7025,
-   "title": "The missing map",
-   "text": "Poe Dameron entrusts a map to BB-8 after a First Order assault. A defecting stormtrooper helps Poe escape, and the droid meets a scavenger named Rey.",
+   "ch": 7008,
+   "title": "The Map on Jakku",
+   "text": "Poe receives a map fragment and sends BB-8 away with it. First Order troops attack the settlement.",
    "kw": [
     "Poe",
+    "Lor San Tekka",
     "BB-8",
-    "Finn",
-    "Rey",
     "Jakku",
-    "Kylo Ren"
-   ]
-  },
-  {
-   "ch": 7050,
-   "title": "The Falcon returns",
-   "text": "Rey and Finn escape Jakku and encounter Han Solo and Chewbacca. They seek assistance in delivering BB-8 to the Resistance.",
-   "kw": [
-    "Rey",
-    "Finn",
-    "Han",
-    "Chewbacca",
-    "Falcon",
-    "BB-8"
-   ]
-  },
-  {
-   "ch": 7075,
-   "title": "Maz's castle",
-   "text": "Rey encounters a lightsaber linked to the past and experiences a disturbing vision. The First Order attacks, captures Rey and demonstrates the power of Starkiller Base.",
-   "kw": [
-    "Maz",
-    "Rey",
-    "Kylo",
-    "Starkiller Base",
-    "Resistance",
-    "Finn"
-   ]
-  },
-  {
-   "ch": 7100,
-   "title": "The Resistance mission",
-   "text": "Han reunites with Leia and the Resistance organizes an operation against Starkiller Base. Rey discovers that she can resist Kylo's attempts to control her.",
-   "kw": [
-    "Leia",
-    "Han",
-    "Kylo",
-    "Rey",
-    "Finn",
-    "Poe"
-   ]
-  },
-  {
-   "ch": 7138,
-   "title": "The bridge and the island",
-   "text": "Han confronts his son Kylo Ren and is killed. Rey defeats Kylo during the escape, the Resistance destroys Starkiller Base, and Rey finds Luke Skywalker on a remote island.",
-   "kw": [
-    "Han",
-    "Kylo",
-    "Rey",
-    "Luke",
-    "Starkiller Base",
-    "Ahch-To"
-   ]
-  },
-  {
-   "ch": 8030,
-   "title": "A fleet in retreat",
-   "text": "The Resistance evacuates its base and suffers heavy losses while escaping the First Order. Rey attempts to persuade Luke to return, but he refuses to resume his former role.",
-   "kw": [
-    "Poe",
-    "Leia",
-    "Holdo",
-    "Rey",
-    "Luke",
     "First Order"
    ]
   },
   {
-   "ch": 8065,
-   "title": "Hidden connections",
-   "text": "Rey begins learning about Luke's past while experiencing a connection to Kylo Ren. Finn and Rose travel to Canto Bight seeking assistance with the Resistance's escape.",
+   "ch": 7016,
+   "title": "A Scavenger's Day",
+   "text": "Rey searches a wreck for parts and takes them to the settlement. She comes across BB-8 in the desert.",
    "kw": [
     "Rey",
-    "Kylo",
-    "Luke",
-    "Finn",
-    "Rose",
-    "Canto Bight"
+    "BB-8",
+    "Jakku",
+    "wreck",
+    "scavenger"
    ]
   },
   {
-   "ch": 8095,
-   "title": "The competing memories",
-   "text": "Rey hears conflicting accounts of the destruction of Luke's Jedi school. Finn and Rose enlist DJ, and Rey leaves to confront Kylo despite Luke's warnings.",
+   "ch": 7024,
+   "title": "Leaving the First Order",
+   "text": "A stormtrooper helps Poe escape and receives the name Finn. Their fighter crashes on Jakku.",
    "kw": [
-    "Luke",
+    "Poe",
+    "Finn",
+    "Jakku",
+    "fighter",
+    "stormtrooper"
+   ]
+  },
+  {
+   "ch": 7032,
+   "title": "The Falcon",
+   "text": "Finn meets Rey and BB-8. They flee the attack on the settlement aboard an old freighter.",
+   "kw": [
+    "Finn",
+    "Rey",
+    "BB-8",
+    "Falcon",
+    "Jakku"
+   ]
+  },
+  {
+   "ch": 7040,
+   "title": "The Ship's Owners",
+   "text": "Han and Chewbacca intercept the Falcon. The newcomers learn what BB-8 is carrying.",
+   "kw": [
+    "Han",
+    "Chewbacca",
+    "Rey",
+    "BB-8",
+    "map"
+   ]
+  },
+  {
+   "ch": 7048,
+   "title": "Boarding Parties",
+   "text": "Crews looking for Han board the ship. Rey and Finn escape with Han and Chewbacca after creatures break loose.",
+   "kw": [
+    "Han",
+    "Rey",
+    "Finn",
+    "Chewbacca",
+    "creatures"
+   ]
+  },
+  {
+   "ch": 7056,
+   "title": "Takodana",
+   "text": "Han brings the group to Maz's castle. Finn looks for a way to leave while Rey is drawn to something below the castle.",
+   "kw": [
+    "Han",
+    "Maz",
+    "Rey",
+    "Finn",
+    "Takodana"
+   ]
+  },
+  {
+   "ch": 7064,
+   "title": "The Lightsaber",
+   "text": "Rey touches a lightsaber and experiences a vision. She runs from the castle after speaking with Maz.",
+   "kw": [
+    "Rey",
+    "Maz",
+    "lightsaber",
+    "vision",
+    "castle"
+   ]
+  },
+  {
+   "ch": 7072,
+   "title": "Starkiller Base Fires",
+   "text": "The First Order fires its weapon at the Hosnian system. Its forces attack the castle as the fugitives try to escape.",
+   "kw": [
+    "Hux",
+    "Starkiller Base",
+    "Hosnian system",
+    "castle",
+    "First Order"
+   ]
+  },
+  {
+   "ch": 7080,
+   "title": "The Resistance Arrives",
+   "text": "Resistance fighters attack over Takodana. Kylo Ren takes Rey prisoner while Han encounters Leia.",
+   "kw": [
+    "Rey",
+    "Kylo",
+    "Han",
+    "Leia",
+    "Resistance"
+   ]
+  },
+  {
+   "ch": 7088,
+   "title": "Planning the Assault",
+   "text": "The Resistance studies Starkiller Base and plans an attack. Finn volunteers to go to the base with Han and Chewbacca.",
+   "kw": [
+    "Finn",
+    "Han",
+    "Chewbacca",
+    "Resistance",
+    "Starkiller Base"
+   ]
+  },
+  {
+   "ch": 7096,
+   "title": "Rey's Escape",
+   "text": "Rey resists Kylo Ren's interrogation and escapes her restraints. Han and the others force an officer to help lower the shields.",
+   "kw": [
+    "Rey",
+    "Kylo",
+    "Han",
+    "Phasma",
+    "shields"
+   ]
+  },
+  {
+   "ch": 7104,
+   "title": "The Walkway",
+   "text": "Han approaches Kylo Ren in the base. Kylo kills him as the others watch.",
+   "kw": [
+    "Han",
     "Kylo",
     "Rey",
-    "DJ",
-    "Rose",
+    "Finn",
+    "walkway"
+   ]
+  },
+  {
+   "ch": 7112,
+   "title": "In the Snow",
+   "text": "Kylo injures Finn during a fight outside. Rey takes up the lightsaber and holds Kylo off.",
+   "kw": [
+    "Rey",
+    "Finn",
+    "Kylo",
+    "lightsaber",
+    "snow"
+   ]
+  },
+  {
+   "ch": 7120,
+   "title": "Destroying the Base",
+   "text": "Resistance fighters destroy Starkiller Base. Rey and Chewbacca escape with the injured Finn.",
+   "kw": [
+    "Resistance",
+    "Starkiller Base",
+    "Rey",
+    "Chewbacca",
     "Finn"
    ]
   },
   {
-   "ch": 8125,
-   "title": "The throne room",
-   "text": "Kylo kills Snoke and offers Rey a place at his side, but she refuses. Holdo sacrifices herself to protect fleeing Resistance survivors, while Finn and Rose escape the First Order flagship.",
+   "ch": 7128,
+   "title": "The Completed Map",
+   "text": "R2-D2 provides the missing map data. Rey travels with Chewbacca to find Luke and offers him the lightsaber.",
+   "kw": [
+    "R2-D2",
+    "map",
+    "Rey",
+    "Luke",
+    "lightsaber"
+   ]
+  },
+  {
+   "ch": 8008,
+   "title": "The Evacuation",
+   "text": "Poe delays a First Order attack while the Resistance evacuates. Paige completes the bombing run at the cost of her life.",
+   "kw": [
+    "Poe",
+    "Paige",
+    "bombers",
+    "Resistance",
+    "dreadnought"
+   ]
+  },
+  {
+   "ch": 8016,
+   "title": "On Ahch-To",
+   "text": "Rey offers Luke the lightsaber and asks him to return. He refuses and sets it aside.",
+   "kw": [
+    "Rey",
+    "Luke",
+    "Ahch-To",
+    "lightsaber",
+    "Resistance"
+   ]
+  },
+  {
+   "ch": 8024,
+   "title": "Across the Bridge",
+   "text": "The First Order tracks the fleet through hyperspace. An attack destroys the bridge, and Leia returns to the ship after being blown into space.",
+   "kw": [
+    "Leia",
+    "First Order",
+    "bridge",
+    "fleet",
+    "hyperspace"
+   ]
+  },
+  {
+   "ch": 8032,
+   "title": "The New Command",
+   "text": "Holdo assumes command while Leia recovers. Finn encounters Rose as he prepares to leave the ship.",
+   "kw": [
+    "Holdo",
+    "Leia",
+    "Finn",
+    "Rose",
+    "Resistance"
+   ]
+  },
+  {
+   "ch": 8040,
+   "title": "A Plan for the Tracker",
+   "text": "Finn and Rose work out how to interfere with the tracking device. Rey begins to experience a connection with Kylo Ren.",
+   "kw": [
+    "Finn",
+    "Rose",
+    "tracker",
+    "Rey",
+    "Kylo"
+   ]
+  },
+  {
+   "ch": 8048,
+   "title": "Canto Bight",
+   "text": "Finn and Rose reach a casino city to look for someone who can get them aboard the enemy ship.",
+   "kw": [
+    "Finn",
+    "Rose",
+    "Canto Bight",
+    "casino",
+    "codebreaker"
+   ]
+  },
+  {
+   "ch": 8056,
+   "title": "Luke's Lessons",
+   "text": "Luke teaches Rey about the Force. Her attention is drawn to a place beneath the island.",
+   "kw": [
+    "Luke",
+    "Rey",
+    "Force",
+    "Ahch-To",
+    "island"
+   ]
+  },
+  {
+   "ch": 8064,
+   "title": "Leaving the Casino City",
+   "text": "Finn and Rose end up in a cell with a man who knows another way out. They escape the city together.",
+   "kw": [
+    "Finn",
+    "Rose",
+    "DJ",
+    "cell",
+    "Canto Bight"
+   ]
+  },
+  {
+   "ch": 8072,
+   "title": "The Cave",
+   "text": "Rey enters the place beneath the island and seeks answers about her family. She tells Kylo what she saw.",
+   "kw": [
+    "Rey",
+    "Kylo",
+    "cave",
+    "family",
+    "Ahch-To"
+   ]
+  },
+  {
+   "ch": 8080,
+   "title": "What Happened at the Temple",
+   "text": "Rey presses Luke about his last encounter with Ben Solo as his student. Luke explains what he did that night.",
+   "kw": [
+    "Rey",
+    "Luke",
+    "Ben Solo",
+    "temple",
+    "student"
+   ]
+  },
+  {
+   "ch": 8088,
+   "title": "The Fleet's Escape Plan",
+   "text": "Poe challenges Holdo while Finn, Rose and DJ approach the enemy ship. Rey leaves the island to find Kylo.",
+   "kw": [
+    "Poe",
+    "Holdo",
+    "Finn",
+    "Rose",
+    "Rey"
+   ]
+  },
+  {
+   "ch": 8096,
+   "title": "Before Snoke",
+   "text": "Kylo brings Rey to Snoke. Finn and Rose are caught before they can complete their task.",
    "kw": [
     "Snoke",
-    "Kylo",
     "Rey",
-    "Holdo",
+    "Kylo",
     "Finn",
     "Rose"
    ]
   },
   {
-   "ch": 8152,
-   "title": "The stand on Crait",
-   "text": "Luke appears to confront Kylo, allowing the remaining Resistance fighters to escape. His appearance is revealed as a projection, and he dies peacefully on Ahch-To.",
+   "ch": 8104,
+   "title": "The Throne Room",
+   "text": "Kylo kills Snoke and fights his guards alongside Rey. He then asks Rey to join him.",
    "kw": [
-    "Luke",
     "Kylo",
-    "Leia",
+    "Snoke",
     "Rey",
+    "guards",
+    "throne room"
+   ]
+  },
+  {
+   "ch": 8112,
+   "title": "The Turn",
+   "text": "The First Order targets the fleeing transports. Holdo turns the cruiser and jumps through the enemy flagship.",
+   "kw": [
+    "Holdo",
+    "cruiser",
+    "transports",
+    "flagship",
+    "hyperspace"
+   ]
+  },
+  {
+   "ch": 8120,
+   "title": "Out of the Hangar",
+   "text": "Finn confronts Phasma and escapes with Rose. The survivors gather in the old base on Crait.",
+   "kw": [
+    "Finn",
+    "Phasma",
+    "Rose",
     "Crait",
-    "Resistance"
+    "hangar"
    ]
   },
   {
-   "ch": 9030,
-   "title": "A hidden fleet",
-   "text": "Kylo locates the returned Emperor, who reveals a concealed fleet and promises him power. Rey and her friends begin seeking a route to the hidden Sith world.",
+   "ch": 8128,
+   "title": "The Battle on Crait",
+   "text": "The First Order advances toward the base. Rose stops Finn from continuing his attack on the siege cannon.",
    "kw": [
-    "Palpatine",
+    "Rose",
+    "Finn",
+    "Crait",
+    "cannon",
+    "First Order"
+   ]
+  },
+  {
+   "ch": 8136,
+   "title": "Luke's Last Stand",
+   "text": "Luke appears before the First Order and keeps Kylo occupied. The Resistance finds another way out of the mine.",
+   "kw": [
+    "Luke",
     "Kylo",
-    "Rey",
-    "Exegol",
-    "Wayfinder",
-    "Resistance"
+    "Crait",
+    "Resistance",
+    "mine"
    ]
   },
   {
-   "ch": 9060,
-   "title": "The search for a wayfinder",
-   "text": "The group follows clues through Pasaana and Kijimi, where a droid specialist helps translate an inscription. Rey learns that Chewbacca has survived an earlier incident.",
+   "ch": 8144,
+   "title": "The Survivors",
+   "text": "Luke dies after projecting himself to Crait. The survivors leave on the Falcon, and a child on Canto Bight looks toward the stars.",
    "kw": [
-    "Pasaana",
-    "Lando",
-    "Kijimi",
-    "Babu Frik",
-    "Chewbacca",
-    "C-3PO"
+    "Luke",
+    "Falcon",
+    "Resistance",
+    "Canto Bight",
+    "stars"
    ]
   },
   {
-   "ch": 9090,
-   "title": "The family revelation",
-   "text": "Kylo reveals Rey's connection to Palpatine. Their conflict continues at the wreckage of the Death Star, where Leia reaches out to her son before dying and Rey heals him.",
+   "ch": 9008,
+   "title": "The Hidden Fleet",
+   "text": "Kylo finds Palpatine on Exegol and learns of a fleet hidden there. He is told to find Rey.",
    "kw": [
-    "Rey",
+    "Kylo",
     "Palpatine",
+    "Exegol",
+    "fleet",
+    "Rey"
+   ]
+  },
+  {
+   "ch": 9016,
+   "title": "The Search Begins",
+   "text": "The Resistance learns more about the threat. Rey and her friends look for a way to reach Exegol.",
+   "kw": [
+    "Rey",
+    "Resistance",
+    "Exegol",
+    "Finn",
+    "Poe"
+   ]
+  },
+  {
+   "ch": 9024,
+   "title": "Pasaana",
+   "text": "The group reaches a festival and meets Lando. First Order troops pursue them away from the crowds.",
+   "kw": [
+    "Rey",
+    "Lando",
+    "Pasaana",
+    "festival",
+    "First Order"
+   ]
+  },
+  {
+   "ch": 9032,
+   "title": "The Dagger",
+   "text": "The group finds a dagger in a tunnel. Rey helps an injured creature before the group continues.",
+   "kw": [
+    "Rey",
+    "dagger",
+    "tunnel",
+    "creature",
+    "Finn"
+   ]
+  },
+  {
+   "ch": 9040,
+   "title": "The Transport",
+   "text": "Rey and Kylo struggle over a transport. Rey loses control of lightning and believes Chewbacca was aboard the destroyed craft.",
+   "kw": [
+    "Rey",
+    "Kylo",
+    "Chewbacca",
+    "transport",
+    "lightning"
+   ]
+  },
+  {
+   "ch": 9048,
+   "title": "Kijimi",
+   "text": "Poe seeks help from Zorii. Babu Frik works on C-3PO so the group can read the dagger's inscription.",
+   "kw": [
+    "Poe",
+    "Zorii",
+    "Babu Frik",
+    "C-3PO",
+    "Kijimi"
+   ]
+  },
+  {
+   "ch": 9056,
+   "title": "A Rescue Aboard Ship",
+   "text": "The group learns Chewbacca is alive and boards the ship holding him. Rey searches for the dagger.",
+   "kw": [
+    "Chewbacca",
+    "Rey",
+    "Poe",
+    "Finn",
+    "Star Destroyer"
+   ]
+  },
+  {
+   "ch": 9064,
+   "title": "Help from Hux",
+   "text": "Hux reveals why he is helping the prisoners. Rey confronts Kylo about the search for her family.",
+   "kw": [
+    "Rey",
+    "Kylo",
+    "Hux",
+    "prisoners",
+    "Star Destroyer"
+   ]
+  },
+  {
+   "ch": 9072,
+   "title": "Rey’s Family",
+   "text": "Kylo reveals Rey’s relationship to Palpatine. Pryde identifies Hux as the spy, and the search takes the group to the remains of the second Death Star.",
+   "kw": [
+    "Rey",
+    "Kylo",
+    "Palpatine",
+    "Hux",
+    "Death Star"
+   ]
+  },
+  {
+   "ch": 9080,
+   "title": "The Wayfinder",
+   "text": "Rey locates the wayfinder, but Kylo destroys it. They fight on the wreck as Leia reaches out to her son.",
+   "kw": [
+    "Rey",
     "Kylo",
     "Leia",
-    "Death Star",
-    "Wayfinder"
+    "wayfinder",
+    "wreck"
    ]
   },
   {
-   "ch": 9110,
-   "title": "A return to the light",
-   "text": "Ben abandons his former identity after recalling his father, while Rey seeks isolation on Ahch-To. Luke's spirit encourages her to face the Emperor, and the Resistance prepares to follow her route.",
+   "ch": 9088,
+   "title": "A Choice at the Wreck",
+   "text": "Rey heals Kylo after injuring him and leaves. He sees Han and abandons his lightsaber.",
    "kw": [
-    "Ben",
-    "Han",
-    "Luke",
     "Rey",
-    "Exegol",
-    "Resistance"
+    "Kylo",
+    "Han",
+    "Leia",
+    "lightsaber"
    ]
   },
   {
-   "ch": 9142,
-   "title": "The final confrontation",
-   "text": "Rey defeats Palpatine with the support of the Jedi, and Ben sacrifices his life to revive her. The Resistance defeats the Sith fleet, and Rey later adopts the Skywalker name.",
+   "ch": 9096,
+   "title": "Back to Ahch-To",
+   "text": "Rey goes to the island where Luke trained her. Luke encourages her to face Palpatine and helps her prepare to leave.",
+   "kw": [
+    "Rey",
+    "Luke",
+    "Ahch-To",
+    "Palpatine",
+    "starfighter"
+   ]
+  },
+  {
+   "ch": 9104,
+   "title": "The Route to Exegol",
+   "text": "Rey transmits her route so the Resistance can follow. Poe prepares to lead its attack on the fleet.",
+   "kw": [
+    "Rey",
+    "Poe",
+    "Resistance",
+    "Exegol",
+    "route"
+   ]
+  },
+  {
+   "ch": 9112,
+   "title": "The Throne",
+   "text": "Rey confronts Palpatine. Ben reaches Exegol and fights his way to her as the battle begins above them.",
+   "kw": [
+    "Rey",
+    "Palpatine",
+    "Ben",
+    "Exegol",
+    "fleet"
+   ]
+  },
+  {
+   "ch": 9120,
+   "title": "The Battle Turns",
+   "text": "Palpatine draws strength from Rey and Ben and attacks the fleet. Lando arrives with allies while Finn and Jannah attack the command ship.",
+   "kw": [
+    "Palpatine",
+    "Rey",
+    "Ben",
+    "Lando",
+    "Jannah"
+   ]
+  },
+  {
+   "ch": 9128,
+   "title": "Rey and Ben",
+   "text": "Rey turns Palpatine's attack back on him. Ben revives Rey and dies afterward.",
    "kw": [
     "Rey",
     "Ben",
     "Palpatine",
-    "Exegol",
-    "Resistance",
+    "Force",
+    "Exegol"
+   ]
+  },
+  {
+   "ch": 9136,
+   "title": "A Name on Tatooine",
+   "text": "The Resistance celebrates. Rey buries the lightsabers at the Lars homestead and gives her name as Rey Skywalker.",
+   "kw": [
+    "Rey",
+    "Tatooine",
+    "lightsabers",
+    "homestead",
     "Skywalker"
    ]
   }
@@ -1426,16 +1843,16 @@
      "His father saves him."
     ],
     [
-     103,
-     "Reveals his role in Ben Solo's downfall."
+     111,
+     "Rey finds him on Ahch-To."
     ],
     [
-     105,
-     "Dies after projecting himself to Crait."
+     129,
+     "He dies after projecting himself to Crait."
     ]
    ],
    "main": true,
-   "dead": 105
+   "dead": 129
   },
   {
    "id": "leia",
@@ -1458,24 +1875,16 @@
      "She escapes the Death Star."
     ],
     [
-     39,
+     40,
      "Luke tells her Vader is their father."
     ],
     [
-     99,
-     "Leads the Resistance and is Kylo's mother."
-    ],
-    [
-     105,
-     "Escapes Crait with the survivors."
-    ],
-    [
-     108,
-     "Dies after reaching out to her son through the Force."
+     140,
+     "She dies after reaching out to her son."
     ]
    ],
    "main": true,
-   "dead": 108
+   "dead": 140
   },
   {
    "id": "han",
@@ -1502,16 +1911,12 @@
      "Leia releases him."
     ],
     [
-     99,
-     "Is Ben Solo's father."
-    ],
-    [
-     100,
-     "Is killed by his son."
+     108,
+     "Kylo kills him on Starkiller Base."
     ]
    ],
    "main": true,
-   "dead": 100
+   "dead": 108
   },
   {
    "id": "chewie",
@@ -1528,14 +1933,6 @@
     [
      29,
      "He leaves with Lando to look for Han."
-    ],
-    [
-     100,
-     "Loses his longtime companion Han."
-    ],
-    [
-     107,
-     "Is revealed alive after Rey fears she killed him."
     ]
    ]
   },
@@ -1654,10 +2051,6 @@
     [
      60,
      "He is with Anakin when the control ship is destroyed."
-    ],
-    [
-     100,
-     "Provides the missing section of Luke's map."
     ]
    ]
   },
@@ -1680,10 +2073,6 @@
     [
      38,
      "The Ewoks take special interest in him."
-    ],
-    [
-     107,
-     "Undergoes a memory reset to translate a Sith inscription."
     ]
    ]
   },
@@ -1747,11 +2136,15 @@
   {
    "id": "jabba",
    "n": "Jabba the Hutt",
-   "r": "Palace ruler",
-   "a": 31,
+   "r": "Han’s creditor",
+   "a": 6,
    "x": 1200,
    "y": 739,
    "f": [
+    [
+     6,
+     "Han owes him money and is being pursued over the debt."
+    ],
     [
      31,
      "He keeps the droids when they deliver Luke's message."
@@ -1812,14 +2205,6 @@
     [
      44,
      "He flies the Falcon out of the exploding station."
-    ],
-    [
-     107,
-     "Helps Rey's group on Pasaana."
-    ],
-    [
-     110,
-     "Returns with reinforcements at Exegol."
     ]
    ]
   },
@@ -1880,18 +2265,15 @@
      "He proclaims the Galactic Empire."
     ],
     [
-     106,
-     "Returns on Exegol."
+     130,
+     "Kylo finds him alive on Exegol."
     ],
     [
-     108,
-     "Is revealed as Rey's grandfather."
-    ],
-    [
-     110,
-     "Is defeated again by Rey."
+     145,
+     "Rey turns his attack back on him and kills him."
     ]
    ],
+   "dead": 145,
    "rs": [
     [
      86,
@@ -1914,13 +2296,8 @@
     [
      41,
      "He realizes the station is operational."
-    ],
-    [
-     101,
-     "Dies during the Resistance retreat."
     ]
-   ],
-   "dead": 101
+   ]
   },
   {
    "id": "mon",
@@ -2009,10 +2386,6 @@
     [
      21,
      "Yoda agrees to teach Luke."
-    ],
-    [
-     105,
-     "Luke's final act inspires the Resistance."
     ]
    ]
   },
@@ -2325,85 +2698,59 @@
   {
    "id": "rey",
    "n": "Rey",
-   "r": "Jakku scavenger",
-   "a": 96,
+   "r": "Scavenger",
+   "a": 97,
    "x": 302,
    "y": 121,
    "f": [
     [
-     96,
-     "Finds BB-8 on Jakku."
-    ],
-    [
      97,
-     "Escapes with Finn aboard the Falcon."
+     "She finds BB-8 on Jakku."
     ],
     [
-     98,
-     "Experiences a vision after touching a lightsaber."
+     111,
+     "She reaches Luke's island."
     ],
     [
-     100,
-     "Defeats Kylo and finds Luke."
+     138,
+     "Kylo tells her that Palpatine is her grandfather."
     ],
     [
-     104,
-     "Rejects Kylo's offer to rule beside him."
-    ],
-    [
-     108,
-     "Learns she is Palpatine's granddaughter."
-    ],
-    [
-     110,
-     "Defeats Palpatine and adopts the Skywalker name."
+     146,
+     "She takes the name Skywalker."
     ]
    ],
-   "main": true,
    "rs": [
     [
-     110,
+     146,
      "Rey Skywalker"
     ]
    ]
   },
   {
    "id": "finn",
-   "n": "FN-2187",
-   "r": "First Order stormtrooper",
+   "n": "Stormtrooper",
+   "r": "First Order trooper",
    "a": 96,
    "x": 884,
    "y": 544,
    "f": [
     [
-     96,
-     "Defects and helps Poe escape; Poe names him Finn."
+     98,
+     "He leaves the First Order with Poe."
     ],
     [
-     97,
-     "Meets Rey and escapes Jakku."
+     116,
+     "He works with Rose on a plan to stop the tracker."
     ],
     [
-     100,
-     "Is injured confronting Kylo."
-    ],
-    [
-     102,
-     "Travels with Rose to Canto Bight."
-    ],
-    [
-     105,
-     "Survives the stand on Crait."
-    ],
-    [
-     110,
-     "Helps the Resistance defeat the Sith fleet."
+     138,
+     "He meets Jannah."
     ]
    ],
-   "main": true,
    "rs": [
     [
-     96,
+     98,
      "Finn"
     ]
    ]
@@ -2418,26 +2765,17 @@
    "f": [
     [
      96,
-     "Entrusts BB-8 with the map and escapes with Finn's assistance."
+     "He sends BB-8 away with the map fragment."
     ],
     [
-     99,
-     "Rejoins the Resistance and participates in its mission."
+     122,
+     "He challenges Holdo over her evacuation plan."
     ],
     [
-     101,
-     "Leads an attack during the evacuation despite Leia's concerns."
-    ],
-    [
-     104,
-     "Attempts to take command from Holdo."
-    ],
-    [
-     110,
-     "Helps lead the Resistance at Exegol."
+     142,
+     "He prepares to lead the attack."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "bb8",
@@ -2449,72 +2787,43 @@
    "f": [
     [
      96,
-     "Carries part of the map to Luke."
+     "Poe entrusts the map fragment to the droid."
     ],
     [
      97,
-     "Escapes Jakku with Finn and Rey."
-    ],
-    [
-     100,
-     "Helps complete the map to Luke."
-    ],
-    [
-     102,
-     "Accompanies Finn and Rose."
-    ],
-    [
-     110,
-     "Survives the final confrontation."
+     "Rey meets the droid on Jakku."
     ]
    ]
   },
   {
    "id": "kylo",
    "n": "Kylo Ren",
-   "r": "First Order warrior",
+   "r": "First Order enforcer",
    "a": 96,
    "x": 686,
    "y": 55,
    "f": [
     [
-     96,
-     "Seeks the map to Luke Skywalker."
-    ],
-    [
-     99,
-     "Is identified as Han and Leia's son Ben Solo."
-    ],
-    [
-     100,
-     "Kills Han and is defeated by Rey."
-    ],
-    [
-     103,
-     "Describes his falling out with Luke."
-    ],
-    [
-     104,
-     "Kills Snoke and takes command of the First Order."
-    ],
-    [
      108,
-     "Receives Leia's final message and is healed by Rey."
+     "He kills Han."
     ],
     [
-     109,
-     "Renounces his former identity."
+     124,
+     "He kills Snoke."
     ],
     [
-     110,
-     "Dies after restoring Rey to life."
+     140,
+     "He abandons his lightsaber."
+    ],
+    [
+     145,
+     "He revives Rey and dies."
     ]
    ],
-   "main": true,
-   "dead": 110,
+   "dead": 145,
    "rs": [
     [
-     99,
+     140,
      "Ben Solo"
     ]
    ]
@@ -2522,56 +2831,36 @@
   {
    "id": "snoke",
    "n": "Supreme Leader Snoke",
-   "r": "First Order ruler",
-   "a": 99,
+   "r": "First Order leader",
+   "a": 101,
    "x": -118,
    "y": 974,
    "f": [
     [
-     99,
-     "Directs Kylo and Hux in their search for Luke."
-    ],
-    [
-     104,
-     "Brings Rey and Kylo together in his throne room."
-    ],
-    [
-     104,
-     "Is killed by Kylo."
-    ],
-    [
-     106,
-     "His role is revealed to be part of Palpatine's manipulation."
+     124,
+     "Kylo kills him in the throne room."
     ]
    ],
-   "dead": 104
+   "dead": 124
   },
   {
    "id": "hux",
    "n": "General Hux",
-   "r": "First Order officer",
+   "r": "First Order commander",
    "a": 98,
    "x": 489,
    "y": -345,
    "f": [
     [
-     98,
-     "Oversees the First Order's use of Starkiller Base."
-    ],
-    [
-     100,
-     "Escapes the destruction of the base."
-    ],
-    [
      104,
-     "Serves Kylo after Snoke's death."
+     "He addresses the troops before Starkiller Base fires."
     ],
     [
-     107,
-     "Is revealed as a spy helping the Resistance and is killed by Pryde."
+     138,
+     "He helps the prisoners escape and is killed after his actions are exposed."
     ]
    ],
-   "dead": 107
+   "dead": 138
   },
   {
    "id": "phasma",
@@ -2582,61 +2871,41 @@
    "y": -533,
    "f": [
     [
-     96,
-     "Oversees First Order stormtroopers including Finn."
+     107,
+     "Finn forces her to lower the shields."
     ],
     [
-     99,
-     "Is captured and forced to assist the Resistance team."
-    ],
-    [
-     104,
-     "Is defeated by Finn and falls into a fire aboard the flagship."
+     126,
+     "She falls during the fight in the hangar."
     ]
    ],
-   "dead": 104
+   "dead": 126
   },
   {
    "id": "maz",
    "n": "Maz Kanata",
-   "r": "Tavern proprietor",
-   "a": 98,
+   "r": "Castle proprietor",
+   "a": 102,
    "x": 1098,
    "y": 994,
    "f": [
     [
-     98,
-     "Knows Han and offers refuge to his group."
-    ],
-    [
-     98,
-     "Possesses the lightsaber that calls to Rey."
-    ],
-    [
-     102,
-     "Directs Finn and Rose toward a possible codebreaker."
+     103,
+     "She speaks to Rey after the vision."
     ]
    ]
   },
   {
    "id": "lor",
    "n": "Lor San Tekka",
-   "r": "Resistance ally",
+   "r": "Jakku village elder",
    "a": 96,
    "x": 525,
    "y": 1348,
    "f": [
     [
      96,
-     "Provides Poe with information leading to Luke."
-    ],
-    [
-     96,
-     "Is killed by Kylo during the assault on Jakku."
-    ],
-    [
-     96,
-     "His information is preserved by BB-8."
+     "He gives Poe the map fragment before Kylo kills him."
     ]
    ],
    "dead": 96
@@ -2645,25 +2914,17 @@
    "id": "rose",
    "n": "Rose Tico",
    "r": "Resistance technician",
-   "a": 102,
+   "a": 115,
    "x": 184,
    "y": 1031,
    "f": [
     [
-     102,
-     "Loses her sister Paige during the evacuation."
+     116,
+     "She helps plan how to interfere with the tracker."
     ],
     [
-     102,
-     "Joins Finn in a mission to help the fleeing fleet."
-    ],
-    [
-     105,
-     "Saves Finn from a fatal attempt to stop the First Order."
-    ],
-    [
-     110,
-     "Continues serving with the Resistance."
+     127,
+     "She stops Finn's attack on the siege cannon."
     ]
    ]
   },
@@ -2671,212 +2932,153 @@
    "id": "paige",
    "n": "Paige Tico",
    "r": "Resistance gunner",
-   "a": 101,
+   "a": 112,
    "x": -289,
    "y": -247,
    "f": [
     [
-     101,
-     "Serves aboard a Resistance bomber."
-    ],
-    [
-     101,
-     "Is killed while completing the attack on a dreadnought."
-    ],
-    [
-     102,
-     "Is revealed to be Rose's sister."
+     112,
+     "She completes the attack on the dreadnought and dies."
     ]
    ],
-   "dead": 101
+   "dead": 112
   },
   {
    "id": "holdo",
-   "n": "Amilyn Holdo",
-   "r": "Resistance vice admiral",
-   "a": 101,
+   "n": "Vice Admiral Holdo",
+   "r": "Resistance officer",
+   "a": 115,
    "x": 1468,
    "y": 162,
    "f": [
     [
-     101,
-     "Assumes command after Leia is incapacitated."
+     115,
+     "She assumes command of the fleet."
     ],
     [
-     103,
-     "Plans to evacuate the remaining fighters to Crait."
-    ],
-    [
-     104,
-     "Sacrifices herself to protect the escaping transports."
+     125,
+     "She rams the flagship with the cruiser."
     ]
    ],
-   "dead": 104
+   "dead": 125
   },
   {
    "id": "dj",
-   "n": "DJ",
+   "n": "Prisoner on Canto Bight",
    "r": "Codebreaker",
-   "a": 103,
+   "a": 119,
    "x": -40,
    "y": 1182,
    "f": [
     [
-     103,
-     "Offers to help Finn and Rose infiltrate the flagship."
+     119,
+     "He helps Finn and Rose escape the city."
     ],
     [
-     104,
-     "Betrays the pair by revealing their plans to the First Order."
-    ],
-    [
-     104,
-     "Receives payment and leaves."
+     123,
+     "He hands information to the First Order."
     ]
    ]
   },
   {
    "id": "pryde",
    "n": "Allegiant General Pryde",
-   "r": "First Order commander",
-   "a": 106,
+   "r": "First Order officer",
+   "a": 130,
    "x": -436,
    "y": 348,
    "f": [
     [
-     106,
-     "Serves in the First Order's senior command."
-    ],
-    [
-     107,
-     "Kills Hux after his betrayal is exposed."
-    ],
-    [
-     110,
-     "Commands forces serving Palpatine and dies at Exegol."
+     138,
+     "He kills Hux after the prisoners escape."
     ]
-   ],
-   "dead": 110
+   ]
   },
   {
    "id": "zorii",
    "n": "Zorii Bliss",
-   "r": "Kijimi smuggler",
-   "a": 107,
+   "r": "Kijimi contact",
+   "a": 135,
    "x": 264,
    "y": -453,
    "f": [
     [
-     107,
-     "Knows Poe from his former life as a smuggler."
-    ],
-    [
-     107,
-     "Helps his group leave Kijimi."
-    ],
-    [
-     110,
-     "Returns with the allied forces at Exegol."
+     135,
+     "She helps Poe's group on Kijimi."
     ]
    ]
   },
   {
    "id": "babu",
    "n": "Babu Frik",
-   "r": "Droid specialist",
-   "a": 107,
+   "r": "Droid mechanic",
+   "a": 135,
    "x": 1596,
    "y": 468,
    "f": [
     [
-     107,
-     "Helps the group access C-3PO's restricted translation."
-    ],
-    [
-     107,
-     "Performs a memory reset on the droid."
-    ],
-    [
-     110,
-     "Appears with Zorii during the final battle."
+     135,
+     "He helps the group read the inscription stored by C-3PO."
     ]
    ]
   },
   {
    "id": "jannah",
    "n": "Jannah",
-   "r": "Former stormtrooper",
-   "a": 108,
+   "r": "Kef Bir resident",
+   "a": 138,
    "x": -380,
    "y": 1028,
    "f": [
     [
-     108,
-     "Meets Finn near the Death Star wreckage."
+     138,
+     "She meets Finn near the wreck."
     ],
     [
-     108,
-     "Reveals that her group defected from the First Order."
-    ],
-    [
-     110,
-     "Joins Finn's assault on the Sith fleet."
+     144,
+     "She helps Finn reach the command ship."
     ]
    ]
   },
   {
    "id": "firstorder",
    "n": "First Order",
-   "r": "Military regime",
+   "r": "Military faction",
    "a": 96,
    "x": 162,
    "y": 810,
    "f": [
     [
      96,
-     "Searches for information about Luke."
-    ],
-    [
-     98,
-     "Uses Starkiller Base against the New Republic."
+     "Its troops attack the village on Jakku."
     ],
     [
      104,
-     "Comes under Kylo's command."
-    ],
-    [
-     110,
-     "Is defeated alongside the Sith fleet."
+     "It fires on the Hosnian system."
     ]
-   ],
-   "main": true
+   ]
   },
   {
    "id": "resistance",
-   "n": "The Resistance",
-   "r": "Anti-First Order movement",
+   "n": "Resistance",
+   "r": "Fighting force",
    "a": 96,
    "x": 69,
    "y": 566,
    "f": [
     [
-     96,
-     "Sends Poe to obtain the map."
-    ],
-    [
-     100,
-     "Destroys Starkiller Base."
-    ],
-    [
      105,
-     "Escapes Crait with few survivors."
+     "Its pilots intervene at Takodana."
     ],
     [
      110,
-     "Leads the allied victory at Exegol."
+     "Its fighters destroy Starkiller Base."
+    ],
+    [
+     142,
+     "It follows Rey to Exegol."
     ]
-   ],
-   "main": true
+   ]
   }
  ],
  "links": [
@@ -3031,33 +3233,8 @@
    95
   ],
   [
-   "rey",
-   "bb8",
-   96
-  ],
-  [
-   "finn",
-   "poe",
-   96
-  ],
-  [
-   "finn",
-   "firstorder",
-   96
-  ],
-  [
-   "finn",
-   "phasma",
-   96
-  ],
-  [
    "poe",
    "bb8",
-   96
-  ],
-  [
-   "poe",
-   "resistance",
    96
   ],
   [
@@ -3066,279 +3243,304 @@
    96
   ],
   [
-   "lor",
-   "kylo",
-   96
-  ],
-  [
    "kylo",
    "firstorder",
    96
   ],
   [
-   "firstorder",
-   "resistance",
-   96
-  ],
-  [
    "rey",
-   "finn",
-   97
-  ],
-  [
-   "rey",
-   "han",
-   97
-  ],
-  [
-   "rey",
-   "chewie",
-   97
-  ],
-  [
-   "finn",
-   "han",
-   97
-  ],
-  [
-   "finn",
-   "chewie",
-   97
-  ],
-  [
    "bb8",
-   "han",
    97
   ],
   [
-   "maz",
-   "han",
+   "poe",
+   "finn",
    98
   ],
   [
-   "maz",
+   "finn",
    "rey",
-   98
+   99
   ],
   [
-   "hux",
-   "firstorder",
-   98
-  ],
-  [
-   "hux",
-   "kylo",
-   98
+   "rey",
+   "maz",
+   103
   ],
   [
    "rey",
    "kylo",
-   98
-  ],
-  [
-   "snoke",
-   "kylo",
-   99
-  ],
-  [
-   "snoke",
-   "hux",
-   99
-  ],
-  [
-   "snoke",
-   "firstorder",
-   99
-  ],
-  [
-   "han",
-   "kylo",
-   99
-  ],
-  [
-   "leia",
-   "kylo",
-   99
-  ],
-  [
-   "leia",
-   "resistance",
-   99
+   107
   ],
   [
    "rey",
    "luke",
-   100
+   111
   ],
   [
-   "kylo",
    "finn",
-   100
-  ],
-  [
-   "rey",
-   "resistance",
-   100
-  ],
-  [
-   "paige",
-   "resistance",
-   101
-  ],
-  [
-   "holdo",
-   "leia",
-   101
-  ],
-  [
-   "holdo",
-   "poe",
-   101
-  ],
-  [
-   "holdo",
-   "resistance",
-   101
-  ],
-  [
-   "ackbar",
-   "resistance",
-   101
+   "rose",
+   115
   ],
   [
    "rose",
    "paige",
-   102
+   116
   ],
   [
-   "rose",
    "finn",
-   102
-  ],
-  [
-   "rose",
-   "resistance",
-   102
-  ],
-  [
-   "maz",
-   "finn",
-   102
-  ],
-  [
-   "maz",
-   "rose",
-   102
-  ],
-  [
    "dj",
-   "finn",
-   103
+   119
   ],
   [
-   "dj",
-   "rose",
-   103
-  ],
-  [
-   "luke",
    "kylo",
-   103
-  ],
-  [
-   "rey",
    "snoke",
-   104
+   124
   ],
   [
-   "dj",
-   "firstorder",
-   104
-  ],
-  [
-   "finn",
-   "resistance",
-   104
-  ],
-  [
-   "emperor",
-   "kylo",
-   106
-  ],
-  [
-   "emperor",
-   "firstorder",
-   106
-  ],
-  [
-   "pryde",
-   "firstorder",
-   106
-  ],
-  [
-   "pryde",
-   "kylo",
-   106
-  ],
-  [
-   "pryde",
-   "hux",
-   107
-  ],
-  [
-   "zorii",
    "poe",
-   107
-  ],
-  [
    "zorii",
-   "babu",
-   107
+   135
   ],
   [
    "babu",
    "threepio",
-   107
+   135
+  ],
+  [
+   "pryde",
+   "hux",
+   138
+  ],
+  [
+   "finn",
+   "jannah",
+   138
+  ],
+  [
+   "finn",
+   "firstorder",
+   99
+  ],
+  [
+   "finn",
+   "phasma",
+   99
+  ],
+  [
+   "poe",
+   "resistance",
+   99
+  ],
+  [
+   "lor",
+   "kylo",
+   99
+  ],
+  [
+   "firstorder",
+   "resistance",
+   99
+  ],
+  [
+   "rey",
+   "han",
+   102
+  ],
+  [
+   "rey",
+   "chewie",
+   102
+  ],
+  [
+   "finn",
+   "han",
+   102
+  ],
+  [
+   "finn",
+   "chewie",
+   102
+  ],
+  [
+   "bb8",
+   "han",
+   102
+  ],
+  [
+   "maz",
+   "han",
+   105
+  ],
+  [
+   "hux",
+   "firstorder",
+   105
+  ],
+  [
+   "hux",
+   "kylo",
+   105
+  ],
+  [
+   "snoke",
+   "hux",
+   108
+  ],
+  [
+   "snoke",
+   "firstorder",
+   108
+  ],
+  [
+   "han",
+   "kylo",
+   108
+  ],
+  [
+   "leia",
+   "kylo",
+   108
+  ],
+  [
+   "leia",
+   "resistance",
+   108
+  ],
+  [
+   "kylo",
+   "finn",
+   112
+  ],
+  [
+   "rey",
+   "resistance",
+   112
+  ],
+  [
+   "paige",
+   "resistance",
+   115
+  ],
+  [
+   "holdo",
+   "leia",
+   115
+  ],
+  [
+   "holdo",
+   "poe",
+   115
+  ],
+  [
+   "holdo",
+   "resistance",
+   115
+  ],
+  [
+   "ackbar",
+   "resistance",
+   115
+  ],
+  [
+   "rose",
+   "resistance",
+   120
+  ],
+  [
+   "maz",
+   "finn",
+   120
+  ],
+  [
+   "maz",
+   "rose",
+   120
+  ],
+  [
+   "dj",
+   "rose",
+   123
+  ],
+  [
+   "luke",
+   "kylo",
+   123
+  ],
+  [
+   "rey",
+   "snoke",
+   127
+  ],
+  [
+   "dj",
+   "firstorder",
+   127
+  ],
+  [
+   "finn",
+   "resistance",
+   127
+  ],
+  [
+   "emperor",
+   "kylo",
+   133
+  ],
+  [
+   "emperor",
+   "firstorder",
+   133
+  ],
+  [
+   "pryde",
+   "firstorder",
+   133
+  ],
+  [
+   "pryde",
+   "kylo",
+   133
+  ],
+  [
+   "zorii",
+   "babu",
+   137
   ],
   [
    "lando",
    "rey",
-   107
+   137
   ],
   [
    "rey",
    "emperor",
-   108
-  ],
-  [
-   "jannah",
-   "finn",
-   108
+   141
   ],
   [
    "jannah",
    "resistance",
-   110
+   146
   ],
   [
    "pryde",
    "emperor",
-   110
+   146
   ],
   [
    "lando",
    "resistance",
-   110
+   146
   ],
   [
    "zorii",
    "resistance",
-   110
+   146
   ],
   [
    "rey",
    "leia",
-   110
+   146
   ],
   [
    "leia",
@@ -3773,17 +3975,17 @@
   [
    "padme",
    "luke",
-   96
+   99
   ],
   [
    "padme",
    "leia",
-   96
+   99
   ],
   [
    "padme",
    "obi",
-   96
+   99
   ]
  ],
  "couples": [
@@ -3803,7 +4005,7 @@
   [
    "vader",
    "leia",
-   39
+   40
   ],
   [
    "shmi",
@@ -3828,12 +4030,12 @@
   [
    "han",
    "kylo",
-   99
+   108
   ],
   [
    "leia",
    "kylo",
-   99
+   108
   ],
   [
    "cliegg",

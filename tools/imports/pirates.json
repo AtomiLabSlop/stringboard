@@ -422,8 +422,20 @@
   ],
   [
    2128,
+   "Abandoning the Pearl",
+   "The crew tries to get away from the Kraken. Jack comes back to the Pearl as the others prepare to leave.",
+   [
+    "Jack",
+    "Kraken",
+    "Black Pearl",
+    "crew",
+    "escape"
+   ]
+  ],
+  [
+   2136,
    "Jack Stays Behind",
-   "Elizabeth chains Jack to the ship to keep the Kraken from following the others. Jack faces the creature as the Pearl is pulled down.",
+   "Elizabeth chains Jack to the Pearl to let the others escape. Jack faces the Kraken as it attacks the ship.",
    [
     "Elizabeth",
     "Jack",
@@ -433,27 +445,15 @@
    ]
   ],
   [
-   2136,
-   "New Leverage",
-   "Norrington brings the heart to Beckett. The survivors turn to Tia Dalma, who says there is a way to bring Jack back.",
-   [
-    "Norrington",
-    "Beckett",
-    "heart",
-    "Tia Dalma",
-    "Jack"
-   ]
-  ],
-  [
    2144,
    "The Returning Captain",
-   "Tia Dalma introduces the captain who can lead the rescue. Barbossa appears alive and asks about his ship.",
+   "Norrington delivers the heart to Beckett. Tia Dalma offers to help the survivors retrieve Jack, and Barbossa appears to lead the rescue.",
    [
+    "Norrington",
+    "heart",
     "Barbossa",
     "Tia Dalma",
-    "Jack",
-    "crew",
-    "Black Pearl"
+    "Jack"
    ]
   ],
   [
@@ -567,11 +567,11 @@
   [
    3080,
    "A Debt from the Past",
-   "Davy Jones confronts Tia Dalma, and their conversation exposes their past. The pirates' council becomes the focus of competing plans for Calypso.",
+   "Davy Jones confronts Tia Dalma, and their conversation exposes their past. Elsewhere, the pirate captains prepare to meet.",
    [
     "Jones",
     "Tia Dalma",
-    "Calypso",
+    "pirate captains",
     "council",
     "Black Pearl"
    ]
@@ -579,7 +579,7 @@
   [
    3088,
    "Shipwreck Cove",
-   "The pirate lords gather at Shipwreck Cove. Barbossa argues that releasing Calypso could change their chances against Beckett.",
+   "The pirate lords gather at Shipwreck Cove. Barbossa argues that releasing the sea goddess Calypso could change their chances against Beckett.",
    [
     "Barbossa",
     "pirate lords",
@@ -1115,7 +1115,7 @@
      "He shoots Barbossa before the curse ends."
     ],
     [
-     2128,
+     2136,
      "He remains aboard the Pearl as the Kraken takes it down."
     ],
     [
@@ -1177,7 +1177,7 @@
      "She invokes parley to speak to Barbossa."
     ],
     [
-     2128,
+     2136,
      "She chains Jack to the Pearl to protect the escaping crew."
     ],
     [
@@ -1239,7 +1239,7 @@
      "He lets Jack get away."
     ],
     [
-     2136,
+     2144,
      "He delivers the heart to Beckett."
     ],
     [
@@ -1399,7 +1399,7 @@
      "He arrests Will and Elizabeth to pressure Will into getting the compass."
     ],
     [
-     2136,
+     2144,
      "Norrington gives him Jones's heart."
     ],
     [
@@ -1766,7 +1766,7 @@
      "Jones sends it after the ship carrying Will."
     ],
     [
-     2128,
+     2136,
      "It drags the Pearl down."
     ],
     [
@@ -1861,7 +1861,7 @@
   [
    "beckett",
    "norrington",
-   2136
+   2144
   ],
   [
    "elizabeth",
@@ -1916,17 +1916,17 @@
   [
    "jack",
    "elizabeth",
-   1030
+   1032
   ],
   [
    "elizabeth",
    "norrington",
-   1030
+   1032
   ],
   [
    "norrington",
    "swann",
-   1030
+   1032
   ],
   [
    "norrington",
@@ -1936,22 +1936,22 @@
   [
    "barbossa",
    "pintel",
-   1055
+   1056
   ],
   [
    "barbossa",
    "ragetti",
-   1055
+   1056
   ],
   [
    "gibbs",
    "anamaria",
-   1055
+   1056
   ],
   [
    "will",
    "gibbs",
-   1055
+   1056
   ],
   [
    "will",
@@ -1971,47 +1971,47 @@
   [
    "will",
    "norrington",
-   1105
+   1112
   ],
   [
    "beckett",
    "elizabeth",
-   2030
+   2032
   ],
   [
    "beckett",
    "swann",
-   2030
+   2032
   ],
   [
    "beckett",
    "jack",
-   2030
+   2032
   ],
   [
    "jones",
    "bootstrap",
-   2030
+   2032
   ],
   [
    "will",
    "jones",
-   2060
+   2064
   ],
   [
    "will",
    "tia",
-   2060
+   2064
   ],
   [
    "elizabeth",
    "tia",
-   2060
+   2064
   ],
   [
    "jack",
    "kraken",
-   2140
+   2144
   ],
   [
    "barbossa",
@@ -2026,27 +2026,27 @@
   [
    "barbossa",
    "sao",
-   3035
+   3040
   ],
   [
    "will",
    "sao",
-   3035
+   3040
   ],
   [
    "jones",
    "norrington",
-   3090
+   3096
   ],
   [
    "barbossa",
    "teague",
-   3118
+   3120
   ],
   [
    "jones",
    "mercer",
-   3148
+   3152
   ],
   [
    "will",
@@ -2066,32 +2066,32 @@
   [
    "barbossa",
    "groves",
-   4030
+   4032
   ],
   [
    "jack",
    "spaniard",
-   4107
+   4112
   ],
   [
    "blackbeard",
    "angelica",
-   4060
+   4064
   ],
   [
    "blackbeard",
    "philip",
-   4060
+   4064
   ],
   [
    "blackbeard",
    "syrena",
-   4085
+   4088
   ],
   [
    "barbossa",
    "spaniard",
-   4107
+   4112
   ],
   [
    "blackbeard",
@@ -2101,7 +2101,7 @@
   [
    "henry",
    "salazar",
-   5025
+   5032
   ],
   [
    "henry",
@@ -2121,27 +2121,27 @@
   [
    "barbossa",
    "salazar",
-   5070
+   5072
   ],
   [
    "scarfield",
    "shansa",
-   5070
+   5072
   ],
   [
    "salazar",
    "scarfield",
-   5095
+   5096
   ],
   [
    "barbossa",
    "carina",
-   5095
+   5096
   ],
   [
    "carina",
    "salazar",
-   5115
+   5120
   ]
  ],
  "couples": [
@@ -2186,7 +2186,7 @@
   [
    "teague",
    "jack",
-   3118
+   3120
   ]
  ],
  "notes": {
@@ -2196,11 +2196,18 @@
    "https://movies.disney.com/pirates-of-the-caribbean-at-worlds-end",
    "https://movies.disney.com/pirates-of-the-caribbean-on-stranger-tides",
    "https://movies.disney.com/pirates-of-the-caribbean-dead-men-tell-no-tales",
-   "https://clip.cafe/pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003/you-all-remember-captain-jack-sparrow/"
+   "https://clip.cafe/pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003/you-all-remember-captain-jack-sparrow/",
+   "https://clip.cafe/pirates-of-the-caribbean-dead-mans-chest-2006/hes-not-bad-s7/",
+   "https://www.springfieldspringfield.co.uk/movie_script.php?movie=pirates-of-the-caribbean-at-worlds-end"
   ],
-  "status": "all films included; timing review pending",
+  "status": "targeted subtitle timing review; full playback review pending",
   "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute of the theatrical cut.",
   "timing": "The scene order and selected reveals were checked against the cited films, transcripts or released-film accounts. Most minute positions are provisional estimates; playback review is required before spoiler-safe production use.",
-  "continuity": "Release order includes the post-credits story scenes where used. Barbossa’s first death and return are dated facts; his final sacrifice uses the dead field. Will’s transformation and return are dated facts."
+  "continuity": "Release order includes the post-credits story scenes where used. Barbossa’s first death and return are dated facts; his final sacrifice uses the dead field. Will’s transformation and return are dated facts.",
+  "targeted_timing_review": [
+   "Dead Man’s Chest: the clip labels Jack’s last stand at 02:14:30. Other versions may differ. The grouped attack outcome uses minute 136 because the earlier minute-128 step disclosed it prematurely. The following disclosures remain provisional.",
+   "At World’s End: Calypso is discussed before the rite, and the name is even applied to the wrong woman earlier. The joint keyword tying Tia Dalma directly to Calypso was removed from the earlier Jones summary. The explicit identity remains at the grouped release checkpoint pending playback of the intervening exchanges."
+  ],
+  "integration": "Supersedes rebuild package 21 for this title."
  }
 }

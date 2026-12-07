@@ -950,7 +950,7 @@
   [
    5136,
    "Beyond Vengeance",
-   "Furiosa confronts Dementus and makes him answer for what happened to Mary and Jack. The History Man recounts differing accounts of Dementus's fate.",
+   "Furiosa confronts Dementus about what happened to Mary and Jack. The History Man recounts differing accounts of what happened next.",
    [
     "Furiosa",
     "Dementus",
@@ -961,14 +961,14 @@
   ],
   [
    5144,
-   "Preparing to Leave",
-   "Furiosa makes preparations at the Citadel and leads Joe's wives toward the War Rig. Their departure leads into her later escape with the women.",
+   "The Citadel Garden",
+   "The History Man says Furiosa told him she used Dementus to nourish a tree. Furiosa leads Joe’s wives toward the War Rig.",
    [
     "Furiosa",
-    "War Rig",
-    "wives",
-    "Citadel",
-    "escape"
+    "Dementus",
+    "History Man",
+    "tree",
+    "War Rig"
    ]
   ]
  ],
@@ -1495,7 +1495,7 @@
    "name": "The Splendid Angharad",
    "role": "Fugitive from the Citadel",
    "from": 4040,
-   "dead": 4064,
+   "dead": 4060,
    "main": false,
    "facts": [
     [
@@ -1503,7 +1503,7 @@
      "She is among the women travelling with Furiosa."
     ],
     [
-     4064,
+     4060,
      "She is run over after falling from the rig."
     ]
    ],
@@ -1657,6 +1657,10 @@
     [
      5136,
      "The History Man gives conflicting accounts of his fate."
+    ],
+    [
+     5144,
+     "The History Man says a tree was grown using Dementus as its living source of nourishment."
     ]
    ],
    "rename": []
@@ -1699,6 +1703,10 @@
     [
      5136,
      "He tells differing versions of what became of Dementus."
+    ],
+    [
+     5144,
+     "He attributes the account of the tree to Furiosa herself."
     ]
    ],
    "rename": []
@@ -1867,47 +1875,47 @@
   [
    "max",
    "nightrider",
-   1020
+   1024
   ],
   [
    "goose",
    "johnny",
-   1045
+   1048
   ],
   [
    "max",
    "jessie",
-   1070
+   1072
   ],
   [
    "max",
    "sprog",
-   1070
+   1072
   ],
   [
    "jessie",
    "sprog",
-   1070
+   1072
   ],
   [
    "sprog",
    "may",
-   1070
+   1072
   ],
   [
    "toecutter",
    "goose",
-   1070
+   1072
   ],
   [
    "max",
    "toecutter",
-   1093
+   2007
   ],
   [
    "max",
    "bubba",
-   1093
+   2007
   ],
   [
    "max",
@@ -1917,27 +1925,27 @@
   [
    "humungus",
    "pappagallo",
-   2050
+   2055
   ],
   [
    "max",
    "humungus",
-   2050
+   2055
   ],
   [
    "pappagallo",
    "feral-kid",
-   2050
+   2055
   ],
   [
    "gyro",
    "pappagallo",
-   2075
+   2079
   ],
   [
    "gyro",
    "feral-kid",
-   2096
+   3007
   ],
   [
    "aunty",
@@ -1952,17 +1960,17 @@
   [
    "master",
    "savannah",
-   3107
+   4008
   ],
   [
    "jedediah",
    "savannah",
-   3107
+   4008
   ],
   [
    "aunty",
    "savannah",
-   3107
+   4008
   ],
   [
    "joe",
@@ -2012,87 +2020,87 @@
   [
    "nux",
    "joe",
-   4050
+   4056
   ],
   [
    "joe",
    "rictus",
-   4050
+   4056
   ],
   [
    "max",
    "angharad",
-   4050
+   4056
   ],
   [
    "max",
    "capable",
-   4050
+   4056
   ],
   [
    "max",
    "toast",
-   4050
+   4056
   ],
   [
    "max",
    "dag",
-   4050
+   4056
   ],
   [
    "max",
    "cheedo",
-   4050
+   4056
   ],
   [
    "furiosa",
    "nux",
-   4075
+   4080
   ],
   [
    "dag",
    "vuvalini",
-   4095
+   4096
   ],
   [
    "max",
    "vuvalini",
-   4095
+   4096
   ],
   [
    "mary",
    "dementus",
-   5025
+   5032
   ],
   [
    "mary",
    "vuvalini",
-   5025
+   5032
   ],
   [
    "furiosa",
    "rictus",
-   5055
+   5056
   ],
   [
    "jack",
    "joe",
-   5090
+   5096
   ],
   [
    "jack",
    "octoboss",
-   5090
+   5096
   ],
   [
    "dementus",
    "jack",
-   5125
+   5128
   ],
   [
    "furiosa",
    "history-man",
-   5148
+   5144
   ]
  ],
  "couples": [
@@ -2122,11 +2130,11 @@
   [
    "joe",
    "rictus",
-   4050
+   4056
   ]
  ],
  "notes": {
-  "status": "all films included; timing review pending",
+  "status": "targeted subtitle timing review; full playback review pending",
   "coverage": {
    "included_parts": [
     1,
@@ -2137,20 +2145,24 @@
    ],
    "pending_parts": []
   },
-  "integration": "Supersedes the partial package 13 file for this series. All character IDs specified in the request are included.",
+  "integration": "Supersedes rebuild package 20 for this title.",
   "numbering": "Release order as specified for this board. Positions are film × 1000 plus completed elapsed minute. Earlier events shown in later films are indexed where the audience sees them.",
   "timing": "Sampled dialogue anchors from the first two films are recorded below. The added films use provisional minute estimates based on scene order and should receive timestamped playback review before spoiler-safe production use.",
   "timing_review": "Mad Max uses the Australian dialogue track as reference. Timed examples include Goose at the restaurant around 00:06 and Max tracking the gang around 01:17. The Road Warrior’s sequence was checked against the archive’s synopsis. Its minute assignments are provisional.",
   "sources": [
-   "https://www.nfsa.gov.au/collection/item/mad-max-1-interceptor-0",
-   "https://www.screenaustralia.gov.au/screen-guide/mad-max-2-555/",
    "https://www.nfsa.gov.au/collection/curated/mad-max-2-road-warrior",
    "https://clip.cafe/mad-max-1979/you-come-the-grunt/",
    "https://clip.cafe/mad-max-1979/it-all-slow-motion",
    "https://www.nfsa.gov.au/stories/articles/mad-max-beyond-thunderdome",
    "https://www.screenaustralia.gov.au/screen-guide/mad-max-fury-road-18718/",
-   "https://www.screenaustralia.gov.au/screen-guide/furiosa-a-mad-max-saga-31203/"
+   "https://www.screenaustralia.gov.au/screen-guide/furiosa-a-mad-max-saga-31203/",
+   "https://clip.cafe/mad-max-fury-road-2015/stop-turn-the-rig-around-go-back-for-her-no-tell-him-to-turn-the-rig-around-did-you-see-it-she-went/",
+   "https://www.subtitlecat.com/subs/758/Furiosa.A.Mad.Max.Saga.2024.1080p.WEB-DL.DDP5.1.Atmos.H.264-GP-M-Eng.html"
   ],
-  "continuity": "Furiosa is a prequel to Fury Road. Dementus’s conflicting fates are preserved as a report, without a definitive death assignment."
+  "continuity": "Furiosa is a prequel to Fury Road. Dementus’s conflicting fates are preserved as a report, without a definitive death assignment.",
+  "targeted_timing_review": [
+   "Fury Road: the clip in which the passengers react and confirm Angharad went under the wheels starts at 00:59:06. The character fact and death marker use minute 60. The grouped chase summary remains at minute 64.",
+   "Furiosa: the English WEB-DL track distinguishes the narrator’s hearsay from the account he attributes to Furiosa. The tree is included as his account. The conflicting versions leave Dementus’s death position unset. The exact visual times remain provisional."
+  ]
  }
 }

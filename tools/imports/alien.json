@@ -165,8 +165,8 @@
   ],
   [
    1088,
-   "Ash's Instructions",
-   "Parker and Lambert stop Ash and expose him as an android. The survivors learn more about his orders and decide to abandon the Nostromo.",
+   "Ash’s Instructions",
+   "Parker and Lambert stop Ash and learn he is an android. Ash describes the creature after the crew reconnects his head.",
    [
     "Ash",
     "Parker",
@@ -202,19 +202,19 @@
   [
    1109,
    "One More Passenger",
-   "Ripley discovers the creature aboard the shuttle. She puts on a pressure suit and gets it out through the airlock.",
+   "Ripley discovers the creature aboard the shuttle and finds a pressure suit.",
    [
     "Ripley",
     "creature",
     "shuttle",
-    "airlock",
+    "pressure suit",
     "Jones"
    ]
   ],
   [
    1115,
    "Final Report",
-   "Ripley records what happened to the Nostromo and its crew. She prepares to return to hypersleep with Jones.",
+   "Ripley gets the creature out of the shuttle. She records what happened to the Nostromo and prepares to return to hypersleep with Jones.",
    [
     "Ripley",
     "Jones",
@@ -1148,55 +1148,183 @@
    ]
   ],
   [
-   7025,
-   "Leaving Jackson's Star",
-   "Rain and her synthetic companion Andy are invited to salvage equipment from an abandoned station. The group hopes to escape a mining colony and reach a more hospitable world.",
+   7008,
+   "Jackson's Star",
+   "Rain tries to leave the mining colony with Andy. The company extends the work requirement she needs to meet before leaving.",
+   [
+    "Rain",
+    "Andy",
+    "Jackson's Star",
+    "company",
+    "work"
+   ]
+  ],
+  [
+   7016,
+   "Tyler's Proposal",
+   "Tyler and his friends plan to take usable equipment from a passing station. They ask Rain to bring Andy to open doors their group cannot access.",
+   [
+    "Tyler",
+    "Rain",
+    "Andy",
+    "station",
+    "equipment"
+   ]
+  ],
+  [
+   7024,
+   "Leaving the Colony",
+   "The group flies to the station aboard the Corbelan. They find it drifting toward the planet's rings.",
+   [
+    "Corbelan",
+    "station",
+    "orbit",
+    "rings",
+    "Rain"
+   ]
+  ],
+  [
+   7032,
+   "Cryogenic Fuel",
+   "A search for fuel takes part of the group into a sealed compartment. Thawing specimens begin moving inside it.",
+   [
+    "Andy",
+    "Tyler",
+    "Bjorn",
+    "fuel",
+    "specimens"
+   ]
+  ],
+  [
+   7040,
+   "The Module",
+   "Rain uses a module from the damaged synthetic to give Andy access to the station.",
+   [
+    "Rain",
+    "Andy",
+    "synthetic",
+    "module",
+    "station"
+   ]
+  ],
+  [
+   7048,
+   "The Attached Creature",
+   "The group gets out of the compartment, but a creature attaches to Navarro.",
+   [
+    "Navarro",
+    "Rain",
+    "Andy",
+    "compartment",
+    "creature"
+   ]
+  ],
+  [
+   7056,
+   "Crash into Romulus",
+   "A creature emerges from Navarro and the Corbelan crashes into the Romulus hangar. Rook tells Andy that the module changed his directive.",
+   [
+    "Navarro",
+    "Romulus",
+    "Corbelan",
+    "Rook",
+    "Andy"
+   ]
+  ],
+  [
+   7064,
+   "Through the Specimen Room",
+   "The group adjusts the temperature and tries to cross the room without drawing the creatures' attention.",
+   [
+    "Rain",
+    "Andy",
+    "Tyler",
+    "temperature",
+    "specimens"
+   ]
+  ],
+  [
+   7072,
+   "Across the Door",
+   "The group encounters Kay across a sealed door. Andy refuses to open it and explains that his instructions now prioritize the company.",
+   [
+    "Andy",
+    "Kay",
+    "Tyler",
+    "Rain",
+    "company"
+   ]
+  ],
+  [
+   7080,
+   "Rook’s Research",
+   "The group learns what Rook was developing and takes a sample from the lab.",
+   [
+    "Rook",
+    "Andy",
+    "compound",
+    "laboratory",
+    "station"
+   ]
+  ],
+  [
+   7088,
+   "Back for Andy",
+   "The group finds Kay again, and Tyler dies in the nest. Rain returns for Andy and removes the module.",
    [
     "Rain",
     "Andy",
     "Tyler",
     "Kay",
-    "Bjorn",
-    "Navarro"
+    "nest"
    ]
   ],
   [
-   7055,
-   "Renaissance station",
-   "The salvage party discovers that the station contains dangerous specimens. Andy receives a new directive after an upgrade, and Navarro becomes the victim of an alien organism.",
+   7096,
+   "The Gravity Purge",
+   "Rain turns off the gravity to fight the creatures. Gravity returns as she and Andy try to reach the Corbelan.",
    [
+    "Rain",
     "Andy",
-    "Rook",
-    "Navarro",
-    "station",
-    "facehuggers",
-    "upgrade"
+    "gravity",
+    "elevator",
+    "creatures"
    ]
   ],
   [
-   7090,
-   "The company's research",
-   "The remaining survivors learn that the station's experiments sought biological adaptations for humans. As the station approaches destruction, Rain attempts to rescue Andy and Kay while avoiding the creatures.",
+   7104,
+   "Aboard the Corbelan",
+   "Rain and Andy escape the station with Kay. After taking the compound, Kay gives birth aboard the ship.",
    [
     "Rain",
     "Andy",
     "Kay",
-    "Rook",
     "compound",
-    "station"
+    "Corbelan"
+   ]
+  ],
+  [
+   7111,
+   "In the Cargo Bay",
+   "The creature attacks Kay and Andy. Rain opens the cargo bay and ejects it into space.",
+   [
+    "Rain",
+    "Kay",
+    "Andy",
+    "cargo bay",
+    "creature"
    ]
   ],
   [
    7118,
-   "The last escape",
-   "Kay's use of the experimental compound leads to the emergence of a hybrid creature. Rain defeats it, recovers Andy and continues toward their intended destination.",
+   "The Flight Continues",
+   "Rain places Andy in a cryogenic pod and leaves a log as the ship continues toward its destination.",
    [
     "Rain",
     "Andy",
-    "Kay",
-    "Offspring",
-    "escape",
-    "Yvaga"
+    "cryopod",
+    "log",
+    "Corbelan"
    ]
   ]
  ],
@@ -1306,7 +1434,7 @@
      "He overrides Ripley's quarantine decision."
     ],
     [
-     1088,
+     1086,
      "The crew learns he is an android following company orders."
     ]
    ],
@@ -1384,10 +1512,6 @@
     [
      3110,
      "A company team arrives to take the embryo."
-    ],
-    [
-     7090,
-     "Conducted biological research aboard Renaissance."
     ]
    ],
    "rename": []
@@ -2074,185 +2198,165 @@
    "id": "rain",
    "name": "Rain Carradine",
    "role": "Mining colony worker",
+   "from": 7008,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     7025,
-     "Wants to leave Jackson's Star with Andy."
+     7008,
+     "The company extends the work requirement for her departure."
     ],
     [
-     7055,
-     "Joins the salvage effort on Renaissance."
+     7040,
+     "She installs a module that gives Andy greater access."
     ],
     [
-     7090,
-     "Attempts to rescue her companions."
+     7088,
+     "She restores Andy's earlier instructions."
     ],
     [
-     7118,
-     "Escapes with Andy toward Yvaga."
+     7111,
+     "She ejects the creature from the ship."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 7025
+   "rename": []
   },
   {
    "id": "andy",
    "name": "Andy",
-   "role": "Synthetic companion",
+   "role": "Rain's companion",
+   "from": 7008,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     7025,
-     "Is Rain's companion and surrogate brother."
+     7016,
+     "Tyler needs his synthetic access to the station."
     ],
     [
-     7055,
-     "Receives an upgrade that alters his priorities."
-    ],
-    [
-     7090,
-     "Rain attempts to restore his previous behavior."
+     7056,
+     "The added module changes his priorities."
     ],
     [
      7118,
-     "Survives aboard the escape vessel with Rain."
+     "Rain places him in a cryogenic pod."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 7025
+   "rename": []
   },
   {
    "id": "tyler",
    "name": "Tyler",
-   "role": "Salvage expedition leader",
+   "role": "Salvage crew member",
+   "from": 7016,
+   "dead": 7088,
+   "main": false,
    "facts": [
     [
-     7025,
-     "Invites Rain to join the salvage group."
+     7016,
+     "He asks Rain and Andy to join the salvage trip."
     ],
     [
-     7055,
-     "Explores the station with the others."
-    ],
-    [
-     7090,
-     "Is killed while helping Rain and Kay."
+     7088,
+     "He dies protecting Rain."
     ]
    ],
-   "main": false,
-   "dead": 7090,
-   "from": 7025
+   "rename": []
   },
   {
    "id": "kay",
    "name": "Kay",
-   "role": "Salvage expedition member",
+   "role": "Salvage crew member",
+   "from": 7016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     7025,
-     "Joins the salvage group and is Tyler's sister."
+     7054,
+     "She is aboard when the ship crashes."
     ],
     [
-     7090,
-     "Is injured and uses the experimental compound."
+     7104,
+     "She gives birth after injecting the compound."
     ],
     [
-     7118,
-     "Dies following the birth of the hybrid."
+     7111,
+     "The creature attacks her."
     ]
    ],
-   "main": true,
-   "dead": 7118,
-   "from": 7025
+   "rename": []
   },
   {
    "id": "bjorn",
    "name": "Bjorn",
-   "role": "Salvage expedition member",
+   "role": "Salvage crew member",
+   "from": 7016,
+   "dead": null,
+   "main": false,
    "facts": [
     [
-     7025,
-     "Joins Tyler's group."
-    ],
-    [
-     7055,
-     "Distrusts Andy and the station's technology."
-    ],
-    [
-     7090,
-     "Dies after encountering an alien."
+     7032,
+     "He joins the group collecting cryogenic fuel."
     ]
    ],
-   "main": false,
-   "dead": 7090,
-   "from": 7025
+   "rename": []
   },
   {
    "id": "navarro",
    "name": "Navarro",
-   "role": "Salvage ship pilot",
+   "role": "Salvage pilot",
+   "from": 7016,
+   "dead": 7054,
+   "main": false,
    "facts": [
     [
-     7025,
-     "Pilots the group's vessel."
+     7054,
+     "A creature attaches to her."
     ],
     [
-     7055,
-     "Is attacked by a facehugger."
-    ],
-    [
-     7055,
-     "Dies when a creature emerges from her."
+     7054,
+     "She dies when another creature emerges aboard the ship."
     ]
    ],
-   "main": false,
-   "dead": 7055,
-   "from": 7025
+   "rename": []
   },
   {
    "id": "rook",
    "name": "Rook",
    "role": "Station science officer",
+   "from": 7055,
+   "dead": null,
+   "main": false,
    "facts": [
     [
      7055,
-     "Is a damaged synthetic aboard Renaissance."
+     "His module gives Andy greater access."
     ],
     [
-     7055,
-     "Influences Andy's directives."
-    ],
-    [
-     7090,
-     "Explains the research behind the experimental compound."
+     7080,
+     "He explains the station's work on the compound."
     ]
    ],
-   "main": true,
-   "dead": null,
-   "from": 7055
+   "rename": []
   },
   {
    "id": "offspring",
-   "name": "Offspring",
-   "role": "Hybrid creature",
+   "name": "Newborn creature",
+   "role": "Creature aboard Corbelan",
+   "from": 7104,
+   "dead": 7111,
+   "main": false,
    "facts": [
     [
-     7118,
-     "Is born after Kay uses the compound."
+     7104,
+     "It is born after Kay injects the compound."
     ],
     [
-     7118,
-     "Threatens Rain and Andy aboard their vessel."
-    ],
-    [
-     7118,
-     "Is expelled into space by Rain."
+     7111,
+     "Rain ejects it from the ship."
     ]
    ],
-   "main": false,
-   "dead": 7118,
-   "from": 7118
+   "rename": []
   }
  ],
  "links": [
@@ -2269,7 +2373,7 @@
   [
    "ash",
    "company",
-   1088
+   1086
   ],
   [
    "ripley",
@@ -2409,12 +2513,32 @@
   [
    "rain",
    "andy",
-   7025
+   7008
   ],
   [
    "rain",
    "tyler",
-   7025
+   7016
+  ],
+  [
+   "tyler",
+   "bjorn",
+   7032
+  ],
+  [
+   "andy",
+   "rook",
+   7055
+  ],
+  [
+   "kay",
+   "offspring",
+   7104
+  ],
+  [
+   "rain",
+   "offspring",
+   7111
   ],
   [
    "tyler",
@@ -2423,18 +2547,8 @@
   ],
   [
    "tyler",
-   "bjorn",
-   7025
-  ],
-  [
-   "tyler",
    "navarro",
    7025
-  ],
-  [
-   "andy",
-   "rook",
-   7055
   ],
   [
    "rook",
@@ -2447,49 +2561,39 @@
    7090
   ],
   [
-   "kay",
-   "offspring",
-   7118
-  ],
-  [
-   "rain",
-   "offspring",
-   7118
-  ],
-  [
    "ripley",
    "dallas",
-   1025
+   1032
   ],
   [
    "ripley",
    "kane",
-   1025
+   1032
   ],
   [
    "ripley",
    "lambert",
-   1025
+   1032
   ],
   [
    "ripley",
    "parker",
-   1025
+   1032
   ],
   [
    "parker",
    "brett",
-   1025
+   1032
   ],
   [
    "kane",
    "dallas",
-   1025
+   1032
   ],
   [
    "kane",
    "lambert",
-   1025
+   1032
   ],
   [
    "brett",
@@ -2499,7 +2603,7 @@
   [
    "burke",
    "company",
-   2025
+   2032
   ],
   [
    "hicks",
@@ -2524,17 +2628,17 @@
   [
    "hicks",
    "newt",
-   2055
+   2056
   ],
   [
    "burke",
    "newt",
-   2090
+   2096
   ],
   [
    "burke",
    "bishop",
-   2090
+   2096
   ],
   [
    "ripley",
@@ -2549,12 +2653,12 @@
   [
    "bishop",
    "queen",
-   2137
+   3008
   ],
   [
    "ripley",
    "andrews",
-   3025
+   3032
   ],
   [
    "dillon",
@@ -2564,72 +2668,72 @@
   [
    "ripley",
    "morse",
-   3090
+   3096
   ],
   [
    "bishop-ii",
    "company",
-   3114
+   3115
   ],
   [
    "ripley8",
    "ripley",
-   4025
+   4028
   ],
   [
    "johner",
    "elgyn",
-   4025
+   4028
   ],
   [
    "vriess",
    "elgyn",
-   4025
+   4028
   ],
   [
    "christie",
    "elgyn",
-   4025
+   4028
   ],
   [
    "ripley8",
    "johner",
-   4055
+   4056
   ],
   [
    "christie",
    "vriess",
-   4085
+   4091
   ],
   [
    "purvis",
    "wren",
-   4109
+   5008
   ],
   [
    "vickers",
    "weyland",
-   5025
+   5032
   ],
   [
    "janek",
    "vickers",
-   5025
+   5032
   ],
   [
    "shaw",
    "company",
-   5025
+   5032
   ],
   [
    "david",
    "engineers",
-   5055
+   5056
   ],
   [
    "weyland",
    "engineers",
-   5110
+   5112
   ]
  ],
  "couples": [],
@@ -2642,11 +2746,11 @@
   [
    "weyland",
    "vickers",
-   5110
+   5112
   ]
  ],
  "notes": {
-  "status": "partial rebuild; timing review pending",
+  "status": "targeted subtitle timing review; full playback review pending",
   "coverage": {
    "included_parts": [
     1,
@@ -2654,33 +2758,32 @@
     3,
     4,
     5,
-    6
-   ],
-   "pending_parts": [
+    6,
     7
    ],
-   "pending_character_ids": [
-    "rain",
-    "andy",
-    "tyler",
-    "kay",
-    "bjorn",
-    "navarro",
-    "rook",
-    "offspring"
-   ]
+   "pending_parts": [],
+   "pending_character_ids": []
   },
-  "integration": "This partial rebuild covers parts 1–6 and is not a full replacement for any series JSON. This package supersedes package 16 for these titles. Preserve existing later-part content and merge cards using their exact IDs. Pending cards have no placeholder visibility position.",
-  "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute. Parts retain all original film numbers so the remaining films can be appended without renumbering.",
+  "integration": "Supersedes rebuild package 19 for this title.",
+  "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute. The Star Wars films remain in the requested episode order IV–VI, I–III, VII–IX.",
   "timing": "Provisional minutes. Reference-cut playback is required before spoiler-safe production use.",
-  "timing_review": "The theatrical story is the reference, including the theatrical cut of Alien 3. Minute assignments are estimates. The three added films also use estimated minute positions. For prequels, death markers refer to release-order reveals. The prequel summaries use the names spoken in those films.",
+  "timing_review": "The theatrical story is the reference, including the theatrical cut of Alien 3. Minute assignments are estimates.",
   "sources": [
-   "https://catalog.afi.com/Film/53908-Alien",
    "https://catalog.afi.com/Film/68347-ALIENS",
    "https://catalog.afi.com/Catalog/moviedetails/59175",
    "https://www.20thcenturystudios.com/movies/alien-resurrection",
    "https://www.20thcenturystudios.com/movies/prometheus",
-   "https://www.20thcenturystudios.com/movies/alien-covenant"
+   "https://www.20thcenturystudios.com/movies/alien-covenant",
+   "https://www.20thcenturystudios.com/movies/alien-romulus",
+   "https://www.subtitlecat.com/subs/1195/Alien.Romulus.2024.ENG01.html",
+   "https://www.subtitlecat.com/subs/456/Alien.1979.PROPER.REMASTERED.THEATRICAL.1080p.BluRay.x265-RARBGEnglish.html"
+  ],
+  "targeted_timing_review": [
+   "Alien: Romulus ENG01 track. The crash location is confirmed at 00:53:29, Rook names himself at 00:54:49, and the changed directive is explained at 00:55:01. The first two are mapped to minutes 54 and 55.",
+   "The refusal at the door is apparent at 01:08 and Andy states the company directive at 01:09. The group reaches the lab around 01:10–01:11. Rain turns off gravity at 01:28:21 and speaks to Kay aboard the Corbelan by 01:36:38.",
+   "Kay goes into labor in the 01:38–01:39 sequence and Rain begins the closing log at 01:51:15. Dialogue timing is edition-specific and visual beats between these anchors remain provisional.",
+   "Alien theatrical Blu-ray track: Ripley talks to Ash by 01:24:58, and Ash describes the organism at 01:26:02. The android and company fact uses a rounded-up checkpoint of minute 86 to cover the earlier discovery and the ensuing interrogation.",
+   "The final Nostromo report starts around 01:52:39. The shuttle creature’s defeat is grouped with that report at minute 115 while its exact visual time remains provisional."
   ]
  }
 }

@@ -550,26 +550,26 @@
   },
   {
    "ch": 3112,
-   "title": "The Trials and the Cups",
-   "text": "Henry's diary helps Indy pass the trials and reach an elderly knight guarding a room of cups. Donovan follows and dies after drinking from the cup Elsa selects.",
+   "title": "The Trials",
+   "text": "Indy uses Henry’s diary to pass the traps and reaches the knight guarding the cups.",
    "kw": [
     "Indy",
-    "knight",
-    "Donovan",
-    "Elsa",
-    "Grail"
+    "Henry",
+    "diary",
+    "trials",
+    "knight"
    ]
   },
   {
    "ch": 3120,
    "title": "Beyond the Seal",
-   "text": "Indy chooses a plain cup and uses it to heal Henry. Elsa takes it past the seal and falls as the temple breaks apart.",
+   "text": "Donovan dies after drinking from the cup Elsa selects. Indy heals Henry with the true Grail, and Elsa falls while trying to recover it after crossing the seal.",
    "kw": [
     "Indy",
     "Henry",
     "Elsa",
-    "Grail",
-    "seal"
+    "Donovan",
+    "Grail"
    ]
   },
   {
@@ -743,19 +743,19 @@
   {
    "ch": 4112,
    "title": "Returning the Skull",
-   "text": "Spalko returns the skull to a body in the chamber and demands knowledge. The chamber begins to break apart, killing Spalko as Indy and the others flee.",
+   "text": "Spalko returns the skull and asks the beings for knowledge. Indy and the others try to escape as the chamber breaks apart.",
    "kw": [
     "Spalko",
     "Indy",
-    "Oxley",
     "skull",
-    "chamber"
+    "chamber",
+    "Akator"
    ]
   },
   {
    "ch": 4120,
    "title": "A New Start",
-   "text": "Indy and the survivors get clear as the city collapses. Back home, Indy and Marion marry.",
+   "text": "Spalko dies in the chamber as the survivors escape the collapsing city. Back home, Indy and Marion marry.",
    "kw": [
     "Indy",
     "Marion",
@@ -1335,7 +1335,7 @@
      "Donovan shoots him to force Indy into the temple."
     ],
     [
-     45,
+     44,
      "He persuades Indy to abandon the cup."
     ]
    ],
@@ -1358,11 +1358,11 @@
      "He reveals that he is working with the Germans."
     ],
     [
-     43,
+     44,
      "He dies after choosing the wrong cup."
     ]
    ],
-   "dead": 43
+   "dead": 44
   },
   {
    "id": "elsa",
@@ -1381,7 +1381,7 @@
      "She reveals her alliance with the Germans."
     ],
     [
-     43,
+     44,
      "She chooses a cup for Donovan."
     ],
     [
@@ -1500,6 +1500,10 @@
     [
      54,
      "Marion tells Indy that Mutt is his son."
+    ],
+    [
+     54,
+     "Marion identifies him as Henry Jones III."
     ]
    ]
   },

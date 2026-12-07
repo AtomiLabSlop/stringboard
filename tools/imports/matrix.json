@@ -166,25 +166,25 @@
   [
    1091,
    "Betrayal on the Ship",
-   "Cypher returns to the ship and starts disconnecting crew members who are still inside the Matrix. Tank survives the attack and stops him.",
+   "Cypher returns to the ship and starts disconnecting crew members who are still inside the Matrix.",
    [
     "Cypher",
-    "Tank",
-    "Dozer",
-    "Apoc",
-    "Switch"
+    "crew",
+    "Matrix",
+    "ship",
+    "connections"
    ]
   ],
   [
    1099,
    "Going Back for Morpheus",
-   "Smith questions the captured Morpheus about Zion. Neo decides to attempt a rescue, and Trinity goes with him.",
+   "Tank survives and stops Cypher. Neo and Trinity decide to try to rescue Morpheus.",
    [
-    "Smith",
-    "Morpheus",
-    "Zion",
+    "Tank",
+    "Cypher",
     "Neo",
-    "Trinity"
+    "Trinity",
+    "Morpheus"
    ]
   ],
   [
@@ -407,23 +407,23 @@
   [
    2112,
    "The Door",
-   "Trinity enters the Matrix after one part of the plan fails. Neo reaches the protected door, and the Keymaker dies after helping him get through.",
+   "Trinity enters the Matrix after one part of the plan fails. Neo reaches the protected door and meets the Architect.",
    [
-    "Trinity",
     "Neo",
+    "Trinity",
+    "Architect",
     "Keymaker",
-    "Source",
     "door"
    ]
   ],
   [
    2120,
-   "The Architect's Choice",
-   "The Architect tells Neo about earlier versions of the Matrix and the recurring role of the One. Neo chooses to save Trinity instead of accepting the Architect's plan.",
+   "The Architect’s Choice",
+   "The Keymaker dies after helping Neo get through. The Architect explains the cycle underlying the Matrix and offers Neo a choice.",
    [
-    "Architect",
     "Neo",
-    "Trinity",
+    "Architect",
+    "Keymaker",
     "Matrix",
     "choice"
    ]
@@ -431,13 +431,13 @@
   [
    2128,
    "Back in the Tunnels",
-   "Neo saves Trinity and the crew returns to the physical world. Neo stops approaching Sentinels and collapses, and Bane is brought aboard another ship.",
+   "Neo chooses to save Trinity and revives her. Back in the physical world, Neo stops the approaching Sentinels and collapses, while another ship recovers Bane.",
    [
     "Neo",
     "Trinity",
     "Sentinels",
-    "Bane",
-    "coma"
+    "tunnels",
+    "collapse"
    ]
   ],
   [
@@ -672,12 +672,12 @@
   [
    4042,
    "The Choice Returns",
-   "Thomas talks to Tiffany about the game and her resemblance to one of its characters. The visitors who contact him offer a way to leave the world he knows.",
+   "Thomas talks to Tiffany about his game and the resemblance she notices. Later, he is offered a way to leave the world he knows.",
    [
     "Thomas",
     "Tiffany",
-    "Trinity",
     "game",
+    "choice",
     "red pill"
    ]
   ],
@@ -732,13 +732,13 @@
   [
    4080,
    "Leaving Io",
-   "Niobe restricts Neo's movements, but Morpheus helps him get back to the crew. They return to the Matrix to look for Tiffany.",
+   "Niobe restricts Neo’s movements, but Morpheus helps him get back to the crew. They return to the Matrix to look for Tiffany.",
    [
     "Niobe",
     "Neo",
     "Morpheus",
     "Bugs",
-    "Trinity"
+    "Tiffany"
    ]
   ],
   [
@@ -767,11 +767,11 @@
   ],
   [
    4104,
-   "Sati's Plan",
-   "Sati explains how she knows the pods that hold Neo and Trinity. She helps plan an extraction around a chance for Trinity to make her own choice.",
+   "Sati’s Plan",
+   "Sati explains how she knows the pods that hold Neo and Tiffany. She helps plan an extraction around a chance for Tiffany to make her own choice.",
    [
     "Sati",
-    "Trinity",
+    "Tiffany",
     "Neo",
     "pods",
     "Io"
@@ -785,7 +785,7 @@
     "Neo",
     "Analyst",
     "Bugs",
-    "Trinity",
+    "Tiffany",
     "extraction"
    ]
   ],
@@ -986,12 +986,12 @@
      "He offers Smith help in exchange for being reinserted into the Matrix."
     ],
     [
-     1091,
+     1092,
      "He kills several crew members before Tank stops him."
     ]
    ],
    "main": false,
-   "dead": 1091,
+   "dead": 1092,
    "rename": []
   },
   {
@@ -1005,7 +1005,7 @@
      "He helps Neo use the training programs."
     ],
     [
-     1091,
+     1092,
      "He survives Cypher's attack and stops him."
     ]
    ],
@@ -1062,12 +1062,12 @@
      "She is in the car when the team removes Neo's implant."
     ],
     [
-     1091,
+     1090,
      "Cypher disconnects her while she is still in the Matrix."
     ]
    ],
    "main": false,
-   "dead": 1091,
+   "dead": 1090,
    "rename": []
   },
   {
@@ -1744,14 +1744,14 @@
    2016
   ],
   [
-   "niobe",
-   "lock",
-   2024
-  ],
-  [
    "link",
    "morpheus",
    2016
+  ],
+  [
+   "niobe",
+   "lock",
+   2024
   ],
   [
    "neo",
@@ -1846,27 +1846,27 @@
   [
    "trinity",
    "morpheus",
-   1055
+   1059
   ],
   [
    "morpheus",
    "tank",
-   1055
+   1059
   ],
   [
    "morpheus",
    "dozer",
-   1055
+   1059
   ],
   [
    "morpheus",
    "apoc",
-   1055
+   1059
   ],
   [
    "morpheus",
    "switch",
-   1055
+   1059
   ],
   [
    "morpheus",
@@ -1876,182 +1876,182 @@
   [
    "morpheus",
    "cypher",
-   1055
+   1059
   ],
   [
    "neo",
    "cypher",
-   1055
+   1059
   ],
   [
    "morpheus",
    "oracle",
-   1080
+   1083
   ],
   [
    "smith",
    "morpheus",
-   1080
+   1083
   ],
   [
    "cypher",
    "tank",
-   1098
+   1099
   ],
   [
    "cypher",
    "dozer",
-   1098
+   1099
   ],
   [
    "cypher",
    "apoc",
-   1098
+   1099
   ],
   [
    "cypher",
    "switch",
-   1098
+   1099
   ],
   [
    "trinity",
    "smith",
-   1118
+   1119
   ],
   [
    "trinity",
    "oracle",
-   1130
+   1134
   ],
   [
    "morpheus",
    "lock",
-   2025
+   2032
   ],
   [
    "link",
    "zee",
-   2025
+   2032
   ],
   [
    "zee",
    "tank",
-   2025
+   2032
   ],
   [
    "zee",
    "dozer",
-   2025
+   2032
   ],
   [
    "neo",
    "seraph",
-   2065
+   2072
   ],
   [
    "neo",
    "merovingian",
-   2085
+   2088
   ],
   [
    "persephone",
    "neo",
-   2085
+   2088
   ],
   [
    "merovingian",
    "keymaker",
-   2085
+   2088
   ],
   [
    "neo",
    "keymaker",
-   2085
+   2088
   ],
   [
    "morpheus",
    "keymaker",
-   2107
+   2112
   ],
   [
    "trinity",
    "keymaker",
-   2107
+   2112
   ],
   [
    "niobe",
    "keymaker",
-   2107
+   2112
   ],
   [
    "oracle",
    "architect",
-   2125
+   2128
   ],
   [
    "neo",
    "trainman",
-   3028
+   3032
   ],
   [
    "neo",
    "sati",
-   3028
+   3032
   ],
   [
    "neo",
    "rama",
-   3028
+   3032
   ],
   [
    "rama",
    "kamala",
-   3028
+   3032
   ],
   [
    "rama",
    "sati",
-   3028
+   3032
   ],
   [
    "kamala",
    "sati",
-   3028
+   3032
   ],
   [
    "seraph",
    "merovingian",
-   3028
+   3032
   ],
   [
    "trinity",
    "merovingian",
-   3028
+   3032
   ],
   [
    "neo",
    "bane",
-   3065
+   3072
   ],
   [
    "trinity",
    "bane",
-   3065
+   3072
   ],
   [
    "smith",
    "deus",
-   3122
+   4010
   ],
   [
    "bugs",
    "neo",
-   4025
+   4026
   ],
   [
    "tiffany",
    "chad",
-   4025
+   4026
   ],
   [
    "neo",
@@ -2066,52 +2066,52 @@
   [
    "bugs",
    "niobe",
-   4070
+   4072
   ],
   [
    "neo",
    "niobe",
-   4070
+   4072
   ],
   [
    "analyst",
    "trinity",
-   4090
+   4096
   ],
   [
    "analyst",
    "tiffany",
-   4090
+   4096
   ],
   [
    "analyst",
    "smith",
-   4090
+   4096
   ],
   [
    "analyst",
    "rama",
-   4110
+   4112
   ],
   [
    "analyst",
    "kamala",
-   4110
+   4112
   ],
   [
    "sati",
    "niobe",
-   4110
+   4112
   ],
   [
    "sati",
    "bugs",
-   4110
+   4112
   ],
   [
    "sati",
    "trinity",
-   4110
+   4112
   ]
  ],
  "couples": [
@@ -2154,16 +2154,16 @@
  ],
  "notes": {
   "sources": [
-   "https://www.behavenet.com/movie/the-matrix",
-   "https://www.behavenet.com/movie/The-Matrix-Reloaded",
-   "https://www.behavenet.com/movie/the-matrix-revolutions",
    "https://www.justsubtitles.com/m/st605/st-the-matrix-revolutions-2003",
    "https://www.matrixfans.net/movies/the-matrix-resurrections/transcript/",
    "https://subtitlecat.com/subs/328/The.Matrix.Resurrections.2021.1080p.HMAX.WEB-DL.DDP5.1.Atmos.x264-CMRG.html",
    "https://www.subzin.com/quote/i-know-kung-fu",
-   "https://clip.cafe/the-matrix-1999/im-not-afraid-anymore/"
+   "https://clip.cafe/the-matrix-1999/im-not-afraid-anymore/",
+   "https://subtitlecat.com/subs/633/The.Matrix.1999.Bluray.1080p.BluRay.x264.anoXmous_eng.html",
+   "https://clip.cafe/the-matrix-reloaded-2003/hello-neo/",
+   "https://www.matrixfans.net/movies/the-matrix-resurrections/transcript/"
   ],
-  "status": "timing review pending",
+  "status": "targeted subtitle timing review; full playback review pending",
   "timing": "Whole completed minutes in theatrical viewing order, encoded as film × 1000 + minute. Grouped scenes were placed conservatively using available dialogue timestamps. Unreviewed timestamps remain estimates and require reference-cut playback before spoiler-safe production use.",
   "timing_review": [
    "The Matrix: interrogation around minute 19, discussion of the simulated world around minute 40, training around 49, Oracle around 73, ship betrayal around 87, and Neo’s revival sequence shortly after 02:04.",
@@ -2171,6 +2171,12 @@
    "Revolutions: the Oracle’s warning around 00:29, Smith’s arrival at the Oracle’s apartment around 00:34, confrontation aboard the Logos around minute 51, and Trinity’s death sequence around 01:35.",
    "Resurrections: arrival at Io around 01:07, older Niobe around 01:08, Analyst sequence around 01:31, Sati’s account around 01:42, and Trinity reclaiming her name around 01:56."
   ],
-  "identity": "The two Morpheus characters and the Tiffany and Trinity entries keep their existing IDs. Tiffany and Trinity are linked only after the Analyst’s explanation. The single dead field is used for terminal deaths; deaths and returns that this schema cannot express are recorded as dated facts."
+  "identity": "The two Morpheus characters and the Tiffany and Trinity entries keep their existing IDs. Tiffany and Trinity are linked only after the Analyst’s explanation. The single dead field is used for terminal deaths; deaths and returns that this schema cannot express are recorded as dated facts.",
+  "targeted_timing_review": [
+   "The Matrix Blu-ray English track places Switch’s final words around 01:29:35 and Tank’s retort at 01:31:04. The revised ship sequence keeps Tank’s survival and Cypher’s defeat out of the minute-91 summary.",
+   "Reloaded: the Architect introduction is indexed at 01:50:29, matching the character card’s minute 111. The updated adjacent steps introduce him before summarizing his account of earlier versions. The Keymaker’s death retains its existing provisional card timestamp and is mentioned in the later grouped summary.",
+   "Resurrections: the Analyst’s explanation and the later scene in which Tiffany claims her name are distinct reveals. The revised keywords follow the names used in the scene. The opening reenactment still refers to the original Trinity. Minute positions are unchanged and remain provisional."
+  ],
+  "integration": "Supersedes rebuild package 24 for this title."
  }
 }

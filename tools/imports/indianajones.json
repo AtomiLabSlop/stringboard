@@ -553,26 +553,26 @@
   ],
   [
    3112,
-   "The Trials and the Cups",
-   "Henry's diary helps Indy pass the trials and reach an elderly knight guarding a room of cups. Donovan follows and dies after drinking from the cup Elsa selects.",
+   "The Trials",
+   "Indy uses Henry’s diary to pass the traps and reaches the knight guarding the cups.",
    [
     "Indy",
-    "knight",
-    "Donovan",
-    "Elsa",
-    "Grail"
+    "Henry",
+    "diary",
+    "trials",
+    "knight"
    ]
   ],
   [
    3120,
    "Beyond the Seal",
-   "Indy chooses a plain cup and uses it to heal Henry. Elsa takes it past the seal and falls as the temple breaks apart.",
+   "Donovan dies after drinking from the cup Elsa selects. Indy heals Henry with the true Grail, and Elsa falls while trying to recover it after crossing the seal.",
    [
     "Indy",
     "Henry",
     "Elsa",
-    "Grail",
-    "seal"
+    "Donovan",
+    "Grail"
    ]
   ],
   [
@@ -746,19 +746,19 @@
   [
    4112,
    "Returning the Skull",
-   "Spalko returns the skull to a body in the chamber and demands knowledge. The chamber begins to break apart, killing Spalko as Indy and the others flee.",
+   "Spalko returns the skull and asks the beings for knowledge. Indy and the others try to escape as the chamber breaks apart.",
    [
     "Spalko",
     "Indy",
-    "Oxley",
     "skull",
-    "chamber"
+    "chamber",
+    "Akator"
    ]
   ],
   [
    4120,
    "A New Start",
-   "Indy and the survivors get clear as the city collapses. Back home, Indy and Marion marry.",
+   "Spalko dies in the chamber as the survivors escape the collapsing city. Back home, Indy and Marion marry.",
    [
     "Indy",
     "Marion",
@@ -1030,7 +1030,7 @@
      "He uses the Grail to heal his father."
     ],
     [
-     4072,
+     4071,
      "Marion tells him he is Mutt's father."
     ],
     [
@@ -1069,7 +1069,7 @@
      "Indy finds her held at Spalko's camp."
     ],
     [
-     4072,
+     4071,
      "She tells Indy that Mutt is his son."
     ],
     [
@@ -1344,7 +1344,7 @@
      "Donovan shoots him to force Indy into the temple."
     ],
     [
-     3127,
+     3118,
      "He persuades Indy to abandon the cup."
     ]
    ],
@@ -1355,7 +1355,7 @@
    "name": "Walter Donovan",
    "role": "Grail expedition sponsor",
    "from": 3024,
-   "dead": 3112,
+   "dead": 3114,
    "main": false,
    "facts": [
     [
@@ -1367,7 +1367,7 @@
      "He reveals that he is working with the Germans."
     ],
     [
-     3112,
+     3114,
      "He dies after choosing the wrong cup."
     ]
    ],
@@ -1378,7 +1378,7 @@
    "name": "Elsa Schneider",
    "role": "Grail researcher",
    "from": 3032,
-   "dead": 3120,
+   "dead": 3118,
    "main": false,
    "facts": [
     [
@@ -1390,11 +1390,11 @@
      "She reveals her alliance with the Germans."
     ],
     [
-     3112,
+     3114,
      "She chooses a cup for Donovan."
     ],
     [
-     3120,
+     3118,
      "She falls while trying to recover the Grail."
     ]
    ],
@@ -1508,8 +1508,12 @@
      "He asks Indy to help find Oxley."
     ],
     [
-     4072,
+     4071,
      "Marion tells Indy that Mutt is his son."
+    ],
+    [
+     4071,
+     "Marion identifies him as Henry Jones III."
     ]
    ],
    "rename": []
@@ -1853,12 +1857,12 @@
   [
    "belloq",
    "toht",
-   1065
+   1072
   ],
   [
    "sallah",
    "marion",
-   1065
+   1072
   ],
   [
    "marion",
@@ -1868,102 +1872,102 @@
   [
    "short",
    "willie",
-   2025
+   2032
   ],
   [
    "indy",
    "chattar",
-   2050
+   2056
   ],
   [
    "indy",
    "maharajah",
-   2050
+   2056
   ],
   [
    "indy",
    "mola",
-   2075
+   2080
   ],
   [
    "mola",
    "maharajah",
-   2075
+   2080
   ],
   [
    "mola",
    "willie",
-   2075
+   2080
   ],
   [
    "mola",
    "short",
-   2075
+   2080
   ],
   [
    "short",
    "maharajah",
-   2098
+   2104
   ],
   [
    "indy",
    "henry",
-   3030
+   3032
   ],
   [
    "marcus",
    "donovan",
-   3030
+   3032
   ],
   [
    "henry",
    "donovan",
-   3030
+   3032
   ],
   [
    "elsa",
    "kazim",
-   3055
+   3056
   ],
   [
    "indy",
    "vogel",
-   3078
+   3080
   ],
   [
    "henry",
    "elsa",
-   3078
+   3080
   ],
   [
    "sallah",
    "marcus",
-   3103
+   3104
   ],
   [
    "kazim",
    "vogel",
-   3103
+   3104
   ],
   [
    "knight",
    "donovan",
-   3122
+   3127
   ],
   [
    "knight",
    "elsa",
-   3122
+   3127
   ],
   [
    "mac",
    "spalko",
-   4030
+   4032
   ],
   [
    "indy",
    "oxley",
-   4055
+   4056
   ],
   [
    "mutt",
@@ -1983,47 +1987,47 @@
   [
    "indy",
    "voller",
-   5025
+   5032
   ],
   [
    "basil",
    "voller",
-   5025
+   5032
   ],
   [
    "helena",
    "basil",
-   5060
+   5064
   ],
   [
    "helena",
    "voller",
-   5060
+   5064
   ],
   [
    "indy",
    "klaber",
-   5060
+   5064
   ],
   [
    "indy",
    "teddy",
-   5090
+   5096
   ],
   [
    "renaldo",
    "helena",
-   5090
+   5096
   ],
   [
    "helena",
    "archimedes",
-   5140
+   5144
   ],
   [
    "voller",
    "archimedes",
-   5140
+   5144
   ]
  ],
  "couples": [],
@@ -2036,12 +2040,12 @@
   [
    "indy",
    "mutt",
-   4072
+   4071
   ],
   [
    "marion",
    "mutt",
-   4072
+   4071
   ],
   [
    "basil",
@@ -2050,7 +2054,7 @@
   ]
  ],
  "notes": {
-  "status": "all films included; timing review pending",
+  "status": "targeted subtitle timing review; full playback review pending",
   "coverage": {
    "included_parts": [
     1,
@@ -2061,19 +2065,23 @@
    ],
    "pending_parts": []
   },
-  "integration": "Supersedes the partial package 13 file for this series. All character IDs specified in the request are included.",
+  "integration": "Supersedes rebuild package 20 for this title.",
   "numbering": "Release order as specified for this board. Positions are film × 1000 plus completed elapsed minute. Earlier events shown in later films are indexed where the audience sees them.",
   "timing": "Sampled dialogue anchors from the first two films are recorded below. The added films use provisional minute estimates based on scene order and should receive timestamped playback review before spoiler-safe production use.",
   "timing_review": "Raiders dialogue anchors include the intercepted message at 00:16:17, the excavation around 00:35, the Well of Souls around 01:02 and the island confrontation around 01:43. Temple of Doom scene order follows the film rather than the series’ in-universe calendar. Its minute assignments are provisional.",
   "sources": [
-   "https://catalog.afi.com/Film/67250-RAIDERS-OFTHELOSTARK",
-   "https://www.lucasfilm.com/productions/indiana-jones-and-the-temple-of-doom/",
    "https://www.subzin.com/movie/raiders-of-the-lost-ark-1981",
    "https://www.subzin.com/movie/indiana-jones-and-the-temple-of-doom-1984",
    "https://www.lucasfilm.com/productions/indiana-jones-and-the-last-crusade/",
    "https://catalog.afi.com/Film/67198-INDIANA-JONES-AND-THE-LAST-CRUSADE-",
    "https://www.lucasfilm.com/productions/indiana-jones-and-the-kingdom-of-the-crystal-skull/",
-   "https://www.lucasfilm.com/news/swce-2023-indiana-jones-dial-of-destiny-trailer/"
+   "https://www.lucasfilm.com/news/swce-2023-indiana-jones-dial-of-destiny-trailer/",
+   "https://www.subtitlecat.com/subs/510/3.Indiana%20Jones%20and%20the%20Last%20Crusade%20%281989%29.en.html",
+   "https://www.subtitlecat.com/subs/287/Indiana%20Jones%20%26%20The%20Kingdom%20Of%20The%20Crystal%20Skull%20%282008%29%20%5BBR%20720p%5D.html"
+  ],
+  "targeted_timing_review": [
+   "The Last Crusade English track has the knight’s verdict on Donovan’s cup at 01:53:29, Indy reaching for Elsa at 01:57:11 and Henry telling Indy to let the cup go at 01:57:44.",
+   "Kingdom of the Crystal Skull: the 720p Blu-ray subtitle places Marion’s paternity reveal at 01:10:26 and the full name at 01:10:31. Both use the next completed minute, 71. The final collapse and wedding steps retain provisional grouped checkpoints."
   ]
  }
 }

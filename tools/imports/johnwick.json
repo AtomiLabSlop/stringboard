@@ -590,25 +590,25 @@
   [
    3120,
    "No Body",
-   "The Adjudicator learns that John's body is missing. John is taken to the Bowery King, who asks him if he wants to fight back.",
+   "The Adjudicator learns that John’s body is missing. Where he went is still unresolved at this point.",
    [
     "John",
     "Adjudicator",
-    "Bowery King",
-    "High Table",
-    "aftermath"
+    "Winston",
+    "Continental",
+    "fall"
    ]
   ],
   [
    3128,
-   "Closing Alliance",
-   "John survives the fall and is with the injured Bowery King. The exchange closes with both men prepared to oppose the High Table.",
+   "The Bowery King",
+   "John is brought to the injured Bowery King. The King asks John if he wants to fight back, and John agrees.",
    [
     "John",
     "Bowery King",
     "High Table",
-    "New York",
-    "alliance"
+    "alliance",
+    "fall"
    ]
   ],
   [
@@ -829,25 +829,25 @@
   ],
   [
    4152,
-   "The Last Shot",
-   "The Marquis steps in to finish John, unaware that John has withheld his shot. John kills him, and the Harbinger confirms the consequences of the duel.",
+   "The Final Round",
+   "The duel reaches its final round. The Marquis waits for his chance to intervene.",
    [
     "John",
-    "Marquis",
     "Caine",
-    "Harbinger",
-    "duel"
+    "Marquis",
+    "duel",
+    "Harbinger"
    ]
   ],
   [
    4160,
-   "The Grave",
-   "John collapses after the duel. Later, Winston and the Bowery King stand at a grave marked with John's name beside Helen's.",
+   "The Outcome of the Duel",
+   "John kills the Marquis after withholding his shot, and the Harbinger releases him from his obligation. Later, Winston and the Bowery King visit a grave bearing John’s name.",
    [
     "John",
-    "Helen",
+    "Marquis",
+    "Harbinger",
     "Winston",
-    "Bowery King",
     "grave"
    ]
   ],
@@ -1086,7 +1086,7 @@
      "Winston shoots him on the roof of the Continental."
     ],
     [
-     3120,
+     3121,
      "He survives and reaches the Bowery King."
     ],
     [
@@ -1094,7 +1094,7 @@
      "Winston tells him a formal duel can release him from the Table."
     ],
     [
-     4152,
+     4153,
      "He saves his last shot for the Marquis."
     ],
     [
@@ -1236,7 +1236,7 @@
      "He loses the Continental and witnesses Charon's death."
     ],
     [
-     4152,
+     4154,
      "The duel restores his position and grants him the right to rebuild."
     ],
     [
@@ -1404,7 +1404,7 @@
      "He gives John limited help against Santino."
     ],
     [
-     3120,
+     3122,
      "He offers John an alliance against the High Table."
     ]
    ],
@@ -1541,7 +1541,7 @@
    "name": "Marquis Vincent de Gramont",
    "role": "High Table emissary",
    "from": 4016,
-   "dead": 4152,
+   "dead": 4153,
    "main": false,
    "facts": [
     [
@@ -1553,7 +1553,7 @@
      "He nominates Caine to fight for him."
     ],
     [
-     4152,
+     4153,
      "John kills him during the duel."
     ]
    ],
@@ -1694,7 +1694,7 @@
      "He oversees the agreement on the duel's terms."
     ],
     [
-     4152,
+     4154,
      "He confirms the duel's outcome."
     ]
    ],
@@ -2010,52 +2010,52 @@
   [
    "helen",
    "daisy",
-   1020
+   1024
   ],
   [
    "john",
    "iosef",
-   1020
+   1024
   ],
   [
    "john",
    "viggo",
-   1040
+   1042
   ],
   [
    "aurelio",
    "iosef",
-   1040
+   1042
   ],
   [
    "winston",
    "charon",
-   1065
+   1066
   ],
   [
    "marcus",
    "viggo",
-   1065
+   1066
   ],
   [
    "winston",
    "perkins",
-   1097
+   2008
   ],
   [
    "john",
    "gianna",
-   2050
+   2054
   ],
   [
    "john",
    "cassian",
-   2050
+   2054
   ],
   [
    "john",
    "ares",
-   2075
+   2077
   ],
   [
    "santino",
@@ -2065,7 +2065,7 @@
   [
    "john",
    "berrada",
-   3055
+   3056
   ],
   [
    "adjudicator",
@@ -2075,27 +2075,27 @@
   [
    "charon",
    "adjudicator",
-   3110
+   3112
   ],
   [
    "marquis",
    "charon",
-   4035
+   4040
   ],
   [
    "marquis",
    "john",
-   4035
+   4040
   ],
   [
    "john",
    "caine",
-   4035
+   4040
   ],
   [
    "akira",
    "koji",
-   4035
+   4040
   ],
   [
    "katia",
@@ -2105,47 +2105,47 @@
   [
    "harbinger",
    "john",
-   4115
+   4120
   ],
   [
    "harbinger",
    "caine",
-   4115
+   4120
   ],
   [
    "tracker",
    "marquis",
-   4115
+   4120
   ],
   [
    "bowery",
    "winston",
-   4165
+   4168
   ],
   [
    "eve",
    "javier",
-   5025
+   5032
   ],
   [
    "eve",
    "daniel",
-   5050
+   5056
   ],
   [
    "daniel",
    "ella",
-   5075
+   5080
   ],
   [
    "eve",
    "chancellor",
-   5075
+   5080
   ],
   [
    "chancellor",
    "lena",
-   5100
+   5104
   ]
  ],
  "couples": [
@@ -2189,7 +2189,7 @@
   ]
  ],
  "notes": {
-  "status": "all films included; timing review pending",
+  "status": "targeted subtitle timing review; full playback review pending",
   "coverage": {
    "included_parts": [
     1,
@@ -2200,20 +2200,24 @@
    ],
    "pending_parts": []
   },
-  "integration": "Supersedes the partial package 13 file for this series. All character IDs specified in the request are included.",
+  "integration": "Supersedes rebuild package 20 for this title.",
   "numbering": "Release order as specified for this board. Positions are film × 1000 plus completed elapsed minute. Earlier events shown in later films are indexed where the audience sees them.",
   "timing": "Sampled dialogue anchors from the first two films are recorded below. The added films use provisional minute estimates based on scene order and should receive timestamped playback review before spoiler-safe production use.",
   "timing_review": "John Wick dialogue anchors include the Mustang around 00:11, the garage dispute around 00:22, the Continental arrival around 00:38 and the closing conversation around 01:34. Chapter 2 anchors include the assignment around 00:33, the exchange with Gianna around 00:49, and the final accounts scene around 01:53.",
   "sources": [
-   "https://www.subzin.com/movie/john-wick-2014",
-   "https://shop.lionsgate.com/products/john-wick-chapter-2-dvd",
-   "https://clip.cafe/john-wick-chapter-2-2017/i-want-you-to-kill-my-sisterwhythere-are-12-seats-at-the-high-tablecamorra-mafia-and-ndranghetathe/t/30",
+   "https://www.scribd.com/document/512302867/John-Wick-Chapter-3-Parabellum-2019-1080p-BluRay-x265-10bit-Tigole",
    "https://clip.cafe/john-wick-chapter-2-2017/what-brought-you-back-john/",
    "https://clip.cafe/john-wick-chapter-2-2017/accounts-payable-s1/",
    "https://app.powster.com/lionsgateus/john-wick-chapter-3/us/synopsis/",
    "https://www.lionsgateawards.com/assets/files/JW4_Production_Notes.pdf",
-   "https://www.youtube.com/watch?v=zTYgpv-zOQA"
+   "https://www.youtube.com/watch?v=zTYgpv-zOQA",
+   "https://www.subtitlecat.com/subs/490/John%20Wick%204%20English.html",
+   "https://www.subtitlecat.com/subs/255/John.Wick.Chapter.3.-.Parabellum.2019.2160p.4K.BluRay.x265.10bit.AAC5.1-%5BYTS.MX%5D.en.hi.html"
   ],
-  "continuity": "Ballerina has board part 5. Its story occurs earlier than Chapter 4. John’s grave is recorded as shown without assigning a definitive death where the film leaves room for uncertainty."
+  "continuity": "Ballerina has board part 5. Its story occurs earlier than Chapter 4. John’s grave is recorded as shown without assigning a definitive death where the film leaves room for uncertainty.",
+  "targeted_timing_review": [
+   "Chapter 4 English track places the final-shot reveal at 02:32:25, the shot sequence afterward and the ruling that John is free at 02:33:15. The grouped summary uses minute 160. The grave remains a reported visual fact and John’s permanent death is left unset.",
+   "Parabellum: the ending separates the missing-body report from the Bowery King’s conversation with the injured John. A separate Blu-ray timing reference places the dialogue identifying the survivor just after 02:00:22. The conversation outcome is grouped at minute 128."
+  ]
  }
 }

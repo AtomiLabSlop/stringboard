@@ -489,14 +489,14 @@
   ],
   [
    2152,
-   "Fire over the Lake",
-   "Smaug breaks free of the dwarves' trap. Convinced that Bilbo's party had help from Lake-town, he flies toward it.",
+   "Smaug Leaves Erebor",
+   "Smaug breaks free of the dwarves’ trap and flies toward Lake-town. Bilbo watches him leave.",
    [
     "Smaug",
     "Bilbo",
-    "Thorin",
+    "Erebor",
     "Lake-town",
-    "gold"
+    "forges"
    ]
   ],
   [
@@ -1567,6 +1567,16 @@
    1032
   ],
   [
+   "thorin",
+   "azog",
+   1056
+  ],
+  [
+   "thror",
+   "azog",
+   1056
+  ],
+  [
    "fili",
    "kili",
    1064
@@ -1605,16 +1615,6 @@
    "goblin-king",
    "thorin",
    1128
-  ],
-  [
-   "thorin",
-   "azog",
-   1056
-  ],
-  [
-   "thror",
-   "azog",
-   1056
   ],
   [
    "beorn",
@@ -1694,7 +1694,7 @@
   [
    "thorin",
    "thror",
-   1015
+   1016
   ],
   [
    "thorin",
@@ -1709,117 +1709,117 @@
   [
    "thorin",
    "smaug",
-   1015
+   1016
   ],
   [
    "gandalf",
    "thorin",
-   1045
+   1048
   ],
   [
    "thorin",
    "fili",
-   1045
+   1048
   ],
   [
    "thorin",
    "kili",
-   1045
+   1048
   ],
   [
    "bilbo",
    "bofur",
-   1045
+   1048
   ],
   [
    "thorin",
    "bofur",
-   1045
+   1048
   ],
   [
    "thorin",
    "bombur",
-   1045
+   1048
   ],
   [
    "thorin",
    "bifur",
-   1045
+   1048
   ],
   [
    "thorin",
    "ori",
-   1045
+   1048
   ],
   [
    "thorin",
    "nori",
-   1045
+   1048
   ],
   [
    "thorin",
    "dori",
-   1045
+   1048
   ],
   [
    "thorin",
    "oin",
-   1045
+   1048
   ],
   [
    "thorin",
    "gloin",
-   1045
+   1048
   ],
   [
    "elrond",
    "gandalf",
-   1090
+   1096
   ],
   [
    "galadriel",
    "elrond",
-   1105
+   1112
   ],
   [
    "saruman",
    "elrond",
-   1105
+   1112
   ],
   [
    "saruman",
    "galadriel",
-   1105
+   1112
   ],
   [
    "gandalf",
    "goblin-king",
-   1145
+   1152
   ],
   [
    "bilbo",
    "azog",
-   1162
+   2008
   ],
   [
    "beorn",
    "gandalf",
-   2025
+   2032
   ],
   [
    "thranduil",
    "legolas",
-   2060
+   2064
   ],
   [
    "thranduil",
    "tauriel",
-   2060
+   2064
   ],
   [
    "legolas",
    "gloin",
-   2060
+   2064
   ],
   [
    "bard",
@@ -1829,77 +1829,77 @@
   [
    "bard",
    "bain",
-   2105
+   2112
   ],
   [
    "bard",
    "sigrid",
-   2105
+   2112
   ],
   [
    "bard",
    "tilda",
-   2105
+   2112
   ],
   [
    "bain",
    "sigrid",
-   2105
+   2112
   ],
   [
    "bain",
    "tilda",
-   2105
+   2112
   ],
   [
    "sigrid",
    "tilda",
-   2105
+   2112
   ],
   [
    "master",
    "bard",
-   2105
+   2112
   ],
   [
    "master",
    "thorin",
-   2105
+   2112
   ],
   [
    "alfrid",
    "bard",
-   2105
+   2112
   ],
   [
    "tauriel",
    "oin",
-   2140
+   2144
   ],
   [
    "elrond",
    "necromancer",
-   3035
+   3040
   ],
   [
    "saruman",
    "necromancer",
-   3035
+   3040
   ],
   [
    "bilbo",
    "thranduil",
-   3055
+   3056
   ],
   [
    "dain",
    "azog",
-   3075
+   3080
   ],
   [
    "bolg",
    "tauriel",
-   3125
+   3128
   ]
  ],
  "couples": [],
@@ -1946,13 +1946,18 @@
    "https://www.subtitlecat.com/subs/939/The.Hobbit.The.Desolation.of.Smaug.2013.1080p.BluRay.x264-YTS-English.html",
    "https://www.subtitlecat.com/subs/21/The.Hobbit.The.Battle.of.the.Five.Armies.2014.1080p.3D.HSBS.BluRay.x264.YIFY.html"
   ],
-  "status": "timing review pending",
+  "status": "targeted ending review; full playback review pending",
   "timing": "Whole completed minutes in theatrical-cut viewing order, encoded as film × 1000 + minute. Scene summaries are grouped at conservative checkpoints where anchors are available. Some card and scene times remain estimates and require reference-cut playback before spoiler-safe production use.",
   "timing_review": [
    "An Unexpected Journey: the 4K theatrical runtime is 2:49:36. The German theatrical Blu-ray cut comparison places the flashback with Thranduil around 00:04, the dragon attack around 00:06, Gandalf marking the door around 00:16 and the Goblin King sequence around 01:54.",
    "The Desolation of Smaug: the 4K theatrical runtime is 2:41:16. The dialogue timing includes the forest imprisonment around 00:36–00:45, the tombs around 00:57, the tollgate around 01:09 and the final words at about 02:30:41. Theatrical Dol Guldur scenes were checked against the cut comparison.",
    "The Battle of the Five Armies: the 4K theatrical runtime is 2:24:25. Dialogue anchors include Bard approaching Thorin around 00:44, Bilbo offering the stone around 01:00 and the Ravenhill expedition around 01:30."
   ],
-  "edition": "Theatrical cuts. Thráin’s encounter with Gandalf and Alfrid’s death appear in extended footage and are omitted. The farewell follows the theatrical cut."
+  "edition": "Theatrical cuts. Thráin’s encounter with Gandalf and Alfrid’s death appear in extended footage and are omitted. The farewell follows the theatrical cut.",
+  "integration": "Supersedes rebuild package 11 for this title.",
+  "targeted_timing_review": [
+   "The theatrical reference already listed places Bilbo’s closing line near 02:30:41. The step at minute 152 covers the departure. The attack itself belongs to part 3.",
+   "A second clip at 02:55:58 gives an incompatible alignment. Its timestamp was excluded because it falls outside the theatrical runtime."
+  ]
  }
 }

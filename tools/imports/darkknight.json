@@ -867,15 +867,15 @@
      "Bruce saves him at the burning refuge."
     ],
     [
-     1105,
+     1104,
      "Reveals himself as Ra's al Ghul."
     ]
    ],
    "main": false,
-   "dead": 1126,
+   "dead": 1125,
    "rename": [
     [
-     1105,
+     1104,
      "Ra's al Ghul"
     ]
    ]
@@ -1277,18 +1277,18 @@
   ],
   [
    "bruce",
-   "alfred",
-   1014
-  ],
-  [
-   "bruce",
    "ducard",
    1007
   ],
   [
    "bruce",
-   "fox",
-   1056
+   "alfred",
+   1014
+  ],
+  [
+   "ducard",
+   "league",
+   1014
   ],
   [
    "bruce",
@@ -1301,9 +1301,9 @@
    1035
   ],
   [
-   "ducard",
-   "league",
-   1014
+   "bruce",
+   "fox",
+   1056
   ],
   [
    "dent",
@@ -1338,17 +1338,17 @@
   [
    "bruce",
    "thomas",
-   1018
+   1021
   ],
   [
    "bruce",
    "martha",
-   1018
+   1021
   ],
   [
    "thomas",
    "martha",
-   1018
+   1021
   ],
   [
    "chill",
@@ -1363,32 +1363,32 @@
   [
    "bruce",
    "chill",
-   1045
+   1049
   ],
   [
    "rachel",
    "falcone",
-   1045
+   1049
   ],
   [
    "bruce",
    "league",
-   1045
+   1049
   ],
   [
    "alfred",
    "fox",
-   1067
+   1070
   ],
   [
    "fox",
    "earle",
-   1067
+   1070
   ],
   [
    "bruce",
    "earle",
-   1067
+   1070
   ],
   [
    "crane",
@@ -1408,7 +1408,7 @@
   [
    "crane",
    "league",
-   1113
+   1119
   ],
   [
    "gordon",
@@ -1418,47 +1418,47 @@
   [
    "bruce",
    "joker",
-   2020
+   2021
   ],
   [
    "bruce",
    "dent",
-   2020
+   2021
   ],
   [
    "gordon",
    "ramirez",
-   2020
+   2021
   ],
   [
    "dent",
    "rachel",
-   2045
+   2049
   ],
   [
    "joker",
    "gamble",
-   2045
+   2049
   ],
   [
    "joker",
    "maroni",
-   2045
+   2049
   ],
   [
    "lau",
    "maroni",
-   2045
+   2049
   ],
   [
    "dent",
    "lau",
-   2045
+   2049
   ],
   [
    "bruce",
    "lau",
-   2045
+   2049
   ],
   [
    "gordon",
@@ -1493,42 +1493,42 @@
   [
    "dent",
    "maroni",
-   2125
+   2126
   ],
   [
    "dent",
    "barbara",
-   2148
+   3008
   ],
   [
    "dent",
    "son",
-   2148
+   3008
   ],
   [
    "bruce",
    "blake",
-   3025
+   3032
   ],
   [
    "bane",
    "daggett",
-   3055
+   3056
   ],
   [
    "bruce",
    "miranda",
-   3055
+   3056
   ],
   [
    "bruce",
    "daggett",
-   3055
+   3056
   ],
   [
    "gordon",
    "foley",
-   3055
+   3056
   ],
   [
    "bane",
@@ -1543,37 +1543,37 @@
   [
    "bane",
    "gordon",
-   3108
+   3112
   ],
   [
    "bane",
    "dent",
-   3108
+   3112
   ],
   [
    "crane",
    "bane",
-   3108
+   3112
   ],
   [
    "miranda",
    "ducard",
-   3155
+   3160
   ],
   [
    "miranda",
    "league",
-   3155
+   3160
   ],
   [
    "bane",
    "league",
-   3155
+   3160
   ],
   [
    "selina",
    "blake",
-   3155
+   3160
   ]
  ],
  "couples": [
@@ -1631,20 +1631,24 @@
  ],
  "notes": {
   "sources": [
-   "https://services.phaidra.univie.ac.at/api/object/o%3A1313828/get#page=154",
    "https://clip.cafe/the-dark-knight-rises-2012/goodbye-s22/",
    "https://clip.cafe/the-dark-knight-rises-2012/he-trying-kill-millions-of-innocent-people-s1/",
    "https://clip.cafe/the-dark-knight-rises-2012/about-the-whole-no-guns-thing-s1/",
    "https://thediscdb.nuro.dev/movies/batman-begins-2005",
    "https://thediscdb.nuro.dev/movies/the-dark-knight-rises-2012",
    "https://www.subzin.com/movie/batman-begins-2005",
-   "https://www.subzin.com/movie/the-dark-knight-2008"
+   "https://www.subzin.com/movie/the-dark-knight-2008",
+   "https://www.subtitlecat.com/subs/36/Batman%20Begins%20%282005%29%20ENG.html"
   ],
-  "status": "timing review pending",
+  "status": "targeted subtitle timing review; full playback review pending",
   "timing": "Whole elapsed minutes, encoded as film × 1000 + minute. Reviewed dialogue anchors are rounded up and grouped scene summaries may be delayed. Unreviewed positions remain estimates and require reference-cut playback before spoiler-safe production use.",
   "timing_review": [
    "The Dark Knight: the interrogation runs to roughly 01:30:40 on the cited timing reference. The rescue result and associated cards use later checkpoints pending exact explosion playback.",
    "The Dark Knight Rises: the identity reveal and explanation run through the 02:18–02:19 clips. Selina’s intervention is confirmed by the 02:22:51 clip."
-  ]
+  ],
+  "targeted_timing_review": [
+   "Batman Begins English track: the immortality exchange at Wayne Manor is at 01:43:12–01:43:20. Batman’s final line on the train ends at 02:03:47. The death marker is delayed to minute 125 pending frame-level confirmation."
+  ],
+  "integration": "Supersedes rebuild package 05 for this title."
  }
 }
