@@ -58,73 +58,66 @@
   [
    1016,
    "A Signal",
-   "The crew learns that it must investigate a transmission from a nearby moon. The Nostromo's landing damages the ship.",
+   "The crew learns that it must investigate a transmission from a nearby moon.",
    [
     "Nostromo",
     "signal",
-    "moon",
-    "landing",
-    "damage"
+    "moon"
    ]
   ],
   [
    1024,
-   "The Derelict",
-   "Dallas, Kane and Lambert find an enormous derelict spacecraft. They enter and discover the remains of a large alien pilot.",
+   "The Landing Party",
+   "The landing damages the ship. Dallas, Kane and Lambert head out to investigate the transmission.",
    [
     "Dallas",
     "Kane",
     "Lambert",
-    "derelict",
-    "pilot"
+    "moon"
    ]
   ],
   [
    1032,
-   "The Eggs",
-   "Kane descends into a chamber filled with eggs. A creature leaps out and attaches itself to his face.",
+   "The Derelict",
+   "Dallas, Kane and Lambert find a derelict spacecraft and the remains of an alien pilot. Kane descends into a chamber below.",
    [
+    "Dallas",
     "Kane",
-    "egg",
-    "chamber",
-    "creature",
+    "Lambert",
     "derelict"
    ]
   ],
   [
    1040,
    "Quarantine",
-   "Ripley refuses to let the party bring Kane aboard without quarantine. Ash opens the hatch, and examination of the creature reveals its blood is corrosive.",
+   "A creature attaches itself to Kane. Ripley refuses to let the party in under the quarantine rule, but Ash opens the hatch.",
    [
+    "Kane",
     "Ripley",
     "Ash",
-    "Kane",
-    "quarantine",
-    "acid"
+    "quarantine"
    ]
   ],
   [
    1048,
-   "Kane Wakes",
-   "The creature detaches and is later found dead. Kane recovers consciousness and joins the crew for a meal.",
+   "The Creature in the Infirmary",
+   "The crew discovers that the creature has corrosive blood and looks for a way to help Kane.",
    [
     "Kane",
-    "crew",
-    "meal",
-    "creature",
-    "recovery"
+    "Ash",
+    "infirmary",
+    "acid"
    ]
   ],
   [
    1056,
    "The Meal",
-   "A creature erupts from Kane's chest and escapes into the ship. The crew begins trying to locate it.",
+   "Kane wakes after the creature detaches. As he eats with the others, a new creature erupts from his chest and escapes.",
    [
     "Kane",
-    "creature",
-    "Nostromo",
+    "crew",
     "meal",
-    "search"
+    "creature"
    ]
   ],
   [
@@ -154,24 +147,23 @@
   [
    1080,
    "Special Order 937",
-   "Ripley learns that the company ordered the crew to bring back the creature even if the humans die. Ash attacks her when she discovers the order.",
+   "Ripley consults Mother and discovers that the company wants the creature returned even at the expense of the crew.",
    [
     "Ripley",
-    "company",
-    "Ash",
     "Mother",
-    "order"
+    "Special Order 937",
+    "Company"
    ]
   ],
   [
    1088,
    "Ash’s Instructions",
-   "Parker and Lambert stop Ash and learn he is an android. Ash describes the creature after the crew reconnects his head.",
+   "Ash attacks Ripley. Parker and Lambert intervene and discover that Ash is an android. The crew reconnects his head to question him.",
    [
+    "Ripley",
     "Ash",
     "Parker",
     "Lambert",
-    "Ripley",
     "android"
    ]
   ],
@@ -333,85 +325,78 @@
   ],
   [
    2080,
-   "What Burke Wanted",
-   "Ripley discovers Burke's connection to the settlers' encounter. She and Newt are later trapped in a room with live specimens.",
+   "Holding the Colony",
+   "The survivors prepare to hold their position while they look for a way to leave.",
    [
-    "Ripley",
-    "Newt",
-    "Burke",
-    "specimens",
-    "infirmary"
-   ]
-  ],
-  [
-   2088,
-   "The Breach",
-   "The marines rescue Ripley and Newt, but the creatures enter the colony's defenses. Burke leaves the group and runs into a creature.",
-   [
-    "Ripley",
-    "Newt",
-    "Burke",
-    "Hudson",
-    "breach"
-   ]
-  ],
-  [
-   2096,
-   "Through the Vents",
-   "The survivors try to reach Bishop through the vents. Gorman and Vasquez are cut off and detonate a grenade as creatures approach.",
-   [
-    "Gorman",
-    "Vasquez",
-    "Hicks",
-    "vents",
-    "grenade"
-   ]
-  ],
-  [
-   2104,
-   "Newt Is Taken",
-   "Newt falls away from the others and is taken. Ripley gets the injured Hicks to the dropship and goes back for Newt.",
-   [
-    "Newt",
-    "Ripley",
-    "Hicks",
-    "Bishop",
+    "colony",
+    "survivors",
     "dropship"
    ]
   ],
   [
-   2112,
-   "The Queen",
-   "Ripley finds Newt in the nest and encounters the creature laying the eggs. She destroys the eggs before trying to escape with Newt.",
+   2088,
+   "The Colony Log",
+   "Ripley confronts Burke with the directive that sent the colonists to the derelict.",
+   [
+    "Ripley",
+    "Burke",
+    "colony log",
+    "derelict"
+   ]
+  ],
+  [
+   2096,
+   "The Infirmary",
+   "Ripley and Newt are trapped in the infirmary with live specimens. The others get them out, and Ripley accuses Burke.",
    [
     "Ripley",
     "Newt",
-    "queen",
-    "eggs",
-    "nest"
+    "Burke",
+    "infirmary"
+   ]
+  ],
+  [
+   2104,
+   "The Breach",
+   "The creatures break through the defenses and cut off the group’s escape. Burke runs into a creature after leaving the others.",
+   [
+    "Ripley",
+    "Burke",
+    "colony",
+    "breach"
+   ]
+  ],
+  [
+   2112,
+   "The Vents",
+   "Gorman and Vasquez are cut off in the vents. Newt is taken, and Ripley goes back for her.",
+   [
+    "Gorman",
+    "Vasquez",
+    "Newt",
+    "Ripley"
    ]
   ],
   [
    2120,
-   "Escape from the Station",
-   "Bishop collects Ripley and Newt before the station explodes. Back aboard the Sulaco, the queen emerges from the dropship.",
+   "The Nest",
+   "Ripley finds Newt and encounters the queen among the eggs. They race to escape the station.",
    [
     "Ripley",
     "Newt",
-    "Bishop",
     "queen",
-    "Sulaco"
+    "nest"
    ]
   ],
   [
    2128,
    "The Loading Bay",
-   "The queen tears Bishop apart. Ripley fights it using a loading machine and expels it through the ship's airlock.",
+   "The queen reaches the Sulaco, tears Bishop apart and fights Ripley, who expels it through the airlock.",
    [
-    "Ripley",
     "queen",
+    "Sulaco",
     "Bishop",
-    "loader",
+    "Ripley",
     "airlock"
    ]
   ],
@@ -537,14 +522,13 @@
   ],
   [
    3080,
-   "Help from Dillon",
-   "Ripley asks Dillon for help preventing the company from acquiring what is inside her. Dillon insists that they first deal with the creature already in the prison.",
+   "The Embryo",
+   "Ripley tells Dillon what her scan showed and explains what the creature she carries could produce.",
    [
     "Ripley",
     "Dillon",
-    "company",
     "embryo",
-    "prison"
+    "scan"
    ]
   ],
   [
@@ -585,8 +569,8 @@
   ],
   [
    3110,
-   "The Company's Offer",
-   "A company team arrives with a man who resembles Bishop. He offers to remove the embryo, but Ripley refuses and falls into the furnace.",
+   "The Company’s Offer",
+   "A company representative who resembles Bishop offers to remove the embryo. Ripley refuses and falls into the furnace.",
    [
     "Ripley",
     "company",
@@ -729,14 +713,14 @@
   ],
   [
    4077,
-   "Call's Access",
-   "Call survives the shooting and uses her connection to the ship to change its destination.",
+   "Call and the Auriga",
+   "The group learns that Call is synthetic. She later connects to the ship’s computer to stop it from reaching Earth intact.",
    [
     "Call",
+    "synthetic",
     "Auriga",
     "computer",
-    "Earth",
-    "course"
+    "Earth"
    ]
   ],
   [
@@ -885,50 +869,46 @@
   ],
   [
    5072,
-   "Shaw's Scan",
-   "David tells Shaw that a scan has detected a rapidly developing organism. She escapes to the medical pod.",
+   "Back on the Prometheus",
+   "Shaw is aboard the Prometheus after the expedition’s encounter outside.",
    [
     "Shaw",
-    "David",
-    "scan",
-    "organism",
-    "medical pod"
+    "Prometheus",
+    "expedition"
    ]
   ],
   [
    5080,
-   "Emergency Procedure",
-   "Shaw removes the organism using the pod. She finds Weyland aboard and learns that he intends to meet a living Engineer.",
+   "Shaw’s Scan",
+   "David tells Shaw that her scan shows a rapidly developing organism.",
    [
     "Shaw",
-    "Weyland",
-    "medical pod",
     "David",
-    "Engineer"
+    "scan",
+    "organism"
    ]
   ],
   [
    5088,
-   "What the Structure Holds",
-   "Janek shares his theory about the site. Weyland's party heads back to the structure.",
+   "The Medical Pod and Weyland",
+   "Shaw uses the medical pod to remove the organism and later finds Weyland alive aboard the ship. Weyland intends to meet a living Engineer, and his party returns to the structure.",
    [
-    "Janek",
     "Shaw",
+    "medical pod",
     "Weyland",
-    "structure",
-    "expedition"
+    "Engineer"
    ]
   ],
   [
    5096,
    "Waking the Engineer",
-   "David addresses the Engineer after the group wakes it. The Engineer attacks the expedition members.",
+   "Vickers warns her father, Weyland, against going to the structure. The party wakes the Engineer and David addresses it. The Engineer attacks them.",
    [
-    "David",
+    "Vickers",
     "Weyland",
+    "David",
     "Engineer",
-    "Shaw",
-    "chamber"
+    "Shaw"
    ]
   ],
   [
@@ -945,8 +925,8 @@
   ],
   [
    5112,
-   "Collision",
-   "Janek and his crew ram the other ship. Vickers and Shaw run as the wreckage comes down.",
+   "Collision and Its Aftermath",
+   "Janek and the crew who stay with him die ramming the Engineer’s spacecraft. Vickers escapes the Prometheus but is crushed by the falling ship. Shaw survives.",
    [
     "Janek",
     "Vickers",
@@ -1137,11 +1117,12 @@
   ],
   [
    6120,
-   "The Wrong Synthetic",
-   "Daniels realizes who is putting her back into hypersleep. David conceals alien embryos among the ship's cargo.",
+   "The Hypersleep Pods",
+   "Daniels asks about the cabin and realizes David is sealing her in hypersleep. David identifies himself to the ship’s computer, stores two embryos, and files a report under Walter’s name.",
    [
     "Daniels",
     "David",
+    "Walter",
     "hypersleep",
     "embryos",
     "Covenant"
@@ -1222,7 +1203,7 @@
   [
    7056,
    "Crash into Romulus",
-   "A creature emerges from Navarro and the Corbelan crashes into the Romulus hangar. Rook tells Andy that the module changed his directive.",
+   "A creature emerges from Navarro and the Corbelan crashes into the Romulus hangar. Rook introduces himself to Andy and explains that the upgrade has overridden his directive.",
    [
     "Navarro",
     "Romulus",
@@ -1338,7 +1319,7 @@
    "main": true,
    "facts": [
     [
-     1040,
+     1036,
      "She applies the quarantine rule when Kane is brought back."
     ],
     [
@@ -1354,8 +1335,20 @@
      "She gains Newt's trust."
     ],
     [
+     2088,
+     "She confronts Burke with the directive in the colony log."
+    ],
+    [
      2128,
      "She expels the queen through the airlock."
+    ],
+    [
+     3080,
+     "Tells Dillon that the scan found an egg-laying creature inside her."
+    ],
+    [
+     3081,
+     "Asks Dillon to kill her to prevent the embryo from surviving."
     ],
     [
      3110,
@@ -1373,7 +1366,7 @@
    "main": false,
    "facts": [
     [
-     1024,
+     1029,
      "He enters the derelict with Kane and Lambert."
     ],
     [
@@ -1392,7 +1385,7 @@
    "main": false,
    "facts": [
     [
-     1032,
+     1035,
      "A creature attaches itself to him after he approaches an egg."
     ],
     [
@@ -1407,15 +1400,15 @@
    "name": "Joan Lambert",
    "role": "Nostromo navigator",
    "from": 1008,
-   "dead": 1096,
+   "dead": 1095,
    "main": false,
    "facts": [
     [
-     1024,
+     1029,
      "She enters the derelict with Dallas and Kane."
     ],
     [
-     1096,
+     1095,
      "The creature kills her during preparations to evacuate."
     ]
    ],
@@ -1426,16 +1419,20 @@
    "name": "Ash",
    "role": "Nostromo science officer",
    "from": 1008,
-   "dead": 1088,
+   "dead": 1087,
    "main": false,
    "facts": [
     [
-     1040,
+     1037,
      "He overrides Ripley's quarantine decision."
     ],
     [
+     1084,
+     "Parker and Lambert stop him, and the crew realizes he is an android."
+    ],
+    [
      1086,
-     "The crew learns he is an android following company orders."
+     "The crew reconnects his head and questions him about his orders."
     ]
    ],
    "rename": []
@@ -1445,15 +1442,15 @@
    "name": "Dennis Parker",
    "role": "Nostromo engineer",
    "from": 1008,
-   "dead": 1096,
+   "dead": 1095,
    "main": false,
    "facts": [
     [
-     1088,
+     1084,
      "He helps stop Ash."
     ],
     [
-     1096,
+     1095,
      "The creature kills him while he is preparing supplies."
     ]
    ],
@@ -1506,12 +1503,16 @@
      "Its order gives priority to recovering the creature."
     ],
     [
-     2080,
-     "Burke's actions reveal how far he is willing to go to obtain a specimen."
+     2088,
+     "Ripley learns Burke sent the colonists to the derelict to preserve the company’s claim."
     ],
     [
-     3110,
-     "A company team arrives to take the embryo."
+     3104,
+     "A company team arrives at the foundry."
+    ],
+    [
+     3107,
+     "Its representative openly urges Ripley to let him keep the embryo."
     ]
    ],
    "rename": []
@@ -1529,12 +1530,12 @@
      "He asks Ripley to return to the colony."
     ],
     [
-     2080,
-     "Ripley finds evidence of his involvement in the colonists' investigation."
-    ],
-    [
      2088,
      "A creature intercepts him after he leaves the group."
+    ],
+    [
+     2104,
+     "He abandons the group during the breach and runs into a creature."
     ]
    ],
    "rename": []
@@ -1552,7 +1553,7 @@
      "The marines find her hiding at the colony."
     ],
     [
-     2112,
+     2120,
      "Ripley brings her out of the nest."
     ],
     [
@@ -1575,7 +1576,7 @@
      "He survives the ambush and retreat."
     ],
     [
-     2104,
+     2112,
      "Ripley gets him to the dropship after he is injured."
     ],
     [
@@ -1613,7 +1614,7 @@
    "name": "Lieutenant Gorman",
    "role": "Marine commander",
    "from": 2040,
-   "dead": 2096,
+   "dead": 2106,
    "main": false,
    "facts": [
     [
@@ -1621,7 +1622,7 @@
      "The ambush undermines his command of the rescue mission."
     ],
     [
-     2096,
+     2106,
      "He dies beside Vasquez in the vents."
     ]
    ],
@@ -1632,7 +1633,7 @@
    "name": "Jenette Vasquez",
    "role": "Colonial Marine",
    "from": 2032,
-   "dead": 2096,
+   "dead": 2106,
    "main": false,
    "facts": [
     [
@@ -1640,7 +1641,7 @@
      "She takes part in the fight at the station."
     ],
     [
-     2096,
+     2106,
      "She dies when she and Gorman detonate a grenade."
     ]
    ],
@@ -1684,12 +1685,12 @@
    "id": "queen",
    "name": "Alien queen",
    "role": "Creature in the nest",
-   "from": 2112,
+   "from": 2118,
    "dead": null,
    "main": false,
    "facts": [
     [
-     2112,
+     2118,
      "Ripley finds her laying eggs."
     ],
     [
@@ -1783,13 +1784,17 @@
    "id": "bishop-ii",
    "name": "Man resembling Bishop",
    "role": "Company representative",
-   "from": 3110,
+   "from": 3104,
    "dead": null,
    "main": false,
    "facts": [
     [
-     3110,
+     3105,
      "He offers to remove the embryo from Ripley."
+    ],
+    [
+     3105,
+     "Claims to be the human designer of the Bishop android and says the company sent him."
     ]
    ],
    "rename": []
@@ -1830,8 +1835,12 @@
      "She enters Ripley's room."
     ],
     [
+     4072,
+     "After she reappears, the others recognize that she is synthetic."
+    ],
+    [
      4077,
-     "The group learns she is synthetic when she survives a shooting and interfaces with the ship."
+     "She connects to the Auriga’s computer to keep the creatures from reaching Earth."
     ]
    ],
    "rename": []
@@ -1970,7 +1979,11 @@
      "She finds another version of the star pattern."
     ],
     [
-     5080,
+     5079,
+     "David tells her the scan shows an anomalous pregnancy."
+    ],
+    [
+     5088,
      "She removes the organism growing inside her."
     ],
     [
@@ -2020,6 +2033,10 @@
      "He exposes Holloway to the sample."
     ],
     [
+     5079,
+     "He tells Shaw what her scan shows."
+    ],
+    [
      5120,
      "Shaw retrieves him for departure."
     ],
@@ -2029,7 +2046,7 @@
     ],
     [
      6120,
-     "He is aboard the Covenant with embryos."
+     "He identifies himself to the ship’s computer after Daniels realizes who he is. He stores two embryos and transmits a report under Walter’s name."
     ]
    ],
    "rename": []
@@ -2039,7 +2056,7 @@
    "name": "Meredith Vickers",
    "role": "Expedition supervisor",
    "from": 5016,
-   "dead": 5112,
+   "dead": 5109,
    "main": false,
    "facts": [
     [
@@ -2047,7 +2064,11 @@
      "She refuses to allow Holloway aboard."
     ],
     [
-     5112,
+     5095,
+     "She addresses Weyland as her father while warning him against visiting the structure."
+    ],
+    [
+     5109,
      "She is crushed by the falling ship."
     ]
    ],
@@ -2066,7 +2087,7 @@
      "A recording introduces him as the sponsor."
     ],
     [
-     5080,
+     5088,
      "Shaw discovers that he is alive aboard the ship."
     ],
     [
@@ -2081,7 +2102,7 @@
    "name": "Janek",
    "role": "Prometheus captain",
    "from": 5016,
-   "dead": 5112,
+   "dead": 5107,
    "main": false,
    "facts": [
     [
@@ -2089,8 +2110,12 @@
      "He lands the Prometheus near the structure."
     ],
     [
-     5112,
-     "He rams the departing spacecraft."
+     5104,
+     "He orders the Prometheus prepared to intercept the departing ship."
+    ],
+    [
+     5107,
+     "He dies with the crew who stay with him when he rams the departing spacecraft."
     ]
    ],
    "rename": []
@@ -2151,7 +2176,7 @@
     ],
     [
      6120,
-     "She discovers David has taken Walter's place."
+     "She asks about the cabin she discussed with Walter and realizes David is sealing her in hypersleep."
     ]
    ],
    "rename": []
@@ -2235,7 +2260,7 @@
     ],
     [
      7056,
-     "The added module changes his priorities."
+     "Rook tells him that the upgrade has replaced his original directive."
     ],
     [
      7118,
@@ -2330,7 +2355,11 @@
    "facts": [
     [
      7055,
-     "His module gives Andy greater access."
+     "He identifies himself to Andy as the station’s science officer."
+    ],
+    [
+     7056,
+     "He tells Andy the upgrade overrides his earlier directive and asks him to complete the station’s mission."
     ],
     [
      7080,
@@ -2363,7 +2392,7 @@
   [
    "ripley",
    "ash",
-   1040
+   1037
   ],
   [
    "ripley",
@@ -2403,7 +2432,7 @@
   [
    "newt",
    "queen",
-   2112
+   2118
   ],
   [
    "ripley",
@@ -2418,7 +2447,7 @@
   [
    "ripley",
    "bishop-ii",
-   3110
+   3104
   ],
   [
    "ripley8",
@@ -2473,7 +2502,7 @@
   [
    "shaw",
    "david",
-   5072
+   5079
   ],
   [
    "shaw",
@@ -2543,22 +2572,22 @@
   [
    "tyler",
    "kay",
-   7025
+   7032
   ],
   [
    "tyler",
    "navarro",
-   7025
+   7032
   ],
   [
    "rook",
    "company",
-   7090
+   7096
   ],
   [
    "rain",
    "kay",
-   7090
+   7096
   ],
   [
    "ripley",
@@ -2739,18 +2768,18 @@
  "couples": [],
  "kids": [
   [
+   "weyland",
+   "vickers",
+   5095
+  ],
+  [
    "kay",
    "offspring",
    7118
-  ],
-  [
-   "weyland",
-   "vickers",
-   5112
   ]
  ],
  "notes": {
-  "status": "targeted subtitle timing review; full playback review pending",
+  "status": "targeted dialogue timing review; full playback review pending",
   "coverage": {
    "included_parts": [
     1,
@@ -2764,26 +2793,44 @@
    "pending_parts": [],
    "pending_character_ids": []
   },
-  "integration": "Supersedes rebuild package 19 for this title.",
+  "integration": "Supersedes rebuild package 38 for this title.",
   "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute. The Star Wars films remain in the requested episode order IV–VI, I–III, VII–IX.",
   "timing": "Provisional minutes. Reference-cut playback is required before spoiler-safe production use.",
   "timing_review": "The theatrical story is the reference, including the theatrical cut of Alien 3. Minute assignments are estimates.",
   "sources": [
-   "https://catalog.afi.com/Film/68347-ALIENS",
    "https://catalog.afi.com/Catalog/moviedetails/59175",
-   "https://www.20thcenturystudios.com/movies/alien-resurrection",
    "https://www.20thcenturystudios.com/movies/prometheus",
    "https://www.20thcenturystudios.com/movies/alien-covenant",
    "https://www.20thcenturystudios.com/movies/alien-romulus",
    "https://www.subtitlecat.com/subs/1195/Alien.Romulus.2024.ENG01.html",
-   "https://www.subtitlecat.com/subs/456/Alien.1979.PROPER.REMASTERED.THEATRICAL.1080p.BluRay.x265-RARBGEnglish.html"
+   "https://www.subtitlecat.com/subs/456/Alien.1979.PROPER.REMASTERED.THEATRICAL.1080p.BluRay.x265-RARBGEnglish.html",
+   "https://www.subtitlecat.com/subs/974/Alien.3.1992.1080p.HULU.WEB-DL.DDP.5.1.H.264-PiRaTeS.html",
+   "https://www.subtitlecat.com/subs/778/Aliens.1986.THEATRiCAL.REMASTERED.1080p.BluRay.x264-VETO.eng.html"
   ],
   "targeted_timing_review": [
    "Alien: Romulus ENG01 track. The crash location is confirmed at 00:53:29, Rook names himself at 00:54:49, and the changed directive is explained at 00:55:01. The first two are mapped to minutes 54 and 55.",
    "The refusal at the door is apparent at 01:08 and Andy states the company directive at 01:09. The group reaches the lab around 01:10–01:11. Rain turns off gravity at 01:28:21 and speaks to Kay aboard the Corbelan by 01:36:38.",
    "Kay goes into labor in the 01:38–01:39 sequence and Rain begins the closing log at 01:51:15. Dialogue timing is edition-specific and visual beats between these anchors remain provisional.",
-   "Alien theatrical Blu-ray track: Ripley talks to Ash by 01:24:58, and Ash describes the organism at 01:26:02. The android and company fact uses a rounded-up checkpoint of minute 86 to cover the earlier discovery and the ensuing interrogation.",
-   "The final Nostromo report starts around 01:52:39. The shuttle creature’s defeat is grouped with that report at minute 115 while its exact visual time remains provisional."
+   "The final Nostromo report starts around 01:52:39. The shuttle creature’s defeat is grouped with that report at minute 115 while its exact visual time remains provisional.",
+   "Alien 3, Hulu WEB-DL English track aligned to the theatrical-length cut. Ripley identifies the embryo as an egg layer at 01:19:22 and asks Dillon to kill her around 01:20:00. The exact visual disclosure in the earlier scan remains provisional.",
+   "Ripley recognizes Bishop’s likeness at 01:43:49. The man claims he designed the android at 01:44:07 and proposes surgery at 01:44:31. He openly asks to keep the specimen at 01:46:31. The furnace outcome retains its grouped checkpoint. This track has the theatrical ending and does not apply to the Assembly or Legacy cuts.",
+   "Alien (1979), remastered theatrical RARBG English Blu-ray track in sources. The derelict party identifies the fossilized pilot at 00:29:02. Kane sees movement in an egg at 00:33:54, and the attachment is explicitly described at 00:35:31. The visual attach point is bracketed by those cues. Ripley states the quarantine rule at 00:35:42 and acid is named at 00:40:55.",
+   "Ash blocks Ripley after the computer disclosure and the physical attack begins around 01:21:52. The crew explicitly identifies him as an android at 01:23:14; its interrogation starts at 01:25:10 and Ash’s last dialogue ends at 01:26:55. Parker and Lambert’s deaths use the grouped minute-95 position, bounded by the attack and Ripley’s call through 01:34:22. The exact frames for the shutdown and both deaths remain estimates.",
+   "Aliens, theatrical sequence checked against the English VETO remastered theatrical Blu-ray transcript. The signed directive precedes the infirmary attack, the group’s accusation and the breach. A separately timed English transcript places the directive around 01:22 and the first indications of the breach around 01:37. The clip around 01:35:52 for the earlier directive scene uses a different alignment. The displayed positions for these and the following visual events are grouped estimates pending direct theatrical-cut playback.",
+   "Supplementary timing comparison: https://onlinenglish.ru/subtitles/Aliens_1_1986_En.htm and https://clip.cafe/aliens-1986/those-two-specimens-are-worth-millions-the-bio-weapons-division/. Burke’s encounter is shown; the original theatrical release does not include Ripley finding him cocooned.",
+   "Alien Resurrection, theatrical sequence checked against the English Hulu WEB-DL dialogue and a film excerpt. Wren shoots Call before she returns. The crew recognizes her as synthetic in the excerpt indexed at 01:11:32. The computer intervention is a separate, later scene. Minute 72 is based on the indexed clip; the access checkpoint at minute 77 remains a grouped estimate.",
+   "Sources: https://clip.cafe/alien-resurrection-1997/youre-a-robot/ and https://www.subtitlecat.com/subs/974/Alien.Resurrection.1997.1080p.HULU.WEB-DL.DDP.5.1.H.264-PiRaTeS.html.",
+   "Alien: Covenant, theatrical Blu-ray English dialogue. Daniels recognizes the substitution during their exchange about the cabin. David subsequently authenticates as himself to the ship and transmits his report as Walter. The embryo shot is visual and occurs in the final sequence. Minute 120 is the inherited grouped estimate; an earlier visual clue and the exact reveal frame are still unverified.",
+   "Source: https://www.subtitlecat.com/subs/933/Alien.Covenant.2017.1080p.BluRay.x264-%5BYTS.AG%5D.html.",
+   "Prometheus, theatrical scene order. The film excerpt indexed from 01:18:20 contains David’s diagnosis, after which Shaw uses the medical pod and finds Weyland alive. Minute 79 follows the diagnosis in the indexed excerpt. Minute 88 is the grouped checkpoint for the two later events; their first visual frames and the excerpt offset against a full theatrical master remain provisional.",
+   "Source: https://clip.cafe/prometheus-2012/youre-pregnant-s12/.",
+   "Prometheus, theatrical English dialogue. Vickers addresses Weyland as her father at 01:30:25 in the indexed English transcript. The parent entry and card fact open at minute 91 on that alignment. The extended deleted scene has a different runtime and was excluded. The transcript’s offset against a full theatrical master has not been independently measured.",
+   "Source: https://www.subtitlecat.com/subs/492/2012%20Prometheus-en.html.",
+   "Alien: Romulus, theatrical English YTS Blu-ray transcript. Rook introduces himself at 00:54:49 and explains the override at 00:55:01–06. The two facts become visible at distinct minute boundaries. The physical installation and the first visible change in Andy were not timed in this pass.",
+   "Source: https://subtitlecat.com/subs/1056/Alien.Romulus.2024.720p.BluRay.x264.AAC-%5BYTS.MX%5D.html.",
+   "Prometheus, theatrical scene order. The prior 01:30:25 parentage cue used a faster subtitle alignment. The cockpit order indexed at 01:43:47 corresponds to the line at 01:39:32 in that subtitle track. Applying the rate difference places the father line around minute 94 on the theatrical alignment, with minute 95 used as a provisional gate. The earlier parentage timing note records the source clock and is superseded by this correction.",
+   "On the same faster track, the last cockpit line is at 01:41:33 before impact, and Shaw is heard after the ship falls. Minutes 107 and 109 are grouped estimates from the indexed theatrical clip and subtitle scene sequence. The individual visual frames remain provisional.",
+   "Sources: https://clip.cafe/prometheus-2012/mr-ravel-warm-up-the-ion-propulsion/ and https://www.subtitlecat.com/subs/492/2012%20Prometheus-en.html."
   ]
  }
 }

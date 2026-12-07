@@ -480,38 +480,38 @@
   },
   {
    "ch": 2144,
-   "title": "The Emperor Arrives",
-   "text": "The Emperor and Irulan come to Arrakis as Paul openly challenges his authority. The Fremen prepare their assault.",
+   "title": "The Imperial Camp",
+   "text": "Paul kills the Baron and Gurney kills Rabban during the assault on the imperial forces.",
    "kw": [
-    "Emperor",
-    "Irulan",
     "Paul",
-    "Arrakis",
-    "Fremen"
+    "Gurney",
+    "Baron",
+    "Rabban",
+    "imperial camp"
    ]
   },
   {
    "ch": 2152,
-   "title": "The Assault",
-   "text": "The Fremen breach the defenses and defeat the forces around the imperial camp. Paul confronts the Baron and demands the Emperor yield.",
+   "title": "A Challenge for the Throne",
+   "text": "Paul demands that the Emperor yield and proposes marrying Irulan. Feyd-Rautha fights as the Emperor’s champion.",
    "kw": [
     "Paul",
-    "Baron",
     "Emperor",
-    "Fremen",
-    "Assault"
+    "Irulan",
+    "Feyd-Rautha",
+    "duel"
    ]
   },
   {
-   "ch": 2160,
-   "title": "The Duel",
-   "text": "Paul defeats Feyd-Rautha and presses his claim to power through Irulan. When the Great Houses refuse to accept it, he sends the Fremen to confront them and Chani leaves.",
+   "ch": 2159,
+   "title": "The Duel and the Great Houses",
+   "text": "Paul kills Feyd-Rautha. Irulan offers to marry Paul to spare her father. The Great Houses reject Paul’s claim, he sends the Fremen against them, and Chani leaves.",
    "kw": [
     "Paul",
     "Feyd-Rautha",
     "Irulan",
-    "Chani",
-    "Great Houses"
+    "Great Houses",
+    "Chani"
    ]
   }
  ],
@@ -564,8 +564,8 @@
      "Becomes a Fremen Reverend Mother."
     ],
     [
-     36,
-     "Learns what Paul discovered about their family."
+     35,
+     "She tells Paul that she learned the Baron was her father after drinking the Water of Life."
     ]
    ],
    "main": true
@@ -708,11 +708,11 @@
      "Faces blame for the continuing attacks on spice production."
     ],
     [
-     39,
+     38,
      "Gurney kills him during the assault."
     ]
    ],
-   "dead": 39
+   "dead": 38
   },
   {
    "id": "piter",
@@ -840,6 +840,10 @@
     [
      34,
      "Leads the offensive against the northern Fremen."
+    ],
+    [
+     40,
+     "Paul defeats and kills him in the duel for the throne."
     ]
    ],
    "dead": 40
@@ -854,11 +858,11 @@
    "f": [
     [
      21,
-     "Records her account of the fighting on Arrakis."
+     "She records how her father, the Emperor, responded to the fall of House Atreides."
     ],
     [
      40,
-     "Becomes part of Paul's demand for the throne."
+     "She offers to marry Paul if he spares her father."
     ]
    ]
   },
@@ -961,6 +965,11 @@
    20
   ],
   [
+   "emperor",
+   "irulan",
+   21
+  ],
+  [
    "feyd",
    "baron",
    29
@@ -971,14 +980,9 @@
    31
   ],
   [
-   "emperor",
-   "irulan",
-   38
-  ],
-  [
    "paul",
    "irulan",
-   40
+   39
   ],
   [
    "leto",
@@ -1130,14 +1134,14 @@
    14
   ],
   [
+   "emperor",
+   "irulan",
+   21
+  ],
+  [
    "baron",
    "jessica",
    35
-  ],
-  [
-   "emperor",
-   "irulan",
-   38
   ],
   [
    "leto",

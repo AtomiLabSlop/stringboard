@@ -207,25 +207,24 @@
   {
    "ch": 1128,
    "title": "The Five Families",
-   "text": "Vito meets the crime bosses and seeks a truce to secure Michael's return. The meeting leaves him with a different understanding of the people behind the war.",
+   "text": "Vito meets the crime bosses and seeks a truce to secure Michael’s return.",
    "kw": [
     "Vito",
-    "peace",
-    "crime families",
-    "Barzini",
-    "Tattaglia"
+    "Five Families",
+    "truce",
+    "Michael"
    ]
   },
   {
    "ch": 1136,
-   "title": "Michael and Kay",
-   "text": "Michael returns to see Kay and asks her to marry him, promising that the business will become legitimate. He is taking a greater role in the family.",
+   "title": "The Man Behind the War",
+   "text": "After the peace meeting, Vito tells Tom he has realized that Barzini was behind the war. Michael later returns to see Kay.",
    "kw": [
-    "Michael",
-    "Kay",
-    "marriage",
     "Vito",
-    "family business"
+    "Tom",
+    "Barzini",
+    "Michael",
+    "Kay"
    ]
   },
   {
@@ -267,15 +266,14 @@
   {
    "ch": 1168,
    "title": "Baptism and Retaliation",
-   "text": "Michael stands as godfather while his men kill rival bosses and Moe Greene. Tessio is taken away, and Michael gets Carlo to admit his role in Sonny's murder.",
+   "text": "Michael stands as godfather while his men kill rival bosses and Moe Greene. Tessio is taken away. Carlo admits that Barzini approached him about Sonny.",
    "kw": [
     "Michael",
-    "baptism",
     "Barzini",
-    "Tattaglia",
     "Moe Greene",
     "Tessio",
-    "Carlo"
+    "Carlo",
+    "baptism"
    ]
   },
   {
@@ -570,24 +568,25 @@
   {
    "ch": 2194,
    "title": "The Last Settlements",
-   "text": "Roth is shot when he arrives in Miami, and Pentangeli takes his own life after speaking with Tom.",
+   "text": "Roth is shot after arriving in Miami, and Pentangeli is found dead after his conversation with Tom. Neri takes Fredo out on the lake and shoots him.",
    "kw": [
     "Roth",
     "Pentangeli",
     "Tom",
+    "Fredo",
+    "Neri",
     "Miami",
-    "family"
+    "lake"
    ]
   },
   {
-   "ch": 2202,
+   "ch": 2199,
    "title": "A Seat at the Table",
-   "text": "On the lake, Neri kills Fredo. A flashback to Michael telling his brothers he has enlisted gives way to Michael sitting alone.",
+   "text": "In a flashback, Michael tells his brothers he has enlisted. In the present, he sits alone.",
    "kw": [
-    "Fredo",
-    "Neri",
     "Michael",
-    "lake",
+    "Fredo",
+    "family",
     "enlistment",
     "memory"
    ]
@@ -824,7 +823,7 @@
   {
    "ch": 3156,
    "title": "The Opera House Steps",
-   "text": "Mosca shoots at Michael, and Mary is fatally wounded. Vincent shoots Mosca on the steps.",
+   "text": "Mary asks Michael about Vincent outside the opera house. Mosca fires at Michael, wounding him and fatally wounding Mary. Vincent shoots Mosca.",
    "kw": [
     "Michael",
     "Mary",
@@ -913,7 +912,7 @@
     ],
     [
      66,
-     "Mary is shot outside the opera house."
+     "Mosca wounds him outside the opera house. Mary is fatally wounded in the same attack."
     ]
    ],
    "main": true,
@@ -1009,12 +1008,12 @@
      "He describes his dealings with Roth's people."
     ],
     [
-     46,
+     45,
      "Neri kills him while out on the lake."
     ]
    ],
    "main": true,
-   "dead": 46
+   "dead": 45
   },
   {
    "id": "tom",
@@ -1305,8 +1304,8 @@
    "y": 544,
    "f": [
     [
-     15,
-     "Vito realizes Barzini was behind the Tattaglias."
+     16,
+     "After the peace meeting, Vito realizes Barzini was behind the Tattaglias."
     ],
     [
      19,
@@ -1405,7 +1404,7 @@
     ],
     [
      66,
-     "She is shot outside Anthony's opera performance."
+     "She asks Michael about Vincent outside the opera house. A shot meant for Michael fatally wounds her."
     ]
    ],
    "main": true,
@@ -1424,7 +1423,7 @@
      "He takes part in Michael's reprisals."
     ],
     [
-     46,
+     45,
      "He kills Fredo on the lake."
     ],
     [
@@ -1496,11 +1495,11 @@
      "He survives the attempt on his life in Havana."
     ],
     [
-     46,
+     45,
      "He is shot after arriving in Miami."
     ]
    ],
-   "dead": 46
+   "dead": 45
   },
   {
    "id": "ola",
@@ -1546,11 +1545,11 @@
      "He repudiates his statements in front of the committee after seeing his brother."
     ],
     [
-     46,
+     45,
      "He takes his own life after speaking with Tom."
     ]
    ],
-   "dead": 46
+   "dead": 45
   },
   {
    "id": "rosatos",
@@ -1786,7 +1785,7 @@
     ],
     [
      66,
-     "He shoots outside the opera, killing Mary, and Vincent shoots him."
+     "He fires on Michael outside the opera house and fatally wounds Mary. Vincent shoots him."
     ]
    ],
    "dead": 66
@@ -1846,7 +1845,7 @@
   [
    "barzini",
    "tattaglia",
-   15
+   16
   ],
   [
    "fredo",
@@ -1911,6 +1910,11 @@
   [
    "tom",
    "pentangeli",
+   45
+  ],
+  [
+   "neri",
+   "fredo",
    45
   ],
   [
@@ -2137,11 +2141,6 @@
    "connie",
    "fredo",
    45
-  ],
-  [
-   "neri",
-   "fredo",
-   46
   ],
   [
    "sonny",

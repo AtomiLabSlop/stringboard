@@ -925,12 +925,11 @@
   ],
   [
    5048,
-   "The Prague Continental",
-   "Winston directs Eve to Daniel Pine, a man staying at the Prague Continental. Eve finds that he is protecting a girl named Ella.",
+   "A Lead in Prague",
+   "Winston learns that Daniel Pine has a bounty on him and is staying at the Prague Continental.",
    [
-    "Eve",
+    "Winston",
     "Daniel",
-    "Ella",
     "Prague",
     "Continental"
    ]
@@ -938,61 +937,55 @@
   [
    5056,
    "Daniel and Ella",
-   "Daniel and Eve face the people looking for him after leaving the hotel's protection. Daniel is shot, and Ella is taken from them.",
+   "Eve meets Daniel and his daughter Ella. Daniel realizes the people who want Ella have surrounded the hotel.",
    [
     "Daniel",
     "Ella",
     "Eve",
-    "Lena",
     "Prague"
    ]
   ],
   [
    5064,
-   "The Trail to the Village",
-   "Eve follows the people who took Ella toward an isolated village. The community's connection to the attackers becomes clearer as she investigates.",
+   "The Attack and Its Trail",
+   "Daniel is shot and Ella is taken. Eve starts following the people who captured her.",
    [
-    "Eve",
+    "Daniel",
     "Ella",
-    "village",
-    "trail",
+    "Eve",
     "attackers"
    ]
   ],
   [
    5072,
-   "The Chancellor",
-   "Eve confronts the leader of the group she has been following. He tells her why Daniel and Ella matter to him.",
+   "The Village",
+   "Eve searches the village for Ella.",
    [
     "Eve",
-    "Chancellor",
-    "Daniel",
     "Ella",
-    "cult"
+    "village"
    ]
   ],
   [
    5080,
-   "Lena's Identity",
-   "The Chancellor identifies Lena as Eve's older sister. The meeting forces Eve to confront what happened when Javier escaped with her.",
+   "The Chancellor’s Family",
+   "The Chancellor tells Ella he is her grandfather and tells Eve that Daniel is his son.",
    [
     "Eve",
-    "Lena",
-    "Javier",
-    "Chancellor",
-    "family"
+    "Ella",
+    "Daniel",
+    "Chancellor"
    ]
   ],
   [
    5088,
-   "Turning Against Eve",
-   "The Chancellor's people turn on Eve and Lena. Lena is killed, and Eve escapes while continuing to look for Ella.",
+   "The Sisters",
+   "Eve learns that Lena is her sister and that they share a father. The cult turns on them and Lena is killed.",
    [
     "Eve",
     "Lena",
-    "Ella",
-    "Chancellor",
-    "escape"
+    "Javier",
+    "Chancellor"
    ]
   ],
   [
@@ -1021,26 +1014,25 @@
   ],
   [
    5112,
-   "The Chancellor's Escape",
-   "The Chancellor tries to leave with Ella. Eve reaches him before he can get away and kills him.",
+   "The Chancellor’s Escape",
+   "Eve catches up with the Chancellor while he is trying to leave with Ella.",
    [
     "Eve",
     "Ella",
-    "Chancellor",
-    "escape",
-    "car"
+    "Chancellor"
    ]
   ],
   [
-   5120,
+   5117,
    "A New Contract",
-   "Eve gets Ella clear of the cult. Later a new bounty is posted on Eve, leaving her with another threat to face.",
+   "Eve kills the Chancellor and brings Ella back to Daniel. Later a new bounty is posted on Eve.",
    [
     "Eve",
     "Ella",
+    "Daniel",
+    "Chancellor",
     "bounty",
-    "Continental",
-    "cult"
+    "Continental"
    ]
   ]
  ],
@@ -1717,11 +1709,11 @@
      "She trains under the Director."
     ],
     [
-     5080,
+     5082,
      "She learns that Lena is her sister."
     ],
     [
-     5112,
+     5113,
      "She kills the Chancellor and gets to Ella."
     ]
    ],
@@ -1747,16 +1739,20 @@
    "name": "Daniel Pine",
    "role": "Man at the Continental",
    "from": 5048,
-   "dead": 5056,
+   "dead": null,
    "main": false,
    "facts": [
     [
-     5048,
-     "He is protecting Ella at the Prague Continental."
+     5052,
+     "He shields his daughter Ella when Eve enters the hotel room."
     ],
     [
-     5056,
+     5058,
      "He is shot after leaving the hotel."
+    ],
+    [
+     5114,
+     "Ella reunites with him at the Continental."
     ]
    ],
    "rename": []
@@ -1764,22 +1760,22 @@
   {
    "id": "ella",
    "name": "Ella",
-   "role": "Child with Daniel",
-   "from": 5048,
+   "role": "Child at the Continental",
+   "from": 5051,
    "dead": null,
    "main": false,
    "facts": [
     [
-     5048,
-     "She is with Daniel at the Prague Continental."
+     5052,
+     "Eve meets her in Prague and finds her with her father Daniel."
     ],
     [
-     5056,
+     5059,
      "The attackers take her away."
     ],
     [
-     5120,
-     "Eve gets her to safety."
+     5114,
+     "Eve brings her back to Daniel at the Continental."
     ]
    ],
    "rename": []
@@ -1787,21 +1783,29 @@
   {
    "id": "chancellor",
    "name": "The Chancellor",
-   "role": "Cult leader",
-   "from": 5072,
-   "dead": 5112,
+   "role": "Man at Javier’s house",
+   "from": 5007,
+   "dead": 5113,
    "main": false,
    "facts": [
     [
-     5072,
-     "He tells Eve that Daniel is his son and Ella his granddaughter."
+     5007,
+     "He confronts Javier during the attack on his home."
+    ],
+    [
+     5078,
+     "He tells Ella that he is her grandfather."
     ],
     [
      5080,
+     "He tells Eve that Daniel is his son."
+    ],
+    [
+     5082,
      "He identifies Lena as Eve's sister."
     ],
     [
-     5112,
+     5113,
      "Eve kills him while he is trying to leave with Ella."
     ]
    ],
@@ -1816,11 +1820,11 @@
    "main": false,
    "facts": [
     [
-     5056,
+     5059,
      "She takes Ella after the attack on Daniel."
     ],
     [
-     5080,
+     5082,
      "Eve learns that Lena is her sister."
     ],
     [
@@ -1994,18 +1998,18 @@
   ],
   [
    "eve",
+   "ella",
+   5052
+  ],
+  [
+   "eve",
    "lena",
-   5080
+   5082
   ],
   [
    "eve",
    "john",
    5096
-  ],
-  [
-   "eve",
-   "ella",
-   5120
   ],
   [
    "helen",
@@ -2173,23 +2177,23 @@
    5008
   ],
   [
-   "chancellor",
-   "daniel",
-   5072
-  ],
-  [
    "daniel",
    "ella",
-   5072
+   5052
+  ],
+  [
+   "chancellor",
+   "daniel",
+   5080
   ],
   [
    "javier",
    "lena",
-   5080
+   5084
   ]
  ],
  "notes": {
-  "status": "targeted subtitle timing review; full playback review pending",
+  "status": "targeted dialogue timing review; full playback review pending",
   "coverage": {
    "included_parts": [
     1,
@@ -2210,14 +2214,17 @@
    "https://clip.cafe/john-wick-chapter-2-2017/accounts-payable-s1/",
    "https://app.powster.com/lionsgateus/john-wick-chapter-3/us/synopsis/",
    "https://www.lionsgateawards.com/assets/files/JW4_Production_Notes.pdf",
-   "https://www.youtube.com/watch?v=zTYgpv-zOQA",
    "https://www.subtitlecat.com/subs/490/John%20Wick%204%20English.html",
-   "https://www.subtitlecat.com/subs/255/John.Wick.Chapter.3.-.Parabellum.2019.2160p.4K.BluRay.x265.10bit.AAC5.1-%5BYTS.MX%5D.en.hi.html"
+   "https://www.subtitlecat.com/subs/255/John.Wick.Chapter.3.-.Parabellum.2019.2160p.4K.BluRay.x265.10bit.AAC5.1-%5BYTS.MX%5D.en.hi.html",
+   "https://www.subtitlecat.com/subs/1153/Ballerina%20From%20the%20World%20of%20John%20Wick%202025%202160p%20WEB-DL%20DDP5%201%20Atmos%20DV%20H%20265-WADU_Track03.html"
   ],
   "continuity": "Ballerina has board part 5. Its story occurs earlier than Chapter 4. John’s grave is recorded as shown without assigning a definitive death where the film leaves room for uncertainty.",
   "targeted_timing_review": [
    "Chapter 4 English track places the final-shot reveal at 02:32:25, the shot sequence afterward and the ruling that John is free at 02:33:15. The grouped summary uses minute 160. The grave remains a reported visual fact and John’s permanent death is left unset.",
-   "Parabellum: the ending separates the missing-body report from the Bowery King’s conversation with the injured John. A separate Blu-ray timing reference places the dialogue identifying the survivor just after 02:00:22. The conversation outcome is grouped at minute 128."
+   "Parabellum: the ending separates the missing-body report from the Bowery King’s conversation with the injured John. A separate Blu-ray timing reference places the dialogue identifying the survivor just after 02:00:22. The conversation outcome is grouped at minute 128.",
+   "Ballerina, theatrical feature, English WADU UHD WEB-DL. The Chancellor appears in the opening confrontation, where his first dialogue is at 00:06:00. Daniel is named at 00:47:12; Ella names herself at 00:50:57 and identifies Daniel as her father at 00:51:01–25.",
+   "The gunshot and Ella’s reaction are at 00:57:46–58, and the abduction is confirmed at 00:58:56. The Chancellor tells Ella that he is her grandfather at 01:17:27 and tells Eve that Daniel is his son at 01:19:45. He identifies Lena as Eve’s sister at 01:21:26. Lena confirms their shared father at 01:23:43. Her death retains a grouped scene gate pending visual verification.",
+   "John confirms the Chancellor is dead at 01:52:42, after the confrontation. Daniel and Ella reunite at 01:53:25–40. Daniel survives the shooting; his card has no death flag."
   ]
  }
 }

@@ -210,25 +210,24 @@
   [
    1128,
    "The Five Families",
-   "Vito meets the crime bosses and seeks a truce to secure Michael's return. The meeting leaves him with a different understanding of the people behind the war.",
+   "Vito meets the crime bosses and seeks a truce to secure Michael’s return.",
    [
     "Vito",
-    "peace",
-    "crime families",
-    "Barzini",
-    "Tattaglia"
+    "Five Families",
+    "truce",
+    "Michael"
    ]
   ],
   [
    1136,
-   "Michael and Kay",
-   "Michael returns to see Kay and asks her to marry him, promising that the business will become legitimate. He is taking a greater role in the family.",
+   "The Man Behind the War",
+   "After the peace meeting, Vito tells Tom he has realized that Barzini was behind the war. Michael later returns to see Kay.",
    [
-    "Michael",
-    "Kay",
-    "marriage",
     "Vito",
-    "family business"
+    "Tom",
+    "Barzini",
+    "Michael",
+    "Kay"
    ]
   ],
   [
@@ -270,15 +269,14 @@
   [
    1168,
    "Baptism and Retaliation",
-   "Michael stands as godfather while his men kill rival bosses and Moe Greene. Tessio is taken away, and Michael gets Carlo to admit his role in Sonny's murder.",
+   "Michael stands as godfather while his men kill rival bosses and Moe Greene. Tessio is taken away. Carlo admits that Barzini approached him about Sonny.",
    [
     "Michael",
-    "baptism",
     "Barzini",
-    "Tattaglia",
     "Moe Greene",
     "Tessio",
-    "Carlo"
+    "Carlo",
+    "baptism"
    ]
   ],
   [
@@ -573,24 +571,25 @@
   [
    2194,
    "The Last Settlements",
-   "Roth is shot when he arrives in Miami, and Pentangeli takes his own life after speaking with Tom.",
+   "Roth is shot after arriving in Miami, and Pentangeli is found dead after his conversation with Tom. Neri takes Fredo out on the lake and shoots him.",
    [
     "Roth",
     "Pentangeli",
     "Tom",
+    "Fredo",
+    "Neri",
     "Miami",
-    "family"
+    "lake"
    ]
   ],
   [
-   2202,
+   2199,
    "A Seat at the Table",
-   "On the lake, Neri kills Fredo. A flashback to Michael telling his brothers he has enlisted gives way to Michael sitting alone.",
+   "In a flashback, Michael tells his brothers he has enlisted. In the present, he sits alone.",
    [
-    "Fredo",
-    "Neri",
     "Michael",
-    "lake",
+    "Fredo",
+    "family",
     "enlistment",
     "memory"
    ]
@@ -827,7 +826,7 @@
   [
    3156,
    "The Opera House Steps",
-   "Mosca shoots at Michael, and Mary is fatally wounded. Vincent shoots Mosca on the steps.",
+   "Mary asks Michael about Vincent outside the opera house. Mosca fires at Michael, wounding him and fatally wounding Mary. Vincent shoots Mosca.",
    [
     "Michael",
     "Mary",
@@ -913,7 +912,7 @@
     ],
     [
      3156,
-     "Mary is shot outside the opera house."
+     "Mosca wounds him outside the opera house. Mary is fatally wounded in the same attack."
     ]
    ],
    "main": true,
@@ -1006,12 +1005,12 @@
      "He describes his dealings with Roth's people."
     ],
     [
-     2197,
+     2193,
      "Neri kills him while out on the lake."
     ]
    ],
    "main": true,
-   "dead": 2197,
+   "dead": 2193,
    "rename": []
   },
   {
@@ -1164,7 +1163,7 @@
      "He offers to arrange a meeting with Barzini after Vito's death."
     ],
     [
-     1168,
+     1164,
      "Michael's men take him away."
     ],
     [
@@ -1305,20 +1304,20 @@
    "from": 1128,
    "facts": [
     [
-     1128,
-     "Vito realizes Barzini was behind the Tattaglias."
+     1133,
+     "After the peace meeting, Vito realizes Barzini was behind the Tattaglias."
     ],
     [
      1160,
      "Tessio offers to arrange a meeting with him."
     ],
     [
-     1168,
+     1165,
      "He is killed during the baptism sequence."
     ]
    ],
    "main": false,
-   "dead": 1168,
+   "dead": 1165,
    "rename": []
   },
   {
@@ -1332,12 +1331,12 @@
      "He is one of the bosses at the peace meeting."
     ],
     [
-     1168,
+     1165,
      "He is killed as Michael stands at the baptism."
     ]
    ],
    "main": false,
-   "dead": 1168,
+   "dead": 1165,
    "rename": []
   },
   {
@@ -1351,12 +1350,12 @@
      "He rejects Michael's offer to buy him out."
     ],
     [
-     1168,
+     1165,
      "He is killed during the baptism sequence."
     ]
    ],
    "main": false,
-   "dead": 1168,
+   "dead": 1165,
    "rename": []
   },
   {
@@ -1406,7 +1405,7 @@
     ],
     [
      3156,
-     "She is shot outside Anthony's opera performance."
+     "She asks Michael about Vincent outside the opera house. A shot meant for Michael fatally wounds her."
     ]
    ],
    "main": true,
@@ -1417,14 +1416,14 @@
    "id": "neri",
    "name": "Al Neri",
    "role": "Corleone lieutenant",
-   "from": 1168,
+   "from": 1165,
    "facts": [
     [
-     1168,
+     1165,
      "He takes part in Michael's reprisals."
     ],
     [
-     2197,
+     2193,
      "He kills Fredo on the lake."
     ],
     [
@@ -1497,12 +1496,12 @@
      "He survives the attempt on his life in Havana."
     ],
     [
-     2197,
+     2191,
      "He is shot after arriving in Miami."
     ]
    ],
    "main": false,
-   "dead": 2197,
+   "dead": 2191,
    "rename": []
   },
   {
@@ -1547,12 +1546,12 @@
      "He repudiates his statements in front of the committee after seeing his brother."
     ],
     [
-     2197,
+     2192,
      "He takes his own life after speaking with Tom."
     ]
    ],
    "main": false,
-   "dead": 2197,
+   "dead": 2192,
    "rename": []
   },
   {
@@ -1788,7 +1787,7 @@
     ],
     [
      3156,
-     "He shoots outside the opera, killing Mary, and Vincent shoots him."
+     "He fires on Michael outside the opera house and fatally wounds Mary. Vincent shoots him."
     ]
    ],
    "main": false,
@@ -1850,7 +1849,7 @@
   [
    "barzini",
    "tattaglia",
-   1128
+   1133
   ],
   [
    "fredo",
@@ -1865,7 +1864,7 @@
   [
    "michael",
    "neri",
-   1168
+   1165
   ],
   [
    "vito",
@@ -1916,6 +1915,11 @@
    "tom",
    "pentangeli",
    2191
+  ],
+  [
+   "neri",
+   "fredo",
+   2193
   ],
   [
    "michael",
@@ -2143,11 +2147,6 @@
    2194
   ],
   [
-   "neri",
-   "fredo",
-   2202
-  ],
-  [
    "sonny",
    "vincent",
    3032
@@ -2296,14 +2295,14 @@
   "sources": [
    "https://catalog.afi.com/Film/54026-THE-GODFATHERPARTII",
    "https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII",
-   "https://www.subzin.com/movie/the-godfather-1972",
-   "https://www.subzin.com/movie/the-godfather-part-ii-1974",
-   "https://kinolab.org/Film.php?id=459",
    "https://clip.cafe/the-godfather-part-ii-1974/i-know-it-you/",
    "https://clip.cafe/the-godfather-part-ii-1974/theres-a-plane-waiting-take-us-to-miami-in-an-hour/",
-   "https://www.subtitlecat.com/subs/1765/The.Godfather.Part.III.1990.1080p.BluRay.x264.AC3-ETRG.English.html"
+   "https://www.subtitlecat.com/subs/1765/The.Godfather.Part.III.1990.1080p.BluRay.x264.AC3-ETRG.English.html",
+   "https://clip.cafe/the-godfather-part-ii-1974/jesus-christ-s212/",
+   "https://www.scribd.com/document/409437297/The-Godfather-Part-2-1974-720p-BrRip-x264-BOKUTOX-YIFY-txt",
+   "https://www.subtitlecat.com/subs/914/The.Godfather.1972.REMASTERED.1080p.BluRay.H264.AAC-LAMA.html"
   ],
-  "status": "targeted subtitle timing review; full playback review pending",
+  "status": "targeted dialogue timing review; full playback review pending",
   "timing": "Whole completed minutes in theatrical viewing order, encoded as film × 1000 + minute. The first two films have sampled release-aligned dialogue and scene anchors. Part III follows the 162-minute theatrical cut; its minute positions are provisional because common subtitle tracks and clips may use the longer director’s cut. The entire title still requires playback verification before spoiler-safe production use.",
   "timing_review": [
    "Part I: the film opens with the wedding and favors, the offer from Sollozzo is around 00:36, and the restaurant conversation extends past 01:22. The peace meeting is around 02:10 and the final office exchange around 02:52.",
@@ -2314,8 +2313,15 @@
   "targeted_timing_review": [
    "Part II: the source already listed in the prior notes places the New Year’s Eve confrontation at about 01:43:41. The scene with Michael urging Fredo to leave begins about 01:43:53 in the added clip reference. The confrontation fact now uses minute 104.",
    "The lake killing has been removed from the minute-194 summary because the draft character death uses minute 197. The exact visual cue for the killing is still pending.",
-   "Part III: the English track confirms Mary speaks after the shots on the steps. The scene and card remain at minute 156 provisionally. The final death in Sicily follows the original 1990 ending. Coda has a different ending and requires different data."
+   "Part III: the English track confirms Mary speaks after the shots on the steps. The scene and card remain at minute 156 provisionally. The final death in Sicily follows the original 1990 ending. Coda has a different ending and requires different data.",
+   "The Godfather Part II, original theatrical sequence: the film clip is indexed at 03:10:58. A separate theatrical BOKUTOX/YIFY transcript places Fredo’s prayer at 03:11:01–19 and the opening line of the birthday flashback at 03:12:01. Minute 193 is a conservative completed-minute gate for the intervening lake killing. The shot itself is not separately timed by the subtitle track.",
+   "The same transcript places Roth’s airport remarks at 03:10:31–45. The reactions and scene order support the grouped assignments of minute 191 for Roth and 192 for Pentangeli. The visual death cues remain estimates within that sequence.",
+   "The Godfather (1972), theatrical sequence, English remastered LAMA Blu-ray dialogue in sources. Vito’s realization about Barzini occurs during the car conversation after the peace meeting. The film extract starts at 02:12:24 and the line falls near 02:12:52. Film extract: https://clip.cafe/the-godfather-1972/when-i-meet-with-the-tattaglia-peopleshould-i-insist-that-all-his-drug-middlemen-have-clean/.",
+   "The baptism montage is underway at 02:40:47. Tessio is separated from Tom after the cue at 02:43:03. Michael names the dead mob figures in the confrontation starting around 02:44:58. Minute 165 is a grouped gate for the montage outcomes, supported by sequence rather than individual death frames. Carlo’s answer about Barzini follows his accusation by roughly two and a half minutes and remains at minute 168.",
+   "Film extracts: https://clip.cafe/the-godfather-1972/i-do-renounce-them-s1/, https://clip.cafe/the-godfather-1972/sal-tom-the-boss-says-hell-come-in-a-separate-car-you-two-go-on-ahead/, and https://clip.cafe/the-godfather-1972/you-have-answer-santino-carlo/.",
+   "The Godfather Part III, original 162-minute theatrical version. The AFI catalog and the scene dialogue support the sequence outside the opera house. The 170-minute version gives different elapsed times. Minute 156 is the inherited grouped estimate; the theatrical shooting and death frames remain unverified.",
+   "Cut comparison: https://www.schnittberichte.com/schnittbericht.php?ID=610. The published timed observations used the 170-minute version: https://revistas.usal.es/cinco/index.php/medicina_y_cine/article/download/15062/15682/52837."
   ],
-  "integration": "Supersedes rebuild package 20 for this title."
+  "integration": "Supersedes rebuild package 32 for this title."
  }
 }

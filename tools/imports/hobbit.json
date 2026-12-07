@@ -502,24 +502,24 @@
   [
    3008,
    "The Burning Town",
-   "Smaug attacks Lake-town as its residents try to escape. Bard gets to a tower and, with Bain's help, fires the black arrow that kills the dragon.",
+   "Smaug attacks Lake-town. Its residents try to escape while Bard looks for a way to fight him.",
    [
-    "Bard",
-    "Bain",
     "Smaug",
+    "Bard",
     "Lake-town",
-    "black arrow"
+    "fire"
    ]
   ],
   [
    3016,
-   "Survivors on Shore",
-   "The survivors gather on the shore and reckon with the town's destruction. Bard urges them to find shelter in Dale.",
+   "The Black Arrow",
+   "Bain helps Bard fire the black arrow that kills Smaug. The dragon falls on the Master’s boat, and survivors gather on the shore.",
    [
     "Bard",
-    "shore",
-    "Dale",
-    "refugees",
+    "Bain",
+    "Smaug",
+    "Master",
+    "black arrow",
     "Lake-town"
    ]
   ],
@@ -817,12 +817,12 @@
      "He leads the company out of Erebor to aid Dáin."
     ],
     [
-     3120,
+     3117,
      "He makes peace with Bilbo before dying."
     ]
    ],
    "main": true,
-   "dead": 3120,
+   "dead": 3117,
    "rename": []
   },
   {
@@ -882,12 +882,12 @@
      "He breaks away from the forges and flies toward Lake-town."
     ],
     [
-     3008,
+     3012,
      "Bard kills him with the black arrow."
     ]
    ],
    "main": true,
-   "dead": 3008,
+   "dead": 3012,
    "rename": []
   },
   {
@@ -1129,12 +1129,12 @@
      "He kills Fíli on Ravenhill."
     ],
     [
-     3120,
+     3116,
      "Thorin kills him after their fight on the ice."
     ]
    ],
    "main": true,
-   "dead": 3120,
+   "dead": 3116,
    "rename": []
   },
   {
@@ -1385,7 +1385,7 @@
      "He warns that waking Smaug could destroy the town."
     ],
     [
-     3008,
+     3012,
      "With Bain's help, he kills Smaug."
     ],
     [
@@ -1408,7 +1408,7 @@
      "He is with Bard when Bard shelters the dwarves."
     ],
     [
-     3008,
+     3012,
      "He helps Bard use the black arrow against Smaug."
     ]
    ],
@@ -1461,12 +1461,12 @@
      "He provides for Thorin's expedition after Thorin promises a share of the treasure."
     ],
     [
-     3008,
+     3012,
      "Smaug falls on his boat during the attack."
     ]
    ],
    "main": false,
-   "dead": 3008,
+   "dead": 3012,
    "rename": []
   },
   {
@@ -1664,7 +1664,7 @@
   [
    "bard",
    "smaug",
-   3008
+   3012
   ],
   [
    "galadriel",
@@ -1946,7 +1946,7 @@
    "https://www.subtitlecat.com/subs/939/The.Hobbit.The.Desolation.of.Smaug.2013.1080p.BluRay.x264-YTS-English.html",
    "https://www.subtitlecat.com/subs/21/The.Hobbit.The.Battle.of.the.Five.Armies.2014.1080p.3D.HSBS.BluRay.x264.YIFY.html"
   ],
-  "status": "targeted ending review; full playback review pending",
+  "status": "targeted dialogue timing review; full playback review pending",
   "timing": "Whole completed minutes in theatrical-cut viewing order, encoded as film × 1000 + minute. Scene summaries are grouped at conservative checkpoints where anchors are available. Some card and scene times remain estimates and require reference-cut playback before spoiler-safe production use.",
   "timing_review": [
    "An Unexpected Journey: the 4K theatrical runtime is 2:49:36. The German theatrical Blu-ray cut comparison places the flashback with Thranduil around 00:04, the dragon attack around 00:06, Gandalf marking the door around 00:16 and the Goblin King sequence around 01:54.",
@@ -1957,7 +1957,9 @@
   "integration": "Supersedes rebuild package 11 for this title.",
   "targeted_timing_review": [
    "The theatrical reference already listed places Bilbo’s closing line near 02:30:41. The step at minute 152 covers the departure. The attack itself belongs to part 3.",
-   "A second clip at 02:55:58 gives an incompatible alignment. Its timestamp was excluded because it falls outside the theatrical runtime."
+   "A second clip at 02:55:58 gives an incompatible alignment. Its timestamp was excluded because it falls outside the theatrical runtime.",
+   "The Battle of the Five Armies, theatrical English YIFY 3D Blu-ray listed in sources: Bard aims with Bain’s help at 00:10:18–33. The fall is described at 00:11:35 and Smaug’s death confirmed at 00:11:40–46. The film shows the Master’s boat under the falling dragon. The character facts, deaths and Bard–Smaug link use minute 12 as a grouped placement.",
+   "At Ravenhill, the last duel ends before Thorin speaks to Bilbo at 01:55:23. Thorin’s farewell ends at 01:56:52, followed by Bilbo’s reaction at 01:56:56. The death markers use completed minutes 116 and 117 as dialogue-bounded placements for Azog and Thorin. The exact visual frames were not verified."
   ]
  }
 }

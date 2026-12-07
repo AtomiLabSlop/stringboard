@@ -95,13 +95,13 @@
   {
    "ch": 1035,
    "title": "Aquarium Meeting",
-   "text": "Kittridge explains that the operation was a test for a leak. Ethan realizes he is the prime suspect.",
+   "text": "Kittridge confirms that the stolen list was bait for a mole. Ethan realizes he is the prime suspect and escapes.",
    "kw": [
     "Kittridge",
     "Ethan",
     "aquarium",
     "mole",
-    "list"
+    "decoy"
    ]
   },
   {
@@ -347,7 +347,7 @@
   {
    "ch": 2088,
    "title": "The Last Sample",
-   "text": "Nyah injects herself with the remaining Chimera sample. Ethan has to escape while she stays behind.",
+   "text": "Nyah injects herself with the last Chimera sample and tells Ethan she is infected. He escapes while she stays behind.",
    "kw": [
     "Nyah",
     "Ethan",
@@ -371,13 +371,13 @@
   {
    "ch": 2104,
    "title": "The Switch",
-   "text": "Ambrose shoots the man presented as Ethan. He discovers that masks concealed a switch.",
+   "text": "Ambrose shoots the man presented as Ethan. He discovers that he shot Hugh Stamp and that Ethan used a mask to get away with the antidote.",
    "kw": [
     "Ambrose",
+    "Hugh Stamp",
     "Ethan",
     "masks",
-    "antidote",
-    "hideout"
+    "antidote"
    ]
   },
   {
@@ -562,14 +562,14 @@
   },
   {
    "ch": 3104,
-   "title": "Behind the Threat",
-   "text": "Ethan learns who the woman in the interrogation room was and who has been working with Davian.",
+   "title": "Musgrave’s Part",
+   "text": "Musgrave tells Ethan that Julia is alive and identifies the woman Davian shot. Ethan realizes Musgrave has been working with Davian and warned him about Lindsey.",
    "kw": [
     "Ethan",
     "Musgrave",
     "Davian",
-    "mask",
-    "Julia"
+    "Julia",
+    "Lindsey"
    ]
   },
   {
@@ -587,7 +587,7 @@
   {
    "ch": 3120,
    "title": "Julia Takes Over",
-   "text": "Julia defends them and revives Ethan. They leave together after the IMF debrief.",
+   "text": "Julia shoots Musgrave, revives Ethan and learns what he does. They leave together after the IMF debrief.",
    "kw": [
     "Julia",
     "Ethan",
@@ -718,13 +718,13 @@
   },
   {
    "ch": 4088,
-   "title": "Brandt's Account",
-   "text": "The pursuit fails to recover the codes. Brandt tells the team about an earlier assignment involving Ethan and Julia.",
+   "title": "Brandt’s Account",
+   "text": "Brandt says he was assigned to protect Ethan and Julia in Croatia and believes he failed to save her.",
    "kw": [
     "Brandt",
     "Ethan",
     "Julia",
-    "codes",
+    "Croatia",
     "team"
    ]
   },
@@ -778,8 +778,8 @@
   },
   {
    "ch": 4128,
-   "title": "The Team Reunites",
-   "text": "Ethan tells Brandt what happened to Julia. The surviving team members consider another assignment.",
+   "title": "After the Operation",
+   "text": "Ethan confirms to Brandt that Julia survived and explains why her survival had to stay secret. Ethan later receives another assignment.",
    "kw": [
     "Ethan",
     "Brandt",
@@ -910,59 +910,56 @@
   },
   {
    "ch": 5088,
-   "title": "What the File Contains",
-   "text": "The team learns the stolen material is tied to secret funding. Lane uses Benji to force Ethan to cooperate.",
+   "title": "The Locked File",
+   "text": "The team learns the stolen material is locked in a British government file tied to the prime minister. Lane uses Benji to pressure Ethan.",
    "kw": [
     "Lane",
     "Benji",
     "Ethan",
-    "funding",
     "file"
    ]
   },
   {
    "ch": 5096,
-   "title": "The Prime Minister",
-   "text": "Ethan's allies draw the prime minister into a meeting and uncover Atlee's part in the group's origins.",
+   "title": "The Team’s Options",
+   "text": "Ilsa and the team weigh how to use the file and what it could cost them.",
    "kw": [
+    "Ilsa",
     "Ethan",
-    "Atlee",
-    "prime minister",
-    "Syndicate",
-    "funding"
+    "team",
+    "file"
    ]
   },
   {
    "ch": 5104,
-   "title": "Terms with Lane",
-   "text": "Ethan offers Lane the information needed to unlock the funds. Benji is held nearby with a bomb.",
+   "title": "The Prime Minister",
+   "text": "The prime minister tells Hunley that Atlee proposed the Syndicate and that he rejected it.",
    "kw": [
-    "Ethan",
-    "Lane",
-    "Benji",
-    "bomb",
-    "funds"
+    "Hunley",
+    "Atlee",
+    "prime minister",
+    "Syndicate"
    ]
   },
   {
    "ch": 5112,
-   "title": "The Chase in London",
-   "text": "The team saves Benji and splits up under pursuit. Ilsa confronts one of Lane's men.",
+   "title": "The Meeting with Lane",
+   "text": "Ethan meets Lane while Benji is held nearby with a bomb.",
    "kw": [
-    "Ilsa",
     "Ethan",
+    "Lane",
     "Benji",
-    "London",
-    "pursuit"
+    "London"
    ]
   },
   {
    "ch": 5120,
    "title": "A Glass Cell",
-   "text": "Ethan draws Lane into a sealed enclosure. The team takes Lane into custody.",
+   "text": "Ethan tells Lane he memorized the disk. The team frees Benji and Ethan draws Lane into a sealed enclosure.",
    "kw": [
     "Ethan",
     "Lane",
+    "Benji",
     "London",
     "trap",
     "custody"
@@ -1101,26 +1098,37 @@
    ]
   },
   {
-   "ch": 6088,
-   "title": "Walker Exposed",
-   "text": "The team tricks Walker into exposing his connection to Lane. Armed men intervene when Sloane sends in a team.",
+   "ch": 6087,
+   "title": "Walker’s Deal",
+   "text": "Walker tells the man he believes is Lane about their deal to frame Ethan in exchange for plutonium.",
    "kw": [
     "Walker",
     "Lane",
-    "Sloane",
     "Ethan",
+    "plutonium",
     "London"
    ]
   },
   {
-   "ch": 6096,
-   "title": "Across London",
-   "text": "Walker escapes with help from Lane's network. Ethan pursues him through the streets and over rooftops.",
+   "ch": 6094,
+   "title": "Walker Exposed",
+   "text": "The IMF exposes Walker as John Lark. Armed men intervene when Sloane sends in a team.",
    "kw": [
     "Walker",
+    "John Lark",
+    "Lane",
+    "Sloane",
+    "London"
+   ]
+  },
+  {
+   "ch": 6099,
+   "title": "Across London",
+   "text": "Ethan pursues Walker, who escapes with help from Lane’s network.",
+   "kw": [
     "Ethan",
+    "Walker",
     "London",
-    "rooftops",
     "pursuit"
    ]
   },
@@ -1294,20 +1302,38 @@
   },
   {
    "ch": 7072,
-   "title": "Meeting in Venice",
-   "text": "The team reunites with Ilsa. The White Widow brings interested parties together to discuss the key.",
+   "title": "Venice",
+   "text": "The team follows the trail to Venice and prepares to find the broker.",
    "kw": [
-    "Ilsa",
     "Ethan",
-    "White Widow",
+    "team",
     "Venice",
     "key"
    ]
   },
   {
-   "ch": 7080,
-   "title": "Gabriel's Warning",
-   "text": "Gabriel warns Ethan that the coming confrontation will cost a life. The others leave the meeting under threat.",
+   "ch": 7078,
+   "title": "The Gathering",
+   "text": "The parties assemble in Venice.",
+   "kw": [
+    "Venice",
+    "meeting"
+   ]
+  },
+  {
+   "ch": 7084,
+   "title": "The White Widow",
+   "text": "The White Widow receives interested parties in Venice.",
+   "kw": [
+    "White Widow",
+    "Venice",
+    "meeting"
+   ]
+  },
+  {
+   "ch": 7089,
+   "title": "Gabriel’s Threat",
+   "text": "Gabriel tells Ethan that either Ilsa or Grace will die.",
    "kw": [
     "Gabriel",
     "Ethan",
@@ -1317,39 +1343,27 @@
    ]
   },
   {
-   "ch": 7088,
-   "title": "In the Alley",
-   "text": "Ethan fights Paris in a narrow passage. Grace and Ilsa face Gabriel near a bridge.",
+   "ch": 7096,
+   "title": "The Pursuit",
+   "text": "Ethan is delayed in an alley as Gabriel pursues Grace.",
    "kw": [
     "Ethan",
     "Paris",
-    "Grace",
-    "Ilsa",
-    "Gabriel"
-   ]
-  },
-  {
-   "ch": 7096,
-   "title": "The Bridge",
-   "text": "Ethan reaches the bridge after Gabriel has fought Ilsa. The team regroups after her death.",
-   "kw": [
-    "Ilsa",
-    "Ethan",
-    "Grace",
     "Gabriel",
-    "bridge"
+    "Grace",
+    "Venice"
    ]
   },
   {
    "ch": 7104,
-   "title": "A Place on the Team",
-   "text": "Ethan and the others give Grace a choice about working with them. They prepare to intercept the key's sale aboard a train.",
+   "title": "After the Bridge",
+   "text": "Ilsa dies after fighting Gabriel. The team gives Grace the choice of working with them.",
    "kw": [
+    "Ilsa",
+    "Gabriel",
     "Grace",
     "Ethan",
-    "team",
-    "train",
-    "sale"
+    "bridge"
    ]
   },
   {
@@ -1546,133 +1560,114 @@
   },
   {
    "ch": 8088,
+   "title": "Approaching the Wreck",
+   "text": "Donloe’s information guides the submarine crew as Ethan prepares to dive.",
+   "kw": [
+    "Donloe",
+    "Ethan",
+    "submarine",
+    "coordinates"
+   ]
+  },
+  {
+   "ch": 8096,
    "title": "Into the Sevastopol",
    "text": "Ethan enters the wreck and searches for the compartment the key opens.",
    "kw": [
     "Ethan",
     "Sevastopol",
     "key",
-    "wreck",
-    "compartment"
-   ]
-  },
-  {
-   "ch": 8096,
-   "title": "Recovering the Module",
-   "text": "Ethan gets the module as the wreck shifts. He struggles to get clear of the submarine.",
-   "kw": [
-    "Ethan",
-    "module",
-    "submarine",
-    "wreck",
-    "escape"
+    "wreck"
    ]
   },
   {
    "ch": 8104,
-   "title": "On the Ice",
-   "text": "Grace helps rescue Ethan after his ascent. The team has the module it needs for Luther's plan.",
+   "title": "The Search Inside the Wreck",
+   "text": "Inside the wreck, Ethan works to retrieve the module and find a way out.",
    "kw": [
-    "Grace",
     "Ethan",
-    "ice",
+    "Sevastopol",
     "module",
-    "rescue"
+    "wreck"
    ]
   },
   {
    "ch": 8112,
-   "title": "The Vault Plan",
-   "text": "The team works toward a secure facility in South Africa. They plan to bring the Entity into an isolated system.",
+   "title": "Back with the Team",
+   "text": "Grace helps rescue Ethan after he surfaces. He has recovered the module needed for Luther’s plan.",
    "kw": [
-    "team",
-    "South Africa",
-    "vault",
-    "Entity",
-    "module"
+    "Grace",
+    "Ethan",
+    "module",
+    "Luther"
    ]
   },
   {
    "ch": 8120,
-   "title": "Gabriel Takes Flight",
-   "text": "Gabriel threatens the team and leaves in a biplane. Ethan goes after him to recover Luther's program.",
+   "title": "The Vault Plan",
+   "text": "The team plans to lure the Entity into an isolated system. Ethan asks Grace to disconnect its drive when the time comes.",
    "kw": [
-    "Gabriel",
     "Ethan",
-    "biplane",
-    "Luther",
-    "program"
+    "Grace",
+    "Entity",
+    "vault"
    ]
   },
   {
    "ch": 8128,
-   "title": "Inside the Facility",
-   "text": "Grace, Benji and Paris work inside the facility while Donloe, Tapeesa and Degas deal with the bomb.",
+   "title": "At the Facility",
+   "text": "The team reaches the facility as the Entity closes in and Gabriel demands the module.",
    "kw": [
+    "Ethan",
     "Grace",
-    "Benji",
-    "Paris",
-    "Donloe",
-    "bomb"
+    "Gabriel",
+    "Entity",
+    "facility"
    ]
   },
   {
    "ch": 8136,
-   "title": "Aboard the Biplanes",
-   "text": "Ethan climbs onto Gabriel's aircraft. They fight for control of Luther's program.",
+   "title": "A Bomb in the Vault",
+   "text": "Gabriel holds on to Luther’s program while the team faces a bomb at the facility.",
    "kw": [
-    "Ethan",
     "Gabriel",
-    "biplane",
-    "program",
-    "fight"
+    "Luther",
+    "vault",
+    "bomb"
    ]
   },
   {
    "ch": 8144,
-   "title": "A Decision at Command",
-   "text": "Sloane resists pressure to launch a preemptive strike. The team at the facility is running out of time.",
+   "title": "The Aircraft",
+   "text": "Ethan pursues Gabriel while the team works to contain the threat inside the vault.",
    "kw": [
-    "Sloane",
-    "command center",
-    "strike",
-    "facility",
-    "countdown"
+    "Ethan",
+    "Gabriel",
+    "vault",
+    "aircraft"
    ]
   },
   {
    "ch": 8152,
-   "title": "The Transfer",
-   "text": "Ethan retrieves Luther's program as Gabriel falls. Grace disconnects the drive once the Entity transfers into it.",
+   "title": "The Race to the Transfer",
+   "text": "Ethan fights for Luther’s program as the team prepares Grace to disconnect the drive.",
    "kw": [
     "Ethan",
     "Gabriel",
     "Grace",
-    "Entity",
     "drive"
    ]
   },
   {
-   "ch": 8160,
-   "title": "After the Blast",
-   "text": "The team survives the explosion inside the protected facility. The Entity remains contained in the drive.",
-   "kw": [
-    "team",
-    "facility",
-    "blast",
-    "Entity",
-    "drive"
-   ]
-  },
-  {
-   "ch": 8168,
-   "title": "Trafalgar Square",
-   "text": "Grace hands the drive to Ethan. Luther's message is heard as the team separates.",
+   "ch": 8159,
+   "title": "The Drive and the Message",
+   "text": "Gabriel dies in the pursuit. Grace traps the Entity, and the team survives the blast. After the operation she hands the drive to Ethan. Luther’s message is heard as the team separates.",
    "kw": [
     "Grace",
     "Ethan",
     "Luther",
-    "drive",
+    "Gabriel",
+    "Entity",
     "Trafalgar Square"
    ]
   }
@@ -1686,6 +1681,10 @@
    "x": 485,
    "y": 420,
    "f": [
+    [
+     4,
+     "He realizes the Prague operation was a mole hunt and that Kittridge suspects him."
+    ],
     [
      4,
      "Kittridge suspects him of being the mole."
@@ -1703,6 +1702,10 @@
      "He learns the details of Nekhorvich's cargo."
     ],
     [
+     25,
+     "Nyah tells him she has infected herself with Chimera."
+    ],
+    [
      45,
      "Julia revives him in Shanghai."
     ],
@@ -1712,14 +1715,18 @@
     ],
     [
      76,
+     "He tells Lane that he memorized the information from the disk."
+    ],
+    [
+     76,
      "He draws Lane into a sealed enclosure."
     ],
     [
-     94,
+     95,
      "He disables the detonator so the others can disarm the devices."
     ],
     [
-     114,
+     116,
      "He leaves with the key after Paris tells him where it belongs."
     ]
    ],
@@ -1782,7 +1789,7 @@
    "f": [
     [
      4,
-     "He tells Ethan the Prague list was bait."
+     "He confirms that the Prague list was a decoy and that the operation was intended to expose a mole."
     ],
     [
      10,
@@ -1815,16 +1822,16 @@
      "He helps plan the Shanghai break-in."
     ],
     [
-     118,
+     120,
      "He explains the program he developed to trap the Entity."
     ],
     [
-     119,
+     121,
      "He stays behind to limit the blast."
     ]
    ],
    "main": true,
-   "dead": 119
+   "dead": 121
   },
   {
    "id": "krieger",
@@ -1876,7 +1883,7 @@
      "He works in the protected computer room."
     ],
     [
-     124,
+     126,
      "He has information about the wreck's location."
     ]
    ]
@@ -1899,7 +1906,7 @@
     ],
     [
      25,
-     "She injects herself with Chimera."
+     "She injects herself with the last Chimera sample and tells Ethan she is infected."
     ],
     [
      30,
@@ -2013,15 +2020,27 @@
      "She marries Ethan."
     ],
     [
+     43,
+     "Musgrave tells Ethan that Julia is alive and identifies the other woman."
+    ],
+    [
      44,
-     "Ethan finds her in Shanghai."
+     "Ethan locates her in Shanghai."
     ],
     [
      45,
      "She revives him."
     ],
     [
-     92,
+     61,
+     "Ethan confirms her survival to Brandt after the mission."
+    ],
+    [
+     61,
+     "Brandt learns her apparent death was staged."
+    ],
+    [
+     93,
      "She helps Luther work on one of the bombs."
     ]
    ],
@@ -2083,7 +2102,11 @@
     ],
     [
      43,
-     "Ethan learns that he has been working with Davian."
+     "His questions reveal that he has been working with Davian."
+    ],
+    [
+     43,
+     "Ethan realizes Musgrave warned Davian about Lindsey’s mission."
     ],
     [
      45,
@@ -2131,7 +2154,7 @@
      "He participates in the hotel exchange."
     ],
     [
-     74,
+     75,
      "Lane holds him with a bomb."
     ]
    ]
@@ -2195,8 +2218,12 @@
      "He survives the attack on the secretary."
     ],
     [
+     56,
+     "He tells the team about his protection detail in Croatia and says he believes Julia died there."
+    ],
+    [
      61,
-     "Ethan tells him Julia survived."
+     "Ethan confirms that Julia is alive."
     ]
    ]
   },
@@ -2259,15 +2286,15 @@
      "She reports to a British intelligence officer."
     ],
     [
-     92,
+     93,
      "She confronts Lane in Kashmir."
     ],
     [
-     107,
+     110,
      "She dies after fighting Gabriel in Venice."
     ]
    ],
-   "dead": 107,
+   "dead": 110,
    "rs": [
     [
      68,
@@ -2292,7 +2319,7 @@
      "Ethan traps him."
     ],
     [
-     94,
+     95,
      "The team takes him alive again."
     ]
    ]
@@ -2314,11 +2341,11 @@
      "He takes a new role in the IMF."
     ],
     [
-     88,
+     89,
      "Walker kills him."
     ]
    ],
-   "dead": 88
+   "dead": 89
   },
   {
    "id": "atlee",
@@ -2333,8 +2360,12 @@
      "Ilsa reports to him."
     ],
     [
-     73,
-     "The prime minister learns of his role in the Syndicate's origins."
+     74,
+     "The prime minister tells Hunley that Atlee proposed the Syndicate and he rejected it."
+    ],
+    [
+     75,
+     "Atlee admits that he erased the file and framed Ilsa."
     ]
    ]
   },
@@ -2366,11 +2397,11 @@
      "She assigns Walker to accompany Ethan."
     ],
     [
-     88,
+     89,
      "She sends a team to take custody of Lane."
     ],
     [
-     115,
+     117,
      "She contacts Ethan as president."
     ]
    ]
@@ -2389,17 +2420,17 @@
     ],
     [
      88,
-     "The IMF exposes his connection to Lane."
+     "Speaking to the man he takes for Lane, he reveals their deal to frame Ethan in exchange for plutonium."
     ],
     [
-     94,
+     95,
      "He falls during the fight with Ethan."
     ]
    ],
-   "dead": 94,
+   "dead": 95,
    "rs": [
     [
-     88,
+     89,
      "John Lark"
     ]
    ]
@@ -2422,20 +2453,20 @@
    "id": "entity",
    "n": "The Entity",
    "r": "Autonomous intelligence",
-   "a": 98,
+   "a": 99,
    "x": 69,
    "y": 566,
    "f": [
     [
-     98,
+     99,
      "The briefing describes its ability to corrupt digital information."
     ],
     [
-     110,
+     112,
      "Denlinger identifies the submarine linked to its source code."
     ],
     [
-     133,
+     136,
      "Grace traps it on an isolated drive."
     ]
    ]
@@ -2444,20 +2475,20 @@
    "id": "grace",
    "n": "Grace",
    "r": "Thief",
-   "a": 99,
+   "a": 100,
    "x": 390,
    "y": 722,
    "f": [
     [
-     99,
+     100,
      "Ethan encounters her at the airport."
     ],
     [
-     109,
+     111,
      "She impersonates the White Widow."
     ],
     [
-     133,
+     136,
      "She disconnects the drive containing the Entity."
     ]
    ]
@@ -2466,43 +2497,47 @@
    "id": "gabriel",
    "n": "Gabriel",
    "r": "Ethan's adversary",
-   "a": 100,
+   "a": 101,
    "x": 302,
    "y": 121,
    "f": [
     [
-     105,
-     "He warns Ethan about the confrontation in Venice."
+     108,
+     "He threatens Ilsa and Grace and tells Ethan one of them will die."
     ],
     [
      110,
+     "He fatally wounds Ilsa during their fight on the bridge."
+    ],
+    [
+     112,
      "Denlinger tells him what the key opens."
     ],
     [
-     133,
-     "He falls from the aircraft during the fight."
+     136,
+     "He is killed during the fight between the aircraft."
     ]
    ],
-   "dead": 133
+   "dead": 136
   },
   {
    "id": "paris",
    "n": "Paris",
    "r": "Gabriel's associate",
-   "a": 102,
+   "a": 103,
    "x": 944,
    "y": 749,
    "f": [
     [
-     106,
+     108,
      "She fights Ethan in Venice."
     ],
     [
-     114,
+     116,
      "She tells Ethan where the key belongs."
     ],
     [
-     130,
+     132,
      "She helps the team at the facility."
     ]
    ]
@@ -2511,27 +2546,27 @@
    "id": "denlinger",
    "n": "Denlinger",
    "r": "Intelligence director",
-   "a": 98,
+   "a": 99,
    "x": 937,
    "y": -177,
    "f": [
     [
-     110,
+     112,
      "He tells Gabriel about the Sevastopol before Gabriel kills him."
     ]
    ],
-   "dead": 110
+   "dead": 112
   },
   {
    "id": "briggs",
    "n": "Jasper Briggs",
    "r": "Government agent",
-   "a": 99,
+   "a": 100,
    "x": 629,
    "y": 1131,
    "f": [
     [
-     120,
+     122,
      "He is revealed to be Jim Phelps's son."
     ]
    ]
@@ -2540,12 +2575,12 @@
    "id": "degas",
    "n": "Theo Degas",
    "r": "Government agent",
-   "a": 99,
+   "a": 100,
    "x": -92,
    "y": 762,
    "f": [
     [
-     130,
+     132,
      "He helps Donloe and Tapeesa with the bomb."
     ]
    ]
@@ -2554,16 +2589,16 @@
    "id": "tapeesa",
    "n": "Tapeesa",
    "r": "St. Matthew resident",
-   "a": 122,
+   "a": 124,
    "x": -196,
    "y": -28,
    "f": [
     [
-     122,
+     124,
      "The team meets her with Donloe."
     ],
     [
-     130,
+     132,
      "She helps deal with the bomb."
     ]
    ]
@@ -2733,167 +2768,167 @@
   [
    "julia",
    "luther",
-   92
+   93
   ],
   [
    "ethan",
    "grace",
-   99
+   100
   ],
   [
    "briggs",
    "degas",
-   99
-  ],
-  [
-   "ethan",
-   "gabriel",
    100
   ],
   [
    "ethan",
+   "gabriel",
+   101
+  ],
+  [
+   "ethan",
    "paris",
-   106
+   108
   ],
   [
    "gabriel",
    "ilsa",
-   107
+   110
   ],
   [
    "grace",
    "alanna",
-   109
+   111
   ],
   [
    "gabriel",
    "denlinger",
-   110
+   112
   ],
   [
    "ethan",
    "entity",
-   110
+   112
   ],
   [
    "donloe",
    "tapeesa",
-   122
+   124
   ],
   [
    "tapeesa",
    "degas",
-   130
+   132
   ],
   [
    "grace",
    "entity",
-   133
+   136
   ],
   [
    "ethan",
    "denlinger",
-   100
+   101
   ],
   [
    "kittridge",
    "entity",
-   100
+   101
   ],
   [
    "kittridge",
    "denlinger",
-   100
+   101
   ],
   [
    "kittridge",
    "ilsa",
-   100
+   101
   ],
   [
    "ethan",
    "briggs",
-   104
+   105
   ],
   [
    "ethan",
    "degas",
-   104
+   105
   ],
   [
    "grace",
    "gabriel",
-   104
+   105
   ],
   [
    "grace",
    "paris",
-   104
+   105
   ],
   [
    "gabriel",
    "paris",
-   104
+   105
   ],
   [
    "gabriel",
    "entity",
-   104
+   105
   ],
   [
    "gabriel",
    "alanna",
-   110
+   112
   ],
   [
    "grace",
    "kittridge",
-   115
+   117
   ],
   [
    "sloane",
    "entity",
-   119
+   121
   ],
   [
    "luther",
    "entity",
-   119
+   121
   ],
   [
    "paris",
    "degas",
-   119
+   121
   ],
   [
    "paris",
    "benji",
-   119
+   121
   ],
   [
    "gabriel",
    "luther",
-   124
+   126
   ],
   [
    "briggs",
    "jim",
-   124
+   126
   ],
   [
    "donloe",
    "grace",
-   128
+   130
   ],
   [
    "tapeesa",
    "grace",
-   128
+   130
   ],
   [
    "benji",
    "entity",
-   134
+   136
   ],
   [
    "ethan",
@@ -3118,12 +3153,12 @@
   [
    "walker",
    "hunley",
-   91
+   92
   ],
   [
    "walker",
    "julia",
-   91
+   92
   ]
  ],
  "couples": [
@@ -3146,14 +3181,14 @@
   [
    "donloe",
    "tapeesa",
-   122
+   124
   ]
  ],
  "kids": [
   [
    "jim",
    "briggs",
-   120
+   122
   ],
   [
    "max",

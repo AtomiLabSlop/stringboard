@@ -262,26 +262,25 @@
   },
   {
    "ch": 2031,
-   "title": "Humungus's Offer",
-   "text": "Humungus tells the people in the refinery that they can leave if they surrender the fuel. The settlers debate whether they can trust that offer.",
+   "title": "The Siege",
+   "text": "Humungus confronts the people holding the refinery.",
    "kw": [
     "Humungus",
     "settlers",
     "refinery",
-    "fuel",
     "siege"
    ]
   },
   {
    "ch": 2037,
    "title": "A Truck for the Tanker",
-   "text": "Max proposes retrieving a truck that could pull the settlers' tanker. In return he wants fuel for his own vehicle.",
+   "text": "Humungus offers safe passage for the fuel. Max proposes retrieving a truck that could pull the settlers’ tanker.",
    "kw": [
+    "Humungus",
     "Max",
     "Pappagallo",
     "truck",
-    "tanker",
-    "fuel"
+    "tanker"
    ]
   },
   {
@@ -371,7 +370,7 @@
   {
    "ch": 2086,
    "title": "The Collision",
-   "text": "Max's truck collides with Humungus's vehicle, killing Humungus and Wez. The tanker overturns, revealing that it carried sand while the settlers escaped with the fuel.",
+   "text": "Max’s truck collides with Humungus’s vehicle, killing Humungus and Wez. The overturned tanker spills sand.",
    "kw": [
     "Max",
     "Humungus",
@@ -383,11 +382,11 @@
   {
    "ch": 2093,
    "title": "After the Chase",
-   "text": "The survivors head toward a new home while Max stays behind. The narrator identifies himself as the child who rode with Max and later led the settlers.",
+   "text": "The narrator explains that the settlers carried the fuel in their vehicles. The Gyro Captain led them, and the narrator identifies himself as the child who rode with Max and later became their leader.",
    "kw": [
     "Feral Kid",
+    "Gyro Captain",
     "Max",
-    "survivors",
     "fuel",
     "narrator"
    ]
@@ -455,7 +454,7 @@
   {
    "ch": 3042,
    "title": "A Refusal",
-   "text": "Max discovers who is behind Blaster's mask and refuses to kill him. Aunty's people kill Blaster, and Max faces punishment for breaking his bargain.",
+   "text": "Max removes Blaster’s helmet and refuses to kill him. Aunty’s people kill Blaster, and Max faces punishment for breaking the bargain.",
    "kw": [
     "Max",
     "Blaster",
@@ -551,7 +550,7 @@
   {
    "ch": 3098,
    "title": "Clearing the Runway",
-   "text": "Max stays on the ground and uses a vehicle to clear the plane's path. Once it gets away, Aunty confronts Max and lets him live.",
+   "text": "Max stays on the ground and uses a vehicle to clear the plane’s path. Aunty’s party reaches him after the plane gets away.",
    "kw": [
     "Max",
     "Jedediah",
@@ -563,13 +562,14 @@
   {
    "ch": 3105,
    "title": "The Lights of the City",
-   "text": "The children reach the ruins of a city and build a home there. Savannah keeps their story alive and says they leave lights burning for others.",
+   "text": "Aunty lets Max live. The children make a home in a ruined city, and Savannah says they keep its lights burning for others still out there.",
    "kw": [
+    "Aunty Entity",
+    "Max",
     "Savannah",
     "children",
     "city",
-    "lights",
-    "story"
+    "lights"
    ]
   },
   {
@@ -717,7 +717,7 @@
    ]
   },
   {
-   "ch": 4104,
+   "ch": 4102,
    "title": "The Return Chase",
    "text": "Joe's forces pursue the rig back toward the canyon. The fugitives try to reach the gap while the vehicles around them close in.",
    "kw": [
@@ -729,19 +729,20 @@
    ]
   },
   {
-   "ch": 4112,
+   "ch": 4108,
    "title": "The Canyon Is Closed",
-   "text": "Furiosa kills Joe during the fight. Nux overturns the rig in the canyon to block the pursuers and let the others escape.",
+   "text": "Furiosa kills Joe during the chase. In the canyon, Nux calls to Capable and overturns the rig to block the pursuers, dying in the crash.",
    "kw": [
     "Furiosa",
     "Joe",
     "Nux",
+    "Capable",
     "War Rig",
     "canyon"
    ]
   },
   {
-   "ch": 4120,
+   "ch": 4115,
    "title": "The Citadel Opens",
    "text": "The returning group shows the Citadel that Joe is dead. Furiosa and the surviving women are raised into the stronghold as Max disappears into the crowd.",
    "kw": [
@@ -947,7 +948,7 @@
   {
    "ch": 5136,
    "title": "Beyond Vengeance",
-   "text": "Furiosa confronts Dementus about what happened to Mary and Jack. The History Man recounts differing accounts of what happened next.",
+   "text": "Furiosa confronts Dementus about Mary and Jack. The History Man begins to recount how their encounter ended.",
    "kw": [
     "Furiosa",
     "Dementus",
@@ -959,7 +960,7 @@
   {
    "ch": 5144,
    "title": "The Citadel Garden",
-   "text": "The History Man says Furiosa told him she used Dementus to nourish a tree. Furiosa leads Joe’s wives toward the War Rig.",
+   "text": "The History Man recounts competing stories and attributes the account of the tree to Furiosa. She picks its first fruit, and later leads Joe’s wives toward the War Rig.",
    "kw": [
     "Furiosa",
     "Dementus",
@@ -1190,6 +1191,10 @@
     [
      24,
      "He rescues Max from the wreck."
+    ],
+    [
+     29,
+     "The narrator says he became leader of the settlers after the chase."
     ]
    ],
    "main": true
@@ -1241,7 +1246,7 @@
    "y": 975,
    "f": [
     [
-     19,
+     20,
      "He offers to let the settlers go if they leave the fuel."
     ],
     [
@@ -1314,8 +1319,8 @@
      "Her people kill Blaster after Max refuses to do so."
     ],
     [
-     43,
-     "She lets Max live after the plane escapes."
+     44,
+     "She calls off her men and leaves Max alive after the plane escapes."
     ]
    ]
   },
@@ -1355,6 +1360,10 @@
     ],
     [
      35,
+     "Max removes his helmet during their fight, sees his face, and refuses to kill him."
+    ],
+    [
+     35,
      "Aunty's people kill him after Max refuses."
     ]
    ],
@@ -1378,7 +1387,7 @@
     ],
     [
      44,
-     "She tells the story of how the children reached the city."
+     "She says the children tell their story and keep the city lit for others still out in the waste."
     ]
    ]
   },
@@ -1430,7 +1439,7 @@
     ],
     [
      73,
-     "She escapes from Dementus after being captured with Jack."
+     "She escapes captivity and is subsequently seen without the arm she injured in the chase."
     ]
    ],
    "main": true
@@ -1476,7 +1485,7 @@
     ],
     [
      58,
-     "He overturns the rig to block the canyon."
+     "He addresses Capable, then overturns the rig to block the pass and dies in the crash."
     ]
    ],
    "dead": 58
@@ -1637,7 +1646,7 @@
     ],
     [
      73,
-     "He kills Jack."
+     "He has Jack dragged after catching him and Furiosa."
     ],
     [
      76,
@@ -1668,7 +1677,11 @@
     ],
     [
      73,
-     "Dementus has him dragged to his death."
+     "Dementus orders him dragged after he and Furiosa are captured."
+    ],
+    [
+     73,
+     "The dragging is presented as fatal to him."
     ]
    ],
    "dead": 73

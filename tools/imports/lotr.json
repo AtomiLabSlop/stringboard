@@ -27,385 +27,756 @@
   "motif": "ring"
  },
  "notes": {
-  "scope": "Peter Jackson theatrical editions only. Extended-only scenes and book-only revelations excluded.",
-  "ordering": "Film number multiplied by 1000 plus elapsed minute; steps mark the end of grouped story segments.",
-  "spoiler_safety": "Approximate, deliberately rounded reveal positions; not verified against a video copy. Do not treat as frame-accurate. A conservative playback buffer is recommended.",
-  "timing": "First two films: grouped approximate times informed by published scene durations; third film: estimated from narrative sequence. No extended-edition mapping.",
   "sources": [
    "https://tolkiengateway.net/wiki/User:Pachyderminator/Scene_durations",
-   "https://tolkiengateway.net/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring",
-   "https://tolkiengateway.net/wiki/The_Lord_of_the_Rings:_The_Two_Towers",
-   "https://tolkiengateway.net/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
-  ]
+   "https://www.subtitlecat.com/subs/176/The.Lord.of.the.Rings.The.Fellowship.of.the.Rings.THEATRICAL.EDITION.2001.1080p.BrRip.x264.BOKUTOX.YIFY-en.html",
+   "https://www.subtitlecat.com/subs/911/The%20Lord%20of%20The%20Rings%20The%20Two%20Towers%20%282002%29%20Theatrical%20Cut%20%20%5B2160p%20x265%2010bit%20FS88%20Joy%5D.html",
+   "https://www.subtitlecat.com/subs/1311/The.Lord.of.the.Rings.The.Return.of.the.King.THEATRICAL.EDITION.2003.1080p.BrRip.x264.BOKUTOX.YIFY.html",
+   "https://www.framecaplib.com/lotrlib/html/episodes/indices/rotk/chapter.htm",
+   "https://www.moviemusic.com/mb/Forum1/HTML/012568.html"
+  ],
+  "scope": "Peter Jackson’s theatrical trilogy in release order. The credits are outside the story checkpoints.",
+  "timing": "Film index × 1000 plus elapsed minute. Steps are grouped endpoints. The first two films use theatrical chapter durations and dialogue order. The Return of the King uses the theatrical DVD sequence and English subtitles for scene order, aligned to published viewer timings for the theatrical music cues. Cue times locate scenes and do not certify the exact frame of a visual action. Examples: the pyre cue starts at 02:01:30, Éowyn and Merry’s final confrontation at 02:11:24, Théoden’s last scene at 02:14:10, Frodo claiming the Ring at about 02:41:12, and the collapse of the Dark Tower around 02:45:40. The credits begin at about 03:12:07. Some entry positions are grouped within the scene; first appearances and any unanchored details remain provisional."
  },
  "steps": [
   [
-   1009,
+   1008,
    "The One Ring",
-   "An account of the forging of the Rings of Power explains Sauron's attempt to dominate Middle-earth. Isildur takes the One Ring, which eventually passes through Gollum's hands to Bilbo.",
+   "Galadriel recounts the forging of the Ring, Sauron's defeat and the Ring's passage from Isildur to Gollum and then Bilbo.",
    [
+    "Ring",
     "Sauron",
     "Isildur",
-    "Ring",
     "Gollum",
-    "Bilbo",
-    "Mount Doom"
+    "Bilbo"
    ]
   ],
   [
-   1027,
-   "A birthday in the Shire",
-   "Bilbo celebrates his birthday and leaves his home. Gandalf persuades him to leave the mysterious ring to Frodo.",
+   1016,
+   "A birthday approaches",
+   "Gandalf arrives in the Shire for Bilbo's birthday. Frodo greets him on the road.",
+   [
+    "Gandalf",
+    "Frodo",
+    "Bilbo",
+    "Shire"
+   ]
+  ],
+  [
+   1024,
+   "Bilbo's party",
+   "Bilbo disappears in front of his guests. Gandalf confronts him privately about the ring before he leaves.",
    [
     "Bilbo",
-    "Frodo",
     "Gandalf",
-    "Shire",
-    "Bag End",
+    "ring"
+   ]
+  ],
+  [
+   1032,
+   "The old account",
+   "Gandalf searches Gondor's records for Isildur's account. He returns to the Shire and tests Bilbo's ring in the fire.",
+   [
+    "Gandalf",
+    "Isildur",
     "Ring"
    ]
   ],
   [
-   1044,
-   "The shadow returns",
-   "Gandalf identifies Frodo's inheritance as the One Ring and urges him to leave the Shire with Sam. His appeal to Saruman ends in betrayal.",
+   1040,
+   "Out of the Shire",
+   "Gandalf explains the danger and tells Frodo to leave. Sam goes with him.",
    [
+    "Gandalf",
     "Frodo",
     "Sam",
-    "Gandalf",
-    "Saruman",
-    "Isengard",
     "Ring"
    ]
   ],
   [
-   1060,
-   "Flight to Bree",
-   "Frodo, Sam, Merry and Pippin flee the Black Riders and reach Bree. A ranger called Strider offers to guide them while Gandalf remains absent.",
+   1048,
+   "The Black Riders",
+   "Saruman turns on Gandalf at Isengard. Frodo and Sam run into Merry and Pippin and hide from a rider.",
    [
-    "Merry",
-    "Pippin",
-    "Strider",
-    "Bree",
-    "Nazgûl",
-    "Prancing Pony"
-   ]
-  ],
-  [
-   1081,
-   "The road to Rivendell",
-   "The Ringwraiths wound Frodo at Weathertop. Arwen carries him to safety across the river while the pursuing riders are swept away.",
-   [
-    "Frodo",
-    "Arwen",
-    "Strider",
-    "Weathertop",
-    "Rivendell",
-    "Nazgûl"
-   ]
-  ],
-  [
-   1102,
-   "The council",
-   "Elrond convenes representatives to decide the Ring's fate. Frodo volunteers to carry it to Mordor and receives eight companions.",
-   [
-    "Elrond",
-    "Frodo",
-    "Boromir",
-    "Legolas",
-    "Gimli",
+    "Saruman",
     "Gandalf",
+    "Frodo",
+    "Sam",
+    "Merry",
+    "Pippin"
+   ]
+  ],
+  [
+   1056,
+   "The Prancing Pony",
+   "The hobbits cross the ferry and reach Bree. Frodo attracts a ranger's attention at the inn.",
+   [
+    "Frodo",
+    "Bree",
+    "Prancing Pony",
+    "Strider"
+   ]
+  ],
+  [
+   1064,
+   "Weathertop",
+   "Strider leads the hobbits into the wild after the riders attack the inn. At Weathertop the riders find the hobbits.",
+   [
+    "Strider",
+    "Nazgûl",
+    "Weathertop"
+   ]
+  ],
+  [
+   1072,
+   "Arwen's ride",
+   "Frodo is wounded and the company seeks help. Arwen takes him toward Rivendell with the riders in pursuit.",
+   [
+    "Arwen",
+    "Frodo",
+    "Rivendell"
+   ]
+  ],
+  [
+   1080,
+   "Rivendell",
+   "Frodo reaches Rivendell and recovers. He sees Gandalf and Bilbo again.",
+   [
+    "Frodo",
+    "Gandalf",
+    "Bilbo",
+    "Rivendell"
+   ]
+  ],
+  [
+   1088,
+   "The sword and the Evenstar",
+   "Aragorn visits the broken sword of Isildur and speaks with Arwen before Elrond's council.",
+   [
+    "Aragorn",
+    "Arwen",
+    "Isildur"
+   ]
+  ],
+  [
+   1096,
+   "The Fellowship",
+   "The council debates what to do with the Ring. Frodo volunteers and eight companions join him.",
+   [
+    "Frodo",
+    "Elrond",
+    "Fellowship",
+    "Ring"
+   ]
+  ],
+  [
+   1104,
+   "Caradhras",
+   "The Fellowship encounters dangerous weather on the mountain and turns toward Moria.",
+   [
+    "Caradhras",
+    "Fellowship",
+    "Moria"
+   ]
+  ],
+  [
+   1112,
+   "Into Moria",
+   "The company finds the entrance to Moria. An attack at the door forces them into the mines.",
+   [
+    "Moria",
     "Fellowship"
    ]
   ],
   [
-   1117,
-   "A path beneath the mountains",
-   "The Fellowship abandons its attempt to cross the mountain pass and enters Moria. The company discovers a ruined dwarf settlement beneath the mountains.",
+   1120,
+   "Balin's tomb",
+   "The company discovers what became of the dwarves in Moria and is surrounded by Orcs.",
    [
-    "Caradhras",
     "Moria",
-    "Gimli",
-    "Gandalf",
-    "Fellowship",
-    "Dwarves"
+    "Balin",
+    "Orcs"
    ]
   ],
   [
-   1139,
-   "The bridge of Khazad-dûm",
-   "The company survives an assault in Moria and flees a Balrog. Gandalf falls into the abyss after confronting it.",
+   1128,
+   "Flight through the mines",
+   "The Fellowship fights its way out of the tomb chamber and flees deeper through Moria.",
+   [
+    "Moria",
+    "Fellowship"
+   ]
+  ],
+  [
+   1136,
+   "The bridge",
+   "Gandalf confronts the Balrog and falls. The surviving companions head for Lothlórien.",
    [
     "Gandalf",
     "Balrog",
-    "Moria",
-    "Frodo",
-    "Bridge",
-    "Fellowship"
+    "Lothlórien"
    ]
   ],
   [
-   1153,
-   "Lothlórien",
-   "The surviving companions receive refuge from Galadriel and Celeborn. Galadriel declines the Ring when Frodo offers it to her.",
+   1144,
+   "Galadriel's mirror",
+   "Galadriel and Celeborn receive the travelers. Galadriel shows Frodo her mirror.",
    [
     "Galadriel",
     "Celeborn",
-    "Frodo",
-    "Lothlórien",
-    "Mirror",
-    "Ring"
+    "Frodo"
    ]
   ],
   [
-   1171,
-   "The fellowship breaks",
-   "Boromir attempts to take the Ring but later defends Merry and Pippin from Saruman's forces. Frodo and Sam head toward Mordor while Aragorn, Legolas and Gimli pursue the captives.",
+   1152,
+   "Down the Anduin",
+   "The company leaves Lothlórien by boat. Saruman's Uruk-hai pursue it toward Parth Galen.",
+   [
+    "Anduin",
+    "Saruman",
+    "Uruk-hai"
+   ]
+  ],
+  [
+   1160,
+   "Parth Galen",
+   "Boromir tries to take the Ring, prompting Frodo to leave. The Uruk-hai attack the scattered company.",
    [
     "Boromir",
-    "Lurtz",
     "Frodo",
-    "Sam",
+    "Ring",
+    "Uruk-hai"
+   ]
+  ],
+  [
+   1168,
+   "Boromir's last stand",
+   "Boromir dies defending Merry and Pippin. Aragorn and the others choose to follow the captives.",
+   [
+    "Boromir",
     "Merry",
     "Pippin",
     "Aragorn"
    ]
   ],
   [
-   2013,
-   "An unwanted guide",
-   "Frodo and Sam capture Gollum, who agrees to guide them into Mordor. The film opens by revisiting Gandalf's struggle beneath Moria.",
+   1174,
+   "Toward Mordor",
+   "Sam follows Frodo into the river and insists on going with him. They continue toward Mordor together.",
    [
-    "Gollum",
     "Frodo",
     "Sam",
-    "Gandalf",
-    "Balrog",
     "Mordor"
    ]
   ],
   [
-   2034,
-   "Riders and captives",
-   "Aragorn and his companions pursue the abducted hobbits and encounter Éomer's riders. Merry and Pippin escape into Fangorn, where they meet Treebeard.",
+   2008,
+   "Below Moria",
+   "The film revisits Gandalf's fall as he fights the Balrog. Frodo and Sam struggle through the rocky country near Mordor.",
    [
-    "Aragorn",
-    "Legolas",
-    "Gimli",
-    "Éomer",
-    "Treebeard",
-    "Fangorn"
+    "Gandalf",
+    "Balrog",
+    "Frodo",
+    "Sam"
    ]
   ],
   [
-   2050,
-   "The white rider",
-   "Gollum guides the hobbits through the Dead Marshes. In Fangorn, the hunters discover that Gandalf has returned in a new form.",
+   2016,
+   "An uneasy guide",
+   "Frodo and Sam capture Gollum and accept his help. Aragorn, Legolas and Gimli pursue the captured hobbits.",
    [
     "Gollum",
-    "Dead Marshes",
-    "Gandalf",
-    "Aragorn",
-    "Fangorn",
-    "White Wizard"
+    "Frodo",
+    "Sam",
+    "Aragorn"
    ]
   ],
   [
-   2069,
-   "The king of Rohan",
-   "Gandalf helps free Théoden from Saruman's influence. The king resolves to take his people to Helm's Deep rather than face the enemy in open country.",
+   2024,
+   "Rohan under threat",
+   "Saruman turns his forces against Rohan. Éomer challenges Gríma's influence at court.",
    [
-    "Théoden",
+    "Saruman",
+    "Éomer",
     "Gríma",
-    "Éowyn",
-    "Gandalf",
-    "Edoras",
     "Rohan"
    ]
   ],
   [
-   2086,
-   "Separate roads",
-   "Faramir's men capture Frodo and Sam in Ithilien. Meanwhile the people of Rohan leave Edoras and face increasing danger from Isengard.",
+   2032,
+   "The riders and the forest",
+   "Éomer's riders report that they attacked the Uruk-hai. Aragorn finds traces showing that Merry and Pippin reached the forest.",
+   [
+    "Éomer",
+    "Aragorn",
+    "Merry",
+    "Pippin",
+    "Fangorn"
+   ]
+  ],
+  [
+   2040,
+   "Treebeard",
+   "Merry and Pippin meet Treebeard. Elsewhere, Gollum leads Frodo and Sam through the Dead Marshes.",
+   [
+    "Treebeard",
+    "Merry",
+    "Pippin",
+    "Gollum"
+   ]
+  ],
+  [
+   2048,
+   "The White Rider",
+   "The hunters meet a wizard in Fangorn and discover that he is Gandalf. He tells them about his return.",
+   [
+    "Gandalf",
+    "Aragorn",
+    "Fangorn"
+   ]
+  ],
+  [
+   2056,
+   "The Black Gate",
+   "Frodo and Sam see the Black Gate. Gollum warns them against entering and proposes another way.",
+   [
+    "Frodo",
+    "Sam",
+    "Gollum",
+    "Black Gate"
+   ]
+  ],
+  [
+   2064,
+   "The king's hall",
+   "At Edoras, Gandalf confronts the power holding Théoden under Saruman's influence.",
+   [
+    "Gandalf",
+    "Théoden",
+    "Saruman",
+    "Edoras"
+   ]
+  ],
+  [
+   2072,
+   "The road out of Edoras",
+   "Théoden mourns his son and orders his people to leave for Helm's Deep. Aragorn speaks with Éowyn.",
+   [
+    "Théoden",
+    "Éowyn",
+    "Aragorn",
+    "Helm's Deep"
+   ]
+  ],
+  [
+   2080,
+   "Ithilien",
+   "Frodo and Sam see Southron forces in Ithilien. Gollum argues with himself while the hobbits rest.",
+   [
+    "Frodo",
+    "Sam",
+    "Gollum",
+    "Ithilien"
+   ]
+  ],
+  [
+   2088,
+   "The refugees",
+   "Faramir's men take Frodo and Sam. Aragorn travels with the people of Rohan while remembering Arwen.",
+   [
+    "Faramir",
+    "Frodo",
+    "Sam",
+    "Arwen",
+    "Rohan"
+   ]
+  ],
+  [
+   2096,
+   "The warg attack",
+   "Warg riders attack the refugees. The survivors reach Helm's Deep after Aragorn falls from a cliff.",
+   [
+    "wargs",
+    "Aragorn",
+    "Rohan",
+    "Helm's Deep"
+   ]
+  ],
+  [
+   2104,
+   "Arwen's choice",
+   "Aragorn survives and rides back toward the fortress. Elrond asks Arwen to leave Middle-earth.",
+   [
+    "Aragorn",
+    "Arwen",
+    "Elrond"
+   ]
+  ],
+  [
+   2112,
+   "The hidden pool",
+   "Faramir questions Frodo and Sam about Boromir. He discovers that Gollum has followed them.",
    [
     "Faramir",
     "Frodo",
     "Sam",
     "Gollum",
-    "Ithilien",
-    "Rohan"
+    "Boromir"
    ]
   ],
   [
-   2104,
-   "The road to Helm's Deep",
-   "Aragorn is swept away during an attack on the refugees, but survives. Arwen faces pressure to leave Middle-earth while Saruman's forces march toward the fortress.",
+   2120,
+   "The approaching army",
+   "Faramir learns about the Ring. Aragorn returns to Helm's Deep and warns of Saruman's army.",
    [
-    "Aragorn",
-    "Arwen",
-    "Elrond",
-    "Helm's Deep",
-    "Saruman",
-    "Rohan"
-   ]
-  ],
-  [
-   2125,
-   "The siege approaches",
-   "Aragorn returns to Helm's Deep with news of the approaching army. Elven reinforcements arrive while Faramir considers bringing the Ring to Gondor.",
-   [
-    "Aragorn",
-    "Haldir",
-    "Théoden",
     "Faramir",
-    "Gondor",
+    "Ring",
+    "Aragorn",
     "Helm's Deep"
    ]
   ],
   [
-   2150,
-   "The war on two fronts",
-   "The defenders of Helm's Deep struggle against Saruman's army. Merry and Pippin persuade Treebeard to confront the destruction of Fangorn, bringing the Ents into the conflict.",
+   2128,
+   "The Entmoot",
+   "Treebeard calls the Ents together. At Helm's Deep the people take shelter and the defenders prepare for a siege.",
    [
-    "Théoden",
-    "Haldir",
     "Treebeard",
-    "Merry",
-    "Pippin",
-    "Isengard"
+    "Entmoot",
+    "Helm's Deep"
    ]
   ],
   [
-   2172,
-   "Dawn and deliverance",
-   "Gandalf and Éomer arrive to relieve Helm's Deep while the Ents overwhelm Isengard. Faramir releases the hobbits, but Gollum secretly considers another way to regain the Ring.",
+   2136,
+   "The Hornburg",
+   "Haldir brings Elven soldiers to Helm's Deep. The siege begins.",
+   [
+    "Haldir",
+    "Helm's Deep",
+    "Théoden"
+   ]
+  ],
+  [
+   2144,
+   "The breached wall",
+   "Saruman's forces break through the wall. Merry and Pippin press the Ents to help.",
+   [
+    "Saruman",
+    "Helm's Deep",
+    "Ents"
+   ]
+  ],
+  [
+   2152,
+   "Two retreats",
+   "Rohan's defenders retreat into the Hornburg. Pippin directs Treebeard toward the damage at Isengard, and Faramir takes the hobbits to Osgiliath.",
+   [
+    "Treebeard",
+    "Pippin",
+    "Faramir",
+    "Osgiliath"
+   ]
+  ],
+  [
+   2160,
+   "At dawn",
+   "The Ents attack Isengard. Gandalf brings Éomer's riders to the battle at Helm's Deep as a Nazgûl threatens Frodo at Osgiliath.",
    [
     "Gandalf",
     "Éomer",
-    "Faramir",
-    "Gollum",
     "Isengard",
     "Osgiliath"
    ]
   ],
   [
-   3010,
-   "The finding of the Ring",
-   "A flashback shows how Sméagol acquired the Ring after killing Déagol. The long influence of the object gradually transformed him into Gollum.",
+   2168,
+   "The tide turns",
+   "Rohan holds Helm's Deep and the Ents flood Isengard. Faramir lets Frodo and Sam continue.",
+   [
+    "Rohan",
+    "Ents",
+    "Faramir",
+    "Frodo",
+    "Sam"
+   ]
+  ],
+  [
+   2174,
+   "A different route",
+   "Gollum leads the hobbits away from Osgiliath while secretly planning to take back the Ring.",
+   [
+    "Gollum",
+    "Frodo",
+    "Sam",
+    "Ring"
+   ]
+  ],
+  [
+   3008,
+   "The Ring in the river",
+   "Déagol finds the Ring while fishing. Sméagol kills him over it and retreats from society.",
    [
     "Sméagol",
     "Déagol",
-    "Ring",
-    "Gollum",
-    "Anduin",
-    "Memory"
+    "Ring"
    ]
   ],
   [
-   3035,
-   "A warning for Gondor",
-   "Pippin looks into the palantír and sees a threat to Minas Tirith. Gandalf takes him to Gondor, where they meet Denethor, the steward.",
+   3016,
+   "After the battle at Isengard",
+   "Gandalf and Théoden find Merry and Pippin at Isengard. Pippin picks up a stone from the water.",
    [
+    "Isengard",
     "Pippin",
     "Gandalf",
-    "Palantír",
-    "Denethor",
-    "Minas Tirith",
-    "Gondor"
+    "Théoden"
    ]
   ],
   [
-   3060,
-   "The call for aid",
-   "The beacons of Gondor are lit and Rohan prepares to respond. Gollum leads Frodo and Sam toward a dangerous passage as Faramir attempts to defend Osgiliath.",
+   3024,
+   "The palantír",
+   "Pippin secretly looks into the stone and encounters Sauron. Gandalf questions him about what he saw.",
    [
-    "Rohan",
-    "Beacons",
-    "Faramir",
+    "palantír",
+    "Pippin",
+    "Gandalf",
+    "Sauron"
+   ]
+  ],
+  [
+   3032,
+   "The road to Gondor",
+   "Gandalf takes Pippin away from Edoras. Arwen turns back to Rivendell after seeing a possible future.",
+   [
+    "Gandalf",
+    "Pippin",
+    "Arwen",
+    "Elrond"
+   ]
+  ],
+  [
+   3040,
+   "The Steward of Gondor",
+   "Gandalf and Pippin meet Denethor, who shows them Boromir’s broken horn. Pippin pledges his service.",
+   [
+    "Denethor",
+    "Gandalf",
+    "Pippin",
+    "Boromir"
+   ]
+  ],
+  [
+   3048,
+   "Minas Morgul",
+   "Frodo approaches Minas Morgul as its army marches out. In Gondor, Gandalf gives Pippin a task at the beacon.",
+   [
+    "Frodo",
+    "Sam",
     "Gollum",
     "Minas Morgul",
+    "Pippin"
+   ]
+  ],
+  [
+   3056,
+   "Rohan answers",
+   "The beacons reach Rohan, and Théoden answers Gondor’s call. Faramir withdraws from Osgiliath under attack.",
+   [
+    "Théoden",
+    "Rohan",
+    "Faramir",
     "Osgiliath"
    ]
   ],
   [
-   3085,
-   "The paths divide",
-   "Elrond brings Aragorn the reforged sword and urges him to seek the army of the dead. Gollum manipulates Frodo into sending Sam away while Denethor sends Faramir on a desperate mission.",
+   3064,
+   "The stairs and the city",
+   "Gollum sows doubt about Sam as the hobbits climb. Denethor demands that Faramir retake Osgiliath.",
    [
-    "Aragorn",
-    "Andúril",
-    "Elrond",
-    "Frodo",
+    "Gollum",
     "Sam",
+    "Frodo",
     "Denethor",
     "Faramir"
    ]
   ],
   [
-   3110,
-   "The siege and the spider",
-   "Gollum leads Frodo into Shelob's lair, where Sam returns to defend his friend. The forces of Mordor surround Minas Tirith while Aragorn seeks aid from the oathbreakers.",
+   3072,
+   "The company divides",
+   "Frodo sends Sam away after Gollum frames him. Faramir leads a small force back toward Osgiliath.",
    [
-    "Shelob",
-    "Sam",
     "Frodo",
+    "Sam",
     "Gollum",
-    "Minas Tirith",
-    "Dead Men"
+    "Faramir"
    ]
   ],
   [
-   3140,
-   "The Pelennor Fields",
-   "Rohan rides to Gondor's aid, and the battle claims Théoden. Éowyn and Merry defeat the Witch-king while Gandalf and Pippin intervene to save Faramir from Denethor.",
+   3080,
+   "Andúril",
+   "Elrond brings Aragorn the reforged sword and urges him to seek the people who broke their oath.",
    [
+    "Elrond",
+    "Aragorn",
+    "Andúril"
+   ]
+  ],
+  [
+   3088,
+   "Dunharrow",
+   "Aragorn enters the Paths of the Dead with Legolas and Gimli. The Rohirrim ride out, and Éowyn takes Merry with her.",
+   [
+    "Aragorn",
     "Éowyn",
     "Merry",
-    "Théoden",
-    "Witch-king",
-    "Denethor",
-    "Faramir",
     "Rohan"
    ]
   ],
   [
-   3155,
-   "A last diversion",
-   "Aragorn's forces help secure Gondor and then plan to draw Sauron's attention away from Frodo. Sam rescues Frodo from the tower of Cirith Ungol and the two continue into Mordor.",
+   3096,
+   "The oath and the siege",
+   "Aragorn summons the dead to honor their oath. Mordor attacks Minas Tirith, and Denethor despairs when Faramir is brought back.",
    [
     "Aragorn",
+    "Dead Men",
+    "Denethor",
+    "Faramir"
+   ]
+  ],
+  [
+   3104,
+   "Shelob’s tunnel",
+   "Gollum leads Frodo into Shelob’s lair. Frodo escapes into the open and confronts Gollum.",
+   [
+    "Frodo",
+    "Gollum",
+    "Shelob"
+   ]
+  ],
+  [
+   3112,
+   "Sam returns",
+   "Shelob attacks Frodo, and Sam returns to fight her. Mordor’s forces break through the gates of Minas Tirith.",
+   [
+    "Shelob",
+    "Frodo",
+    "Sam",
+    "Minas Tirith"
+   ]
+  ],
+  [
+   3120,
+   "Riders on the field",
+   "Orcs find Frodo and take him toward their tower. Théoden leads the Rohirrim onto the Pelennor Fields.",
+   [
+    "Frodo",
+    "Théoden",
+    "Rohan",
+    "Pelennor Fields"
+   ]
+  ],
+  [
+   3128,
+   "Denethor’s pyre",
+   "Gandalf and Pippin save Faramir from the pyre. Denethor catches fire and falls from the city.",
+   [
+    "Gandalf",
+    "Pippin",
+    "Faramir",
+    "Denethor"
+   ]
+  ],
+  [
+   3136,
+   "The Witch-king falls",
+   "Merry and Éowyn defeat the Witch-king. Aragorn and the Dead reach the battlefield, and Théoden dies after speaking with Éowyn.",
+   [
+    "Éowyn",
+    "Merry",
+    "Witch-king",
+    "Aragorn",
+    "Théoden"
+   ]
+  ],
+  [
+   3144,
+   "The tower of Cirith Ungol",
+   "Aragorn releases the Dead from their oath. Sam rescues Frodo from the tower and returns the Ring to him.",
+   [
+    "Aragorn",
+    "Dead Men",
     "Sam",
     "Frodo",
-    "Cirith Ungol",
-    "Mordor",
+    "Cirith Ungol"
+   ]
+  ],
+  [
+   3152,
+   "The Black Gate",
+   "Aragorn leads a force toward the Black Gate to draw Sauron’s attention. Mordor’s army emerges as Frodo and Sam climb toward Mount Doom.",
+   [
+    "Aragorn",
+    "Sauron",
+    "Frodo",
+    "Sam",
     "Black Gate"
    ]
   ],
   [
-   3180,
-   "Mount Doom",
-   "The allies confront Mordor at the Black Gate as Frodo and Sam reach the mountain. Gollum takes the Ring from Frodo and falls into the fire, destroying it and ending Sauron's power.",
+   3160,
+   "The last advance",
+   "Sam carries Frodo up the mountain. Aragorn charges at the Black Gate, and Gollum attacks on the slopes of Mount Doom.",
    [
-    "Mount Doom",
-    "Gollum",
-    "Frodo",
     "Sam",
+    "Frodo",
     "Aragorn",
+    "Gollum",
+    "Mount Doom"
+   ]
+  ],
+  [
+   3168,
+   "The Crack of Doom",
+   "Frodo claims the Ring, and Gollum takes it during their struggle. Gollum falls into the fire with it, and Sauron’s tower collapses.",
+   [
+    "Frodo",
+    "Gollum",
+    "Sam",
     "Sauron",
     "Ring"
    ]
   ],
   [
-   3195,
-   "The return home",
-   "The surviving Fellowship reunites, Aragorn is crowned and joins Arwen, and the hobbits return to the Shire. Frodo eventually departs from the Grey Havens with Bilbo, Gandalf and the elves.",
+   3176,
+   "The gates of Minas Tirith",
+   "The Eagles rescue Frodo and Sam. The Fellowship reunites and Aragorn’s coronation begins.",
+   [
+    "Frodo",
+    "Sam",
+    "Fellowship",
+    "Aragorn"
+   ]
+  ],
+  [
+   3184,
+   "The return to the Shire",
+   "Aragorn reunites with Arwen at his coronation. The hobbits return home, where Sam marries Rosie.",
    [
     "Aragorn",
     "Arwen",
     "Frodo",
     "Sam",
-    "Bilbo",
+    "Rosie"
+   ]
+  ],
+  [
+   3192,
+   "The Grey Havens",
+   "Frodo leaves his book with Sam and sails with the departing company. Sam returns to his family.",
+   [
+    "Frodo",
+    "Sam",
     "Gandalf",
+    "Bilbo",
     "Grey Havens"
    ]
   ]
@@ -414,39 +785,39 @@
   {
    "id": "frodo",
    "name": "Frodo Baggins",
-   "role": "Hobbit ring-bearer",
-   "from": 1027,
+   "role": "Hobbit",
+   "from": 1011,
    "facts": [
     [
-     1027,
+     1026,
      "Inherits Bilbo's ring."
     ],
     [
-     1044,
+     1040,
      "Learns the Ring belongs to Sauron."
     ],
     [
-     1102,
+     1096,
      "Volunteers to carry it to Mordor."
     ],
     [
-     1171,
+     1174,
      "Leaves with Sam to protect the others."
     ],
     [
-     2172,
+     2174,
      "Continues toward Mordor with Gollum."
     ],
     [
-     3085,
+     3067,
      "Sends Sam away after Gollum deceives him."
     ],
     [
-     3180,
+     3162,
      "Claims the Ring before Gollum takes it."
     ],
     [
-     3195,
+     3191,
      "Leaves Middle-earth from the Grey Havens."
     ]
    ],
@@ -457,38 +828,38 @@
    "id": "sam",
    "name": "Samwise Gamgee",
    "role": "Hobbit gardener",
-   "from": 1044,
+   "from": 1018,
    "facts": [
     [
-     1044,
+     1040,
      "Agrees to accompany Frodo."
     ],
     [
-     1102,
+     1096,
      "Joins the Fellowship."
     ],
     [
-     1171,
+     1174,
      "Refuses to let Frodo travel alone."
     ],
     [
-     2013,
+     2016,
      "Distrusts Gollum."
     ],
     [
-     3110,
+     3111,
      "Returns to fight Shelob."
     ],
     [
-     3155,
+     3143,
      "Rescues Frodo from captivity."
     ],
     [
-     3180,
+     3157,
      "Helps Frodo reach Mount Doom."
     ],
     [
-     3195,
+     3181,
      "Returns to the Shire and marries Rosie."
     ]
    ],
@@ -499,10 +870,10 @@
    "id": "gandalf",
    "name": "Gandalf the Grey",
    "role": "Wizard",
-   "from": 1027,
+   "from": 1012,
    "facts": [
     [
-     1027,
+     1026,
      "Persuades Bilbo to leave his ring."
     ],
     [
@@ -510,27 +881,27 @@
      "Identifies the One Ring and is betrayed by Saruman."
     ],
     [
-     1139,
+     1136,
      "Falls while battling a Balrog."
     ],
     [
-     2050,
+     2048,
      "Returns to the company as a white wizard."
     ],
     [
-     2069,
+     2068,
      "Frees Théoden from Saruman's influence."
     ],
     [
-     2172,
+     2168,
      "Returns to Helm's Deep with Éomer."
     ],
     [
-     3035,
+     3034,
      "Brings Pippin to Gondor."
     ],
     [
-     3195,
+     3191,
      "Departs from the Grey Havens."
     ]
    ],
@@ -538,7 +909,7 @@
    "dead": null,
    "rename": [
     [
-     2050,
+     2048,
      "Gandalf the White"
     ]
    ]
@@ -547,38 +918,38 @@
    "id": "aragorn",
    "name": "Strider",
    "role": "Ranger",
-   "from": 1060,
+   "from": 1054,
    "facts": [
     [
      1060,
      "Guides the hobbits from Bree."
     ],
     [
-     1081,
+     1076,
      "Helps Frodo reach Rivendell."
     ],
     [
-     1102,
+     1096,
      "Is Isildur's heir and joins the Fellowship."
     ],
     [
-     1171,
+     1174,
      "Promises to rescue the captured hobbits."
     ],
     [
-     2172,
+     2168,
      "Helps defend Helm's Deep."
     ],
     [
-     3085,
+     3083,
      "Receives Andúril and takes the Paths of the Dead."
     ],
     [
-     3180,
+     3157,
      "Leads the diversion at the Black Gate."
     ],
     [
-     3195,
+     3178,
      "Is crowned and reunited with Arwen."
     ]
    ],
@@ -586,7 +957,7 @@
    "dead": null,
    "rename": [
     [
-     1102,
+     1096,
      "Aragorn"
     ]
    ]
@@ -595,34 +966,34 @@
    "id": "merry",
    "name": "Meriadoc Brandybuck",
    "role": "Hobbit companion",
-   "from": 1060,
+   "from": 1019,
    "facts": [
     [
-     1060,
+     1048,
      "Joins Frodo's journey with Pippin."
     ],
     [
-     1102,
+     1096,
      "Joins the Fellowship."
     ],
     [
-     1171,
+     1168,
      "Is captured by Uruk-hai."
     ],
     [
-     2034,
+     2035,
      "Meets Treebeard after escaping."
     ],
     [
-     2150,
+     2156,
      "Helps persuade the Ents to march."
     ],
     [
-     3140,
+     3133,
      "Helps Éowyn defeat the Witch-king."
     ],
     [
-     3195,
+     3179,
      "Returns to the Shire."
     ]
    ],
@@ -633,34 +1004,34 @@
    "id": "pippin",
    "name": "Peregrin Took",
    "role": "Hobbit companion",
-   "from": 1060,
+   "from": 1019,
    "facts": [
     [
-     1060,
+     1048,
      "Joins the fleeing hobbits."
     ],
     [
-     1102,
+     1096,
      "Joins the Fellowship."
     ],
     [
-     1171,
+     1168,
      "Is captured with Merry."
     ],
     [
-     2150,
+     2156,
      "Helps bring the Ents into the conflict."
     ],
     [
-     3035,
+     3034,
      "Looks into the palantír and travels to Gondor."
     ],
     [
-     3140,
+     3124,
      "Helps save Faramir."
     ],
     [
-     3195,
+     3179,
      "Returns home with the other hobbits."
     ]
    ],
@@ -671,26 +1042,26 @@
    "id": "bilbo",
    "name": "Bilbo Baggins",
    "role": "Retired adventurer",
-   "from": 1009,
+   "from": 1008,
    "facts": [
     [
-     1009,
+     1008,
      "Obtains the Ring from Gollum during a previous adventure."
     ],
     [
-     1027,
+     1026,
      "Leaves his home and Ring to Frodo."
     ],
     [
-     1102,
+     1080,
      "Reunites with Frodo in Rivendell."
     ],
     [
-     1117,
+     1100,
      "Gives Frodo his sword and protective shirt."
     ],
     [
-     3195,
+     3191,
      "Leaves Middle-earth with Frodo."
     ]
    ],
@@ -701,72 +1072,72 @@
    "id": "sauron",
    "name": "Sauron",
    "role": "Dark Lord",
-   "from": 1009,
+   "from": 1003,
    "facts": [
     [
-     1009,
+     1005,
      "Creates the One Ring to extend his power."
     ],
     [
-     1044,
+     1048,
      "Searches for the Ring through his servants."
     ],
     [
-     1102,
+     1096,
      "His realm is the destination of the Fellowship."
     ],
     [
-     3035,
-     "Uses the palantír to threaten Gondor."
+     3024,
+     "Confronts Pippin through the palantír."
     ],
     [
-     3180,
+     3167,
      "Loses his power when the Ring is destroyed."
     ]
    ],
    "main": true,
-   "dead": 3180
+   "dead": 3167
   },
   {
    "id": "gollum",
    "name": "Gollum",
    "role": "Former ring-bearer",
-   "from": 1009,
+   "from": 1007,
    "facts": [
     [
-     1009,
+     1008,
      "Possesses the Ring before Bilbo obtains it."
     ],
     [
-     2013,
+     2016,
      "Agrees to guide Frodo and Sam."
     ],
     [
-     2172,
+     2174,
      "Considers a dangerous route to regain the Ring."
     ],
     [
-     3010,
+     3007,
      "Is shown as Sméagol before his transformation."
     ],
     [
-     3085,
+     3067,
      "Turns Frodo against Sam."
     ],
     [
-     3110,
+     3104,
      "Leads Frodo to Shelob."
     ],
     [
-     3180,
+     3165,
      "Dies with the Ring in Mount Doom."
     ]
    ],
    "main": true,
-   "dead": 3180,
+   "dead": 3165,
    "rename": [
     [
-     3010,
+     2016,
      "Gollum / Sméagol"
     ]
    ]
@@ -775,52 +1146,52 @@
    "id": "isildur",
    "name": "Isildur",
    "role": "Ancient king",
-   "from": 1009,
+   "from": 1005,
    "facts": [
     [
-     1009,
+     1005,
      "Takes the Ring from Sauron."
     ],
     [
-     1009,
+     1008,
      "Loses the Ring and is killed after an ambush."
     ],
     [
-     1102,
+     1096,
      "Aragorn is revealed as his heir."
     ]
    ],
    "main": false,
-   "dead": 1009
+   "dead": 1008
   },
   {
    "id": "elrond",
    "name": "Elrond",
    "role": "Lord of Rivendell",
-   "from": 1009,
+   "from": 1005,
    "facts": [
     [
-     1009,
+     1006,
      "Fights against Sauron in the ancient alliance."
     ],
     [
-     1081,
+     1080,
      "Provides sanctuary in Rivendell."
     ],
     [
-     1102,
-     "Convenes the council and knows Aragorn's lineage."
-    ],
-    [
-     1102,
+     1088,
      "Is Arwen's father."
     ],
     [
-     3085,
+     1096,
+     "Convenes the council and knows Aragorn's lineage."
+    ],
+    [
+     3079,
      "Brings Aragorn the reforged sword."
     ],
     [
-     3195,
+     3191,
      "Departs at the Grey Havens."
     ]
    ],
@@ -831,26 +1202,26 @@
    "id": "arwen",
    "name": "Arwen",
    "role": "Elf of Rivendell",
-   "from": 1081,
+   "from": 1069,
    "facts": [
     [
-     1081,
+     1076,
      "Carries the wounded Frodo to safety."
     ],
     [
-     1102,
+     1088,
      "Is Elrond's daughter and loves Aragorn."
     ],
     [
-     2104,
+     2108,
      "Faces the prospect of leaving Middle-earth."
     ],
     [
-     3085,
+     3079,
      "Her decision to remain is connected to the reforging of the sword."
     ],
     [
-     3195,
+     3178,
      "Reunites with Aragorn at his coronation."
     ]
    ],
@@ -861,64 +1232,64 @@
    "id": "boromir",
    "name": "Boromir",
    "role": "Warrior of Gondor",
-   "from": 1102,
+   "from": 1089,
    "facts": [
     [
-     1102,
-     "Represents Gondor at the council."
-    ],
-    [
-     1102,
+     1096,
      "Joins Frodo's Fellowship."
     ],
     [
-     1171,
-     "Tries to take the Ring but regrets his actions."
+     1096,
+     "Represents Gondor at the council."
     ],
     [
-     1171,
-     "Dies defending the captive hobbits."
+     1168,
+     "Tries to take the Ring and then defends Merry and Pippin"
     ],
     [
-     2125,
+     1168,
+     "Dies after trying to defend Merry and Pippin from capture"
+    ],
+    [
+     2120,
      "Faramir is revealed as his brother."
     ],
     [
-     3035,
+     3036,
      "Denethor mourns him as his son."
     ]
    ],
    "main": true,
-   "dead": 1171
+   "dead": 1168
   },
   {
    "id": "legolas",
    "name": "Legolas",
    "role": "Elven archer",
-   "from": 1102,
+   "from": 1089,
    "facts": [
     [
-     1102,
+     1096,
      "Joins the Fellowship at Rivendell."
     ],
     [
-     1139,
+     1136,
      "Helps the company escape Moria."
     ],
     [
-     1171,
+     1174,
      "Joins Aragorn in pursuit of the captives."
     ],
     [
-     2172,
+     2168,
      "Fights at Helm's Deep."
     ],
     [
-     3085,
+     3091,
      "Accompanies Aragorn through the Paths of the Dead."
     ],
     [
-     3195,
+     3173,
      "Survives the war and reunites with the Fellowship."
     ]
    ],
@@ -929,34 +1300,34 @@
    "id": "gimli",
    "name": "Gimli",
    "role": "Dwarven warrior",
-   "from": 1102,
+   "from": 1089,
    "facts": [
     [
-     1102,
+     1096,
      "Joins the Fellowship at Rivendell."
     ],
     [
-     1117,
+     1112,
      "Expects to find a dwarf community in Moria."
     ],
     [
-     1139,
+     1128,
      "Discovers that Balin's colony has fallen."
     ],
     [
-     1153,
+     1144,
      "Meets Galadriel in Lothlórien."
     ],
     [
-     2172,
+     2168,
      "Fights alongside Legolas at Helm's Deep."
     ],
     [
-     3085,
+     3091,
      "Accompanies Aragorn through the Paths of the Dead."
     ],
     [
-     3195,
+     3173,
      "Survives the war."
     ]
    ],
@@ -974,19 +1345,19 @@
      "Rejects Gandalf's appeal and imprisons him."
     ],
     [
-     1153,
+     1076,
      "Raises an army of Uruk-hai."
     ],
     [
-     2069,
+     2068,
      "Controls Théoden through his influence."
     ],
     [
-     2150,
+     2156,
      "His industry destroys parts of Fangorn."
     ],
     [
-     2172,
+     2168,
      "Loses his military stronghold to the Ents."
     ]
    ],
@@ -1000,7 +1371,7 @@
    "from": 1044,
    "facts": [
     [
-     1044,
+     1048,
      "Seek the One Ring for Sauron."
     ],
     [
@@ -1008,19 +1379,19 @@
      "Pursue the hobbits through the Shire and Bree."
     ],
     [
-     1081,
+     1076,
      "Wound Frodo and are swept away near Rivendell."
     ],
     [
-     2172,
+     2160,
      "Attack during the events at Osgiliath."
     ],
     [
-     3140,
+     3133,
      "Their leader falls at the Pelennor Fields."
     ],
     [
-     3180,
+     3167,
      "Their power ends with the Ring."
     ]
    ],
@@ -1031,26 +1402,26 @@
    "id": "galadriel",
    "name": "Galadriel",
    "role": "Lady of Lothlórien",
-   "from": 1009,
+   "from": 1002,
    "facts": [
     [
-     1009,
+     1008,
      "Narrates the history of the Ring."
     ],
     [
-     1153,
+     1144,
      "Receives the Fellowship and shows Frodo her mirror."
     ],
     [
-     1153,
+     1148,
      "Refuses Frodo's offer of the Ring."
     ],
     [
-     2125,
+     2136,
      "Her people support the struggle against Sauron."
     ],
     [
-     3195,
+     3191,
      "Leaves Middle-earth at the Grey Havens."
     ]
    ],
@@ -1061,18 +1432,18 @@
    "id": "celeborn",
    "name": "Celeborn",
    "role": "Lord of Lothlórien",
-   "from": 1153,
+   "from": 1139,
    "facts": [
     [
-     1153,
-     "Welcomes the surviving Fellowship."
-    ],
-    [
-     1153,
+     1144,
      "Rules Lothlórien alongside Galadriel."
     ],
     [
-     3195,
+     1144,
+     "Welcomes the surviving Fellowship."
+    ],
+    [
+     3185,
      "Appears among the elves at the departure from Middle-earth."
     ]
    ],
@@ -1083,97 +1454,93 @@
    "id": "lurtz",
    "name": "Lurtz",
    "role": "Uruk-hai leader",
-   "from": 1153,
+   "from": 1069,
    "facts": [
     [
-     1153,
+     1072,
      "Is created among Saruman's warriors."
     ],
     [
-     1171,
+     1168,
      "Leads the attack on the Fellowship."
     ],
     [
-     1171,
+     1168,
      "Mortally wounds Boromir and is killed by Aragorn."
     ]
    ],
    "main": false,
-   "dead": 1171
+   "dead": 1168
   },
   {
    "id": "balrog",
    "name": "Balrog",
    "role": "Ancient fiery creature",
-   "from": 1139,
+   "from": 1132,
    "facts": [
     [
-     1139,
+     1132,
      "Emerges from the depths of Moria."
     ],
     [
-     1139,
+     1136,
      "Pulls Gandalf into the abyss."
     ],
     [
-     2013,
+     2048,
      "Gandalf is shown defeating it in their struggle."
     ]
    ],
    "main": false,
-   "dead": 2013
+   "dead": 2048
   },
   {
    "id": "theoden",
    "name": "Théoden",
    "role": "King of Rohan",
-   "from": 2034,
+   "from": 2021,
    "facts": [
     [
-     2034,
+     2021,
      "Is ruler of Rohan under malign influence."
     ],
     [
-     2069,
+     2068,
      "Is freed by Gandalf and mourns his son."
     ],
     [
-     2172,
+     2168,
      "Defends Helm's Deep."
     ],
     [
-     3060,
+     3050,
      "Answers Gondor's call for aid."
     ],
     [
-     3140,
+     3136,
      "Dies at the Pelennor Fields."
     ]
    ],
    "main": true,
-   "dead": 3140
+   "dead": 3136
   },
   {
    "id": "eomer",
    "name": "Éomer",
    "role": "Rider of Rohan",
-   "from": 2034,
+   "from": 2021,
    "facts": [
     [
-     2034,
+     2024,
      "Is banished and leads loyal riders."
     ],
     [
-     2034,
+     2032,
      "Encounters Aragorn and his companions."
     ],
     [
-     2172,
+     2168,
      "Returns with Gandalf to relieve Helm's Deep."
-    ],
-    [
-     3140,
-     "Fights at the Pelennor Fields and finds Théoden fallen."
     ]
    ],
    "main": true,
@@ -1183,30 +1550,30 @@
    "id": "eowyn",
    "name": "Éowyn",
    "role": "Noblewoman of Rohan",
-   "from": 2034,
+   "from": 2021,
    "facts": [
     [
-     2034,
+     2024,
      "Opposes the influence of Gríma in Rohan."
     ],
     [
-     2069,
+     2068,
      "Is Théoden's niece."
     ],
     [
-     2104,
+     2096,
      "Accompanies the refugees to Helm's Deep."
     ],
     [
-     3060,
+     3052,
      "Wishes to fight in the coming war."
     ],
     [
-     3140,
+     3133,
      "Defeats the Witch-king with Merry's help."
     ],
     [
-     3195,
+     3178,
      "Survives the conflict."
     ]
    ],
@@ -1217,14 +1584,14 @@
    "id": "grima",
    "name": "Gríma Wormtongue",
    "role": "Royal adviser",
-   "from": 2034,
+   "from": 2021,
    "facts": [
     [
-     2034,
+     2024,
      "Counsels Théoden while opposing Éomer."
     ],
     [
-     2069,
+     2068,
      "Is revealed as Saruman's agent and expelled."
     ],
     [
@@ -1239,22 +1606,22 @@
    "id": "treebeard",
    "name": "Treebeard",
    "role": "Ent guardian",
-   "from": 2034,
+   "from": 2035,
    "facts": [
     [
-     2034,
+     2035,
      "Finds Merry and Pippin in Fangorn."
     ],
     [
-     2150,
+     2144,
      "Initially resists entering the war."
     ],
     [
-     2150,
+     2156,
      "Witnesses the devastation of the forest."
     ],
     [
-     2172,
+     2168,
      "Leads the Ents against Isengard."
     ]
    ],
@@ -1265,14 +1632,14 @@
    "id": "faramir",
    "name": "Faramir",
    "role": "Captain of Gondor",
-   "from": 2086,
+   "from": 2085,
    "facts": [
     [
-     2086,
+     2088,
      "Captures Frodo and Sam in Ithilien."
     ],
     [
-     2125,
+     2120,
      "Is Boromir's brother and learns about the Ring."
     ],
     [
@@ -1280,15 +1647,15 @@
      "Allows the hobbits to continue their journey."
     ],
     [
-     3035,
+     3062,
      "Is Denethor's surviving son."
     ],
     [
-     3140,
+     3124,
      "Is rescued from his father's funeral pyre."
     ],
     [
-     3195,
+     3178,
      "Survives and appears at the coronation."
     ]
    ],
@@ -1299,23 +1666,23 @@
    "id": "haldir",
    "name": "Haldir",
    "role": "Elf warrior",
-   "from": 1153,
+   "from": 1139,
    "facts": [
     [
-     1153,
+     1140,
      "Meets the Fellowship in Lothlórien."
     ],
     [
-     2125,
+     2136,
      "Leads elven reinforcements to Helm's Deep."
     ],
     [
-     2150,
+     2152,
      "Dies defending the fortress."
     ]
    ],
    "main": false,
-   "dead": 2150
+   "dead": 2152
   },
   {
    "id": "denethor",
@@ -1324,81 +1691,85 @@
    "from": 3035,
    "facts": [
     [
-     3035,
-     "Is the father of Boromir and Faramir."
+     3036,
+     "Is established as Boromir’s father."
     ],
     [
-     3035,
+     3037,
      "Resents Gandalf's involvement in Gondor."
     ],
     [
-     3085,
+     3062,
+     "Is established as Faramir’s father."
+    ],
+    [
+     3062,
      "Orders Faramir to return to the battlefield."
     ],
     [
-     3140,
+     3122,
      "Attempts to burn himself and his injured son."
     ],
     [
-     3140,
+     3124,
      "Dies while Faramir is rescued."
     ]
    ],
    "main": true,
-   "dead": 3140
+   "dead": 3124
   },
   {
    "id": "deagol",
    "name": "Déagol",
    "role": "Sméagol's companion",
-   "from": 3010,
+   "from": 3002,
    "facts": [
     [
-     3010,
+     3002,
      "Finds the Ring while fishing."
     ],
     [
-     3010,
+     3005,
      "Is confronted by Sméagol over the discovery."
     ],
     [
-     3010,
+     3006,
      "Is killed by Sméagol."
     ]
    ],
    "main": false,
-   "dead": 3010
+   "dead": 3006
   },
   {
    "id": "witchking",
    "name": "Witch-king of Angmar",
    "role": "Leader of Nazgûl",
-   "from": 3060,
+   "from": 3043,
    "facts": [
     [
-     3060,
+     3043,
      "Commands the forces emerging from Minas Morgul."
     ],
     [
-     3110,
+     3060,
      "Leads the assault against Gondor."
     ],
     [
-     3140,
+     3133,
      "Is defeated by Éowyn and Merry."
     ]
    ],
    "main": true,
-   "dead": 3140
+   "dead": 3133
   },
   {
    "id": "shelob",
    "name": "Shelob",
    "role": "Giant spider",
-   "from": 3110,
+   "from": 3104,
    "facts": [
     [
-     3110,
+     3104,
      "Lives in the passage chosen by Gollum."
     ],
     [
@@ -1406,7 +1777,7 @@
      "Attacks and immobilizes Frodo."
     ],
     [
-     3110,
+     3114,
      "Is driven away by Sam."
     ]
    ],
@@ -1417,18 +1788,18 @@
    "id": "dead-king",
    "name": "King of the Dead",
    "role": "Cursed oathbreaker",
-   "from": 3085,
+   "from": 3089,
    "facts": [
     [
-     3085,
-     "His people failed to honor an oath to Isildur."
-    ],
-    [
-     3110,
+     3089,
      "Is confronted by Aragorn and his companions."
     ],
     [
-     3155,
+     3091,
+     "His people failed to honor an oath to Isildur."
+    ],
+    [
+     3138,
      "Helps secure Gondor and is released from the oath."
     ]
    ],
@@ -1439,19 +1810,23 @@
    "id": "rosie",
    "name": "Rosie Cotton",
    "role": "Shire resident",
-   "from": 1027,
+   "from": 1022,
    "facts": [
     [
-     1027,
+     1022,
      "Appears at the birthday festivities."
     ],
     [
-     3195,
-     "Welcomes Sam after his return."
+     3179,
+     "Sam approaches her at the Green Dragon after returning."
     ],
     [
-     3195,
-     "Marries Sam and establishes a family with him."
+     3181,
+     "Marries Sam in the Shire."
+    ],
+    [
+     3192,
+     "Welcomes Sam home with their children."
     ]
    ],
    "main": false,
@@ -1462,42 +1837,47 @@
   [
    "sauron",
    "isildur",
-   1009
-  ],
-  [
-   "sauron",
-   "gollum",
-   1009
-  ],
-  [
-   "bilbo",
-   "gollum",
-   1009
+   1005
   ],
   [
    "elrond",
    "sauron",
-   1009
+   1006
+  ],
+  [
+   "bilbo",
+   "gollum",
+   1008
+  ],
+  [
+   "sauron",
+   "gollum",
+   1008
+  ],
+  [
+   "bilbo",
+   "gandalf",
+   1016
   ],
   [
    "frodo",
    "bilbo",
-   1027
+   1016
   ],
   [
    "frodo",
    "gandalf",
-   1027
+   1016
   ],
   [
-   "bilbo",
-   "gandalf",
-   1027
+   "merry",
+   "pippin",
+   1022
   ],
   [
    "frodo",
    "sam",
-   1044
+   1040
   ],
   [
    "gandalf",
@@ -1505,34 +1885,29 @@
    1044
   ],
   [
+   "frodo",
+   "merry",
+   1048
+  ],
+  [
+   "frodo",
+   "nazgul",
+   1048
+  ],
+  [
+   "frodo",
+   "pippin",
+   1048
+  ],
+  [
    "sauron",
    "nazgul",
-   1044
-  ],
-  [
-   "frodo",
-   "nazgul",
-   1060
-  ],
-  [
-   "frodo",
-   "merry",
-   1060
-  ],
-  [
-   "frodo",
-   "pippin",
-   1060
-  ],
-  [
-   "merry",
-   "pippin",
-   1060
+   1048
   ],
   [
    "frodo",
    "aragorn",
-   1060
+   1056
   ],
   [
    "sam",
@@ -1540,348 +1915,348 @@
    1060
   ],
   [
+   "frodo",
+   "arwen",
+   1072
+  ],
+  [
+   "saruman",
+   "lurtz",
+   1072
+  ],
+  [
+   "frodo",
+   "elrond",
+   1080
+  ],
+  [
    "aragorn",
    "arwen",
-   1081
-  ],
-  [
-   "frodo",
-   "arwen",
-   1081
-  ],
-  [
-   "frodo",
-   "elrond",
-   1102
+   1088
   ],
   [
    "elrond",
    "arwen",
-   1102
+   1088
+  ],
+  [
+   "aragorn",
+   "boromir",
+   1096
+  ],
+  [
+   "aragorn",
+   "elrond",
+   1096
+  ],
+  [
+   "aragorn",
+   "gimli",
+   1096
   ],
   [
    "aragorn",
    "isildur",
-   1102
+   1096
   ],
   [
    "aragorn",
-   "elrond",
-   1102
+   "legolas",
+   1096
   ],
   [
    "frodo",
    "boromir",
-   1102
-  ],
-  [
-   "frodo",
-   "legolas",
-   1102
+   1096
   ],
   [
    "frodo",
    "gimli",
-   1102
+   1096
   ],
   [
-   "aragorn",
-   "boromir",
-   1102
-  ],
-  [
-   "aragorn",
+   "frodo",
    "legolas",
-   1102
-  ],
-  [
-   "aragorn",
-   "gimli",
-   1102
+   1096
   ],
   [
    "legolas",
    "gimli",
-   1102
+   1096
   ],
   [
    "gandalf",
    "balrog",
-   1139
+   1136
   ],
   [
    "frodo",
    "galadriel",
-   1153
-  ],
-  [
-   "gimli",
-   "galadriel",
-   1153
+   1144
   ],
   [
    "galadriel",
    "celeborn",
-   1153
+   1144
   ],
   [
    "galadriel",
    "haldir",
-   1153
+   1144
   ],
   [
-   "saruman",
-   "lurtz",
-   1153
-  ],
-  [
-   "boromir",
-   "lurtz",
-   1171
+   "gimli",
+   "galadriel",
+   1144
   ],
   [
    "aragorn",
    "lurtz",
-   1171
+   1168
+  ],
+  [
+   "boromir",
+   "lurtz",
+   1168
   ],
   [
    "boromir",
    "merry",
-   1171
+   1168
   ],
   [
    "boromir",
    "pippin",
-   1171
+   1168
   ],
   [
    "frodo",
    "gollum",
-   2013
+   2016
   ],
   [
    "sam",
    "gollum",
-   2013
+   2016
+  ],
+  [
+   "eomer",
+   "grima",
+   2024
+  ],
+  [
+   "eowyn",
+   "grima",
+   2024
+  ],
+  [
+   "theoden",
+   "eomer",
+   2024
+  ],
+  [
+   "theoden",
+   "grima",
+   2024
   ],
   [
    "aragorn",
    "eomer",
-   2034
+   2032
   ],
   [
    "merry",
    "treebeard",
-   2034
+   2035
   ],
   [
    "pippin",
    "treebeard",
-   2034
-  ],
-  [
-   "theoden",
-   "grima",
-   2034
-  ],
-  [
-   "eowyn",
-   "grima",
-   2034
-  ],
-  [
-   "eomer",
-   "grima",
-   2034
+   2035
   ],
   [
    "gandalf",
    "aragorn",
-   2050
+   2048
   ],
   [
    "gandalf",
    "theoden",
-   2069
-  ],
-  [
-   "theoden",
-   "eowyn",
-   2069
-  ],
-  [
-   "theoden",
-   "eomer",
-   2069
+   2068
   ],
   [
    "saruman",
    "grima",
-   2069
+   2068
   ],
   [
    "saruman",
    "theoden",
-   2069
+   2068
+  ],
+  [
+   "theoden",
+   "eowyn",
+   2068
+  ],
+  [
+   "aragorn",
+   "eowyn",
+   2072
   ],
   [
    "frodo",
    "faramir",
-   2086
+   2088
   ],
   [
    "sam",
    "faramir",
-   2086
-  ],
-  [
-   "faramir",
-   "gollum",
-   2086
-  ],
-  [
-   "aragorn",
-   "eowyn",
-   2104
+   2088
   ],
   [
    "boromir",
    "faramir",
-   2125
+   2120
+  ],
+  [
+   "faramir",
+   "gollum",
+   2120
   ],
   [
    "aragorn",
    "haldir",
-   2125
+   2136
   ],
   [
    "theoden",
    "haldir",
-   2125
+   2136
   ],
   [
    "treebeard",
    "saruman",
-   2150
+   2156
   ],
   [
    "gandalf",
    "eomer",
-   2172
+   2168
   ],
   [
    "gollum",
    "deagol",
-   3010
+   3003
   ],
   [
-   "pippin",
+   "gandalf",
    "denethor",
    3035
   ],
   [
-   "gandalf",
+   "pippin",
    "denethor",
    3035
   ],
   [
    "boromir",
    "denethor",
-   3035
-  ],
-  [
-   "faramir",
-   "denethor",
-   3035
+   3036
   ],
   [
    "sauron",
    "witchking",
-   3060
+   3043
   ],
   [
    "witchking",
    "nazgul",
-   3060
-  ],
-  [
-   "aragorn",
-   "dead-king",
-   3110
-  ],
-  [
-   "dead-king",
-   "isildur",
-   3110
-  ],
-  [
-   "frodo",
-   "shelob",
-   3110
-  ],
-  [
-   "sam",
-   "shelob",
-   3110
-  ],
-  [
-   "gollum",
-   "shelob",
-   3110
-  ],
-  [
-   "eowyn",
-   "witchking",
-   3140
-  ],
-  [
-   "merry",
-   "witchking",
-   3140
-  ],
-  [
-   "eowyn",
-   "merry",
-   3140
-  ],
-  [
-   "theoden",
-   "witchking",
-   3140
-  ],
-  [
-   "pippin",
-   "faramir",
-   3140
+   3043
   ],
   [
    "gandalf",
    "faramir",
-   3140
+   3056
+  ],
+  [
+   "pippin",
+   "faramir",
+   3056
+  ],
+  [
+   "faramir",
+   "denethor",
+   3062
+  ],
+  [
+   "eowyn",
+   "merry",
+   3087
+  ],
+  [
+   "aragorn",
+   "dead-king",
+   3089
+  ],
+  [
+   "dead-king",
+   "isildur",
+   3091
+  ],
+  [
+   "frodo",
+   "shelob",
+   3104
+  ],
+  [
+   "gollum",
+   "shelob",
+   3104
+  ],
+  [
+   "sam",
+   "shelob",
+   3111
+  ],
+  [
+   "theoden",
+   "witchking",
+   3128
+  ],
+  [
+   "eowyn",
+   "witchking",
+   3130
+  ],
+  [
+   "merry",
+   "witchking",
+   3133
   ],
   [
    "sam",
    "rosie",
-   3195
+   3169
   ]
  ],
  "couples": [
   [
    "aragorn",
    "arwen",
-   1102,
+   1088,
    null
   ],
   [
    "sam",
    "rosie",
-   3195,
+   3181,
    null
   ],
   [
    "galadriel",
    "celeborn",
-   1153,
+   1144,
    null
   ]
  ],
@@ -1889,17 +2264,17 @@
   [
    "elrond",
    "arwen",
-   1102
+   1088
   ],
   [
    "denethor",
    "boromir",
-   3035
+   3036
   ],
   [
    "denethor",
    "faramir",
-   3035
+   3062
   ]
  ]
 }

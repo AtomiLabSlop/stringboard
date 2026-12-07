@@ -98,13 +98,13 @@
   [
    1035,
    "Aquarium Meeting",
-   "Kittridge explains that the operation was a test for a leak. Ethan realizes he is the prime suspect.",
+   "Kittridge confirms that the stolen list was bait for a mole. Ethan realizes he is the prime suspect and escapes.",
    [
     "Kittridge",
     "Ethan",
     "aquarium",
     "mole",
-    "list"
+    "decoy"
    ]
   ],
   [
@@ -350,7 +350,7 @@
   [
    2088,
    "The Last Sample",
-   "Nyah injects herself with the remaining Chimera sample. Ethan has to escape while she stays behind.",
+   "Nyah injects herself with the last Chimera sample and tells Ethan she is infected. He escapes while she stays behind.",
    [
     "Nyah",
     "Ethan",
@@ -374,13 +374,13 @@
   [
    2104,
    "The Switch",
-   "Ambrose shoots the man presented as Ethan. He discovers that masks concealed a switch.",
+   "Ambrose shoots the man presented as Ethan. He discovers that he shot Hugh Stamp and that Ethan used a mask to get away with the antidote.",
    [
     "Ambrose",
+    "Hugh Stamp",
     "Ethan",
     "masks",
-    "antidote",
-    "hideout"
+    "antidote"
    ]
   ],
   [
@@ -565,14 +565,14 @@
   ],
   [
    3104,
-   "Behind the Threat",
-   "Ethan learns who the woman in the interrogation room was and who has been working with Davian.",
+   "Musgrave’s Part",
+   "Musgrave tells Ethan that Julia is alive and identifies the woman Davian shot. Ethan realizes Musgrave has been working with Davian and warned him about Lindsey.",
    [
     "Ethan",
     "Musgrave",
     "Davian",
-    "mask",
-    "Julia"
+    "Julia",
+    "Lindsey"
    ]
   ],
   [
@@ -590,7 +590,7 @@
   [
    3120,
    "Julia Takes Over",
-   "Julia defends them and revives Ethan. They leave together after the IMF debrief.",
+   "Julia shoots Musgrave, revives Ethan and learns what he does. They leave together after the IMF debrief.",
    [
     "Julia",
     "Ethan",
@@ -721,13 +721,13 @@
   ],
   [
    4088,
-   "Brandt's Account",
-   "The pursuit fails to recover the codes. Brandt tells the team about an earlier assignment involving Ethan and Julia.",
+   "Brandt’s Account",
+   "Brandt says he was assigned to protect Ethan and Julia in Croatia and believes he failed to save her.",
    [
     "Brandt",
     "Ethan",
     "Julia",
-    "codes",
+    "Croatia",
     "team"
    ]
   ],
@@ -781,8 +781,8 @@
   ],
   [
    4128,
-   "The Team Reunites",
-   "Ethan tells Brandt what happened to Julia. The surviving team members consider another assignment.",
+   "After the Operation",
+   "Ethan confirms to Brandt that Julia survived and explains why her survival had to stay secret. Ethan later receives another assignment.",
    [
     "Ethan",
     "Brandt",
@@ -913,59 +913,56 @@
   ],
   [
    5088,
-   "What the File Contains",
-   "The team learns the stolen material is tied to secret funding. Lane uses Benji to force Ethan to cooperate.",
+   "The Locked File",
+   "The team learns the stolen material is locked in a British government file tied to the prime minister. Lane uses Benji to pressure Ethan.",
    [
     "Lane",
     "Benji",
     "Ethan",
-    "funding",
     "file"
    ]
   ],
   [
    5096,
-   "The Prime Minister",
-   "Ethan's allies draw the prime minister into a meeting and uncover Atlee's part in the group's origins.",
+   "The Team’s Options",
+   "Ilsa and the team weigh how to use the file and what it could cost them.",
    [
+    "Ilsa",
     "Ethan",
-    "Atlee",
-    "prime minister",
-    "Syndicate",
-    "funding"
+    "team",
+    "file"
    ]
   ],
   [
    5104,
-   "Terms with Lane",
-   "Ethan offers Lane the information needed to unlock the funds. Benji is held nearby with a bomb.",
+   "The Prime Minister",
+   "The prime minister tells Hunley that Atlee proposed the Syndicate and that he rejected it.",
    [
-    "Ethan",
-    "Lane",
-    "Benji",
-    "bomb",
-    "funds"
+    "Hunley",
+    "Atlee",
+    "prime minister",
+    "Syndicate"
    ]
   ],
   [
    5112,
-   "The Chase in London",
-   "The team saves Benji and splits up under pursuit. Ilsa confronts one of Lane's men.",
+   "The Meeting with Lane",
+   "Ethan meets Lane while Benji is held nearby with a bomb.",
    [
-    "Ilsa",
     "Ethan",
+    "Lane",
     "Benji",
-    "London",
-    "pursuit"
+    "London"
    ]
   ],
   [
    5120,
    "A Glass Cell",
-   "Ethan draws Lane into a sealed enclosure. The team takes Lane into custody.",
+   "Ethan tells Lane he memorized the disk. The team frees Benji and Ethan draws Lane into a sealed enclosure.",
    [
     "Ethan",
     "Lane",
+    "Benji",
     "London",
     "trap",
     "custody"
@@ -1104,26 +1101,37 @@
    ]
   ],
   [
-   6088,
-   "Walker Exposed",
-   "The team tricks Walker into exposing his connection to Lane. Armed men intervene when Sloane sends in a team.",
+   6087,
+   "Walker’s Deal",
+   "Walker tells the man he believes is Lane about their deal to frame Ethan in exchange for plutonium.",
    [
     "Walker",
     "Lane",
-    "Sloane",
     "Ethan",
+    "plutonium",
     "London"
    ]
   ],
   [
-   6096,
-   "Across London",
-   "Walker escapes with help from Lane's network. Ethan pursues him through the streets and over rooftops.",
+   6094,
+   "Walker Exposed",
+   "The IMF exposes Walker as John Lark. Armed men intervene when Sloane sends in a team.",
    [
     "Walker",
+    "John Lark",
+    "Lane",
+    "Sloane",
+    "London"
+   ]
+  ],
+  [
+   6099,
+   "Across London",
+   "Ethan pursues Walker, who escapes with help from Lane’s network.",
+   [
     "Ethan",
+    "Walker",
     "London",
-    "rooftops",
     "pursuit"
    ]
   ],
@@ -1297,20 +1305,38 @@
   ],
   [
    7072,
-   "Meeting in Venice",
-   "The team reunites with Ilsa. The White Widow brings interested parties together to discuss the key.",
+   "Venice",
+   "The team follows the trail to Venice and prepares to find the broker.",
    [
-    "Ilsa",
     "Ethan",
-    "White Widow",
+    "team",
     "Venice",
     "key"
    ]
   ],
   [
-   7080,
-   "Gabriel's Warning",
-   "Gabriel warns Ethan that the coming confrontation will cost a life. The others leave the meeting under threat.",
+   7078,
+   "The Gathering",
+   "The parties assemble in Venice.",
+   [
+    "Venice",
+    "meeting"
+   ]
+  ],
+  [
+   7084,
+   "The White Widow",
+   "The White Widow receives interested parties in Venice.",
+   [
+    "White Widow",
+    "Venice",
+    "meeting"
+   ]
+  ],
+  [
+   7089,
+   "Gabriel’s Threat",
+   "Gabriel tells Ethan that either Ilsa or Grace will die.",
    [
     "Gabriel",
     "Ethan",
@@ -1320,39 +1346,27 @@
    ]
   ],
   [
-   7088,
-   "In the Alley",
-   "Ethan fights Paris in a narrow passage. Grace and Ilsa face Gabriel near a bridge.",
+   7096,
+   "The Pursuit",
+   "Ethan is delayed in an alley as Gabriel pursues Grace.",
    [
     "Ethan",
     "Paris",
-    "Grace",
-    "Ilsa",
-    "Gabriel"
-   ]
-  ],
-  [
-   7096,
-   "The Bridge",
-   "Ethan reaches the bridge after Gabriel has fought Ilsa. The team regroups after her death.",
-   [
-    "Ilsa",
-    "Ethan",
-    "Grace",
     "Gabriel",
-    "bridge"
+    "Grace",
+    "Venice"
    ]
   ],
   [
    7104,
-   "A Place on the Team",
-   "Ethan and the others give Grace a choice about working with them. They prepare to intercept the key's sale aboard a train.",
+   "After the Bridge",
+   "Ilsa dies after fighting Gabriel. The team gives Grace the choice of working with them.",
    [
+    "Ilsa",
+    "Gabriel",
     "Grace",
     "Ethan",
-    "team",
-    "train",
-    "sale"
+    "bridge"
    ]
   ],
   [
@@ -1549,133 +1563,114 @@
   ],
   [
    8088,
+   "Approaching the Wreck",
+   "Donloe’s information guides the submarine crew as Ethan prepares to dive.",
+   [
+    "Donloe",
+    "Ethan",
+    "submarine",
+    "coordinates"
+   ]
+  ],
+  [
+   8096,
    "Into the Sevastopol",
    "Ethan enters the wreck and searches for the compartment the key opens.",
    [
     "Ethan",
     "Sevastopol",
     "key",
-    "wreck",
-    "compartment"
-   ]
-  ],
-  [
-   8096,
-   "Recovering the Module",
-   "Ethan gets the module as the wreck shifts. He struggles to get clear of the submarine.",
-   [
-    "Ethan",
-    "module",
-    "submarine",
-    "wreck",
-    "escape"
+    "wreck"
    ]
   ],
   [
    8104,
-   "On the Ice",
-   "Grace helps rescue Ethan after his ascent. The team has the module it needs for Luther's plan.",
+   "The Search Inside the Wreck",
+   "Inside the wreck, Ethan works to retrieve the module and find a way out.",
    [
-    "Grace",
     "Ethan",
-    "ice",
+    "Sevastopol",
     "module",
-    "rescue"
+    "wreck"
    ]
   ],
   [
    8112,
-   "The Vault Plan",
-   "The team works toward a secure facility in South Africa. They plan to bring the Entity into an isolated system.",
+   "Back with the Team",
+   "Grace helps rescue Ethan after he surfaces. He has recovered the module needed for Luther’s plan.",
    [
-    "team",
-    "South Africa",
-    "vault",
-    "Entity",
-    "module"
+    "Grace",
+    "Ethan",
+    "module",
+    "Luther"
    ]
   ],
   [
    8120,
-   "Gabriel Takes Flight",
-   "Gabriel threatens the team and leaves in a biplane. Ethan goes after him to recover Luther's program.",
+   "The Vault Plan",
+   "The team plans to lure the Entity into an isolated system. Ethan asks Grace to disconnect its drive when the time comes.",
    [
-    "Gabriel",
     "Ethan",
-    "biplane",
-    "Luther",
-    "program"
+    "Grace",
+    "Entity",
+    "vault"
    ]
   ],
   [
    8128,
-   "Inside the Facility",
-   "Grace, Benji and Paris work inside the facility while Donloe, Tapeesa and Degas deal with the bomb.",
+   "At the Facility",
+   "The team reaches the facility as the Entity closes in and Gabriel demands the module.",
    [
+    "Ethan",
     "Grace",
-    "Benji",
-    "Paris",
-    "Donloe",
-    "bomb"
+    "Gabriel",
+    "Entity",
+    "facility"
    ]
   ],
   [
    8136,
-   "Aboard the Biplanes",
-   "Ethan climbs onto Gabriel's aircraft. They fight for control of Luther's program.",
+   "A Bomb in the Vault",
+   "Gabriel holds on to Luther’s program while the team faces a bomb at the facility.",
    [
-    "Ethan",
     "Gabriel",
-    "biplane",
-    "program",
-    "fight"
+    "Luther",
+    "vault",
+    "bomb"
    ]
   ],
   [
    8144,
-   "A Decision at Command",
-   "Sloane resists pressure to launch a preemptive strike. The team at the facility is running out of time.",
+   "The Aircraft",
+   "Ethan pursues Gabriel while the team works to contain the threat inside the vault.",
    [
-    "Sloane",
-    "command center",
-    "strike",
-    "facility",
-    "countdown"
+    "Ethan",
+    "Gabriel",
+    "vault",
+    "aircraft"
    ]
   ],
   [
    8152,
-   "The Transfer",
-   "Ethan retrieves Luther's program as Gabriel falls. Grace disconnects the drive once the Entity transfers into it.",
+   "The Race to the Transfer",
+   "Ethan fights for Luther’s program as the team prepares Grace to disconnect the drive.",
    [
     "Ethan",
     "Gabriel",
     "Grace",
-    "Entity",
     "drive"
    ]
   ],
   [
-   8160,
-   "After the Blast",
-   "The team survives the explosion inside the protected facility. The Entity remains contained in the drive.",
-   [
-    "team",
-    "facility",
-    "blast",
-    "Entity",
-    "drive"
-   ]
-  ],
-  [
-   8168,
-   "Trafalgar Square",
-   "Grace hands the drive to Ethan. Luther's message is heard as the team separates.",
+   8159,
+   "The Drive and the Message",
+   "Gabriel dies in the pursuit. Grace traps the Entity, and the team survives the blast. After the operation she hands the drive to Ethan. Luther’s message is heard as the team separates.",
    [
     "Grace",
     "Ethan",
     "Luther",
-    "drive",
+    "Gabriel",
+    "Entity",
     "Trafalgar Square"
    ]
   ]
@@ -1689,6 +1684,10 @@
    "dead": null,
    "main": true,
    "facts": [
+    [
+     1031,
+     "He realizes the Prague operation was a mole hunt and that Kittridge suspects him."
+    ],
     [
      1035,
      "Kittridge suspects him of being the mole."
@@ -1706,12 +1705,20 @@
      "He learns the details of Nekhorvich's cargo."
     ],
     [
-     3120,
+     2085,
+     "Nyah tells him she has infected herself with Chimera."
+    ],
+    [
+     3116,
      "Julia revives him in Shanghai."
     ],
     [
      4128,
      "He tells Brandt that Julia survived."
+    ],
+    [
+     5113,
+     "He tells Lane that he memorized the information from the disk."
     ],
     [
      5120,
@@ -1778,13 +1785,13 @@
    "id": "kittridge",
    "name": "Eugene Kittridge",
    "role": "Intelligence official",
-   "from": 1035,
+   "from": 1031,
    "dead": null,
    "main": false,
    "facts": [
     [
-     1035,
-     "He tells Ethan the Prague list was bait."
+     1031,
+     "He confirms that the Prague list was a decoy and that the operation was intended to expose a mole."
     ],
     [
      1077,
@@ -1902,8 +1909,8 @@
      "She previously dated Ambrose."
     ],
     [
-     2088,
-     "She injects herself with Chimera."
+     2085,
+     "She injects herself with the last Chimera sample and tells Ethan she is infected."
     ],
     [
      2125,
@@ -2020,12 +2027,24 @@
      "She marries Ethan."
     ],
     [
-     3112,
-     "Ethan finds her in Shanghai."
+     3100,
+     "Musgrave tells Ethan that Julia is alive and identifies the other woman."
     ],
     [
-     3120,
+     3112,
+     "Ethan locates her in Shanghai."
+    ],
+    [
+     3116,
      "She revives him."
+    ],
+    [
+     4124,
+     "Ethan confirms her survival to Brandt after the mission."
+    ],
+    [
+     4125,
+     "Brandt learns her apparent death was staged."
     ],
     [
      6120,
@@ -2081,7 +2100,7 @@
    "name": "John Musgrave",
    "role": "IMF official",
    "from": 3016,
-   "dead": 3120,
+   "dead": 3115,
    "main": false,
    "facts": [
     [
@@ -2089,11 +2108,15 @@
      "He asks Ethan to recover Lindsey."
     ],
     [
-     3104,
-     "Ethan learns that he has been working with Davian."
+     3100,
+     "His questions reveal that he has been working with Davian."
     ],
     [
-     3120,
+     3101,
+     "Ethan realizes Musgrave warned Davian about Lindsey’s mission."
+    ],
+    [
+     3115,
      "Julia shoots him."
     ]
    ],
@@ -2112,7 +2135,7 @@
      "He questions Ethan after the rescue mission."
     ],
     [
-     3120,
+     3118,
      "He speaks with Ethan after the operation."
     ]
    ],
@@ -2139,7 +2162,7 @@
      "He participates in the hotel exchange."
     ],
     [
-     5104,
+     5110,
      "Lane holds him with a bomb."
     ]
    ],
@@ -2207,8 +2230,12 @@
      "He survives the attack on the secretary."
     ],
     [
-     4128,
-     "Ethan tells him Julia survived."
+     4088,
+     "He tells the team about his protection detail in Croatia and says he believes Julia died there."
+    ],
+    [
+     4124,
+     "Ethan confirms that Julia is alive."
     ]
    ],
    "rename": []
@@ -2260,7 +2287,7 @@
    "name": "Woman in the cell",
    "role": "Unknown operative",
    "from": 5016,
-   "dead": 7096,
+   "dead": 7102,
    "main": false,
    "facts": [
     [
@@ -2276,7 +2303,7 @@
      "She confronts Lane in Kashmir."
     ],
     [
-     7096,
+     7102,
      "She dies after fighting Gabriel in Venice."
     ]
    ],
@@ -2346,8 +2373,12 @@
      "Ilsa reports to him."
     ],
     [
-     5096,
-     "The prime minister learns of his role in the Syndicate's origins."
+     5103,
+     "The prime minister tells Hunley that Atlee proposed the Syndicate and he rejected it."
+    ],
+    [
+     5108,
+     "Atlee admits that he erased the file and framed Ilsa."
     ]
    ],
    "rename": []
@@ -2403,8 +2434,8 @@
      "He is assigned to accompany Ethan."
     ],
     [
-     6088,
-     "The IMF exposes his connection to Lane."
+     6086,
+     "Speaking to the man he takes for Lane, he reveals their deal to frame Ethan in exchange for plutonium."
     ],
     [
      6136,
@@ -2413,7 +2444,7 @@
    ],
    "rename": [
     [
-     6088,
+     6089,
      "John Lark"
     ]
    ]
@@ -2450,7 +2481,7 @@
      "Denlinger identifies the submarine linked to its source code."
     ],
     [
-     8152,
+     8154,
      "Grace traps it on an isolated drive."
     ]
    ],
@@ -2473,7 +2504,7 @@
      "She impersonates the White Widow."
     ],
     [
-     8152,
+     8154,
      "She disconnects the drive containing the Entity."
     ]
    ],
@@ -2484,20 +2515,24 @@
    "name": "Gabriel",
    "role": "Ethan's adversary",
    "from": 7040,
-   "dead": 8152,
+   "dead": 8153,
    "main": false,
    "facts": [
     [
-     7080,
-     "He warns Ethan about the confrontation in Venice."
+     7089,
+     "He threatens Ilsa and Grace and tells Ethan one of them will die."
+    ],
+    [
+     7102,
+     "He fatally wounds Ilsa during their fight on the bridge."
     ],
     [
      7120,
      "Denlinger tells him what the key opens."
     ],
     [
-     8152,
-     "He falls from the aircraft during the fight."
+     8153,
+     "He is killed during the fight between the aircraft."
     ]
    ],
    "rename": []
@@ -2684,7 +2719,7 @@
   [
    "davian",
    "musgrave",
-   3104
+   3100
   ],
   [
    "ethan",
@@ -2749,7 +2784,7 @@
   [
    "walker",
    "lane",
-   6088
+   6086
   ],
   [
    "julia",
@@ -2779,7 +2814,7 @@
   [
    "gabriel",
    "ilsa",
-   7096
+   7099
   ],
   [
    "grace",
@@ -2809,67 +2844,67 @@
   [
    "grace",
    "entity",
-   8152
+   8154
   ],
   [
    "ethan",
    "denlinger",
-   7035
+   7040
   ],
   [
    "kittridge",
    "entity",
-   7035
+   7040
   ],
   [
    "kittridge",
    "denlinger",
-   7035
+   7040
   ],
   [
    "kittridge",
    "ilsa",
-   7035
+   7040
   ],
   [
    "ethan",
    "briggs",
-   7070
+   7072
   ],
   [
    "ethan",
    "degas",
-   7070
+   7072
   ],
   [
    "grace",
    "gabriel",
-   7070
+   7072
   ],
   [
    "grace",
    "paris",
-   7070
+   7072
   ],
   [
    "gabriel",
    "paris",
-   7070
+   7072
   ],
   [
    "gabriel",
    "entity",
-   7070
+   7072
   ],
   [
    "gabriel",
    "alanna",
-   7115
+   7120
   ],
   [
    "grace",
    "kittridge",
-   7158
+   8008
   ],
   [
    "sloane",
@@ -2894,27 +2929,27 @@
   [
    "gabriel",
    "luther",
-   8075
+   8080
   ],
   [
    "briggs",
    "jim",
-   8075
+   8080
   ],
   [
    "donloe",
    "grace",
-   8110
+   8112
   ],
   [
    "tapeesa",
    "grace",
-   8110
+   8112
   ],
   [
    "benji",
    "entity",
-   8155
+   8160
   ],
   [
    "ethan",
@@ -2939,22 +2974,22 @@
   [
    "jim",
    "max",
-   1105
+   1106
   ],
   [
    "kittridge",
    "jim",
-   1105
+   1106
   ],
   [
    "kittridge",
    "max",
-   1105
+   1106
   ],
   [
    "kittridge",
    "luther",
-   1105
+   1106
   ],
   [
    "ethan",
@@ -3186,7 +3221,7 @@
   ]
  ],
  "notes": {
-  "status": "targeted subtitle timing review; full playback review pending",
+  "status": "targeted dialogue timing review; full playback review pending",
   "coverage": {
    "included_parts": [
     1,
@@ -3201,26 +3236,42 @@
    "pending_parts": [],
    "pending_character_ids": []
   },
-  "integration": "Supersedes rebuild package 23 for this title.",
+  "integration": "Supersedes rebuild package 38 for this title.",
   "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute. The Star Wars films remain in the requested episode order IV–VI, I–III, VII–IX.",
   "timing": "Provisional minutes. Reference-cut playback is required before spoiler-safe production use.",
   "timing_review": "The main story, credited cast and runtime were checked against Paramount’s film records. Minute assignments are estimates.",
   "sources": [
-   "https://www.paramount.com/movies/mission-impossible-ghost-protocol",
    "https://www.paramount.com/movies/mission-impossible-rogue-nation",
    "https://www.paramount.com/movies/mission-impossible-fallout",
    "https://www.paramount.com/movies/mission-impossible-dead-reckoning",
    "https://www.paramount.com/movies/mission-impossible-the-final-reckoning",
    "https://www.subtitlecat.com/subs/1373/Mission.Impossible.The.Final.Reckoning.2025.1080p.BluRay.x265-YAWNTiC_eng.html",
    "https://clip.cafe/mission-impossible-1996/we-did-what-we-to-do-s1/",
-   "https://www.paramount.com/movies/mission-impossible-ii"
+   "https://www.paramount.com/movies/mission-impossible-ii",
+   "https://www.subtitlecat.com/subs/1038/Mission%20Impossible%20III%202160p%20UHD.html"
   ],
   "targeted_timing_review": [
    "The Final Reckoning Blu-ray English track. Luther explains his choice during 00:35–00:38. Briggs identifies Jim Phelps as his father during 00:40–00:41; minute 42 is used for the family link.",
    "Donloe introduces Tapeesa as his wife at 01:03:24. He confirms his knowledge of the wreck coordinates at 01:16:38. The two disclosures have independent positions.",
    "Mission: Impossible: the tunnel helicopter clip begins around 01:42:38. The deaths use minute 104 as a provisional checkpoint after the explosion.",
    "The train confrontation clip begins around 01:35:01. The grouped interrogation and chase descriptions retain later checkpoints. The precise visual cue for each death still needs playback.",
-   "Mission: Impossible 2: the Utah assignment summary foreshadows recruitment using the job description. Nyah’s proper name and her appearance at the theft are grouped at her existing character checkpoint in Seville. These minutes remain provisional."
+   "Mission: Impossible 2: the Utah assignment summary foreshadows recruitment using the job description. Nyah’s proper name and her appearance at the theft are grouped at her existing character checkpoint in Seville. These minutes remain provisional.",
+   "The Final Reckoning, theatrical English YAWNTiC Blu-ray in sources. The dive starts after the farewell at 01:30:49. The search is still underway at 01:41:54 and Grace speaks to Ethan after the rescue at 01:48:47. The team has the recovered module at 01:49:01. The steps group the underwater action using these anchors.",
+   "Ethan gives Grace the plan at 01:56:47–53. Gabriel is still speaking at 02:30:30, and the transfer instructions and follow-up cues at 02:31:27–02:33:06 bound the outcome sequence. The death and transfer timings use grouped minutes 153 and 154 pending frame verification. Command confirms success at 02:34:52 and Luther’s last message ends at 02:38:34.",
+   "Mission: Impossible III, theatrical UHD English subtitles. Musgrave first speaks in the room at 01:38:03, identifies the victim and tells Ethan that Julia lives at 01:39:10–24, and names his connection to Davian at 01:39:45. Ethan connects him to Lindsey’s capture at 01:40:06–13. Benji identifies the call location at 01:43:58 and Julia speaks to Ethan after being found at 01:51:13.",
+   "The last plea before the interruption is at 01:53:21. Julia is attempting to revive Ethan around 01:54:45 and reacts to his recovery in the next sequence. The shooting and revival use grouped minutes 115 and 116 because they are visual events. Brassel begins the debrief at 01:57:25.",
+   "Dead Reckoning Part One, theatrical English HDT UHD Blu-ray transcript. Gabriel names Ilsa and Grace in his threat around 01:28:40. He addresses Ilsa at the bridge at 01:38:16. The fatal wound is a visual event during the dialogue gap before Grace speaks at 01:41:48. Minute 102 is the conservative end of that interval. Grace receives the offer in the next scene around 01:42:55.",
+   "Source: https://www.subtitlecat.com/subs/1103/Mission%20Impossible%20-%20Dead%20Reckoning%20Part%20One%202023%202160p%20UHD%20Blu-ray%20Remux%20HEVC%20DV%20TrueHD%207.1%20Atmos-HDT.html.",
+   "Fallout, theatrical YTS Blu-ray English transcript. Walker describes his deal at 01:25:23–27 while addressing the man he thinks is Lane. The mask deception becomes apparent in the following exchange; the IMF explicitly addresses Walker as Lark at 01:28:00–02. The connection and alias become visible separately.",
+   "Source: https://www.subtitlecat.com/subs/151/Mission.Impossible.-.Fallout.2018.720p.BluRay.x264-%5BYTS.AM%5D.html.",
+   "Ghost Protocol, theatrical English YTS Blu-ray transcript. Brandt begins his Croatia account at 01:25:50. Ethan explicitly confirms Julia is alive at 02:03:50, after questioning whether Brandt saw a body. The explanation of the staged death continues at 02:04:14. Minute 124 is the dialogue-based survival gate; Julia’s precise visual reappearance remains unverified.",
+   "Source: https://www.subtitlecat.com/subs/1492/Mission_.Impossible.-.Ghost.Protocol.2011.1080p.720p.BluRay.x264.%5BYTS.MX%5D-English.html.",
+   "Rogue Nation, theatrical scene order cross-checked against the English UHD Blu-ray transcript. The separately indexed English track places the prime minister’s account at 01:42:21, the funding disclosure around 01:48 and Ethan’s memorization statement at 01:52:18–25. The indexed clip for a later line in the prime-minister sequence uses an earlier clock. Minute placements for this sequence are conservative on the cited subtitle alignment pending comparison with full-cut playback.",
+   "Sources: https://www.subtitlecat.com/subs/554/Mission_-Impossible---Rogue-Nation_2015_English-ELSUBTITLE.COM-ST_17853906.html, https://www.subtitlecat.com/subs/115/Mission.Impossible.Rogue.Nation.2015.2160p.BluRay.Remux.eng.html and https://clip.cafe/mission-impossible-rogue-nation-2015/desperate-times-desperate-measures-sir/.",
+   "Mission: Impossible II, theatrical English UHD Blu-ray transcript. Nyah confirms her infection at 01:24:22 after the visual injection. Minute 85 is the whole-minute boundary after the confirmation; the exact injection frame is unverified. The mask reversal is a visual disclosure and retains the inherited grouped minute 104.",
+   "Source: https://www.subtitlecat.com/subs/116/Mission.Impossible.II.2000.2160p.BluRay.Remux.eng.html.",
+   "Mission: Impossible (1996), theatrical English anoXmous Blu-ray transcript. Kittridge responds to Ethan in the aquarium discussion by 00:28:57. The list is identified as a decoy at 00:30:08–19, and Ethan describes the operation as a mole hunt at 00:30:21. Minute 31 is the verified disclosure checkpoint, before the next timeline summary. Kittridge’s first visual appearance remains unverified.",
+   "Sources: https://www.subtitlecat.com/subs/1492/Mission%20Impossible%20Quadrilogy%201996%202011%201080p%20BluRay%20x264%20anoXmous-English.html and https://clip.cafe/mission-impossible-1996/this-ethan-hunt-theyre-dead/."
   ]
  }
 }

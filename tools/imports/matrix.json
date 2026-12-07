@@ -755,36 +755,33 @@
   ],
   [
    4096,
-   "The Analyst",
-   "Neo's therapist stops him from reaching Tiffany and reveals how the new Matrix exploits their connection. He explains that keeping them close and frustrated helps maintain his system.",
+   "The Therapist Stops Neo",
+   "Neo’s therapist intervenes as Neo reaches Tiffany and tells him that both of them were rebuilt.",
    [
-    "Analyst",
     "Neo",
+    "therapist",
     "Tiffany",
-    "simulation",
     "pods"
    ]
   ],
   [
    4104,
-   "Sati’s Plan",
-   "Sati explains how she knows the pods that hold Neo and Tiffany. She helps plan an extraction around a chance for Tiffany to make her own choice.",
+   "The Analyst’s System",
+   "Neo’s therapist explains how his Matrix exploits the connection between Neo and Trinity. Neo’s allies deal with the consequences of the encounter.",
    [
-    "Sati",
-    "Tiffany",
+    "Analyst",
     "Neo",
-    "pods",
-    "Io"
+    "Trinity",
+    "Matrix"
    ]
   ],
   [
    4112,
-   "Setting the Terms",
-   "Neo arranges a meeting with the Analyst to give Tiffany a choice. Bugs and the crew enter the machine installation to prepare the other side of the rescue.",
+   "A Choice and an Extraction",
+   "Sati helps plan an extraction around a chance for Tiffany to make her own choice. Neo negotiates for a meeting.",
    [
+    "Sati",
     "Neo",
-    "Analyst",
-    "Bugs",
     "Tiffany",
     "extraction"
    ]
@@ -893,7 +890,7 @@
      "She dies after the Logos crashes."
     ],
     [
-     4120,
+     4117,
      "She reclaims her name and chooses to leave the Matrix."
     ],
     [
@@ -1599,7 +1596,7 @@
     ],
     [
      4096,
-     "He reveals that he is the Analyst and explains how the new Matrix uses Neo and Trinity."
+     "He stops Neo and tells him that he rebuilt Neo and Trinity."
     ],
     [
      4136,
@@ -1630,7 +1627,7 @@
      "The Analyst explains that Tiffany is Trinity inside his simulation."
     ],
     [
-     4120,
+     4117,
      "She rejects the name Tiffany and claims her name as Trinity."
     ]
    ],
@@ -1638,7 +1635,7 @@
    "dead": null,
    "rename": [
     [
-     4120,
+     4117,
      "Trinity"
     ]
    ]
@@ -2137,7 +2134,7 @@
    "tiffany",
    "chad",
    4024,
-   4120
+   4117
   ]
  ],
  "kids": [
@@ -2155,15 +2152,15 @@
  "notes": {
   "sources": [
    "https://www.justsubtitles.com/m/st605/st-the-matrix-revolutions-2003",
-   "https://www.matrixfans.net/movies/the-matrix-resurrections/transcript/",
    "https://subtitlecat.com/subs/328/The.Matrix.Resurrections.2021.1080p.HMAX.WEB-DL.DDP5.1.Atmos.x264-CMRG.html",
    "https://www.subzin.com/quote/i-know-kung-fu",
    "https://clip.cafe/the-matrix-1999/im-not-afraid-anymore/",
    "https://subtitlecat.com/subs/633/The.Matrix.1999.Bluray.1080p.BluRay.x264.anoXmous_eng.html",
    "https://clip.cafe/the-matrix-reloaded-2003/hello-neo/",
-   "https://www.matrixfans.net/movies/the-matrix-resurrections/transcript/"
+   "https://www.matrixfans.net/movies/the-matrix-resurrections/transcript/",
+   "https://www.subtitlecat.com/subs/541/The%20Matrix%20Resurrections%20%282021%29.html"
   ],
-  "status": "targeted subtitle timing review; full playback review pending",
+  "status": "targeted dialogue timing review; full playback review pending",
   "timing": "Whole completed minutes in theatrical viewing order, encoded as film × 1000 + minute. Grouped scenes were placed conservatively using available dialogue timestamps. Unreviewed timestamps remain estimates and require reference-cut playback before spoiler-safe production use.",
   "timing_review": [
    "The Matrix: interrogation around minute 19, discussion of the simulated world around minute 40, training around 49, Oracle around 73, ship betrayal around 87, and Neo’s revival sequence shortly after 02:04.",
@@ -2175,7 +2172,9 @@
   "targeted_timing_review": [
    "The Matrix Blu-ray English track places Switch’s final words around 01:29:35 and Tank’s retort at 01:31:04. The revised ship sequence keeps Tank’s survival and Cypher’s defeat out of the minute-91 summary.",
    "Reloaded: the Architect introduction is indexed at 01:50:29, matching the character card’s minute 111. The updated adjacent steps introduce him before summarizing his account of earlier versions. The Keymaker’s death retains its existing provisional card timestamp and is mentioned in the later grouped summary.",
-   "Resurrections: the Analyst’s explanation and the later scene in which Tiffany claims her name are distinct reveals. The revised keywords follow the names used in the scene. The opening reenactment still refers to the original Trinity. Minute positions are unchanged and remain provisional."
+   "Resurrections: the Analyst’s explanation and the later scene in which Tiffany claims her name are distinct reveals. The revised keywords follow the names used in the scene. The opening reenactment still refers to the original Trinity. Minute positions are unchanged and remain provisional.",
+   "The Matrix Resurrections, theatrical feature: the English HMAX CMRG track places the therapist’s story about his game character at 00:38:34–39 and her rejection of the Tiffany name at 01:56:28–39, with her explicit choice of name at 01:56:35. The card rename, related facts and the end of the simulated domestic relationship share completed minute 117.",
+   "The alternate English theatrical track places the therapist’s disclosure about rebuilding them at 01:35:31–41, anchoring minute 96 for explicit confirmation in his account. The earlier game dialogue and the pod sequence provide clues. The first visual inference and the full rooftop sequence were not independently frame-timed in this pass."
   ],
   "integration": "Supersedes rebuild package 24 for this title."
  }

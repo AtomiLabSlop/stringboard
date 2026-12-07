@@ -922,12 +922,11 @@
   },
   {
    "ch": 5048,
-   "title": "The Prague Continental",
-   "text": "Winston directs Eve to Daniel Pine, a man staying at the Prague Continental. Eve finds that he is protecting a girl named Ella.",
+   "title": "A Lead in Prague",
+   "text": "Winston learns that Daniel Pine has a bounty on him and is staying at the Prague Continental.",
    "kw": [
-    "Eve",
+    "Winston",
     "Daniel",
-    "Ella",
     "Prague",
     "Continental"
    ]
@@ -935,61 +934,55 @@
   {
    "ch": 5056,
    "title": "Daniel and Ella",
-   "text": "Daniel and Eve face the people looking for him after leaving the hotel's protection. Daniel is shot, and Ella is taken from them.",
+   "text": "Eve meets Daniel and his daughter Ella. Daniel realizes the people who want Ella have surrounded the hotel.",
    "kw": [
     "Daniel",
     "Ella",
     "Eve",
-    "Lena",
     "Prague"
    ]
   },
   {
    "ch": 5064,
-   "title": "The Trail to the Village",
-   "text": "Eve follows the people who took Ella toward an isolated village. The community's connection to the attackers becomes clearer as she investigates.",
+   "title": "The Attack and Its Trail",
+   "text": "Daniel is shot and Ella is taken. Eve starts following the people who captured her.",
    "kw": [
-    "Eve",
+    "Daniel",
     "Ella",
-    "village",
-    "trail",
+    "Eve",
     "attackers"
    ]
   },
   {
    "ch": 5072,
-   "title": "The Chancellor",
-   "text": "Eve confronts the leader of the group she has been following. He tells her why Daniel and Ella matter to him.",
+   "title": "The Village",
+   "text": "Eve searches the village for Ella.",
    "kw": [
     "Eve",
-    "Chancellor",
-    "Daniel",
     "Ella",
-    "cult"
+    "village"
    ]
   },
   {
    "ch": 5080,
-   "title": "Lena's Identity",
-   "text": "The Chancellor identifies Lena as Eve's older sister. The meeting forces Eve to confront what happened when Javier escaped with her.",
+   "title": "The Chancellor’s Family",
+   "text": "The Chancellor tells Ella he is her grandfather and tells Eve that Daniel is his son.",
    "kw": [
     "Eve",
-    "Lena",
-    "Javier",
-    "Chancellor",
-    "family"
+    "Ella",
+    "Daniel",
+    "Chancellor"
    ]
   },
   {
    "ch": 5088,
-   "title": "Turning Against Eve",
-   "text": "The Chancellor's people turn on Eve and Lena. Lena is killed, and Eve escapes while continuing to look for Ella.",
+   "title": "The Sisters",
+   "text": "Eve learns that Lena is her sister and that they share a father. The cult turns on them and Lena is killed.",
    "kw": [
     "Eve",
     "Lena",
-    "Ella",
-    "Chancellor",
-    "escape"
+    "Javier",
+    "Chancellor"
    ]
   },
   {
@@ -1018,26 +1011,25 @@
   },
   {
    "ch": 5112,
-   "title": "The Chancellor's Escape",
-   "text": "The Chancellor tries to leave with Ella. Eve reaches him before he can get away and kills him.",
+   "title": "The Chancellor’s Escape",
+   "text": "Eve catches up with the Chancellor while he is trying to leave with Ella.",
    "kw": [
     "Eve",
     "Ella",
-    "Chancellor",
-    "escape",
-    "car"
+    "Chancellor"
    ]
   },
   {
-   "ch": 5120,
+   "ch": 5117,
    "title": "A New Contract",
-   "text": "Eve gets Ella clear of the cult. Later a new bounty is posted on Eve, leaving her with another threat to face.",
+   "text": "Eve kills the Chancellor and brings Ella back to Daniel. Later a new bounty is posted on Eve.",
    "kw": [
     "Eve",
     "Ella",
+    "Daniel",
+    "Chancellor",
     "bounty",
-    "Continental",
-    "cult"
+    "Continental"
    ]
   }
  ],
@@ -1703,11 +1695,11 @@
      "She trains under the Director."
     ],
     [
-     78,
+     79,
      "She learns that Lena is her sister."
     ],
     [
-     82,
+     83,
      "She kills the Chancellor and gets to Ella."
     ]
    ],
@@ -1737,60 +1729,71 @@
    "y": 739,
    "f": [
     [
-     74,
-     "He is protecting Ella at the Prague Continental."
+     75,
+     "He shields his daughter Ella when Eve enters the hotel room."
     ],
     [
-     75,
+     76,
      "He is shot after leaving the hotel."
+    ],
+    [
+     83,
+     "Ella reunites with him at the Continental."
     ]
-   ],
-   "dead": 75
+   ]
   },
   {
    "id": "ella",
    "n": "Ella",
-   "r": "Child with Daniel",
-   "a": 74,
+   "r": "Child at the Continental",
+   "a": 75,
    "x": -309,
    "y": 598,
    "f": [
     [
-     74,
-     "She is with Daniel at the Prague Continental."
+     75,
+     "Eve meets her in Prague and finds her with her father Daniel."
     ],
     [
-     75,
+     76,
      "The attackers take her away."
     ],
     [
      83,
-     "Eve gets her to safety."
+     "Eve brings her back to Daniel at the Continental."
     ]
    ]
   },
   {
    "id": "chancellor",
    "n": "The Chancellor",
-   "r": "Cult leader",
-   "a": 77,
+   "r": "Man at Javier’s house",
+   "a": 69,
    "x": 937,
    "y": -177,
    "f": [
     [
-     77,
-     "He tells Eve that Daniel is his son and Ella his granddaughter."
+     69,
+     "He confronts Javier during the attack on his home."
     ],
     [
      78,
+     "He tells Ella that he is her grandfather."
+    ],
+    [
+     78,
+     "He tells Eve that Daniel is his son."
+    ],
+    [
+     79,
      "He identifies Lena as Eve's sister."
     ],
     [
-     82,
+     83,
      "Eve kills him while he is trying to leave with Ella."
     ]
    ],
-   "dead": 82
+   "dead": 83
   },
   {
    "id": "lena",
@@ -1801,11 +1804,11 @@
    "y": 1131,
    "f": [
     [
-     75,
+     76,
      "She takes Ella after the attack on Daniel."
     ],
     [
-     78,
+     79,
      "Eve learns that Lena is her sister."
     ],
     [
@@ -1979,18 +1982,18 @@
   ],
   [
    "eve",
+   "ella",
+   75
+  ],
+  [
+   "eve",
    "lena",
-   78
+   79
   ],
   [
    "eve",
    "john",
    80
-  ],
-  [
-   "eve",
-   "ella",
-   83
   ],
   [
    "helen",
@@ -2158,19 +2161,19 @@
    69
   ],
   [
-   "chancellor",
-   "daniel",
-   77
-  ],
-  [
    "daniel",
    "ella",
-   77
+   75
+  ],
+  [
+   "chancellor",
+   "daniel",
+   78
   ],
   [
    "javier",
    "lena",
-   78
+   79
   ]
  ]
 }

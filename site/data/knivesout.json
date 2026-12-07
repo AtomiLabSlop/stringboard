@@ -208,7 +208,7 @@
   {
    "ch": 1114,
    "title": "The Medication Swap",
-   "text": "Blanc explains that Harlan received the correct drugs despite the switched labels. He identifies Ransom as the person who tampered with the medication and anonymously hired him.",
+   "text": "Blanc identifies Ransom as his anonymous client and says he switched the liquids in two vials. Marta realizes that she gave Harlan the correct doses.",
    "kw": [
     "Blanc",
     "Harlan",
@@ -220,7 +220,7 @@
   {
    "ch": 1122,
    "title": "The Final Admission",
-   "text": "Blanc connects Ransom to the attack on Fran. Marta tricks Ransom into admitting what he did, then exposes her own lie when she learns Fran has died.",
+   "text": "Blanc connects Ransom to the attack on Fran. Marta pretends Fran will recover, prompting Ransom to admit the attack, then reveals that Fran died.",
    "kw": [
     "Blanc",
     "Fran",
@@ -341,13 +341,12 @@
   {
    "ch": 2070,
    "title": "The Blackout",
-   "text": "The planned blackout leaves the guests groping through the house. A gunshot hits the woman the group has been calling Andi, and Blanc prepares to explain.",
+   "text": "The lights go out and a gunshot hits the guest the group calls Andi.",
    "kw": [
-    "Blackout",
-    "gunshot",
+    "blackout",
     "Andi",
     "Blanc",
-    "Glass Onion"
+    "gunshot"
    ]
   },
   {
@@ -423,19 +422,18 @@
    ]
   },
   {
-   "ch": 2126,
+   "ch": 2124,
    "title": "Breaking the Collection",
-   "text": "After Miles burns the napkin, the others hesitate to testify. Helen begins breaking his collection.",
+   "text": "After Miles burns the napkin, the others hesitate to testify. Helen starts smashing his collection.",
    "kw": [
     "Helen",
     "Miles",
     "napkin",
-    "collection",
-    "guests"
+    "collection"
    ]
   },
   {
-   "ch": 2134,
+   "ch": 2131,
    "title": "After the Fire",
    "text": "Helen adds Klear to the fire, destroying the house and the Mona Lisa. The guests begin to change what they will say about Miles as help approaches.",
    "kw": [
@@ -688,7 +686,11 @@
     ],
     [
      32,
-     "He identifies Miles as the killer."
+     "He identifies Miles as Andi’s killer."
+    ],
+    [
+     32,
+     "He explains how Miles used Duke’s allergy to kill him."
     ],
     [
      40,
@@ -785,7 +787,11 @@
     ],
     [
      15,
-     "Blanc explains that he switched Harlan's medication labels."
+     "Blanc identifies him as the person who anonymously hired him."
+    ],
+    [
+     15,
+     "Blanc says Ransom switched the liquids in the medication vials."
     ],
     [
      16,
@@ -906,11 +912,11 @@
     ],
     [
      16,
-     "Marta receives word that Fran has died."
+     "Ransom's admission confirms he attacked her."
     ],
     [
      16,
-     "Ransom's admission confirms he attacked her."
+     "Marta receives word that Fran has died."
     ]
    ],
    "dead": 16
@@ -959,7 +965,11 @@
     ],
     [
      32,
-     "Blanc identifies him as Andi and Duke's killer."
+     "Blanc explains how he killed Andi and recovered the envelope."
+    ],
+    [
+     32,
+     "Blanc explains that Miles killed Duke using pineapple juice."
     ],
     [
      34,
@@ -994,14 +1004,18 @@
   {
    "id": "helen",
    "n": "Helen Brand",
-   "r": "Andi's twin sister",
+   "r": "Teacher from Alabama",
    "a": 27,
    "x": 634,
    "y": 823,
    "f": [
     [
      27,
-     "She asks Blanc to investigate Andi's death and agrees to take her place."
+     "She tells Blanc that her twin sister Andi was found dead."
+    ],
+    [
+     27,
+     "She agrees to go to the island in Andi’s place while Blanc investigates."
     ],
     [
      31,
@@ -1009,7 +1023,7 @@
     ],
     [
      32,
-     "She finds the napkin and brings it to the group."
+     "She brings the original napkin to the group, and Miles burns it."
     ],
     [
      34,
@@ -1489,6 +1503,11 @@
    13
   ],
   [
+   "blanc",
+   "ransom",
+   15
+  ],
+  [
    "ransom",
    "fran",
    16
@@ -1632,11 +1651,6 @@
    "meg",
    "marta",
    7
-  ],
-  [
-   "blanc",
-   "ransom",
-   16
   ],
   [
    "duke",

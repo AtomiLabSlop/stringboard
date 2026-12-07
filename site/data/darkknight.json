@@ -374,38 +374,35 @@
   },
   {
    "ch": 2077,
-   "title": "The Arrest",
-   "text": "The convoy chase ends with the Joker in custody. Gordon reveals he survived and is placed in charge of the department.",
+   "title": "The Convoy Chase",
+   "text": "Batman intervenes when the Joker and his men attack the convoy carrying Dent.",
    "kw": [
-    "Joker",
-    "Gordon",
     "Batman",
     "Dent",
-    "Police"
+    "Joker",
+    "convoy"
    ]
   },
   {
    "ch": 2084,
-   "title": "The Missing Prisoners",
-   "text": "The Joker is in custody after the convoy attack. Gordon takes charge while the police try to account for Dent and Rachel.",
+   "title": "The Arrest",
+   "text": "Gordon reappears alive and arrests the Joker after the chase.",
    "kw": [
-    "Dent",
-    "Rachel",
     "Gordon",
     "Joker",
-    "Custody"
+    "arrest"
    ]
   },
   {
    "ch": 2091,
    "title": "The Interrogation",
-   "text": "Batman questions the Joker and learns where Dent and Rachel have been taken. Batman and the police race to separate addresses.",
+   "text": "Gordon is commissioner. The Joker tells Batman where Dent and Rachel are being held, and the rescuers race to separate addresses.",
    "kw": [
-    "Dent",
-    "Rachel",
-    "Joker",
+    "Gordon",
     "Batman",
-    "Interrogation"
+    "Joker",
+    "Dent",
+    "Rachel"
    ]
   },
   {
@@ -422,38 +419,36 @@
   },
   {
    "ch": 2105,
-   "title": "Dent in the Hospital",
-   "text": "The Joker confronts Dent and encourages him to take revenge. Gotham tries to evacuate a hospital the Joker has threatened.",
+   "title": "Harvey Two-Face",
+   "text": "In the hospital, Dent uses his old nickname in a conversation with Gordon and refuses to hide his injuries.",
    "kw": [
-    "Joker",
     "Dent",
-    "Hospital",
-    "Evacuation",
-    "Coin"
+    "Two-Face",
+    "Gordon",
+    "hospital"
    ]
   },
   {
    "ch": 2112,
-   "title": "The City Is Held",
-   "text": "The Joker destroys the hospital and threatens people who try to leave Gotham. Dent pursues those he blames for Rachel's death.",
+   "title": "The Hospital Threat",
+   "text": "The Joker confronts Dent in the hospital and encourages him to take revenge as the evacuation continues.",
    "kw": [
     "Joker",
     "Dent",
-    "Gotham",
-    "Hospital",
-    "Revenge"
+    "hospital",
+    "evacuation"
    ]
   },
   {
    "ch": 2119,
    "title": "The Ferries",
-   "text": "Two ferries discover they have been given control over one another's fate. Batman and Fox use a surveillance system to locate the Joker.",
+   "text": "After the Joker destroys the hospital, two ferries discover they have been given control over one another’s fate. Batman and Fox use surveillance to locate the Joker.",
    "kw": [
-    "Ferries",
-    "Batman",
-    "Fox",
     "Joker",
-    "Surveillance"
+    "hospital",
+    "ferries",
+    "Batman",
+    "Fox"
    ]
   },
   {
@@ -698,10 +693,10 @@
   },
   {
    "ch": 3144,
-   "title": "Miranda's Identity",
-   "text": "Miranda reveals her father and her role in Bane's plan. Selina intervenes against Bane, and Batman follows the bomb through the city.",
+   "title": "Talia and the Bomb",
+   "text": "Miranda identifies herself as Talia and explains Bane’s role in her past. Selina intervenes against Bane as the bomb is moved.",
    "kw": [
-    "Miranda",
+    "Talia",
     "Bane",
     "Selina",
     "Batman",
@@ -802,7 +797,11 @@
     ],
     [
      21,
-     "Is with Dent when Bruce meets him."
+     "Bruce meets her with Harvey Dent."
+    ],
+    [
+     32,
+     "She dies when the warehouse explodes before the police reach her."
     ]
    ],
    "main": true,
@@ -821,8 +820,12 @@
      "Receives evidence against Falcone."
     ],
     [
-     29,
-     "Survives the attack and becomes commissioner."
+     30,
+     "He is revealed to have survived when he arrests the Joker."
+    ],
+    [
+     31,
+     "He takes charge as commissioner."
     ],
     [
      54,
@@ -1035,12 +1038,22 @@
      "Survives the explosion that kills Rachel."
     ],
     [
+     33,
+     "He uses the Harvey Two-Face nickname during Gordon’s hospital visit."
+    ],
+    [
      38,
      "Threatens Gordon's family before falling."
     ]
    ],
    "main": true,
-   "dead": 38
+   "dead": 38,
+   "rs": [
+    [
+     33,
+     "Harvey Two-Face"
+    ]
+   ]
   },
   {
    "id": "maroni",
@@ -1158,6 +1171,10 @@
     ],
     [
      56,
+     "Talia says Bane protected her in the prison."
+    ],
+    [
+     56,
      "Selina intervenes before he can finish Batman."
     ]
    ],
@@ -1219,7 +1236,11 @@
     ],
     [
      56,
-     "Reveals her family and her role in the plan."
+     "Identifies herself as the child of Ra’s al Ghul and gives her birth name."
+    ],
+    [
+     56,
+     "Says she intends to finish her father’s work."
     ]
    ],
    "dead": 57,

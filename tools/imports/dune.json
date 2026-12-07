@@ -482,38 +482,38 @@
   ],
   [
    2144,
-   "The Emperor Arrives",
-   "The Emperor and Irulan come to Arrakis as Paul openly challenges his authority. The Fremen prepare their assault.",
+   "The Imperial Camp",
+   "Paul kills the Baron and Gurney kills Rabban during the assault on the imperial forces.",
    [
-    "Emperor",
-    "Irulan",
     "Paul",
-    "Arrakis",
-    "Fremen"
+    "Gurney",
+    "Baron",
+    "Rabban",
+    "imperial camp"
    ]
   ],
   [
    2152,
-   "The Assault",
-   "The Fremen breach the defenses and defeat the forces around the imperial camp. Paul confronts the Baron and demands the Emperor yield.",
+   "A Challenge for the Throne",
+   "Paul demands that the Emperor yield and proposes marrying Irulan. Feyd-Rautha fights as the Emperor’s champion.",
    [
     "Paul",
-    "Baron",
     "Emperor",
-    "Fremen",
-    "Assault"
+    "Irulan",
+    "Feyd-Rautha",
+    "duel"
    ]
   ],
   [
-   2160,
-   "The Duel",
-   "Paul defeats Feyd-Rautha and presses his claim to power through Irulan. When the Great Houses refuse to accept it, he sends the Fremen to confront them and Chani leaves.",
+   2159,
+   "The Duel and the Great Houses",
+   "Paul kills Feyd-Rautha. Irulan offers to marry Paul to spare her father. The Great Houses reject Paul’s claim, he sends the Fremen against them, and Chani leaves.",
    [
     "Paul",
     "Feyd-Rautha",
     "Irulan",
-    "Chani",
-    "Great Houses"
+    "Great Houses",
+    "Chani"
    ]
   ]
  ],
@@ -541,7 +541,7 @@
      "He tells Jessica they are Harkonnens."
     ],
     [
-     2160,
+     2157,
      "Claims the throne and sends the Fremen against the Houses."
     ]
    ],
@@ -564,8 +564,8 @@
      "Becomes a Fremen Reverend Mother."
     ],
     [
-     2128,
-     "Learns what Paul discovered about their family."
+     2120,
+     "She tells Paul that she learned the Baron was her father after drinking the Water of Life."
     ]
    ],
    "main": true,
@@ -606,7 +606,7 @@
      "Teaches Paul desert techniques."
     ],
     [
-     2160,
+     2158,
      "Leaves after Paul makes his claim."
     ]
    ],
@@ -644,7 +644,7 @@
      "Trains Paul on Caladan."
     ],
     [
-     2104,
+     2098,
      "Reveals the location of the Atreides atomics."
     ]
    ],
@@ -709,12 +709,12 @@
      "Faces blame for the continuing attacks on spice production."
     ],
     [
-     2145,
+     2144,
      "Gurney kills him during the assault."
     ]
    ],
    "main": false,
-   "dead": 2145,
+   "dead": 2144,
    "rename": []
   },
   {
@@ -843,10 +843,14 @@
     [
      2112,
      "Leads the offensive against the northern Fremen."
+    ],
+    [
+     2153,
+     "Paul defeats and kills him in the duel for the throne."
     ]
    ],
    "main": false,
-   "dead": 2160,
+   "dead": 2153,
    "rename": []
   },
   {
@@ -857,11 +861,11 @@
    "facts": [
     [
      2002,
-     "Records her account of the fighting on Arrakis."
+     "She records how her father, the Emperor, responded to the fall of House Atreides."
     ],
     [
-     2160,
-     "Becomes part of Paul's demand for the throne."
+     2155,
+     "She offers to marry Paul if he spares her father."
     ]
    ],
    "main": false,
@@ -872,14 +876,14 @@
    "id": "emperor",
    "name": "Shaddam IV",
    "role": "Padishah Emperor",
-   "from": 2008,
+   "from": 2002,
    "facts": [
     [
      2144,
      "Comes to Arrakis to respond to Paul's challenge."
     ],
     [
-     2160,
+     2156,
      "Yields following the duel."
     ]
    ],
@@ -970,6 +974,11 @@
    1147
   ],
   [
+   "emperor",
+   "irulan",
+   2002
+  ],
+  [
    "feyd",
    "baron",
    2072
@@ -980,14 +989,9 @@
    2088
   ],
   [
-   "emperor",
-   "irulan",
-   2144
-  ],
-  [
    "paul",
    "irulan",
-   2160
+   2147
   ],
   [
    "leto",
@@ -1140,14 +1144,14 @@
    1105
   ],
   [
+   "emperor",
+   "irulan",
+   2002
+  ],
+  [
    "baron",
    "jessica",
    2120
-  ],
-  [
-   "emperor",
-   "irulan",
-   2144
   ],
   [
    "leto",
@@ -1166,15 +1170,17 @@
    "https://d2bu9v0mnky9ur.cloudfront.net/academy2024/scripts/dune_part_two.pdf",
    "https://www.subtitlecat.com/subs/698/Dune_%20Part%20Two%20-%202024.eng.html"
   ],
-  "status": "targeted subtitle timing review; full playback review pending",
+  "status": "targeted dialogue timing review; full playback review pending",
   "timing": "Whole elapsed minutes, encoded as film × 1000 + minute. Reviewed dialogue anchors are rounded up and grouped scene summaries may be delayed. Unreviewed positions remain estimates and require reference-cut playback before spoiler-safe production use.",
   "timing_review": [
    "Part One: Paul’s vision conversation around 01:36, Duncan’s reunion around 01:39, his death acknowledged at 01:47:16 and Kynes’s last stand in the 01:51 sequence. The second Kynes clip carries a conflicting start offset of roughly five minutes; the card uses minute 117 conservatively."
   ],
   "targeted_timing_review": [
    "Part Two English track: Paul names the Harkonnen connection at 01:59:28. He addresses the Baron around 02:20:43 and speaks over him around 02:21:07. Gurney speaks during his encounter with Rabban at 02:23:41. The two deaths use conservative minute placements after those dialogue cues.",
-   "The council and assault summaries retain their grouped checkpoints. The final attack order is audible around 02:36:01."
+   "The council and assault summaries retain their grouped checkpoints. The final attack order is audible around 02:36:01.",
+   "Dune: Part Two, theatrical English subtitle track in sources. Irulan identifies the Emperor as her father at 00:01:39. Gurney reveals the family atomics at 01:37:44–52. Paul identifies the Baron as Jessica’s father at 01:59:02; Jessica says at 01:59:15 that she already learned this through her ritual.",
+   "Gurney speaks during his encounter with Rabban at 02:23:37. Paul asks for Irulan’s hand at 02:26:56, and Feyd speaks his last line at 02:32:22. Irulan offers herself as a willing bride at 02:34:04, the Houses’ refusal is reported at 02:35:44, and Paul gives the attack order at 02:36:00. The Emperor’s submission, the visual death frames and Chani’s departure use grouped placements informed by the scene sequence."
   ],
-  "integration": "Supersedes rebuild package 05 for this title."
+  "integration": "Supersedes rebuild package 22 for this title."
  }
 }

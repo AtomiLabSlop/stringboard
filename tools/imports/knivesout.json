@@ -210,7 +210,7 @@
   [
    1114,
    "The Medication Swap",
-   "Blanc explains that Harlan received the correct drugs despite the switched labels. He identifies Ransom as the person who tampered with the medication and anonymously hired him.",
+   "Blanc identifies Ransom as his anonymous client and says he switched the liquids in two vials. Marta realizes that she gave Harlan the correct doses.",
    [
     "Blanc",
     "Harlan",
@@ -222,7 +222,7 @@
   [
    1122,
    "The Final Admission",
-   "Blanc connects Ransom to the attack on Fran. Marta tricks Ransom into admitting what he did, then exposes her own lie when she learns Fran has died.",
+   "Blanc connects Ransom to the attack on Fran. Marta pretends Fran will recover, prompting Ransom to admit the attack, then reveals that Fran died.",
    [
     "Blanc",
     "Fran",
@@ -343,13 +343,12 @@
   [
    2070,
    "The Blackout",
-   "The planned blackout leaves the guests groping through the house. A gunshot hits the woman the group has been calling Andi, and Blanc prepares to explain.",
+   "The lights go out and a gunshot hits the guest the group calls Andi.",
    [
-    "Blackout",
-    "gunshot",
+    "blackout",
     "Andi",
     "Blanc",
-    "Glass Onion"
+    "gunshot"
    ]
   ],
   [
@@ -425,19 +424,18 @@
    ]
   ],
   [
-   2126,
+   2124,
    "Breaking the Collection",
-   "After Miles burns the napkin, the others hesitate to testify. Helen begins breaking his collection.",
+   "After Miles burns the napkin, the others hesitate to testify. Helen starts smashing his collection.",
    [
     "Helen",
     "Miles",
     "napkin",
-    "collection",
-    "guests"
+    "collection"
    ]
   ],
   [
-   2134,
+   2131,
    "After the Fire",
    "Helen adds Klear to the fire, destroying the house and the Mona Lisa. The guests begin to change what they will say about Miles as help approaches.",
    [
@@ -679,7 +677,7 @@
      "An anonymous client paid him to investigate Harlan's death."
     ],
     [
-     1114,
+     1111,
      "He explains why Marta's medication did not kill Harlan."
     ],
     [
@@ -687,8 +685,12 @@
      "Helen asked him to investigate Andi's death before the island trip."
     ],
     [
-     2118,
-     "He identifies Miles as the killer."
+     2114,
+     "He identifies Miles as Andi’s killer."
+    ],
+    [
+     2115,
+     "He explains how Miles used Duke’s allergy to kill him."
     ],
     [
      3045,
@@ -722,7 +724,7 @@
      "His will leaves his estate to Marta."
     ],
     [
-     1114,
+     1111,
      "The toxicology report shows he received his proper medication."
     ]
    ],
@@ -753,11 +755,11 @@
      "She calls for help after finding Fran."
     ],
     [
-     1114,
+     1111,
      "Blanc tells her she administered the correct medication."
     ],
     [
-     1122,
+     1120,
      "She gets Ransom to confess to the attack on Fran."
     ]
    ],
@@ -784,11 +786,15 @@
      "He offers Marta help in return for part of the estate."
     ],
     [
-     1114,
-     "Blanc explains that he switched Harlan's medication labels."
+     1107,
+     "Blanc identifies him as the person who anonymously hired him."
     ],
     [
-     1122,
+     1110,
+     "Blanc says Ransom switched the liquids in the medication vials."
+    ],
+    [
+     1120,
      "He admits his attack on Fran."
     ]
    ],
@@ -910,16 +916,16 @@
      "Marta finds her barely alive and calls an ambulance."
     ],
     [
-     1118,
-     "Marta receives word that Fran has died."
+     1120,
+     "Ransom's admission confirms he attacked her."
     ],
     [
-     1122,
-     "Ransom's admission confirms he attacked her."
+     1121,
+     "Marta receives word that Fran has died."
     ]
    ],
    "main": false,
-   "dead": 1118,
+   "dead": 1121,
    "rename": []
   },
   {
@@ -964,11 +970,15 @@
      "He promotes Klear to his guests."
     ],
     [
-     2117,
-     "Blanc identifies him as Andi and Duke's killer."
+     2114,
+     "Blanc explains how he killed Andi and recovered the envelope."
     ],
     [
-     2134,
+     2115,
+     "Blanc explains that Miles killed Duke using pineapple juice."
+    ],
+    [
+     2131,
      "The other guests turn against him after the fire."
     ]
    ],
@@ -991,7 +1001,7 @@
      "Andi had recovered the napkin after losing her case against Miles."
     ],
     [
-     2117,
+     2114,
      "Blanc explains how Miles killed her and took the envelope."
     ]
    ],
@@ -1002,12 +1012,16 @@
   {
    "id": "helen",
    "name": "Helen Brand",
-   "role": "Andi's twin sister",
-   "from": 2072,
+   "role": "Teacher from Alabama",
+   "from": 2071,
    "facts": [
     [
      2072,
-     "She asks Blanc to investigate Andi's death and agrees to take her place."
+     "She tells Blanc that her twin sister Andi was found dead."
+    ],
+    [
+     2078,
+     "She agrees to go to the island in Andi’s place while Blanc investigates."
     ],
     [
      2110,
@@ -1015,10 +1029,10 @@
     ],
     [
      2118,
-     "She finds the napkin and brings it to the group."
+     "She brings the original napkin to the group, and Miles burns it."
     ],
     [
-     2134,
+     2129,
      "She destroys Miles's collection and the Mona Lisa in the fire."
     ]
    ],
@@ -1041,7 +1055,7 @@
      "He asks whether a drink contains pineapple and says he avoids it."
     ],
     [
-     2062,
+     2061,
      "He collapses and dies after taking a drink."
     ],
     [
@@ -1050,7 +1064,7 @@
     ]
    ],
    "main": false,
-   "dead": 2062,
+   "dead": 2061,
    "rename": []
   },
   {
@@ -1068,7 +1082,7 @@
      "She encounters Helen during the blackout."
     ],
     [
-     2134,
+     2131,
      "She is among the survivors after the fire."
     ]
    ],
@@ -1091,7 +1105,7 @@
      "Miles's fuel project puts pressure on her political commitments."
     ],
     [
-     2134,
+     2131,
      "She is among those who offer to speak against Miles."
     ]
    ],
@@ -1114,7 +1128,7 @@
      "He has concerns about Klear."
     ],
     [
-     2134,
+     2131,
      "He is willing to back the accusations after the fire."
     ]
    ],
@@ -1137,7 +1151,7 @@
      "Her clothing business is a source of pressure from Miles."
     ],
     [
-     2134,
+     2131,
      "She agrees to speak against him."
     ]
    ],
@@ -1505,9 +1519,14 @@
    1099
   ],
   [
+   "blanc",
+   "ransom",
+   1107
+  ],
+  [
    "ransom",
    "fran",
-   1122
+   1120
   ],
   [
    "miles",
@@ -1650,11 +1669,6 @@
    1054
   ],
   [
-   "blanc",
-   "ransom",
-   1122
-  ],
-  [
    "duke",
    "whiskey",
    2047
@@ -1726,7 +1740,7 @@
    "duke",
    "whiskey",
    2008,
-   2062
+   2061
   ]
  ],
  "kids": [
@@ -1779,15 +1793,15 @@
  "notes": {
   "sources": [
    "https://jwlfyc-public-us-east-1.s3.amazonaws.com/1671199094510-go-screenplay_clean_wga48.pdf",
-   "https://behavenet.com/movie/knives-out",
    "https://behavenet.com/movie/glass-onion-a-knives-out-mystery",
    "https://behavenet.com/movie/wake-up-dead-man-a-knives-out-mystery",
    "https://www.netflix.com/tudum/articles/glass-onion-ending-explained",
    "https://www.netflix.com/tudum/articles/wake-up-dead-man-ending-explained",
    "https://www.subzin.com/movie/glass-onion-a-knives-out-mystery-2022",
-   "https://www.subtitlecat.com/subs/428/Glass%20Onion%20UK.html"
+   "https://www.subtitlecat.com/subs/428/Glass%20Onion%20UK.html",
+   "https://www.subtitlecat.com/subs/166/Knives.Out.2019.1080p.BluRay.x264-YOL0W.html"
   ],
-  "status": "targeted subtitle timing review; full playback review pending",
+  "status": "targeted dialogue timing review; full playback review pending",
   "timing": "Positions are completed elapsed minutes encoded as film × 1000 + minute. Scene summaries are grouped at conservative checkpoints after the underlying dialogue when a timed anchor is available. The final checkpoints remain within the release runtimes, including credits. Other minute positions are conservative estimates and require reference-cut playback before spoiler-safe production use.",
   "timing_review": [
    "Knives Out: body discovery around 00:02, study flashback at about 00:53, Fran found around 01:37, toxicology report around 01:41 and Fran’s death reported at about 01:57.",
@@ -1796,8 +1810,11 @@
   ],
   "targeted_timing_review": [
    "Glass Onion English track: Duke mentions avoiding pineapple at 00:16:29. Helen discloses her twin’s death at 01:11:19. Blanc identifies pineapple juice at 01:54:46.",
-   "The minute-117 placement for the combined accusation is provisional. The napkin burning is acknowledged at 01:57:48. The grouped summary covers it at minute 126 alongside Helen’s response."
+   "Knives Out, English YOL0W theatrical Blu-ray: Blanc identifies Ransom as his client at 01:46:42, describes the vial swap at 01:49:40, and confirms the correct doses at 01:50:12. The swap involved the contents of the vials rather than their labels.",
+   "Blanc and Marta identify Fran’s reference to Hugh at 01:57:26. Ransom admits the attack at 01:59:41, while Fran’s death is explicitly confirmed at 02:00:14. The attack and death are distinct checkpoints. The grouped finale retains its existing spacing.",
+   "Glass Onion, English UK feature subtitle track in sources. Blanc confirms Duke’s death at 01:00:30. Helen names herself at 01:10:54 and identifies the dead woman as her twin at 01:11:17–39. Blanc proposes the impersonation at 01:16:51, and their discussion continues after 01:17. The opening disguise stays in place until the flashback.",
+   "Blanc reconstructs Miles’s visit to Andi at 01:52:44–01:53:24; the poisoning is described at 01:54:44–58. Helen shows the napkin at 01:57:04 and its burning is called out at 01:57:45. The Mona Lisa’s destruction is explicit by 02:08:59. The witnesses start changing their stories at 02:09:48 and continue after 02:10."
   ],
-  "integration": "Supersedes rebuild package 09 for this title."
+  "integration": "Supersedes rebuild package 26 for this title."
  }
 }

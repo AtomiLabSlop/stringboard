@@ -267,12 +267,12 @@
   {
    "ch": 2038,
    "title": "The Future McFlys",
-   "text": "Jennifer hides in her future home and sees Marty's family and a call that costs him his job. Old Biff takes the unattended DeLorean.",
+   "text": "Jennifer hides in her future home and sees her family. She watches as future Marty is fired after a call with Needles. Old Biff takes the unattended DeLorean.",
    "kw": [
     "Jennifer",
-    "Marlene",
+    "Marty",
     "Needles",
-    "Future Marty",
+    "DeLorean",
     "Biff"
    ]
   },
@@ -375,25 +375,25 @@
   {
    "ch": 2100,
    "title": "The Lightning Strike",
-   "text": "Marty burns the book and checks that the timeline has changed. After lightning hits the DeLorean, a courier arrives with a letter.",
+   "text": "Marty burns the book and checks that the timeline has changed. Lightning strikes the DeLorean while Doc is still inside.",
    "kw": [
-    "Almanac",
-    "Lightning",
-    "Letter",
+    "Marty",
+    "Doc",
+    "almanac",
     "DeLorean",
-    "Marty"
+    "lightning"
    ]
   },
   {
    "ch": 2105,
-   "title": "Back to the Clock Tower",
-   "text": "Doc’s letter says he survived and is living in 1885. Marty finds the younger Doc after his earlier trip back to 1985.",
+   "title": "The Letter and the Clock Tower",
+   "text": "A courier delivers a letter from Doc, who says he survived and is living in 1885. Marty finds the younger Doc after his earlier trip back to 1985.",
    "kw": [
     "Marty",
     "Doc",
-    "Letter",
-    "Clock Tower",
-    "1885"
+    "Western Union",
+    "1885",
+    "clock tower"
    ]
   },
   {
@@ -530,26 +530,25 @@
   },
   {
    "ch": 3084,
-   "title": "Marty Faces Buford",
-   "text": "Marty survives Buford's shot with a concealed shield and defeats him. The law takes Buford away, freeing Marty and Doc to pursue the train.",
+   "title": "A Duel Looms",
+   "text": "Marty tries to get Doc out of the saloon before the showdown with Buford.",
    "kw": [
     "Marty",
+    "Doc",
     "Buford",
-    "Shield",
-    "Marshal",
-    "Train"
+    "Saloon"
    ]
   },
   {
    "ch": 3091,
-   "title": "Clara Turns Back",
-   "text": "Clara overhears evidence that Doc told her the truth and turns back to find him. Doc and Marty take control of a locomotive.",
+   "title": "The Duel and the Deputy",
+   "text": "Marty survives Buford’s shot with a concealed shield and defeats him. Strickland’s deputy arrests Buford for robbing the Pine City stage.",
    "kw": [
-    "Clara",
-    "Doc",
     "Marty",
-    "Locomotive",
-    "Railroad"
+    "Buford",
+    "Shield",
+    "Deputy",
+    "Pine City stage"
    ]
   },
   {
@@ -578,9 +577,11 @@
   },
   {
    "ch": 3113,
-   "title": "Doc's New Train",
-   "text": "Marty avoids a street race that would have caused a crash. Doc arrives with Clara and their sons aboard a new time machine and the families say goodbye.",
+   "title": "Doc’s New Train",
+   "text": "Marty avoids a street race and Jennifer sees the message on her printout disappear. Doc arrives aboard a new time machine with Clara and their sons Jules and Verne.",
    "kw": [
+    "Marty",
+    "Jennifer",
     "Doc",
     "Clara",
     "Jules",
@@ -607,6 +608,10 @@
      "Returns to 1985 after the lightning strike."
     ],
     [
+     30,
+     "He reads Doc’s letter and learns that Doc is alive in 1885."
+    ],
+    [
      46,
      "Declines the race that would have led to a collision."
     ]
@@ -630,8 +635,12 @@
      "Survives because he read Marty's warning."
     ],
     [
+     30,
+     "His letter tells Marty that he survived the lightning strike and is living in 1885."
+    ],
+    [
      46,
-     "Returns with a locomotive time machine."
+     "Returns with a locomotive time machine and introduces Jules and Verne as his and Clara’s sons."
     ]
    ],
    "main": true
@@ -646,7 +655,7 @@
    "f": [
     [
      20,
-     "Sees her future family and learns about Marty's job."
+     "She sees her future family and learns that her future husband has been fired."
     ],
     [
      46,
@@ -929,8 +938,8 @@
      "Threatens Marty in town."
     ],
     [
-     42,
-     "Is defeated and taken into custody."
+     43,
+     "Strickland’s deputy arrests him after Marty defeats him."
     ]
    ]
   },
@@ -948,7 +957,7 @@
     ],
     [
      46,
-     "Returns with him and their children."
+     "Returns aboard the locomotive with Doc, who introduces their children."
     ]
    ]
   },
@@ -961,8 +970,8 @@
    "y": 498,
    "f": [
     [
-     42,
-     "Takes Buford into custody after the duel."
+     38,
+     "Intervenes when Buford threatens people at the town festival."
     ]
    ]
   },
@@ -976,7 +985,7 @@
    "f": [
     [
      46,
-     "Arrives with his family aboard the locomotive."
+     "Doc introduces him alongside his brother Verne."
     ]
    ]
   },
@@ -990,7 +999,7 @@
    "f": [
     [
      46,
-     "Is introduced with his brother Jules."
+     "Doc introduces him alongside his brother Jules."
     ]
    ]
   }

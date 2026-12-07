@@ -377,38 +377,35 @@
   ],
   [
    2077,
-   "The Arrest",
-   "The convoy chase ends with the Joker in custody. Gordon reveals he survived and is placed in charge of the department.",
+   "The Convoy Chase",
+   "Batman intervenes when the Joker and his men attack the convoy carrying Dent.",
    [
-    "Joker",
-    "Gordon",
     "Batman",
     "Dent",
-    "Police"
+    "Joker",
+    "convoy"
    ]
   ],
   [
    2084,
-   "The Missing Prisoners",
-   "The Joker is in custody after the convoy attack. Gordon takes charge while the police try to account for Dent and Rachel.",
+   "The Arrest",
+   "Gordon reappears alive and arrests the Joker after the chase.",
    [
-    "Dent",
-    "Rachel",
     "Gordon",
     "Joker",
-    "Custody"
+    "arrest"
    ]
   ],
   [
    2091,
    "The Interrogation",
-   "Batman questions the Joker and learns where Dent and Rachel have been taken. Batman and the police race to separate addresses.",
+   "Gordon is commissioner. The Joker tells Batman where Dent and Rachel are being held, and the rescuers race to separate addresses.",
    [
-    "Dent",
-    "Rachel",
-    "Joker",
+    "Gordon",
     "Batman",
-    "Interrogation"
+    "Joker",
+    "Dent",
+    "Rachel"
    ]
   ],
   [
@@ -425,38 +422,36 @@
   ],
   [
    2105,
-   "Dent in the Hospital",
-   "The Joker confronts Dent and encourages him to take revenge. Gotham tries to evacuate a hospital the Joker has threatened.",
+   "Harvey Two-Face",
+   "In the hospital, Dent uses his old nickname in a conversation with Gordon and refuses to hide his injuries.",
    [
-    "Joker",
     "Dent",
-    "Hospital",
-    "Evacuation",
-    "Coin"
+    "Two-Face",
+    "Gordon",
+    "hospital"
    ]
   ],
   [
    2112,
-   "The City Is Held",
-   "The Joker destroys the hospital and threatens people who try to leave Gotham. Dent pursues those he blames for Rachel's death.",
+   "The Hospital Threat",
+   "The Joker confronts Dent in the hospital and encourages him to take revenge as the evacuation continues.",
    [
     "Joker",
     "Dent",
-    "Gotham",
-    "Hospital",
-    "Revenge"
+    "hospital",
+    "evacuation"
    ]
   ],
   [
    2119,
    "The Ferries",
-   "Two ferries discover they have been given control over one another's fate. Batman and Fox use a surveillance system to locate the Joker.",
+   "After the Joker destroys the hospital, two ferries discover they have been given control over one another’s fate. Batman and Fox use surveillance to locate the Joker.",
    [
-    "Ferries",
-    "Batman",
-    "Fox",
     "Joker",
-    "Surveillance"
+    "hospital",
+    "ferries",
+    "Batman",
+    "Fox"
    ]
   ],
   [
@@ -701,10 +696,10 @@
   ],
   [
    3144,
-   "Miranda's Identity",
-   "Miranda reveals her father and her role in Bane's plan. Selina intervenes against Bane, and Batman follows the bomb through the city.",
+   "Talia and the Bomb",
+   "Miranda identifies herself as Talia and explains Bane’s role in her past. Selina intervenes against Bane as the bomb is moved.",
    [
-    "Miranda",
+    "Talia",
     "Bane",
     "Selina",
     "Batman",
@@ -803,11 +798,15 @@
     ],
     [
      2021,
-     "Is with Dent when Bruce meets him."
+     "Bruce meets her with Harvey Dent."
+    ],
+    [
+     2097,
+     "She dies when the warehouse explodes before the police reach her."
     ]
    ],
    "main": true,
-   "dead": 2094,
+   "dead": 2097,
    "rename": []
   },
   {
@@ -821,8 +820,12 @@
      "Receives evidence against Falcone."
     ],
     [
-     2077,
-     "Survives the attack and becomes commissioner."
+     2083,
+     "He is revealed to have survived when he arrests the Joker."
+    ],
+    [
+     2086,
+     "He takes charge as commissioner."
     ],
     [
      3128,
@@ -1012,7 +1015,7 @@
      "Offers to kill Batman for the mob."
     ],
     [
-     2098,
+     2097,
      "Escapes from custody with Lau."
     ],
     [
@@ -1035,8 +1038,12 @@
      "Uses Lau's testimony against the mob."
     ],
     [
-     2094,
+     2097,
      "Survives the explosion that kills Rachel."
+    ],
+    [
+     2102,
+     "He uses the Harvey Two-Face nickname during Gordon’s hospital visit."
     ],
     [
      2140,
@@ -1045,7 +1052,12 @@
    ],
    "main": true,
    "dead": 2140,
-   "rename": []
+   "rename": [
+    [
+     2102,
+     "Harvey Two-Face"
+    ]
+   ]
   },
   {
    "id": "maroni",
@@ -1164,6 +1176,10 @@
      "Cuts the city off and shows it the bomb."
     ],
     [
+     3138,
+     "Talia says Bane protected her in the prison."
+    ],
+    [
      3143,
      "Selina intervenes before he can finish Batman."
     ]
@@ -1225,15 +1241,19 @@
      "Takes responsibility for the energy project."
     ],
     [
+     3138,
+     "Identifies herself as the child of Ra’s al Ghul and gives her birth name."
+    ],
+    [
      3140,
-     "Reveals her family and her role in the plan."
+     "Says she intends to finish her father’s work."
     ]
    ],
    "main": false,
    "dead": 3152,
    "rename": [
     [
-     3140,
+     3138,
      "Talia al Ghul"
     ]
    ]
@@ -1318,7 +1338,7 @@
   [
    "joker",
    "lau",
-   2098
+   2097
   ],
   [
    "selina",
@@ -1333,7 +1353,7 @@
   [
    "miranda",
    "bane",
-   3140
+   3138
   ],
   [
    "bruce",
@@ -1587,7 +1607,7 @@
    "rachel",
    "dent",
    2021,
-   2094
+   2097
   ],
   [
    "gordon",
@@ -1626,29 +1646,37 @@
   [
    "ducard",
    "miranda",
-   3144
+   3138
   ]
  ],
  "notes": {
   "sources": [
    "https://clip.cafe/the-dark-knight-rises-2012/goodbye-s22/",
-   "https://clip.cafe/the-dark-knight-rises-2012/he-trying-kill-millions-of-innocent-people-s1/",
    "https://clip.cafe/the-dark-knight-rises-2012/about-the-whole-no-guns-thing-s1/",
    "https://thediscdb.nuro.dev/movies/batman-begins-2005",
    "https://thediscdb.nuro.dev/movies/the-dark-knight-rises-2012",
    "https://www.subzin.com/movie/batman-begins-2005",
-   "https://www.subzin.com/movie/the-dark-knight-2008",
-   "https://www.subtitlecat.com/subs/36/Batman%20Begins%20%282005%29%20ENG.html"
+   "https://www.subtitlecat.com/subs/36/Batman%20Begins%20%282005%29%20ENG.html",
+   "https://www.subtitlecat.com/subs/344/The.Dark.Knight.Rises.2012.720p.PoOlLa.html",
+   "https://www.subtitlecat.com/subs/330/Batman.O.Cavaleiro.das.Trevas.2008.1080p.BluRay.x264.DUAL-WWW.BLUDV.TV-Tio-Kennedy.Legenda.English.html"
   ],
-  "status": "targeted subtitle timing review; full playback review pending",
+  "status": "targeted dialogue timing review; full playback review pending",
   "timing": "Whole elapsed minutes, encoded as film × 1000 + minute. Reviewed dialogue anchors are rounded up and grouped scene summaries may be delayed. Unreviewed positions remain estimates and require reference-cut playback before spoiler-safe production use.",
   "timing_review": [
    "The Dark Knight: the interrogation runs to roughly 01:30:40 on the cited timing reference. The rescue result and associated cards use later checkpoints pending exact explosion playback.",
    "The Dark Knight Rises: the identity reveal and explanation run through the 02:18–02:19 clips. Selina’s intervention is confirmed by the 02:22:51 clip."
   ],
   "targeted_timing_review": [
-   "Batman Begins English track: the immortality exchange at Wayne Manor is at 01:43:12–01:43:20. Batman’s final line on the train ends at 02:03:47. The death marker is delayed to minute 125 pending frame-level confirmation."
+   "Batman Begins English track: the immortality exchange at Wayne Manor is at 01:43:12–01:43:20. Batman’s final line on the train ends at 02:03:47. The death marker is delayed to minute 125 pending frame-level confirmation.",
+   "The Dark Knight Rises, English 720p PoOlLa theatrical-length track: the paternity statement is at 02:17:14, the name Talia at 02:17:47, and the identification of Bane as her protector at 02:17:57. These fields first display at completed minute 138.",
+   "Talia explicitly says she intends to finish her father’s work at 02:19:42. Selina’s line after intervening starts at 02:22:50. Visual death markers retain their grouped placements. The child in the pit remains unnamed in the earlier summaries.",
+   "The Dark Knight (2008), theatrical feature. The Gordon arrest extract begins at 01:22:49 and the Joker addresses him as commissioner in the extract at 01:25:39. These disclosures use separate gates.",
+   "Rachel’s final exchange is in the extract starting 01:35:52, and Gordon is told the Joker escaped with Lau in the extract beginning 01:36:29. Minute 97 groups the warehouse and escape outcomes. The exact visual explosion frame was not independently timed.",
+   "Dent uses the Harvey Two-Face nickname during Gordon’s hospital visit in the extract starting at 01:41:07. This is the hospital disclosure, before the Joker’s visit and the evacuation outcome. The English Blu-ray track confirms the scene order.",
+   "Film extracts: https://clip.cafe/the-dark-knight-2008/we-got-you-you-son-of-a-bitch/ and https://clip.cafe/the-dark-knight-2008/evening-commissioner/.",
+   "Film extracts: https://clip.cafe/the-dark-knight-2008/harvey-its-okay/ and https://clip.cafe/the-dark-knight-2008/back-at-the-mcu-the-jokers-gone/.",
+   "Film extract: https://clip.cafe/the-dark-knight-2008/two-face-s1/."
   ],
-  "integration": "Supersedes rebuild package 05 for this title."
+  "integration": "Supersedes rebuild package 26 for this title."
  }
 }

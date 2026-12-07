@@ -265,26 +265,25 @@
   ],
   [
    2031,
-   "Humungus's Offer",
-   "Humungus tells the people in the refinery that they can leave if they surrender the fuel. The settlers debate whether they can trust that offer.",
+   "The Siege",
+   "Humungus confronts the people holding the refinery.",
    [
     "Humungus",
     "settlers",
     "refinery",
-    "fuel",
     "siege"
    ]
   ],
   [
    2037,
    "A Truck for the Tanker",
-   "Max proposes retrieving a truck that could pull the settlers' tanker. In return he wants fuel for his own vehicle.",
+   "Humungus offers safe passage for the fuel. Max proposes retrieving a truck that could pull the settlers’ tanker.",
    [
+    "Humungus",
     "Max",
     "Pappagallo",
     "truck",
-    "tanker",
-    "fuel"
+    "tanker"
    ]
   ],
   [
@@ -374,7 +373,7 @@
   [
    2086,
    "The Collision",
-   "Max's truck collides with Humungus's vehicle, killing Humungus and Wez. The tanker overturns, revealing that it carried sand while the settlers escaped with the fuel.",
+   "Max’s truck collides with Humungus’s vehicle, killing Humungus and Wez. The overturned tanker spills sand.",
    [
     "Max",
     "Humungus",
@@ -386,11 +385,11 @@
   [
    2093,
    "After the Chase",
-   "The survivors head toward a new home while Max stays behind. The narrator identifies himself as the child who rode with Max and later led the settlers.",
+   "The narrator explains that the settlers carried the fuel in their vehicles. The Gyro Captain led them, and the narrator identifies himself as the child who rode with Max and later became their leader.",
    [
     "Feral Kid",
+    "Gyro Captain",
     "Max",
-    "survivors",
     "fuel",
     "narrator"
    ]
@@ -458,7 +457,7 @@
   [
    3042,
    "A Refusal",
-   "Max discovers who is behind Blaster's mask and refuses to kill him. Aunty's people kill Blaster, and Max faces punishment for breaking his bargain.",
+   "Max removes Blaster’s helmet and refuses to kill him. Aunty’s people kill Blaster, and Max faces punishment for breaking the bargain.",
    [
     "Max",
     "Blaster",
@@ -554,7 +553,7 @@
   [
    3098,
    "Clearing the Runway",
-   "Max stays on the ground and uses a vehicle to clear the plane's path. Once it gets away, Aunty confronts Max and lets him live.",
+   "Max stays on the ground and uses a vehicle to clear the plane’s path. Aunty’s party reaches him after the plane gets away.",
    [
     "Max",
     "Jedediah",
@@ -566,13 +565,14 @@
   [
    3105,
    "The Lights of the City",
-   "The children reach the ruins of a city and build a home there. Savannah keeps their story alive and says they leave lights burning for others.",
+   "Aunty lets Max live. The children make a home in a ruined city, and Savannah says they keep its lights burning for others still out there.",
    [
+    "Aunty Entity",
+    "Max",
     "Savannah",
     "children",
     "city",
-    "lights",
-    "story"
+    "lights"
    ]
   ],
   [
@@ -720,7 +720,7 @@
    ]
   ],
   [
-   4104,
+   4102,
    "The Return Chase",
    "Joe's forces pursue the rig back toward the canyon. The fugitives try to reach the gap while the vehicles around them close in.",
    [
@@ -732,19 +732,20 @@
    ]
   ],
   [
-   4112,
+   4108,
    "The Canyon Is Closed",
-   "Furiosa kills Joe during the fight. Nux overturns the rig in the canyon to block the pursuers and let the others escape.",
+   "Furiosa kills Joe during the chase. In the canyon, Nux calls to Capable and overturns the rig to block the pursuers, dying in the crash.",
    [
     "Furiosa",
     "Joe",
     "Nux",
+    "Capable",
     "War Rig",
     "canyon"
    ]
   ],
   [
-   4120,
+   4115,
    "The Citadel Opens",
    "The returning group shows the Citadel that Joe is dead. Furiosa and the surviving women are raised into the stronghold as Max disappears into the crowd.",
    [
@@ -950,7 +951,7 @@
   [
    5136,
    "Beyond Vengeance",
-   "Furiosa confronts Dementus about what happened to Mary and Jack. The History Man recounts differing accounts of what happened next.",
+   "Furiosa confronts Dementus about Mary and Jack. The History Man begins to recount how their encounter ended.",
    [
     "Furiosa",
     "Dementus",
@@ -962,7 +963,7 @@
   [
    5144,
    "The Citadel Garden",
-   "The History Man says Furiosa told him she used Dementus to nourish a tree. Furiosa leads Joe’s wives toward the War Rig.",
+   "The History Man recounts competing stories and attributes the account of the tree to Furiosa. She picks its first fruit, and later leads Joe’s wives toward the War Rig.",
    [
     "Furiosa",
     "Dementus",
@@ -1195,6 +1196,10 @@
     [
      2061,
      "He rescues Max from the wreck."
+    ],
+    [
+     2093,
+     "The narrator says he became leader of the settlers after the chase."
     ]
    ],
    "rename": []
@@ -1246,7 +1251,7 @@
    "main": true,
    "facts": [
     [
-     2031,
+     2035,
      "He offers to let the settlers go if they leave the fuel."
     ],
     [
@@ -1319,8 +1324,8 @@
      "Her people kill Blaster after Max refuses to do so."
     ],
     [
-     3098,
-     "She lets Max live after the plane escapes."
+     3099,
+     "She calls off her men and leaves Max alive after the plane escapes."
     ]
    ],
    "rename": []
@@ -1361,6 +1366,10 @@
      "He fights Max in Thunderdome."
     ],
     [
+     3037,
+     "Max removes his helmet during their fight, sees his face, and refuses to kill him."
+    ],
+    [
      3042,
      "Aunty's people kill him after Max refuses."
     ]
@@ -1384,8 +1393,8 @@
      "She leads a group away from the valley."
     ],
     [
-     3105,
-     "She tells the story of how the children reached the city."
+     3102,
+     "She says the children tell their story and keep the city lit for others still out in the waste."
     ]
    ],
    "rename": []
@@ -1430,7 +1439,7 @@
      "The Vuvalini tell her that the Green Place is gone."
     ],
     [
-     4112,
+     4105,
      "She kills Joe during the return chase."
     ],
     [
@@ -1439,7 +1448,7 @@
     ],
     [
      5112,
-     "She escapes from Dementus after being captured with Jack."
+     "She escapes captivity and is subsequently seen without the arm she injured in the chase."
     ]
    ],
    "rename": []
@@ -1449,7 +1458,7 @@
    "name": "Immortan Joe",
    "role": "Citadel ruler",
    "from": 4016,
-   "dead": 4112,
+   "dead": 4105,
    "main": false,
    "facts": [
     [
@@ -1457,7 +1466,7 @@
      "He pursues the rig after discovering the women are gone."
     ],
     [
-     4112,
+     4105,
      "Furiosa kills him."
     ],
     [
@@ -1472,7 +1481,7 @@
    "name": "Nux",
    "role": "War Boy",
    "from": 4024,
-   "dead": 4112,
+   "dead": 4107,
    "main": false,
    "facts": [
     [
@@ -1484,8 +1493,8 @@
      "He starts helping the fugitives after speaking with Capable."
     ],
     [
-     4112,
-     "He overturns the rig to block the canyon."
+     4107,
+     "He addresses Capable, then overturns the rig to block the pass and dies in the crash."
     ]
    ],
    "rename": []
@@ -1590,7 +1599,7 @@
      "He rides with Joe's pursuing forces."
     ],
     [
-     4112,
+     4107,
      "He tries to stop the War Rig during the canyon fight."
     ]
    ],
@@ -1652,14 +1661,14 @@
     ],
     [
      5112,
-     "He kills Jack."
+     "He has Jack dragged after catching him and Furiosa."
     ],
     [
      5136,
      "The History Man gives conflicting accounts of his fate."
     ],
     [
-     5144,
+     5137,
      "The History Man says a tree was grown using Dementus as its living source of nourishment."
     ]
    ],
@@ -1682,8 +1691,12 @@
      "He offers to teach Furiosa to survive on the road."
     ],
     [
+     5108,
+     "Dementus orders him dragged after he and Furiosa are captured."
+    ],
+    [
      5112,
-     "Dementus has him dragged to his death."
+     "The dragging is presented as fatal to him."
     ]
    ],
    "rename": []
@@ -1705,7 +1718,7 @@
      "He tells differing versions of what became of Dementus."
     ],
     [
-     5144,
+     5137,
      "He attributes the account of the tree to Furiosa herself."
     ]
    ],
@@ -1840,7 +1853,7 @@
   [
    "furiosa",
    "joe",
-   4112
+   4105
   ],
   [
    "furiosa",
@@ -2134,7 +2147,7 @@
   ]
  ],
  "notes": {
-  "status": "targeted subtitle timing review; full playback review pending",
+  "status": "targeted dialogue timing review; full playback review pending",
   "coverage": {
    "included_parts": [
     1,
@@ -2145,24 +2158,38 @@
    ],
    "pending_parts": []
   },
-  "integration": "Supersedes rebuild package 20 for this title.",
+  "integration": "Supersedes rebuild package 38 for this title.",
   "numbering": "Release order as specified for this board. Positions are film × 1000 plus completed elapsed minute. Earlier events shown in later films are indexed where the audience sees them.",
   "timing": "Sampled dialogue anchors from the first two films are recorded below. The added films use provisional minute estimates based on scene order and should receive timestamped playback review before spoiler-safe production use.",
   "timing_review": "Mad Max uses the Australian dialogue track as reference. Timed examples include Goose at the restaurant around 00:06 and Max tracking the gang around 01:17. The Road Warrior’s sequence was checked against the archive’s synopsis. Its minute assignments are provisional.",
   "sources": [
    "https://www.nfsa.gov.au/collection/curated/mad-max-2-road-warrior",
    "https://clip.cafe/mad-max-1979/you-come-the-grunt/",
-   "https://clip.cafe/mad-max-1979/it-all-slow-motion",
    "https://www.nfsa.gov.au/stories/articles/mad-max-beyond-thunderdome",
    "https://www.screenaustralia.gov.au/screen-guide/mad-max-fury-road-18718/",
    "https://www.screenaustralia.gov.au/screen-guide/furiosa-a-mad-max-saga-31203/",
    "https://clip.cafe/mad-max-fury-road-2015/stop-turn-the-rig-around-go-back-for-her-no-tell-him-to-turn-the-rig-around-did-you-see-it-she-went/",
-   "https://www.subtitlecat.com/subs/758/Furiosa.A.Mad.Max.Saga.2024.1080p.WEB-DL.DDP5.1.Atmos.H.264-GP-M-Eng.html"
+   "https://www.subtitlecat.com/subs/758/Furiosa.A.Mad.Max.Saga.2024.1080p.WEB-DL.DDP5.1.Atmos.H.264-GP-M-Eng.html",
+   "https://subtitlecat.com/subs/1356/Mad.Max.Fury.Road.2015.eng.html"
   ],
   "continuity": "Furiosa is a prequel to Fury Road. Dementus’s conflicting fates are preserved as a report, without a definitive death assignment.",
   "targeted_timing_review": [
    "Fury Road: the clip in which the passengers react and confirm Angharad went under the wheels starts at 00:59:06. The character fact and death marker use minute 60. The grouped chase summary remains at minute 64.",
-   "Furiosa: the English WEB-DL track distinguishes the narrator’s hearsay from the account he attributes to Furiosa. The tree is included as his account. The conflicting versions leave Dementus’s death position unset. The exact visual times remain provisional."
+   "Furiosa: the English WEB-DL track distinguishes the narrator’s hearsay from the account he attributes to Furiosa. The tree is included as his account. The conflicting versions leave Dementus’s death position unset. The exact visual times remain provisional.",
+   "Fury Road, theatrical version: the film extract immediately before Joe’s death starts at 01:44:24. The English subtitle track places Nux’s last words at 01:46:08 and the shout to Rictus at 01:46:16 in the crash sequence. The visual outcomes use completed minutes 105 and 107 based on the action around these anchors. Joe’s film extract: https://clip.cafe/mad-max-fury-road-2015/remember-me-s15/.",
+   "The cue confirming Joe’s death at the Citadel is a later public announcement. The Citadel checkpoint groups the concluding scenes, with its exact final shot pending frame verification.",
+   "The Road Warrior, theatrical story order checked against the English UHD Blu-ray dialogue. Humungus’s offer comes during the speech indexed from 00:34:18; minute 35 follows the speech excerpt. The visual sand reveal precedes the closing voice-over, which explains where the fuel went and identifies the group’s successive leaders. The two closing checkpoint minutes remain provisional.",
+   "Sources: https://clip.cafe/mad-max-2-1981/humungus-there-has-been-too-much-violence-too-much-pain/ and https://www.subtitlecat.com/subs/1448/Mad.Max.2.1981.UHD.BluRay.2160p.TrueHD.Atmos.7.1.HEVC.REMUX-FraMeSToR.html.",
+   "Beyond Thunderdome, theatrical Blu-ray English alignment. Max’s response to seeing Blaster’s face begins at 00:36:01 in the indexed audio. Minute 37 is the first whole-minute boundary after that dialogue. The death follows the refusal and the argument with Aunty and Master; the visual death minute remains an estimate.",
+   "Sources: https://movie-sounds.org/famous/mad-max-beyond-thunderdome/510193 and https://www.subtitlecat.com/subs/733/Mad.Max%203%20Beyond.Thunderdome.1985.1080p.BluRay.x265-RARBGEnglish.html.",
+   "Furiosa, theatrical English WEB alignment. The History Man begins narrating the aftermath at 02:15:50; alternatives are described around 02:15:58–02:16:18. He attributes the final account to Furiosa at 02:16:21 and describes the tree and its living source at 02:16:35–57. The minute-137 entries reflect that dialogue while the summary includes the later transition. Dementus’s final death is unconfirmed.",
+   "Source: https://subtitlecat.com/subs/1267/Furiosa.A.Mad.Max.Saga.2024.1080p.html.",
+   "Furiosa, theatrical English WEB alignment. Jack speaks after capture at 01:46:46. Dementus orders his men to keep Furiosa watching at 01:47:43–49, and the camp is disrupted around 01:50:45–01:51:09. The order and its outcome have separate card entries. The exact visual moment of Jack’s death and Furiosa’s escape and injury reveal remain unverified; minute 112 is the existing grouped outcome gate.",
+   "Source: https://subtitlecat.com/subs/1267/Furiosa.A.Mad.Max.Saga.2024.1080p.html.",
+   "Beyond Thunderdome, theatrical scene order and indexed English footage. Aunty’s farewell is in the clip beginning at 01:38:02. Savannah’s closing narration begins at 01:41:04 and describes the city lights roughly 35 seconds later. The outcome gates are minutes 99 and 102 on the clip alignment. The cut offset and the exact moment Aunty’s men stand down remain provisional.",
+   "Sources: https://clip.cafe/mad-max-beyond-thunderdome-1985/aint-a-pair-s1/ and https://clip.cafe/mad-max-beyond-thunderdome-1985/time-counts-keeps-counting/.",
+   "Fury Road, theatrical sequence checked against indexed film excerpts. Furiosa confronts Joe around 01:44:27. Nux’s final call is in the clip indexed at 01:46:07, distinct from his use of the same words around 00:29:18. The deaths retain separate grouped minute gates, 105 and 107, pending the exact visual frames.",
+   "Sources: https://clip.cafe/mad-max-fury-road-2015/remember-me-s15/ and https://clip.cafe/mad-max-fury-road-2015/witness-me-s1/."
   ]
  }
 }

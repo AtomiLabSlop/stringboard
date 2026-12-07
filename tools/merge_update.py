@@ -50,7 +50,10 @@ def merge(u, supplement=False):
     for cid, p, n in u.get('rename', []):
         if cid in by: by[cid].setdefault('rename', []).append([P(p, cid + ' rename'), n])
     for k in ('links', 'kids'):
-        d.setdefault(k, []).extend([a, b, P(p, k)] for a, b, p in u.get(k, []))
+        have = {(frozenset if k == 'links' else tuple)(x[:2]) for x in d.setdefault(k, [])}
+        for a, b, p in u.get(k, []):
+            key = (frozenset if k == 'links' else tuple)((a, b))
+            if key not in have: d[k].append([a, b, P(p, k)]); have.add(key)
     for row in u.get('couples', []):
         a, b, f = row[:3]; end = P(row[3], 'break-up') if len(row) > 3 and row[3] is not None else None
         same = [c for c in d.setdefault('couples', []) if {c[0], c[1]} == {a, b} and (len(c) < 4 or c[3] is None)]
