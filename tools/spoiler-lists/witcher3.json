@@ -1,0 +1,227 @@
+{
+ "id": "witcher3",
+ "items": [
+  {
+   "pos": 5,
+   "kind": "reveal",
+   "who": [
+    "emhyr",
+    "ciri",
+    "geralt",
+    "yennefer"
+   ],
+   "event": "Emhyr hires Geralt to find Ciri, his daughter, before the Wild Hunt takes her",
+   "keywords": [
+    "daughter",
+    "Wild Hunt"
+   ],
+   "source": "The Witcher 3: Wild Hunt (CD Projekt Red, base game), Imperial Audience"
+  },
+  {
+   "pos": 10,
+   "kind": "reveal",
+   "who": [
+    "baron",
+    "anna",
+    "tamara",
+    "geralt"
+   ],
+   "event": "The Baron admits his violence toward Anna and Geralt learns what happened to their unborn child",
+   "keywords": [
+    "Baron",
+    "botchling"
+   ],
+   "source": "The Witcher 3: Wild Hunt (CD Projekt Red, base game), Family Matters"
+  },
+  {
+   "pos": 17,
+   "kind": "reveal",
+   "who": [
+    "anna",
+    "baron",
+    "crones"
+   ],
+   "event": "The woman caring for the children in the swamp is revealed as the Baron’s missing wife Anna",
+   "keywords": [
+    "Anna"
+   ],
+   "source": "The Witcher 3: Wild Hunt (CD Projekt Red, base game), Ciri's Story: Fleeing the Bog"
+  },
+  {
+   "pos": 25,
+   "kind": "twist",
+   "who": [
+    "triss",
+    "menge",
+    "geralt",
+    "dandelion"
+   ],
+   "event": "Triss and Geralt infiltrate the witch hunters’ headquarters to learn what happened to Dandelion",
+   "keywords": [
+    "witch hunters"
+   ],
+   "source": "The Witcher 3: Wild Hunt (CD Projekt Red, base game), Count Reuven's Treasure"
+  },
+  {
+   "pos": 41,
+   "kind": "identity",
+   "who": [
+    "avallach",
+    "geralt",
+    "yennefer",
+    "ciri"
+   ],
+   "event": "The ritual lifts Uma’s curse and reveals him as the elven sage Avallac’h",
+   "keywords": [
+    "Uma"
+   ],
+   "source": "The Witcher 3: Wild Hunt (CD Projekt Red, base game), Va Fail, Elaine"
+  },
+  {
+   "pos": 46,
+   "kind": "twist",
+   "who": [
+    "ciri",
+    "geralt"
+   ],
+   "event": "Geralt finds Ciri apparently dead, and she awakens when the magical firefly returns to her",
+   "keywords": [
+    "firefly"
+   ],
+   "source": "The Witcher 3: Wild Hunt (CD Projekt Red, base game), The Isle of Mists"
+  },
+  {
+   "pos": 47,
+   "kind": "death",
+   "who": [
+    "vesemir",
+    "ciri",
+    "imlerith"
+   ],
+   "event": "Eredin’s forces kill Vesemir and Ciri’s grief unleashes a blast that drives off the Hunt",
+   "keywords": [],
+   "source": "The Witcher 3: Wild Hunt (CD Projekt Red, base game), The Battle of Kaer Morhen"
+  },
+  {
+   "pos": 49,
+   "kind": "death",
+   "who": [
+    "imlerith",
+    "geralt",
+    "ciri"
+   ],
+   "event": "Geralt kills Imlerith after Ciri confronts the Crones",
+   "keywords": [],
+   "source": "The Witcher 3: Wild Hunt (CD Projekt Red, base game), Bald Mountain"
+  },
+  {
+   "pos": 62,
+   "kind": "death",
+   "who": [
+    "eredin",
+    "geralt",
+    "avallach"
+   ],
+   "event": "Geralt kills Eredin, who claims Avallac’h has been using them both",
+   "keywords": [],
+   "source": "The Witcher 3: Wild Hunt (CD Projekt Red, base game), On Thin Ice"
+  },
+  {
+   "pos": 63,
+   "kind": "reveal",
+   "who": [
+    "ciri",
+    "geralt",
+    "avallach"
+   ],
+   "event": "Ciri chooses to face the White Frost herself and enters the tower",
+   "keywords": [
+    "White Frost"
+   ],
+   "source": "The Witcher 3: Wild Hunt (CD Projekt Red, base game), Tedd Deireadh, The Final Age"
+  },
+  {
+   "pos": 64,
+   "kind": "twist",
+   "who": [
+    "ciri",
+    "geralt",
+    "emhyr"
+   ],
+   "event": "Ciri’s final fate varies with earlier choices, including paths where she becomes a witcher or empress",
+   "keywords": [
+    "witcher",
+    "empress"
+   ],
+   "source": "The Witcher 3: Wild Hunt (CD Projekt Red, base game), Something Ends, Something Begins"
+  }
+ ],
+ "deaths": [
+  {
+   "pos": 7,
+   "who": [
+    "hendrik"
+   ]
+  },
+  {
+   "pos": 14,
+   "who": [
+    "nithral"
+   ]
+  },
+  {
+   "pos": 25,
+   "who": [
+    "menge"
+   ]
+  },
+  {
+   "pos": 33,
+   "who": [
+    "skjall"
+   ]
+  },
+  {
+   "pos": 47,
+   "who": [
+    "vesemir"
+   ]
+  },
+  {
+   "pos": 49,
+   "who": [
+    "imlerith"
+   ]
+  },
+  {
+   "pos": 49,
+   "who": [
+    "brewess"
+   ]
+  },
+  {
+   "pos": 49,
+   "who": [
+    "whispess"
+   ]
+  },
+  {
+   "pos": 62,
+   "who": [
+    "caranthir"
+   ]
+  },
+  {
+   "pos": 62,
+   "who": [
+    "eredin"
+   ]
+  },
+  {
+   "pos": 62,
+   "who": [
+    "crach"
+   ]
+  }
+ ]
+}

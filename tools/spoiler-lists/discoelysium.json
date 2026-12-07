@@ -1,0 +1,154 @@
+{
+ "id": "discoelysium",
+ "items": [
+  {
+   "pos": 6,
+   "kind": "reveal",
+   "who": [
+    "detective",
+    "kim"
+   ],
+   "event": "The ledger records the detective’s past investigations and the drinking that led to his memory loss",
+   "keywords": [
+    "ledger"
+   ],
+   "source": "Disco Elysium (ZA/UM), Read your ledger and name the case"
+  },
+  {
+   "pos": 10,
+   "kind": "reveal",
+   "who": [
+    "detective",
+    "kim",
+    "hanged-man"
+   ],
+   "event": "The detectives can recover a bullet from the hanged man and establish that he was shot",
+   "keywords": [
+    "bullet"
+   ],
+   "source": "Disco Elysium (ZA/UM), Find the bullet before you get fooled"
+  },
+  {
+   "pos": 14,
+   "kind": "reveal",
+   "who": [
+    "joyce",
+    "hanged-man",
+    "scab-leader"
+   ],
+   "event": "Joyce says the dead man was a mercenary and his surviving comrades intend to retaliate",
+   "keywords": [
+    "mercenary"
+   ],
+   "source": "Disco Elysium (ZA/UM), Joyce's info on the lynching"
+  },
+  {
+   "pos": 24,
+   "kind": "reveal",
+   "who": [
+    "titus",
+    "klaasje",
+    "hanged-man"
+   ],
+   "event": "Titus admits that the Hardie Boys staged the hanging to protect Klaasje after the shooting",
+   "keywords": [
+    "staged hanging"
+   ],
+   "source": "Disco Elysium (ZA/UM), Get the whole story from Titus"
+  },
+  {
+   "pos": 25,
+   "kind": "reveal",
+   "who": [
+    "klaasje",
+    "hanged-man",
+    "ruby"
+   ],
+   "event": "Klaasje says the man was shot while they were together and links Ruby to the cover-up",
+   "keywords": [
+    "shooting"
+   ],
+   "source": "Disco Elysium (ZA/UM), Question Klaasje about the dead man"
+  },
+  {
+   "pos": 36,
+   "kind": "twist",
+   "who": [
+    "ruby",
+    "detective",
+    "kim"
+   ],
+   "event": "Ruby traps the detectives with a radio device, denies killing the mercenary and can die if she is cornered",
+   "keywords": [
+    "radio"
+   ],
+   "source": "Disco Elysium (ZA/UM), Look for Ruby on the coast"
+  },
+  {
+   "pos": 37,
+   "kind": "twist",
+   "who": [
+    "detective",
+    "kim",
+    "ruud",
+    "de-paule",
+    "titus"
+   ],
+   "event": "The mercenaries confront the Hardie Boys in an armed tribunal with casualties that depend on the player’s choices",
+   "keywords": [
+    "tribunal"
+   ],
+   "source": "Disco Elysium (ZA/UM), Return to the Whirling-in-Rags"
+  },
+  {
+   "pos": 44,
+   "kind": "reveal",
+   "who": [
+    "deserter",
+    "hanged-man",
+    "detective"
+   ],
+   "event": "The Deserter admits firing the shot from the island",
+   "keywords": [
+    "confession"
+   ],
+   "source": "Disco Elysium (ZA/UM), Extract a confession from the Deserter"
+  },
+  {
+   "pos": 45,
+   "kind": "reveal",
+   "who": [
+    "deserter",
+    "klaasje",
+    "hanged-man"
+   ],
+   "event": "The Deserter’s account connects his obsession with Klaasje to the murder",
+   "keywords": [
+    "motive"
+   ],
+   "source": "Disco Elysium (ZA/UM), Extract a motive"
+  },
+  {
+   "pos": 46,
+   "kind": "reveal",
+   "who": [
+    "phasmid",
+    "detective",
+    "kim"
+   ],
+   "event": "The Insulindian Phasmid emerges near the Deserter and can speak to the detective",
+   "keywords": [
+    "Phasmid"
+   ],
+   "source": "Disco Elysium (ZA/UM), Inspect the phasmid"
+  }
+ ],
+ "deaths": [
+  {
+   "pos": 3,
+   "who": [
+    "hanged-man"
+   ]
+  }
+ ]
+}

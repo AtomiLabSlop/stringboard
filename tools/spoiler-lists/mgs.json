@@ -1,0 +1,833 @@
+{
+ "id": "mgs",
+ "items": [
+  {
+   "pos": 1002,
+   "kind": "death",
+   "who": [
+    "solid",
+    "meryl",
+    "naomi"
+   ],
+   "event": "The DARPA chief dies suddenly while telling Snake about the nuclear launch system",
+   "keywords": [],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Holding Cells"
+  },
+  {
+   "pos": 1003,
+   "kind": "reveal",
+   "who": [
+    "solid",
+    "ocelot"
+   ],
+   "event": "The Cyborg Ninja interrupts the duel and cuts off Ocelot’s hand",
+   "keywords": [
+    "Ninja"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Armory"
+  },
+  {
+   "pos": 1005,
+   "kind": "reveal",
+   "who": [
+    "otacon",
+    "solid"
+   ],
+   "event": "Otacon realizes the machine he helped design is a nuclear weapons platform",
+   "keywords": [
+    "nuclear"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Laboratory"
+  },
+  {
+   "pos": 1007,
+   "kind": "twist",
+   "who": [
+    "meryl",
+    "solid"
+   ],
+   "event": "A sniper wounds Meryl and makes approaching her a trap for Snake",
+   "keywords": [
+    "sniper"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Underground Passage"
+  },
+  {
+   "pos": 1011,
+   "kind": "reveal",
+   "who": [
+    "solid",
+    "otacon",
+    "liquid"
+   ],
+   "event": "Snake learns the supposed DARPA chief was a decoy and that his use of the keys armed REX",
+   "keywords": [
+    "decoy"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), REX Hangar"
+  },
+  {
+   "pos": 1012,
+   "kind": "identity",
+   "who": [
+    "solid",
+    "liquid",
+    "ocelot"
+   ],
+   "event": "Liquid tells Snake they were cloned from Big Boss and the activation keys were used to arm REX",
+   "keywords": [
+    "clones",
+    "REX"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Metal Gear REX"
+  },
+  {
+   "pos": 1013,
+   "kind": "death",
+   "who": [
+    "liquid",
+    "solid",
+    "naomi"
+   ],
+   "event": "Liquid survives the crash but dies of FOXDIE",
+   "keywords": [],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Escape from Shadow Moses"
+  },
+  {
+   "pos": 1013,
+   "kind": "reveal",
+   "who": [
+    "naomi",
+    "solid",
+    "liquid"
+   ],
+   "event": "Naomi explains that Snake’s future with FOXDIE cannot be predicted",
+   "keywords": [
+    "FOXDIE"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Escape from Shadow Moses"
+  },
+  {
+   "pos": 2001,
+   "kind": "twist",
+   "who": [
+    "ocelot",
+    "solid",
+    "liquid"
+   ],
+   "event": "Liquid’s personality appears to take over Ocelot as he steals Metal Gear RAY",
+   "keywords": [
+    "RAY"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Tanker Chapter"
+  },
+  {
+   "pos": 2002,
+   "kind": "identity",
+   "who": [
+    "raiden",
+    "solid"
+   ],
+   "event": "The Plant mission puts Raiden in the operative role initially associated with Snake",
+   "keywords": [
+    "Raiden"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Plant Chapter — Insertion"
+  },
+  {
+   "pos": 2004,
+   "kind": "identity",
+   "who": [
+    "raiden",
+    "solidus"
+   ],
+   "event": "The leader of Dead Cell is revealed as the third Snake, Solidus",
+   "keywords": [
+    "Solidus"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Plant Chapter — Hostages"
+  },
+  {
+   "pos": 2006,
+   "kind": "reveal",
+   "who": [
+    "raiden",
+    "patriots",
+    "solidus"
+   ],
+   "event": "The president tells Raiden that the Patriots control the government before Ocelot shoots him",
+   "keywords": [
+    "Patriots"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Plant Chapter — The President"
+  },
+  {
+   "pos": 2008,
+   "kind": "twist",
+   "who": [
+    "raiden",
+    "solid",
+    "ocelot"
+   ],
+   "event": "Snake and Otacon’s apparent betrayal allows Raiden to be taken aboard Arsenal Gear",
+   "keywords": [
+    "Arsenal Gear"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Plant Chapter — Arsenal Gear"
+  },
+  {
+   "pos": 2009,
+   "kind": "reveal",
+   "who": [
+    "raiden",
+    "campbell",
+    "patriots"
+   ],
+   "event": "Raiden learns the Colonel giving orders is an AI and the operation is a behavioral experiment",
+   "keywords": [
+    "AI",
+    "S3"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Plant Chapter — The S3 Plan"
+  },
+  {
+   "pos": 2009,
+   "kind": "reveal",
+   "who": [
+    "raiden",
+    "rose",
+    "patriots"
+   ],
+   "event": "The AI uses Rose and Raiden’s family as leverage to force him to continue",
+   "keywords": [
+    "Rose"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Plant Chapter — The S3 Plan"
+  },
+  {
+   "pos": 2010,
+   "kind": "death",
+   "who": [
+    "solidus",
+    "raiden"
+   ],
+   "event": "Raiden kills Solidus in a duel atop Federal Hall",
+   "keywords": [],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Plant Chapter — Federal Hall"
+  },
+  {
+   "pos": 3001,
+   "kind": "betrayal",
+   "who": [
+    "boss",
+    "big-boss",
+    "volgin"
+   ],
+   "event": "The Boss defects and Volgin fires an American nuclear weapon at a Soviet facility",
+   "keywords": [
+    "defection"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Virtuous Mission"
+  },
+  {
+   "pos": 3005,
+   "kind": "reveal",
+   "who": [
+    "big-boss",
+    "volgin"
+   ],
+   "event": "Granin explains the walking tank concept that Volgin rejected in favor of the Shagohod",
+   "keywords": [
+    "walking tank"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Operation Snake Eater — Graniny Gorki"
+  },
+  {
+   "pos": 3009,
+   "kind": "twist",
+   "who": [
+    "volgin",
+    "big-boss",
+    "ocelot"
+   ],
+   "event": "Volgin captures Snake and Ocelot’s gunshot costs Snake his right eye",
+   "keywords": [
+    "right eye"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Operation Snake Eater — Groznyj Grad"
+  },
+  {
+   "pos": 3010,
+   "kind": "reveal",
+   "who": [
+    "big-boss",
+    "boss"
+   ],
+   "event": "During his near-death encounter at the river, Snake sees the dead men from his mission",
+   "keywords": [
+    "river"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Operation Snake Eater — Escape and the River"
+  },
+  {
+   "pos": 3011,
+   "kind": "twist",
+   "who": [
+    "volgin",
+    "big-boss",
+    "eva"
+   ],
+   "event": "Snake and EVA defeat the Shagohod after Volgin uses it to pursue them",
+   "keywords": [
+    "Shagohod"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Operation Snake Eater — Shagohod"
+  },
+  {
+   "pos": 3012,
+   "kind": "death",
+   "who": [
+    "boss",
+    "big-boss"
+   ],
+   "event": "Snake defeats the Boss and shoots her on the field of flowers",
+   "keywords": [],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Operation Snake Eater — The Boss"
+  },
+  {
+   "pos": 3013,
+   "kind": "reveal",
+   "who": [
+    "boss",
+    "eva",
+    "big-boss"
+   ],
+   "event": "EVA’s recording reveals that the Boss was working for the United States and was ordered to die as a traitor",
+   "keywords": [
+    "mission"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Operation Snake Eater — Debriefing"
+  },
+  {
+   "pos": 3013,
+   "kind": "identity",
+   "who": [
+    "big-boss",
+    "boss"
+   ],
+   "event": "Snake receives the title Big Boss for completing the mission against his mentor",
+   "keywords": [
+    "Big Boss"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Operation Snake Eater — Debriefing"
+  },
+  {
+   "pos": 4001,
+   "kind": "reveal",
+   "who": [
+    "solid",
+    "naomi"
+   ],
+   "event": "Naomi secretly contacts Snake from Liquid’s custody and asks to be rescued",
+   "keywords": [
+    "message"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Act 1: Liquid Sun"
+  },
+  {
+   "pos": 4002,
+   "kind": "reveal",
+   "who": [
+    "naomi",
+    "solid"
+   ],
+   "event": "Naomi tells Snake his accelerated aging was engineered and that his original FOXDIE may mutate",
+   "keywords": [
+    "aging"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Act 2: Solid Sun"
+  },
+  {
+   "pos": 4003,
+   "kind": "reveal",
+   "who": [
+    "eva",
+    "solid",
+    "patriots",
+    "zero",
+    "big-boss"
+   ],
+   "event": "Big Mama explains the Patriots’ origins and their founders’ split",
+   "keywords": [
+    "Patriots"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Act 3: Third Sun"
+  },
+  {
+   "pos": 4004,
+   "kind": "twist",
+   "who": [
+    "solid",
+    "otacon",
+    "ocelot"
+   ],
+   "event": "The Shadow Moses mission ends in a duel between REX and RAY",
+   "keywords": [
+    "REX",
+    "RAY"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Act 4: Twin Suns"
+  },
+  {
+   "pos": 4004,
+   "kind": "death",
+   "who": [
+    "naomi",
+    "otacon",
+    "solid"
+   ],
+   "event": "Naomi shuts down the nanomachines keeping her cancer in check and dies",
+   "keywords": [],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Act 4: Twin Suns"
+  },
+  {
+   "pos": 4005,
+   "kind": "death",
+   "who": [
+    "ocelot",
+    "solid"
+   ],
+   "event": "Snake defeats Ocelot in their final fight and Ocelot dies",
+   "keywords": [],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Act 5: Old Sun"
+  },
+  {
+   "pos": 4005,
+   "kind": "twist",
+   "who": [
+    "solid",
+    "otacon",
+    "patriots"
+   ],
+   "event": "Snake reaches the server room and the virus brought by the team takes down the Patriots’ system",
+   "keywords": [
+    "virus"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Act 5: Old Sun"
+  },
+  {
+   "pos": 4006,
+   "kind": "reveal",
+   "who": [
+    "big-boss",
+    "solid",
+    "ocelot"
+   ],
+   "event": "Big Boss appears alive and explains how Ocelot assumed Liquid’s identity",
+   "keywords": [
+    "graveyard"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Epilogue: Naked Sin / Debriefing"
+  },
+  {
+   "pos": 4006,
+   "kind": "death",
+   "who": [
+    "zero",
+    "big-boss",
+    "solid"
+   ],
+   "event": "Big Boss ends Zero’s life support and dies after exposure to the new FOXDIE",
+   "keywords": [],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Epilogue: Naked Sin / Debriefing"
+  },
+  {
+   "pos": 5001,
+   "kind": "twist",
+   "who": [
+    "big-boss",
+    "kaz",
+    "paz"
+   ],
+   "event": "Paz’s account of armed foreigners in Costa Rica draws Snake into a mission there",
+   "keywords": [
+    "Costa Rica"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Main Op 01: Investigate the Supply Facility"
+  },
+  {
+   "pos": 5005,
+   "kind": "twist",
+   "who": [
+    "big-boss",
+    "chico"
+   ],
+   "event": "Snake rescues Chico from captivity and brings him into the group",
+   "keywords": [
+    "rescue"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Main Op 05: Rescue Chico"
+  },
+  {
+   "pos": 5013,
+   "kind": "reveal",
+   "who": [
+    "big-boss",
+    "boss"
+   ],
+   "event": "The voice of the Boss in the research facility comes from an AI modeled on her",
+   "keywords": [
+    "AI"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Main Op 13: Head for the Lab"
+  },
+  {
+   "pos": 5020,
+   "kind": "twist",
+   "who": [
+    "big-boss"
+   ],
+   "event": "Snake escapes after being captured and tortured at the underground base",
+   "keywords": [
+    "torture"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Main Op 20: Torture Chamber Escape"
+  },
+  {
+   "pos": 5024,
+   "kind": "twist",
+   "who": [
+    "big-boss"
+   ],
+   "event": "Snake reaches the control tower to stop a false nuclear launch from provoking retaliation",
+   "keywords": [
+    "launch"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Main Op 24: Head to the Control Tower"
+  },
+  {
+   "pos": 5025,
+   "kind": "twist",
+   "who": [
+    "big-boss",
+    "boss"
+   ],
+   "event": "Peace Walker continues broadcasting a false attack after Snake disables its weapons",
+   "keywords": [
+    "false attack"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Main Op 25: Peace Walker Battle 2"
+  },
+  {
+   "pos": 5026,
+   "kind": "twist",
+   "who": [
+    "boss",
+    "big-boss"
+   ],
+   "event": "The AI modeled on the Boss walks Peace Walker into the lake to stop a nuclear response",
+   "keywords": [
+    "Peace Walker"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Main Op 26: Peace Walker Battle 3"
+  },
+  {
+   "pos": 5033,
+   "kind": "betrayal",
+   "who": [
+    "paz",
+    "big-boss",
+    "zero"
+   ],
+   "event": "Paz reveals she was working for Cipher and commandeers ZEKE",
+   "keywords": [
+    "Cipher",
+    "ZEKE"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Main Op 33: ZEKE Battle"
+  },
+  {
+   "pos": 6001,
+   "kind": "twist",
+   "who": [
+    "paz",
+    "chico",
+    "big-boss",
+    "skull-face"
+   ],
+   "event": "Paz reveals a second bomb and jumps from the helicopter before it explodes",
+   "keywords": [
+    "second bomb"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Ground Zeroes"
+  },
+  {
+   "pos": 6001,
+   "kind": "twist",
+   "who": [
+    "big-boss",
+    "chico"
+   ],
+   "event": "Snake finds Chico alive at Camp Omega and extracts him",
+   "keywords": [
+    "Camp Omega"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Ground Zeroes"
+  },
+  {
+   "pos": 6001,
+   "kind": "reveal",
+   "who": [
+    "big-boss",
+    "paz"
+   ],
+   "event": "Snake finds Paz alive and held separately inside the base",
+   "keywords": [
+    "Paz"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Ground Zeroes"
+  },
+  {
+   "pos": 6001,
+   "kind": "reveal",
+   "who": [
+    "big-boss",
+    "paz"
+   ],
+   "event": "The helicopter crew discovers that a bomb has been implanted in Paz and removes it",
+   "keywords": [
+    "first bomb"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Ground Zeroes"
+  },
+  {
+   "pos": 6001,
+   "kind": "betrayal",
+   "who": [
+    "big-boss",
+    "kaz",
+    "skull-face"
+   ],
+   "event": "Snake returns to find Mother Base under assault during the supposed inspection",
+   "keywords": [
+    "Mother Base"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Ground Zeroes"
+  },
+  {
+   "pos": 6001,
+   "kind": "twist",
+   "who": [
+    "big-boss",
+    "kaz"
+   ],
+   "event": "Snake pulls Kaz out of the attack while the platform collapses around them",
+   "keywords": [
+    "platform"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Ground Zeroes"
+  },
+  {
+   "pos": 6001,
+   "kind": "twist",
+   "who": [
+    "big-boss",
+    "kaz",
+    "paz"
+   ],
+   "event": "The blast sends the evacuation helicopter crashing into another aircraft",
+   "keywords": [
+    "helicopter"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Ground Zeroes"
+  },
+  {
+   "pos": 6001,
+   "kind": "reveal",
+   "who": [
+    "skull-face",
+    "chico",
+    "paz"
+   ],
+   "event": "The Camp Omega recordings reveal that Skull Face interrogated the two captives",
+   "keywords": [
+    "recordings"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Ground Zeroes"
+  },
+  {
+   "pos": 7001,
+   "kind": "twist",
+   "who": [
+    "kaz",
+    "venom"
+   ],
+   "event": "Venom rescues Kaz but finds he has lost both an arm and a leg",
+   "keywords": [
+    "Kaz"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Episode 1: Phantom Limbs"
+  },
+  {
+   "pos": 7011,
+   "kind": "twist",
+   "who": [
+    "quiet",
+    "venom",
+    "kaz"
+   ],
+   "event": "Venom can spare Quiet after their duel and bring her to Mother Base",
+   "keywords": [
+    "Quiet"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Episode 11: Cloaked in Silence"
+  },
+  {
+   "pos": 7028,
+   "kind": "reveal",
+   "who": [
+    "venom",
+    "skull-face"
+   ],
+   "event": "Code Talker identifies the vocal cord parasites as the cause of the outbreak on Mother Base",
+   "keywords": [
+    "outbreak"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Episode 28: Code Talker"
+  },
+  {
+   "pos": 7030,
+   "kind": "reveal",
+   "who": [
+    "skull-face",
+    "venom"
+   ],
+   "event": "Skull Face explains his plan to use the vocal cord parasites against the English language",
+   "keywords": [
+    "parasites"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Episode 30: Skull Face"
+  },
+  {
+   "pos": 7031,
+   "kind": "death",
+   "who": [
+    "skull-face",
+    "kaz",
+    "venom"
+   ],
+   "event": "Skull Face is mortally wounded under debris after the Sahelanthropus battle",
+   "keywords": [],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Episode 31: Sahelanthropus"
+  },
+  {
+   "pos": 7043,
+   "kind": "twist",
+   "who": [
+    "venom",
+    "kaz"
+   ],
+   "event": "Venom kills infected Diamond Dogs to contain the outbreak on the quarantine platform",
+   "keywords": [
+    "quarantine"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Episode 43: Shining Lights, Even in Death"
+  },
+  {
+   "pos": 7045,
+   "kind": "reveal",
+   "who": [
+    "quiet",
+    "venom"
+   ],
+   "event": "Quiet speaks English to save Venom and disappears to avoid spreading her parasites",
+   "keywords": [
+    "English"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Episode 45: A Quiet Exit"
+  },
+  {
+   "pos": 7046,
+   "kind": "identity",
+   "who": [
+    "venom",
+    "big-boss",
+    "ocelot"
+   ],
+   "event": "The hospital events are replayed and reveal Venom was the medic remade as Big Boss’s double",
+   "keywords": [
+    "medic",
+    "double"
+   ],
+   "source": "Metal Gear Solid (Konami, games and mission positions as supplied), Episode 46: Truth: The Man Who Sold the World"
+  }
+ ],
+ "deaths": [
+  {
+   "pos": 1013,
+   "who": [
+    "liquid"
+   ]
+  },
+  {
+   "pos": 2010,
+   "who": [
+    "solidus"
+   ]
+  },
+  {
+   "pos": 3011,
+   "who": [
+    "volgin"
+   ]
+  },
+  {
+   "pos": 3012,
+   "who": [
+    "boss"
+   ]
+  },
+  {
+   "pos": 4003,
+   "who": [
+    "eva"
+   ]
+  },
+  {
+   "pos": 4004,
+   "who": [
+    "naomi"
+   ]
+  },
+  {
+   "pos": 4005,
+   "who": [
+    "ocelot"
+   ]
+  },
+  {
+   "pos": 4006,
+   "who": [
+    "big-boss"
+   ]
+  },
+  {
+   "pos": 4006,
+   "who": [
+    "zero"
+   ]
+  },
+  {
+   "pos": 6001,
+   "who": [
+    "paz"
+   ]
+  },
+  {
+   "pos": 7031,
+   "who": [
+    "skull-face"
+   ]
+  }
+ ]
+}

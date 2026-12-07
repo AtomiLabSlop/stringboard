@@ -1,0 +1,186 @@
+{
+ "id": "cyberpunk2077",
+ "items": [
+  {
+   "pos": 10,
+   "kind": "death",
+   "who": [
+    "saburo",
+    "yorinobu",
+    "v",
+    "jackie"
+   ],
+   "event": "Yorinobu strangles Saburo while V and Jackie watch from hiding",
+   "keywords": [],
+   "source": "Cyberpunk 2077 (CD Projekt Red, base game), The Heist"
+  },
+  {
+   "pos": 10,
+   "kind": "death",
+   "who": [
+    "jackie",
+    "v",
+    "t-bug"
+   ],
+   "event": "T-Bug is killed during the heist and Jackie dies after giving V the Relic",
+   "keywords": [],
+   "source": "Cyberpunk 2077 (CD Projekt Red, base game), The Heist"
+  },
+  {
+   "pos": 10,
+   "kind": "betrayal",
+   "who": [
+    "dexter",
+    "v"
+   ],
+   "event": "Dexter shoots V instead of paying for the heist",
+   "keywords": [
+    "Dexter"
+   ],
+   "source": "Cyberpunk 2077 (CD Projekt Red, base game), The Heist"
+  },
+  {
+   "pos": 12,
+   "kind": "reveal",
+   "who": [
+    "v",
+    "viktor",
+    "johnny",
+    "rogue"
+   ],
+   "event": "Viktor explains that the Relic revived V and is overwriting V with Johnny’s engram",
+   "keywords": [
+    "Relic"
+   ],
+   "source": "Cyberpunk 2077 (CD Projekt Red, base game), Playing for Time"
+  },
+  {
+   "pos": 19,
+   "kind": "death",
+   "who": [
+    "alt",
+    "johnny"
+   ],
+   "event": "Johnny disconnects Alt’s body while she is still inside the Arasaka system",
+   "keywords": [],
+   "source": "Cyberpunk 2077 (CD Projekt Red, base game), Never Fade Away"
+  },
+  {
+   "pos": 20,
+   "kind": "identity",
+   "who": [
+    "alt",
+    "johnny",
+    "v"
+   ],
+   "event": "Beyond the Blackwall, V encounters the digital entity that has grown from Alt’s engram",
+   "keywords": [
+    "Blackwall"
+   ],
+   "source": "Cyberpunk 2077 (CD Projekt Red, base game), Transmission"
+  },
+  {
+   "pos": 23,
+   "kind": "death",
+   "who": [
+    "scorpion",
+    "mitch",
+    "panam"
+   ],
+   "event": "Scorpion is killed after the Aldecaldos respond to the AV crash",
+   "keywords": [],
+   "source": "Cyberpunk 2077 (CD Projekt Red, base game), Life During Wartime"
+  },
+  {
+   "pos": 27,
+   "kind": "reveal",
+   "who": [
+    "hanako",
+    "yorinobu",
+    "v"
+   ],
+   "event": "Hanako meets V through a proxy and agrees to hear the truth about Saburo’s death",
+   "keywords": [
+    "proxy"
+   ],
+   "source": "Cyberpunk 2077 (CD Projekt Red, base game), Search and Destroy"
+  },
+  {
+   "pos": 29,
+   "kind": "twist",
+   "who": [
+    "v",
+    "johnny",
+    "hanako",
+    "rogue",
+    "panam"
+   ],
+   "event": "V chooses how to reach Mikoshi, with different allies and outcomes depending on the route",
+   "keywords": [
+    "Mikoshi"
+   ],
+   "source": "Cyberpunk 2077 (CD Projekt Red, base game), Nocturne Op55N1"
+  },
+  {
+   "pos": 31,
+   "kind": "reveal",
+   "who": [
+    "saburo",
+    "hanako",
+    "yorinobu"
+   ],
+   "event": "On Hanako’s route, Saburo’s digital copy returns during the fight for control of Arasaka",
+   "keywords": [
+    "Saburo engram"
+   ],
+   "source": "Cyberpunk 2077 (CD Projekt Red, base game), Totalimmortal"
+  },
+  {
+   "pos": 39,
+   "kind": "reveal",
+   "who": [
+    "alt",
+    "v",
+    "johnny"
+   ],
+   "event": "Alt separates V and Johnny but explains that V’s body has been rewritten for Johnny",
+   "keywords": [
+    "body",
+    "engram"
+   ],
+   "source": "Cyberpunk 2077 (CD Projekt Red, base game), Changes"
+  }
+ ],
+ "deaths": [
+  {
+   "pos": 10,
+   "who": [
+    "saburo"
+   ]
+  },
+  {
+   "pos": 10,
+   "who": [
+    "jackie"
+   ]
+  },
+  {
+   "pos": 10,
+   "who": [
+    "t-bug"
+   ]
+  },
+  {
+   "pos": 12,
+   "who": [
+    "dexter"
+   ]
+  },
+  {
+   "pos": 23,
+   "who": [
+    "scorpion"
+   ]
+  }
+ ]
+}

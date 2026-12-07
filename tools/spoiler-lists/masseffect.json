@@ -1,0 +1,278 @@
+{
+ "id": "masseffect",
+ "items": [
+  {
+   "pos": 2,
+   "kind": "death",
+   "who": [
+    "nihlus",
+    "saren",
+    "shepard"
+   ],
+   "event": "Saren kills Nihlus before Shepard touches the beacon",
+   "keywords": [],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Prologue: Find the Beacon"
+  },
+  {
+   "pos": 6,
+   "kind": "reveal",
+   "who": [
+    "benezia",
+    "rachni-queen",
+    "saren"
+   ],
+   "event": "Benezia briefly breaks free of indoctrination and the team discovers the captive rachni queen",
+   "keywords": [
+    "indoctrination",
+    "rachni"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Noveria: Geth Interest / Matriarch Benezia"
+  },
+  {
+   "pos": 7,
+   "kind": "reveal",
+   "who": [
+    "sovereign",
+    "saren",
+    "shepard"
+   ],
+   "event": "Sovereign speaks to Shepard and reveals that it is itself a Reaper",
+   "keywords": [
+    "Reaper"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Virmire: Saren's Plan"
+  },
+  {
+   "pos": 7,
+   "kind": "twist",
+   "who": [
+    "shepard",
+    "kaidan",
+    "ashley"
+   ],
+   "event": "Shepard must leave either Kaidan or Ashley behind when the bomb goes off",
+   "keywords": [
+    "Virmire"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Virmire: Saren's Plan"
+  },
+  {
+   "pos": 9,
+   "kind": "reveal",
+   "who": [
+    "vigil",
+    "shepard",
+    "sovereign"
+   ],
+   "event": "Vigil reveals that the Citadel is a relay intended to bring the Reapers back",
+   "keywords": [
+    "Citadel relay"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Ilos: Find the Conduit"
+  },
+  {
+   "pos": 10,
+   "kind": "death",
+   "who": [
+    "saren",
+    "sovereign",
+    "shepard"
+   ],
+   "event": "Saren dies and Sovereign animates his body before the fleet destroys the Reaper",
+   "keywords": [],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Race Against Time: Final Battle"
+  },
+  {
+   "pos": 11,
+   "kind": "death",
+   "who": [
+    "shepard",
+    "joker"
+   ],
+   "event": "Shepard saves Joker after the Normandy is attacked and dies in space",
+   "keywords": [],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Prologue: Save Joker"
+  },
+  {
+   "pos": 12,
+   "kind": "twist",
+   "who": [
+    "shepard",
+    "miranda",
+    "illusive-man"
+   ],
+   "event": "Cerberus brings Shepard back through the Lazarus Project",
+   "keywords": [
+    "Lazarus"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Prologue: Awakening"
+  },
+  {
+   "pos": 25,
+   "kind": "reveal",
+   "who": [
+    "shepard",
+    "edi",
+    "harbinger"
+   ],
+   "event": "EDI identifies the Collectors as altered Protheans",
+   "keywords": [
+    "Protheans"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Collector Ship"
+  },
+  {
+   "pos": 38,
+   "kind": "twist",
+   "who": [
+    "shepard",
+    "collector-general",
+    "harbinger",
+    "illusive-man"
+   ],
+   "event": "The Collector base contains a human Reaper under construction, and Shepard decides whether to destroy the base",
+   "keywords": [
+    "human Reaper"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Collector Base: The Long Walk"
+  },
+  {
+   "pos": 47,
+   "kind": "twist",
+   "who": [
+    "mordin",
+    "eve",
+    "shepard"
+   ],
+   "event": "Shepard decides whether to release the cure for the genophage or preserve the sabotage",
+   "keywords": [
+    "genophage"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Priority: Tuchanka"
+  },
+  {
+   "pos": 48,
+   "kind": "betrayal",
+   "who": [
+    "udina",
+    "kai-leng",
+    "thane"
+   ],
+   "event": "Udina helps Cerberus attempt a coup on the Citadel",
+   "keywords": [
+    "coup"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Priority: The Citadel II"
+  },
+  {
+   "pos": 53,
+   "kind": "twist",
+   "who": [
+    "legion",
+    "tali",
+    "shepard"
+   ],
+   "event": "Geth and quarian survival at Rannoch depends on whether Shepard can broker peace",
+   "keywords": [
+    "Rannoch"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Priority: Rannoch"
+  },
+  {
+   "pos": 57,
+   "kind": "reveal",
+   "who": [
+    "illusive-man",
+    "kai-leng",
+    "shepard"
+   ],
+   "event": "At Cerberus headquarters Shepard learns that the Catalyst is the Citadel",
+   "keywords": [
+    "Catalyst"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Priority: Cerberus Headquarters"
+  },
+  {
+   "pos": 58,
+   "kind": "reveal",
+   "who": [
+    "catalyst",
+    "shepard",
+    "anderson"
+   ],
+   "event": "The Catalyst explains the Reaper cycle and presents choices for ending it",
+   "keywords": [
+    "cycle"
+   ],
+   "source": "Mass Effect Legendary Edition (BioWare, main trilogy), Priority: Earth"
+  }
+ ],
+ "deaths": [
+  {
+   "pos": 2,
+   "who": [
+    "nihlus"
+   ]
+  },
+  {
+   "pos": 6,
+   "who": [
+    "benezia"
+   ]
+  },
+  {
+   "pos": 10,
+   "who": [
+    "saren"
+   ]
+  },
+  {
+   "pos": 10,
+   "who": [
+    "sovereign"
+   ]
+  },
+  {
+   "pos": 12,
+   "who": [
+    "wilson"
+   ]
+  },
+  {
+   "pos": 18,
+   "who": [
+    "okeer"
+   ]
+  },
+  {
+   "pos": 38,
+   "who": [
+    "collector-general"
+   ]
+  },
+  {
+   "pos": 48,
+   "who": [
+    "udina"
+   ]
+  },
+  {
+   "pos": 57,
+   "who": [
+    "kai-leng"
+   ]
+  },
+  {
+   "pos": 58,
+   "who": [
+    "anderson"
+   ]
+  },
+  {
+   "pos": 58,
+   "who": [
+    "illusive-man"
+   ]
+  }
+ ]
+}

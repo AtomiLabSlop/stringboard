@@ -1,0 +1,133 @@
+{
+ "id": "control",
+ "items": [
+  {
+   "pos": 1,
+   "kind": "death",
+   "who": [
+    "trench",
+    "jesse"
+   ],
+   "event": "Jesse finds Director Trench dead beside the Service Weapon",
+   "keywords": [],
+   "source": "Control (Remedy, base campaign), Welcome to the Oldest House"
+  },
+  {
+   "pos": 1,
+   "kind": "twist",
+   "who": [
+    "jesse",
+    "board"
+   ],
+   "event": "Jesse passes the Service Weapon’s test and the Board installs her as Director",
+   "keywords": [
+    "Service Weapon"
+   ],
+   "source": "Control (Remedy, base campaign), Welcome to the Oldest House"
+  },
+  {
+   "pos": 2,
+   "kind": "reveal",
+   "who": [
+    "trench",
+    "jesse"
+   ],
+   "event": "Jesse reaches the Hotline and receives messages from the dead Director",
+   "keywords": [
+    "Hotline"
+   ],
+   "source": "Control (Remedy, base campaign), Unknown Caller"
+  },
+  {
+   "pos": 4,
+   "kind": "reveal",
+   "who": [
+    "marshall",
+    "jesse",
+    "dylan"
+   ],
+   "event": "Marshall tells Jesse that the Bureau kept Dylan in Containment",
+   "keywords": [
+    "Containment"
+   ],
+   "source": "Control (Remedy, base campaign), Old Boys' Club"
+  },
+  {
+   "pos": 6,
+   "kind": "twist",
+   "who": [
+    "jesse",
+    "dylan",
+    "langston"
+   ],
+   "event": "Jesse finds Dylan’s cell empty and learns that he has turned up in Executive",
+   "keywords": [
+    "Executive"
+   ],
+   "source": "Control (Remedy, base campaign), My Brother's Keeper"
+  },
+  {
+   "pos": 7,
+   "kind": "reveal",
+   "who": [
+    "jesse",
+    "dylan",
+    "fbc"
+   ],
+   "event": "The Bureau’s Prime Candidate files show that it tracked both Faden siblings as potential Directors",
+   "keywords": [
+    "Prime Candidate"
+   ],
+   "source": "Control (Remedy, base campaign), The Face of the Enemy"
+  },
+  {
+   "pos": 9,
+   "kind": "twist",
+   "who": [
+    "jesse",
+    "hedron",
+    "hiss"
+   ],
+   "event": "Hedron’s chamber collapses and the Hiss overwhelms Jesse",
+   "keywords": [
+    "Hedron"
+   ],
+   "source": "Control (Remedy, base campaign), Polaris"
+  },
+  {
+   "pos": 10,
+   "kind": "reveal",
+   "who": [
+    "jesse",
+    "polaris"
+   ],
+   "event": "Jesse realizes she can still access Polaris’s resonance within herself and breaks out of the Hiss illusion",
+   "keywords": [
+    "Polaris"
+   ],
+   "source": "Control (Remedy, base campaign), Take Control"
+  },
+  {
+   "pos": 10,
+   "kind": "twist",
+   "who": [
+    "jesse",
+    "dylan",
+    "hiss"
+   ],
+   "event": "Jesse shuts down the Hiss’s Slide Projector and reaches Dylan, who remains unconscious afterward",
+   "keywords": [
+    "Slide Projector"
+   ],
+   "source": "Control (Remedy, base campaign), Take Control"
+  }
+ ],
+ "deaths": [
+  {
+   "pos": 1,
+   "who": [
+    "trench"
+   ]
+  }
+ ]
+}

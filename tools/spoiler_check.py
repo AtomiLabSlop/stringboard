@@ -64,7 +64,11 @@ def check(lst, fix, maxgap=20):
                     if set(row[:2]) == pair and row[2] < pos and k != 'links':
                         early.append(mark(row[2], pos) + f'{k[:-1]} {row[0]}–{row[1]} at {row[2]}, revealed at {pos}: {it["event"]}')
                         if ok(row[2], pos): row[2] = pos; changed += 1
-    for w, pos in lst.get('deaths', []):     # victims only: a plain list, so it can be checked both ways
+    deaths = []
+    for x in lst.get('deaths', []):           # [id, pos] or {"pos": n, "who": [ids]}
+        if isinstance(x, dict): deaths += [(w, x['pos']) for w in x.get('who', [])]
+        else: deaths.append((x[0], x[1]))
+    for w, pos in deaths:                     # victims only: a plain list, so it can be checked both ways
         if w not in chars: unknown.append(w); continue
         dead = chars[w].get('dead')
         if isinstance(dead, bool) or dead is None:

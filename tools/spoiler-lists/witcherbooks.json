@@ -1,0 +1,388 @@
+{
+ "id": "witcherbooks",
+ "items": [
+  {
+   "pos": 1001,
+   "kind": "reveal",
+   "who": [
+    "rience",
+    "ciri",
+    "geralt",
+    "dandelion"
+   ],
+   "event": "Rience: Tries to force Dandelion to reveal where Geralt and Ciri are",
+   "keywords": [
+    "reveal"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 1002,
+   "kind": "other",
+   "who": [
+    "vesemir",
+    "ciri"
+   ],
+   "event": "Vesemir: Agrees to an arrangement that gives Ciri a way to signal she should not train",
+   "keywords": [
+    "agrees"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 1003,
+   "kind": "other",
+   "who": [
+    "geralt",
+    "ciri",
+    "yennefer"
+   ],
+   "event": "Geralt of Rivia: Agrees to seek Yennefer’s help with Ciri’s trances",
+   "keywords": [
+    "agrees"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 1006,
+   "kind": "other",
+   "who": [
+    "emhyr"
+   ],
+   "event": "Emhyr var Emreis: Receives intelligence about the Northern rulers’ plans",
+   "keywords": [
+    "receives"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 1007,
+   "kind": "reveal",
+   "who": [
+    "ciri",
+    "yennefer"
+   ],
+   "event": "Cirilla of Cintra: Begins learning magic from Yennefer at the temple",
+   "keywords": [
+    "learning"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 2002,
+   "kind": "other",
+   "who": [
+    "yennefer",
+    "ciri"
+   ],
+   "event": "Yennefer of Vengerberg: Takes Ciri to Gors Velen",
+   "keywords": [
+    "Vengerberg"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 2004,
+   "kind": "twist",
+   "who": [
+    "vilgefortz",
+    "geralt"
+   ],
+   "event": "Vilgefortz of Roggeveen: Defeats Geralt in a fight on the island",
+   "keywords": [
+    "defeats"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 2005,
+   "kind": "death",
+   "who": [
+    "tissaia"
+   ],
+   "event": "Tissaia de Vries dies",
+   "keywords": [],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 2006,
+   "kind": "twist",
+   "who": [
+    "ciri"
+   ],
+   "event": "Ciri wakes alone in the Korath Desert and survives with help from a young unicorn",
+   "keywords": [
+    "survives"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 2007,
+   "kind": "other",
+   "who": [
+    "ciri"
+   ],
+   "event": "Cirilla of Cintra: Joins the Rats under the name Falka",
+   "keywords": [
+    "joins"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 3001,
+   "kind": "other",
+   "who": [
+    "milva",
+    "geralt"
+   ],
+   "event": "Milva: Brings news to Geralt and accompanies him when he leaves Brokilon",
+   "keywords": [
+    "leaves"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 3002,
+   "kind": "other",
+   "who": [
+    "cahir",
+    "geralt"
+   ],
+   "event": "Cahir: Geralt frees him from a coffin carried by soldiers",
+   "keywords": [
+    "frees"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 3004,
+   "kind": "other",
+   "who": [
+    "ciri",
+    "geralt",
+    "dandelion",
+    "vissegerd"
+   ],
+   "event": "Soldiers then take Geralt and Dandelion away, and Marshal Vissegerd accuses Geralt of giving Ciri to Nilfgaard",
+   "keywords": [
+    "take"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 3005,
+   "kind": "reveal",
+   "who": [
+    "regis",
+    "geralt",
+    "dandelion"
+   ],
+   "event": "Emiel Regis: Helps free Geralt and Dandelion, and is recognized as a vampire",
+   "keywords": [
+    "recognized"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 3006,
+   "kind": "reveal",
+   "who": [
+    "ciri",
+    "yennefer"
+   ],
+   "event": "At Montecalvo, Yennefer learns what the Lodge wants for Ciri and escapes to Skellige before it can bind her to its plans",
+   "keywords": [
+    "Yennefer"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 4001,
+   "kind": "other",
+   "who": [
+    "vysogota",
+    "ciri"
+   ],
+   "event": "Vysogota of Corvo: Finds Ciri badly wounded and treats her",
+   "keywords": [
+    "Corvo"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 4002,
+   "kind": "twist",
+   "who": [
+    "bonhart",
+    "ciri"
+   ],
+   "event": "Leo Bonhart: Kills the Rats at Jealousy and takes Ciri captive",
+   "keywords": [
+    "kills"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 4007,
+   "kind": "reveal",
+   "who": [
+    "geralt",
+    "ciri",
+    "avallach"
+   ],
+   "event": "Geralt of Rivia: Learns how Avallac’h connects Ciri’s lineage with the prophecy",
+   "keywords": [
+    "Rivia"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 4010,
+   "kind": "death",
+   "who": [
+    "vysogota"
+   ],
+   "event": "Vysogota of Corvo dies",
+   "keywords": [],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 4011,
+   "kind": "death",
+   "who": [
+    "rience"
+   ],
+   "event": "Rience dies",
+   "keywords": [],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 5002,
+   "kind": "twist",
+   "who": [
+    "nimue"
+   ],
+   "event": "Nimue: Tries to resolve uncertainties in what the surviving stories record",
+   "keywords": [
+    "surviving"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 5003,
+   "kind": "reveal",
+   "who": [
+    "yennefer",
+    "geralt"
+   ],
+   "event": "Yennefer of Vengerberg: Geralt learns she is being held at Stygga",
+   "keywords": [
+    "Vengerberg"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 5005,
+   "kind": "twist",
+   "who": [
+    "ciri",
+    "auberon",
+    "eredin",
+    "ihuarr"
+   ],
+   "event": "After Auberon dies, Ciri turns to the unicorn Ihuarraquax and gets away from Eredin with Kelpie",
+   "keywords": [
+    "dies"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 5009,
+   "kind": "identity",
+   "who": [
+    "ciri",
+    "emhyr",
+    "bonhart"
+   ],
+   "event": "Cirilla of Cintra: Kills Bonhart at Stygga and learns that Emhyr is her father",
+   "keywords": [
+    "father"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  },
+  {
+   "pos": 5010,
+   "kind": "betrayal",
+   "who": [
+    "skellen"
+   ],
+   "event": "Stefan Skellen: Faces punishment for his conspiracy",
+   "keywords": [
+    "conspiracy"
+   ],
+   "source": "/Users/tomi/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/the-witcher.json"
+  }
+ ],
+ "deaths": [
+  {
+   "pos": 2005,
+   "who": [
+    "tissaia"
+   ]
+  },
+  {
+   "pos": 4002,
+   "who": [
+    "mistle"
+   ]
+  },
+  {
+   "pos": 4010,
+   "who": [
+    "vysogota"
+   ]
+  },
+  {
+   "pos": 4011,
+   "who": [
+    "rience"
+   ]
+  },
+  {
+   "pos": 5009,
+   "who": [
+    "angouleme"
+   ]
+  },
+  {
+   "pos": 5009,
+   "who": [
+    "bonhart"
+   ]
+  },
+  {
+   "pos": 5009,
+   "who": [
+    "cahir"
+   ]
+  },
+  {
+   "pos": 5009,
+   "who": [
+    "milva"
+   ]
+  },
+  {
+   "pos": 5009,
+   "who": [
+    "regis"
+   ]
+  },
+  {
+   "pos": 5009,
+   "who": [
+    "vilgefortz"
+   ]
+  }
+ ]
+}
