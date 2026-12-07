@@ -93,6 +93,8 @@
           <sl-range id="sTen" label="String slack" min="0" max="1" step="0.05" tooltip="none"></sl-range>
           <sl-switch id="sSee" size="small">See cards through strings</sl-switch>
           <p class="tip">Strings turn partly see-through where they cross a card, so the card stays readable.</p>
+          <sl-switch id="sFocus" size="small">Light up a card's strings on hover</sl-switch>
+          <p class="tip">Strings rest in grey and the card under the pointer shows its own in colour. Turn off to keep every string in full colour.</p>
           <div class="field"><span class="flabel">Pin colour</span><div class="sw" id="swPin"></div></div>
         </section>
           </sl-tab-panel>
@@ -105,8 +107,6 @@
             </sl-radio-group>
             <sl-switch id="sCardRound" size="small">Rounded card corners</sl-switch>
           </div>
-          <sl-switch id="sFocus" size="small">Light up a card's strings on hover</sl-switch>
-          <p class="tip">Strings rest in grey and the card under the pointer shows its own in colour. Turn off to keep every string in full colour.</p>
           <div class="field"><span class="flabel">Card colour</span><div class="sw" id="swCardBg"></div>
             <p class="tip" style="margin-top:8px">Applies to all cards and replaces colours set on individual cards.</p></div>
           <sl-range id="sCard" label="Card size" min="0.7" max="1.4" step="0.05" tooltip="none"></sl-range>
