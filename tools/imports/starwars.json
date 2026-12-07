@@ -125,26 +125,28 @@
   ],
   [
    1056,
-   "Alderaan",
-   "Tarkin destroys Alderaan while Leia watches. The Falcon reaches the region and is drawn toward the station.",
+   "Jabba’s Debt and the Death Star",
+   "Greedo confronts Han about his debt to Jabba. Tarkin threatens to use the Death Star against Alderaan.",
+   [
+    "Greedo",
+    "Han",
+    "Jabba",
+    "Tarkin",
+    "Alderaan",
+    "Death Star"
+   ]
+  ],
+  [
+   1064,
+   "Alderaan and the Death Star",
+   "Tarkin destroys Alderaan while Leia watches. The Falcon reaches the region and is drawn inside the station, where Ben leaves to disable the tractor beam.",
    [
     "Tarkin",
     "Leia",
     "Alderaan",
     "Death Star",
-    "Falcon"
-   ]
-  ],
-  [
-   1064,
-   "Inside the Death Star",
-   "The group hides from an Imperial search and takes over a control room. Ben leaves to disable the tractor beam.",
-   [
-    "Death Star",
-    "tractor beam",
-    "Ben",
-    "Leia",
-    "Falcon"
+    "Falcon",
+    "tractor beam"
    ]
   ],
   [
@@ -210,24 +212,24 @@
   [
    1112,
    "The Final Run",
-   "Han returns as Vader closes in on Luke. Luke fires into the exhaust port and destroys the station.",
+   "Luke approaches the exhaust port while Vader pursues him through the trench.",
    [
     "Luke",
-    "Han",
     "Vader",
-    "Force",
-    "Death Star"
+    "Death Star",
+    "trench"
    ]
   ],
   [
    1120,
-   "The Ceremony",
-   "Luke and Han receive medals at the Rebel base. Chewbacca stands beside them during the ceremony.",
+   "Victory and the Ceremony",
+   "Han returns to help Luke, who destroys the Death Star. At the Rebel base, Luke and Han receive medals with Chewbacca beside them.",
    [
     "Luke",
     "Han",
     "Leia",
     "Chewbacca",
+    "Death Star",
     "medals"
    ]
   ],
@@ -1550,28 +1552,28 @@
   ],
   [
    8112,
-   "The Turn",
-   "Kylo kills Snoke and fights his guards alongside Rey. Kylo asks her to join him and claims her parents were junk traders. Elsewhere Holdo turns the cruiser toward the flagship and jumps through it.",
+   "Rey’s Choice and Holdo’s Turn",
+   "Kylo kills Snoke and fights his guards alongside Rey. He asks her to join him and claims her parents were junk traders. Holdo turns the cruiser toward the flagship.",
    [
     "Kylo",
     "Snoke",
     "Rey",
     "guards",
     "Holdo",
-    "flagship",
-    "hyperspace"
+    "flagship"
    ]
   ],
   [
    8120,
    "Out of the Hangar",
-   "Finn confronts Phasma and escapes with Rose. The survivors gather in the old base on Crait.",
+   "Holdo jumps through the First Order flagship. Finn fights Phasma in the damaged hangar, and she falls as the floor gives way. Finn and Rose escape to Crait.",
    [
+    "Holdo",
+    "flagship",
     "Finn",
     "Phasma",
     "Rose",
-    "Crait",
-    "hangar"
+    "Crait"
    ]
   ],
   [
@@ -1828,7 +1830,7 @@
      "Ben gives him his father's lightsaber."
     ],
     [
-     1112,
+     1115,
      "He destroys the Death Star."
     ],
     [
@@ -1867,7 +1869,7 @@
      "Luke finds part of her message."
     ],
     [
-     1056,
+     1057,
      "She witnesses Alderaan's destruction."
     ],
     [
@@ -1898,7 +1900,11 @@
      "He agrees to carry Luke and Ben."
     ],
     [
-     1112,
+     1050,
+     "Greedo confronts him over his debt to Jabba."
+    ],
+    [
+     1115,
      "He returns to help Luke."
     ],
     [
@@ -2116,15 +2122,15 @@
    "name": "Grand Moff Tarkin",
    "role": "Imperial commander",
    "from": 1056,
-   "dead": 1112,
+   "dead": 1115,
    "main": false,
    "facts": [
     [
-     1056,
+     1057,
      "He orders the destruction of Alderaan."
     ],
     [
-     1112,
+     1115,
      "He dies when the station explodes."
     ]
    ],
@@ -2134,12 +2140,12 @@
    "id": "jabba",
    "name": "Jabba the Hutt",
    "role": "Han’s creditor",
-   "from": 1056,
+   "from": 1050,
    "dead": 3040,
    "main": false,
    "facts": [
     [
-     1056,
+     1050,
      "Han owes him money and is being pursued over the debt."
     ],
     [
@@ -2908,7 +2914,7 @@
    "name": "Captain Phasma",
    "role": "Stormtrooper commander",
    "from": 7008,
-   "dead": 8120,
+   "dead": 8115,
    "main": false,
    "facts": [
     [
@@ -2916,7 +2922,7 @@
      "Finn forces her to lower the shields."
     ],
     [
-     8120,
+     8115,
      "She falls during the fight in the hangar."
     ]
    ],
@@ -2991,7 +2997,7 @@
    "name": "Vice Admiral Holdo",
    "role": "Resistance officer",
    "from": 8032,
-   "dead": 8112,
+   "dead": 8113,
    "main": false,
    "facts": [
     [
@@ -2999,8 +3005,8 @@
      "She assumes command of the fleet."
     ],
     [
-     8112,
-     "She rams the flagship with the cruiser."
+     8113,
+     "She stays aboard the cruiser and sacrifices herself by jumping through the First Order flagship."
     ]
    ],
    "rename": []
@@ -3570,27 +3576,27 @@
   [
    "jannah",
    "resistance",
-   9136
+   9133
   ],
   [
    "pryde",
    "emperor",
-   9136
+   9133
   ],
   [
    "lando",
    "resistance",
-   9136
+   9133
   ],
   [
    "zorii",
    "resistance",
-   9136
+   9133
   ],
   [
    "rey",
    "leia",
-   9136
+   9133
   ],
   [
    "leia",
@@ -4110,7 +4116,7 @@
    "pending_parts": [],
    "pending_character_ids": []
   },
-  "integration": "Supersedes rebuild package 38 for this title.",
+  "integration": "Supersedes rebuild package 40 for this title.",
   "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute. The Star Wars films remain in the requested episode order IV–VI, I–III, VII–IX.",
   "timing": "Provisional minutes. Reference-cut playback is required before spoiler-safe production use.",
   "timing_review": "Episodes IV, V and VI use release-order slots 1, 2 and 3. The original theatrical story is the reference. Edition-dependent additions such as the Jabba scene in A New Hope are excluded. Minute assignments are estimates. The prequel summaries use names spoken in those films. Death fields follow viewing order.",
@@ -4146,7 +4152,11 @@
    "Attack of the Clones, theatrical scene order and English 720p Blu-ray alignment. Lama Su names the template at 00:46:50 and describes the unaltered clone at 00:47:06. In the later apartment scene Boba addresses Jango as his father before the conversation indexed from 00:51:28. Minute 52 groups the meeting and household relationship pending the exact first spoken and visual cues.",
    "Sources: https://subtitlecat.com/subs/1074/Star.Wars.Episode.II.Attack.of.the.Clones.2002.BluRay.720p.x264.DXVA.DTS-de%5B42%5D.english.html and https://clip.cafe/star-wars-episode-ii-attack-of-the-clones-2002/im-just-a-simple-man-trying-make-way-in-the-universe/.",
    "The Phantom Menace, theatrical story order and indexed English footage. The Gungan meeting clip starts at 01:40:22 with the decoy presenting herself as queen. Padmé identifies herself about 27 seconds later and describes the decoy before 01:41. Minute 101 opens the identity fields on that alignment. The alliance is grouped at minute 104; the excerpt offset against a full theatrical print remains provisional.",
-   "Source: https://clip.cafe/star-wars-episode-i-the-phantom-menace-1999/i-am-queen-amidala-of-the-naboo/."
+   "Source: https://clip.cafe/star-wars-episode-i-the-phantom-menace-1999/i-am-queen-amidala-of-the-naboo/.",
+   "The Last Jedi, theatrical scene order and indexed English excerpts. Hux orders fire at 01:51:25, before Holdo’s visual hyperspace strike. Finn confronts Phasma at 01:53:35 and replies to her around 01:54:25, just before her fall. Minutes 113 and 115 group those outcomes on the indexed clip alignment. Exact visual frames and full-master offset remain provisional.",
+   "Sources: https://clip.cafe/star-wars-episode-viii-the-last-jedi-2017/no-fire-on-cruiser/, https://clip.cafe/star-wars-episode-viii-the-last-jedi-2017/you-are-a-bug-in-the-system/ and https://clip.cafe/star-wars-episode-viii-the-last-jedi-2017/you-always-scum/.",
+   "A New Hope, 1977 theatrical scene order. The timed fan transcript using the original sequence puts Jabba’s name in the Greedo scene at 00:49:11, also present in the original-release Greedo footage. Tarkin gives the order at 00:56:08–13, with ignition at 00:56:25 and the next dialogue aboard the Falcon at 00:56:50. Han calls to Luke at 01:54:06 and congratulates him after the explosion at 01:54:33. The edition-specific absolute offsets and precise explosion frames remain provisional. The later added scene with Jabba in person was excluded.",
+   "Sources: https://gist.github.com/tylercunnion/96c67466445f190091fb and https://www.youtube.com/watch?v=FiNL7jMyJX4."
   ]
  }
 }

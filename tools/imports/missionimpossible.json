@@ -758,24 +758,24 @@
   [
    4112,
    "The Parking Garage",
-   "Ethan fights Hendricks for the launch device inside an automated garage.",
+   "The team learns the missile is in the air. Ethan pursues Hendricks and the launch device into an automated garage.",
    [
     "Ethan",
     "Hendricks",
     "garage",
-    "launch",
+    "missile",
     "device"
    ]
   ],
   [
    4120,
    "Intercepting the Missile",
-   "The team restores the link and Ethan stops the missile before it can hit its target.",
+   "Hendricks jumps with the launch device. Ethan retrieves it and aborts the missile after the team restores the link.",
    [
     "Ethan",
+    "Hendricks",
     "missile",
     "device",
-    "relay",
     "team"
    ]
   ],
@@ -1713,7 +1713,11 @@
      "Julia revives him in Shanghai."
     ],
     [
-     4128,
+     4118,
+     "He aborts the missile after retrieving the launch device and the team restores the link."
+    ],
+    [
+     4124,
      "He tells Brandt that Julia survived."
     ],
     [
@@ -2245,7 +2249,7 @@
    "name": "Kurt Hendricks",
    "role": "Nuclear strategist",
    "from": 4056,
-   "dead": 4120,
+   "dead": 4118,
    "main": false,
    "facts": [
     [
@@ -2253,8 +2257,8 @@
      "He fights Ethan for control of the launch device."
     ],
     [
-     4120,
-     "Ethan recovers the device after Hendricks jumps."
+     4118,
+     "He jumps with the launch device, and Ethan retrieves it afterward."
     ]
    ],
    "rename": []
@@ -2949,7 +2953,7 @@
   [
    "benji",
    "entity",
-   8160
+   8159
   ],
   [
    "ethan",
@@ -3236,7 +3240,7 @@
    "pending_parts": [],
    "pending_character_ids": []
   },
-  "integration": "Supersedes rebuild package 38 for this title.",
+  "integration": "Supersedes rebuild package 39 for this title.",
   "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute. The Star Wars films remain in the requested episode order IV–VI, I–III, VII–IX.",
   "timing": "Provisional minutes. Reference-cut playback is required before spoiler-safe production use.",
   "timing_review": "The main story, credited cast and runtime were checked against Paramount’s film records. Minute assignments are estimates.",
@@ -3271,7 +3275,9 @@
    "Mission: Impossible II, theatrical English UHD Blu-ray transcript. Nyah confirms her infection at 01:24:22 after the visual injection. Minute 85 is the whole-minute boundary after the confirmation; the exact injection frame is unverified. The mask reversal is a visual disclosure and retains the inherited grouped minute 104.",
    "Source: https://www.subtitlecat.com/subs/116/Mission.Impossible.II.2000.2160p.BluRay.Remux.eng.html.",
    "Mission: Impossible (1996), theatrical English anoXmous Blu-ray transcript. Kittridge responds to Ethan in the aquarium discussion by 00:28:57. The list is identified as a decoy at 00:30:08–19, and Ethan describes the operation as a mole hunt at 00:30:21. Minute 31 is the verified disclosure checkpoint, before the next timeline summary. Kittridge’s first visual appearance remains unverified.",
-   "Sources: https://www.subtitlecat.com/subs/1492/Mission%20Impossible%20Quadrilogy%201996%202011%201080p%20BluRay%20x264%20anoXmous-English.html and https://clip.cafe/mission-impossible-1996/this-ethan-hunt-theyre-dead/."
+   "Sources: https://www.subtitlecat.com/subs/1492/Mission%20Impossible%20Quadrilogy%201996%202011%201080p%20BluRay%20x264%20anoXmous-English.html and https://clip.cafe/mission-impossible-1996/this-ethan-hunt-theyre-dead/.",
+   "Ghost Protocol, theatrical English Blu-ray sequence. The team reports the launch at 01:51:05. Ethan announces success at 01:57:47, immediately after stopping the missile. Hendricks’s fall precedes the abort within that sequence. Minute 118 groups the death and recovered device pending visual frame timing. Ethan’s and Brandt’s facts about Julia use the same dialogue gate at minute 124.",
+   "Sources: https://www.subtitlecat.com/subs/1492/Mission_.Impossible.-.Ghost.Protocol.2011.1080p.720p.BluRay.x264.%5BYTS.MX%5D-English.html and https://clip.cafe/mission-impossible-4-ghost-protocol-2011/mission-accomplished-s13/."
   ]
  }
 }

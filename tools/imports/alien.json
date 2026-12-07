@@ -391,22 +391,22 @@
   [
    2128,
    "The Loading Bay",
-   "The queen reaches the Sulaco, tears Bishop apart and fights Ripley, who expels it through the airlock.",
+   "The queen reaches the Sulaco, tears Bishop in two and confronts Ripley.",
    [
     "queen",
     "Sulaco",
     "Bishop",
-    "Ripley",
-    "airlock"
+    "Ripley"
    ]
   ],
   [
    2136,
-   "Hypersleep",
-   "Ripley and Newt settle into hypersleep alongside Hicks. The surviving group prepares for the journey away from the colony.",
+   "The Airlock and Hypersleep",
+   "Ripley expels the queen through the airlock, and Bishop catches Newt before she is pulled out. After the fight, Ripley and Newt prepare to enter hypersleep alongside Hicks.",
    [
-    "Ripley",
+    "Bishop",
     "Newt",
+    "Ripley",
     "Hicks",
     "Sulaco",
     "hypersleep"
@@ -1116,7 +1116,7 @@
    ]
   ],
   [
-   6120,
+   6118,
    "The Hypersleep Pods",
    "Daniels asks about the cabin and realizes David is sealing her in hypersleep. David identifies himself to the ship’s computer, stores two embryos, and files a report under Walter’s name.",
    [
@@ -1600,7 +1600,11 @@
     ],
     [
      2128,
-     "The queen tears him apart."
+     "The queen tears him in two during the attack on the Sulaco."
+    ],
+    [
+     2136,
+     "Still functioning after the attack, he catches Newt before she is pulled out of the airlock."
     ],
     [
      3040,
@@ -2045,8 +2049,12 @@
      "He leads Oram to an egg."
     ],
     [
-     6120,
-     "He identifies himself to the ship’s computer after Daniels realizes who he is. He stores two embryos and transmits a report under Walter’s name."
+     6114,
+     "He identifies himself to the ship’s computer after Daniels realizes who he is."
+    ],
+    [
+     6116,
+     "He stores two embryos and transmits a report under Walter’s name."
     ]
    ],
    "rename": []
@@ -2175,7 +2183,7 @@
      "She helps eject the creature."
     ],
     [
-     6120,
+     6113,
      "She asks about the cabin she discussed with Walter and realizes David is sealing her in hypersleep."
     ]
    ],
@@ -2537,7 +2545,7 @@
   [
    "daniels",
    "david",
-   6120
+   6113
   ],
   [
    "rain",
@@ -2793,7 +2801,7 @@
    "pending_parts": [],
    "pending_character_ids": []
   },
-  "integration": "Supersedes rebuild package 38 for this title.",
+  "integration": "Supersedes rebuild package 40 for this title.",
   "numbering": "Original release order. Positions are film × 1000 plus completed elapsed minute. The Star Wars films remain in the requested episode order IV–VI, I–III, VII–IX.",
   "timing": "Provisional minutes. Reference-cut playback is required before spoiler-safe production use.",
   "timing_review": "The theatrical story is the reference, including the theatrical cut of Alien 3. Minute assignments are estimates.",
@@ -2830,7 +2838,11 @@
    "Source: https://subtitlecat.com/subs/1056/Alien.Romulus.2024.720p.BluRay.x264.AAC-%5BYTS.MX%5D.html.",
    "Prometheus, theatrical scene order. The prior 01:30:25 parentage cue used a faster subtitle alignment. The cockpit order indexed at 01:43:47 corresponds to the line at 01:39:32 in that subtitle track. Applying the rate difference places the father line around minute 94 on the theatrical alignment, with minute 95 used as a provisional gate. The earlier parentage timing note records the source clock and is superseded by this correction.",
    "On the same faster track, the last cockpit line is at 01:41:33 before impact, and Shaw is heard after the ship falls. Minutes 107 and 109 are grouped estimates from the indexed theatrical clip and subtitle scene sequence. The individual visual frames remain provisional.",
-   "Sources: https://clip.cafe/prometheus-2012/mr-ravel-warm-up-the-ion-propulsion/ and https://www.subtitlecat.com/subs/492/2012%20Prometheus-en.html."
+   "Sources: https://clip.cafe/prometheus-2012/mr-ravel-warm-up-the-ion-propulsion/ and https://www.subtitlecat.com/subs/492/2012%20Prometheus-en.html.",
+   "Aliens, English VETO theatrical Blu-ray scene order. Bishop is torn in two before the airlock fight but remains active and saves Newt. The clip of his later line indexed at 02:30:01 uses a longer alignment than the theatrical cut. Minutes 128 and 136 remain provisional theatrical grouping; the catch and first shot of Bishop still functioning were not timed against a full theatrical master.",
+   "Sources: https://www.subtitlecat.com/subs/778/Aliens.1986.THEATRiCAL.REMASTERED.1080p.BluRay.x264-VETO.eng.html and https://clip.cafe/aliens-1986/not-bad-a-human/.",
+   "Alien: Covenant, theatrical English RARBG Blu-ray alignment. Daniels asks about the cabin at 01:52:13–22 and recognizes David at 01:52:27. David identifies himself to the computer at 01:53:05 and signs off as Walter at 01:55:20. The staged report is assigned minute 116 with the embryo shot, whose exact visual frame remains unverified. An earlier visual clue to the substitution may precede the explicit recognition.",
+   "Source: https://www.subtitlecat.com/subs/312/Alien.Covenant.2017.PROPER.720p.BluRay.H264.AAC-RARBG.html."
   ]
  }
 }

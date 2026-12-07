@@ -698,13 +698,12 @@
   [
    4088,
    "The Vuvalini",
-   "Furiosa meets women from the community she came from. She learns that the Green Place she remembers is gone.",
+   "Furiosa meets women from her old community. They explain that the marsh she passed was the Green Place and that they had to leave when its water and soil became unusable.",
    [
     "Furiosa",
     "Vuvalini",
     "Green Place",
-    "Max",
-    "desert"
+    "marsh"
    ]
   ],
   [
@@ -1435,8 +1434,8 @@
      "Max meets her beside the rig."
     ],
     [
-     4088,
-     "The Vuvalini tell her that the Green Place is gone."
+     4082,
+     "She learns that the marsh the group crossed was the Green Place."
     ],
     [
      4105,
@@ -1609,13 +1608,13 @@
    "id": "vuvalini",
    "name": "The Vuvalini",
    "role": "Furiosa's former community",
-   "from": 4088,
+   "from": 4081,
    "dead": null,
    "main": false,
    "facts": [
     [
-     4088,
-     "They tell Furiosa what happened to the Green Place."
+     4082,
+     "They explain why they abandoned the Green Place and identify it as the marsh the fugitives passed."
     ],
     [
      4096,
@@ -1848,7 +1847,7 @@
   [
    "furiosa",
    "vuvalini",
-   4088
+   4081
   ],
   [
    "furiosa",
@@ -2158,7 +2157,7 @@
    ],
    "pending_parts": []
   },
-  "integration": "Supersedes rebuild package 38 for this title.",
+  "integration": "Supersedes rebuild package 39 for this title.",
   "numbering": "Release order as specified for this board. Positions are film × 1000 plus completed elapsed minute. Earlier events shown in later films are indexed where the audience sees them.",
   "timing": "Sampled dialogue anchors from the first two films are recorded below. The added films use provisional minute estimates based on scene order and should receive timestamped playback review before spoiler-safe production use.",
   "timing_review": "Mad Max uses the Australian dialogue track as reference. Timed examples include Goose at the restaurant around 00:06 and Max tracking the gang around 01:17. The Road Warrior’s sequence was checked against the archive’s synopsis. Its minute assignments are provisional.",
@@ -2189,7 +2188,9 @@
    "Beyond Thunderdome, theatrical scene order and indexed English footage. Aunty’s farewell is in the clip beginning at 01:38:02. Savannah’s closing narration begins at 01:41:04 and describes the city lights roughly 35 seconds later. The outcome gates are minutes 99 and 102 on the clip alignment. The cut offset and the exact moment Aunty’s men stand down remain provisional.",
    "Sources: https://clip.cafe/mad-max-beyond-thunderdome-1985/aint-a-pair-s1/ and https://clip.cafe/mad-max-beyond-thunderdome-1985/time-counts-keeps-counting/.",
    "Fury Road, theatrical sequence checked against indexed film excerpts. Furiosa confronts Joe around 01:44:27. Nux’s final call is in the clip indexed at 01:46:07, distinct from his use of the same words around 00:29:18. The deaths retain separate grouped minute gates, 105 and 107, pending the exact visual frames.",
-   "Sources: https://clip.cafe/mad-max-fury-road-2015/remember-me-s15/ and https://clip.cafe/mad-max-fury-road-2015/witness-me-s1/."
+   "Sources: https://clip.cafe/mad-max-fury-road-2015/remember-me-s15/ and https://clip.cafe/mad-max-fury-road-2015/witness-me-s1/.",
+   "Fury Road, theatrical sequence and indexed English footage. The Green Place disclosure begins in the excerpt indexed from 01:20:36. The Vuvalini identify the marsh around 01:20:54 and explain why they left through about 01:21:11. Minute 82 includes the full explanation. Their appearance and reunion are grouped at minute 81 pending the exact first visual cue.",
+   "Source: https://clip.cafe/mad-max-fury-road-2015/i-cant-wait-for-them-to-see-it-see-see-what-home-the-green-place-but-if-you-came-from-the-west-you/."
   ]
  }
 }

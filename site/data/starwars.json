@@ -122,26 +122,28 @@
   },
   {
    "ch": 1056,
-   "title": "Alderaan",
-   "text": "Tarkin destroys Alderaan while Leia watches. The Falcon reaches the region and is drawn toward the station.",
+   "title": "Jabba’s Debt and the Death Star",
+   "text": "Greedo confronts Han about his debt to Jabba. Tarkin threatens to use the Death Star against Alderaan.",
+   "kw": [
+    "Greedo",
+    "Han",
+    "Jabba",
+    "Tarkin",
+    "Alderaan",
+    "Death Star"
+   ]
+  },
+  {
+   "ch": 1064,
+   "title": "Alderaan and the Death Star",
+   "text": "Tarkin destroys Alderaan while Leia watches. The Falcon reaches the region and is drawn inside the station, where Ben leaves to disable the tractor beam.",
    "kw": [
     "Tarkin",
     "Leia",
     "Alderaan",
     "Death Star",
-    "Falcon"
-   ]
-  },
-  {
-   "ch": 1064,
-   "title": "Inside the Death Star",
-   "text": "The group hides from an Imperial search and takes over a control room. Ben leaves to disable the tractor beam.",
-   "kw": [
-    "Death Star",
-    "tractor beam",
-    "Ben",
-    "Leia",
-    "Falcon"
+    "Falcon",
+    "tractor beam"
    ]
   },
   {
@@ -207,24 +209,24 @@
   {
    "ch": 1112,
    "title": "The Final Run",
-   "text": "Han returns as Vader closes in on Luke. Luke fires into the exhaust port and destroys the station.",
+   "text": "Luke approaches the exhaust port while Vader pursues him through the trench.",
    "kw": [
     "Luke",
-    "Han",
     "Vader",
-    "Force",
-    "Death Star"
+    "Death Star",
+    "trench"
    ]
   },
   {
    "ch": 1120,
-   "title": "The Ceremony",
-   "text": "Luke and Han receive medals at the Rebel base. Chewbacca stands beside them during the ceremony.",
+   "title": "Victory and the Ceremony",
+   "text": "Han returns to help Luke, who destroys the Death Star. At the Rebel base, Luke and Han receive medals with Chewbacca beside them.",
    "kw": [
     "Luke",
     "Han",
     "Leia",
     "Chewbacca",
+    "Death Star",
     "medals"
    ]
   },
@@ -1547,28 +1549,28 @@
   },
   {
    "ch": 8112,
-   "title": "The Turn",
-   "text": "Kylo kills Snoke and fights his guards alongside Rey. Kylo asks her to join him and claims her parents were junk traders. Elsewhere Holdo turns the cruiser toward the flagship and jumps through it.",
+   "title": "Rey’s Choice and Holdo’s Turn",
+   "text": "Kylo kills Snoke and fights his guards alongside Rey. He asks her to join him and claims her parents were junk traders. Holdo turns the cruiser toward the flagship.",
    "kw": [
     "Kylo",
     "Snoke",
     "Rey",
     "guards",
     "Holdo",
-    "flagship",
-    "hyperspace"
+    "flagship"
    ]
   },
   {
    "ch": 8120,
    "title": "Out of the Hangar",
-   "text": "Finn confronts Phasma and escapes with Rose. The survivors gather in the old base on Crait.",
+   "text": "Holdo jumps through the First Order flagship. Finn fights Phasma in the damaged hangar, and she falls as the floor gives way. Finn and Rose escape to Crait.",
    "kw": [
+    "Holdo",
+    "flagship",
     "Finn",
     "Phasma",
     "Rose",
-    "Crait",
-    "hangar"
+    "Crait"
    ]
   },
   {
@@ -1825,7 +1827,7 @@
      "Ben gives him his father's lightsaber."
     ],
     [
-     13,
+     14,
      "He destroys the Death Star."
     ],
     [
@@ -1865,7 +1867,7 @@
      "Luke finds part of her message."
     ],
     [
-     6,
+     7,
      "She witnesses Alderaan's destruction."
     ],
     [
@@ -1897,7 +1899,11 @@
      "He agrees to carry Luke and Ben."
     ],
     [
-     13,
+     6,
+     "Greedo confronts him over his debt to Jabba."
+    ],
+    [
+     14,
      "He returns to help Luke."
     ],
     [
@@ -2121,15 +2127,15 @@
    "y": -61,
    "f": [
     [
-     6,
+     7,
      "He orders the destruction of Alderaan."
     ],
     [
-     13,
+     14,
      "He dies when the station explodes."
     ]
    ],
-   "dead": 13
+   "dead": 14
   },
   {
    "id": "jabba",
@@ -2986,11 +2992,11 @@
      "She assumes command of the fleet."
     ],
     [
-     125,
-     "She rams the flagship with the cruiser."
+     126,
+     "She stays aboard the cruiser and sacrifices herself by jumping through the First Order flagship."
     ]
    ],
-   "dead": 125
+   "dead": 126
   },
   {
    "id": "dj",

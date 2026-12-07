@@ -454,9 +454,9 @@
    ]
   },
   {
-   "ch": 2135,
+   "ch": 2136,
    "title": "The Rescue and District 12",
-   "text": "Plutarch explains the rebel plan. Katniss learns that the Capitol captured Peeta and Johanna. Later, Gale tells her that District 12 was destroyed.",
+   "text": "Plutarch explains that the rescue was planned from the start. Katniss learns the Capitol captured Peeta and Johanna. Gale later tells her that District 12 was destroyed and her family escaped.",
    "kw": [
     "Katniss",
     "Plutarch",
@@ -1125,26 +1125,26 @@
   },
   {
    "ch": 6040,
-   "title": "A Replacement",
-   "text": "Snow insists that Haymitch go into the arena with a girl made to resemble Louella. The other District 12 tributes call her Lou Lou.",
+   "title": "Mentors and Alliances",
+   "text": "Wiress and Mags help the District 12 tributes. Haymitch makes alliances in training and learns that Ampert is Beetee’s son.",
    "kw": [
-    "Snow",
     "Haymitch",
-    "Lou Lou",
-    "Louella",
-    "Capitol"
+    "Wiress",
+    "Mags",
+    "Ampert",
+    "Beetee",
+    "training"
    ]
   },
   {
    "ch": 6048,
-   "title": "Mentors and Alliances",
-   "text": "Wiress and Mags help the District 12 tributes while alliances form in training. Haymitch meets Beetee and his son Ampert.",
+   "title": "A Replacement",
+   "text": "Snow presents a girl as Louella McCoy and orders Haymitch to get her into the arena. The girl introduces herself using Louella’s name.",
    "kw": [
-    "Wiress",
-    "Mags",
+    "Snow",
     "Haymitch",
-    "Beetee",
-    "Ampert"
+    "Louella",
+    "Capitol"
    ]
   },
   {
@@ -1282,12 +1282,12 @@
   {
    "ch": 6144,
    "title": "Going Home",
-   "text": "Haymitch returns to find his home burning. He sees Lenore Dove again, but she eats poisoned sweets and dies in front of him.",
+   "text": "After learning what happened to his family, Haymitch reunites with Lenore Dove. She takes sweets she believes he sent her. He realizes they were poisoned, and she dies.",
    "kw": [
     "Haymitch",
     "Lenore Dove",
     "District 12",
-    "fire",
+    "sweets",
     "poison"
    ]
   },
@@ -1332,6 +1332,10 @@
     [
      34,
      "She shoots an arrow into the arena's roof."
+    ],
+    [
+     35,
+     "Gale tells her the Capitol destroyed District 12 and that her family escaped."
     ],
     [
      38,
@@ -1436,7 +1440,7 @@
     ],
     [
      35,
-     "He tells Katniss that District 12 was destroyed."
+     "He tells Katniss that the Capitol destroyed District 12 and that he got Prim and her mother out."
     ],
     [
      48,
@@ -1559,6 +1563,10 @@
     [
      86,
      "He poisons Highbottom's morphling."
+    ],
+    [
+     92,
+     "He orders Haymitch to bring Louella’s double into the arena and threatens consequences for his family if he refuses."
     ]
    ],
    "main": true,
@@ -2127,13 +2135,13 @@
    "id": "loulou",
    "n": "Lou Lou",
    "r": "Replacement tribute",
-   "a": 91,
+   "a": 92,
    "x": 216,
    "y": -215,
    "f": [
     [
-     91,
-     "The Capitol passes her off as Louella's replacement."
+     92,
+     "Snow presents her to Haymitch as a double for Louella McCoy."
     ],
     [
      96,
@@ -2320,7 +2328,7 @@
   [
    "louella",
    "loulou",
-   91
+   92
   ],
   [
    "haymitch",

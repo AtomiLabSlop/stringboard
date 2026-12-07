@@ -457,9 +457,9 @@
    ]
   ],
   [
-   2135,
+   2136,
    "The Rescue and District 12",
-   "Plutarch explains the rebel plan. Katniss learns that the Capitol captured Peeta and Johanna. Later, Gale tells her that District 12 was destroyed.",
+   "Plutarch explains that the rescue was planned from the start. Katniss learns the Capitol captured Peeta and Johanna. Gale later tells her that District 12 was destroyed and her family escaped.",
    [
     "Katniss",
     "Plutarch",
@@ -1128,26 +1128,26 @@
   ],
   [
    6040,
-   "A Replacement",
-   "Snow insists that Haymitch go into the arena with a girl made to resemble Louella. The other District 12 tributes call her Lou Lou.",
+   "Mentors and Alliances",
+   "Wiress and Mags help the District 12 tributes. Haymitch makes alliances in training and learns that Ampert is Beetee’s son.",
    [
-    "Snow",
     "Haymitch",
-    "Lou Lou",
-    "Louella",
-    "Capitol"
+    "Wiress",
+    "Mags",
+    "Ampert",
+    "Beetee",
+    "training"
    ]
   ],
   [
    6048,
-   "Mentors and Alliances",
-   "Wiress and Mags help the District 12 tributes while alliances form in training. Haymitch meets Beetee and his son Ampert.",
+   "A Replacement",
+   "Snow presents a girl as Louella McCoy and orders Haymitch to get her into the arena. The girl introduces herself using Louella’s name.",
    [
-    "Wiress",
-    "Mags",
+    "Snow",
     "Haymitch",
-    "Beetee",
-    "Ampert"
+    "Louella",
+    "Capitol"
    ]
   ],
   [
@@ -1285,12 +1285,12 @@
   [
    6144,
    "Going Home",
-   "Haymitch returns to find his home burning. He sees Lenore Dove again, but she eats poisoned sweets and dies in front of him.",
+   "After learning what happened to his family, Haymitch reunites with Lenore Dove. She takes sweets she believes he sent her. He realizes they were poisoned, and she dies.",
    [
     "Haymitch",
     "Lenore Dove",
     "District 12",
-    "fire",
+    "sweets",
     "poison"
    ]
   ],
@@ -1335,6 +1335,10 @@
     [
      2130,
      "She shoots an arrow into the arena's roof."
+    ],
+    [
+     2136,
+     "Gale tells her the Capitol destroyed District 12 and that her family escaped."
     ],
     [
      3024,
@@ -1438,8 +1442,8 @@
      "He is whipped by the Peacekeepers."
     ],
     [
-     2135,
-     "He tells Katniss that District 12 was destroyed."
+     2136,
+     "He tells Katniss that the Capitol destroyed District 12 and that he got Prim and her mother out."
     ],
     [
      3104,
@@ -1564,6 +1568,10 @@
     [
      5152,
      "He poisons Highbottom's morphling."
+    ],
+    [
+     6048,
+     "He orders Haymitch to bring Louella’s double into the arena and threatens consequences for his family if he refuses."
     ]
    ],
    "rename": []
@@ -2140,13 +2148,13 @@
    "id": "loulou",
    "name": "Lou Lou",
    "role": "Replacement tribute",
-   "from": 6040,
+   "from": 6048,
    "main": false,
    "dead": 6080,
    "facts": [
     [
-     6040,
-     "The Capitol passes her off as Louella's replacement."
+     6048,
+     "Snow presents her to Haymitch as a double for Louella McCoy."
     ],
     [
      6080,
@@ -2333,7 +2341,7 @@
   [
    "louella",
    "loulou",
-   6040
+   6048
   ],
   [
    "haymitch",
@@ -2453,7 +2461,7 @@
   [
    "katniss",
    "plutarch",
-   2144
+   3008
   ],
   [
    "katniss",
@@ -2508,7 +2516,7 @@
   [
    "prim",
    "snow",
-   4120
+   4122
   ],
   [
    "lucy",
@@ -2591,8 +2599,12 @@
    "The Ballad of Songbirds & Snakes, theatrical story order and English LAMA WEBRip dialogue. The clip indexed from 02:09:03 has Snow let slip the third death within eight seconds. They find the gun and Lucy Gray leaves in the subsequent cabin scene. Minute 130 reflects the indexed conversation; minute 136 remains a grouped checkpoint for the subsequent visual sequence. Lucy Gray’s fate remains unresolved.",
    "Sources: https://clip.cafe/the-hunger-games-the-ballad-of-songbirds-and-snakes-2023/im-a-victor/ and https://www.subtitlecat.com/subs/622/The.Hunger.Games.The.Ballad.Of.Songbirds.Snakes.2023.1080p.WEBRip.x264.AAC5.1-LAMA.html.",
    "The Hunger Games (2012), theatrical scene order and indexed English excerpts. Rue is already wounded when she speaks around 01:40:08. Katniss sings from 01:40:38. The strike, Marvel’s death and Rue’s death are grouped estimates pending exact visual frames. The rule announcement begins at 01:46:18 and explains the shared-district condition by approximately 01:46:32, supporting minute 107.",
-   "Sources: https://clip.cafe/the-hunger-games-2012/good-you-have-to-win/, https://clip.cafe/the-hunger-games-2012/deep-in-the-meadow-under-the-willows-a-bed-of-grass-a-soft-green-pillow-lay-down-your-head-and/ and https://clip.cafe/the-hunger-games-2012/attention-tributes/."
+   "Sources: https://clip.cafe/the-hunger-games-2012/good-you-have-to-win/, https://clip.cafe/the-hunger-games-2012/deep-in-the-meadow-under-the-willows-a-bed-of-grass-a-soft-green-pillow-lay-down-your-head-and/ and https://clip.cafe/the-hunger-games-2012/attention-tributes/.",
+   "Catching Fire, theatrical story order and indexed English footage. Plutarch explains the rescue at around 02:13:06–19. The separate Gale scene starts around 02:14:32; his line that District 12 is gone comes about 29 seconds later. The final checkpoint at minute 136 covers both scenes, with distinct card minutes for the rescue and the last revelation. Exact visual sequence alignment to a full master remains provisional.",
+   "Sources: https://clip.cafe/the-hunger-games-catching-fire-2013/you-have-been-our-mission-from-the-beginning/ and https://clip.cafe/the-hunger-games-catching-fire-2013/sos-mother/.",
+   "Sunrise on the Reaping, 2026 theatrical dialogue sequence. The transcript places Haymitch learning Ampert’s family connection before Plutarch brings him to Snow, who presents Louella’s double and orders Haymitch to get her into the arena. The checkpoint sequence and the card and link now follow that order. The reunion dialogue also establishes that Lenore believes Haymitch sent the sweets. The available transcripts do not establish theatrical elapsed time. All affected minutes remain grouped estimates.",
+   "Sources: https://www.subtitlecat.com/subs/1816/The.Hunger.Games.Sunrise.on.the.Reaping.2026.upload.en.html and https://transcripts.foreverdreaming.org/viewtopic.php?p=386153."
   ],
-  "integration": "Supersedes rebuild package 38 for this title."
+  "integration": "Supersedes rebuild package 40 for this title."
  }
 }
