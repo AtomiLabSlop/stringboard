@@ -118,7 +118,7 @@ sl-tab-group::part(active-tab-indicator){border-bottom-width:3px;border-radius:3
 
 /* ---- dialogs: 28px corners, container-high, no shadow ---- */
 sl-dialog::part(panel){border-radius:28px;background:var(--md-surface-container-high);box-shadow:none}
-sl-dialog::part(title){font-size:24px;line-height:32px;font-weight:400;color:var(--md-on-surface)}
+sl-dialog::part(title){font-size:24px;line-height:32px;font-weight:400;color:var(--md-on-surface);padding-left:0;padding-right:0}   /* the header already has 24px: line the title up with the body text */
 sl-dialog::part(header){padding:8px 8px 0 24px}
 sl-dialog::part(body){padding:16px 24px;color:var(--md-on-surface-variant)}
 sl-dialog::part(footer){padding:8px 24px 24px}
@@ -154,7 +154,7 @@ footer:not(.tray) a,.continue a{color:var(--md-primary)}
 /* segmented buttons: outline drawn inside so a wrapped or neighbouring button never loses a border */
 sl-radio-button::part(button){border:0;box-shadow:inset 0 0 0 1px var(--md-outline)}
 
-/* ===== The Tale of Kaamos (landing + board) ===== */
+/* ===== The Tale of AtomiLabSlop (landing + board) ===== */
 .about::part(panel){max-width:560px}
 .about::part(title){text-align:left}
 .about::part(header){justify-content:flex-start}
