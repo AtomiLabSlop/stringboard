@@ -136,11 +136,12 @@ function update(){
   const isSoon=!!(g&&CAT.titles.find(x=>x.id===g&&x.status==='soon'));
   $('#step2').classList.toggle('hidden',!g||isSoon);
   ch.disabled=all.checked;
-  $('#lastWrap').classList.toggle('hidden',!g||all.checked||!chNum());
+  $('#lastWrap').classList.toggle('hidden',!g||all.checked);   // shown from the start; Check waits for a position
   start.disabled=!(g&&S&&(all.checked||chNum()));
   const showMl=!!(S&&S.matcher&&g&&!all.checked&&chNum());
   $('#mlNote').classList.toggle('hidden',!showMl);
   $('#check').disabled=!lastText()||!chNum();
+  if(lastText()&&!chNum()&&!checked){status.className='status';status.textContent='Fill in where you are above, then Check.'}else if(chNum()&&status.textContent.startsWith('Fill in'))status.textContent='';
   if(!checked||checked.text!==lastText()){checked=null;status.textContent='';status.className='status'}
 }
 const CAT=await SB.catalog()||{titles:[{id:'gta6',type:'game',title:'Grand Theft Auto VI'}]};
@@ -204,6 +205,7 @@ ch.addEventListener('keydown',e=>{if(e.key==='Enter')start.click()});
 $('#reset').addEventListener('click',()=>{SB.applyBackground(null);$('#cat').value='game';syncCats();fillTitles();game.value='';ch.value='';last.value='';all.checked=false;S=null;$('#cont').classList.add('hidden');update();game.focus()});
 function go(now,reveal){
   const g=game.value,st=SB.getState(g);
+  if(!st.picsTried)st.autoPics=true;   // the board fetches wiki pictures once, the first time it opens
   st.now=now;st.nowCh=S.steps[now]?S.steps[now].ch:null;st.reveal=!!reveal;st.chapter=reveal?SB.maxChapter(S):Math.min(chNum(),SB.maxChapter(S));st.type=SB.typeOf(S);
   SB.setState(g,st);location.href='board.html?game='+encodeURIComponent(g);
 }

@@ -821,8 +821,8 @@ function picUI() {
   $('#picBox').hidden = !picWiki; $('#picClear').hidden = !auto;
   if (picWiki && !picBusy) $('#picFind').textContent = auto ? 'Find missing pictures' : 'Find pictures';
 }
-async function findPictures() {
-  if (picBusy || !picWiki) return; picBusy = true;
+async function findPictures(auto) {
+  if (picBusy || !picWiki) return; picBusy = true; if (!auto) st.picsTried = true;
   const btn = $('#picFind'); btn.loading = true;
   const todo = S.chars.filter(c => !c.note && !c.grp && !(st.cards[c.id] || {}).img);
   let found = 0, failed = false;
@@ -835,10 +835,11 @@ async function findPictures() {
     await new Promise(r => setTimeout(r, 250));
   }
   save(); picBusy = false; btn.loading = false; picUI();
+  if (auto && !found && !failed) return;   // quiet when there was nothing to add
   toast(failed ? `The wiki stopped answering after ${found} picture${found === 1 ? '' : 's'}. Try again in a few minutes.`
     : found ? `Found ${found} picture${found === 1 ? '' : 's'}${todo.length > found ? `, ${todo.length - found} not on the wiki` : ''}.` : 'No new pictures found on the wiki.');
 }
-$('#picFind').addEventListener('click', findPictures);
+$('#picFind').addEventListener('click', () => findPictures(false));
 $('#picClear').addEventListener('click', () => {
   S.chars.forEach(c => { const cu = st.cards[c.id]; if (cu && cu.imgAuto) { delete cu.img; delete cu.imgAuto; } });
   save(); renderCards(); picUI(); toast('Wiki pictures removed.');
@@ -1371,8 +1372,12 @@ document.addEventListener('keydown', e => {
   st = SB.getState(GAME);
   if (st.now == null) { location.replace('index.html'); return; }
   SB.loadImages(GAME).then(m => { IMGS = m; if (S) renderCards(); });
-  SB.catalog().then(cat => { const t = cat && cat.titles.find(t => t.id === GAME); picWiki = (t && t.wiki) || null; if (S) picUI(); });
+  const catP = SB.catalog().then(cat => { const t = cat && cat.titles.find(t => t.id === GAME); picWiki = (t && t.wiki) || null; });
   try { S = await SB.load(GAME); } catch (e) { document.body.innerHTML = '<p style="padding:40px">Could not load the story data. <a href="index.html">Back</a></p>'; return; }
+  catP.then(() => {
+    picUI();
+    if (st.autoPics) { delete st.autoPics; st.picsTried = true; save(); if (picWiki) setTimeout(() => findPictures(true), 800); }
+  });
   SB.applyBackground(S);
   // boards saved before every episode had its own step: map the old step index to its episode
   const OLD = { breakingbad: [101,102,103,105,106,107,202,203,205,206,208,209,211,212,213,301,303,306,307,308,311,312,313,401,404,408,410,411,412,413,501,502,503,505,507,508,509,511,513,514,515,516] };
