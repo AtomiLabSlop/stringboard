@@ -18,6 +18,10 @@
 .soon{margin:-8px 0 0;color:var(--muted);font-size:var(--sl-font-size-small)}.soon a{color:var(--md-primary)}
 .mlnote{margin-top:12px;padding:12px 16px;border:0;border-radius:12px;background:var(--md-tertiary-container);font-size:var(--sl-font-size-small);color:var(--md-on-tertiary-container)}
 .behind{display:block;margin-top:4px;color:var(--md-sys-color-on-surface-variant,#555)}.behind a{color:inherit}
+.lastbox::part(base){border:0;background:none;border-radius:12px}
+.lastbox::part(header){padding:8px 0;font-size:14px;font-weight:500;color:var(--md-on-surface)}
+.lastbox::part(content){padding:4px 0 0}
+.lastbox #last::part(form-control-label){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .checkrow{display:flex;gap:12px;align-items:center;margin-top:10px}.checkrow .status{margin:0;min-height:0}
 .mlnote b{color:var(--ink);font-weight:600}.mlnote p{margin:2px 0 0}
 #mlProg{margin-top:10px}#mlProg sl-progress-bar{--height:8px}
@@ -55,6 +59,7 @@
     </sl-input>
 
     <div id="lastWrap" class="hidden">
+     <sl-details id="lastBox" class="lastbox" summary="What happened last? (optional)">
       <sl-textarea id="last" size="medium" label="What did you do last? (optional)" placeholder="e.g. Did my first drug deal with Jason's friend" rows="3" resize="auto"
         help-text="Describe your latest mission or a character you just met, in any words. We use it to move the board a bit further into the chapter, without showing anything you haven't seen."></sl-textarea>
       <div class="checkrow"><sl-button id="check" size="small" outline disabled>Check</sl-button><p class="status" id="status" aria-live="polite"></p></div>
@@ -63,6 +68,7 @@
         <p id="mlText"></p>
         <div id="mlProg" class="hidden"><sl-progress-bar id="mlBar" value="0" label="Downloading language model"></sl-progress-bar><p class="help" id="mlBarText"></p></div>
       </div>
+     </sl-details>
     </div>
 
     <div class="reveal">
@@ -182,7 +188,8 @@ game.addEventListener('sl-change',async()=>{
     if(a&&a.aired>a.covered)$('#chHelp').innerHTML+=` <span class="behind">This board covers up to ${SB.fmtPos('series',a.covered)}. Newer episodes have aired and are on their way. <a href="https://www.tvmaze.com" target="_blank" rel="noopener">Episode dates: TVmaze</a></span>`;}
   // the optional "what happened last" field speaks the title's language
   const isGame=SB.typeOf(S)==='game';
-  last.label=isGame?'What did you do last? (optional)':'What happened last? (optional)';
+  last.label=isGame?'What did you do last? (optional)':'What happened last? (optional)';$('#lastBox').summary=last.label;
+  if(last.value.trim())$('#lastBox').open=true;   // a restored answer is shown, not hidden away
   last.placeholder=isGame?"e.g. Did my first drug deal with Jason's friend":SB.typeOf(S)==='book'?'e.g. The scene where they find the hidden room':'e.g. The scene where he meets the lawyer';
   last.helpText=isGame?last.dataset.gameHelp:'Describe the last scene you remember, in any words. We use it to move the board a bit further, without showing anything you haven\'t seen.';
   const st=SB.getState(game.value),c=$('#cont');
