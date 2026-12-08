@@ -679,7 +679,7 @@ function placeCardPanel(id) {
 $$('#cpImg sl-button').forEach(b => b.addEventListener('click', () => {
   const id = openCard, v = b.dataset.v; if (!id) return;
   $('#cpUrlRow').hidden = v !== 'url';
-  if (v === 'default') { delete custom(id).img; save(); renderCards(); openCardPanel(id); }
+  if (v === 'default') { delete custom(id).img; delete custom(id).imgAuto; save(); renderCards(); openCardPanel(id); }
   if (v === 'file') $('#cpFile').click();
   if (v === 'url') { $$('#cpImg sl-button').forEach(x => x.variant = x === b ? 'primary' : 'default'); setTimeout(() => $('#cpUrl').focus(), 50); }
 }));
@@ -690,7 +690,7 @@ function setCardImageFromFile(id, f) {
   im.onload = () => {
     const k = Math.min(1, 360 / Math.max(im.width, im.height)), cv = document.createElement('canvas');
     cv.width = im.width * k; cv.height = im.height * k; cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height);
-    custom(id).img = cv.toDataURL('image/jpeg', .82); URL.revokeObjectURL(im.src); save(); renderCards();
+    delete custom(id).imgAuto; custom(id).img = cv.toDataURL('image/jpeg', .82); URL.revokeObjectURL(im.src); save(); renderCards();
     if (openCard === id) openCardPanel(id);
   };
   im.onerror = () => toast('Could not read that image.');
@@ -699,7 +699,7 @@ function setCardImageFromFile(id, f) {
 function setCardImageFromUrl(id, u) {
   u = (u || '').trim().split(/\s+/)[0];
   if (!/^https?:\/\//i.test(u)) return false;
-  custom(id).img = u; save(); renderCards(); if (openCard === id) openCardPanel(id); return true;
+  delete custom(id).imgAuto; custom(id).img = u; save(); renderCards(); if (openCard === id) openCardPanel(id); return true;
 }
 $('#cpFile').addEventListener('change', e => { if (openCard) setCardImageFromFile(openCard, e.target.files[0]); e.target.value = ''; });
 $('#cpUrl').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('#cpUrlGo').click(); } });
@@ -793,6 +793,56 @@ function syncSettings() {
 [['#sCard', 'cardSize'], ['#sImg', 'imgSize'], ['#sFont', 'fontSize'], ['#sTilt', 'tilt'], ['#sTen', 'tension']].forEach(([sel, k]) =>
   $(sel).addEventListener('sl-input', e => { st.set[k] = +e.target.value; save(); applySettings(); }));
 $('#sRound').addEventListener('sl-change', e => { st.set.rounded = e.target.checked; save(); applySettings(); });
+
+/* ---------- pictures from the title's fan wiki (Fandom), on request, for this device only ----------
+   We host no pictures: each card gets the address of the wiki's own infobox picture, the same as pasting
+   it into "From link". One character at a time with a pause, so the wiki isn't flooded. */
+let picWiki = null, picBusy = false;
+const picWords = s => String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 2 && !['the', 'and', 'von', 'van', 'del', 'mrs', 'lady', 'lord', 'sir', 'jr'].includes(w));
+async function picFor(name) {
+  const api = q => fetch('https://' + picWiki + '/api.php?' + new URLSearchParams({ format: 'json', origin: '*', ...q })).then(r => { if (!r.ok) throw new Error('http'); return r.json(); });
+  const s = await api({ action: 'query', list: 'search', srsearch: name, srlimit: 5, srnamespace: 0 });
+  // the page title has to share the name's words (two of them for full names), so "Skyler White" never gets Walter
+  const nw = picWords(name), need = Math.min(2, nw.length); let best = null, bs = 0;
+  const hits = (s.query && s.query.search) || [];
+  if (!nw.length) best = hits.find(h => h.title.toLowerCase() === name.toLowerCase());   // one-letter names like "K": exact title only
+  else for (const h of hits) { const tw = picWords(h.title), sc = nw.filter(w => tw.includes(w)).length; if (sc > bs) { bs = sc; best = h; } }
+  if (!best || bs < need) return null;
+  await new Promise(r => setTimeout(r, 250));
+  const p = await api({ action: 'parse', page: best.title, prop: 'text', redirects: 1 });
+  const doc = new DOMParser().parseFromString(p.parse.text['*'], 'text/html');
+  const im = doc.querySelector('.pi-image img, figure.pi-image img, .infobox img');
+  let src = im && (im.getAttribute('data-src') || im.getAttribute('src'));
+  if (!src || src.startsWith('data:') || !/^https:\/\/static\.wikia\.nocookie\.net\//.test(src)) return null;
+  return src.replace(/\/scale-to-width-down\/\d+/, '/scale-to-width-down/400');
+}
+function picUI() {
+  const auto = S.chars.some(c => (st.cards[c.id] || {}).imgAuto);
+  $('#picBox').hidden = !picWiki; $('#picClear').hidden = !auto;
+  if (picWiki && !picBusy) $('#picFind').textContent = auto ? 'Find missing pictures' : 'Find pictures';
+}
+async function findPictures() {
+  if (picBusy || !picWiki) return; picBusy = true;
+  const btn = $('#picFind'); btn.loading = true;
+  const todo = S.chars.filter(c => !c.note && !c.grp && !(st.cards[c.id] || {}).img);
+  let found = 0, failed = false;
+  for (const [i, c] of todo.entries()) {
+    btn.textContent = `Finding ${i + 1} / ${todo.length}`;
+    try {
+      const src = await picFor(c.n);
+      if (src && !(st.cards[c.id] || {}).img) { custom(c.id).img = src; custom(c.id).imgAuto = true; found++; renderCards(); }
+    } catch (e) { failed = true; break; }
+    await new Promise(r => setTimeout(r, 250));
+  }
+  save(); picBusy = false; btn.loading = false; picUI();
+  toast(failed ? `The wiki stopped answering after ${found} picture${found === 1 ? '' : 's'}. Try again in a few minutes.`
+    : found ? `Found ${found} picture${found === 1 ? '' : 's'}${todo.length > found ? `, ${todo.length - found} not on the wiki` : ''}.` : 'No new pictures found on the wiki.');
+}
+$('#picFind').addEventListener('click', findPictures);
+$('#picClear').addEventListener('click', () => {
+  S.chars.forEach(c => { const cu = st.cards[c.id]; if (cu && cu.imgAuto) { delete cu.img; delete cu.imgAuto; } });
+  save(); renderCards(); picUI(); toast('Wiki pictures removed.');
+});
 $('#sCardRound').addEventListener('sl-change', e => { st.set.cardRounded = e.target.checked; save(); applySettings(); });
 ['shape', 'style', 'font', 'bg', 'frame', 'strW', 'grpShow'].forEach(k => $('#g-' + k).addEventListener('sl-change', e => { st.set[k] = e.target.value; save(); applySettings(); syncSettings(); }));
 $('#g-facts').addEventListener('sl-change', e => {             // board-wide choice replaces every card's own choice
@@ -1321,6 +1371,7 @@ document.addEventListener('keydown', e => {
   st = SB.getState(GAME);
   if (st.now == null) { location.replace('index.html'); return; }
   SB.loadImages(GAME).then(m => { IMGS = m; if (S) renderCards(); });
+  SB.catalog().then(cat => { const t = cat && cat.titles.find(t => t.id === GAME); picWiki = (t && t.wiki) || null; if (S) picUI(); });
   try { S = await SB.load(GAME); } catch (e) { document.body.innerHTML = '<p style="padding:40px">Could not load the story data. <a href="index.html">Back</a></p>'; return; }
   SB.applyBackground(S);
   // boards saved before every episode had its own step: map the old step index to its episode

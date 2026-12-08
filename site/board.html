@@ -135,6 +135,11 @@
             </sl-radio-group>
             <sl-switch id="sRound" size="small">Rounded image corners</sl-switch>
           </div>
+          <div class="ctl" id="picBox">
+            <p class="tip" id="picTip">Boards come without pictures. You can fetch character pictures from the title's fan wiki: they load straight from the wiki and are saved only on this device.</p>
+            <div class="picrow"><sl-button size="small" id="picFind"><sl-icon slot="prefix" name="image"></sl-icon>Find pictures</sl-button><sl-button size="small" variant="text" id="picClear" hidden>Remove them</sl-button></div>
+            <p class="tip">Wiki pictures can show a character as they look later in the story. Pictures you set yourself are never replaced.</p>
+          </div>
         </section>
         <sl-divider></sl-divider>
         <section class="sec"><h3>Text</h3>
@@ -216,7 +221,7 @@
         <div id="cpImgWrap">
           <sl-divider></sl-divider>
           <section class="sec"><h3>Image</h3>
-            <p class="tip imgnote">Boards come without pictures because of copyright. You can add any image you like: it stays on this device and only you see it.</p>
+            <p class="tip imgnote">Boards come without pictures because of copyright. Add any image you like, or fetch pictures from the fan wiki in Settings › Cards. Either way they stay on this device and only you see them.</p>
             <sl-button-group label="Image source" id="cpImg">
               <sl-button size="small" data-v="default">Default</sl-button>
               <sl-button size="small" data-v="file"><sl-icon slot="prefix" name="upload"></sl-icon>Upload…</sl-button>

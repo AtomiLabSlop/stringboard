@@ -432,3 +432,5 @@ sl-switch[checked]::part(thumb){transform:none}
 .zoom{z-index:1300;transform:translateZ(0)}
 .top.card-surface{z-index:1600}
 .tray.card-surface{z-index:1601}   /* no own layer here: it would change how their see-through blur looks */
+
+.picrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
