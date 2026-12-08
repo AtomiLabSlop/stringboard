@@ -119,6 +119,9 @@ def main():
         if upcoming:
             n = min(upcoming, key=lambda e: (e['season'], e['number']))
             rec.update(next=n['season'] * 100 + n['number'], nextAt=n['airdate'])
+        # episodes per season, for the landing page's Season / Episode fields (seasons that have started airing)
+        started = {e['season'] for e in aired}
+        rec['seasons'] = {str(n): sum(1 for e in eps if e['season'] == n) for n in sorted(started)}
         shows[sid] = rec
         new = sorted((e for e in aired if e['season'] * 100 + e['number'] > covered), key=lambda e: (e['season'], e['number']))
         if new: behind.append((entry, board, new))

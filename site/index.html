@@ -22,6 +22,8 @@
 .lastbox::part(header){padding:8px 0;font-size:14px;font-weight:500;color:var(--md-on-surface)}
 .lastbox::part(content){padding:4px 0 0}
 .lastbox #last::part(form-control-label){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.posrow{display:grid;gap:16px}.posrow.pair{grid-template-columns:3fr 2fr;align-items:end}
+.poshelp{font-size:13px;line-height:1.45;color:var(--md-on-surface-variant);margin-top:calc(6px - var(--sb-gap,22px))}
 .checkrow{display:flex;gap:12px;align-items:center;margin-top:10px}.checkrow .status{margin:0;min-height:0}
 .mlnote b{color:var(--ink);font-weight:600}.mlnote p{margin:2px 0 0}
 #mlProg{margin-top:10px}#mlProg sl-progress-bar{--height:8px}
@@ -53,10 +55,12 @@
   <p class="soon hidden" id="soon">Nothing here yet. <a href="#request" data-req>Request a board</a>.</p>
 
   <div id="step2" class="hidden">
+     <div class="posrow" id="posrow">
       <sl-select id="part" size="medium" hidden></sl-select>
     <sl-input id="chapter" label="Chapter" autocomplete="off" placeholder="Enter chapter number, e.g. 1" size="medium">
-      <div slot="help-text" id="chHelp"></div>
     </sl-input>
+     </div>
+     <div class="poshelp" id="chHelp"></div>
 
     <div id="lastWrap" class="hidden">
      <sl-details id="lastBox" class="lastbox" summary="What happened last? (optional)">
@@ -111,7 +115,13 @@ const game=$('#game'),ch=$('#chapter'),last=$('#last'),all=$('#all'),start=$('#s
 let S=null;
 last.dataset.gameHelp=last.helpText;
 const part=$('#part');
-const chNum=()=>SB.posOf(S,ch.value,+part.value);
+let EPS=null;   // series: episodes per season, {"1": 10, "2": 13}
+const isSeries=()=>!!(S&&SB.typeOf(S)==='series');
+const chNum=()=>{
+  if(isSeries()){const s=+part.value,e=String(ch.value||'').trim();
+    if(!s||!/^\d{1,3}$/.test(e)||+e<1||(EPS&&EPS[s]&&+e>EPS[s]))return 0;return s*100+ +e;}
+  return SB.posOf(S,ch.value,+part.value);
+};
 const base=()=>SB.basePos(S,chNum());
 let checked=null; // {text, m}: result of the last Check, valid while the text is unchanged
 const lastText=()=>String(last.value||'').trim();
@@ -184,6 +194,17 @@ game.addEventListener('sl-change',async()=>{
   const U=SB.unitsOf(S||{type:entry&&entry.type});part.hidden=!SB.isSaga(S);
   if(SB.isSaga(S)){part.label=U.partLabel;part.placeholder='Choose a '+U.partLabel.toLowerCase()+'…';part.innerHTML='';S.parts.forEach((p,i)=>{const o=document.createElement('sl-option');o.value=String(i+1);o.textContent=p.n;part.append(o)});part.value='';}
   if(S){ch.label=U.label;ch.placeholder=U.placeholder;$('#chHelp').innerHTML=U.help;ch.inputmode=SB.typeOf(S)==='series'?'text':'numeric';}
+  // series: Season and Episode side by side; episode counts from the TVmaze check, else from the board itself
+  $('#posrow').classList.toggle('pair',isSeries());EPS=null;
+  if(isSeries()){
+    const a=(await airing())[game.value];EPS={};
+    if(a&&a.seasons)Object.entries(a.seasons).forEach(([k,v])=>{if(+k<=Math.floor(SB.maxChapter(S)/100)||+k<=Math.floor((a.covered||0)/100))EPS[k]=v});
+    S.steps.forEach(st=>{const k=Math.floor(st.ch/100);EPS[k]=Math.max(EPS[k]||0,st.ch%100)});
+    part.hidden=false;part.label='Season';part.placeholder='Season';part.innerHTML='';
+    Object.keys(EPS).map(Number).sort((x,y)=>x-y).forEach(k=>{const o=document.createElement('sl-option');o.value=String(k);o.textContent=`Season ${k} · ${EPS[k]} episodes`;part.append(o)});
+    part.value='';ch.label='Episode';ch.placeholder='e.g. 5';ch.inputmode='numeric';
+    $('#chHelp').innerHTML=`${Object.keys(EPS).length} seasons. Pick the season, then the last episode you finished. The board shows everything up to the end of it.`;
+  }
   // series: say when episodes have aired after what this board covers (dates from the scheduled TVmaze check)
   if(S&&SB.typeOf(S)==='series'){const a=(await airing())[game.value];
     if(a&&a.aired>a.covered)$('#chHelp').innerHTML+=` <span class="behind">This board covers up to ${SB.fmtPos('series',a.covered)}. Newer episodes have aired and are on their way. <a href="https://www.tvmaze.com" target="_blank" rel="noopener">Episode dates: TVmaze</a></span>`;}
@@ -200,7 +221,7 @@ game.addEventListener('sl-change',async()=>{
   update();
 });
 $('#check').addEventListener('click',async()=>{const b=$('#check');b.loading=true;await runCheck();b.loading=false});
-ch.addEventListener('sl-input',update);part.addEventListener('sl-change',update);last.addEventListener('sl-input',update);all.addEventListener('sl-change',update);
+ch.addEventListener('sl-input',update);part.addEventListener('sl-change',()=>{if(isSeries()&&EPS){const n=EPS[+part.value];ch.placeholder=n?`1–${n}`:'e.g. 5'}update()});last.addEventListener('sl-input',update);all.addEventListener('sl-change',update);
 ch.addEventListener('keydown',e=>{if(e.key==='Enter')start.click()});
 $('#reset').addEventListener('click',()=>{SB.applyBackground(null);$('#cat').value='game';syncCats();fillTitles();game.value='';ch.value='';last.value='';all.checked=false;S=null;$('#cont').classList.add('hidden');update();game.focus()});
 function go(now,reveal){
