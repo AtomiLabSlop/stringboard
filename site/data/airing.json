@@ -1,125 +1,232 @@
 {
  "_source": "Episode dates from TVmaze (tvmaze.com), CC BY-SA",
- "checked": "2026-12-02",
+ "checked": "2026-12-08",
  "shows": {
   "andor": {
    "tvmaze": 52341,
    "status": "Ended",
    "covered": 212,
    "aired": 212,
-   "airedAt": "2025-05-13"
+   "airedAt": "2025-05-13",
+   "seasons": {
+    "1": 12,
+    "2": 12
+   }
   },
   "bettercallsaul": {
    "tvmaze": 618,
    "status": "Ended",
    "covered": 613,
    "aired": 613,
-   "airedAt": "2022-08-15"
+   "airedAt": "2022-08-15",
+   "seasons": {
+    "1": 10,
+    "2": 10,
+    "3": 10,
+    "4": 10,
+    "5": 10,
+    "6": 13
+   }
   },
   "theboys": {
    "tvmaze": 15299,
    "status": "Ended",
    "covered": 508,
    "aired": 508,
-   "airedAt": "2026-05-20"
+   "airedAt": "2026-05-20",
+   "seasons": {
+    "1": 8,
+    "2": 8,
+    "3": 8,
+    "4": 8,
+    "5": 8
+   }
   },
   "breakingbad": {
    "tvmaze": 169,
    "status": "Ended",
    "covered": 516,
    "aired": 516,
-   "airedAt": "2013-09-29"
+   "airedAt": "2013-09-29",
+   "seasons": {
+    "1": 7,
+    "2": 13,
+    "3": 13,
+    "4": 13,
+    "5": 16
+   }
   },
   "dark": {
    "tvmaze": 17861,
    "status": "Ended",
    "covered": 308,
    "aired": 308,
-   "airedAt": "2020-06-27"
+   "airedAt": "2020-06-27",
+   "seasons": {
+    "1": 10,
+    "2": 8,
+    "3": 8
+   }
   },
   "expanse": {
    "tvmaze": 1825,
    "status": "Ended",
    "covered": 606,
    "aired": 606,
-   "airedAt": "2022-01-14"
+   "airedAt": "2022-01-14",
+   "seasons": {
+    "1": 10,
+    "2": 13,
+    "3": 13,
+    "4": 10,
+    "5": 10,
+    "6": 6
+   }
   },
   "got": {
    "tvmaze": 82,
    "status": "Ended",
    "covered": 806,
    "aired": 806,
-   "airedAt": "2019-05-19"
+   "airedAt": "2019-05-19",
+   "seasons": {
+    "1": 10,
+    "2": 10,
+    "3": 10,
+    "4": 10,
+    "5": 10,
+    "6": 10,
+    "7": 7,
+    "8": 6
+   }
   },
   "hotd": {
    "tvmaze": 44778,
    "status": "Running",
    "covered": 308,
    "aired": 308,
-   "airedAt": "2026-08-09"
+   "airedAt": "2026-08-09",
+   "seasons": {
+    "1": 10,
+    "2": 8,
+    "3": 8
+   }
   },
   "tloutv": {
    "tvmaze": 46562,
    "status": "Running",
    "covered": 207,
    "aired": 207,
-   "airedAt": "2025-05-25"
+   "airedAt": "2025-05-25",
+   "seasons": {
+    "1": 9,
+    "2": 7
+   }
   },
   "lost": {
    "tvmaze": 123,
    "status": "Ended",
    "covered": 618,
    "aired": 618,
-   "airedAt": "2010-05-23"
+   "airedAt": "2010-05-23",
+   "seasons": {
+    "1": 25,
+    "2": 24,
+    "3": 23,
+    "4": 14,
+    "5": 17,
+    "6": 18
+   }
   },
   "madmen": {
    "tvmaze": 385,
    "status": "Ended",
    "covered": 714,
    "aired": 714,
-   "airedAt": "2015-05-17"
+   "airedAt": "2015-05-17",
+   "seasons": {
+    "1": 13,
+    "2": 13,
+    "3": 13,
+    "4": 13,
+    "5": 13,
+    "6": 13,
+    "7": 14
+   }
   },
   "mrrobot": {
    "tvmaze": 1871,
    "status": "Ended",
    "covered": 413,
    "aired": 413,
-   "airedAt": "2019-12-22"
+   "airedAt": "2019-12-22",
+   "seasons": {
+    "1": 10,
+    "2": 12,
+    "3": 10,
+    "4": 13
+   }
   },
   "narcos": {
    "tvmaze": 2705,
    "status": "Ended",
    "covered": 310,
    "aired": 310,
-   "airedAt": "2017-09-01"
+   "airedAt": "2017-09-01",
+   "seasons": {
+    "1": 10,
+    "2": 10,
+    "3": 10
+   }
   },
   "ozark": {
    "tvmaze": 13417,
    "status": "Ended",
    "covered": 414,
    "aired": 414,
-   "airedAt": "2022-04-29"
+   "airedAt": "2022-04-29",
+   "seasons": {
+    "1": 10,
+    "2": 10,
+    "3": 10,
+    "4": 14
+   }
   },
   "peakyblinders": {
    "tvmaze": 269,
    "status": "Running",
    "covered": 606,
    "aired": 606,
-   "airedAt": "2022-04-03"
+   "airedAt": "2022-04-03",
+   "seasons": {
+    "1": 6,
+    "2": 6,
+    "3": 6,
+    "4": 6,
+    "5": 6,
+    "6": 6
+   }
   },
   "severance": {
    "tvmaze": 44933,
    "status": "Running",
    "covered": 210,
    "aired": 210,
-   "airedAt": "2025-03-21"
+   "airedAt": "2025-03-21",
+   "seasons": {
+    "1": 9,
+    "2": 10
+   }
   },
   "shogun": {
    "tvmaze": 37336,
    "status": "Running",
    "covered": 110,
    "aired": 110,
-   "airedAt": "2024-04-23"
+   "airedAt": "2024-04-23",
+   "seasons": {
+    "1": 10
+   }
   },
   "silo": {
    "tvmaze": 38052,
@@ -128,56 +235,108 @@
    "aired": 310,
    "airedAt": "2026-09-04",
    "next": 401,
-   "nextAt": "2027-07-09"
+   "nextAt": "2027-07-09",
+   "seasons": {
+    "1": 10,
+    "2": 10,
+    "3": 10
+   }
   },
   "slowhorses": {
    "tvmaze": 45039,
    "status": "Running",
    "covered": 606,
    "aired": 606,
-   "airedAt": "2026-10-21"
+   "airedAt": "2026-10-21",
+   "seasons": {
+    "1": 6,
+    "2": 6,
+    "3": 6,
+    "4": 6,
+    "5": 6,
+    "6": 6
+   }
   },
   "sopranos": {
    "tvmaze": 527,
    "status": "Ended",
    "covered": 621,
    "aired": 621,
-   "airedAt": "2007-06-10"
+   "airedAt": "2007-06-10",
+   "seasons": {
+    "1": 13,
+    "2": 13,
+    "3": 13,
+    "4": 13,
+    "5": 13,
+    "6": 21
+   }
   },
   "strangerthings": {
    "tvmaze": 2993,
    "status": "Ended",
    "covered": 508,
    "aired": 508,
-   "airedAt": "2025-12-31"
+   "airedAt": "2025-12-31",
+   "seasons": {
+    "1": 8,
+    "2": 9,
+    "3": 8,
+    "4": 9,
+    "5": 8
+   }
   },
   "succession": {
    "tvmaze": 23470,
    "status": "Ended",
    "covered": 410,
    "aired": 410,
-   "airedAt": "2023-05-28"
+   "airedAt": "2023-05-28",
+   "seasons": {
+    "1": 10,
+    "2": 10,
+    "3": 9,
+    "4": 10
+   }
   },
   "twinpeaks": {
    "tvmaze": 156,
    "status": "Ended",
    "covered": 318,
    "aired": 318,
-   "airedAt": "2017-09-03"
+   "airedAt": "2017-09-03",
+   "seasons": {
+    "1": 8,
+    "2": 22,
+    "3": 18
+   }
   },
   "westworld": {
    "tvmaze": 1371,
    "status": "Ended",
    "covered": 408,
    "aired": 408,
-   "airedAt": "2022-08-14"
+   "airedAt": "2022-08-14",
+   "seasons": {
+    "1": 10,
+    "2": 10,
+    "3": 8,
+    "4": 8
+   }
   },
   "thewire": {
    "tvmaze": 179,
    "status": "Ended",
    "covered": 510,
    "aired": 510,
-   "airedAt": "2008-03-09"
+   "airedAt": "2008-03-09",
+   "seasons": {
+    "1": 13,
+    "2": 12,
+    "3": 12,
+    "4": 13,
+    "5": 10
+   }
   }
  }
 }
