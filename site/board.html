@@ -230,6 +230,17 @@
             <p class="tip" id="cpCredit" hidden></p>
             <input type="file" id="cpFile" accept="image/*" hidden>
             <div class="urlrow" id="cpUrlRow" hidden><sl-input id="cpUrl" type="url" size="small" placeholder="https://…/image.jpg" label="Image link"></sl-input><sl-button id="cpUrlGo" size="small" variant="primary">Use</sl-button></div>
+            <sl-details id="avBox" summary="Make a portrait">
+              <div class="avwrap"><img id="avPrev" alt="Portrait preview" width="96" height="96"><div class="avbtns"><sl-button id="avUse" size="small" variant="primary">Use on card</sl-button><sl-button id="avShuffle" size="small" outline><sl-icon slot="prefix" name="shuffle"></sl-icon>Shuffle</sl-button></div></div>
+              <div class="avrow"><span>Skin</span><div class="avsw" data-k="skin"></div></div>
+              <div class="avrow"><span>Hair</span><div class="avsw" data-k="hairColor"></div></div>
+              <sl-select id="avHair" size="small" label="Hair style" hoist></sl-select>
+              <sl-select id="avFace" size="small" label="Face" hoist></sl-select>
+              <sl-select id="avBeard" size="small" label="Facial hair" hoist></sl-select>
+              <sl-select id="avGlasses" size="small" label="Glasses" hoist></sl-select>
+              <div class="avrow"><span>Top</span><div class="avsw" data-k="shirt"></div></div>
+              <div class="avrow"><span>Backdrop</span><div class="avsw" data-k="bg"></div></div>
+            </sl-details>
             <p class="tip">Faster: drop an image or image link onto the card, or copy an image or link and press Ctrl+V (⌘V on Mac) while pointing at the card.</p>
           </section>
         </div>
@@ -256,11 +267,6 @@
 
 <footer class="tray card-surface">
   <div class="ledge">
-    <div class="tools" role="toolbar" aria-label="Tools">
-      <button class="tool" id="tPointer" type="button" aria-pressed="true" title="Pointer (V): move cards, open settings"><sl-icon name="arrow_selector_tool"></sl-icon></button>
-      <button class="tool" id="tHand" type="button" aria-pressed="false" title="Hand (H): only move around the board"><sl-icon name="pan_tool"></sl-icon></button>
-      <button class="tool" id="tSelect" type="button" aria-pressed="false" title="Select (M): drag a box round cards, then drag them together"><sl-icon name="select"></sl-icon></button>
-    </div>
     <div class="pensizes card-surface" id="penSizes" hidden>
       <sl-button-group label="Marker size">
         <sl-button size="small" data-v="fine"><span class="ln" style="--w:2px"></span>Fine</sl-button>
@@ -272,7 +278,12 @@
     <div class="sw pens" id="swPen"></div>
     <button class="eraser" id="eraser" type="button" aria-label="Eraser" aria-pressed="false"><sl-icon name="ink_eraser"></sl-icon></button>
   </div>
-  <div class="traymid"><sl-button id="arrangeTray" size="small" outline><sl-icon slot="prefix" name="diagram-3"></sl-icon>Auto-arrange</sl-button></div>
+  <div class="traymid">
+  <div class="tools" role="toolbar" aria-label="Tools">
+      <button class="tool" id="tPointer" type="button" aria-pressed="true" title="Pointer (V): move cards, open settings"><sl-icon name="arrow_selector_tool"></sl-icon></button>
+      <button class="tool" id="tSelect" type="button" aria-pressed="false" title="Select (M): drag a box round cards, then drag them together"><sl-icon name="select"></sl-icon></button>
+    </div>
+  <sl-button id="arrangeTray" size="small" outline><sl-icon slot="prefix" name="diagram-3"></sl-icon>Auto-arrange</sl-button></div>
   <div class="trayr">
     <div class="pads">
       <div class="pad" data-color="yellow" title="Drag a note onto the board"><sl-icon name="sticky_note_2"></sl-icon></div>
@@ -337,5 +348,6 @@
 
 <script src="js/story.js?v=__V__"></script>
 <script src="js/about.js?v=__V__"></script>
+<script src="js/avatar.js?v=__V__"></script>
 <script src="js/board.js?v=__V__"></script>
 </body></html>

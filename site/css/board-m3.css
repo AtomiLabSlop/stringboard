@@ -440,10 +440,22 @@ sl-switch[checked]::part(thumb){transform:none}
 .tool{width:44px;height:48px;border:0;border-radius:12px;background:none;color:var(--md-on-surface-variant);display:grid;place-items:center;font-size:22px;cursor:pointer}
 .tool:hover{background:color-mix(in srgb,transparent,var(--md-on-surface) var(--md-hover))}
 .tool[aria-pressed=true]{background:var(--md-primary-container);color:var(--md-on-primary-container)}
-.board.hand,.board.hand *{cursor:grab!important}.board.hand.panning,.board.hand.panning *{cursor:grabbing!important}
 .board.selecting,.board.selecting *{cursor:crosshair!important}
 .board.selecting .selbox,.board.selecting .selbox *{cursor:move!important}
 .marquee{position:absolute;border:1.5px dashed var(--md-primary);background:color-mix(in srgb,var(--md-primary) 8%,transparent);border-radius:4px;pointer-events:none;z-index:900}
 .selbox{position:absolute;border:2px solid var(--md-primary);border-radius:10px;background:color-mix(in srgb,var(--md-primary) 5%,transparent);z-index:5;pointer-events:none}
 #cards .card.sel{outline:2px solid var(--md-primary);outline-offset:-2px}
 @media (max-width:640px){.tools{display:none}}   /* phones: one finger already moves the board */
+/* tools sit in the middle of the tray with Auto-arrange */
+.traymid{display:flex;align-items:center;gap:10px}
+/* portrait maker */
+#avBox{margin-top:10px}
+#avBox::part(content){display:flex;flex-direction:column;gap:10px}
+.avwrap{display:flex;gap:12px;align-items:center}
+.avwrap img{width:96px;height:96px;border-radius:12px;flex:none;background:var(--md-surface-container-highest)}
+.avbtns{display:flex;flex-direction:column;gap:6px}
+.avrow{display:flex;align-items:center;gap:10px}
+.avrow>span{width:64px;flex:none;font-size:13px;color:var(--md-on-surface-variant)}
+.avsw{display:flex;flex-wrap:wrap;gap:6px}
+.avsw button{width:24px;height:24px;border-radius:50%;border:1px solid rgba(0,0,0,.18);background:var(--c);cursor:pointer;padding:0}
+.avsw button[aria-pressed=true]{outline:2px solid var(--md-primary);outline-offset:2px}

@@ -82,7 +82,7 @@ function buildCards() {
     d.querySelector('img').addEventListener('error', e => { e.target.dataset.failed = e.target.getAttribute('src') || ''; e.target.parentNode.classList.remove('has'); });
     d.querySelector('img').addEventListener('load', e => { delete e.target.dataset.failed; });
     cardsEl.append(d); els[c.id] = d;
-    dragify(d, () => st.pos[c.id] || { x: c.x, y: c.y }, p => { moveGroup(c.id, p); st.pos[c.id] = p; }, () => { if (flipped.has(c.id) || expanded.has(c.id)) cornerClick(c.id); });
+    dragify(d, () => st.pos[c.id] || { x: c.x, y: c.y }, p => { moveGroup(c.id, p); st.pos[c.id] = p; }, () => openCardPanel(c.id));
     // double-click a card to open its settings (not on the corner, which turns it over)
     d.addEventListener('dblclick', e => { if (mode || performance.now() - cornerTap < 600 || e.target.closest('.cset,.txt')) return; openCardPanel(c.id); });
     d.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCardPanel(c.id); } });
@@ -94,7 +94,7 @@ const XSVG = `<svg class="xx" viewBox="0 0 100 100" preserveAspectRatio="none" a
 const flipped = new Set(), expanded = new Set();
 /* turning a card over: the whole corner square counts, including the cut-out hole where the pointer would otherwise hit the board */
 document.addEventListener('pointerdown', e => {
-  if (e.button > 0 || mode === 'hand' || mode === 'select') return;
+  if (e.button > 0 || mode === 'select') return;
   // the top-most card under the pointer whose corner square holds the point
   const d = [...document.querySelectorAll('#cards .card.hot')].sort((m, n) => n.style.zIndex - m.style.zIndex).find(d => {
     const k = d.querySelector('.corner'); if (!k || getComputedStyle(k).display === 'none') return false;
@@ -276,7 +276,7 @@ board.addEventListener('wheel', () => requestAnimationFrame(drawGroups), { passi
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && modifyKey) toggleModify(modifyKey); });
 const custom = id => (st.cards[id] = st.cards[id] || {});
 /* Stacking: cards under strings 10+, strings 500, cards over strings 600+, notes 900, pins 1000. Last moved card is highest in its layer. */
-function cardZ(id) { const i = st.order.indexOf(id); return ((st.cards[id] || {}).over ? 600 : 10) + (i < 0 ? 0 : i + 1); }
+function cardZ(id) { const i = st.order.indexOf(id); return ((st.cards[id] || {}).over || flipped.has(id) ? 600 : 10) + (i < 0 ? 0 : i + 1); }
 function bringToFront(id) { st.order = st.order.filter(x => x !== id).concat(id); S.chars.forEach(c => { els[c.id].style.zIndex = cardZ(c.id); }); }
 function roleAt(c, v) { let r = c.r; (c.rs || []).forEach(([s, t]) => { if (s <= v) r = t; }); return r; }
 
@@ -583,7 +583,7 @@ board.addEventListener('pointerdown', e => {
 /* drag the empty board to pan */
 board.addEventListener('pointerdown', e => {
   // the hand tool pans from anywhere, cards included; otherwise only the empty board pans
-  if ((mode && mode !== 'hand') || e.button > 0 || e.target.closest(mode === 'hand' ? '.panel,#noteBar,.zoom,.capfloat' : '.card,.note,.panel,#noteBar,.zoom,.grpbox')) return;
+  if (mode || e.button > 0 || e.target.closest('.card,.note,.panel,#noteBar,.zoom,.grpbox')) return;
   const sx = e.clientX, sy = e.clientY, p0 = { ...pan }; let moved = false;
   const mv = ev => { if (pinched) return; const dx = ev.clientX - sx, dy = ev.clientY - sy; if (!moved && Math.hypot(dx, dy) < 4) return; moved = true; board.classList.add('panning'); pan.x = p0.x + dx; pan.y = p0.y + dy; layout(); };
   const up = () => { board.removeEventListener('pointermove', mv); board.removeEventListener('pointerup', up); board.removeEventListener('pointercancel', up); board.classList.remove('panning'); if (moved && openCard) placeCardPanel(openCard); };
@@ -645,13 +645,46 @@ function openCardPanel(id) {
   $('#cpFactsMode').value = factsMode(id);
   $('#cpImgWrap').hidden = !!c.note;
   const def = IMGS[id]; $('#cpCredit').hidden = !(def && def.credit && !cu.img); $('#cpCredit').textContent = def && def.credit ? 'Default image: ' + def.credit : '';
-  const kind = cu.img ? (cu.img.startsWith('data:') ? 'file' : 'url') : 'default';
+  const kind = cu.img ? (cu.av && cu.img.startsWith('data:image/svg') ? 'avatar' : cu.img.startsWith('data:') ? 'file' : 'url') : 'default';
   $$('#cpImg sl-button').forEach(b => b.variant = b.dataset.v === kind ? 'primary' : 'default');
   $('#cpUrlRow').hidden = kind !== 'url'; $('#cpUrl').value = kind === 'url' ? cu.img : '';
   $('#cpN').value = cu.n || c.n; $('#cpR').value = cu.r || roleAt(c, view);
-  $('#cardPanel').hidden = false;
+  avUI(id);
+  $('#cardPanel').hidden = false; $('#cardPanel').scrollTop = 0; $$('#cardPanel sl-details').forEach(x => x.open = false);
   placeCardPanel(id);
 }
+/* ---------- portrait maker: a simple drawn bust, kept as the card's own picture ---------- */
+let avDraft = null;
+function avUI(id) {
+  avDraft = { ...AV.random(id), ...((st.cards[id] || {}).av || {}) };
+  avPaint();
+}
+function avPaint() {
+  if (!avDraft) return;
+  $('#avPrev').src = AV.url(avDraft);
+  $$('.avsw').forEach(w => w.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', avDraft[w.dataset.k] === b.dataset.v)));
+  [['#avHair', 'hair'], ['#avFace', 'face'], ['#avBeard', 'beard'], ['#avGlasses', 'glasses']].forEach(([sel, k]) => { $(sel).value = avDraft[k]; });
+}
+(() => {
+  const NAMES = { skin: 'Skin', hairColor: 'Hair colour', shirt: 'Top', bg: 'Backdrop' };
+  $$('.avsw').forEach(w => AV.OPTS[w.dataset.k].forEach((v, i) => {
+    const b = document.createElement('button'); b.type = 'button'; b.dataset.v = v; b.style.setProperty('--c', v);
+    b.setAttribute('aria-label', NAMES[w.dataset.k] + ' ' + (i + 1));
+    b.onclick = () => { avDraft[w.dataset.k] = v; avPaint(); }; w.append(b);
+  }));
+  [['#avHair', 'hair'], ['#avFace', 'face'], ['#avBeard', 'beard'], ['#avGlasses', 'glasses']].forEach(([sel, k]) => {
+    const el = $(sel);
+    (AV.OPTS[k] || Object.keys(AV.NAMES[k])).forEach(v => { const o = document.createElement('sl-option'); o.value = v; o.textContent = AV.NAMES[k][v]; el.append(o); });
+    el.addEventListener('sl-change', () => { if (avDraft && el.value) { avDraft[k] = el.value; avPaint(); } });
+  });
+  $('#avShuffle').addEventListener('click', () => { avDraft = AV.random(Math.random()); avPaint(); });
+  $('#avUse').addEventListener('click', () => {
+    const id = openCard; if (!id || !avDraft) return;
+    const cu = custom(id); cu.av = { ...avDraft }; cu.img = AV.url(avDraft); delete cu.imgAuto;
+    save(); renderCards(); const y = $('#cardPanel').scrollTop; openCardPanel(id); $('#avBox').open = true; $('#cardPanel').scrollTop = y;
+    toast('Portrait pinned to the card.');
+  });
+})();
 /* Put the card panel on whichever side of the board has room, so it never covers the card itself. */
 /* card settings always dock on the right, like every other panel; if the card would end up under it,
    the view glides left just enough to keep the card in sight */
@@ -680,7 +713,7 @@ function placeCardPanel(id) {
 $$('#cpImg sl-button').forEach(b => b.addEventListener('click', () => {
   const id = openCard, v = b.dataset.v; if (!id) return;
   $('#cpUrlRow').hidden = v !== 'url';
-  if (v === 'default') { delete custom(id).img; delete custom(id).imgAuto; save(); renderCards(); openCardPanel(id); }
+  if (v === 'default') { delete custom(id).img; delete custom(id).imgAuto; delete custom(id).av; save(); renderCards(); openCardPanel(id); }
   if (v === 'file') $('#cpFile').click();
   if (v === 'url') { $$('#cpImg sl-button').forEach(x => x.variant = x === b ? 'primary' : 'default'); setTimeout(() => $('#cpUrl').focus(), 50); }
 }));
@@ -691,7 +724,7 @@ function setCardImageFromFile(id, f) {
   im.onload = () => {
     const k = Math.min(1, 360 / Math.max(im.width, im.height)), cv = document.createElement('canvas');
     cv.width = im.width * k; cv.height = im.height * k; cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height);
-    delete custom(id).imgAuto; custom(id).img = cv.toDataURL('image/jpeg', .82); URL.revokeObjectURL(im.src); save(); renderCards();
+    delete custom(id).imgAuto; delete custom(id).av; custom(id).img = cv.toDataURL('image/jpeg', .82); URL.revokeObjectURL(im.src); save(); renderCards();
     if (openCard === id) openCardPanel(id);
   };
   im.onerror = () => toast('Could not read that image.');
@@ -700,7 +733,7 @@ function setCardImageFromFile(id, f) {
 function setCardImageFromUrl(id, u) {
   u = (u || '').trim().split(/\s+/)[0];
   if (!/^https?:\/\//i.test(u)) return false;
-  delete custom(id).imgAuto; custom(id).img = u; save(); renderCards(); if (openCard === id) openCardPanel(id); return true;
+  delete custom(id).imgAuto; delete custom(id).av; custom(id).img = u; save(); renderCards(); if (openCard === id) openCardPanel(id); return true;
 }
 $('#cpFile').addEventListener('change', e => { if (openCard) setCardImageFromFile(openCard, e.target.files[0]); e.target.value = ''; });
 $('#cpUrl').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('#cpUrlGo').click(); } });
@@ -858,7 +891,7 @@ $('#sFocus').addEventListener('sl-change', e => { st.set.strFocus = e.target.che
 $('#sCouples').addEventListener('sl-change', e => { st.set.couples = e.target.checked; save(); renderStrings(); if (e.target.checked) toast('Couples will sit together. Arrange the board now?', 'Auto-arrange', arrangeAll); });
 $('#sKids').addEventListener('sl-change', e => { st.set.kids = e.target.checked; save(); renderStrings(); if (e.target.checked) toast('Children will sit with a parent. Arrange the board now?', 'Auto-arrange', arrangeAll); });
 $('#infoBtn').addEventListener('click', () => {
-  const p = $('#info'), open = p.hidden; closePanel('cardPanel'); p.hidden = !open; $('#infoBtn').setAttribute('aria-expanded', open);
+  const p = $('#info'), open = p.hidden; closePanel('cardPanel'); p.hidden = !open; if (open) p.scrollTop = 0; $('#infoBtn').setAttribute('aria-expanded', open);
 });
 $('#lampBtn').addEventListener('sl-change', e => { st.set.lamp = e.target.checked; save(); applySettings(); });
 $('#resetStyles').addEventListener('click', () => {
@@ -1357,12 +1390,12 @@ function advanceTo(next) {
 
 /* ---------- ink: marker + eraser ---------- */
 const inkMode = () => mode === 'pen' || mode === 'erase';
-/* one tool at a time: pointer (null), hand, select, pen, erase. Pressing the active marker or eraser again goes back to the pointer. */
+/* one tool at a time: pointer (null), select, pen, erase. Pressing the active marker or eraser again goes back to the pointer. */
 function setMode(m) {
   mode = m === 'pointer' ? null : mode === m && (m === 'pen' || m === 'erase') ? null : m;
   $('#pen').setAttribute('aria-pressed', mode === 'pen'); $('#eraser').setAttribute('aria-pressed', mode === 'erase');
-  $('#tPointer').setAttribute('aria-pressed', !mode); $('#tHand').setAttribute('aria-pressed', mode === 'hand'); $('#tSelect').setAttribute('aria-pressed', mode === 'select');
-  board.classList.toggle('hand', mode === 'hand'); board.classList.toggle('selecting', mode === 'select');
+  $('#tPointer').setAttribute('aria-pressed', !mode); $('#tSelect').setAttribute('aria-pressed', mode === 'select');
+  board.classList.toggle('selecting', mode === 'select');
   if (mode !== 'select') clearSel();
   board.classList.toggle('drawing', mode === 'pen'); board.classList.toggle('erasing', mode === 'erase');
   $('#penSizes').hidden = mode !== 'pen'; syncPenSize();
@@ -1373,11 +1406,10 @@ function syncPenSize() { $$('#penSizes sl-button').forEach(b => b.variant = b.da
 $$('#penSizes sl-button').forEach(b => b.addEventListener('click', () => { st.set.penSize = b.dataset.v; save(); syncPenSize(); }));
 $('#eraser').addEventListener('click', () => setMode('erase'));
 $('#tPointer').addEventListener('click', () => setMode('pointer'));
-$('#tHand').addEventListener('click', () => setMode('hand'));
 $('#tSelect').addEventListener('click', () => setMode('select'));
-document.addEventListener('keydown', e => {   // V pointer, H hand, M select (like most drawing apps)
+document.addEventListener('keydown', e => {   // V pointer, M select (like most drawing apps)
   if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input,textarea,[contenteditable=true],sl-input,sl-textarea,sl-select')) return;
-  const k = e.key.toLowerCase(); if (k === 'v') setMode('pointer'); else if (k === 'h') setMode('hand'); else if (k === 'm') setMode('select');
+  const k = e.key.toLowerCase(); if (k === 'v') setMode('pointer'); else if (k === 'm') setMode('select');
 });
 
 /* ---------- select tool: drag a box round cards, then drag the selection to move them together ---------- */
