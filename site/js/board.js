@@ -9,7 +9,7 @@ const COL_NAME = { red: 'Red', yellow: 'Amber', green: 'Green', blue: 'Blue', wh
 const LINE = 'rgba(123,118,117,.55)'; // clear line: a faint see-through grey, strings only
 const CARD_BG = { white: '#ffffff', cream: '#efe6e5', tan: '#ffdad6', sage: '#ffdea3', slate: '#d1e4ff', black: '#332f2f' };   // keys kept for saved boards
 const CARD_BG_NAME = { default: 'Default', white: 'White', cream: 'Neutral', tan: 'Red tint', sage: 'Amber tint', slate: 'Blue tint', black: 'Dark' };
-const DEF = { cardSize: 1, imgSize: 1, shape: 'rect', rounded: false, cardRounded: false, style: 'authentic', font: 'sans', fontSize: 1, tilt: 3, bg: 'cork', frame: 'white', strColor: 'red', tension: .25, pinColor: 'red', penColor: 'red', penSize: 'fine', cardBg: null, lamp: false, strW: 'normal', strSee: false, couples: true, kids: true, facts: 'back', grpShow: 'hover', strFocus: true };
+const DEF = { cardSize: 1, imgSize: 1, shape: 'rect', rounded: false, cardRounded: false, style: 'authentic', font: 'sans', fontSize: 1, tilt: 3, bg: 'cork', frame: 'white', strColor: 'red', tension: .25, pinColor: 'red', penColor: 'red', penSize: 'fine', cardBg: null, lamp: false, strW: 'normal', strSee: false, couples: true, kids: true, facts: 'back', grpShow: 'fill', strFocus: true, gv: 1 };
 const STR_W = { thin: 1.3, normal: 2, thick: 3.2 };
 
 let IMGS = {};
@@ -966,7 +966,126 @@ const bondsAt = v => [...couplesAt(v).map(([a, b]) => ({ a, b, kind: 'couple' })
    together: each next card overlaps the previous one a little and sits a bit lower. The most connected unit goes in
    the middle and the others settle around it by how they're tied, so strings stay short; overlaps are pushed apart
    along the line between the cards (not along a grid), which keeps the layout loose and organic. */
+/* Clarity-first layout for a whole board (used by Auto-arrange and the first open).
+   1. Importance = main character + number of strings (+ size of a family unit).
+   2. The top ~1 in 7 connected units become hubs. Every other connected unit joins the hub it is closest to by strings.
+   3. Clusters are placed like islands with clear water between them, the busiest in the middle, each next to the
+      islands it shares the most strings with, keeping the whole board roughly screen-shaped.
+   4. In a cluster the hub sits in the middle with a ring of space; members fill rings around it, the most important
+      first, each turned towards the other clusters it connects to so strings run outwards instead of crossing.
+   5. Cards without strings line up in tidy columns to the right.
+   Deterministic: it ignores where cards were before, so Auto-arrange gives the same board as the first open. */
+function clusterLayout(U, links, uOf, deg) {
+  const n = U.length; if (!n) return;
+  const conn = U.map(() => ({}));
+  links.forEach(([a, b]) => { const i = uOf[a], k = uOf[b]; if (i == null || k == null || i === k) return; conn[i][k] = (conn[i][k] || 0) + 1; conn[k][i] = (conn[k][i] || 0) + 1; });
+  U.forEach((u, i) => { u.imp = u.members.reduce((t, id) => t + (byId(id).main ? 8 : 0) + (deg[id] || 0), 0) + (u.members.length - 1) * 2; u.cl = null; });
+  const byImp = (x, y) => U[y].imp - U[x].imp || (byId(U[x].head).a - byId(U[y].head).a) || (U[x].head < U[y].head ? -1 : 1);
+  const linked = U.map((u, i) => i).filter(i => Object.keys(conn[i]).length).sort(byImp);
+  const loose = U.map((u, i) => i).filter(i => !Object.keys(conn[i]).length).sort((x, y) => byId(U[x].head).a - byId(U[y].head).a || (U[x].head < U[y].head ? -1 : 1));
+  // hubs: the most important units, but a unit hanging mostly off a bigger hub stays with it
+  const want = Math.max(1, Math.min(9, Math.round(linked.length / 7))), hubs = [];
+  for (const i of linked) {
+    if (hubs.length >= want) break;
+    const tie = hubs.find(h => (conn[i][h] || 0) >= 2 && U[i].imp < U[h].imp * .45);
+    if (!tie) hubs.push(i);
+  }
+  // each unit joins the nearest hub by strings (breadth-first from all hubs at once; stronger ties win a draw)
+  const dist = new Map(), owner = new Map(), q = [];
+  hubs.forEach(h => { dist.set(h, 0); owner.set(h, h); q.push(h); });
+  for (let qi = 0; qi < q.length; qi++) {
+    const i = q[qi];
+    Object.keys(conn[i]).map(Number).sort((x, y) => conn[i][y] - conn[i][x] || byImp(x, y)).forEach(k => {
+      if (!dist.has(k)) { dist.set(k, dist.get(i) + 1); owner.set(k, owner.get(i)); q.push(k); }
+    });
+  }
+  linked.forEach(i => { if (!owner.has(i)) { owner.set(i, i); hubs.push(i); dist.set(i, 0); } });   // a separate little web gets its own hub
+  const C = hubs.map(h => ({ hub: h, mem: linked.filter(i => i !== h && owner.get(i) === h).sort((x, y) => dist.get(x) - dist.get(y) || byImp(x, y)) }));
+  // cluster geometry: rings of slots around the hub (ellipse, wider than tall like the screen)
+  const gap = 30 * st.set.cardSize;
+  C.forEach(c => {
+    const H = U[c.hub], cw = Math.max(H.w, 130 * st.set.cardSize), ch = Math.max(H.h, 175 * st.set.cardSize);
+    c.rings = []; let left = c.mem.slice(), R = 0;
+    while (left.length) {
+      const sw = Math.max(...left.slice(0, 8).map(i => U[i].w)) + gap, sh = Math.max(...left.slice(0, 8).map(i => U[i].h)) + gap;
+      R = R ? R + sh * .85 : Math.max(cw, ch) * .5 + sh * .6 + gap;   // the first ring leaves a clear margin round the hub
+      const per = Math.max(4, Math.floor(2 * Math.PI * R * 1.2 / sw));
+      c.rings.push({ R, list: left.splice(0, per) });
+    }
+    c.r = (c.rings.length ? c.rings[c.rings.length - 1].R : 0) + Math.max(cw, ch) * .6 + gap;
+    c.imp = U[c.hub].imp + c.mem.reduce((t, i) => t + U[i].imp, 0) * .3;
+  });
+  const cOf = {}; C.forEach((c, ci) => { cOf[c.hub] = ci; c.mem.forEach(i => { cOf[i] = ci; }); });
+  const cc = C.map(() => ({})); linked.forEach(i => Object.entries(conn[i]).forEach(([k, w]) => { const a = cOf[i], b = cOf[k]; if (a != null && b != null && a !== b) cc[a][b] = (cc[a][b] || 0) + w; }));
+  // place clusters: biggest first in the middle, then each next to the placed clusters it shares most strings with
+  const order = C.map((c, i) => i).sort((x, y) => C[y].imp - C[x].imp), placed = [];
+  const SX = 1.3;   // stretch sideways: boards are viewed on wide screens
+  for (const ci of order) {
+    const c = C[ci];
+    if (!placed.length) { c.x = 0; c.y = 0; placed.push(ci); continue; }
+    let best = null;
+    const nearTo = placed.slice().sort((a, b) => (cc[ci][b] || 0) - (cc[ci][a] || 0)).slice(0, 3);
+    for (const p of nearTo) for (let a = 0; a < 360; a += 12) {
+      const t = a * Math.PI / 180, d = C[p].r + c.r, x = C[p].x + Math.cos(t) * d * SX, y = C[p].y + Math.sin(t) * d;
+      if (placed.some(o => Math.hypot((C[o].x - x) / SX, C[o].y - y) < C[o].r + c.r - 1)) continue;
+      const pull = placed.reduce((t2, o) => t2 + (cc[ci][o] || 0) * Math.hypot((C[o].x - x) / SX, C[o].y - y), 0);
+      const all = placed.concat([]), minX = Math.min(x - c.r * SX, ...all.map(o => C[o].x - C[o].r * SX)), maxX = Math.max(x + c.r * SX, ...all.map(o => C[o].x + C[o].r * SX)),
+        minY = Math.min(y - c.r, ...all.map(o => C[o].y - C[o].r)), maxY = Math.max(y + c.r, ...all.map(o => C[o].y + C[o].r));
+      const score = pull + (maxX - minX) * .35 + (maxY - minY) * .55 + Math.hypot(x / SX, y) * .1;
+      if (!best || score < best.s) best = { s: score, x, y };
+    }
+    c.x = best.x; c.y = best.y; placed.push(ci);
+  }
+  // put the units in: hub in the middle, members on rings. A ring that isn't full becomes an arc, aimed at the
+  // clusters its members also connect to, so strings run outwards and the cluster stays compact
+  C.forEach((c, ci) => {
+    const H = U[c.hub]; H.x = c.x; H.y = c.y;
+    c.rings.forEach(({ R, list }, ri) => {
+      const want = list.map(i => {
+        let vx = 0, vy = 0; Object.entries(conn[i]).forEach(([k, w]) => { const o = C[cOf[k]]; if (o && o !== c) { vx += (o.x - c.x) * w; vy += (o.y - c.y) * w; } });
+        return vx || vy ? Math.atan2(vy / SX, vx) : null;
+      });
+      const sw = Math.max(...list.map(i => U[i].w)) + gap, per = Math.max(4, Math.floor(2 * Math.PI * R * 1.2 / sw)), N = list.length;
+      const step = N >= per * .7 ? 2 * Math.PI / N : 2 * Math.PI / per;   // nearly full: spread evenly; otherwise an arc
+      // arc centre: the average preferred direction (or, with none, away from the board's middle)
+      let mx = 0, my = 0; want.forEach(t => { if (t != null) { mx += Math.cos(t); my += Math.sin(t); } });
+      const centre = mx || my ? Math.atan2(my, mx) : Math.atan2(c.y, c.x / SX) || Math.PI / 2;
+      // members sorted by their preferred angle relative to the arc centre; those without a preference fill the middle
+      const rel = t => t == null ? 0 : Math.atan2(Math.sin(t - centre), Math.cos(t - centre));
+      const seq = list.map((i, k) => k).sort((x, y) => rel(want[x]) - rel(want[y]) || (want[x] == null) - (want[y] == null));
+      seq.forEach((k, s2) => { const u = U[list[k]], t = centre + (s2 - (N - 1) / 2) * step + (ri % 2 ? step / 2 : 0);
+        u.x = c.x + Math.cos(t) * R * SX * .92; u.y = c.y + Math.sin(t) * R; });
+    });
+  });
+  // pull the clusters together until they nearly touch: closes the gaps left by arcs and odd shapes
+  const members = C.map(c => [c.hub, ...c.mem]), M2 = 24 * st.set.cardSize;
+  const clash = (ci, dx, dy) => members[ci].some(i => { const A = U[i], ax = A.x + dx, ay = A.y + dy;
+    return C.some((o, oi) => oi !== ci && members[oi].some(k => { const B = U[k];
+      return Math.abs(B.x - ax) < (A.w + B.w) / 2 + M2 && Math.abs(B.y - ay) < (A.h + B.h) / 2 + M2; })); });
+  for (let pass = 0; pass < 40; pass++) {
+    let moved = false;
+    order.forEach(ci => {
+      if (ci === order[0]) return;
+      const c = C[ci], d = Math.hypot(c.x / SX, c.y); if (d < 1) return;
+      const sx = -c.x / d * 18, sy = -c.y / d * 18 / SX;
+      if (!clash(ci, sx, sy)) { members[ci].forEach(i => { U[i].x += sx; U[i].y += sy; }); c.x += sx; c.y += sy; moved = true; }
+    });
+    if (!moved) break;
+  }
+  // loose cards: columns to the right of everything
+  const allX = linked.map(i => U[i]), right = allX.length ? Math.max(...allX.map(u => u.x + u.w / 2)) : 0, top = allX.length ? Math.min(...allX.map(u => u.y - u.h / 2)) : 0,
+    bottom = allX.length ? Math.max(...allX.map(u => u.y + u.h / 2)) : 600;
+  let lx = right + 140 * st.set.cardSize, ly = top, colW = 0;
+  loose.forEach(i => { const u = U[i];
+    if (ly + u.h > Math.max(bottom, top + 700) && ly > top) { lx += colW + gap; ly = top; colW = 0; }
+    u.x = lx + u.w / 2; u.y = ly + u.h / 2; ly += u.h + gap; colW = Math.max(colW, u.w); });
+  // shift into positive board space
+  const minX = Math.min(...U.map(u => u.x - u.w / 2)), minY = Math.min(...U.map(u => u.y - u.h / 2));
+  U.forEach(u => { u.x += 60 - minX; u.y += 60 - minY; u.ox = u.x; u.oy = u.y; });
+}
 function arrange(movable, { v = st.now, anchor = 0, maxMove = Infinity, iters = 260, spread = 0, init = {} } = {}) {
+  // a fresh layout uses the cards' nominal sizes, so it comes out the same whatever is on screen at the moment
+  const csz = id => { if (!spread) return cardSize(id); const c = byId(id), w = (c.main ? 160 : 130) * st.set.cardSize; return { w, h: w * 1.35 }; };
   const ids = visIds(v), mv = new Set(movable), OV = .08, DY = .1, pad = 34;
   const posOf = id => { const c = byId(id); return init[id] || st.pos[id] || { x: c.x, y: c.y }; };
   const links = visLinks(v), deg = {}; links.forEach(([a, b]) => { deg[a] = (deg[a] || 0) + 1; deg[b] = (deg[b] || 0) + 1; });
@@ -979,7 +1098,7 @@ function arrange(movable, { v = st.now, anchor = 0, maxMove = Infinity, iters = 
     if (gOf[members[0]]) { // a user's group keeps the shape it has on the board
       const ps = members.map(posOf), mx = Math.min(...ps.map(p => p.x)), my = Math.min(...ps.map(p => p.y)), off = {};
       members.forEach((id, k) => { off[id] = { dx: ps[k].x - mx, dy: ps[k].y - my }; });
-      const w = Math.max(...members.map(id => off[id].dx + cardSize(id).w)), h = Math.max(...members.map(id => off[id].dy + cardSize(id).h));
+      const w = Math.max(...members.map(id => off[id].dx + csz(id).w)), h = Math.max(...members.map(id => off[id].dy + csz(id).h));
       const head = members.slice().sort((x, y) => (deg[y] || 0) - (deg[x] || 0))[0];
       return { head, members, off, w, h, x: mx + w / 2, y: my + h / 2, ox: mx + w / 2, oy: my + h / 2, m: members.some(id => mv.has(id)), nb: [], deg: members.reduce((s, id) => s + (deg[id] || 0), 0) };
     }
@@ -991,10 +1110,10 @@ function arrange(movable, { v = st.now, anchor = 0, maxMove = Infinity, iters = 
       bonds.filter(bd => (bd.a === cur || bd.b === cur) && members.includes(bd.a === cur ? bd.b : bd.a)).forEach(bd => {
         const o = bd.a === cur ? bd.b : bd.a; if (off[o]) return;
         if (bd.kind === 'child') { // a child joins at the right end of the family, a step lower
-          const r = order.slice().sort((x, y) => (off[y].dx + cardSize(y).w) - (off[x].dx + cardSize(x).w))[0], sr = cardSize(r);
+          const r = order.slice().sort((x, y) => (off[y].dx + csz(y).w) - (off[x].dx + csz(x).w))[0], sr = csz(r);
           off[o] = { dx: off[r].dx + sr.w * (1 - OV), dy: off[r].dy + sr.h * DY }; right[r] = 1; left[o] = 1; order.push(o); return;
         }
-        const sc = cardSize(cur), so = cardSize(o), oc = off[cur];
+        const sc = csz(cur), so = csz(o), oc = off[cur];
         if (!right[cur]) { off[o] = { dx: oc.dx + sc.w * (1 - OV), dy: oc.dy + sc.h * (bd.kind === 'child' ? DY * 1.6 : DY) }; right[cur] = 1; left[o] = 1; }
         else if (!left[cur]) { off[o] = { dx: oc.dx - so.w * (1 - OV), dy: oc.dy + sc.h * DY }; left[cur] = 1; right[o] = 1; }
         else { off[o] = { dx: oc.dx + sc.w * .3, dy: oc.dy + sc.h * (1 - OV) }; }
@@ -1003,28 +1122,19 @@ function arrange(movable, { v = st.now, anchor = 0, maxMove = Infinity, iters = 
     }
     const mx = Math.min(...order.map(id => off[id].dx)), my = Math.min(...order.map(id => off[id].dy));
     order.forEach(id => { off[id].dx -= mx; off[id].dy -= my; });
-    const w = Math.max(...order.map(id => off[id].dx + cardSize(id).w)), h = Math.max(...order.map(id => off[id].dy + cardSize(id).h));
+    const w = Math.max(...order.map(id => off[id].dx + csz(id).w)), h = Math.max(...order.map(id => off[id].dy + csz(id).h));
     const p = posOf(head), x = p.x - off[head].dx + w / 2, y = p.y - off[head].dy + h / 2;
     return { head, members: order, off, w, h, x, y, ox: x, oy: y, m: order.some(id => mv.has(id)), nb: [], deg: order.reduce((s, id) => s + (deg[id] || 0), 0) };
   });
   const uOf = {}; U.forEach((u, i) => u.members.forEach(id => { uOf[id] = i; }));
   links.forEach(([a, b]) => { const i = uOf[a], k = uOf[b]; if (i != null && k != null && i !== k) { U[i].nb.push(k); U[k].nb.push(i); } });
   const M = U.filter(u => u.m);
-  const need = U.reduce((s, u) => s + (u.w + pad) * (u.h + pad), 0) * 3.2, g = Math.max(1, Math.sqrt(need / (VW * VH))), BW = VW * g, BH = VH * g;
-  // --- a fresh layout starts from rings around the hub (breadth-first by strings), not from old spots ---
-  if (spread) {
-    const hub = U.indexOf(U.slice().sort((a, b) => b.deg - a.deg)[0]), depth = { [hub]: 0 }, q = [hub];
-    while (q.length) { const i = q.shift(); U[i].nb.forEach(k => { if (depth[k] == null) { depth[k] = depth[i] + 1; q.push(k); } }); }
-    const rings = {}; U.forEach((u, i) => { const d = depth[i] ?? (Math.max(0, ...Object.values(depth)) + 1); (rings[d] = rings[d] || []).push(i); });
-    Object.entries(rings).forEach(([d, list]) => {
-      // keep each card near the ones it hangs off: sort a ring by the angle of its parents in the previous ring
-      const ang = i => { const ps = U[i].nb.filter(k => depth[k] === d - 1 && U[k].a0 != null); return ps.length ? ps.reduce((s, k) => s + U[k].a0, 0) / ps.length : hash(U[i].head) * 6.28; };
-      list.sort((x, y) => ang(x) - ang(y)).forEach((i, n) => {
-        const a = d == 0 ? 0 : ang(i) + (n - (list.length - 1) / 2) * .9 / Math.max(1, d), r = d * 300 * st.set.cardSize;
-        U[i].a0 = a; U[i].x = BW / 2 + Math.cos(a) * r * 1.25; U[i].y = BH / 2 + Math.sin(a) * r * .85;
-      });
-    });
-  }
+  const need = U.reduce((s, u) => s + (u.w + pad) * (u.h + pad), 0) * 3.2, g = Math.max(1, Math.sqrt(need / (VW * VH)));
+  let BW = VW * g, BH = VH * g;
+  // --- a fresh layout: clarity first. The most important characters become hubs with room around them; everyone
+  //     else gathers round the hub they're closest to; unconnected cards line up on the side ---
+  if (spread) { clusterLayout(U, links, uOf, deg);   // the board grows to fit the layout instead of squeezing it
+    BW = Math.max(BW, ...U.map(u => u.x + u.w / 2 + 60)); BH = Math.max(BH, ...U.map(u => u.y + u.h / 2 + 60)); }
   const clamp = u => {
     const dx = u.x - u.ox, dy = u.y - u.oy, d = Math.hypot(dx, dy);
     if (d > maxMove) { u.x = u.ox + dx / d * maxMove; u.y = u.oy + dy / d * maxMove; }
@@ -1042,7 +1152,7 @@ function arrange(movable, { v = st.now, anchor = 0, maxMove = Infinity, iters = 
   };
   // springs pull tied units together, all units repel a little, then overlaps are resolved
   const K = 190 * st.set.cardSize;
-  for (let it = 0; it < iters; it++) {
+  for (let it = 0; it < (spread ? 0 : iters); it++) {   // a fresh layout is placed directly, the springs only tidy local moves
     const temp = 36 * (1 - it / iters) + 2, fx = new Float64Array(U.length), fy = new Float64Array(U.length);
     for (let i = 0; i < U.length; i++) for (let k = i + 1; k < U.length; k++) {
       const A = U[i], B = U[k]; if (!A.m && !B.m) continue;
@@ -1384,7 +1494,7 @@ document.addEventListener('keydown', e => {
   if (st.nowCh == null && OLD[GAME] && st.now != null && st.lay === 1) st.nowCh = OLD[GAME][Math.min(st.now, OLD[GAME].length - 1)];
   if (st.nowCh != null) st.now = SB.chapterEnd(S, st.nowCh);
   st.now = Math.min(st.now, S.steps.length - 1);
-  st.set = Object.assign({}, DEF, st.set || {}); if (st.set.style === 'photo') st.set.style = 'authentic'; st.pos = st.pos || {}; st.cards = st.cards || {}; st.ink = st.ink || []; st.cardInk = st.cardInk || {}; st.notes = st.notes || []; st.order = st.order || [];
+  st.set = Object.assign({}, DEF, st.set || {}); if (st.set.style === 'photo') st.set.style = 'authentic'; /* groups now show as a soft fill by default */ if (!st.set.gv) { if (st.set.grpShow === 'hover') st.set.grpShow = 'fill'; st.set.gv = 1; } st.pos = st.pos || {}; st.cards = st.cards || {}; st.ink = st.ink || []; st.cardInk = st.cardInk || {}; st.notes = st.notes || []; st.order = st.order || [];
   view = st.now;
   buildCards(); syncSettings(); applySettings(); renderTimeline(); nbSync(); flashCap();
   hist.last = snap(st); updHistBtns();
