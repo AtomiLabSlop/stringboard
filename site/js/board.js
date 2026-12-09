@@ -94,7 +94,7 @@ const XSVG = `<svg class="xx" viewBox="0 0 100 100" preserveAspectRatio="none" a
 const flipped = new Set(), expanded = new Set();
 /* turning a card over: the whole corner square counts, including the cut-out hole where the pointer would otherwise hit the board */
 document.addEventListener('pointerdown', e => {
-  if (e.button > 0) return;
+  if (e.button > 0 || mode === 'hand' || mode === 'select') return;
   // the top-most card under the pointer whose corner square holds the point
   const d = [...document.querySelectorAll('#cards .card.hot')].sort((m, n) => n.style.zIndex - m.style.zIndex).find(d => {
     const k = d.querySelector('.corner'); if (!k || getComputedStyle(k).display === 'none') return false;
@@ -206,7 +206,7 @@ const GRP_SHOW = ['hover', 'line', 'fill'], GRP_SHOW_NAME = { hover: 'Outline on
 function drawGroups() {
   if (!grpLayer) { grpLayer = document.createElement('div'); grpLayer.className = 'grplayer'; stage.insertBefore(grpLayer, $('#notes'));
     grpFill = document.createElement('div'); grpFill.className = 'grpfills'; stage.insertBefore(grpFill, cardsEl); }   // fills sit under the cards
-  const sets = mode ? [] : rigidSets().filter(g => g.ids.filter(shown).length > 1), phone = compact(), show = phone ? 'fill' : st.set.grpShow || 'hover', seen = new Set();   // phones: no hover, so groups always show as a soft grey area
+  const sets = inkMode() ? [] : rigidSets().filter(g => g.ids.filter(shown).length > 1), phone = compact(), show = phone ? 'fill' : st.set.grpShow || 'hover', seen = new Set();   // phones: no hover, so groups always show as a soft grey area
   if (modifyKey && !sets.some(g => g.key === modifyKey)) modifyKey = null;
   grpLayer.style.setProperty('--inv', 1 / scale);
   sets.forEach(g => {
@@ -236,7 +236,7 @@ function drawGroups() {
     el.querySelector('.glook').title = 'Showing: ' + GRP_SHOW_NAME[show].toLowerCase() + '. Click to change.';
   });
   // semi-automatic grouping: any pile of overlapping cards that isn't one group yet gets a Group button at its top-right corner
-  if (!mode) piles().forEach(ids => {
+  if (!inkMode()) piles().forEach(ids => {
     if (sets.some(g => ids.every(id => g.ids.includes(id)))) return;
     const key = 'p:' + ids.slice().sort().join(','); seen.add(key);
     let b = grpLayer.querySelector(`[data-key="${key}"]`);
@@ -582,7 +582,8 @@ board.addEventListener('pointerdown', e => {
 });
 /* drag the empty board to pan */
 board.addEventListener('pointerdown', e => {
-  if (mode || e.button > 0 || e.target.closest('.card,.note,.panel,#noteBar,.zoom,.grpbox')) return;
+  // the hand tool pans from anywhere, cards included; otherwise only the empty board pans
+  if ((mode && mode !== 'hand') || e.button > 0 || e.target.closest(mode === 'hand' ? '.panel,#noteBar,.zoom,.capfloat' : '.card,.note,.panel,#noteBar,.zoom,.grpbox')) return;
   const sx = e.clientX, sy = e.clientY, p0 = { ...pan }; let moved = false;
   const mv = ev => { if (pinched) return; const dx = ev.clientX - sx, dy = ev.clientY - sy; if (!moved && Math.hypot(dx, dy) < 4) return; moved = true; board.classList.add('panning'); pan.x = p0.x + dx; pan.y = p0.y + dy; layout(); };
   const up = () => { board.removeEventListener('pointermove', mv); board.removeEventListener('pointerup', up); board.removeEventListener('pointercancel', up); board.classList.remove('panning'); if (moved && openCard) placeCardPanel(openCard); };
@@ -1083,6 +1084,91 @@ function clusterLayout(U, links, uOf, deg) {
   const minX = Math.min(...U.map(u => u.x - u.w / 2)), minY = Math.min(...U.map(u => u.y - u.h / 2));
   U.forEach(u => { u.x += 60 - minX; u.y += 60 - minY; u.ox = u.x; u.oy = u.y; });
 }
+/* Readability pass after the cluster layout: cards are moved one at a time (to a free spot or by swapping with
+   another card) whenever that makes the board easier to read. "Easier" is a cost made of
+   - crossings between strings (the biggest cost),
+   - strings running through a card they don't belong to,
+   - a card's strings leaving in many directions (a card whose strings all go one way reads best),
+   - string length (a little, so cards stay near their connections).
+   Big hubs and family units stay put; the cards around them settle in the free space with the fewest crossings. */
+function untangle(U, links, uOf) {
+  const n = U.length; if (n < 4) return;
+  const pairs = new Map();
+  links.forEach(([a, b]) => { const i = uOf[a], k = uOf[b]; if (i == null || k == null || i === k) return; const key = i < k ? i + ',' + k : k + ',' + i; pairs.set(key, (pairs.get(key) || 0) + 1); });
+  const E = [...pairs.entries()].map(([key, w]) => { const [a, b] = key.split(',').map(Number); return { a, b, w }; });
+  if (!E.length) return;
+  const inc = U.map(() => []); E.forEach((e, i) => { inc[e.a].push(i); inc[e.b].push(i); });
+  const ax = i => U[i].x, ay = i => U[i].y;
+  const cross = (p1, p2, p3, p4) => {   // proper crossing of two segments
+    const d = (a, b, c) => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]);
+    const d1 = d(p3, p4, p1), d2 = d(p3, p4, p2), d3 = d(p1, p2, p3), d4 = d(p1, p2, p4);
+    return ((d1 > 0) !== (d2 > 0)) && ((d3 > 0) !== (d4 > 0)) && d1 && d2 && d3 && d4;
+  };
+  const hitsRect = (p, q, u) => {   // does segment p-q pass through unit u's card (a little inset)?
+    const x0 = u.x - u.w / 2 + 10, x1 = u.x + u.w / 2 - 10, y0 = u.y - u.h / 2 + 10, y1 = u.y + u.h / 2 - 10;
+    let t0 = 0, t1 = 1; const dx = q[0] - p[0], dy = q[1] - p[1];
+    for (const [pp, qq] of [[-dx, p[0] - x0], [dx, x1 - p[0]], [-dy, p[1] - y0], [dy, y1 - p[1]]]) {
+      if (!pp) { if (qq < 0) return false; continue; }
+      const r = qq / pp; if (pp < 0) { if (r > t1) return false; if (r > t0) t0 = r; } else { if (r < t0) return false; if (r < t1) t1 = r; }
+    }
+    return t0 < t1;
+  };
+  const L0 = 260 * st.set.cardSize;
+  // the cost of everything that touches unit i (its strings, and other strings over its card)
+  const costOf = i => {
+    budget--; let c = 0; const pi = [ax(i), ay(i)]; let vx = 0, vy = 0;
+    for (const ei of inc[i]) {
+      const e = E[ei], o = e.a === i ? e.b : e.a, po = [ax(o), ay(o)], len = Math.hypot(po[0] - pi[0], po[1] - pi[1]) || 1;
+      c += e.w * len / L0 * 1.2; vx += (po[0] - pi[0]) / len * e.w; vy += (po[1] - pi[1]) / len * e.w;
+      for (let fi = 0; fi < E.length; fi++) { const f = E[fi]; if (fi === ei || f.a === i || f.b === i || f.a === o || f.b === o) continue;
+        if (cross(pi, po, [ax(f.a), ay(f.a)], [ax(f.b), ay(f.b)])) c += 6 * Math.min(e.w, 3) * Math.min(f.w, 3); }
+      for (let k = 0; k < n; k++) if (k !== i && k !== o && hitsRect(pi, po, U[k])) c += 4 * e.w;
+    }
+    const w = inc[i].reduce((t, ei) => t + E[ei].w, 0);
+    if (w > 1) c += (1 - Math.hypot(vx, vy) / w) * w * 1.6;   // strings fanning out in every direction
+    for (let fi = 0; fi < E.length; fi++) { const f = E[fi]; if (f.a === i || f.b === i) continue;
+      if (hitsRect([ax(f.a), ay(f.a)], [ax(f.b), ay(f.b)], U[i])) c += 4 * f.w; }
+    return c;
+  };
+  const free = (i, x, y, skip = -1) => U.every((o, k) => k === i || k === skip || Math.abs(o.x - x) >= (o.w + U[i].w) / 2 + 26 || Math.abs(o.y - y) >= (o.h + U[i].h) / 2 + 26);
+  const movable = U.map((u, i) => i).filter(i => U[i].members.length === 1 && inc[i].length && inc[i].length <= 14);
+  const cw = 130 * st.set.cardSize + 34, chh = 175 * st.set.cardSize + 34;
+  // stay inside the board the cluster layout made (don't buy fewer crossings with a much bigger board)
+  const bx0 = Math.min(...U.map(u => u.x - u.w / 2)), bx1 = Math.max(...U.map(u => u.x + u.w / 2)), by0 = Math.min(...U.map(u => u.y - u.h / 2)), by1 = Math.max(...U.map(u => u.y + u.h / 2));
+  const inside = (i, x, y) => x - U[i].w / 2 >= bx0 && x + U[i].w / 2 <= bx1 && y - U[i].h / 2 >= by0 && y + U[i].h / 2 <= by1;
+  let budget = 25000;   // a fixed amount of work (not time), so slow and fast devices get the same board
+  for (let pass = 0; pass < 3; pass++) {
+    let improved = 0;
+    for (const i of movable.slice().sort((x, y) => inc[y].length - inc[x].length || (U[x].head < U[y].head ? -1 : 1))) {
+      if (budget <= 0) break;
+      const u = U[i], before = costOf(i), ox = u.x, oy = u.y;
+      // where its strings pull it: the middle of its connections
+      let mx = 0, my = 0, wt = 0; inc[i].forEach(ei => { const e = E[ei], o = e.a === i ? e.b : e.a; mx += ax(o) * e.w; my += ay(o) * e.w; wt += e.w; }); mx /= wt; my /= wt;
+      let best = null;
+      // free spots on a grid around that point and around where it is now
+      for (const [cx, cy] of [[mx, my], [ox, oy]]) for (let gx = -4; gx <= 4; gx++) for (let gy = -3; gy <= 3; gy++) {
+        const x = Math.round(cx / cw + gx) * cw, y = Math.round(cy / chh + gy) * chh;
+        if (!inside(i, x, y) || !free(i, x, y)) continue;
+        u.x = x; u.y = y; const c = costOf(i); u.x = ox; u.y = oy;
+        if (c < before - .5 && (!best || c < best.c)) best = { c, x, y };
+      }
+      // or swap places with a card of similar size near that point
+      movable.filter(k => k !== i && Math.abs(U[k].w - u.w) < 30 && Math.abs(U[k].h - u.h) < 40).sort((x, y) => Math.hypot(ax(x) - mx, ay(x) - my) - Math.hypot(ax(y) - mx, ay(y) - my)).slice(0, 8).forEach(k => {
+        const v = U[k], b2 = before + costOf(k), vx0 = v.x, vy0 = v.y;
+        u.x = vx0; u.y = vy0; v.x = ox; v.y = oy; const c = costOf(i) + costOf(k); u.x = ox; u.y = oy; v.x = vx0; v.y = vy0;
+        if (c < b2 - .5 && (!best || c - (b2 - before) < best.c)) best = { c: c - (b2 - before), swap: k };
+      });
+      if (!best) continue;
+      if (best.swap != null) { const v = U[best.swap]; [u.x, v.x] = [v.x, u.x]; [u.y, v.y] = [v.y, u.y]; }
+      else { u.x = best.x; u.y = best.y; }
+      improved++;
+    }
+    if (!improved) break;
+  }
+  // keep everything on the board
+  const minX = Math.min(...U.map(u => u.x - u.w / 2)), minY = Math.min(...U.map(u => u.y - u.h / 2));
+  U.forEach(u => { u.x += 60 - minX; u.y += 60 - minY; u.ox = u.x; u.oy = u.y; });
+}
 function arrange(movable, { v = st.now, anchor = 0, maxMove = Infinity, iters = 260, spread = 0, init = {} } = {}) {
   // a fresh layout uses the cards' nominal sizes, so it comes out the same whatever is on screen at the moment
   const csz = id => { if (!spread) return cardSize(id); const c = byId(id), w = (c.main ? 160 : 130) * st.set.cardSize; return { w, h: w * 1.35 }; };
@@ -1133,7 +1219,7 @@ function arrange(movable, { v = st.now, anchor = 0, maxMove = Infinity, iters = 
   let BW = VW * g, BH = VH * g;
   // --- a fresh layout: clarity first. The most important characters become hubs with room around them; everyone
   //     else gathers round the hub they're closest to; unconnected cards line up on the side ---
-  if (spread) { clusterLayout(U, links, uOf, deg);   // the board grows to fit the layout instead of squeezing it
+  if (spread) { clusterLayout(U, links, uOf, deg); untangle(U, links, uOf);   // the board grows to fit the layout instead of squeezing it
     BW = Math.max(BW, ...U.map(u => u.x + u.w / 2 + 60)); BH = Math.max(BH, ...U.map(u => u.y + u.h / 2 + 60)); }
   const clamp = u => {
     const dx = u.x - u.ox, dy = u.y - u.oy, d = Math.hypot(dx, dy);
@@ -1270,9 +1356,14 @@ function advanceTo(next) {
 }
 
 /* ---------- ink: marker + eraser ---------- */
+const inkMode = () => mode === 'pen' || mode === 'erase';
+/* one tool at a time: pointer (null), hand, select, pen, erase. Pressing the active marker or eraser again goes back to the pointer. */
 function setMode(m) {
-  mode = mode === m ? null : m;
+  mode = m === 'pointer' ? null : mode === m && (m === 'pen' || m === 'erase') ? null : m;
   $('#pen').setAttribute('aria-pressed', mode === 'pen'); $('#eraser').setAttribute('aria-pressed', mode === 'erase');
+  $('#tPointer').setAttribute('aria-pressed', !mode); $('#tHand').setAttribute('aria-pressed', mode === 'hand'); $('#tSelect').setAttribute('aria-pressed', mode === 'select');
+  board.classList.toggle('hand', mode === 'hand'); board.classList.toggle('selecting', mode === 'select');
+  if (mode !== 'select') clearSel();
   board.classList.toggle('drawing', mode === 'pen'); board.classList.toggle('erasing', mode === 'erase');
   $('#penSizes').hidden = mode !== 'pen'; syncPenSize();
   if (mode) hideNoteBar();
@@ -1281,7 +1372,57 @@ $('#pen').addEventListener('click', () => setMode('pen'));
 function syncPenSize() { $$('#penSizes sl-button').forEach(b => b.variant = b.dataset.v === st.set.penSize ? 'primary' : 'default'); }
 $$('#penSizes sl-button').forEach(b => b.addEventListener('click', () => { st.set.penSize = b.dataset.v; save(); syncPenSize(); }));
 $('#eraser').addEventListener('click', () => setMode('erase'));
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (mode) setMode(mode); closePanel('info'); closePanel('cardPanel'); hideNoteBar(); capHide(); if (!nbPinned) nbOpen(false); } });
+$('#tPointer').addEventListener('click', () => setMode('pointer'));
+$('#tHand').addEventListener('click', () => setMode('hand'));
+$('#tSelect').addEventListener('click', () => setMode('select'));
+document.addEventListener('keydown', e => {   // V pointer, H hand, M select (like most drawing apps)
+  if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input,textarea,[contenteditable=true],sl-input,sl-textarea,sl-select')) return;
+  const k = e.key.toLowerCase(); if (k === 'v') setMode('pointer'); else if (k === 'h') setMode('hand'); else if (k === 'm') setMode('select');
+});
+
+/* ---------- select tool: drag a box round cards, then drag the selection to move them together ---------- */
+const sel = new Set();
+function selBounds() {
+  const bs = [...sel].filter(shown).map(cardBox); if (!bs.length) return null;
+  const x = Math.min(...bs.map(b => b.x)), y = Math.min(...bs.map(b => b.y));
+  return { x, y, w: Math.max(...bs.map(b => b.x + b.w)) - x, h: Math.max(...bs.map(b => b.y + b.h)) - y };
+}
+function drawSel() {
+  $$('#cards .card.sel').forEach(d => d.classList.remove('sel'));
+  sel.forEach(id => els[id] && els[id].classList.add('sel'));
+  let box = $('#selBox'); const b = selBounds();
+  if (!b) { if (box) box.remove(); return; }
+  if (!box) { box = document.createElement('div'); box.id = 'selBox'; box.className = 'selbox'; stage.append(box); }
+  Object.assign(box.style, { left: b.x - 10 + 'px', top: b.y - 10 + 'px', width: b.w + 20 + 'px', height: b.h + 20 + 'px' });
+}
+function clearSel() { sel.clear(); drawSel(); }
+board.addEventListener('pointerdown', e => {
+  if (mode !== 'select' || e.button > 0 || e.target.closest('.panel,#noteBar,.zoom,.capfloat')) return;
+  e.preventDefault(); e.stopImmediatePropagation(); board.setPointerCapture(e.pointerId);
+  const v0 = toVirtual(e), b = selBounds();
+  let mv, up;
+  if (b && v0.x >= b.x - 10 && v0.x <= b.x + b.w + 10 && v0.y >= b.y - 10 && v0.y <= b.y + b.h + 10) {
+    // inside the selection: move every selected card
+    const ids = [...sel].filter(shown), from = {}; ids.forEach(id => { const c = cardBox(id); from[id] = { x: c.x, y: c.y }; }); let moved = false;
+    mv = ev => { const v = toVirtual(ev), dx = Math.round(v.x - v0.x), dy = Math.round(v.y - v0.y); if (!moved && Math.hypot(dx, dy) * scale < 3) return; moved = true;
+      ids.forEach(id => { const p = { x: from[id].x + dx, y: from[id].y + dy }; st.pos[id] = p; els[id].style.left = p.x + 'px'; els[id].style.top = p.y + 'px'; });
+      renderStrings(); drawSel(); };
+    up = () => { if (moved) { save(); clearTimeout(hist.t); commitHist(); drawGroups(); } };
+  } else {
+    // outside: a new box replaces the old selection
+    clearSel();
+    const m = document.createElement('div'); m.className = 'marquee'; stage.append(m);
+    const rect = v => ({ x: Math.min(v0.x, v.x), y: Math.min(v0.y, v.y), w: Math.abs(v.x - v0.x), h: Math.abs(v.y - v0.y) });
+    let r = rect(v0);
+    mv = ev => { r = rect(toVirtual(ev)); Object.assign(m.style, { left: r.x + 'px', top: r.y + 'px', width: r.w + 'px', height: r.h + 'px' }); };
+    up = () => { m.remove(); if (r.w * scale < 4 && r.h * scale < 4) return;
+      visIds(view).forEach(id => { const c = cardBox(id); if (c.x < r.x + r.w && c.x + c.w > r.x && c.y < r.y + r.h && c.y + c.h > r.y) sel.add(id); });
+      drawSel(); if (sel.size) toast(`${sel.size} card${sel.size === 1 ? '' : 's'} selected. Drag inside the box to move them.`); };
+  }
+  const end = () => { board.removeEventListener('pointermove', mv); board.removeEventListener('pointerup', end); board.removeEventListener('pointercancel', end); up(); };
+  board.addEventListener('pointermove', mv); board.addEventListener('pointerup', end); board.addEventListener('pointercancel', end);
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (sel.size) { clearSel(); return; } if (mode) setMode('pointer'); closePanel('info'); closePanel('cardPanel'); hideNoteBar(); capHide(); if (!nbPinned) nbOpen(false); } });
 /* Smooth, sketchy marker lines: points are eased while drawing and joined with curves. */
 /* Chaikin corner-cutting: rounds off the jitter of hand-drawn input */
 function chaikin(P, n) {
@@ -1326,7 +1467,7 @@ function renderCardInk(id) {
 }
 /* Ink belongs to what you start on: board ink stays under the cards, card ink stays inside its card and moves with it. */
 board.addEventListener('pointerdown', e => {
-  if (!mode || e.target.closest('.panel,#noteBar')) return;
+  if (!inkMode() || e.target.closest('.panel,#noteBar')) return;
   e.preventDefault(); e.stopPropagation(); board.setPointerCapture(e.pointerId);
   const cardEl = e.target.closest('.card'), cid = cardEl ? cardEl.dataset.id : null;
   const toLocal = ev => {

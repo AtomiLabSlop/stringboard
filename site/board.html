@@ -256,6 +256,11 @@
 
 <footer class="tray card-surface">
   <div class="ledge">
+    <div class="tools" role="toolbar" aria-label="Tools">
+      <button class="tool" id="tPointer" type="button" aria-pressed="true" title="Pointer (V): move cards, open settings"><sl-icon name="arrow_selector_tool"></sl-icon></button>
+      <button class="tool" id="tHand" type="button" aria-pressed="false" title="Hand (H): only move around the board"><sl-icon name="pan_tool"></sl-icon></button>
+      <button class="tool" id="tSelect" type="button" aria-pressed="false" title="Select (M): drag a box round cards, then drag them together"><sl-icon name="select"></sl-icon></button>
+    </div>
     <div class="pensizes card-surface" id="penSizes" hidden>
       <sl-button-group label="Marker size">
         <sl-button size="small" data-v="fine"><span class="ln" style="--w:2px"></span>Fine</sl-button>
