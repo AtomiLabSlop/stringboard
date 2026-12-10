@@ -454,9 +454,24 @@ sl-switch[checked]::part(thumb){transform:none}
 .avgrp{display:flex;flex-direction:column;gap:6px}
 .avgrp[hidden]{display:none}
 .avgrp>span{font-size:13px;font-weight:500;color:var(--md-on-surface-variant)}
-.avsw,.avtiles{display:flex;flex-wrap:wrap;gap:6px}
+.avsw{display:flex;flex-wrap:wrap;gap:6px}
 .avsw button{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.18);background:var(--c);cursor:pointer;padding:0}
-.avtiles button{width:46px;height:46px;border-radius:10px;border:1px solid var(--md-outline-variant);padding:0;overflow:hidden;cursor:pointer;background:none}
+/* picture choices: compact pickers in two columns, each opens a small grid of tiles */
+.avpicks{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.avpick{position:relative}
+.avcur{display:flex;align-items:center;gap:8px;width:100%;padding:4px 6px 4px 4px;border:1px solid var(--md-outline-variant);border-radius:10px;background:var(--md-surface-container-lowest,#fff);cursor:pointer;text-align:left;font-family:inherit;color:var(--md-on-surface)}
+.avcur:hover,.avpick.open .avcur{border-color:var(--md-primary)}
+.avcur img{width:36px;height:36px;border-radius:7px;flex:none}
+.avcur span{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.2}
+.avcur small{font-size:11px;color:var(--md-on-surface-variant)}
+.avcur b{font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.avcur sl-icon{font-size:16px;color:var(--md-on-surface-variant);transition:transform .15s}
+.avpick.open .avcur sl-icon{transform:rotate(180deg)}
+.avtiles{position:absolute;z-index:5;top:calc(100% + 4px);left:0;width:max-content;max-width:268px;display:grid;grid-template-columns:repeat(4,56px);gap:6px;padding:8px;border-radius:12px;
+  background:var(--md-surface-container-high,#fff);box-shadow:0 6px 20px rgba(0,0,0,.18),0 0 0 1px var(--md-outline-variant)}
+.avtiles[hidden]{display:none}
+.avpick.right .avtiles{left:auto;right:0}
+.avtiles button{width:56px;height:56px;border-radius:10px;border:1px solid var(--md-outline-variant);padding:0;overflow:hidden;cursor:pointer;background:none}
 .avtiles img{width:100%;height:100%;display:block}
 .avsw button[aria-pressed=true],.avtiles button[aria-pressed=true]{outline:2.5px solid var(--md-primary);outline-offset:2px}
 /* card panel header: the card's picture, tap to change it */

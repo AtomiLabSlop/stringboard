@@ -664,11 +664,21 @@ function avPaint() {
   $('#avPrev').src = AV.url(avDraft);
   const uses = new Set([...AV.USES[avDraft.kind], 'kind', 'shirt', 'bg']);
   $$('.avgrp').forEach(g => { g.hidden = !uses.has(g.dataset.k); });
-  // each tile shows the current portrait with that one choice changed, so you pick by looking
-  $$('.avtiles').forEach(w => { if (w.closest('.avgrp').hidden) return; const k = w.dataset.k;
-    w.querySelectorAll('button').forEach(b => { b.querySelector('img').src = AV.url({ ...avDraft, ...(k === 'hair' || k === 'ears' ? { head: 'none' } : {}), [k]: b.dataset.v }, true); b.setAttribute('aria-pressed', avDraft[k] === b.dataset.v); }); });
+  // picture choices: only the ones that draw something different here; the tiles show just that part and never change colour
+  $$('.avpick').forEach(g => { if (g.hidden) return; const k = g.dataset.k, w = g.querySelector('.avtiles');
+    const { list, current } = k === 'kind' ? { list: AV.PARTS.kind, current: avDraft.kind } : AV.choices(avDraft, k);
+    if (list.length < 2) { g.hidden = true; return; }
+    const key = avDraft.kind + ':' + list.join(',');
+    if (w.dataset.key !== key) { w.dataset.key = key; w.innerHTML = '';
+      list.forEach(v => { const b = document.createElement('button'); b.type = 'button'; b.dataset.v = v; b.title = avName(k, v); b.setAttribute('aria-label', b.title);
+        const im = document.createElement('img'); im.alt = ''; im.src = AV.partUrl(k, v, avDraft.kind); b.append(im);
+        b.onclick = () => { avDraft[k] = v; avClose(); avPaint(); }; w.append(b); }); }
+    w.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === current));
+    g.querySelector('.avcur img').src = AV.partUrl(k, current, avDraft.kind); g.querySelector('.avcur b').textContent = avName(k, current); });
   $$('.avsw').forEach(w => w.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', avDraft[w.dataset.k] === b.dataset.v)));
 }
+const avName = (k, v) => k === 'face' && avDraft.kind !== 'person' && v === 'calm' ? 'Normal' : AV.NAMES[k][v];
+function avClose(except) { $$('.avpick').forEach(g => { if (g === except) return; g.querySelector('.avtiles').hidden = true; g.querySelector('.avcur').setAttribute('aria-expanded', 'false'); g.classList.remove('open'); }); }
 (() => {
   const NAMES = { skin: 'Skin', hairColor: 'Hair colour', shirt: 'Top', bg: 'Backdrop' };
   $$('.avsw').forEach(w => AV.COLORS[w.dataset.k].forEach((v, i) => {
@@ -676,11 +686,13 @@ function avPaint() {
     b.setAttribute('aria-label', NAMES[w.dataset.k] + ' ' + (i + 1)); b.title = b.getAttribute('aria-label');
     b.onclick = () => { avDraft[w.dataset.k] = v; avPaint(); }; w.append(b);
   }));
-  $$('.avtiles').forEach(w => AV.PARTS[w.dataset.k].forEach(v => {
-    const b = document.createElement('button'); b.type = 'button'; b.dataset.v = v; b.title = AV.NAMES[w.dataset.k][v];
-    b.setAttribute('aria-label', b.title); b.innerHTML = '<img alt="">';
-    b.onclick = () => { avDraft[w.dataset.k] = v; avPaint(); }; w.append(b);
-  }));
+  $$('.avpick').forEach(g => {
+    // the second column opens its tiles to the left so they stay inside the panel
+    g.querySelector('.avcur').addEventListener('click', () => { const w = g.querySelector('.avtiles'), open = w.hidden; avClose(g);
+      w.hidden = !open; g.classList.toggle('open', open); g.querySelector('.avcur').setAttribute('aria-expanded', open);
+      if (open) g.classList.toggle('right', g.offsetLeft > g.parentElement.clientWidth / 3); });
+  });
+  document.addEventListener('pointerdown', e => { if (!e.target.closest('.avpick')) avClose(); });
   $('#avShuffle').addEventListener('click', () => {
     const r = AV.random(Math.random()); avDraft = AV.norm({ ...r, kind: avDraft.kind, bg: avDraft.bg }); avPaint(); });
   $('#avUse').addEventListener('click', () => {

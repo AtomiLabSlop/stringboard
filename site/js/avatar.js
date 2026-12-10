@@ -93,11 +93,11 @@ const AV = (() => {
       long: `<path d="M40 56 C40 80 50 108 60 114 C70 108 80 80 80 56 C76 66 70 72 60 72 C50 72 44 66 40 56 Z" fill="${h}"/><path d="M53 66 Q60 63 67 66" stroke="${hd}" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M56 80 Q58 96 60 108 M64 80 Q62 96 60 108" stroke="${hd}" stroke-width="1.2" fill="none"/>`
     }[o.beard] || '';
     const tusks = o.extra === 'tusks' ? `<path d="M52 70 L50 60 L55 68 Z M68 70 L70 60 L65 68 Z" fill="#f3ead2" stroke="#b9ad8e" stroke-width=".8"/>` : '';
-    return { back, ears, face: `<ellipse cx="60" cy="54" rx="22" ry="27" fill="${s}"/>${beard}${front}${brows}${eyes}` +
-      `<path d="M60 56 Q58 62 61 63" stroke="${shade(s, .7)}" stroke-width="1.8" fill="none" stroke-linecap="round"/>${mouth}${tusks}`, neck: sd };
+    return { back, ears, base: `<ellipse cx="60" cy="54" rx="22" ry="27" fill="${s}"/>`, beard, front, tusks, neck: sd,
+      feat: `${brows}${eyes}<path d="M60 56 Q58 62 61 63" stroke="${shade(s, .7)}" stroke-width="1.8" fill="none" stroke-linecap="round"/>${mouth}` };
   }
   function skeleton() {
-    return { back: '', ears: '', neck: '#cfc8b6', face:
+    return { back: '', ears: '', neck: '#cfc8b6', base:
       `<path d="M38 50 C38 30 48 24 60 24 C72 24 82 30 82 50 C82 60 78 64 76 68 L74 78 L46 78 L44 68 C42 64 38 60 38 50 Z" fill="#ece6d4"/>` +
       `<ellipse cx="51" cy="52" rx="6" ry="6.5" fill="#2a2522"/><ellipse cx="69" cy="52" rx="6" ry="6.5" fill="#2a2522"/>` +
       `<path d="M60 58 L56 66 L64 66 Z" fill="#2a2522"/><path d="M48 72 L72 72" stroke="#2a2522" stroke-width="1.5"/>` +
@@ -105,7 +105,7 @@ const AV = (() => {
   }
   function robot(o) {
     const m = '#aeb6bf', md = '#7d8691', eye = o.face === 'glow' ? '#ff5b4a' : '#5fe0ff';
-    return { back: '', neck: md, ears: `<rect x="32" y="48" width="8" height="16" rx="2" fill="${md}"/><rect x="80" y="48" width="8" height="16" rx="2" fill="${md}"/>`, face:
+    return { back: '', neck: md, ears: `<rect x="32" y="48" width="8" height="16" rx="2" fill="${md}"/><rect x="80" y="48" width="8" height="16" rx="2" fill="${md}"/>`, base:
       `<path d="M60 26 L60 16" stroke="${md}" stroke-width="2.5"/><circle cx="60" cy="14" r="3.5" fill="${eye}"/>` +
       `<rect x="38" y="26" width="44" height="54" rx="10" fill="${m}"/><rect x="42" y="44" width="36" height="14" rx="7" fill="#1d2228"/>` +
       `<circle cx="52" cy="51" r="3.6" fill="${eye}"/><circle cx="68" cy="51" r="3.6" fill="${eye}"/>` +
@@ -114,14 +114,13 @@ const AV = (() => {
   }
   function beast(o) {
     const f = o.hairColor, fd = shade(f, .75), fl = shade(f, 1.35), ink = '#1c1614', eye = o.face === 'glow' ? '#ffd24a' : '#e7b84a';
-    return { back: '', neck: fd, ears: `<path d="M38 44 L34 14 L54 32 Z" fill="${fd}"/><path d="M82 44 L86 14 L66 32 Z" fill="${fd}"/><path d="M40 38 L38 22 L49 32 Z M80 38 L82 22 L71 32 Z" fill="#e8b9a8"/>`, face:
+    return { back: '', neck: fd, ears: `<path d="M38 44 L34 14 L54 32 Z" fill="${fd}"/><path d="M82 44 L86 14 L66 32 Z" fill="${fd}"/><path d="M40 38 L38 22 L49 32 Z M80 38 L82 22 L71 32 Z" fill="#e8b9a8"/>`, base:
       `<path d="M36 52 C36 32 46 26 60 26 C74 26 84 32 84 52 C84 66 78 74 72 80 L60 84 L48 80 C42 74 36 66 36 52 Z" fill="${f}"/>` +
       `<path d="M48 62 C48 54 54 52 60 52 C66 52 72 54 72 62 C72 72 66 80 60 80 C54 80 48 72 48 62 Z" fill="${fl}"/>` +
       `<ellipse cx="50" cy="48" rx="3.4" ry="3" fill="${eye}"/><ellipse cx="70" cy="48" rx="3.4" ry="3" fill="${eye}"/><ellipse cx="50" cy="48" rx="1.2" ry="2.6" fill="${ink}"/><ellipse cx="70" cy="48" rx="1.2" ry="2.6" fill="${ink}"/>` +
       `<path d="M55 60 Q60 57 65 60 L60 65 Z" fill="${ink}"/><path d="M60 65 V70 M60 70 Q55 74 52 71 M60 70 Q65 74 68 71" stroke="${ink}" stroke-width="1.6" fill="none" stroke-linecap="round"/>` };
   }
-  function svg(o, crop) {
-    o = norm(o);
+  function layers(o) {
     const p = o.kind === 'skeleton' ? skeleton(o) : o.kind === 'robot' ? robot(o) : o.kind === 'beast' ? beast(o) : person(o);
     const sh = o.shirt, shd = shade(sh, .75);
     const hoodCol = shade(sh, .85), hoodIn = shade(sh, .55);
@@ -143,10 +142,32 @@ const AV = (() => {
       cap: `<path d="M37 40 C37 24 48 18 60 18 C72 18 83 24 83 40 Z" fill="${shd}"/><path d="M60 40 C70 38 88 38 96 42 C88 46 70 45 60 44 Z" fill="${shade(sh, .6)}"/>`
     }[o.head] || '';
     const body = `<path d="M18 120 C20 98 36 88 60 88 C84 88 100 98 102 120 Z" fill="${sh}"/><path d="M50 78 L70 78 L70 92 C66 97 54 97 50 92 Z" fill="${p.neck}"/>`;
-    const vb = crop ? '14 0 92 92' : '0 0 120 120';
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}"><rect x="0" y="-10" width="120" height="140" fill="${o.bg}"/>${hoodBack}${p.back}${body}` +
-      `${p.ears}${p.face}${o.extra === 'tusks' ? '' : extra}${hoodFront}${head}</svg>`;
+    return { bg: `<rect x="0" y="-10" width="120" height="140" fill="${o.bg}"/>`, hoodBack, back: p.back || '', body, ears: p.ears || '', base: p.base,
+      beard: p.beard || '', front: p.front || '', feat: p.feat || '', tusks: p.tusks || '', extra: o.extra === 'tusks' ? '' : extra, hoodFront, headwear: head };
   }
+  const ORDER = ['bg', 'hoodBack', 'back', 'body', 'ears', 'base', 'beard', 'front', 'feat', 'tusks', 'extra', 'hoodFront', 'headwear'];
+  const wrap = (inner, crop) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${crop ? '14 0 92 92' : '0 0 120 120'}">${inner}</svg>`;
+  function svg(o, crop) { const L = layers(norm(o)); return wrap(ORDER.map(k => L[k]).join(''), crop); }
+  // a tile picture for one choice: only that part, in fixed colours, over a pale ghost of a head
+  const NEUTRAL = { skin: '#e9d3c2', hairColor: '#5a3a26', shirt: '#5b6478', bg: '#f4f1ed' };
+  const GHOST = '<rect x="0" y="-10" width="120" height="140" fill="#f4f1ed"/><path d="M18 120 C20 98 36 88 60 88 C84 88 100 98 102 120 Z" fill="#e4ddd5"/><path d="M50 78 L70 78 L70 92 C66 97 54 97 50 92 Z" fill="#e4ddd5"/>';
+  const GHEAD = '<ellipse cx="60" cy="54" rx="22" ry="27" fill="#e4ddd5"/>';
+  const SHOW = { hair: ['back', 'front'], face: ['feat'], ears: ['ears'], beard: ['beard'], extra: ['tusks', 'extra'], head: ['hoodBack', 'hoodFront', 'headwear'] };
+  function part(k, v, kind) {
+    if (k === 'kind') { const L = layers(norm({ ...NEUTRAL, kind: v })); return wrap(ORDER.map(x => L[x]).join(''), true); }
+    const L = layers(norm({ ...NEUTRAL, kind: kind || 'person', [k]: v }));
+    if (k === 'face' && kind && kind !== 'person') return wrap(GHOST + L.ears + L.base, true);   // creatures: the face is the whole head
+    const pick = SHOW[k] || [], under = pick.filter(x => ['hoodBack', 'back', 'ears'].includes(x)), over = pick.filter(x => !under.includes(x));
+    return wrap(GHOST + under.map(x => L[x]).join('') + GHEAD + over.map(x => L[x]).join(''), true);
+  }
+  const partUrl = (k, v, kind) => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(part(k, v, kind));
+  // the choices for k that actually look different on this portrait (never two tiles that draw the same thing)
+  function choices(o, k) {
+    o = norm(o); const seen = new Map();
+    PARTS[k].forEach(v => { const key = svg({ ...o, [k]: v }); if (!seen.has(key)) seen.set(key, v); });
+    return { list: [...seen.values()], current: seen.get(svg(o)) };
+  }
+
   // a stable starting look for a card, from its id
   function random(seed) {
     let x = 0; for (const ch of String(seed)) x = (x * 31 + ch.charCodeAt(0)) >>> 0;
@@ -157,6 +178,6 @@ const AV = (() => {
   }
   const url = (o, crop) => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg(o, crop));
   // which choices matter for each kind
-  const USES = { person: ['skin', 'hair', 'hairColor', 'face', 'ears', 'beard', 'extra', 'head'], skeleton: ['head', 'extra'], robot: ['face', 'head'], beast: ['hairColor', 'face', 'extra', 'head'] };
-  return { COLORS, PARTS, NAMES, USES, svg, url, random, norm };
+  const USES = { person: ['skin', 'hair', 'hairColor', 'face', 'ears', 'beard', 'extra', 'head'], skeleton: ['extra', 'head'], robot: ['face', 'extra', 'head'], beast: ['hairColor', 'face', 'extra', 'head'] };
+  return { COLORS, PARTS, NAMES, USES, svg, url, random, norm, partUrl, choices };
 })();
