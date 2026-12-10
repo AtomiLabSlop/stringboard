@@ -513,17 +513,12 @@ function cardsBox() {
 }
 /* never let panning push the centre of all cards out of view */
 function clampPan(r) {
+  // move freely at any zoom: stop only when just a strip of the outermost cards is left on screen
   const b = cardsBox(); if (!b) return;
-  const tx = (r.width - VW * scale) / 2, ty = (r.height - VH * scale) / 2;
-  if (compact()) {   // phones: zoom wherever you pinch; only keep at least a strip of the cards on screen
-    const m = 80, L = tx + pan.x + b.x0 * scale, R = tx + pan.x + b.x1 * scale, T = ty + pan.y + b.y0 * scale, B = ty + pan.y + b.y1 * scale;
-    if (R < m) pan.x += m - R; if (L > r.width - m) pan.x -= L - (r.width - m);
-    if (B < m) pan.y += m - B; if (T > r.height - m) pan.y -= T - (r.height - m);
-    return;
-  }
-  const sx = tx + pan.x + b.cx * scale, sy = ty + pan.y + b.cy * scale;
-  if (sx < 0) pan.x -= sx; if (sx > r.width) pan.x -= sx - r.width;
-  if (sy < 0) pan.y -= sy; if (sy > r.height) pan.y -= sy - r.height;
+  const tx = (r.width - VW * scale) / 2, ty = (r.height - VH * scale) / 2, m = 60;
+  const L = tx + pan.x + b.x0 * scale, R = tx + pan.x + b.x1 * scale, T = ty + pan.y + b.y0 * scale, B = ty + pan.y + b.y1 * scale;
+  if (R < m) pan.x += m - R; if (L > r.width - m) pan.x -= L - (r.width - m);
+  if (B < m) pan.y += m - B; if (T > r.height - m) pan.y -= T - (r.height - m);
 }
 function layout() {
   const r = board.getBoundingClientRect();
@@ -657,42 +652,56 @@ function openCardPanel(id) {
   $$('#cpImg sl-button').forEach(b => b.variant = b.dataset.v === kind ? 'primary' : 'default');
   $('#cpUrlRow').hidden = kind !== 'url'; $('#cpUrl').value = kind === 'url' ? cu.img : '';
   $('#cpN').value = cu.n || c.n; $('#cpR').value = cu.r || roleAt(c, view);
-  avUI(id);
+  avUI(id); cpHeadPic(id);
   $('#cardPanel').hidden = false; $('#cardPanel').scrollTop = 0; $$('#cardPanel sl-details').forEach(x => x.open = false);
   placeCardPanel(id);
 }
 /* ---------- portrait maker: a simple drawn bust, kept as the card's own picture ---------- */
 let avDraft = null;
-function avUI(id) {
-  avDraft = { ...AV.random(id), ...((st.cards[id] || {}).av || {}) };
-  avPaint();
-}
+function avUI(id) { avDraft = AV.norm({ ...AV.random(id), ...((st.cards[id] || {}).av || {}) }); avPaint(); }
 function avPaint() {
   if (!avDraft) return;
   $('#avPrev').src = AV.url(avDraft);
+  const uses = new Set([...AV.USES[avDraft.kind], 'kind', 'shirt', 'bg']);
+  $$('.avgrp').forEach(g => { g.hidden = !uses.has(g.dataset.k); });
+  // each tile shows the current portrait with that one choice changed, so you pick by looking
+  $$('.avtiles').forEach(w => { if (w.closest('.avgrp').hidden) return; const k = w.dataset.k;
+    w.querySelectorAll('button').forEach(b => { b.querySelector('img').src = AV.url({ ...avDraft, ...(k === 'hair' || k === 'ears' ? { head: 'none' } : {}), [k]: b.dataset.v }, true); b.setAttribute('aria-pressed', avDraft[k] === b.dataset.v); }); });
   $$('.avsw').forEach(w => w.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', avDraft[w.dataset.k] === b.dataset.v)));
-  [['#avHair', 'hair'], ['#avFace', 'face'], ['#avBeard', 'beard'], ['#avGlasses', 'glasses']].forEach(([sel, k]) => { $(sel).value = avDraft[k]; });
 }
 (() => {
   const NAMES = { skin: 'Skin', hairColor: 'Hair colour', shirt: 'Top', bg: 'Backdrop' };
-  $$('.avsw').forEach(w => AV.OPTS[w.dataset.k].forEach((v, i) => {
+  $$('.avsw').forEach(w => AV.COLORS[w.dataset.k].forEach((v, i) => {
     const b = document.createElement('button'); b.type = 'button'; b.dataset.v = v; b.style.setProperty('--c', v);
-    b.setAttribute('aria-label', NAMES[w.dataset.k] + ' ' + (i + 1));
+    b.setAttribute('aria-label', NAMES[w.dataset.k] + ' ' + (i + 1)); b.title = b.getAttribute('aria-label');
     b.onclick = () => { avDraft[w.dataset.k] = v; avPaint(); }; w.append(b);
   }));
-  [['#avHair', 'hair'], ['#avFace', 'face'], ['#avBeard', 'beard'], ['#avGlasses', 'glasses']].forEach(([sel, k]) => {
-    const el = $(sel);
-    (AV.OPTS[k] || Object.keys(AV.NAMES[k])).forEach(v => { const o = document.createElement('sl-option'); o.value = v; o.textContent = AV.NAMES[k][v]; el.append(o); });
-    el.addEventListener('sl-change', () => { if (avDraft && el.value) { avDraft[k] = el.value; avPaint(); } });
-  });
-  $('#avShuffle').addEventListener('click', () => { avDraft = AV.random(Math.random()); avPaint(); });
+  $$('.avtiles').forEach(w => AV.PARTS[w.dataset.k].forEach(v => {
+    const b = document.createElement('button'); b.type = 'button'; b.dataset.v = v; b.title = AV.NAMES[w.dataset.k][v];
+    b.setAttribute('aria-label', b.title); b.innerHTML = '<img alt="">';
+    b.onclick = () => { avDraft[w.dataset.k] = v; avPaint(); }; w.append(b);
+  }));
+  $('#avShuffle').addEventListener('click', () => {
+    const r = AV.random(Math.random()); avDraft = AV.norm({ ...r, kind: avDraft.kind, bg: avDraft.bg }); avPaint(); });
   $('#avUse').addEventListener('click', () => {
     const id = openCard; if (!id || !avDraft) return;
     const cu = custom(id); cu.av = { ...avDraft }; cu.img = AV.url(avDraft); delete cu.imgAuto;
     save(); renderCards(); const y = $('#cardPanel').scrollTop; openCardPanel(id); $('#avBox').open = true; $('#cardPanel').scrollTop = y;
     toast('Portrait pinned to the card.');
   });
+  // the picture at the top of the card panel: tap it to jump to the picture settings
+  const goPic = () => { const w = $('#cpImgWrap'); $('#cardPanel').scrollTo({ top: w.offsetTop - 12, behavior: 'smooth' });
+    w.classList.remove('flash'); void w.offsetWidth; w.classList.add('flash'); };
+  $('#cpAv').addEventListener('click', goPic); $('#cpAvLink').addEventListener('click', goPic);
 })();
+function cpHeadPic(id) {
+  const c = byId(id), cu = st.cards[id] || {}, src = cu.img || (IMGS[id] && IMGS[id].url), box = $('#cpAvImg');
+  $('#cpAv').hidden = $('#cpAvLink').hidden = !!c.note;
+  box.innerHTML = '';
+  const blank = () => { box.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg>'; };
+  if (!src) return blank();
+  const im = new Image(); im.alt = ''; im.referrerPolicy = 'no-referrer'; im.onerror = blank; im.src = src; box.append(im);
+}
 /* Put the card panel on whichever side of the board has room, so it never covers the card itself. */
 /* card settings always dock on the right, like every other panel; if the card would end up under it,
    the view glides left just enough to keep the card in sight */
