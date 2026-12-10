@@ -405,6 +405,8 @@ function renderStrings() {
   let out = '', pins = new Set();
   // grouped cards: one person gets one string to the group, to its nearest card
   const gOf = {}; visGroups(view).forEach((g, i) => g.forEach(id => { gOf[id] = 'g' + i; }));
+  // every outlined group (your own and families that move together): no strings between its own cards
+  const setOf = {}; rigidSets(view).filter(g => g.ids.filter(shown).length > 1).forEach((g, i) => g.ids.forEach(id => { setOf[id] = i; }));
   const unit = id => gOf[id] || id, best = {};
   S.links.forEach((l, i) => { const [a, b, step] = l; if (step > view || byId(a).a > view || byId(b).a > view) return;
     if (!gOf[a] && !gOf[b] || unit(a) === unit(b)) return; const k = [unit(a), unit(b)].sort().join('|');
@@ -412,6 +414,7 @@ function renderStrings() {
   S.links.forEach(([a, b, step], i) => {
     if (step > view || byId(a).a > view || byId(b).a > view) return;
     if ((gOf[a] || gOf[b]) && unit(a) !== unit(b) && best[[unit(a), unit(b)].sort().join('|')].i !== i) return;
+    if (setOf[a] != null && setOf[a] === setOf[b]) { pins.add(a); pins.add(b); return; }   // inside one group: no strings between its cards
     if (pairs.has([a, b].sort().join('|'))) { pins.add(a); pins.add(b); return; } // couples sit together, no string
     const [x1, y1] = pinOf(a), [x2, y2] = pinOf(b), len = Math.hypot(x2 - x1, y2 - y1);
     const sag = s.tension * len * .28, d = `M${x1} ${y1} Q${(x1 + x2) / 2} ${(y1 + y2) / 2 + sag} ${x2} ${y2}`;
