@@ -281,10 +281,12 @@ function placeCout(e) {
   const d = mode || compact() || board.classList.contains('grouping') ? null
     : [...document.querySelectorAll('#cards .card.hot.ingrp:not(.drag)')].sort((m, n) => n.style.zIndex - m.style.zIndex)[0];
   if (!d) { coutEl.hidden = true; return; }
-  // pinned to the card's top-right corner in board units; the inset scales in CSS, so zooming never shifts it
-  const b = cardBox(d.dataset.id);
+  // the button's centre sits on one fixed point of the card (just inside its top-right corner, tilt included), in board units,
+  // so it stays on that same spot of the card at every zoom
+  const b = cardBox(d.dataset.id), k = 14, m = new DOMMatrix(getComputedStyle(d).transform === 'none' ? undefined : getComputedStyle(d).transform);
+  const q = m.transformPoint(new DOMPoint(b.w / 2 - k, -b.h / 2 + k));
   coutEl.dataset.id = d.dataset.id; coutEl.hidden = false;
-  coutEl.style.left = (b.x + b.w) + 'px'; coutEl.style.top = b.y + 'px';
+  coutEl.style.left = (b.x + b.w / 2 + q.x) + 'px'; coutEl.style.top = (b.y + b.h / 2 + q.y) + 'px';
 }
 board.addEventListener('pointermove', e => { if (!e.buttons) placeCout(e); else if (coutEl) coutEl.hidden = true; }, { passive: true });
 board.addEventListener('pointerleave', () => { if (coutEl) coutEl.hidden = true; });
