@@ -76,8 +76,7 @@ function buildCards() {
     d.innerHTML = `<div class="phw"><div class="pht">${sil(c)}<img alt="" referrerpolicy="no-referrer" draggable="false"></div>${XSVG}</div><div class="nm"></div><div class="rl"></div><div class="ex"></div><ul class="cf"></ul>` +
       `<div class="back"><div class="bn"></div><ul class="bf"></ul></div><svg class="cink" aria-hidden="true"></svg>` +
       `<svg class="curl" viewBox="0 0 100 100" aria-hidden="true"><path d="M100 0 L0 0 L0 100Z" class="flap"/></svg>` +
-      `<button class="corner" type="button" tabindex="-1" aria-label="Turn card over"></button><button class="cset" type="button" tabindex="-1" aria-label="Card settings"><sl-icon name="edit"></sl-icon></button>`;
-    d.querySelector('.cset').addEventListener('click', e => { e.stopPropagation(); openCardPanel(c.id); });
+      `<button class="corner" type="button" tabindex="-1" aria-label="Turn card over"></button>`;
     d.addEventListener('pointerenter', e => hotCard(d, e));
     d.querySelector('img').addEventListener('error', e => { e.target.dataset.failed = e.target.getAttribute('src') || ''; e.target.parentNode.classList.remove('has'); });
     d.querySelector('img').addEventListener('load', e => { delete e.target.dataset.failed; });
@@ -106,6 +105,15 @@ document.addEventListener('pointerdown', e => {
   if (mode) tap(); else d._drag(e, tap);
 }, true);
 let cornerTap = 0;
+/* the corner lifts only while a mouse points at it (touch screens keep a small fold showing instead) */
+document.addEventListener('pointermove', e => {
+  if (e.pointerType === 'touch') return;
+  $$('#cards .card.chot, #cards .card.hot').forEach(d => {
+    const k = d.querySelector('.corner'), on = d.classList.contains('hot') && !!k && getComputedStyle(k).display !== 'none' && !mode && (() => {
+      const r = k.getBoundingClientRect(); return e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom; })();
+    d.classList.toggle('chot', on);
+  });
+}, { passive: true });
 /* the lifted corner leaves a hole the pointer falls through; keep the card "hot" while the pointer is anywhere inside its box */
 function hotCard(d, e) {
   if (d.classList.contains('hot')) return;

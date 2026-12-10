@@ -87,8 +87,6 @@ body.lamp-on .top,body.lamp-on .tray{filter:none}
 .font-sans .card,.font-sans .note .txt,.f-sans{font-family:var(--sl-font-sans)}
 
 /* settings square: a small tonal circle */
-.card .cset{width:26px;height:26px;border-radius:50%;background:var(--md-secondary-container);color:var(--md-on-secondary-container);font-size:16px;top:6px;right:6px}
-.card .cset:hover{background:color-mix(in srgb,var(--md-secondary-container),#000 6%)}
 
 /* corner fold: a plain triangle cut, a flat flap, no shading */
 .card{--cm:max(24px,calc(var(--inv,1) * 64px));clip-path:polygon(calc(0px - var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(100% - var(--curl) - var(--cm)),calc(100% - var(--curl) - var(--cm)) calc(100% + var(--cm)),calc(0px - var(--cm)) calc(100% + var(--cm)))!important;   /* corner cut, room left around for the raised shadow */
@@ -398,7 +396,6 @@ sl-switch[checked]::part(thumb){transform:none}
   .nbthumb .mpage{position:absolute;inset:0;width:auto;height:auto;border-radius:14px;display:grid;place-items:center;padding:0}
   #nbPin{display:none}
   /* a tapped card: a big pencil just outside its top-right corner */
-  .card.hot .cset{width:calc(44px * var(--inv,1));height:calc(44px * var(--inv,1));top:calc(-26px * var(--inv,1));right:calc(-50px * var(--inv,1));font-size:calc(24px * var(--inv,1));opacity:1;outline:calc(3px * var(--inv,1)) solid var(--md-surface)}
   /* comfortable tap targets */
   sl-icon-button::part(base){padding:10px}
   .panel sl-radio-button::part(button){height:40px;padding:0 16px;font-size:14px}
