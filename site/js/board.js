@@ -294,8 +294,8 @@ function applySettings() {
   stage.className = 'stage st-' + s.style + ' font-' + s.font + (s.shape === 'circle' ? ' st-circle' : '') + (s.rounded && s.shape !== 'circle' ? ' st-rounded' : '') + (s.cardRounded ? ' st-cardround' : '');
   // the map background only exists for titles that have a map (GTA VI)
   const hasMap = GAME === 'gta6' || !!(S && S.map);
-  const mapBtn = document.querySelector('#g-bg sl-radio-button[value="map"]'); if (mapBtn) mapBtn.hidden = !hasMap;
   if (s.bg === 'map' && !hasMap) s.bg = 'cork';
+  if (s.bg === 'darkcork') s.bg = 'cork';   // the old pink 'Tinted' board is gone
   board.className = 'board bg-' + s.bg;
   $('#frame').className = 'frame f-' + s.frame;
   s.lamp = false; document.body.classList.toggle('lamp-on', false);
@@ -825,6 +825,14 @@ document.addEventListener('pointerdown', e => {
 }, true);
 
 /* ---------- settings panel ---------- */
+/* board backgrounds: six calm colours (and the map on GTA VI) */
+const BGS = { gloss: ['#fefefe', 'White'], stone: ['#e5e2e0', 'Light grey'], cork: ['#e7dccd', 'Beige'], sage: ['#adaf9c', 'Sage'], navy: ['#313d4e', 'Navy'], leather: ['#212228', 'Black'], map: ['#01abc9', 'Map'] };
+function bgSwatches() {
+  const el = $('#swBg'), hasMap = GAME === 'gta6' || !!(S && S.map); el.innerHTML = '';
+  Object.entries(BGS).forEach(([k, [c, n]]) => { if (k === 'map' && !hasMap) return;
+    const b = document.createElement('button'); b.type = 'button'; b.style.setProperty('--c', c); b.title = n; b.setAttribute('aria-label', 'Background ' + n);
+    b.setAttribute('aria-pressed', st.set.bg === k); b.onclick = () => { st.set.bg = k; save(); applySettings(); bgSwatches(); }; el.append(b); });
+}
 function swatches(el, key, labelPrefix, withLine) {
   el.innerHTML = '';
   Object.entries(withLine ? { ...COL, line: LINE } : COL).forEach(([k, v]) => {
@@ -839,7 +847,7 @@ function syncSettings() {
   $('#sCard').value = s.cardSize; $('#sImg').value = s.imgSize; $('#sFont').value = s.fontSize; $('#sTilt').value = s.tilt; $('#sTen').value = s.tension;
   $('#sCardRound').checked = s.cardRounded;
   $('#sRound').checked = s.rounded; $('#sRound').disabled = s.shape === 'circle';
-  ['shape', 'style', 'font', 'bg', 'frame', 'strW', 'facts', 'grpShow'].forEach(k => { $('#g-' + k).value = s[k]; });
+  ['shape', 'style', 'font', 'frame', 'strW', 'facts', 'grpShow'].forEach(k => { $('#g-' + k).value = s[k]; });
   $('#sSee').checked = s.strSee; $('#sFocus').checked = !!s.strFocus; $('#sCouples').checked = s.couples; $('#sKids').checked = s.kids;
   const cb = $('#swCardBg'); cb.innerHTML = '';
   Object.entries({ default: null, ...CARD_BG }).forEach(([k, v]) => {
@@ -853,7 +861,7 @@ function syncSettings() {
     };
     cb.append(b);
   });
-  swatches($('#swStr'), 'strColor', 'String', true); swatches($('#swPin'), 'pinColor', 'Pin'); swatches($('#swPen'), 'penColor', 'Marker');
+  bgSwatches(); swatches($('#swStr'), 'strColor', 'String', true); swatches($('#swPin'), 'pinColor', 'Pin'); swatches($('#swPen'), 'penColor', 'Marker');
 }
 [['#sCard', 'cardSize'], ['#sImg', 'imgSize'], ['#sFont', 'fontSize'], ['#sTilt', 'tilt'], ['#sTen', 'tension']].forEach(([sel, k]) =>
   $(sel).addEventListener('sl-input', e => { st.set[k] = +e.target.value; save(); applySettings(); }));
@@ -910,7 +918,7 @@ $('#picClear').addEventListener('click', () => {
   save(); renderCards(); picUI(); toast('Wiki pictures removed.');
 });
 $('#sCardRound').addEventListener('sl-change', e => { st.set.cardRounded = e.target.checked; save(); applySettings(); });
-['shape', 'style', 'font', 'bg', 'frame', 'strW', 'grpShow'].forEach(k => $('#g-' + k).addEventListener('sl-change', e => { st.set[k] = e.target.value; save(); applySettings(); syncSettings(); }));
+['shape', 'style', 'font', 'frame', 'strW', 'grpShow'].forEach(k => $('#g-' + k).addEventListener('sl-change', e => { st.set[k] = e.target.value; save(); applySettings(); syncSettings(); }));
 $('#g-facts').addEventListener('sl-change', e => {             // board-wide choice replaces every card's own choice
   if (e.target.value === st.set.facts) return;
   st.set.facts = e.target.value; Object.values(st.cards).forEach(cu => { delete cu.facts; });

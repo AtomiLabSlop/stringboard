@@ -223,14 +223,15 @@ sl-switch[checked]::part(thumb){transform:none}
 .capfloat.pinned #capPin{color:var(--md-primary)}
 
 /* ===== v3: Material colours only (no cork, wood, leather) ===== */
-.board.bg-gloss{background:#ffffff}
-.board.bg-cork{background:#ede4d4}   /* beige */
-.board.bg-sage{background:#dfe4d5}
-.board.bg-stone{background:#e3e0da}
-.board.bg-darkcork{background:#ffedea}
-.board.bg-leather{background:#332f2f}
-.board.bg-gloss,.board.bg-cork,.board.bg-sage,.board.bg-stone,.board.bg-darkcork{--gfill:rgb(30 27 26 / 8%);--gfill-hot:rgb(30 27 26 / 5%)}
-.board.bg-leather{--gfill:rgb(255 255 255 / 12%);--gfill-hot:rgb(255 255 255 / 7%)}
+.board.bg-gloss{background:#fefefe}
+.board.bg-cork{background:#e7dccd}   /* beige */
+.board.bg-sage{background:#adaf9c}
+.board.bg-stone{background:#e5e2e0}
+.board.bg-navy{background:#313d4e}
+.board.bg-leather{background:#212228}
+.board.bg-gloss,.board.bg-cork,.board.bg-stone,.board.bg-darkcork{--gfill:rgb(30 27 26 / 8%);--gfill-hot:rgb(30 27 26 / 5%)}
+.board.bg-sage{--gfill:rgb(30 27 26 / 10%);--gfill-hot:rgb(30 27 26 / 6%)}
+.board.bg-leather,.board.bg-navy{--gfill:rgb(255 255 255 / 12%);--gfill-hot:rgb(255 255 255 / 7%)}
 .sw-line{background:var(--c)!important;border-style:dashed!important}
 .card .pht{background:color-mix(in srgb,var(--bgc),#000 7%)}
 
@@ -256,7 +257,7 @@ sl-switch[checked]::part(thumb){transform:none}
 /* ===================== v4: Refactoring UI pass ===================== */
 /* 1. strings and pins rest in grey (focus mode); the hovered card's own strings light up via inline style */
 .board{--str-dim:#c9c1bf;--pin-dim:#a9a19f}
-.board.bg-leather{--str-dim:#6e6765;--pin-dim:#857d7b}
+.board.bg-leather,.board.bg-navy{--str-dim:#6e6765;--pin-dim:#857d7b}
 .strings.focus path.str{stroke:var(--str-dim);transition:stroke .12s}
 .strings.focus path.str:not(.lit){opacity:var(--str-op,1)}
 .pins.focus circle{fill:var(--pin-dim)}
@@ -414,7 +415,7 @@ sl-switch[checked]::part(thumb){transform:none}
 @media (max-width:640px){
   /* groups: a solid soft grey area, no outline */
   .board{--gfill:rgb(30 27 26 / 7%);--gfill-hot:rgb(30 27 26 / 10%)}
-  .board.bg-leather{--gfill:rgb(255 255 255 / 10%);--gfill-hot:rgb(255 255 255 / 14%)}
+  .board.bg-leather,.board.bg-navy{--gfill:rgb(255 255 255 / 10%);--gfill-hot:rgb(255 255 255 / 14%)}
   .grpbox .gline{display:none}
   .grpfill.hot{background:var(--gfill-hot)}
   /* notebook button: only the icon, centred both ways */
