@@ -201,3 +201,6 @@ sl-radio-button::part(button){border:0;box-shadow:inset 0 0 0 1px var(--md-outli
 /* screen-size hint under the tagline */
 .hint{margin:-8px 0 0;max-width:600px;font-size:14px;line-height:20px;color:var(--md-on-surface-variant);text-align:center;text-wrap:balance}
 .hint sl-icon{font-size:18px;vertical-align:-4px;margin-right:6px}
+/* share a link to the chosen title */
+.sharerow{display:flex;align-items:center;gap:10px;margin:-12px 0 0 -12px}
+.sharemsg{font-size:13px;color:var(--md-on-surface-variant)}

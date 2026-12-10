@@ -51,6 +51,7 @@
     <sl-radio-button value="game">Games</sl-radio-button><sl-radio-button value="series">TV series</sl-radio-button><sl-radio-button value="movie">Movies</sl-radio-button><sl-radio-button value="book">Books</sl-radio-button>
   </sl-radio-group>
   <sl-select id="game" label="Title" placeholder="Choose a title…" size="medium"></sl-select>
+  <div class="sharerow hidden" id="shareRow"><sl-button id="shareBtn" size="small" variant="text"><sl-icon slot="prefix" name="link-45deg"></sl-icon>Share a link to this title</sl-button><span class="sharemsg" id="shareMsg" role="status"></span></div>
   <p class="soon hidden" id="soonPick">This board isn’t made yet. <a href="#request" data-req>Request it</a>.</p>
   <p class="soon hidden" id="soon">Nothing here yet. <a href="#request" data-req>Request a board</a>.</p>
 
@@ -183,6 +184,13 @@ document.querySelectorAll('.catcards button').forEach(b=>b.addEventListener('cli
 $('#cat').addEventListener('sl-change',syncCats);syncCats();
 fillTitles();
 let airingP=null;const airing=()=>airingP||(airingP=fetch('data/airing.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>j.shows||{}).catch(()=>({})));
+// a shareable address: ?t=<title id> opens the landing with that title already chosen
+const linkFor=id=>{const u=new URL(location.href);u.hash='';u.search=id?'?t='+encodeURIComponent(id):'';return u.href};
+game.addEventListener('sl-change',()=>{history.replaceState(null,'',linkFor(game.value));$('#shareRow').classList.toggle('hidden',!game.value);$('#shareMsg').textContent=''});
+$('#shareBtn').addEventListener('click',async()=>{const e=CAT.titles.find(x=>x.id===game.value);if(!e)return;const url=linkFor(e.id),m=$('#shareMsg');
+  if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({title:e.title+' · Stringboard',text:'A spoiler-safe detective board for '+e.title,url});return}catch(err){if(err.name==='AbortError')return}}
+  try{await navigator.clipboard.writeText(url);m.textContent='Link copied.'}catch(err){window.prompt('Copy this link:',url)}
+  clearTimeout(m._t);m._t=setTimeout(()=>m.textContent='',3000)});
 game.addEventListener('sl-change',async()=>{
   S=null;SB.applyBackground(null);$('#soonPick').classList.add('hidden');update();
   if(!game.value)return;
@@ -223,7 +231,9 @@ game.addEventListener('sl-change',async()=>{
 $('#check').addEventListener('click',async()=>{const b=$('#check');b.loading=true;await runCheck();b.loading=false});
 ch.addEventListener('sl-input',update);part.addEventListener('sl-change',()=>{if(isSeries()&&EPS){const n=EPS[+part.value];ch.placeholder=n?`1–${n}`:'e.g. 5'}update()});last.addEventListener('sl-input',update);all.addEventListener('sl-change',update);
 ch.addEventListener('keydown',e=>{if(e.key==='Enter')start.click()});
-$('#reset').addEventListener('click',()=>{SB.applyBackground(null);$('#cat').value='game';syncCats();fillTitles();game.value='';ch.value='';last.value='';all.checked=false;S=null;$('#cont').classList.add('hidden');update();game.focus()});
+{const want=new URLSearchParams(location.search).get('t'),e=want&&CAT.titles.find(x=>x.id===want);
+  if(e){$('#cat').value=e.type;syncCats();fillTitles();customElements.whenDefined('sl-option').then(()=>game.updateComplete).then(()=>{game.value=e.id;game.dispatchEvent(new CustomEvent('sl-change'))})}}
+$('#reset').addEventListener('click',()=>{history.replaceState(null,'',linkFor(''));$('#shareRow').classList.add('hidden');SB.applyBackground(null);$('#cat').value='game';syncCats();fillTitles();game.value='';ch.value='';last.value='';all.checked=false;S=null;$('#cont').classList.add('hidden');update();game.focus()});
 function go(now,reveal){
   const g=game.value,st=SB.getState(g);
   if(!st.picsTried)st.autoPics=true;   // the board fetches wiki pictures once, the first time it opens
