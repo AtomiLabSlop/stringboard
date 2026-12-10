@@ -281,9 +281,10 @@ function placeCout(e) {
   const d = mode || compact() || board.classList.contains('grouping') ? null
     : [...document.querySelectorAll('#cards .card.hot.ingrp:not(.drag)')].sort((m, n) => n.style.zIndex - m.style.zIndex)[0];
   if (!d) { coutEl.hidden = true; return; }
-  const b = cardBox(d.dataset.id), sz = 26 / scale;
+  // pinned to the card's top-right corner in board units; the inset scales in CSS, so zooming never shifts it
+  const b = cardBox(d.dataset.id);
   coutEl.dataset.id = d.dataset.id; coutEl.hidden = false;
-  coutEl.style.left = (b.x + b.w - sz - 6 / scale) + 'px'; coutEl.style.top = (b.y + 6 / scale) + 'px';
+  coutEl.style.left = (b.x + b.w) + 'px'; coutEl.style.top = b.y + 'px';
 }
 board.addEventListener('pointermove', e => { if (!e.buttons) placeCout(e); else if (coutEl) coutEl.hidden = true; }, { passive: true });
 board.addEventListener('pointerleave', () => { if (coutEl) coutEl.hidden = true; });
