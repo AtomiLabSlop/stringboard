@@ -160,8 +160,9 @@ function unbury(aPos, A, bPos, B) {
     ? { x: Math.round(bPos.x + (dx < 0 ? -1 : 1) * mw - dx), y: bPos.y }
     : { x: bPos.x, y: Math.round(bPos.y + (dy < 0 ? -1 : 1) * mh - dy) };
 }
-function enforcePairs(v = view) {
+function enforcePairs(v = view, only) {   // only: just the bonds of these (new) cards, so hand-placed pairs stay put
   bondsAt(v).forEach(({ a, b }) => { const A = els[a], B = els[b]; if (!A || !B || A.hidden || B.hidden) return;
+    if (only && !only.includes(a) && !only.includes(b)) return;
     const pa = st.pos[a] || { x: byId(a).x, y: byId(a).y }, pb = st.pos[b] || { x: byId(b).x, y: byId(b).y };
     const sa = { w: A.offsetWidth, h: A.offsetHeight }, sb = { w: B.offsetWidth, h: B.offsetHeight };
     const u = unbury(pa, sa, pb, sb) || pb, n = touch(pa, sa, u, sb) || u; if (n !== pb) st.pos[b] = n; });
@@ -262,7 +263,7 @@ function drawGroups() {
   [...grpLayer.children, ...grpFill.children].forEach(el => { if (!seen.has(el.dataset.key)) el.remove(); });
 }
 function toggleModify(key) {
-  if (modifyKey === key) { modifyKey = null; enforcePairs(); renderCards(); save(); }   // Done: couples still overlap a little
+  if (modifyKey === key) { modifyKey = null; renderCards(); save(); }   // Done: every card stays exactly where it was put
   else { modifyKey = key; toast('Move the cards one by one, then press Done.'); }
   drawGroups();
 }
@@ -1392,7 +1393,7 @@ function placeNew(ids, v) {
       init[id] = { x: ps.reduce((s, p) => s + p.x, 0) / ps.length + hash(id) * 90, y: ps.reduce((s, p) => s + p.y, 0) / ps.length + 120 + hash(id + 'y') * 40 }; }
     else init[id] = { x: c.x, y: c.y }; });
   Object.assign(st.pos, arrange(ids, { v, init, iters: 200 }));
-  renderCards(); enforcePairs(v);
+  renderCards(); enforcePairs(v, ids);
 }
 
 /* ---------- timeline + progress update ---------- */
