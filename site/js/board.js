@@ -875,17 +875,32 @@ $('#sRound').addEventListener('sl-change', e => { st.set.rounded = e.target.chec
    it into "From link". One character at a time with a pause, so the wiki isn't flooded. */
 let picWiki = null, picBusy = false;
 const picWords = s => String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 2 && !['the', 'and', 'von', 'van', 'del', 'mrs', 'lady', 'lord', 'sir', 'jr'].includes(w));
-async function picFor(name) {
+async function picFor(name, role) {
   const api = q => fetch('https://' + picWiki + '/api.php?' + new URLSearchParams({ format: 'json', origin: '*', ...q })).then(r => { if (!r.ok) throw new Error('http'); return r.json(); });
-  const s = await api({ action: 'query', list: 'search', srsearch: name, srlimit: 5, srnamespace: 0 });
-  // the page title has to share the name's words (two of them for full names), so "Skyler White" never gets Walter
-  const nw = picWords(name), need = Math.min(2, nw.length); let best = null, bs = 0;
-  const hits = (s.query && s.query.search) || [];
-  if (!nw.length) best = hits.find(h => h.title.toLowerCase() === name.toLowerCase());   // one-letter names like "K": exact title only
-  else for (const h of hits) { const tw = picWords(h.title), sc = nw.filter(w => tw.includes(w)).length; if (sc > bs) { bs = sc; best = h; } }
-  if (!best || bs < need) return null;
+  const s = await api({ action: 'query', list: 'search', srsearch: name, srlimit: 8, srnamespace: 0, srprop: 'snippet' });
+  const hits = (s.query && s.query.search) || [], nw = picWords(name), need = Math.min(2, nw.length);
+  if (!nw.length) { const h = hits.find(h => h.title.toLowerCase() === name.toLowerCase()); return h ? picOf(api, h.title) : null; }   // one-letter names like "K": exact title only
+  // what the card says about them ("Doc's dog") helps tell same-named pages apart: Einstein the dog, not Albert Einstein
+  const rw = picWords(role || '').filter(w => !nw.includes(w));
+  let best = null, bs = -Infinity;
+  for (const h of hits) {
+    const paren = (h.title.match(/\(([^)]*)\)/) || [, ''])[1], tw = picWords(h.title.replace(/\(.*?\)/g, ''));
+    const snip = picWords(String(h.snippet || '').replace(/<[^>]*>/g, ' ')), pw = picWords(paren);
+    if (/may refer to|disambiguation/i.test(h.snippet || '') || /disambiguation/i.test(paren)) continue;
+    const m = nw.filter(w => tw.includes(w)).length, extra = tw.filter(w => !nw.includes(w)).length;
+    if (m < need) continue;
+    const roleHit = rw.filter(w => pw.includes(w)).length * 2 + Math.min(2, rw.filter(w => snip.includes(w)).length);
+    // a longer name that only shares one word (Albert Einstein for "Einstein") is someone else unless the page backs the card up
+    if (extra && m < 2 && !roleHit) continue;
+    const sc = m * 2 + (extra ? 0 : 3) - extra * 1.5 + roleHit - (pw.length && !roleHit ? 1 : 0);
+    if (sc > bs) { bs = sc; best = h; }
+  }
+  if (!best) return null;
+  return picOf(api, best.title);
+}
+async function picOf(api, title) {
   await new Promise(r => setTimeout(r, 250));
-  const p = await api({ action: 'parse', page: best.title, prop: 'text', redirects: 1 });
+  const p = await api({ action: 'parse', page: title, prop: 'text', redirects: 1 });
   const doc = new DOMParser().parseFromString(p.parse.text['*'], 'text/html');
   const im = doc.querySelector('.pi-image img, figure.pi-image img, .infobox img');
   let src = im && (im.getAttribute('data-src') || im.getAttribute('src'));
@@ -905,7 +920,7 @@ async function findPictures(auto) {
   for (const [i, c] of todo.entries()) {
     btn.textContent = `Finding ${i + 1} / ${todo.length}`;
     try {
-      const src = await picFor(c.n);
+      const src = await picFor(c.n, roleAt(c, st.now));
       if (src && !(st.cards[c.id] || {}).img) { custom(c.id).img = src; custom(c.id).imgAuto = true; found++; renderCards(); }
     } catch (e) { failed = true; break; }
     await new Promise(r => setTimeout(r, 250));
