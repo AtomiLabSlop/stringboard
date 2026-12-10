@@ -258,7 +258,8 @@ function drawGroups() {
       b.innerHTML = '<sl-icon name="group_work"></sl-icon>Group';
       b.addEventListener('pointerdown', e => e.stopPropagation());
       b.addEventListener('click', e => { e.stopPropagation(); const ids = b.dataset.key.slice(2).split(',');
-        st.loose = (st.loose || []).filter(id => !ids.includes(id)); setGroup(ids[0], true); toast('Cards grouped. They move together now.', 'Undo', undo); });
+        // the pile becomes its own group; cards taken out of a family stay out of it (no family bond pulls them back into a bigger group)
+        setGroup(ids[0], true); toast('Cards grouped. They move together now.', 'Undo', undo); });
       grpLayer.append(b); }
     const r = groupRect(ids); Object.assign(b.style, { left: (r.x + r.w) + 'px', top: r.y + 'px' });
   });
