@@ -218,6 +218,8 @@ const GRP_SHOW = ['hover', 'line', 'fill'], GRP_SHOW_NAME = { hover: 'Outline on
 function drawGroups() {
   if (!grpLayer) { grpLayer = document.createElement('div'); grpLayer.className = 'grplayer'; stage.insertBefore(grpLayer, $('#notes'));
     grpFill = document.createElement('div'); grpFill.className = 'grpfills'; stage.insertBefore(grpFill, cardsEl); }   // fills sit under the cards
+  const inG = new Set(rigidSets().filter(g => g.ids.filter(shown).length > 1).flatMap(g => g.ids));
+  S.chars.forEach(c => els[c.id] && els[c.id].classList.toggle('ingrp', inG.has(c.id)));
   const sets = inkMode() ? [] : rigidSets().filter(g => g.ids.filter(shown).length > 1), phone = compact(), show = phone ? 'fill' : st.set.grpShow || 'hover', seen = new Set();   // phones: no hover, so groups always show as a soft grey area
   if (modifyKey && !sets.some(g => g.key === modifyKey)) modifyKey = null;
   grpLayer.style.setProperty('--inv', 1 / scale);
@@ -266,6 +268,41 @@ function toggleModify(key) {
   if (modifyKey === key) { modifyKey = null; renderCards(); save(); }   // Done: every card stays exactly where it was put
   else { modifyKey = key; toast('Move the cards one by one, then press Done.'); }
   drawGroups();
+}
+/* the "take out" button floats over the pointed-at card in its own layer, so the cards piled on top never hide it */
+let coutEl = null;
+function placeCout(e) {
+  if (!coutEl) { coutEl = document.createElement('button'); coutEl.type = 'button'; coutEl.className = 'coutbtn'; coutEl.hidden = true;
+    coutEl.title = 'Take out of the group'; coutEl.setAttribute('aria-label', 'Take out of the group'); coutEl.innerHTML = '<sl-icon name="logout"></sl-icon>';
+    coutEl.addEventListener('pointerdown', ev => ev.stopPropagation());
+    coutEl.addEventListener('click', ev => { ev.stopPropagation(); const id = coutEl.dataset.id; coutEl.hidden = true; if (id) leaveGroup(id); });
+    stage.append(coutEl); }
+  if (e && e.target === coutEl) return;
+  const d = mode || compact() || board.classList.contains('grouping') ? null
+    : [...document.querySelectorAll('#cards .card.hot.ingrp:not(.drag)')].sort((m, n) => n.style.zIndex - m.style.zIndex)[0];
+  if (!d) { coutEl.hidden = true; return; }
+  const b = cardBox(d.dataset.id), sz = 26 / scale;
+  coutEl.dataset.id = d.dataset.id; coutEl.hidden = false;
+  coutEl.style.left = (b.x + b.w - sz - 6 / scale) + 'px'; coutEl.style.top = (b.y + 6 / scale) + 'px';
+}
+board.addEventListener('pointermove', e => { if (!e.buttons) placeCout(e); else if (coutEl) coutEl.hidden = true; }, { passive: true });
+board.addEventListener('pointerleave', () => { if (coutEl) coutEl.hidden = true; });
+/* one card out of its group (or family pile): it stops moving with the others and steps just outside the outline */
+const groupOf = id => rigidSets().find(g => g.ids.includes(id) && g.ids.filter(shown).length > 1);
+function leaveGroup(id) {
+  const g = groupOf(id); if (!g) return;
+  st.groups = (st.groups || []).map(x => x.filter(y => y !== id)).filter(x => x.length > 1);
+  if (partnersOf(id).length) st.loose = [...new Set([...(st.loose || []), id])];
+  const rest = g.ids.filter(x => x !== id && shown(x)), r = groupRect(rest), b = cardBox(id);
+  if (modifyKey === g.key) modifyKey = null;
+  const y0 = Math.max(r.y, Math.min(b.y, r.y + r.h - b.h)), x0 = Math.max(r.x, Math.min(b.x, r.x + r.w - b.w)), gap = 24;
+  const others = S.chars.map(c => c.id).filter(x => x !== id && shown(x)).map(cardBox);
+  const free = p => !others.some(o => boxesTouch({ x: p.x - 8, y: p.y - 8, w: b.w + 16, h: b.h + 16 }, o));
+  const tries = [{ x: r.x + r.w + gap, y: y0 }, { x: x0, y: r.y + r.h + gap }, { x: r.x - b.w - gap, y: y0 }, { x: x0, y: r.y - b.h - gap }];
+  for (let k = 1; k < 6; k++) tries.push({ x: r.x + r.w + gap + k * (b.w + gap) / 2, y: y0 }, { x: x0, y: r.y + r.h + gap + k * (b.h + gap) / 2 });
+  const p = tries.find(free) || tries[0], to = { x: Math.round(p.x), y: Math.round(p.y) };
+  hoverKey = null; moveCards({ [id]: to }, 'Card taken out of the group.');
+  if (openCard === id) openCardPanel(id);
 }
 function ungroup(key) {
   const ids = key.split(','); if (modifyKey === key) modifyKey = null;
@@ -604,7 +641,7 @@ function toVirtual(e) { const r = stage.getBoundingClientRect(); return { x: (e.
 /* ---------- dragging (cards + notes) ---------- */
 function dragify(el, get, set, onClick) {
   el.addEventListener('pointerdown', e => {
-    if (mode || e.button > 0 || e.target.closest('.corner,.cset,.back ul')) return;
+    if (mode || e.button > 0 || e.target.closest('.corner,.back ul')) return;
     if (e.target.closest('.txt') && document.activeElement === e.target.closest('.txt') && e.pointerType !== 'touch') return;
     if (!e.target.closest('.txt')) e.preventDefault();
     el._drag(e);
@@ -658,7 +695,7 @@ function openCardPanel(id) {
   $$('#cpImg sl-button').forEach(b => b.variant = b.dataset.v === kind ? 'primary' : 'default');
   $('#cpUrlRow').hidden = kind !== 'url'; $('#cpUrl').value = kind === 'url' ? cu.img : '';
   $('#cpN').value = cu.n || c.n; $('#cpR').value = cu.r || roleAt(c, view);
-  avUI(id); cpHeadPic(id);
+  avUI(id); cpHeadPic(id); $('#cpOutWrap').hidden = !groupOf(id);
   $('#cardPanel').hidden = false; $('#cardPanel').scrollTop = 0; $$('#cardPanel sl-details').forEach(x => x.open = false);
   placeCardPanel(id);
 }
@@ -1003,6 +1040,7 @@ $('#resetAll').addEventListener('click', () => {
     toast('Everything is back to a fresh board. Your progress stayed.', 'Undo', undo); });
 });
 $('#cpArrange').addEventListener('click', () => { if (openCard) arrangeAround(openCard); });
+$('#cpOut').addEventListener('click', () => { if (openCard) leaveGroup(openCard); });
 $('#clearInk').addEventListener('click', () => { const old = st.ink, oldC = st.cardInk; st.ink = []; st.cardInk = {}; save(); renderInk(); renderCards(); toast('Drawings cleared.', 'Undo', () => { st.ink = old; st.cardInk = oldC; save(); renderInk(); renderCards(); }); });
 
 /* ---------- save to file / open saved file ---------- */
