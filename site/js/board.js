@@ -125,9 +125,12 @@ const factsMode = id => (st.cards[id] || {}).facts || st.set.facts;
 /* any interaction anywhere else turns flipped cards face up again */
 document.addEventListener('pointerdown', e => {
   if (!flipped.size && !expanded.size) return;
-  const on = e.target.closest && e.target.closest('#cards .card'), keep = on && on.dataset.id;
-  [...flipped].forEach(id => { if (id !== keep) cornerClick(id); });
-  [...expanded].forEach(id => { if (id !== keep) cornerClick(id); });
+  const on = e.target.closest && e.target.closest('#cards .card');
+  // the lifted corner is a hole the pointer falls through to the card below, so "on this card" means inside its box
+  const inside = id => { if (on && on.dataset.id === id) return true; const r = els[id] && els[id].getBoundingClientRect();
+    return !!r && e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom; };
+  [...flipped].forEach(id => { if (!inside(id)) cornerClick(id); });
+  [...expanded].forEach(id => { if (!inside(id)) cornerClick(id); });
 }, true);
 function cornerClick(id) {
   const m = factsMode(id), d = els[id];
