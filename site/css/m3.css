@@ -204,3 +204,8 @@ sl-radio-button::part(button){border:0;box-shadow:inset 0 0 0 1px var(--md-outli
 /* share a link to the chosen title */
 .sharerow{display:flex;align-items:center;gap:10px;margin:-12px 0 0 -12px}
 .sharemsg{font-size:13px;color:var(--md-on-surface-variant)}
+/* dialog buttons: a tidy row on the right; when they don't fit side by side they stack with the same gap */
+sl-dialog::part(footer){display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:8px}
+sl-dialog [slot=footer]{margin:0!important;max-width:100%}
+@media (max-width:600px){sl-dialog::part(footer){flex-direction:column-reverse;align-items:stretch}}
+.epdlg::part(footer){flex-direction:column-reverse;align-items:stretch}   /* narrow dialog with a long button label: stack them */   /* phones: full-width buttons, the main one on top */
