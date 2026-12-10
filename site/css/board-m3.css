@@ -436,7 +436,7 @@ sl-switch[checked]::part(thumb){transform:none}
 .picrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 
 /* tools: pointer / hand / select, a small segmented group before the marker */
-.tools{display:flex;gap:2px;padding:4px;border-radius:16px;background:var(--md-surface-container-highest)}
+.tray .tools{display:flex;gap:2px;padding:4px;border-radius:16px;background:var(--md-surface-container-highest)}
 .tool{width:44px;height:48px;border:0;border-radius:12px;background:none;color:var(--md-on-surface-variant);display:grid;place-items:center;font-size:22px;cursor:pointer}
 .tool:hover{background:color-mix(in srgb,transparent,var(--md-on-surface) var(--md-hover))}
 .tool[aria-pressed=true]{background:var(--md-primary-container);color:var(--md-on-primary-container)}
@@ -445,7 +445,7 @@ sl-switch[checked]::part(thumb){transform:none}
 .marquee{position:absolute;border:1.5px dashed var(--md-primary);background:color-mix(in srgb,var(--md-primary) 8%,transparent);border-radius:4px;pointer-events:none;z-index:900}
 .selbox{position:absolute;border:2px solid var(--md-primary);border-radius:10px;background:color-mix(in srgb,var(--md-primary) 5%,transparent);z-index:5;pointer-events:none}
 #cards .card.sel{outline:2px solid var(--md-primary);outline-offset:-2px}
-@media (max-width:640px){.tools{display:none}}   /* phones: one finger already moves the board */
+@media (max-width:640px){.tray .tools{display:none}}   /* phones: one finger already moves the board */
 /* tools sit in the middle of the tray with Auto-arrange */
 .traymid{display:flex;align-items:center;gap:10px}
 /* portrait maker */

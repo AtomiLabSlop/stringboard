@@ -1655,10 +1655,14 @@ document.addEventListener('keydown', e => {
   st = SB.getState(GAME);
   if (st.now == null) { location.replace('index.html'); return; }
   SB.loadImages(GAME).then(m => { IMGS = m; if (S) renderCards(); });
-  const catP = SB.catalog().then(cat => { const t = cat && cat.titles.find(t => t.id === GAME); picWiki = (t && t.wiki) || null; });
+  let isBook = false;
+  const catP = SB.catalog().then(cat => { const t = cat && cat.titles.find(t => t.id === GAME); picWiki = (t && t.wiki) || null; isBook = !!t && t.type === 'book'; });
   try { S = await SB.load(GAME); } catch (e) { document.body.innerHTML = '<p style="padding:40px">Could not load the story data. <a href="index.html">Back</a></p>'; return; }
   catP.then(() => {
     picUI();
+    // books: wiki pictures are from adaptations or fan art, so a book board starts without them (Find pictures still works)
+    if (isBook && !st.bookPics) { st.bookPics = 1; delete st.autoPics; st.picsTried = true;
+      S.chars.forEach(c => { const cu = st.cards[c.id]; if (cu && cu.imgAuto) { delete cu.img; delete cu.imgAuto; } }); save(); renderCards(); picUI(); }
     if (st.autoPics) { delete st.autoPics; st.picsTried = true; save(); if (picWiki) setTimeout(() => findPictures(true), 800); }
   });
   SB.applyBackground(S);
