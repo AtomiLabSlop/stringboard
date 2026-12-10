@@ -585,7 +585,7 @@ board.addEventListener('pointerdown', e => {
     ids.forEach(id => { const n = { x: from[id].x + dx, y: from[id].y + dy }; st.pos[id] = n; els[id].style.left = n.x + 'px'; els[id].style.top = n.y + 'px'; });
     renderStrings(); };
   const up = () => { board.removeEventListener('pointermove', mv); board.removeEventListener('pointerup', up); board.removeEventListener('pointercancel', up);
-    board.classList.remove('grouping'); if (moved) { save(); clearTimeout(hist.t); commitHist(); } };
+    board.classList.remove('grouping'); if (moved) { st.touched = 1; save(); clearTimeout(hist.t); commitHist(); } };
   board.setPointerCapture(e.pointerId); board.addEventListener('pointermove', mv); board.addEventListener('pointerup', up); board.addEventListener('pointercancel', up);
 });
 /* drag the empty board to pan */
@@ -627,7 +627,7 @@ function dragify(el, get, set, onClick) {
       if (isNote) { $('#trash').hidden = true; $('#trash').classList.remove('over'); }
       if (isNote && moved && overTrash) { deleteNote(el.dataset.nid, p0); return; }   // dropped on the bin
       if (ev.type === 'pointercancel' && !moved) return;
-      if (moved) { save(); if (openCard && el.dataset.id === openCard) placeCardPanel(openCard); } else click && click(e);
+      if (moved) { if (!isNote) st.touched = 1; save(); if (openCard && el.dataset.id === openCard) placeCardPanel(openCard); } else click && click(e);
     };
     el.addEventListener('pointermove', mv); el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
   };
@@ -1330,7 +1330,7 @@ function moveCards(target, msg) {
   };
   requestAnimationFrame(frame);
 }
-function arrangeAll() { moveCards(arrange(visIds(st.now), { spread: 900 }), 'Cards arranged: connected cards are close together.'); }
+function arrangeAll() { delete st.touched; moveCards(arrange(visIds(st.now), { spread: 900 }), 'Cards arranged: connected cards are close together.'); }
 function arrangeAround(id) {
   const ids = [id, ...neighbours(id, st.now), ...partnersOf(id, st.now)];
   moveCards(arrange(ids, { anchor: .05, maxMove: 220, iters: 180 }), 'Moved this card and the cards it connects to.');
@@ -1387,9 +1387,11 @@ function advanceTo(next) {
   delete st.atCh; undoNow = st.now; const fresh = S.chars.filter(c => c.a > st.now && c.a <= next).map(c => c.id);
   st.now = next; view = next;
   renderTimeline(); renderCards(); flashCap();
-  if (fresh.length) placeNew(fresh, next);
+  const fullLay = fresh.length && !st.touched;   // no hand-placed cards to keep: lay the whole board out again
+  if (fullLay) Object.assign(st.pos, arrange(visIds(next), { spread: 900 })); else if (fresh.length) placeNew(fresh, next);
   renderCards(); save(); clearTimeout(hist.t); commitHist();
-  if (fresh.length) {
+  if (fullLay) { toast(`${fresh.length} new card${fresh.length > 1 ? 's' : ''} pinned up and the board rearranged.`, 'Undo', undo); requestAnimationFrame(() => $('#zFit').click()); }
+  else if (fresh.length) {
     const around = [...new Set(fresh.flatMap(id => [id, ...neighbours(id, next)]))];
     toast(`${fresh.length} new card${fresh.length > 1 ? 's' : ''} pinned up. Tidy the cards connected to ${fresh.length > 1 ? 'them' : 'it'}?`, 'Tidy up',
       () => moveCards(arrange(around, { anchor: .05, maxMove: 220, iters: 180 }), 'Tidied the new cards and their connections.'));
@@ -1447,7 +1449,7 @@ board.addEventListener('pointerdown', e => {
     mv = ev => { const v = toVirtual(ev), dx = Math.round(v.x - v0.x), dy = Math.round(v.y - v0.y); if (!moved && Math.hypot(dx, dy) * scale < 3) return; moved = true;
       ids.forEach(id => { const p = { x: from[id].x + dx, y: from[id].y + dy }; st.pos[id] = p; els[id].style.left = p.x + 'px'; els[id].style.top = p.y + 'px'; });
       renderStrings(); drawSel(); };
-    up = () => { if (moved) { save(); clearTimeout(hist.t); commitHist(); drawGroups(); } };
+    up = () => { if (moved) { st.touched = 1; save(); clearTimeout(hist.t); commitHist(); drawGroups(); } };
   } else {
     // outside: a new box replaces the old selection
     clearSel();
@@ -1692,7 +1694,9 @@ document.addEventListener('keydown', e => {
   } else requestAnimationFrame(() => {
     // opened before, but most cards have no place yet (e.g. new chapters): lay those out too, then fit
     const vis = visIds(st.now), free = vis.filter(id => !st.pos[id]);
-    if (free.length && free.length >= vis.length / 2) { Object.assign(st.pos, arrange(vis, { spread: 900 })); renderCards(); hist.last = snap(st); save(); }
+    // nobody has moved a card by hand yet: the whole board is laid out afresh for where you are now
+    if (free.length && !st.touched) { Object.assign(st.pos, arrange(vis, { spread: 900 })); renderCards(); hist.last = snap(st); save(); }
+    else if (free.length && free.length >= vis.length / 2) { Object.assign(st.pos, arrange(vis, { spread: 900 })); renderCards(); hist.last = snap(st); save(); }
     else if (free.length) { placeNew(free, st.now); renderCards(); save(); }
     requestAnimationFrame(() => $('#zFit').click());   // the board always opens fitted to its cards
   });
