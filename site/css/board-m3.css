@@ -224,10 +224,12 @@ sl-switch[checked]::part(thumb){transform:none}
 
 /* ===== v3: Material colours only (no cork, wood, leather) ===== */
 .board.bg-gloss{background:#ffffff}
-.board.bg-cork{background:var(--md-surface-container)}
+.board.bg-cork{background:#ede4d4}   /* beige */
+.board.bg-sage{background:#dfe4d5}
+.board.bg-stone{background:#e3e0da}
 .board.bg-darkcork{background:#ffedea}
 .board.bg-leather{background:#332f2f}
-.board.bg-gloss,.board.bg-cork,.board.bg-darkcork{--gfill:rgb(30 27 26 / 8%);--gfill-hot:rgb(30 27 26 / 5%)}
+.board.bg-gloss,.board.bg-cork,.board.bg-sage,.board.bg-stone,.board.bg-darkcork{--gfill:rgb(30 27 26 / 8%);--gfill-hot:rgb(30 27 26 / 5%)}
 .board.bg-leather{--gfill:rgb(255 255 255 / 12%);--gfill-hot:rgb(255 255 255 / 7%)}
 .sw-line{background:var(--c)!important;border-style:dashed!important}
 .card .pht{background:color-mix(in srgb,var(--bgc),#000 7%)}
