@@ -139,7 +139,15 @@ body,body.has-bg{background:var(--md-surface)}
 main{padding:clamp(16px,4vh,40px) 16px 32px;gap:20px}
 .hero{width:min(600px,100%);aspect-ratio:16/7;border-radius:28px;display:grid;place-items:center;overflow:hidden;
   background:var(--game-bg,url(../assets/bg/default-m3.svg)) center/cover no-repeat,var(--md-surface-container-highest)}
-.hero .logo{width:86%;height:auto}
+.hero{position:relative;background:var(--md-surface-container-low)}
+.heronet{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.heronet .s{fill:none;stroke:var(--md-on-surface);stroke-opacity:.07;stroke-width:1.2}
+.heronet .s.r{stroke:var(--md-primary);stroke-opacity:.14}
+.heronet circle{fill:var(--md-on-surface);fill-opacity:.1}
+.hero .title{position:relative;margin:0;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;line-height:1}
+.hero .over{font-size:clamp(13px,2.4vw,16px);font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--md-on-surface-variant)}
+.hero .name{font-size:clamp(44px,10vw,72px);font-weight:700;letter-spacing:-.02em;color:var(--md-on-surface)}
+.hero .name::after{content:"";display:block;height:4px;width:38%;margin:10px auto 0;border-radius:2px;background:var(--md-primary)}
 a:has(> .hero){display:contents}
 .tag,.continue,footer:not(.tray){padding:0;border-radius:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;color:var(--md-on-surface-variant)}
 .tag{width:min(600px,100%);font-size:16px;line-height:24px;text-align:center}

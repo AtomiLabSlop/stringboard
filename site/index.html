@@ -36,7 +36,7 @@
 </head><body>
 <main>
 <sl-icon-button class="aboutfab" data-about name="question-circle" label="About AtomiLabSlop"></sl-icon-button>
-<div class="hero"><img class="logo" src="assets/logo.png" alt="AtomiLabSlop Stringboard" width="1100" height="378"></div>
+<div class="hero"><svg class="heronet" aria-hidden="true" viewBox="0 0 600 262" preserveAspectRatio="xMidYMid slice"></svg><h1 class="title"><span class="over">AtomiLabSlop</span><span class="name">Stringboard</span></h1></div>
 <p class="tag">A spoiler-safe detective board for characters and plot. Tell us where you are, and we only pin up what you've already seen.</p>
 <p class="hint"><sl-icon name="devices" aria-hidden="true"></sl-icon>Best on a laptop, desktop or tablet. It works on a phone too, but a long story means a lot of cards.</p>
 
@@ -241,5 +241,13 @@ start.addEventListener('click',async()=>{
 $('#spNo').addEventListener('click',()=>$('#spoil').hide());
 $('#spYes').addEventListener('click',()=>go(S.steps.length-1,true));
 update();
+</script>
+<script>
+/* faint string network behind the title: pins joined to their nearest neighbours (same picture every time) */
+(()=>{const g=document.querySelector('.heronet');if(!g)return;let x=7;const r=()=>(x=(x*1103515245+12345)>>>0,(x>>>8)/16777216);
+const P=[];for(let i=0;i<26;i++)P.push([Math.round(20+r()*560),Math.round(16+r()*230)]);
+const E=new Set();P.forEach((p,i)=>P.map((q,k)=>[Math.hypot(p[0]-q[0],p[1]-q[1]),k]).filter(([,k])=>k!==i).sort((a,b)=>a[0]-b[0]).slice(0,2).forEach(([,k])=>E.add(i<k?i+'-'+k:k+'-'+i)));
+let h='';[...E].forEach((e,n)=>{const[a,b]=e.split('-').map(Number),[x1,y1]=P[a],[x2,y2]=P[b],sag=Math.hypot(x2-x1,y2-y1)*.08;h+=`<path class="${n%5?'s':'s r'}" d="M${x1} ${y1} Q${(x1+x2)/2} ${(y1+y2)/2+sag} ${x2} ${y2}"/>`});
+P.forEach(([a,b])=>h+=`<circle cx="${a}" cy="${b}" r="3"/>`);g.innerHTML=h;})();
 </script>
 </body></html>
