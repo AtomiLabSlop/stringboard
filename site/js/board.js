@@ -403,6 +403,8 @@ function lightStrings(id) {
 function renderTimeline() {
   const tl = $('#tl'); tl.max = st.now; tl.value = view;
   setMPos();
+  // the range clamps value to its old max until it has re-rendered: set it again once the new max is in
+  tl.updateComplete && tl.updateComplete.then(() => { if (tl.value !== view) tl.value = view; setMPos(); });
   const s = S.steps[view];
   $('#capT').textContent = (view === st.now ? 'Now · ' : '') + SB.posLabel(S, s.ch) + ' · ' + s.title + '.';
   $('#capD').textContent = s.text;
