@@ -328,6 +328,8 @@ board.addEventListener('pointerleave', () => { hoverKey = null; drawGroups(); })
 board.addEventListener('wheel', () => requestAnimationFrame(drawGroups), { passive: true });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && modifyKey) toggleModify(modifyKey); });
 const custom = id => (st.cards[id] = st.cards[id] || {});
+/* main characters: the story marks some (red stripe, bigger card, centre of auto-arrange); you can turn it on or off per card */
+const isMain = id => { const cu = st.cards[id]; return cu && cu.main != null ? !!cu.main : !!(byId(id) || {}).main; };
 /* Stacking: cards under strings 10+, strings 500, cards over strings 600+, notes 900, pins 1000. Last moved card is highest in its layer. */
 function cardZ(id) { const i = st.order.indexOf(id); return ((st.cards[id] || {}).over || flipped.has(id) ? 600 : 10) + (i < 0 ? 0 : i + 1); }
 function bringToFront(id) { st.order = st.order.filter(x => x !== id).concat(id); S.chars.forEach(c => { els[c.id].style.zIndex = cardZ(c.id); }); }
@@ -358,9 +360,9 @@ function renderCards() {
     const d = els[c.id], cu = st.cards[c.id] || {}, vis = c.a <= view;
     d.hidden = !vis; if (!vis) return;
     const p = st.pos[c.id] || { x: c.x, y: c.y };
-    const w = (c.main ? 160 : 130) * s.cardSize;
+    const mn = isMain(c.id), w = (mn ? 160 : 130) * s.cardSize; d.classList.toggle('main', mn);
     d.style.setProperty('--cw', w + 'px');
-    d.style.setProperty('--phh', (c.main ? 104 : 80) * s.imgSize * s.cardSize + 'px');
+    d.style.setProperty('--phh', (mn ? 104 : 80) * s.imgSize * s.cardSize + 'px');
     d.style.setProperty('--fs', 13.5 * s.fontSize * s.cardSize + 'px');
     d.style.left = p.x + 'px'; d.style.top = p.y + 'px'; d.style.zIndex = cardZ(c.id);
     d.style.rotate = (hash(c.id) * s.tilt).toFixed(2) + 'deg';
@@ -692,6 +694,7 @@ function openCardPanel(id) {
     $('#cpBg').append(b);
   });
   $('#cpLayer').value = cu.over ? 'over' : 'under';
+  $('#cpMainWrap').hidden = !!c.note; $('#cpMain').checked = isMain(id);
   $('#cpFactsMode').value = factsMode(id);
   $('#cpImgWrap').hidden = !!c.note;
   const def = IMGS[id]; $('#cpCredit').hidden = !(def && def.credit && !cu.img); $('#cpCredit').textContent = def && def.credit ? 'Default image: ' + def.credit : '';
@@ -1044,6 +1047,9 @@ $('#resetAll').addEventListener('click', () => {
     toast('Everything is back to a fresh board. Your progress stayed.', 'Undo', undo); });
 });
 $('#cpArrange').addEventListener('click', () => { if (openCard) arrangeAround(openCard); });
+$('#cpMain').addEventListener('sl-change', () => { const id = openCard; if (!id) return; const on = $('#cpMain').checked, c = byId(id);
+  if (on === !!c.main) delete custom(id).main; else custom(id).main = on;   // back to the story's own choice when it matches
+  save(); renderCards(); clearTimeout(hist.t); commitHist(); });
 $('#cpOut').addEventListener('click', () => { if (openCard) leaveGroup(openCard); });
 $('#clearInk').addEventListener('click', () => { const old = st.ink, oldC = st.cardInk; st.ink = []; st.cardInk = {}; save(); renderInk(); renderCards(); toast('Drawings cleared.', 'Undo', () => { st.ink = old; st.cardInk = oldC; save(); renderInk(); renderCards(); }); });
 
@@ -1085,7 +1091,7 @@ $('#impYes').addEventListener('click', () => { $('#impWarn').hide(); if (pending
 const visIds = v => S.chars.filter(c => c.a <= v).map(c => c.id);
 const visLinks = v => S.links.filter(([a, b, s]) => s <= v && byId(a).a <= v && byId(b).a <= v);
 function cardSize(id) {
-  const c = byId(id), d = els[id], w = (c.main ? 160 : 130) * st.set.cardSize;
+  const c = byId(id), d = els[id], w = (isMain(id) ? 160 : 130) * st.set.cardSize;
   return d && !d.hidden && d.offsetWidth ? { w: d.offsetWidth, h: d.offsetHeight } : { w, h: w * 1.35 };
 }
 function neighbours(id, v) { const n = new Set(); visLinks(v).forEach(([a, b]) => { if (a === id) n.add(b); if (b === id) n.add(a); }); return [...n]; }
@@ -1113,7 +1119,7 @@ function clusterLayout(U, links, uOf, deg) {
   const n = U.length; if (!n) return;
   const conn = U.map(() => ({}));
   links.forEach(([a, b]) => { const i = uOf[a], k = uOf[b]; if (i == null || k == null || i === k) return; conn[i][k] = (conn[i][k] || 0) + 1; conn[k][i] = (conn[k][i] || 0) + 1; });
-  U.forEach((u, i) => { u.imp = u.members.reduce((t, id) => t + (byId(id).main ? 8 : 0) + (deg[id] || 0), 0) + (u.members.length - 1) * 2; u.cl = null; });
+  U.forEach((u, i) => { u.imp = u.members.reduce((t, id) => t + (isMain(id) ? 8 : 0) + (deg[id] || 0), 0) + (u.members.length - 1) * 2; u.cl = null; });
   const byImp = (x, y) => U[y].imp - U[x].imp || (byId(U[x].head).a - byId(U[y].head).a) || (U[x].head < U[y].head ? -1 : 1);
   const linked = U.map((u, i) => i).filter(i => Object.keys(conn[i]).length).sort(byImp);
   const loose = U.map((u, i) => i).filter(i => !Object.keys(conn[i]).length).sort((x, y) => byId(U[x].head).a - byId(U[y].head).a || (U[x].head < U[y].head ? -1 : 1));
@@ -1304,7 +1310,7 @@ function untangle(U, links, uOf) {
 }
 function arrange(movable, { v = st.now, anchor = 0, maxMove = Infinity, iters = 260, spread = 0, init = {} } = {}) {
   // a fresh layout uses the cards' nominal sizes, so it comes out the same whatever is on screen at the moment
-  const csz = id => { if (!spread) return cardSize(id); const c = byId(id), w = (c.main ? 160 : 130) * st.set.cardSize; return { w, h: w * 1.35 }; };
+  const csz = id => { if (!spread) return cardSize(id); const w = (isMain(id) ? 160 : 130) * st.set.cardSize; return { w, h: w * 1.35 }; };
   const ids = visIds(v), mv = new Set(movable), OV = .08, DY = .1, pad = 34;
   const posOf = id => { const c = byId(id); return init[id] || st.pos[id] || { x: c.x, y: c.y }; };
   const links = visLinks(v), deg = {}; links.forEach(([a, b]) => { deg[a] = (deg[a] || 0) + 1; deg[b] = (deg[b] || 0) + 1; });
@@ -1322,7 +1328,7 @@ function arrange(movable, { v = st.now, anchor = 0, maxMove = Infinity, iters = 
       return { head, members, off, w, h, x: mx + w / 2, y: my + h / 2, ox: mx + w / 2, oy: my + h / 2, m: members.some(id => mv.has(id)), nb: [], deg: members.reduce((s, id) => s + (deg[id] || 0), 0) };
     }
     // lay the unit out: start from its best-connected card, then add bonded cards to the right (second partner to the left)
-    const head = members.slice().sort((x, y) => (byId(y).main ? 99 : 0) + (deg[y] || 0) - (byId(x).main ? 99 : 0) - (deg[x] || 0))[0];
+    const head = members.slice().sort((x, y) => (isMain(y) ? 99 : 0) + (deg[y] || 0) - (isMain(x) ? 99 : 0) - (deg[x] || 0))[0];
     const off = { [head]: { dx: 0, dy: 0 } }, order = [head], right = {}, left = {};
     for (let k = 0; k < order.length; k++) {
       const cur = order[k];
@@ -1528,8 +1534,19 @@ function drawSel() {
   if (!b) { if (box) box.remove(); return; }
   if (!box) { box = document.createElement('div'); box.id = 'selBox'; box.className = 'selbox'; stage.append(box); }
   Object.assign(box.style, { left: b.x - 10 + 'px', top: b.y - 10 + 'px', width: b.w + 20 + 'px', height: b.h + 20 + 'px' });
+  // two or more selected cards that aren't one group yet: the same Group button piles get
+  const ids = [...sel].filter(shown), one = rigidSets().find(g => ids.every(id => g.ids.includes(id)) && g.ids.filter(shown).length === ids.length);
+  let gb = $('#selGroup');
+  if (ids.length < 2 || one) { if (gb) gb.remove(); return; }
+  if (!gb) { gb = document.createElement('button'); gb.type = 'button'; gb.id = 'selGroup'; gb.className = 'gsuggest'; gb.title = 'Make the selected cards a group';
+    gb.innerHTML = '<sl-icon name="group_work"></sl-icon>Group'; gb.addEventListener('pointerdown', e => e.stopPropagation());
+    gb.addEventListener('click', e => { e.stopPropagation(); const g = [...sel].filter(shown); if (g.length < 2) return;
+      st.groups = (st.groups || []).map(x => x.filter(y => !g.includes(y))).filter(x => x.length > 1); st.groups.push(g);
+      save(); clearTimeout(hist.t); commitHist(); renderStrings(); drawSel(); toast('Cards grouped. They move together now.', 'Undo', undo); });
+    stage.append(gb); }
+  Object.assign(gb.style, { left: b.x + b.w + 10 + 'px', top: b.y - 10 + 'px' });
 }
-function clearSel() { sel.clear(); drawSel(); }
+function clearSel() { sel.clear(); drawSel(); const gb = $('#selGroup'); if (gb) gb.remove(); }
 board.addEventListener('pointerdown', e => {
   if (mode !== 'select' || e.button > 0 || e.target.closest('.panel,#noteBar,.zoom,.capfloat')) return;
   e.preventDefault(); e.stopImmediatePropagation(); board.setPointerCapture(e.pointerId);

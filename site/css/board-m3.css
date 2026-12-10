@@ -498,3 +498,4 @@ sl-switch[checked]::part(thumb){transform:none}
   font-size:calc(15px * var(--inv,1));cursor:pointer;transform:translate(-50%,-50%);background:var(--md-secondary-container);color:var(--md-on-secondary-container);box-shadow:0 1px 4px rgba(0,0,0,.3)}
 .coutbtn[hidden]{display:none}
 .coutbtn:hover{background:var(--md-primary);color:var(--md-on-primary)}
+#selGroup{z-index:1150}
