@@ -499,3 +499,5 @@ sl-switch[checked]::part(thumb){transform:none}
 .coutbtn[hidden]{display:none}
 .coutbtn:hover{background:var(--md-primary);color:var(--md-on-primary)}
 #selGroup{z-index:1150}
+/* strings and pins are only a picture: every click, tap and drag goes straight through them to the board */
+.strings,.strings *,.pins,.pins *{pointer-events:none!important}

@@ -237,7 +237,7 @@ $('#reset').addEventListener('click',()=>{history.replaceState(null,'',linkFor('
 function go(now,reveal){
   const g=game.value,st=SB.getState(g);
   if(!st.picsTried)st.autoPics=true;   // the board fetches wiki pictures once, the first time it opens
-  st.now=now;st.nowCh=S.steps[now]?S.steps[now].ch:null;st.reveal=!!reveal;st.chapter=reveal?SB.maxChapter(S):Math.min(chNum(),SB.maxChapter(S));st.type=SB.typeOf(S);
+  st.now=now;st.nowCh=S.steps[now]?S.steps[now].ch:null;if(st.nowCh!=null){st.nowEnd=now===SB.chapterEnd(S,st.nowCh);st.nowOff=now-SB.chapterStart(S,st.nowCh)}st.reveal=!!reveal;st.chapter=reveal?SB.maxChapter(S):Math.min(chNum(),SB.maxChapter(S));st.type=SB.typeOf(S);
   SB.setState(g,st);location.href='board.html?game='+encodeURIComponent(g);
 }
 start.addEventListener('click',async()=>{

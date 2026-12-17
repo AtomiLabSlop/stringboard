@@ -18,8 +18,10 @@ const board = $('#board'), stage = $('#stage'), cardsEl = $('#cards'), notesEl =
 const els = {};
 
 let saveT;
+/* where you are, kept as chapter + how far into it (or "the end of it"), so a mid-chapter spot stays mid-chapter */
+function markNow() { const ch = S.steps[st.now].ch; st.nowCh = ch; st.nowEnd = st.now === SB.chapterEnd(S, ch); st.nowOff = st.now - SB.chapterStart(S, ch); }
 function save() {
-  if (S && S.steps[st.now]) st.nowCh = S.steps[st.now].ch;   // progress also kept as a story position, so it survives added steps
+  if (S && S.steps[st.now]) markNow();   // progress also kept as a story position, so it survives added steps
   clearTimeout(saveT); saveT = setTimeout(() => { if (!SB.setState(GAME, st)) toast('Could not save – browser storage is full.'); }, 250);
   if (!hist.mute) { clearTimeout(hist.t); hist.t = setTimeout(commitHist, 600); }
 }
@@ -1792,7 +1794,8 @@ document.addEventListener('keydown', e => {
   // boards saved before every episode had its own step: map the old step index to its episode
   const OLD = { breakingbad: [101,102,103,105,106,107,202,203,205,206,208,209,211,212,213,301,303,306,307,308,311,312,313,401,404,408,410,411,412,413,501,502,503,505,507,508,509,511,513,514,515,516] };
   if (st.nowCh == null && OLD[GAME] && st.now != null && st.lay === 1) st.nowCh = OLD[GAME][Math.min(st.now, OLD[GAME].length - 1)];
-  if (st.nowCh != null) st.now = SB.chapterEnd(S, st.nowCh);
+  if (st.nowCh != null) st.now = st.nowEnd === false && st.nowOff != null   // older saves have no offset: they were at the chapter's end
+    ? Math.min(SB.chapterStart(S, st.nowCh) + st.nowOff, SB.chapterEnd(S, st.nowCh)) : SB.chapterEnd(S, st.nowCh);
   st.now = Math.min(st.now, S.steps.length - 1);
   st.set = Object.assign({}, DEF, st.set || {}); if (st.set.style === 'photo') st.set.style = 'authentic'; /* groups now show as a soft fill by default */ if (!st.set.gv) { if (st.set.grpShow === 'hover') st.set.grpShow = 'fill'; st.set.gv = 1; } st.pos = st.pos || {}; st.cards = st.cards || {}; st.ink = st.ink || []; st.cardInk = st.cardInk || {}; st.notes = st.notes || []; st.order = st.order || [];
   view = st.now;
