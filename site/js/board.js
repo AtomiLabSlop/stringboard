@@ -927,7 +927,10 @@ $('#sRound').addEventListener('sl-change', e => { st.set.rounded = e.target.chec
 let picWiki = null, picBusy = false;
 const picWords = s => String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 2 && !['the', 'and', 'von', 'van', 'del', 'mrs', 'lady', 'lord', 'sir', 'jr'].includes(w));
 async function picFor(name, role) {
-  const api = q => fetch('https://' + picWiki + '/api.php?' + new URLSearchParams({ format: 'json', origin: '*', ...q })).then(r => { if (!r.ok) throw new Error('http'); return r.json(); });
+  // every wiki request gives up after 8 seconds, so one stuck answer can't stall the whole search
+  const api = q => { const ac = new AbortController(), t = setTimeout(() => ac.abort(), 8000);
+    return fetch('https://' + picWiki + '/api.php?' + new URLSearchParams({ format: 'json', origin: '*', ...q }), { signal: ac.signal })
+      .then(r => { if (!r.ok) throw new Error('http'); return r.json(); }).finally(() => clearTimeout(t)); };
   const s = await api({ action: 'query', list: 'search', srsearch: name, srlimit: 8, srnamespace: 0, srprop: 'snippet' });
   const hits = (s.query && s.query.search) || [], nw = picWords(name), need = Math.min(2, nw.length);
   if (!nw.length) { const h = hits.find(h => h.title.toLowerCase() === name.toLowerCase()); return h ? picOf(api, h.title) : null; }   // one-letter names like "K": exact title only
@@ -950,8 +953,9 @@ async function picFor(name, role) {
   return picOf(api, best.title);
 }
 async function picOf(api, title) {
-  await new Promise(r => setTimeout(r, 250));
+  await new Promise(r => setTimeout(r, 120));
   const p = await api({ action: 'parse', page: title, prop: 'text', redirects: 1 });
+  if (!p || !p.parse || !p.parse.text) return null;   // page gone or renamed: no picture, not an error
   const doc = new DOMParser().parseFromString(p.parse.text['*'], 'text/html');
   const im = doc.querySelector('.pi-image img, figure.pi-image img, .infobox img');
   let src = im && (im.getAttribute('data-src') || im.getAttribute('src'));
@@ -966,15 +970,16 @@ function picUI() {
 async function findPictures(auto) {
   if (picBusy || !picWiki) return; picBusy = true; if (!auto) st.picsTried = true;
   const btn = $('#picFind'); btn.loading = true;
-  const todo = S.chars.filter(c => !c.note && !c.grp && !(st.cards[c.id] || {}).img);
-  let found = 0, failed = false;
+  // cards already on the board first, then the ones still to come
+  const todo = S.chars.filter(c => !c.note && !c.grp && !(st.cards[c.id] || {}).img).sort((a, b) => (a.a <= st.now ? 0 : 1) - (b.a <= st.now ? 0 : 1));
+  let found = 0, failed = false, miss = 0;
   for (const [i, c] of todo.entries()) {
     btn.textContent = `Finding ${i + 1} / ${todo.length}`;
     try {
-      const src = await picFor(c.n, roleAt(c, st.now));
+      const src = await picFor(c.n, roleAt(c, st.now)); miss = 0;
       if (src && !(st.cards[c.id] || {}).img) { custom(c.id).img = src; custom(c.id).imgAuto = true; found++; renderCards(); }
-    } catch (e) { failed = true; break; }
-    await new Promise(r => setTimeout(r, 250));
+    } catch (e) { if (++miss >= 3) { failed = true; break; } }   // a single slow or failed answer is skipped; three in a row means the wiki is down
+    await new Promise(r => setTimeout(r, 150));
   }
   save(); picBusy = false; btn.loading = false; picUI();
   if (auto && !found && !failed) return;   // quiet when there was nothing to add
