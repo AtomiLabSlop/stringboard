@@ -200,7 +200,8 @@ game.addEventListener('sl-change',async()=>{
   SB.applyBackground(S);
   // sagas: pick the film/book, then the minute/chapter inside it
   const U=SB.unitsOf(S||{type:entry&&entry.type});part.hidden=!SB.isSaga(S);
-  if(SB.isSaga(S)){part.label=U.partLabel;part.placeholder='Choose a '+U.partLabel.toLowerCase()+'…';part.innerHTML='';S.parts.forEach((p,i)=>{const o=document.createElement('sl-option');o.value=String(i+1);o.textContent=p.n;part.append(o)});part.value='';}
+  if(SB.isSaga(S)){part.label=U.partLabel;part.placeholder='Choose a '+U.partLabel.toLowerCase()+'…';part.innerHTML='';S.parts.forEach((p,i)=>{const o=document.createElement('sl-option');o.value=String(i+1);o.textContent=p.n;part.append(o)});part.value='';
+    if(S.parts.length===1){part.hidden=true;customElements.whenDefined('sl-option').then(()=>part.updateComplete).then(()=>{part.value='1';update()})}}   // a single book: nothing to choose
   if(S){ch.label=U.label;ch.placeholder=U.placeholder;$('#chHelp').innerHTML=U.help;ch.inputmode=SB.typeOf(S)==='series'?'text':'numeric';}
   // series: Season and Episode side by side; episode counts from the TVmaze check, else from the board itself
   $('#posrow').classList.toggle('pair',isSeries());EPS=null;
