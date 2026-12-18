@@ -158,7 +158,7 @@ function update(){
 }
 const CAT=await SB.catalog()||{titles:[{id:'gta6',type:'game',title:'Grand Theft Auto VI'}]};
 function fillTitles(){
-  const type=$('#cat').value||'game',list=CAT.titles.filter(x=>x.type===type);
+  const type=$('#cat').value||'game',list=CAT.titles.filter(x=>x.type===type).sort((a,b)=>a.title.localeCompare(b.title,'en',{sensitivity:'base',numeric:true}));   // always A–Z, whatever order titles were added in
   game.innerHTML='';list.forEach(x=>{const o=document.createElement('sl-option');o.value=x.id;o.textContent=x.title;if(x.status==='soon'){const s=document.createElement('span');s.slot='suffix';s.className='soonTag';s.textContent='Vote to add';o.append(s)}game.append(o)});
   game.value='';game.disabled=!list.length;// Shoelace marks every option selected if they upgrade while value is '', so clear the selection once they exist
 customElements.whenDefined('sl-option').then(()=>game.updateComplete).then(()=>{if(!game.value){game.getAllOptions().forEach(o=>o.selected=false);game.selectionChanged()}});$('#soon').classList.toggle('hidden',!!list.length);$('#soonPick').classList.add('hidden');
