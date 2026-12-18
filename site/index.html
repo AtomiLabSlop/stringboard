@@ -149,6 +149,7 @@ function update(){
   ch.disabled=all.checked;
   $('#lastWrap').classList.toggle('hidden',!g||all.checked);   // shown from the start; Check waits for a position
   start.disabled=!(g&&S&&(all.checked||chNum()));
+  {const n=S&&!all.checked&&chNum();const nm=n&&SB.chapterName?SB.chapterName(S,n):'';ch.helpText=nm?'“'+nm+'”':''}   // books that name their chapters: show the name of the one typed
   const showMl=!!(S&&S.matcher&&g&&!all.checked&&chNum());
   $('#mlNote').classList.toggle('hidden',!showMl);
   $('#check').disabled=!lastText()||!chNum();

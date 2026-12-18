@@ -458,7 +458,7 @@ function renderTimeline() {
   // the range clamps value to its old max until it has re-rendered: set it again once the new max is in
   tl.updateComplete && tl.updateComplete.then(() => { if (tl.value !== view) tl.value = view; setMPos(); });
   const s = S.steps[view];
-  $('#capT').textContent = (view === st.now ? 'Now · ' : '') + SB.posLabel(S, s.ch) + ' · ' + s.title + '.';
+  $('#capT').textContent = (view === st.now ? 'Now · ' : '') + SB.posLabel(S, s.ch, true) + ' · ' + s.title + '.';
   $('#capD').textContent = s.text;
   $('#tlPrev').disabled = view <= 0;
   const more = view >= st.now && st.now < S.steps.length - 1;   // at your progress, Next asks how far you've got
@@ -514,7 +514,7 @@ function syncMoveBtn() {
 let capT = null, capPinned = false, capOpen = false;
 const capBox = $('#capBox');
 // line the box up with the slider track: same left edge, same width
-function setMPos() { const e = $('#mPos'); if (e) e.textContent = SB.posLabel(S, S.steps[view].ch); }
+function setMPos() { const e = $('#mPos'); if (e) e.textContent = SB.posLabel(S, S.steps[view].ch, true); }
 function placeCap() {   // at the slider's width, just under the header
   const t = $('#tl').getBoundingClientRect(), p = $('.tl').getBoundingClientRect(), h = $('.top').getBoundingClientRect();
   capBox.style.left = (t.left - p.left) + 'px'; capBox.style.width = t.width + 'px'; capBox.style.top = (h.bottom - p.top + 6) + 'px';

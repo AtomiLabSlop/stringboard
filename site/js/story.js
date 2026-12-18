@@ -142,7 +142,15 @@ window.SB = (() => {
     return part >= 1 && part <= S.parts.length && /^\d{1,3}$/.test(v) && +v >= 1 ? part * 1000 + +v : 0;
   }
   /* how a step's position reads in the chapter box: "Chapter 3", "S2E5", "Blade Runner 2049", "Goblet of Fire · Ch. 12" */
-  function posLabel(S, ch) {
+  /* a chapter's own name, when the book names its chapters instead of numbering them ("The Boy Who Lived", "Bran I"); long ones are cut */
+  function chapterName(S, ch) {
+    if (S.unit !== 'Chapter' || !isSaga(S)) return '';
+    const st = S.steps.find(x => x.ch === ch), t = st && String(st.title || '').trim();
+    if (!t || /^(book\s+[ivxlc\d]+,?\s*)?(chapter|ch\.?)\s*[ivxlc\d]+$/i.test(t) || /^prologue$/i.test(t) && ch % 1000 === 0) return '';
+    return t.length > 28 ? t.slice(0, 26).replace(/[\s,;:.-]+\S*$/, '') + '…' : t;
+  }
+  function posLabel(S, ch, plain) {
+    if (!plain) { const n = chapterName(S, ch), base = posLabel(S, ch, true); return n ? base + ' · ' + n : base; }
     if (isSaga(S)) { const p = S.parts[Math.floor(ch / 1000) - 1];
       if (p && S.parts.length === 1 && S.unit === 'Chapter') return ch % 1000 ? 'Chapter ' + (ch % 1000) : 'Prologue';   // a single book: no book name in front
       return p ? p.short + (S.unit === 'Chapter' ? (ch % 1000 ? ' · Ch. ' + (ch % 1000) : ' · Prologue') : typeOf(S) === 'game' ? ' · ' + (S.unit || 'Mission') + ' ' + (ch % 1000) : '') : ''; }
@@ -160,5 +168,5 @@ window.SB = (() => {
   const KEY = g => 'stringboard:' + g + ':v1';
   function getState(g) { try { return JSON.parse(localStorage.getItem(KEY(g))) || {}; } catch (e) { return {}; } }
   function setState(g, st) { try { localStorage.setItem(KEY(g), JSON.stringify(st)); return true; } catch (e) { return false; } }
-  return { norm, load, applyBackground, UNITS, typeOf, parsePos, fmtPos, isSaga, unitsOf, posOf, posLabel, basePos, catalog, loadImages, smartMatch, modelCached, fmtMB, maxChapter, chapterStart, chapterEnd, match, getState, setState };
+  return { norm, load, applyBackground, UNITS, typeOf, parsePos, fmtPos, isSaga, unitsOf, posOf, posLabel, chapterName, basePos, catalog, loadImages, smartMatch, modelCached, fmtMB, maxChapter, chapterStart, chapterEnd, match, getState, setState };
 })();
