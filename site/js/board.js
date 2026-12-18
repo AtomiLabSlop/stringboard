@@ -614,8 +614,11 @@ $('#zFit').addEventListener('click', () => {
 $('#zPct').addEventListener('click', () => { pan.x = pan.y = 0; zoomTo(1); });
 /* pinch / ctrl+wheel zoom: proportional to how far you scroll, so a trackpad glides and a mouse notch is a small step */
 board.addEventListener('wheel', e => {
-  if (!(e.ctrlKey || e.metaKey)) return; e.preventDefault();
-  const dy = Math.max(-60, Math.min(60, e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY));
+  // mouse wheel, two-finger touchpad scroll and pinch all zoom around the pointer (panels and lists still scroll as usual)
+  if (e.target.closest && e.target.closest('.panel,.notebook,#nb,.tray,.top,sl-dialog,.capfloat')) return;
+  e.preventDefault();
+  const raw = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY;
+  const dy = Math.max(-60, Math.min(60, raw));
   zoomTo(zoom * Math.exp(-dy * .0035), e.clientX, e.clientY);
 }, { passive: false });
 /* a group or family can be grabbed anywhere inside its outline, not only on a card */
@@ -981,9 +984,12 @@ async function findPictures(auto) {
     await new Promise(r => setTimeout(r, 150));
   }
   save(); picBusy = false; btn.loading = false; picUI();
+  const msg = failed ? `The wiki stopped answering after ${found} picture${found === 1 ? '' : 's'}. It may be limiting searches for a while: try again in a few minutes.`
+    : !todo.length ? 'Every card already has a picture.'
+    : found ? `Found ${found} picture${found === 1 ? '' : 's'}${todo.length > found ? `, ${todo.length - found} not on the wiki` : ''}.` : `No new pictures: the ${todo.length} card${todo.length === 1 ? '' : 's'} still without one ${todo.length === 1 ? "isn't" : "aren't"} on the wiki.`;
+  const ps = $('#picStat'); ps.textContent = msg; ps.hidden = false;   // stays under the button, so the result is never missed
   if (auto && !found && !failed) return;   // quiet when there was nothing to add
-  toast(failed ? `The wiki stopped answering after ${found} picture${found === 1 ? '' : 's'}. Try again in a few minutes.`
-    : found ? `Found ${found} picture${found === 1 ? '' : 's'}${todo.length > found ? `, ${todo.length - found} not on the wiki` : ''}.` : 'No new pictures found on the wiki.');
+  toast(msg);
 }
 $('#picFind').addEventListener('click', () => findPictures(false));
 $('#picClear').addEventListener('click', () => {
