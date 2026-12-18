@@ -59,6 +59,8 @@
      <div class="posrow" id="posrow">
       <sl-select id="part" size="medium" hidden></sl-select>
     <sl-input id="chapter" label="Chapter" autocomplete="off" placeholder="Enter chapter number, e.g. 1" size="medium">
+      <sl-icon-button slot="prefix" id="chPrev" name="chevron-left" label="Previous" hidden></sl-icon-button>
+      <sl-icon-button slot="suffix" id="chNext" name="chevron-right" label="Next" hidden></sl-icon-button>
     </sl-input>
      </div>
      <div class="poshelp" id="chHelp"></div>
@@ -124,6 +126,16 @@ const chNum=()=>{
   return SB.posOf(S,ch.value,+part.value);
 };
 const base=()=>SB.basePos(S,chNum());
+/* arrows beside the number: one chapter (episode, mission) at a time, never a list of names still to come */
+function chMax(){
+  if(!S)return 0;
+  if(isSeries()){const se=+part.value;if(!se)return 0;if(EPS&&EPS[se])return EPS[se];return Math.max(0,...S.steps.filter(x=>Math.floor(x.ch/100)===se).map(x=>x.ch%100));}
+  if(S.unit==='Minute'||SB.typeOf(S)==='movie')return 0;   // minutes: just type them
+  if(SB.isSaga(S)){const p=+part.value;if(!p)return 0;const P=S.parts[p-1]||{};return P.chapters||Math.max(0,...S.steps.filter(x=>Math.floor(x.ch/1000)===p).map(x=>x.ch%1000));}
+  return SB.maxChapter(S);
+}
+function chArrows(){const m=chMax(),n=parseInt(ch.value,10)||0;$('#chPrev').hidden=$('#chNext').hidden=!m||all.checked;$('#chPrev').disabled=n<=1;$('#chNext').disabled=n>=m}
+function chStep(d){const m=chMax();if(!m)return;let n=parseInt(ch.value,10)||0;n=Math.max(1,Math.min(m,n?n+d:1));ch.value=String(n);update()}
 let checked=null; // {text, m}: result of the last Check, valid while the text is unchanged
 const lastText=()=>String(last.value||'').trim();
 function showResult(m){
@@ -149,7 +161,8 @@ function update(){
   ch.disabled=all.checked;
   $('#lastWrap').classList.toggle('hidden',!g||all.checked);   // shown from the start; Check waits for a position
   start.disabled=!(g&&S&&(all.checked||chNum()));
-  {const n=S&&!all.checked&&chNum();const nm=n&&SB.chapterName?SB.chapterName(S,n):'';ch.helpText=nm?'“'+nm+'”':''}   // books that name their chapters: show the name of the one typed
+  chArrows();
+  {const n=S&&!all.checked&&chNum();ch.helpText=n?SB.posLabel(S,n):''}   // the chosen spot in words, with the chapter's name when the book has one
   const showMl=!!(S&&S.matcher&&g&&!all.checked&&chNum());
   $('#mlNote').classList.toggle('hidden',!showMl);
   $('#check').disabled=!lastText()||!chNum();
@@ -231,7 +244,7 @@ game.addEventListener('sl-change',async()=>{
   update();
 });
 $('#check').addEventListener('click',async()=>{const b=$('#check');b.loading=true;await runCheck();b.loading=false});
-ch.addEventListener('sl-input',update);part.addEventListener('sl-change',()=>{if(isSeries()&&EPS){const n=EPS[+part.value];ch.placeholder=n?`1–${n}`:'e.g. 5'}update()});last.addEventListener('sl-input',update);all.addEventListener('sl-change',update);
+$('#chPrev').addEventListener('click',()=>chStep(-1));$('#chNext').addEventListener('click',()=>chStep(1));ch.addEventListener('sl-input',update);part.addEventListener('sl-change',()=>{if(isSeries()&&EPS){const n=EPS[+part.value];ch.placeholder=n?`1–${n}`:'e.g. 5'}update()});last.addEventListener('sl-input',update);all.addEventListener('sl-change',update);
 ch.addEventListener('keydown',e=>{if(e.key==='Enter')start.click()});
 {const want=new URLSearchParams(location.search).get('t'),e=want&&CAT.titles.find(x=>x.id===want);
   if(e){$('#cat').value=e.type;syncCats();fillTitles();customElements.whenDefined('sl-option').then(()=>game.updateComplete).then(()=>{game.value=e.id;game.dispatchEvent(new CustomEvent('sl-change'))})}}
