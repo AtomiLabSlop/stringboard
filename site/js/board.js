@@ -491,15 +491,24 @@ async function openMoveOn() {
   const ty = SB.typeOf(S), M = MOVE[SB.isSaga(S) ? (S.unit === 'Chapter' ? 'book' : 'movie') : ty] || MOVE.game, units = nextUnits(), sel = $('#nxPos');
   const uLbl = ty === 'game' && S.unit && !SB.isSaga(S) ? SB.unitsOf(S).label : M.u;
   $('#nxDlg').label = M.t; $('#nxTxt').placeholder = M.ph; $('#nxTxt').value = ''; $('#nxMsg').textContent = ''; $('#nxMsg').className = 'status';
+  // partway through a chapter: carrying on inside it comes first (what happened last finds the spot, never past its end)
+  const curCh = S.steps[st.now].ch, inCur = units.length && st.now < SB.chapterEnd(S, curCh);
   sel.hidden = !units.length; sel.label = uLbl; sel.innerHTML = '';
+  if (inCur) { const o = document.createElement('sl-option'); o.value = 'in'; o.textContent = 'Still in ' + SB.posLabel(S, curCh); sel.append(o); }
   units.forEach(ch => { const o = document.createElement('sl-option'); o.value = String(ch); o.textContent = SB.posLabel(S, ch); sel.append(o); });
   $('#nxHelp').textContent = units.length ? 'The board will show everything up to there. Add what happened last if you are partway through.'
     : 'Tell us what happened last or who you met, and we pin up everything up to that point.';
   $('#nxDlg').show();
-  if (units.length) { await customElements.whenDefined('sl-option'); await sel.updateComplete; sel.value = String(units[0]); }
+  if (units.length) { await customElements.whenDefined('sl-option'); await sel.updateComplete; sel.value = inCur ? 'in' : String(units[0]); }
   syncMoveBtn();
 }
-function syncMoveBtn() { const v = $('#nxPos').hidden ? '' : $('#nxPos').value; $('#nxGo').textContent = v ? 'Move to ' + SB.posLabel(S, +v) : 'Update board'; }
+function syncMoveBtn() {
+  const v = $('#nxPos').hidden ? '' : $('#nxPos').value, inCur = v === 'in';
+  $('#nxGo').textContent = v && !inCur ? 'Move to ' + SB.posLabel(S, +v) : 'Update board';
+  $('#nxTxt').label = inCur ? 'What happened last?' : 'What happened last? (optional)';
+  $('#nxHelp').textContent = inCur ? 'Tell us the last thing that happened, or someone you just met, and the board catches up to there, never past the end of this chapter.'
+    : $('#nxPos').hidden ? 'Tell us what happened last or who you met, and we pin up everything up to that point.' : 'The board will show everything up to there. Add what happened last if you are partway through.';
+}
 /* chapter box: pops up for 5 s when you move through the story; chevron opens the details, pin keeps it up */
 let capT = null, capPinned = false, capOpen = false;
 const capBox = $('#capBox');
@@ -535,9 +544,9 @@ $('#nxPos').addEventListener('sl-change', syncMoveBtn);
 $('#nxCancel').addEventListener('click', () => $('#nxDlg').hide());
 $('#nxGo').addEventListener('click', async () => {
   if ($('#nxGo').loading) return;
-  const v = $('#nxPos').hidden ? 0 : +$('#nxPos').value, txt = String($('#nxTxt').value || '').trim(), msg = $('#nxMsg');
+  const raw = $('#nxPos').hidden ? '' : $('#nxPos').value, inCur = raw === 'in', v = inCur ? 0 : +raw || 0, txt = String($('#nxTxt').value || '').trim(), msg = $('#nxMsg');
   if (!v && !txt) { msg.textContent = 'Tell us what happened last or who you met.'; msg.className = 'status no'; return; }
-  const base = v ? SB.basePos(S, v) : st.now, lim = v ? SB.chapterEnd(S, v) : S.steps.length - 1;
+  const base = v ? SB.basePos(S, v) : st.now, lim = v ? SB.chapterEnd(S, v) : inCur ? SB.chapterEnd(S, S.steps[st.now].ch) : S.steps.length - 1;
   let m = -1;
   if (txt) {
     $('#nxGo').loading = true;
