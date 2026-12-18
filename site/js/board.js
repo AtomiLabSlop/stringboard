@@ -451,7 +451,6 @@ function lightStrings(id) {
   const col = s.strColor === 'line' ? LINE : COL[s.strColor], w = (STR_W[s.strW] || 2) * 1.5, on = new Set(id ? [id] : []);
   strSvg.querySelectorAll('path.str').forEach(p => { const hit = id && (p.dataset.a === id || p.dataset.b === id);
     p.classList.toggle('lit', !!hit); p.style.stroke = hit ? col : ''; p.style.strokeWidth = hit ? w : ''; if (hit) { on.add(p.dataset.a); on.add(p.dataset.b); } });
-  pinSvg.querySelectorAll('circle').forEach(c => { c.style.fill = on.has(c.dataset.id) ? COL[s.pinColor] : ''; });
 }
 function renderTimeline() {
   const tl = $('#tl'); tl.max = st.now; tl.value = view;
