@@ -59,9 +59,16 @@
      <div class="posrow" id="posrow">
       <sl-select id="part" size="medium" hidden></sl-select>
     <sl-input id="chapter" label="Chapter" autocomplete="off" placeholder="Enter chapter number, e.g. 1" size="medium">
-      <sl-icon-button slot="prefix" id="chPrev" name="chevron-left" label="Previous" hidden></sl-icon-button>
-      <sl-icon-button slot="suffix" id="chNext" name="chevron-right" label="Next" hidden></sl-icon-button>
     </sl-input>
+     </div>
+     <div class="chstep" id="chStep" hidden>
+      <span class="chlbl" id="chStepLbl">Chapter</span>
+      <div class="chrow">
+       <sl-button id="chPrev" circle outline size="medium" aria-label="Previous"><sl-icon name="arrow_back"></sl-icon></sl-button>
+       <span class="chnum" id="chNumTxt" aria-live="polite">1</span>
+       <sl-button id="chNext" circle outline size="medium" aria-label="Next"><sl-icon name="arrow_forward"></sl-icon></sl-button>
+       <span class="chname" id="chNameTxt"></span>
+      </div>
      </div>
      <div class="poshelp" id="chHelp"></div>
 
@@ -134,8 +141,16 @@ function chMax(){
   if(SB.isSaga(S)){const p=+part.value;if(!p)return 0;const P=S.parts[p-1]||{};return P.chapters||Math.max(0,...S.steps.filter(x=>Math.floor(x.ch/1000)===p).map(x=>x.ch%1000));}
   return SB.maxChapter(S);
 }
-function chArrows(){const m=chMax(),n=parseInt(ch.value,10)||0;$('#chPrev').hidden=$('#chNext').hidden=!m||all.checked;$('#chPrev').disabled=n<=1;$('#chNext').disabled=n>=m}
-function chStep(d){const m=chMax();if(!m)return;let n=parseInt(ch.value,10)||0;n=Math.max(1,Math.min(m,n?n+d:1));ch.value=String(n);update()}
+const stepMode=()=>!!(S&&S.unit!=='Minute'&&SB.typeOf(S)!=='movie');   // films take minutes typed in; everything else steps
+function chArrows(){
+  const on=stepMode()&&!all.checked;ch.hidden=on;$('#chStep').hidden=!on;if(!on)return;
+  const m=chMax();let n=parseInt(ch.value,10)||0;
+  if(m&&(!n||n>m)){n=Math.min(Math.max(n,1),m);ch.value=String(n)}
+  $('#chStepLbl').textContent=ch.label;$('#chNumTxt').textContent=m?String(n):'–';
+  $('#chPrev').disabled=!m||n<=1;$('#chNext').disabled=!m||n>=m;
+  const v=m&&chNum();$('#chNameTxt').textContent=v?(SB.chapterName(S,v)||''):(isSeries()&&!part.value?'Pick a season first':'');
+}
+function chStep(d){const m=chMax();if(!m)return;let n=parseInt(ch.value,10)||1;n=Math.max(1,Math.min(m,n+d));ch.value=String(n);update()}
 let checked=null; // {text, m}: result of the last Check, valid while the text is unchanged
 const lastText=()=>String(last.value||'').trim();
 function showResult(m){
@@ -160,9 +175,8 @@ function update(){
   $('#step2').classList.toggle('hidden',!g||isSoon);
   ch.disabled=all.checked;
   $('#lastWrap').classList.toggle('hidden',!g||all.checked);   // shown from the start; Check waits for a position
-  start.disabled=!(g&&S&&(all.checked||chNum()));
   chArrows();
-  {const n=S&&!all.checked&&chNum();ch.helpText=n?SB.posLabel(S,n):''}   // the chosen spot in words, with the chapter's name when the book has one
+  start.disabled=!(g&&S&&(all.checked||chNum()));
   const showMl=!!(S&&S.matcher&&g&&!all.checked&&chNum());
   $('#mlNote').classList.toggle('hidden',!showMl);
   $('#check').disabled=!lastText()||!chNum();

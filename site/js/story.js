@@ -102,8 +102,8 @@ window.SB = (() => {
      movie:  minutes watched; shows up to that minute.
      book:   page number; shows up to that page. */
   const UNITS = {
-    game:   { label: 'Chapter', placeholder: 'Enter chapter number, e.g. 1', help: 'The board shows everything up to the <b>start</b> of the chapter you enter. If Chapter 3 has just begun, enter 3.', upTo: false },
-    series: { label: 'Last episode watched', placeholder: 'e.g. S2E5', help: 'Enter the last episode you finished, like S2E5. The board shows everything up to the end of it.', upTo: true },
+    game:   { label: 'Chapter', placeholder: 'Enter chapter number, e.g. 1', help: 'The board shows everything up to the <b>start</b> of the chapter you choose. If Chapter 3 has just begun, choose 3.', upTo: false },
+    series: { label: 'Last episode watched', placeholder: 'e.g. S2E5', help: 'Choose the season and the last episode you finished. The board shows everything up to the end of it.', upTo: true },
     movie:  { label: 'Minutes watched', placeholder: 'e.g. 45', help: 'How far into the film you are, in minutes. The board shows everything up to that point.', upTo: true },
     book:   { label: 'Page', placeholder: 'e.g. 120', help: 'The page you are on. Page numbers differ between editions, so check the edition noted for this book.', upTo: true }
   };
@@ -124,7 +124,7 @@ window.SB = (() => {
       // games whose steps are numbered missions you have completed (data.unit = 'Mission' | 'Chapter')
       if (typeOf(S) === 'game' && S.unit) { const u = S.unit.toLowerCase();
         return { label: 'Last ' + u + ' completed', placeholder: 'e.g. 3', upTo: true,
-          help: `Enter the last ${u} you completed. The board shows everything up to the end of it.` }; }
+          help: `Choose the last ${u} you completed. The board shows everything up to the end of it.` }; }
       return UNITS[typeOf(S)];
     }
     const min = S.unit === 'Minute';
@@ -133,7 +133,7 @@ window.SB = (() => {
         help: `Pick the game you are playing and the last ${u} you completed. The board shows everything up to the end of it, including the earlier games.` }; }
     return { label: min ? 'Minutes watched' : 'Chapter', placeholder: min ? 'e.g. 45' : 'e.g. 12', upTo: true, partLabel: S.partLabel || (min ? 'Film' : 'Book'),
       help: min ? 'Pick the film you are watching and how many minutes in you are. The board shows everything up to that point, including the earlier films.'
-                : S.parts.length === 1 ? 'Type the last chapter you have finished. The board shows everything up to the end of it.'
+                : S.parts.length === 1 ? 'Choose the last chapter you have finished. The board shows everything up to the end of it.'
                 : 'Pick the book you are reading and the chapter you have finished. The board shows everything up to the end of that chapter, including the earlier books.' };
   }
   function posOf(S, str, part) {

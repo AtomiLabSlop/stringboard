@@ -210,3 +210,12 @@ sl-dialog [slot=footer]{margin:0!important;max-width:100%}
 @media (max-width:600px){sl-dialog::part(footer){flex-direction:column-reverse;align-items:stretch}}
 .epdlg::part(footer){flex-direction:column-reverse;align-items:stretch}   /* narrow dialog with a long button label: stack them */   /* phones: full-width buttons, the main one on top */
 :root{--sl-z-index-dialog:3000;--sl-z-index-toast:3100}   /* dialogs above the board's own floating layers (header, tray, chapter box) */
+/* chapter / episode / mission: step one at a time with two outlined round buttons, the number between them */
+.chstep[hidden]{display:none}
+.chstep{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.chlbl{font-size:14px;font-weight:500;color:var(--md-on-surface-variant)}
+.chrow{display:flex;align-items:center;gap:12px;min-height:48px}
+.chrow sl-button[circle]::part(base){width:44px;height:44px;font-size:22px}
+.chrow sl-button[circle]::part(label){padding:0;display:flex;align-items:center;justify-content:center}
+.chnum{min-width:2.2ch;text-align:center;font-size:24px;font-weight:500;font-variant-numeric:tabular-nums;color:var(--md-on-surface)}
+.chname{margin-left:6px;font-size:15px;color:var(--md-on-surface-variant);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
