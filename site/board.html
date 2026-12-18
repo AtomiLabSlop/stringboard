@@ -343,7 +343,8 @@
   </nav>
 </sl-drawer>
 <sl-dialog id="nxDlg" label="Moving on?" class="epdlg">
-  <sl-select id="nxPos" label="Chapter" style="margin-bottom:16px"></sl-select>
+  <div id="nxPos" class="nxstep"><span class="flabel" id="nxPosLbl">Chapter</span>
+    <div class="nxrow"><sl-icon-button id="nxPrev" name="chevron-left" label="Previous"></sl-icon-button><div class="nxcur" id="nxPosTxt" aria-live="polite"></div><sl-icon-button id="nxNext" name="chevron-right" label="Next"></sl-icon-button></div></div>
   <div id="nxPsnBox" class="psnbox" hidden>
     <div class="psnrow"><sl-input id="nxPsn" size="small" label="PlayStation" placeholder="Your PSN online ID" autocomplete="off" spellcheck="false"></sl-input>
     <sl-button id="nxPsnGo" size="small" variant="primary" outline><sl-icon slot="prefix" name="sync"></sl-icon>Sync from trophies</sl-button></div>

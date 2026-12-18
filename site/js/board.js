@@ -488,19 +488,19 @@ const MOVE = {
   book: { t: 'Read more?', u: 'Chapter you have finished', ph: 'Something that happened, or someone you met' }
 };
 async function openMoveOn() {
-  const ty = SB.typeOf(S), M = MOVE[SB.isSaga(S) ? (S.unit === 'Chapter' ? 'book' : 'movie') : ty] || MOVE.game, units = nextUnits(), sel = $('#nxPos');
+  const ty = SB.typeOf(S), M = MOVE[SB.isSaga(S) ? (S.unit === 'Chapter' ? 'book' : 'movie') : ty] || MOVE.game, units = nextUnits(400), sel = $('#nxPos');
   const uLbl = ty === 'game' && S.unit && !SB.isSaga(S) ? SB.unitsOf(S).label : M.u;
   $('#nxDlg').label = M.t; $('#nxTxt').placeholder = M.ph; $('#nxTxt').value = ''; $('#nxMsg').textContent = ''; $('#nxMsg').className = 'status';
   // partway through a chapter: carrying on inside it comes first (what happened last finds the spot, never past its end)
   const curCh = S.steps[st.now].ch, inCur = units.length && st.now < SB.chapterEnd(S, curCh);
-  sel.hidden = !units.length; sel.label = uLbl; sel.innerHTML = '';
-  if (inCur) { const o = document.createElement('sl-option'); o.value = 'in'; o.textContent = 'Still in ' + SB.posLabel(S, curCh); sel.append(o); }
-  units.forEach(ch => { const o = document.createElement('sl-option'); o.value = String(ch); o.textContent = SB.posLabel(S, ch); sel.append(o); });
+  // one chapter at a time with arrows, never a list: a list would show the names of chapters still to come
+  sel.hidden = !units.length; $('#nxPosLbl').textContent = uLbl;
+  nxOpts = (inCur ? [{ v: 'in', t: 'Still in ' + SB.posLabel(S, curCh) }] : []).concat(units.map(ch => ({ v: String(ch), t: SB.posLabel(S, ch) })));
+  nxAt(0);
   $('#nxHelp').textContent = units.length ? 'The board will show everything up to there. Add what happened last if you are partway through.'
     : 'Tell us what happened last or who you met, and we pin up everything up to that point.';
   $('#nxPsnBox').hidden = !psnTitle; try { $('#nxPsn').value = localStorage.getItem('stringboard:psn') || ''; } catch (e) {}
   $('#nxDlg').show();
-  if (units.length) { await customElements.whenDefined('sl-option'); await sel.updateComplete; sel.value = inCur ? 'in' : String(units[0]); }
   syncMoveBtn();
 }
 function syncMoveBtn() {
@@ -541,7 +541,14 @@ capBox.addEventListener('pointerleave', () => { if (capPinned) return; clearTime
 function stepTo(v) { v = Math.max(0, Math.min(st.now, v)); if (v === view) return; view = v; renderTimeline(); renderCards(); flashCap(); if (openCard) openCardPanel(openCard); }
 $('#tlPrev').addEventListener('click', () => stepTo(view - 1));
 $('#tlNext').addEventListener('click', () => { if (view < st.now) return stepTo(view + 1); openMoveOn(); });
-$('#nxPos').addEventListener('sl-change', syncMoveBtn);
+let nxOpts = [], nxI = 0;
+function nxAt(i) {
+  nxI = Math.max(0, Math.min(nxOpts.length - 1, i)); const o = nxOpts[nxI];
+  $('#nxPos').value = o ? o.v : ''; $('#nxPosTxt').textContent = o ? o.t : '';
+  $('#nxPrev').disabled = nxI <= 0; $('#nxNext').disabled = nxI >= nxOpts.length - 1; syncMoveBtn();
+}
+$('#nxPrev').addEventListener('click', () => nxAt(nxI - 1));
+$('#nxNext').addEventListener('click', () => nxAt(nxI + 1));
 $('#nxCancel').addEventListener('click', () => $('#nxDlg').hide());
 /* PlayStation trophies -> where you are: chapter trophies put you at that chapter's end, mission trophies at that mission */
 function trophyPos(earned) {
