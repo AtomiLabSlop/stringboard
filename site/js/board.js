@@ -77,7 +77,7 @@ function buildCards() {
     d.dataset.id = c.id; d.tabIndex = 0; d.setAttribute('role', 'button');
     d.innerHTML = `<div class="phw"><div class="pht">${sil(c)}<img alt="" referrerpolicy="no-referrer" draggable="false"></div>${XSVG}</div><div class="nm"></div><div class="rl"></div><div class="ex"></div><ul class="cf"></ul>` +
       `<div class="back"><div class="bn"></div><ul class="bf"></ul></div><svg class="cink" aria-hidden="true"></svg>` +
-      `<svg class="curl" viewBox="0 0 100 100" aria-hidden="true"><path d="M100 0 L0 0 L0 100Z" class="flap"/></svg>` +
+      `<i class="curl" aria-hidden="true"><i class="fshade"></i><i class="flap"></i></i>` +
       `<button class="corner" type="button" tabindex="-1" aria-label="Turn card over"></button>`;
     d.addEventListener('pointerenter', e => hotCard(d, e));
     d.querySelector('img').addEventListener('error', e => { e.target.dataset.failed = e.target.getAttribute('src') || ''; e.target.parentNode.classList.remove('has'); });

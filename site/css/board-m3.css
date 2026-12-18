@@ -88,13 +88,29 @@ body.lamp-on .top,body.lamp-on .tray{filter:none}
 
 /* settings square: a small tonal circle */
 
-/* corner fold: a plain triangle cut, a flat flap, no shading */
-.card{--cm:max(24px,calc(var(--inv,1) * 64px));clip-path:polygon(calc(0px - var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(100% - var(--curl) - var(--cm)),calc(100% - var(--curl) - var(--cm)) calc(100% + var(--cm)),calc(0px - var(--cm)) calc(100% + var(--cm)))!important;   /* corner cut, room left around for the raised shadow */
--webkit-mask:none!important;mask:none!important}
-.card .curl{filter:none}
-.card .curl .flap{fill:color-mix(in srgb,var(--bgc),#000 12%)}
-/* the outline would be cut with the corner: draw the fold edge instead */
+/* corner fold, a real dog-ear: the corner is cut away and the paper's back lies folded over the card, lit along the fold,
+   darker toward its tip, with a soft shadow on the card under it (three layers: cut card, shadow, flap).
+   Pointing at the corner starts to turn the card over towards you, which says "there's more on the other side". */
+.card{--cm:max(24px,calc(var(--inv,1) * 64px));
+  clip-path:polygon(calc(0px - var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(100% - var(--curl) - var(--cm)),calc(100% - var(--curl) - var(--cm)) calc(100% + var(--cm)),calc(0px - var(--cm)) calc(100% + var(--cm)))!important;
+  -webkit-mask:none!important;mask:none!important;
+  transition:box-shadow .15s,transform .12s cubic-bezier(.2,.7,.3,1),--curl .12s cubic-bezier(.2,.7,.3,1)!important}
+.card.m-back,.card.m-peek,.card.flipped,.card.open{--curl:15px}
+.card.m-back.chot,.card.m-peek.chot,.card.flipped.chot,.card.open.chot{--curl:22px}
+.card.drag{--curl:15px}
+@media (hover:none){.card.m-back,.card.m-peek,.card.flipped,.card.open{--curl:20px}}
+.card .curl{position:absolute;right:0;bottom:0;width:var(--curl);height:var(--curl);display:block;pointer-events:none;z-index:4;filter:none}
+.card .curl i{position:absolute;inset:0;display:block}
+/* shadow the flap casts on the card: a slightly bigger, blurred triangle offset up-left from the fold */
+.card .curl .fshade{inset:-2px 2px 2px -2px;background:linear-gradient(135deg,rgba(0,0,0,.30) 0 50%,transparent 50%);filter:blur(2px)}
+/* the back of the paper: light at the fold line, a little darker at the tip */
+.card .curl .flap{clip-path:polygon(100% 0,0 0,0 100%);
+  background:linear-gradient(315deg,color-mix(in srgb,var(--bgc),#fff 55%) 0 46%,color-mix(in srgb,var(--bgc),#000 4%) 62%,color-mix(in srgb,var(--bgc),#000 14%) 100%)}
 .card .curl::after{content:none}
+/* pointing at the corner: the card begins to turn over, the right edge lifting towards you */
+.card.chot:not(.turning):not(.drag){transform:perspective(700px) rotateY(-16deg) translateZ(4px);transform-origin:12% 50%;
+  box-shadow:6px 8px 16px rgba(0,0,0,.22),1px 2px 4px rgba(0,0,0,.14)}
+.card.turning{transition:transform .12s ease-in!important}
 
 /* ---- sticky notes: flat squares ---- */
 .note{filter:none!important;border-radius:4px!important;background:var(--nc)!important;color:#2e2610}
