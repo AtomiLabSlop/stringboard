@@ -754,6 +754,8 @@ function openCardPanel(id) {
   $('#cpUrlRow').hidden = kind !== 'url'; $('#cpUrl').value = kind === 'url' ? cu.img : '';
   $('#cpN').value = cu.n || c.n; $('#cpR').value = cu.r || roleAt(c, view);
   avUI(id); cpHeadPic(id); $('#cpOutWrap').hidden = !groupOf(id);
+  if (cpSearchFor !== id) { cpSearchFor = id; $('#cpWq').value = c.n || ''; $('#cpWikiRes').hidden = true; $('#cpWikiRes').innerHTML = ''; $('#cpWikiMsg').hidden = true; $('#cpWebTip').hidden = true; }
+  $('#cpWikiRow').hidden = !picWiki;
   $('#cardPanel').hidden = false; $('#cardPanel').scrollTop = 0; $$('#cardPanel sl-details').forEach(x => x.open = false);
   placeCardPanel(id);
 }
@@ -868,6 +870,42 @@ function setCardImageFromUrl(id, u) {
 $('#cpFile').addEventListener('change', e => { if (openCard) setCardImageFromFile(openCard, e.target.files[0]); e.target.value = ''; });
 $('#cpUrl').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('#cpUrlGo').click(); } });
 $('#cpUrlGo').addEventListener('click', () => { if (!setCardImageFromUrl(openCard, $('#cpUrl').value)) toast('Paste a link that starts with https://'); });
+/* picking a picture yourself: a few wiki pages to choose from, or a web image search in a new tab */
+let cpSearchFor = null, cpSearchRun = 0;
+async function wikiChoices(q, max = 6) {
+  const s = await wikiApi({ action: 'query', list: 'search', srsearch: q, srlimit: 10, srnamespace: 0 });
+  const out = [], seen = new Set();
+  for (const h of (s.query && s.query.search) || []) {
+    if (out.length >= max) break;
+    try { const src = await picOf(wikiApi, h.title); const key = src && src.split('/revision/')[0];
+      if (src && !seen.has(key)) { seen.add(key); out.push({ src, title: h.title }); } } catch (e) {}
+  }
+  return out;
+}
+$('#cpWikiGo').addEventListener('click', async () => {
+  const id = openCard, q = String($('#cpWq').value || '').trim(), box = $('#cpWikiRes'), msg = $('#cpWikiMsg'), b = $('#cpWikiGo');
+  if (!id || !q || !picWiki || b.loading) return;
+  const run = ++cpSearchRun; b.loading = true; msg.hidden = true; box.hidden = true; box.innerHTML = '';
+  let list = [];
+  try { list = await wikiChoices(q); } catch (e) { msg.textContent = "The wiki didn't answer. Try again in a moment."; msg.hidden = false; }
+  b.loading = false; if (run !== cpSearchRun || openCard !== id) return;
+  if (!list.length) { if (msg.hidden) { msg.textContent = 'No pictures found for that. Try another spelling or a shorter name.'; msg.hidden = false; } return; }
+  list.forEach(({ src, title }) => {
+    const t = document.createElement('button'); t.type = 'button'; t.className = 'pictile'; t.title = title;
+    t.innerHTML = '<img alt="" referrerpolicy="no-referrer" loading="lazy"><span></span>'; t.querySelector('img').src = src; t.querySelector('span').textContent = title;
+    t.querySelector('img').onerror = () => t.remove();
+    t.onclick = () => { const cu = custom(id); delete cu.av; delete cu.imgAuto; cu.img = src;   // chosen by you: kept, never replaced by the automatic search
+      save(); renderCards(); openCardPanel(id); toast('Picture set.'); };
+    box.append(t);
+  });
+  box.hidden = false;
+});
+$('#cpWq').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('#cpWikiGo').click(); } });
+$('#cpWeb').addEventListener('click', () => {
+  const c = openCard && byId(openCard); if (!c) return;
+  window.open('https://www.google.com/search?' + new URLSearchParams({ tbm: 'isch', q: c.n + ' ' + (S.title || '') }), '_blank', 'noopener');
+  $('#cpUrlRow').hidden = false; $$('#cpImg sl-button').forEach(x => x.variant = x.dataset.v === 'url' ? 'primary' : 'default'); $('#cpWebTip').hidden = false;
+});
 
 /* Drop an image file or image link onto a card */
 let hoverCard = null;
@@ -971,11 +1009,12 @@ $('#sRound').addEventListener('sl-change', e => { st.set.rounded = e.target.chec
    it into "From link". One character at a time with a pause, so the wiki isn't flooded. */
 let picWiki = null, picBusy = false, psnTitle = null;
 const picWords = s => String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 2 && !['the', 'and', 'von', 'van', 'del', 'mrs', 'lady', 'lord', 'sir', 'jr'].includes(w));
-async function picFor(name, role) {
-  // every wiki request gives up after 8 seconds, so one stuck answer can't stall the whole search
-  const api = q => { const ac = new AbortController(), t = setTimeout(() => ac.abort(), 8000);
+// every wiki request gives up after 8 seconds, so one stuck answer can't stall the whole search
+const wikiApi = q => { const ac = new AbortController(), t = setTimeout(() => ac.abort(), 8000);
     return fetch('https://' + picWiki + '/api.php?' + new URLSearchParams({ format: 'json', origin: '*', ...q }), { signal: ac.signal })
       .then(r => { if (!r.ok) throw new Error('http'); return r.json(); }).finally(() => clearTimeout(t)); };
+async function picFor(name, role) {
+  const api = wikiApi;
   const s = await api({ action: 'query', list: 'search', srsearch: name, srlimit: 8, srnamespace: 0, srprop: 'snippet' });
   const hits = (s.query && s.query.search) || [], nw = picWords(name), need = Math.min(2, nw.length);
   if (!nw.length) { const h = hits.find(h => h.title.toLowerCase() === name.toLowerCase()); return h ? picOf(api, h.title) : null; }   // one-letter names like "K": exact title only
