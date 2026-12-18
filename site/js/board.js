@@ -954,14 +954,17 @@ async function picFor(name, role) {
   if (!best) return null;
   return picOf(api, best.title);
 }
+const PIC_BAD = /invisible|unknown|placeholder|no[_-]?image|noimage|site-logo|flag_of|icon|\.svg/i;   // wiki stand-ins, not portraits
 async function picOf(api, title) {
   await new Promise(r => setTimeout(r, 120));
   const p = await api({ action: 'parse', page: title, prop: 'text', redirects: 1 });
   if (!p || !p.parse || !p.parse.text) return null;   // page gone or renamed: no picture, not an error
   const doc = new DOMParser().parseFromString(p.parse.text['*'], 'text/html');
-  const im = doc.querySelector('.pi-image img, figure.pi-image img, .infobox img');
-  let src = im && (im.getAttribute('data-src') || im.getAttribute('src'));
-  if (!src || src.startsWith('data:') || !/^https:\/\/static\.wikia\.nocookie\.net\//.test(src)) return null;
+  // first real picture in the infobox: some wikis put an invisible or "unknown" stand-in first and the portrait in a tab after it
+  const src = [...doc.querySelectorAll('aside.portable-infobox img, .pi-image img, .infobox img')]
+    .map(im => im.getAttribute('data-src') || im.getAttribute('src') || '')
+    .find(u => u && !u.startsWith('data:') && /^https:\/\/static\.wikia\.nocookie\.net\//.test(u) && !PIC_BAD.test(u.split('/revision/')[0]));
+  if (!src) return null;
   return src.replace(/\/scale-to-width-down\/\d+/, '/scale-to-width-down/400');
 }
 function picUI() {
@@ -1798,6 +1801,9 @@ document.addEventListener('keydown', e => {
     // books: wiki pictures are from adaptations or fan art, so a book board starts without them (Find pictures still works)
     if (isBook && !st.bookPics) { st.bookPics = 1; delete st.autoPics; st.picsTried = true;
       S.chars.forEach(c => { const cu = st.cards[c.id]; if (cu && cu.imgAuto) { delete cu.img; delete cu.imgAuto; } }); save(); renderCards(); picUI(); }
+    // wiki stand-in pictures picked up before (an invisible or "unknown" image): drop them so the search can find the real one
+    let stale = 0; S.chars.forEach(c => { const cu = st.cards[c.id]; if (cu && cu.imgAuto && PIC_BAD.test(String(cu.img).split('/revision/')[0])) { delete cu.img; delete cu.imgAuto; stale++; } });
+    if (stale) { save(); renderCards(); picUI(); }
     if (st.autoPics) { delete st.autoPics; st.picsTried = true; save(); if (picWiki) setTimeout(() => findPictures(true), 800); }
   });
   SB.applyBackground(S);
