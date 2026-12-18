@@ -514,3 +514,8 @@ sl-switch[checked]::part(thumb){transform:none}
 #selGroup{z-index:1150}
 /* strings and pins are only a picture: every click, tap and drag goes straight through them to the board */
 .strings,.strings *,.pins,.pins *{pointer-events:none!important}
+/* PlayStation trophy sync in the Moving on dialog */
+.psnbox{margin:0 0 14px;padding:12px;border-radius:12px;background:var(--md-surface-container-high)}
+.psnrow{display:flex;gap:8px;align-items:flex-end}
+.psnrow sl-input{flex:1;min-width:0}
+.psnbox .tip{margin:8px 0 0}

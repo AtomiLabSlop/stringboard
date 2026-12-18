@@ -26,6 +26,16 @@ jobs:
           t=$(printf '%s' "${SEED}:stringboard-requests" | sha256sum | cut -c1-48)
           printf "<?php return '%s';\n" "$t" > site/api/token.php
 
+      - name: Write the PlayStation sign-in the trophy sync uses (only if the secret is set)
+        env:
+          NPSSO: ${{ secrets.PSN_NPSSO }}
+        run: |
+          if printf '%s' "$NPSSO" | grep -Eq '^[A-Za-z0-9]{40,128}$'; then
+            printf "<?php return '%s';\n" "$NPSSO" > site/api/psn_secret.php
+          else
+            echo "PSN_NPSSO not set (or not a valid code): trophy sync stays off"
+          fi
+
       - name: Upload via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:

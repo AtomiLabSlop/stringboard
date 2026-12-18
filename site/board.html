@@ -337,6 +337,11 @@
 </sl-drawer>
 <sl-dialog id="nxDlg" label="Moving on?" class="epdlg">
   <sl-select id="nxPos" label="Chapter" style="margin-bottom:16px"></sl-select>
+  <div id="nxPsnBox" class="psnbox" hidden>
+    <div class="psnrow"><sl-input id="nxPsn" size="small" label="PlayStation" placeholder="Your PSN online ID" autocomplete="off" spellcheck="false"></sl-input>
+    <sl-button id="nxPsnGo" size="small" variant="primary" outline><sl-icon slot="prefix" name="sync"></sl-icon>Sync from trophies</sl-button></div>
+    <p class="tip">Reads only the story trophies you've earned, to catch the board up to your last one. Your trophies need to be visible to anyone on PlayStation.</p>
+  </div>
   <sl-textarea id="nxTxt" label="What happened last? (optional)" rows="2" resize="auto"></sl-textarea>
   <p class="tip" id="nxHelp" style="margin:12px 0 0"></p>
   <p class="status" id="nxMsg" aria-live="polite"></p>

@@ -209,3 +209,4 @@ sl-dialog::part(footer){display:flex;flex-wrap:wrap;justify-content:flex-end;ali
 sl-dialog [slot=footer]{margin:0!important;max-width:100%}
 @media (max-width:600px){sl-dialog::part(footer){flex-direction:column-reverse;align-items:stretch}}
 .epdlg::part(footer){flex-direction:column-reverse;align-items:stretch}   /* narrow dialog with a long button label: stack them */   /* phones: full-width buttons, the main one on top */
+:root{--sl-z-index-dialog:3000;--sl-z-index-toast:3100}   /* dialogs above the board's own floating layers (header, tray, chapter box) */

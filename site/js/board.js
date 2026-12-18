@@ -498,6 +498,7 @@ async function openMoveOn() {
   units.forEach(ch => { const o = document.createElement('sl-option'); o.value = String(ch); o.textContent = SB.posLabel(S, ch); sel.append(o); });
   $('#nxHelp').textContent = units.length ? 'The board will show everything up to there. Add what happened last if you are partway through.'
     : 'Tell us what happened last or who you met, and we pin up everything up to that point.';
+  $('#nxPsnBox').hidden = !psnTitle; try { $('#nxPsn').value = localStorage.getItem('stringboard:psn') || ''; } catch (e) {}
   $('#nxDlg').show();
   if (units.length) { await customElements.whenDefined('sl-option'); await sel.updateComplete; sel.value = inCur ? 'in' : String(units[0]); }
   syncMoveBtn();
@@ -542,6 +543,39 @@ $('#tlPrev').addEventListener('click', () => stepTo(view - 1));
 $('#tlNext').addEventListener('click', () => { if (view < st.now) return stepTo(view + 1); openMoveOn(); });
 $('#nxPos').addEventListener('sl-change', syncMoveBtn);
 $('#nxCancel').addEventListener('click', () => $('#nxDlg').hide());
+/* PlayStation trophies -> where you are: chapter trophies put you at that chapter's end, mission trophies at that mission */
+function trophyPos(earned) {
+  const norm = x => String(x || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const byTitle = new Map(S.steps.map((x, i) => [norm(x.title), i]));
+  let best = -1;
+  earned.forEach(({ detail }) => {
+    const d = String(detail || ''); let p = -1, m;
+    if ((m = d.match(/\bchapter\s+(\d+)\b/i)) && /complete|finish/i.test(d) && S.steps.some(x => x.ch === +m[1])) p = SB.chapterEnd(S, +m[1]);
+    else if (/final mission|the story/i.test(d) && /complete|finish/i.test(d)) p = S.steps.length - 1;
+    else if ((m = d.match(/^\s*(?:complete|finish)\s+(?:the\s+mission\s+)?["\u201c]?(.+?)["\u201d]?\.?\s*$/i))) {
+      const k = norm(m[1]);   // a mission by its title, or else the first step that names it (the earliest, never later than it is)
+      p = byTitle.has(k) ? byTitle.get(k) : S.steps.findIndex(x => (' ' + norm([x.title, x.text, [].concat(x.kw || []).join(' ')].join(' ')) + ' ').includes(' ' + k + ' '));
+    }
+    if (p > best) best = p;
+  });
+  return best;
+}
+$('#nxPsnGo').addEventListener('click', async () => {
+  const b = $('#nxPsnGo'), msg = $('#nxMsg'), user = String($('#nxPsn').value || '').trim();
+  if (b.loading) return;
+  if (!/^[A-Za-z][A-Za-z0-9_-]{2,15}$/.test(user)) { msg.textContent = 'Type your PSN online ID (3 to 16 letters, numbers, - or _).'; msg.className = 'status no'; return; }
+  try { localStorage.setItem('stringboard:psn', user); } catch (e) {}
+  b.loading = true; msg.textContent = ''; msg.className = 'status';
+  let res;
+  try { const r = await fetch('api/psn.php?' + new URLSearchParams({ user, title: psnTitle })); res = await r.json(); }
+  catch (e) { res = { error: 'offline', why: "Couldn't reach PlayStation just now. Try again in a moment." }; }
+  b.loading = false;
+  if (res.error) { msg.textContent = res.why || "Couldn't read your trophies."; msg.className = 'status no'; return; }
+  const p = trophyPos(res.earned || []);
+  if (p < 0) { msg.textContent = 'No story trophies on that profile yet, so there is nothing to catch up to.'; msg.className = 'status no'; return; }
+  if (p <= st.now) { msg.textContent = 'Your trophies are no further than the board already is.'; msg.className = 'status'; return; }
+  $('#nxDlg').hide(); advanceTo(p); toast('Caught up from your trophies: ' + SB.posLabel(S, S.steps[p].ch) + '.');
+});
 $('#nxGo').addEventListener('click', async () => {
   if ($('#nxGo').loading) return;
   const raw = $('#nxPos').hidden ? '' : $('#nxPos').value, inCur = raw === 'in', v = inCur ? 0 : +raw || 0, txt = String($('#nxTxt').value || '').trim(), msg = $('#nxMsg');
@@ -935,7 +969,7 @@ $('#sRound').addEventListener('sl-change', e => { st.set.rounded = e.target.chec
 /* ---------- pictures from the title's fan wiki (Fandom), on request, for this device only ----------
    We host no pictures: each card gets the address of the wiki's own infobox picture, the same as pasting
    it into "From link". One character at a time with a pause, so the wiki isn't flooded. */
-let picWiki = null, picBusy = false;
+let picWiki = null, picBusy = false, psnTitle = null;
 const picWords = s => String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 2 && !['the', 'and', 'von', 'van', 'del', 'mrs', 'lady', 'lord', 'sir', 'jr'].includes(w));
 async function picFor(name, role) {
   // every wiki request gives up after 8 seconds, so one stuck answer can't stall the whole search
@@ -1803,7 +1837,7 @@ document.addEventListener('keydown', e => {
   if (st.now == null) { location.replace('index.html'); return; }
   SB.loadImages(GAME).then(m => { IMGS = m; if (S) renderCards(); });
   let isBook = false;
-  const catP = SB.catalog().then(cat => { const t = cat && cat.titles.find(t => t.id === GAME); picWiki = (t && t.wiki) || null; isBook = !!t && t.type === 'book'; });
+  const catP = SB.catalog().then(cat => { const t = cat && cat.titles.find(t => t.id === GAME); picWiki = (t && t.wiki) || null; psnTitle = (t && t.psn) || null; isBook = !!t && t.type === 'book'; });
   try { S = await SB.load(GAME); } catch (e) { document.body.innerHTML = '<p style="padding:40px">Could not load the story data. <a href="index.html">Back</a></p>'; return; }
   catP.then(() => {
     picUI();
