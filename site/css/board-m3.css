@@ -95,10 +95,10 @@ body.lamp-on .top,body.lamp-on .tray{filter:none}
   clip-path:polygon(calc(0px - var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(0px - var(--cm)),calc(100% + var(--cm)) calc(100% - var(--curl) - var(--cm)),calc(100% - var(--curl) - var(--cm)) calc(100% + var(--cm)),calc(0px - var(--cm)) calc(100% + var(--cm)))!important;
   -webkit-mask:none!important;mask:none!important;
   transition:box-shadow .15s,transform .12s cubic-bezier(.2,.7,.3,1),--curl .12s cubic-bezier(.2,.7,.3,1)!important}
-.card.m-back,.card.m-peek,.card.flipped,.card.open{--curl:22px}
+.card.m-back,.card.m-peek,.card.flipped,.card.open{--curl:10px}
 .card.m-back.chot,.card.m-peek.chot,.card.flipped.chot,.card.open.chot{--curl:38px}
-.card.drag{--curl:22px}
-@media (hover:none){.card.m-back,.card.m-peek,.card.flipped,.card.open{--curl:28px}}
+.card.drag{--curl:10px}
+@media (hover:none){.card.m-back,.card.m-peek,.card.flipped,.card.open{--curl:14px}}
 .card .curl{position:absolute;right:0;bottom:0;width:var(--curl);height:var(--curl);display:block;pointer-events:none;z-index:4;filter:none}
 .card .curl i{position:absolute;inset:0;display:block}
 /* shadow the flap casts on the card: a slightly bigger, blurred triangle offset up-left from the fold */
